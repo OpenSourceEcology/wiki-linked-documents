@@ -1,0 +1,47 @@
+Title: Kit Certification - Steps, Time, and Quality Control
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vTvOawzoewVABa_iMzusKROeUv-UYnCLsvgqwCGD3HBX1oUxdwgm8Q15_apSTph8ZAUFiX1vE1J7DHG/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Kit_Certification
+
+## sheet: Sheet1
+Step	Time (begin time only)	Step time only	Picture	Quality Control	Check when Done	Notes
+Preparation
+Prepare required tools and jigs.			PICTURE 1 LINK	Mark off Kit Prep Tool List Checklist items, and take a single picture of all tools and jigs.
+Lay out materials			PICTURE 2	Materials are in laid out and ready for cutting according to https://wiki.opensourceecology.org/wiki/D3D_Cut_List. Take a picture of all the un-cut materials laid out - but only the materials on the cut list - not other parts.
+Set up Workspace			PICTURE 3	Show work space with tools and materials laid out such that they are ALL visible in one picture. Compare your setup to the suggestions at https://wiki.opensourceecology.org/wiki/3D_Printer_Kit_Build_Workspace - making adjustments to your workspace as needed.
+Frame and Axes
+Cut 12 rods + 2 rods + 1 rod (for spool holder)
+Cut 5 belts
+			PICTURE 4	spread on table and take a picture so all 6 frame pieces are clear along with 5 belts and 15 rods so that comparative size indicates clearly that the cuts are correct
+Pack 16 Neodymium magnets
+Put belts and magnets inside ziploc bag and place frame + rods + belts + magnets + JB Weld Kwik Weld in a 14"x14" cardboard box.			PICTURE 5	Take a picture so all content of box is visible.
+Axes + 3D Printed Pieces
+Pack 5 pulleys with Allen, 10 idler bearings, and 20 plastic bearings.			PICTURE 6	Take picture on ziploc bag - put all in ziploc bag.
+count and pack 3 screw and 2 nut types			PICTURE 7	Take picture on ziploc bag - put all in ziploc bag.
+Take close-up picture of 3D printed parts			PICTURE 8	Detailed picture of each of 3 axis pieces, endstop holder, sensor holder, cable chain, and belt pegs
+Lay out 10 belt pegs, 2 endstop holders, 1 sensor holder, 12 idler pieces, 10 motor pieces, 10 carriage pieces, 51 cable chain, 2 cable chain ends, and 1 cable chain start.			PICTURE 9	Take picture on ziploc bag - put all in ziploc bag.
+Verify that pegs fit tighty in belt hole			PICTURE 10	Take picture of peg holding belt on both sides with the peg stuck in as deep as it goes by hand.
+Put these 3 ziploc bags in the packing box.
+Heated Bed
+Cut power wires - [1] 30", [3] total of 7", 8", 9"
+Cut PEI
+Cut double sided adhesive tape
+Extruder
+Tin wires - , (1) small fan wire with extension, (2) heater element wire,
+Make wire extension + heat shrink, and tin them - (1) z probe plug,
+Make wire extension + heat shrink, and tin them - (2) stepper extension for extruder so it's 4" longer than the heater element wire
+While you are on soldering - get out the heat bed - and solder everything that needs to be soldered at one time. Tin all remaining wires (power cord, 12V red/black power, MOSFET); solder the power wire to arduino; solder heat bed power wire.
+			PICTURE 11	Show back of the heat bed with the wire attached, and thermistor in place. Show PEI and adhesive cut to size.
+			PICTURE 12	Take picture of soldered power wire on arduino - with closeup of ends of 3 more wires to show proper tinning - heater element wire, fan wire, and MOSFET signal wire
+Control Panel + Electronics + Nozzle Tightening
+Cut plexiglass and drill holes			PICTURE 13
+Do Electronics Testing			PICTURES 14-23	Fill in checkmarks in Elecronics Checklist
+Screw in nozzle and heat break and heat tighten at 260C using the contoller			PICTURE 24	Take picture showing an ever small or nonexistent gap between nozzle and heater block
+Final Packing
+After testing all electronics, re-pack the extruder in its original box.			PICTURE 25	with components showing as much as possible
+Pack RAMPS, LCD, MOSFET, Z-probe, and Endstops in the original cardboard box that the controller came in.			PICTURE 26	with insides of box showing
+Pack all motors with their stepper wires in their original boxes.			PICTURE 27
+Pack the heat bed, plexiglass, PEI, and double-sided tape in bubble wrap			PICTURE 28
+			PICTURE 29	Inside of shipping box with all components. Picture 5 and 29 should make it transparent that everything is in teh shipping box. Post the 30 pictures to a personal FB page for transparency.
+Ready to ship.			PICTURE 30	Add the tool pack: 5 mm Allen, #2 phillps, and 3 mm flathead, side cutters, small adjustable wrench, 0.4 mm needle, welding wire for clogs
+TOTAL TIME:	0
+Comments on Improvements

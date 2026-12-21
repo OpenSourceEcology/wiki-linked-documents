@@ -1,0 +1,1201 @@
+Title: Power Cube 7s Build Documentation
+Source: https://docs.google.com/presentation/d/1ALLh00jKEB1KgyquSImU7aWgG3s1oMKMBLKLytPp-sU
+Linked from: https://wiki.opensourceecology.org/wiki/Structural_Power_Cube
+
+Lead Contributors:
+Marcin Jakubowski
+Tom Griffing
+Aidan Williamson
+Mathias Haingartner
+Danny Kirk
+William Halliburton
+Alexander Korenfeld
+Source File:
+http://opensourceecology.org/wiki/Power_Cube_-_Development_Board
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+
+PowerCube 
+Version 7 - Structural Edition July 2014
+Open Source Ecology Build Instructions
+
+Default Icons
+
+Table of Contents
+
+Bill of Materials
+Modules Assembly
+Modules Integration
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Safety is important during assembly. 
+Be sure to wear:
+ 
+ 
+Be sure to know the location of your emergency equipment:
+ 
+Hard hat
+Ear protection
+Protective gloves
+Steel toed boots
+Safety glasses
+Welding shield
+Emergency shower
+First aid kit
+Fire extinguisher
+Eyewash station 
+Safety Equipment
+
+Bill of Materials
+1x  21” - 1/4" Rubber Fuel line (6” for hyd. fluid, 15” for fuel)
+2x  1” Hose Clamp
+2x  1/4" Hose Clamp
+2x  Washer: 1"
+1x  Flat Iron
+1x  1/2 NPT 16 GPM 1000-2500 PSI RELIEF VALVE
+1x  1/2 X 1/2 X 1/2 NPTF TEE
+1x  3/4 NPT x 1/2 NPT HEX NIPPLE
+1x  1/2 NPTM TO 1/2 NPTM 90 ELBOW
+1x  1/4" NPTM X 1/4" I.D. HOSE BARB STEEL ELBOW
+1x  JIC 10M x 3/4 NPTM 90 ELBOW
+1x  3/4" QUICK COUPLER S40-6 F/F
+1x  1/4" NPT QUICK COUPLER S40-2
+1x  49" THROTTLE CONTROL CABLE W/ T-LEVER
+1x  1/2 HOSEBARB M x 1/2 NPT M 45 DEGREE HOSEBARB ELBOW
+2x  JIC 12M x 3/4 NPTM 90 ELBOW
+1x  1 ½" muffler pipe clamp
+1x  ¼” Key stock (for 1” shaft)
+4x  Bolt: 5/16" x 1 ½"
+4x  Nylon lock nut: 5/16"
+4x  Washer: 5/16"
+1x  Flat Iron
+
+
+Bill of Materials
+1x  Briggs & Stratton 28 HP Professional Series w/1” Shaft – 875.53
+1x  Briggs Stratton Muffler for 44 and 49 Series
+1x  Briggs Stratton Muffler Extension for 44 and 49 Series
+1x  ¾"-11 TOOTH SPLINED COUPLING
+1x  1" SHAFT COUPLER (only half required of this or the other coupler)
+1x  Quart Rustoleum Black Paint
+1x  Steel Filler Neck with Chromed Scalloped Cap
+1x  3/8” to ¼” NPTF Compression fitting
+2x  ¼" Hose Clamp
+4x  Bolt: 1” x 5”
+4x  Nylon lock nut: 1"
+1x  Flat Iron
+1x  Rectangular Tube
+1x  13” - 1/2” Heater Hose
+1x  1 1/2” NPTF Pipe Union (black iron)
+1x  1” NPTF Brass Ball Valve
+4x  Roll Hydraulic Tape
+4x  Bolt: 1” x 5”
+4x  Nylon lock nut: 1"
+1x  Rectangular Tube
+2x  Flat Iron
+2x  Flat Iron
+
+Bill of Materials
+4x  Flat Iron
+1x  1 NPTM TO 1 NPTM 90 ELBOW
+1x  3/4" NPT FORGED WELD-IN TANK FLANGE
+1x  10" RESERVOIR SIGHT LEVEL GAUGE W/TH
+1x  3/4 NPT HEX NIPPLE
+1x  1/2 HOSEBARB M x 1/2 NPT M 45 DEGREE HOSEBARB ELBOW
+1x  3/4" NPT PLASTIC TANK BREATHER
+1x  1/2" NPT FORGED WELD-IN TANK FLANGE
+1.13x  1 NPT TO 3/4 NPT BUSHING
+2x  1" NPT FORGED WELD-IN TANK FLANGE
+2x  3/4" NPT 20 GPM FA1200-10 RETURN FILTER
+4x  1-1/2" NPTM TO 1" NPTF 14 GPM TANK STRAINER
+8x  1 HOSEBARB TO 1 NPTM ADAPTER 4404-16-16
+1x  Hayden Automotive 1268 Heavy Duty Oil Cooler
+1x  Dynasty 12 Inch High Performance Black Electric Radiator Cooling Fan
+1x  Expanded Steel
+1x  3/4" X 36" 3/4 NPTM X 3/4 NPTM 2250 PSI HYD HOSE
+1x  3/4" X 18" 3/4 NPTM X 3/4 NPTM 2250 PSI HYD HOSE
+2x  JIC 12M x 3/4 NPTM 90 ELBOW
+1x  Threaded Rod: 3/8" x 3"
+2x  1 1/2" Hose Clamp
+2x  Nylon lock nut: 3/8"
+
+Bill of Materials
+2x  Washer: 3/8"
+1x  Flat Iron
+1x  1" HOSEBARB TO SAE 16M ADAPTER 4604-1
+1x  JIC 10M TO SAE 10M 45 ELBOW
+1x  1/2" X 12" JIC 10F X JIC 10F 3500 PSI HYD HOSE
+1x  0.98 cu in HYDRECO HMP3 162025A2 HYD
+1x  1" HYD SUCTION/RETURN HOSE (SOLD BY THE FOOT)
+1x  12 VDC SPST RELAY STARTER SOLENOID R
+1x  Stens Starter Switch
+1x  STENS UNIVERSAL WIRING HARNESS
+1x  Battery
+1x  CONN PLUG 6POS 94V-2 UNI-MATE
+6x  CONN PIN 20-14AWG TIN UMNL
+1x  6 Gauge Battery Cable – Black
+1x  Copper Tubing: 3/8" x 9"
+1x  Crimp connector: Eyelet
+1x  Crimp connector: T
+2x 6 Gauge Battery Cable – Red
+
+Phase 2: Pre-Assembly
+Cutting
+13 Pieces of square tubing (8-holes long) using an abrasive saw
+1 for Engine mount
+2 for Frame Bottom
+4 for Frame Top
+3 for Frame - Fuel Tank
+3 for Frame - Hydraulic Reservoir
+
+
+
+
+PC
+
+
+
+
+Bottom Frame
+
+
+
+
+
+Fuel Tank Frame
+
+
+
+
+
+Hydraulic Tank Frame
+
+
+
+
+
+Hydraulic Tank
+
+
+
+
+
+Fuel Tank
+
+
+
+
+
+Engine Module
+
+
+
+
+
+Oil Cooler
+
+
+
+
+
+Pump Module
+
+
+
+
+Pump Mounting Plate
+
+
+
+
+Engine Mounting Plate
+
+
+
+
+Battery
+
+
+
+
+
+Solenoid
+
+
+
+
+Control Panel
+
+
+
+
+Wiring Harness
+
+
+
+
+
+Phase 3: Modules Assembly
+If this slide isn't enough , create a copy of this slide and add the remaining modules
+Check out the OSE Database for any previously module code. The module code must follow the pattern Gw.Mx (in place of ‘w’ and ‘x’ set the GVCS and module code)
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Engine Mounting Plate
+1
+??:??
+Finalized Module
+
+Part #
+Quant
+Part Name
+Part Image
+1
+steel plate
+1/2” x 8” x 19”
+Engine Mounting Plate
+Bill of Materials
+Check out the OSE Database for any previously parts numbers. The part number must follow the pattern Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+
+Step 1 [Cut plate/Mark layout]
+[Caption]
+
+Cut an rectangular piece 19” x 8” out of ½” steel using a torch or big angle grinder
+Cut off the corners and grind off all sharp edges and splatter from torching
+Mark out the layout for cutting the holes: The 2” hole is in the center of the plate. The 1” holes are spaced 8” from the center. The engine is mounted to the four small holes. Mark their position carefully.
+the dimensions see above
+Engine Mounting Plate
+1
+??:??
+
+Step 2 [Make holes]
+[Caption]
+
+Use a torch to cut the three big holes. Grind off all splatter afterwards. Make sure that the coupler fits easily in the 2” hole and moves freely. Make sure that the 2 1” holes line up with the tube-hole-pattern and fit 1” bolts.
+Use a punch to mark the center of the four 5/16” holes. Use a drill press and a small drill bit to start the drilling. Use then a 5/16” drill bit to drill the hole. Make sure that the bolts fit and that the pattern lines up with the engine. This step requires great accuracy.
+Engine Mounting Plate
+1
+??:??
+
+Pump Mounting Plate	
+1
+??:??
+Finalized Module
+
+Part #
+Quant
+Part Name
+Part Image
+[Part Number]
+1
+steel plate
+1/4” x 8” x 19”
+2
+ 3/8" bolts
+Pump Mounting Plate
+Bill of Materials
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 1 [Cutting]
+[Caption]
+
+Cut an rectangular piece 19” x 8” out of ¼” steel using a torch or big angle grinder
+Cut off the corners and grind off all sharp edges and splatter from torching
+
+
+The outer dimensions are the same ones as on the engine mounting plate. Also the 2” hole and the 1” holes are the same. Use the same procedure to cut them or see next page for details.
+Pump Mounting Plate
+1
+??:??
+
+Step 2 [Make holes]
+[Caption]
+
+Use a torch to cut the three big holes. Grind off all splatter afterwards. Make sure that the coupler fits easily in the 2” hole and moves freely. Make sure that the 2 1” holes line up with the tube-hole-pattern and fit 1” bolts.
+Use a punch to mark the center of the two ½” holes. Use a drill press and a small drill bit to start the drilling. Use then a 1/2” drill bit to drill the holes. Make sure that the bolts fit and that the pattern lines up with the pump.
+Pump Mounting Plate
+1
+??:??
+
+Step 3 [Weld in bolts]
+pump bolted to pump plate
+
+Cut the two ⅜” bolts in about 2” length. (long enough for plate + pump + washer + nyloc, not much longer so that nut can be assembled when pump is flesh with plate)
+Put bolts in holes, assemble pump to make sure it fits, then weld the bolts on the top side of the plate to the plate
+
+Grind the plate’s top side to make it plain again.
+Pump Mounting Plate
+1
+??:??
+
+Control Panel 
+1
+??:??
+Finalized Module
+reverse order of in/out
+
+Part #
+Quant
+Part Name
+Part Image
+1
+flat bar 12” x 4” x ⅛”
+1
+flat bar 2 ½” x 2” x ⅛”
+1
+flat bar 2” x ½” x ⅛”
+1
+flat bar right triangle catheti 2” long ⅛” thick
+Control Panel
+Bill of Materials
+
+Step 1 - Preparation
+
+Control Panel
+??:??
+1
+
+Step 1.1 - Preparation
+
+Mark the layout for all the holes on the big plate (12” x 4” x ⅛”) and torch them out carefully
+
+Control Panel
+??:??
+1
+ The 1” holes have to fit a 1” fitting, the ½” hole has to fit a ½” fitting, the rectangular hole has to fit the throttle and the half circle has to fit the key.
+
+Step 1.2 - Grinding
+
+Grind off the edges of the plate and all splatter to make it plain again.
+
+Control Panel
+??:??
+1
+
+Step 1.3 - Torching/Drilling
+
+Mark the layout for the hole on the  mounting plate (2 ½” x 2” x ⅛”) and torch it out carefully. The 1” hole has to fit a 1” bolt. Grind off splatter.
+
+Control Panel
+??:??
+1
+Mark the two ? holes on the small plate (2” x ½” x ⅛”), use a punch to mark the center and use a drillpress to drill the holes. This is what the throttle is going to be mounted to.
+
+Step 1.4 - Welding
+
+Weld on throttle mounting plate:
+Put throttle in place to align. Use magnet clamp to hold plate and keep straight while welding. Remove throttle before welding.
+
+
+Control Panel
+??:??
+1
+Weld plate for frame mounting on bottom of control panel assembly.
+Place between throttle slot and .5” fitting hole. Place 6” from side with 1” diameter hole.
+
+
+Step 1.5 - Welding
+Weld the triangle on as shown in the pictures and clean/grind off the splatter.
+
+
+Control Panel
+??:??
+1
+
+
+Step 2 - Assembly
+
+
+
+Control Panel
+??:??
+1
+
+Frame  Bottom
+2
+15:00
+Finalized Module
+update
+update
+update this pix
+
+Part #
+Quant
+Part Name
+Part Image
+2
+8-hole Steel Tubing 
+1
+8-hole Steel Tubing with Enlarged Hole
+
+2
+Bolts (6” long, 1/2” diameter)
+
+2
+Nyloc Nuts (1/2”)
+4
+Washer (1/2”)
+Frame Bottom
+Bill of Materials
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 1 - Assembly
+
+Place tube with enlarged hole on the ground. Large holes should be on top and face.
+
+
+Frame Bottom
+5 Min
+2
+Lay piece of steel tubing on to tubing with enlarged hole. Align fourth hole from the left on one side, and fourth hole from the right on the other. Tubing with large hole should sit on top of other tubes at an angle.     
+This procedure needs to be redone. We used 1” bolts and torched out one of the base holes to allow for fitting.
+
+This “upside-down” illustration is confusing and woiuld prefer to not juggle geometries in my head in order to fit part together.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bottom view of “Frame Bottom Module.”
+Step 2 - Fastening
+
+
+
+Frame Bottom
+10 Min
+2
+Use 6” bolts to attach the three pieces of tubing. There should be one washer on each side of the tubing, and one Nyloc nut on each bolt. Top of the bolts should be on the bottom of this module. For extra safety, alock washer can be used in place of the washer closest to the nut. 
+
+Engine 
+1
+??:??
+Finalized Module
+
+Part #
+Quant
+Part Name
+Part Image
+1
+engine
+1
+
+engine mounting plate
+1
+muffler clamp
+1
+muffler
+1
+muffler endpiece
+Engine
+Bill of Materials
+
+Part #
+Quant
+Part Name
+Part Image
+2
+muffler sealing plates
+4
+bolts (muffler)
+4
+bolts (engine mounting plate)
+8
+washers
+4
+nyloc nuts
+Engine
+Bill of Materials
+
+Part #
+Quant
+Part Name
+Part Image
+1
+coupler
+1
+
+key
+1
+setscrew
+Engine
+Bill of Materials
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 1 - Assembly
+
+Bolt muffler into engine using the screws that come with it. Put the sealing plates between muffler and engine when doing that.
+
+Engine
+? Min
+1
+Clamp endpiece of muffler on the muffler with the clamp that comes with it.
+ 
+ 
+
+Engine Coupling
+Cut the 1.5”OD spline shaft coupling and the 1.75” OD keyed shaft coupling in half with the bandsaw. You will only use one half of each for the coupling assembly.
+
+Clean and prep all weld surfaces. Insert alignment plug between one half of the spline shaft coupling and one half of the keyed shaft coupling.
+Note: Mating coupling faces should be factory faces. Cut faces should face away from alignment plug.
+
+Clamp coupler assembly together using alignment jig.
+Precision Note: Coupling halves must be aligned precisely to prevent the shaft from binding.
+
+Weld the coupler halves together around the alignment plug.
+
+Using a cutoff saw, remove ½” from the end of the engine shaft and smooth/chamfer with a grinder. Let the engine shaft shaft cool before proceeding {Tom, should we omit this step since the shaft wound up being a bit short?}.
+
+Secure the coupling to the engine shaft using a key and a set screw.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 2 - Assembly
+
+Press key into keyway of engineshaft using a piece of rubber for protection
+
+Engine
+? Min
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 3 - Assembly
+
+Slide coupler on and secure it with the setscrew
+Engine
+? Min
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 1 - Assembly
+
+Put on the engine mounting plate so that the four little holes align with the ones on the bottom of the engine. Put in bolts using washers on each side and nyloc nuts.
+
+Engine
+? Min
+1
+
+Fuel Tank
+1
+??:??
+Finalized Module
+
+Part #
+Quant
+Part Name
+Part Image
+1
+Fuel Tank 
+1
+¼” NPTM x ¼” I.D. hose barb steel elbow
+1
+Teflon tape
+1
+Tank cap
+Fuel Tank
+Bill of Materials
+
+Step 1 - Assembly
+
+Wrap the thread of the fitting in teflon tape.
+
+
+Fuel Tank
+5 Min
+1
+Screw the fitting tightly into the tank. the hose barb should face in direction of the control panel which is on the inside of the tank and on the front side (side closer to the fitting)
+
+Put the cap on the tank
+
+Hydraulic Tank
+1
+??:??
+Finalized Module
+
+Part #
+Quant
+Part Name
+Part Image
+1
+Hydraulic Tank 
+1
+Oil Filter
+1
+Roll Teflon tape
+1
+1” NPTF Brass Ball Valve
+1
+1” NPT to ¾” NPT Bushing
+Hydraulic Tank
+Bill of Materials
+
+Part #
+Quant
+Part Name
+Part Image
+1
+¾” NPT Plastic Tank
+Breather
+1
+¾” NPT Hex Nipple
+1
+1/2" Hosebarb M x ½” NPT M 45 Degree Hosebarb Elbow
+2
+1” Hosebarb to 1” NPTM Adapter
+1
+Hydraulic Tank
+Bill of Materials
+
+Step 1 - Assembly
+
+Take the 1” NPT to ¾” NPT bushing, tape the thread and screw it tightly into the top of the tank.
+
+Screw the ¾” NPT plastic tank breather in
+
+
+Hydraulic Tank
+??:??
+1
+
+Frame Hydraulic Tank
+2
+??:??
+Finalized Module
+
+Part #
+Quant
+Part Name
+Part Image
+1
+Hydraulic Tank 
+3
+8 hole tubes
+6
+Nyloc Nuts (1”)
+8
+Washer (1”)
+6
+Bolts (6” long, 1” diameter)
+
+Frame Hydraulic Tank
+Bill of Materials
+
+Part #
+Quant
+Part Name
+Part Image
+2
+¼” x 2” x 22” flat bar
+Frame Hydraulic Tank
+Bill of Materials
+
+Step 1 - Preparation
+
+In preparation for tank mounting take the two flat bars (¼” x 22” x 2”) and torch/drill 1” holes at both ends 1” from the edge.
+You will need two extra ones for the fuel tank.
+
+Frame Hydraulic Tank
+??:??
+1
+ If you drill the holes all four plates can be stacked and the holes can be drilled at once.
+First mark the center of the holes.
+
+Step 2 - Preparation
+
+Use a punch to mark the center for drilling.
+
+
+Frame Hydraulic Tank
+??:??
+1
+Stack all four bars carefully and fix them in the vice of the drill press for drilling
+
+Use a smaller drill bit first to start the hole
+
+Step 3 - Preparation
+
+Then use a 1” drill bit to drill the holes. While doing that cool the drill bit and the workpiece constantly.
+
+
+Frame Hydraulic Tank
+??:??
+1
+When rotating the bars to drill the other side be carefull that the holes line up.
+
+After drilling check that the two holes of all four bars line up with the hole pattern of the tubes and that a 1” bolt can fit.
+
+Step 4 - Assembly
+Lay two 8 hole tubes on the table. Lay the third tube on top so that the second hole on each side lines up with the first hole of the two tubes below. Bolt them together using nyloc nuts and a washer on each side using 1” bolts, 6” length with the bolts head on top. 
+Frame Hydraulic Tank
+??:??
+2
+Flip the frame to a standing position and bolt the two flat bars in with 1” x 6” bolts that go in from the outside. You only need a washer on the inside of the frame. Use a nyloc nut as always.
+
+Step 5 - Assembly
+Hang the tank onto the the flat bars.
+Frame Hydraulic Tank
+??:??
+1
+The Frame Hydraulic Tank module is identical to the Frame Fuel Tank module.
+
+Step 1 - Preparation
+
+In preparation for tank mounting take the two flat bars (¼” x 22” x 2”) and torch/drill 1” holes at both ends 1” from the edge.
+You will need two extra ones for the fuel tank.
+
+Frame FuelTank
+??:??
+1
+ If you drill the holes all four plates can be stacked and the holes can be drilled at once.
+First mark the center of the holes.
+
+Step 2 - Preparation
+
+Use a punch to mark the center for drilling.
+
+
+Frame Fuel Tank
+??:??
+1
+Stack all four bars carefully and fix them in the vice of the drill press for drilling
+
+Use a smaller drill bit first to start the hole
+
+Step 3 - Preparation
+
+Then use a 1” drill bit to drill the holes. While doing that cool the drill bit and the workpiece constantly.
+
+
+Frame Fuel Tank
+??:??
+1
+When rotating the bars to drill the other side be carefull that the holes line up.
+
+After drilling check that the two holes of all four bars line up with the hole pattern of the tubes and that a 1” bolt can fit.
+
+Step 4 - Assembly
+Lay two 8 hole tubes on the table. Lay the third tube on top so that the second hole on each side lines up with the first hole of the two tubes below. Bolt them together using nyloc nuts and a washer on each side using 1” bolts, 6” length with the bolts head on top. 
+Frame Fuel Tank
+??:??
+2
+Flip the frame to a standing position and bolt the two flat bars in with 1” x 6” bolts that go in from the outside. You only need a washer on the inside of the frame. Use a nyloc nut as always.
+
+Step 5 - Assembly
+Hang the tank onto the the flat bars.
+Frame Fuel Tank
+??:??
+1
+The Frame Fuel Tank module is identical to the Frame Hydraulic Tank module.
+
+Solenoid
+1
+08:00
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+Part #
+Quant
+Part Name
+Part Image
+1
+Solenoid
+2
+Brackets
+2
+Sets of nuts and bolts
+Solenoid
+Bill of Materials
+
+Solenoid
+Step 1.1 Bend one of the brackets
+1
+Use a clamp to bend one of the braces as shown.
+
+Solenoid
+Step 1.2 Assemble the brackets along with the Solenoid
+1
+Assemble the brackets with the nuts and bolts. 
+
+Do not tighten down the bolts as they will be re-assembled in final assembly.
+
+Oil Cooler
+1
+0:35
+left
+top
+right
+bottom
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+Part #
+Quant
+Part Name
+Part Image
+G06M06.001
+1
+Radiator
+G06M06.002
+1
+Fan
+G06M06.003
+4
+Fan Brackets
+G06M06.004
+4
+Retaining Clip
+G06M06.005
+8
+EVA Foam
+Oil Cooler
+Bill of Materials
+
+Part #
+Quant
+Part Name
+Part Image
+G06M06.006
+4
+Spring
+G06M06.007
+4
+Plastic Rod
+G06M06.008
+2
+Pipe Elbow Specification?
+G06M06.009
+4
+Foam Blocks
+                                       
+G06M06.010
+4
+Attaching Screws
+                                  
+Oil Cooler
+Bill of Materials
+
+Step 1 Mounting the Fan on the Radiator
+Oil Cooler 
+1
+0:40
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Oil Cooler
+1
+Step 1.1 Mounting the EVA Foam, Fan Brackets and Plastic Rods
+Directions for Assembly: Pull the the plastic rod through the foam squares, the radiator and the fan bracket. The base of the plastic rods should be on the far side of the radiator. Repeat it for the four 45 degree placeholders.
+
+
+
+Directions for Assembly: 
+Attach the fan brackets to fan in the four 45 degree placeholders.
+Place fan atop the radiator with the wires pointing to  the right side (just to see placement of fan brackets, then remove), place 4 foam squares on far side of the radiator in alignment with the fan brackets, and remaining 4 squares on back of fan brackets so that the foam will sit between the brackets and the radiator.
+
+
+Holes in the EVA Foam
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Oil Cooler
+1
+Step 1.2 Mounting the Springs and Retaining Clips
+Directions for Assembly: Clip off the plastic rod that remains.Repeat it for the four 45 degree placeholders.
+
+
+
+Directions for Assembly: Place the spring on fan bracket with the retaining clips on top.  Repeat it for the four 45 degree placeholders. 
+
+
+Holes in the EVA Foam
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Oil Cooler
+1
+Step 2 Mounting the Pipes Elbow on the Radiator 
+Directions for Assembly: Screw the NPTM ends of elbows into the radiator (using a vice), tighten so the JIC elbow ends point as in illustration.
+Directions for Assembly: Wrap the NPTM ends of elbows threads in teflon tape, going with the groove direction.
+~20º
+~15º
+use backup wrench to instal elbows
+
+Wiring Harness
+1
+??:??
+Schematic
+signal port on hot side of solenoid
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+Part #
+Quant
+Part Name
+Part Image
+Wiring Harness
+Bill of Materials
+
+Step 1 [Cut Wires]
+Wiring Harness
+1
+??:??
+Keyswitch harness (all 16 gauge)
+Blue - N/C
+Yellow - N/C
+White - 14”
+Red - N/C
+Black - N/C
+Red 16 gauge - 11”
+Black 16 gauge - 28”
+Red 6 gauge - 7.5” and 16”
+Black 6 gauge - 19”
+
+
+
+Step 2 [Cut Copper for Lugs]
+Wiring Harness
+1
+??:??
+Cut 6 ea: 1 ½” lengths of ⅜” copper pipe
+Use flaring tool to expand one end of each piece to accept wire with insulation
+Strip 1 ¼” of wire for copper lugs
+Insert bare wire and ¼” of insulation in copper, use hammer to flatten, then drill ⅜” hole in each lug
+
+
+Step 3 [Finish]
+Wiring Harness
+1
+??:??
+Attach an eyelet lug to the white wire
+Strip wires and crimp male terminals on blue, red and yellow wires per wiring diagram
+
+
+Step 1 [Step Title]
+[Module name]
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Keep the borders
+[Use this image size. This should be the image the overall assembly step, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+[Directions for Assembly]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Caption]
+
+[Directions for Assembly]
+
+Step 1.1 [Sub Step Title]
+[Module Name]
+4
+08:00
+[Use this image size. This should be the image of a specific assembly sub step, captured by a CAD file screenshot. Highlight the specific part assembled in this sub step. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+[Use this image size. This should be the picture of the specific assembly sub step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)
+Keep the borders
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. This template should be used to documented the assembly sub steps.
+
+Phase 4: Modules Integration
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall machine assembly. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P4.
+Keep the borders
+[Use this image size. This should be the image the overall machine assembly, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3Vz (in place of ‘z’ set the view code)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Step 1 [Step Title]
+Phase 4: Modules Integration
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P4Sy (in place of ‘y’ set the step code)]
+
+Keep the borders
+[Use this image size. This should be the image the overall assembly step, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P4SyVz (in place of ‘y’ and ‘z’ set the step and view codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Quant
+Piece Name
+Piece Image
+[Provide a technical name for each piece. This name must be used in all documents. Check out the Cad files for any previously names]
+Phase 4: Modules Integration
+Gathering pieces for the Step 1
+SAMPLE TEMPLATE
+Its a checklist box to help during the inventory
+If this slide isn't enough , create a copy of this slide and add the remaining items
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+[Add an image of each piece. Check out the Trovebox for any previously images. Search for the module code/part number]
+
+
+[Directions for Assembly]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Caption]
+
+[Directions for Assembly]
+Step 1.1 [Sub Step Title]
+Phase 4: Modules Integration
+4
+08:00
+[Use this image size. This should be the image of a specific assembly sub step, captured by a CAD file screenshot. Highlight the specific part assembled in this sub step. Upload this image on Trovebox and label it with the title P4SyVz (in place of ‘y’ and ‘z’ set the step and view codes)]
+[Use this image size. This should be the picture of the specific assembly sub step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P4Sy (in place of ‘y’ set the step code)]
+
+Keep the borders
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template

@@ -1,0 +1,116 @@
+Title: OSE Design Guide - Geardowns
+Source: https://docs.google.com/presentation/d/11U9HxzpWpmBWz4Ie_X--h1Pxs3i8yr56Kmns942liPY
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Geardowns
+
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+
+
+
+Version:
+Date:
+Geardowns
+v19.05
+First Edition
+Open Source Ecology Design Guide Series
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Geardowns  - Table of Contents 1
+Summary  - The compact design of planetary gears. Online planetary gear generators. 3D printing. planetary, split ring planetary, as wheels large and small; from 3D printer extruder to split ring planetary for robotic arms. Stepper to planetary stacked gears. Compactness of planetary vs pulleys. Wear-resistance of belts vs planetary. Sprockets and chains for heavy duty applications.  Applications – depending on the project we build – we may need significant geardown. You will be able to design the geardown – print it with a 3D printer – and couple it to whatever you are moving. For example, you will be able to take even a small stepper motor – and gear it down enough to drive a plastic shredder. When we move to steel, we can gear down motors to drive heavy equipment for building infrastructure.
+
+About Geardowns
+Geardown - give me a lever long enough and I will move the world - like this
+What is a geardown or gear-up
+How geardowns work - animation
+Applications - 3D Printer Extruder, robotic arms, shredders and tractors
+Internal geardowns with hydraulics and pumps like this
+Geardown and gearup. Conservation of energy
+Selection criteria by required force - 
+Design considerations
+Calculations = G=G1xG2xG3… Conserves power but not force
+ex. Shredder on a Nema 17 with geartrain
+Ex - rock crusher
+Case of a Nema 17 motor driving a rock crusher
+Industrial productivity can be achieved on a small scale
+Abrasion - rubber vs steel. Rubber drive for high force applications?
+Motor mounting - set screws to keyways and clamps and keyway clamps
+System design - start with engine or motor, and find out its force. Then determine the size of features you need. Rule of thumb:: ½” steel for 50 hp
+Stacking gears - via geartrain, belt train, or via planetary gear stages
+Spur, helical, herringbone , worm gears. 
+Tooth profiles: involute gear.
+Planetary and split ring planetary gears
+Geardown for What? Lifting a person.
+
+
+Motors  - Table of Contents 2
+
+Designing your own geardowns
+FreeCAD involute gear generator. FreeCAD  planetary gears.
+FreeCAD Planetary Gear Generator via scripting
+OpenSCAD gear generator and planetary gear generator 
+OpenSCAD pulley generator 
+FreeCAD Part Library - from pulleys to chairs.
+OpenSCAD sprocket generator - case of tractor
+Designing Belts - boolean operationfrom a linear GT2 profile
+Design checklist - bore, # teeth, pitch, size, tensioning mechanism from 3D printers to tractors
+Building gears
+3D Printing considerations - overshoot of prints
+Materials: plastic, rubber, metal
+Fiberglass, steel, kevlar reinforcement of belts
+Hardened steel and steel on rubber; oil bath + steel
+3D printing planetary and split ring planetary gears
+Case studies
+3D printed plastic shredder with hex shaft would works
+rock crusher - chain drive
+Tools and materials
+Fabrication
+CNC cutting - sprockets, gears
+Machining + hardening
+Cut by hand and grind
+Overall cost
+Build checklist and quality control
+Testing and data collection 
+System Integration
+Attachment of drive units
+Couplers
+Stacking in series or parallel 
+Safety measures
+Measuring torque, speed, and power
+
+
+OSE work builds upon these great open source projects:
+Notes On Using this Guide
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org

@@ -1,0 +1,52 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRqGLqedNnPoxqDdfNTfPSEY4McxVv0-eMr7ai7UC7tmHy4K1r9sByhXjGm0dkt8Hwv6Xg_dLXHuM-2/pub
+Linked from: https://wiki.opensourceecology.org/wiki/FreeCAD_Workbench_Programming_101
+
+## slide 1
+FreeCAD Workbench Programming
+
+Instructional video (on the right)
+Video URL
+Gives overview of:
+Where/how to find documentation
+Simple python debugging in FreeCAD
+FreeCAD code structure
+Installing a new workbench
+Example of a basic workbench
+Adding icons to a workbench
+Creating a “command” button
+Opening a dialog
+
+## slide 2
+FreeCAD Workbench Programming (cont.)
+
+Links
+D3D printer code repo
+FreeCAD Workbench starter repo (may be more stable than D3D repo)
+FreeCAD scripting basics (super helpful)
+FreeCAD python scripting tutorial
+PySide (i.e., QtGui in FreeCAD) - for dialogs windows, etc.
+Some FreeCAD APIs
+FreeCAD API class reference
+FreeCAD Mod Dev Guide PDF - Good overview of FreeCAD internals
+FreeCAD source code
+FreeCAD Add-ons examples - Good for looking through to see other workbench examples
+Python 2 documentation
+Python Coding Style Guide
+Coin3D documentation
+
+## slide 3
+FreeCAD Workbench Programming (cont.)
+
+Brackets Text Editor notes
+Brackets is primarily targeting web development, so it seems a little limited for python support, though useable through some extensions (pylinter, requires pylint installed on Linux (sudo apt-get install pylint))
+Ability to add a folder to the editor for easy file navigation
+Markdown editor toolbar extension - though you can edit and preview a Markdown file directly in Github
+Decent editor, but we may need a more rich editor for more hardcore programming or other languages (C++). Of note, a lot of FreeCAD’s main source code (not workbenches) is done in C++
+Other possible text editors (add yours :))
+Visual Studio Code - Source code is under open source MIT license. App itself is under a different license but it’s still free to use for commercial use - Looks to have good extensions for python (better than Brackets) and C++
+Netbeans IDE - LGPLv2
+PyCharm - Semi-open source but also easily the industry standard Python IDE. All the Python devs I know either do full text mode (emacs/vim) or if they use an IDE it’s PyCharm. - lex
+Eric - full featured Python editor and IDE, written in Python.
+The main thing is that the editor can lint and format the code because python cares about whitespace/indentation
+I also used the default gEdit editor, which is simple but can gets the job done. A lot of Linux people also like Vim, gVim, Emacs. Ubuntu has vi installed, but I think it needs to be upgraded to Vim to behavior more “intuitively”.

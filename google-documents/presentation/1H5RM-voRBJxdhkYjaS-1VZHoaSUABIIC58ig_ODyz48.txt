@@ -1,0 +1,221 @@
+Title: Jose'sLog
+Source: https://docs.google.com/presentation/d/1H5RM-voRBJxdhkYjaS-1VZHoaSUABIIC58ig_ODyz48
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Y_Axis_Build_Instructional; https://wiki.opensourceecology.org/wiki/Jose_Urra_Log
+
+You are standing here
+Left Y Axis
+Right Y Axis
+Motor facing away from your position 
+
+You are standing here
+Make the attachment about 1.5 below the top of the frame
+Left Y Axis
+Right Y Axis
+Motor facing away from the reference position
+You are standing here
+
+Screw down securly the bed module to the Z carriage
+
+Right-X-Axis Assembly: views
+Outer view facing the frame
+Inner view of Right X-Axis
+frame
+frame
+
+Right-X-Axis Assembly Overview: inner side view
+Bearings inside the carriage sub-module
+Stepper Motor
+Pay attention to the orientation of the connector
+Motor Support submodule (front)
+Motor Support submodule (back)
+carriage
+Belt connection to the motor
+Sliding rods
+Ball bearing inside Idler
+ Belt_    
+Magnet holes
+Holes for fasteners and bolts
+
+Read this to see how images are made
+Guidelines for Assembly :
+	Use gravity to enable easy assembly;
+	Use the faces of the box to rotate and find better assembly positions; 
+Use inner frame faces as endstops to position the Axis Modules properly;
+Try to leave as much wiring as you can for the end of the assembly;
+
+Screenshots of FreeCad with a filter from 
+Googleslides named: “Light 5”.  
+See image lleft image of normal screenshot
+Filtered image to the right
+
+
+Reflections based on assembling Prusa i3 Clone, and the instructionals given
+
+Give an overview of the Module as a state of development with requirements included.
+
+Bearings inside the carriage sub-module
+carriage
+Ball bearing inside Idler
+ Belt_    
+Right-X-Axis Assembly Overview Dynamic version
+Stepper Motor
+Pay attention to the orientation of the connector
+Motor Support submodule (front)
+Sliding rods
+Belt connection to the motor
+Motor Support submodule (back)
+This is an animated version of the previous infographic.
+It gives an animated overview to avoid overwhelming info.
+
+Steps to assemble the Right Y-Axis Module
+I have difficulties with the CAD printed parts can’t split them in two
+
+Assemble the Idler sub-module
+
+Parts: [1 ball bearing, 2 Idler submodule printed parts]
+
+
+1.1 Put the ball bearing inside both printed parts
+
+1.2 Put the Fasteners and bolts
+
+1.3.Put the magnets on the side that will face the printer frame
+
+2. Assemble the carriage sub-module
+
+
+
+
+
+Parts: [4 bearings, 2 printed parts of the carriage submodule]
+
+2.1 Place the 4 bearings inside the one of the idlers parts
+
+2.2 Place the other part and fix with fasteners and bolts [ type: M6-30 ]
+
+2.3. Put the magnets on both sides of the idler
+This is how the sub-assembly should look like 
+Part 1
+Part 2
+See the position of the bearings 
+Position of the 4 bearings
+
+3. Assemble the motor support sub-module
+
+
+
+
+
+Parts: [ bearings, 2 printed parts of the carriage submodule]
+
+3.1 Fix the pulley to the motor shaft
+
+3.2 Put together the to part and fix with fasteners and bolts [ type: M6-30 ]
+
+3.3. Put the magnets on one side of the idler 
+
+3.4 Mount the motors to the motor support submodule to 
+Part 1
+3.1
+Pulley
+Make sure that the
+ Magnets are not facing the motor
+3.2
+3.4
+
+4. Mount sliding rods to put together different submodules
+
+
+
+
+
+Chunks: [ motor support, carriage and Idler]
+
+4.1. Assemble the sliding rod step by step
+
+Tip: be carefull when passing the sliding rod through the carriage bearings
+4.1.1 Start with one sliding rod accross all thesub- modules
+4.1.2 Finisth with the second sliding rod accross the three submodules
+
+This are just notes for the instructionals
+Missing details and ideas
+
+ 
+  
+ 
+ 
+Make sure that both axis carriages run on the idlers
+Avoid this position of the carriages
+Make sure that the endstops are not yet mounted
+
+ 
+  
+ 
+ 
+Make sure that both axis carriages run on the idlers
+Avoid this position of the carriages
+Make sure that the endstops are not yet mounted
+
+ 
+ 
+Put the X Axis Module connecting first below (1) and then to the top (2)
+
+1.
+
+2.
+
+3.
+
+ 
+  
+Avoid mounting the X Axis having the Y carraiges in this position
+Guidelines for Assembly :
+	Use gravity to enable easy assembly;
+	Use the faces of the box to rotate and find better assembly positions; 
+Use inner frame faces as endstops to position the Axis Modules properly;
+Try to leave as much wiring as you can for the end of the assembly;
+
+Side View
+Important Remark in the CAD model the Orientation x,y,z, is not consistent with the Axis modules
+2. Extruder 
+side view
+
+
+Extruder Module 
+by Cedric
+This attachment needs of magnets. If this make sense is nice to think of universal spacers with extramagnets to enable this, currently magnets are not possible to place in these faces of idlers, carriages and motor holders
+
+Test to see if Emmanouil extension makes sense, to high. Second try make holes at the side of the universal carriage and the motor support.
+
+Extruder interface for X Axis 12 inch D3D version
+
+Limit of distance you can get
+Doesnt work
+Redesign
+Height:
+10mm
+
+Is 4 magnets enough?
+What is this fasteners diameter? MX what?
+
+Assembly organization into groups allow to hide, show and manipulate Modules and submodules
+This is a module 
+(the universal axis)
+This is a sub-module 
+(the universal axis)
+modules
+Sub-modules nested within modules
+
+Specifications
+Model
+
+Take off extensions; reset the size; diminish extensions or put magnets to the sides of carriages, idlers and motor supports, or just modify completely the extruder module ………….
+
+Bottom par of the Universal Axis 
+
+Topview
+See fasteners for Motors
+
+
+Mounting the extruder module
+If the magnets are too strong as Marcin says you can screw up the assembly, then the modularity is not so reverssible

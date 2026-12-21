@@ -1,0 +1,124 @@
+Title: SH4 Troubleshooting and Repair
+Source: https://docs.google.com/presentation/d/13SA2f-QDnyPuDqmNcQlBoj_M85DHxOB1XWWdJGw1CyY
+Linked from: https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Troubleshooting_and_Repair
+
+g
+Flexible to Solid Replacement
+
+Noadsfk. Ludicrous. Water to the outside was shut off, as it was late fall.
+1.5 and 1.25” 
+versions
+1.5 and 1.25” 
+versions
+1.5 and 1.25” 
+versions
+more
+
+g
+Garage Door Opener
+manual
+
+
+
+____________________________
+
+g
+Genie Door Opener Programming
+
+
+Official instructions for Genie 1 hp Belt Garage Opener model 7055-TPV at Menards
+Full Manual
+Press button until blue.
+Comment says there is a 30 second timeout, so need to work quick.
+How to reset genie door open to start programming again
+UL 325 has door reverse upon pushing button again
+P19 - BBU installation
+Programming - p7 - has 3 parts.
+Travel limits
+Force control
+Remote control (outside of wall unit)
+Programming
+See wiki
+
+g
+Troubleshooting and Repair
+
+
+
+____________________________
+
+Ground all ungrounded outlets as identified in the inspection report.
+Ensure all exterior faucets are operational.
+Repair lower-level window locks so windows properly latch. 14, 19, 21, 22
+Adjust interior doors and hardware as needed for proper operation. 25 Page 22. Outside door knob 2nd floor.
+Replace flexible sink drain piping with rigid, code-compliant piping.
+Service garage door to ensure smooth operation.
+Also, water heater functioning properly. 110-130F expected. 105 is considered marginal. P.8 
+Notes: for an initial buyer, contract fell through because of a mistake on our part. The utilities were not turned on for house inspection. Seems obvious - but if an inspection sneaks up on you and you miss this - you will get trouble. In our case, I was not told what the inspection included, and did not pay attention to turn all the utilities on.  In our case, the buyer freaked out, as the inspector measured data even when utilities were off. The proper procedure would have been for the inspector to postpone - given that heat and power were off right prior to the visit.
+
+The inspector instead produced data, paraphrased:
+Heating system doesn’t work - 2nd floor is cold. Air vents were turned off.  Ludicrous.
+Water heater doesn’t work. Ludicrous. Water heater was not turned on. 
+Windows don’t close properly. Ludicrous. The levers on windows need to face one one way and one the other. Then windows latch. All were tested upon build completion.
+Exterior water outlets don’t work. Ludicrous. Water to the outside was shut off, as it was late fall.
+Tools:	
+Breakers  - picture
+Voltmeter + circuit tester
+Wrenches - sockets - door
+Square driver?
+
+Wrenches galore
+Screwdrivers
+
+
+g
+Cheatsheet
+
+
+
+____________________________
+
+Ground all ungrounded outlets as identified in the inspection report.
+Ensure all exterior faucets are operational.
+Repair lower-level window locks so windows properly latch. 
+Adjust interior doors and hardware as needed for proper operation. 25 Page 22. Outside door knob 2nd floor.
+Replace flexible sink drain piping with rigid, code-compliant piping.
+Service garage door to ensure smooth operation.
+Also, water heater functioning properly. 110-130F expected, with 105 considered marginal
+Tools:	
+Breakers 
+Voltmeter
+circuit tester
+Wrenches galore, pipe, vise
+Sockets
+Philips screwdriver
+Flat head screwdriver
+Cordless drill + philips etc
+Wrenches galore
+Screwdrivers
+
+
+g
+General Grounding Considerations
+
+
+
+____________________________
+Theory:
+Power pole is grounded. 
+Ground rod exists for both power meter and exterior breaker box.
+3 wires feed to house
+Bonding jumper is installed at experior panel - neutral is bonded to ground. This provides low impedance path to utility ground (MGN = multi-grounded neutral - common configuration of power lines with multiple grounds for the neutral). Ground rod is used mostly to pin to 0V, and for lightning strikes. 
+Subpanel is not bonded. Subpanels are not bonded (neutral isolated from ground).This ensures: Neutral carries all normal return current. Ground carries only fault current. This prevents normal load current from flowing on grounding conductors and equipment cases.
+Bottom line: 3 wire rural feed to other buildings is no loger accepted since 1996. 3 wire still works same as if separate building had the main breaker panel. But - this was disallowed because people kept adding other ground connections between buildings (pipes, conduit, etc). This does not cause a problem if pipes are plastic, conduit is plastic, and comms are fiber. Industry standard is 4 wire connection.
+
+g
+SH4 Circuit Testing
+
+
+
+____________________________
+Procedure:
+Install and turn on breakers.
+Test outlets using a tester.
+Tester results:

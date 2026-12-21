@@ -1,0 +1,95 @@
+Title: Remote Desktop Control for FreeCAD
+Source: https://docs.google.com/presentation/d/1vxAC3EmGJ2tRxPg7_y_XIRHXnS_CUsgdhQOhLwmbdDY
+Linked from: https://wiki.opensourceecology.org/wiki/FreeCAD_Badge; https://wiki.opensourceecology.org/wiki/Remote_Desktop_Control
+
+Switch to Gesture Navigation 
+Right Click on the mouse while you are in a workbench, anywhere on the blue background, and you will see a window pop up:
+
+Select Gesture - which allows you to rotate, zoon, and translate objects easily.
+
+Gesture
+Scroll to zoom in and out
+Click+Drag to rotate
+
+
+New Feature
+Click on create new sketch 
+
+This will allow you do edit on the plane of the face you selected
+
+Ensure nothing is being actively edited
+Click OK or cancel in any edit windows
+
+-When something is selected, it turns green
+
+Troubleshooting New Features
+If you select a face, and the new sketch          
+
+         does not show up, that means you are still in edit mode
+Solution: double click on the object, here Pad - and close out of edit mode there. Click ok or cancel.
+
+OR
+
+Technical Details
+First, set up an environment for controlling desktop remotely to help someone
+This is to teach others rapidly, in like 5 minutes
+It takes 1 hour to learn it on your own
+Steps:
+Start a new document
+Go to Part Design Workbench (File menu or scrolldown)
+Click on
+
+Go to XY plane
+Start with a freeform drawing tool -           or any tool
+Draw something such as: 
+Open up Gnome Screenshot
+Take a picture of what you drew and paste into this doc
+Go into FreeCAD and make a Pad
+Click on Close for your sketch
+Click on Model
+Click Pad
+
+Double click selects entire object. Don’t do that.
+Technical Details
+Single click on a face of an object selects a face.
+After step 9 on last page, you should have your first  pad -
+or 3D object.
+
+Click once on any object, such as your skech. If a sketch, it should turn green in the view window
+Model View
+Allows you to select all the objects.
+Model View
+IF you double click, you are back to editing the object
+Double Click to Edit
+
+Technical Details 2
+Click on Pad to make pad
+Select any face
+Draw more features on that face
+And turn those features into 3D with Pad
+You can do holes (pockets) or positive features (pads)
+For a tutorial - see OSE FreeCAD 101 - Tutorial 3b.
+Do 3A and 3B  
+See tutorial 1 for adding constraints to sketches.
+
+
+
+BOM Generation in FreeCAD
+A brute force but sufficient, fast, and easy method.
+https://wiki.opensourceecology.org/wiki/FreeCAD_BOM_Generator 
+
+Remote Desktop Control
+Purpose: learn how to teach someone FreeCAD remotely in a seamless way using OSE Linux 
+This is an effective way to teach someone remotely
+This is also a product:
+On 
+On the OSE main webpage (or your wiki page), for example, we can offer training for $100/hr. Or $35/hr 
+Product Rationale: we learned that if you are paying, you are paying attention
+We can offer a service for rapid learning
+Because it takes our time, we should get paid
+Otherwise, audit our course for free
+Also: you can pay not for a session, but for a certification for a FreeCAD exam
+
+Remote Desktop Control
+First, set up an environment for controlling desktop remotely, to assist someone in learning FreeCAD rapidly.
+Here is an instructional by Lesego, teaching Marcin

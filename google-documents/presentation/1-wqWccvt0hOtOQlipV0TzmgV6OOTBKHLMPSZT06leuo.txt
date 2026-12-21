@@ -1,0 +1,73 @@
+Title: 3d Printer Manual Tensions, Ideas, Cross-talk
+Source: https://docs.google.com/presentation/d/1-wqWccvt0hOtOQlipV0TzmgV6OOTBKHLMPSZT06leuo
+Linked from: https://wiki.opensourceecology.org/wiki/Nmap:Alex_Au_Log::18.9_X_18.8_X_18.7
+
+Copy this presentation to create a new 6-layer collaborative space for documentation. 
+
+Kits: folks should know how to solder or have their expectations managed in a particular way.
+Layout: when is this important?
+Show 2 pics for each checklist item; right and wrong
+Explain manual philosophy of breaking things into smalelr steps so that it’s longer but simpler
+When do you say that there’s an extra piece in the extruder.
+For a given table space, have a system for where you put things back, especially for tools and pieces hanging out.
+
+freeCAD Adjustments[edit]
+cable chain end piece needs a hole for m16?
+end stops need a pad so that it can be glued instead of magnets
+create an OSE magnet as a take home gift
+adapter plate needs a pad
+
+II. Tensions
+Module
+
+
+I.Introduction
+Module
+
+How does this part relate to other parts?
+Aim for ~3 sentences.
+
+II. Functional Knowledge
+Module
+
+Describe the inner interface of this component.
+How does this component itself work?
+Aim for 2-3 paragraphs.
+
+III. Instructional
+Module
+
+Describe how to put this component together, 1 step at a time, with labeled pictures or diagrams that illustrate what to do.
+
+IV. Troubleshooting
+Module
+
+Document all problems that any person runs into here. Provide a header describing the problem in 2-3 words, followed by a 140 character limit description of what occurred. Here is an example.
+Threshed Bearing SlotsPlastic is threshed such that a bearing won’t be able to slide. How to make it slide?
+Take a metal rod like a screwdriver, or even a long metal nail filer if you have one, and grind the plastic off. The bearing slot should be uniform. 
+
+How do you check that this component is successfully built?
+Add high-level descriptions of what to check at the top here
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Provide further detail, with pictures and diagrams if necessary, below. 
+V. Completed Checklist
+Module
+
+
+How could this be made differently?
+For example, in terms of:
+Design
+Materials 
+Function
+Reveal the design principles of this design. Illustrate trade-offs and choices. This preps folks to start thinking like an OSE developer.
+VI. Design Considerations
+Module

@@ -1,0 +1,18 @@
+Title: D3D Workbench
+Source: https://docs.google.com/presentation/d/1OHFUlOjXBYT8_42ankpmwTzfGj_1aQtBgEXMcgnj9Kk
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Workbench_2019
+
+D3D-Printer-Workbench
+Install OSE piping workbench
+Install OSE 3D3 workbench
+
+$ mkdir ~/.FreeCAD/Mod (if this directory exists - don’t create it)$ cd ~/.FreeCAD/Mod$ git clone https://github.com/skaiser/D3D-Printer-Workbench.git
+
+If you need a more recent D3D workbench, use:
+$ mkdir ~/.FreeCAD/Mod (if this directory exists - don’t create it)
+$ cd ~/.FreeCAD/Mod
+$ git clone https://github.com/rkrenzler/D3D-Printer-Workbench.git 
+
+
+Set dimensions, select pipe (drop-down list!), and select corners.
+Press OK.

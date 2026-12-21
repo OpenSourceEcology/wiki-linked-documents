@@ -1,0 +1,127 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRmWjwpTs_gk16W5QCs4i-4jJx-LVASioiEsWLD1WY9kaGhgMk_V74RMAJc45i13dO4OUT8n4F7eP5j/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_CNC_Torch_Table
+
+## slide 1
+D3D CNC Torch Table
+CAD
+
+Carriage piece v2.0
+It is just a small piece, to optimize print time
+2 of these make a bushing holder
+2 bushing holders + 2 metal plates make up a complete carriage
+Holds 1” bushings
+Metal plate goes around this 3D printed piece
+
+## slide 2
+Task Finishing List 1
+
+1. Enlarge the bushing holders by 1/16” larger = Diameter
+2. Make carriage 3D printed piece 6” long. This allows ¼”x6” flats to be used for metal plates (in absence of CNC Cutting)
+Currently it is 5.9’ long
+3. Make the carriage metal ¼” thick. Now it’s ⅜”
+Determine the bolt lengths (6 mm bolts or ¼” bolts) required to hold the carriage together
+Source the bolts from https://www.mcmaster.com
+4. Widen the metal plate to 6” from 5.9”
+
+2.7mm?
+
+## slide 3
+Carriage to Motor Piece Bolt
+
+Determine the bolt lengths (6 mm bolts or ¼” bolts) required to hold the carriage together
+Sourcing:  https://www.mcmaster.com/#91236a553/=19rf4sk
+
+2.63 length to bottom of nut catcher
+Use 2-¾” bolts or longer
+
+Lengthen bolt holes past the nut catcher for the 2 outer bolts so that a 3” bolt pulls tight without needing washers
+(see CAD for detail)
+
+## slide 4
+Motor Screw
+
+0.63 + 0.79” = 1.42” = 36 mm. Thus, motor screw should be 40 mm
+
+2.63 length to bottom of nut catcher
+Use 2-¾” bolts or longer
+
+## slide 5
+Task Finishing List 2
+
+1. Assemble the carriage and the motor piece together
+2. Determine bolt lengths that work with the nut catcher
+3. Put ¼” metal plates around the Motor Piece for added strength.
+Not critical for CNC Torch, but would be useful with a faster moving application such as laser cutter
+Metal plates do allow for a stronger pinch of the rods, allowing for higher belt tensioning in higher performance applications
+Leave a hole for the motor so that the same small bolts can be used for the motor mounting
+Specifically - design the front motor metal plate. The back metal plate can be the same, though one can avoid the motor hole in manual torching route
+4. Modify the motor and carriage piece for use with 1.05” diameter rods (¾” NPT schedule 40 pipe)
+Holes in the motor piece must be enlarged by 0.05”, but don’t change anything else
+Same 1.05” rod motor piece can be used for 1” rods - just tape around 1” rods to expand them to 1.05”
+
+Carriage piece
+
+motor
+
+Motor piece
+
+Nut Catcher
+
+Washer to get exact spacing if bolt isn’t the right length
+
+## slide 6
+Task Finishing List 3
+
+1. Modify the motor and carriage piece for use with 1.05” diameter pipe as the bearing surface  (¾” NPT schedule 40 pipe)
+Widen the rod hole slightly so that the clam shell does not open up at the seam
+Important for a solid fit of the two 3D printed halves
+¾” pipe allows for wider span, as the 1” solid shaft begins to sag under its own weight
+Holes in the motor piece must be enlarged by 0.05”, but don’t change anything else
+Same 1.05” rod motor piece can be used for 1” rods - just tape around 1” rods to expand them to 1.05”
+
+motor
+
+Make sure that the rod holes can accept 1.05” shaft without rubbing against the plastic
+
+## slide 7
+Configuration
+
+1. Do 5’x10’ version
+2. The 5’x10’ uses the ¾” pipe - which means part modifications
+3. Use double belt pulley on the Y axis. Use single belt pulley on the X axis. This is because there are 2 X axes.
+
+x=10’
+
+5/16” axis
+
+1” axis
+
+Adjustment for torch head spacing is here
+
+?
+
+Y axis gets double belt
+
+X axis gets single belt
+
+Y1
+
+Y2
+
+X1
+
+X2
+
+## slide 8
+Configuration
+
+1. If there is enough effort available at the workshop - do both 5’x5’ and 5’x10’ versions at the same time, otherwise focus on 5’x5’ version only
+2. The 5’x10’ uses the ¾” pipe - which means part modifications
+3. Use double belt pulley on the Y axis. Use single belt pulley on the X axis. This is because there are 2 X axes.
+
+x
+
+5/16” axis
+
+1” axis

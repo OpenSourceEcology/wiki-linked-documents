@@ -1,0 +1,314 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQpjKFy7ihSPkE7Dop1VVqsoleUsA6EWroSKdgdagpfl5Y9b_S4nl80_9uZJwG-vBKpANzb3oyqAsS5/pub
+Linked from: https://wiki.opensourceecology.org/wiki/March_2020_STEAM_Camp
+
+## slide 1
+OSE March STEAM Camp Curriculum
+
+## slide 2
+Day 1:
+
+OSE Intro (1hr), People Intros via YouTube Upload prior to event, 3D Printer Build (6-8 hr to first print). At first print - First Print Checklist
+Day 1 Resources
+D3D Universal - All Resources for build here.
+D3D Universal Troubleshooting for First Print.
+D3D Universal FAQ
+Day 1 Youtube Intro Placeholder - Lost day 1 from January
+Universal Controller
+RAMPS 1.4 Assembly Guide - reprap.org
+D3D Controller
+Universal_Gearless_Extruder_Build_Instructions
+
+Day 1 Tutorials
+YouTube Playlist -14 short videos - RAMPS to 24V, Stepper Driver Install, Belt Tension, Stepper Wiring, Troubleshooting, heat tighten nozzle
+D3D Universal Build Manual
+
+## slide 3
+Day 2:
+
+FreeCAD Design + Designing a Tool for printing after hours. Printing modified Plotter attachment. Afternoon: Lesson in Inkscape file generation Process. Using the plotter. Start of after-hours print.
+FreeCAD Resources
+FreeCAD 101.
+Basic FreeCAD Workflow
+Merge Workflow
+Plotting Resources
+File:RouterToolhead.FCStd - Combination Mill and Plotter - iterated from Chris Log
+File:Plotterpen.fcstd + File:Penholderclamp.stl from the D3D Universal#Plotter
+File:ExtrCoolSensPlt.stl Michel Cleaned up .stl - Fan Mount + Z-probe + Pen Plotter
+Using Inkscape to Generate Gcode - video
+G-code Reference Page
+D3D as Plotter Details
+Instructables 3D Printer as Plotter/Cutter
+Day 4 Jan. 2020 Plotting details YouTube
+KiCAD Files
+ .gcode files for plotting
+Planned plot and drill combined - Jeremy Log
+
+## slide 4
+Day 3 OSE New Zealand
+
+Day 3 Mill and Gcode
+Build CNC Drill. Note: 8A 12V supply is not sufficient; startup inductive load draw is too high.
+Practice G-code - sending it via Cura or via gcode file
+Drill a piece of paper, drill circuit board
+Drill spaces for a chip - on circuit board. Solder and draw lines to etch a circuit!
+Place Chip in there, draw connections to other components for DIY Arduino
+Day 3 Arduino
+See the DIY Arduino Video
+Simplify! Program with another Uno in Marlin
+Make it work to turn on a large load
+Use simple connect-on converters
+
+## slide 5
+Day 3:
+
+Building Your Own Arduino From Scratch. Morning discussion of tools produced. KiCad lesson + (Adapting an Arduino circuit with KiCad) + Plotting an Arduino circuit + Etching + Drilling a Circuit with 555 motor either by CNC or by hand using a 3D printed stencil for hole locations + soldering. Simplified Arduino with 1 channel for power control of an SSR to handle large AC loads
+Breadboard Arduino
+Stripboard Arduino
+Copperclad Arduino
+Day 3 Resources:
+DIY Arduino
+PWM Power Control
+Arduino Uno Pin Diagram
+Fritzing Tutorial
+File:Oseino.fzz.zip - Arduino basic model Fritzing file
+Jessica Log Etching and Plotting Notes
+
+## slide 6
+Day 4:
+
+Pi Fablet Part Library
+Raspberry Pi Tablet - Build of Fablet with camera + 3D Printed Case +Off The Shelf Bat Pack. Programming lesson for a Camera App.
+
+## slide 7
+Plotting and Drill Combined Exercise - Overview
+
+Background: Combined plotter and drill was suggested during January camp.
+Use exported KiCAD .svg in Inkscape to generate tool paths from .svg files. See Using Inkscape to Generate Gcode
+Create separate tool paths for each type of tool.
+Combine these paths into a single .gcode file so that all positional information for the entire process is preserved.
+Add “M0” pauses into the gcode so that manual adjustments can be made, tool heads can be switched, and positional height information can be modified.
+Load via Cura so gcode command line tool can be used during pauses to accomplish manual adjustments.
+Files:
+KiCAD Export .zip with .svgs
+Toolhead Link
+Example .gcode File
+
+## slide 8
+Plotting and Drill Combined Exercise - CURA Command Line Practice
+
+Connect printer to computer running OSE Linux
+Open Cura and load a model of your choice (will not be printing)
+Navigate to print screen(Control Botton) and use the controls to move the head out to a safe position roughly in the middle of the print area
+In bottom right of Cura Print Control Dialogue is a command line interface for sending g-code to the printer.  This is where manual commands can be input.
+
+
+
+Do some practice here to see how the machine responds and learn some Gcode!
+G00 F2400.0 X0.000; !!X to 0
+G00 F2400.0 X120.000; !!X to 120
+Use (up arrow) and (down arrow) keys to recall recent commands
+Gcode Reference Sheet
+This is useful for testing, calibrations, and when running multiple operations with multiple tool heads on a single workpiece.
+
+## slide 9
+Plotting Exercise - Export from Inkscape
+
+Open KiCAD B.cu.svg (KiCAD.zip/plots/arduino-B.Cu.svg) export in Inkscape.
+Adjust file as need, for first test with plotting, save as Master.svg file.
+Do export according to Wiki.
+Verify in https://ncviewer.com/
+Add required items in .gcode as needed.  See Next Slide for sample.
+Open Cura and “Load Model” -> .gcode file from export.
+Cure will not show model, but you may now open “control”
+On the Control Screen “print” to run the plot.
+If you inserted M0 Pause, click “resume” in Cura to continue the file after the pause
+Gcode that is commented out near a pause is for reference, and will need to manually entered or copied into Cura Command line. See ORANGE TEXT
+Basic Workflow
+Export gcode => Add Start code to top of file=> Save => import into Cura => Start Print => after leveling, pause, insert pen, verify => resume plot with pen in correct position.
+
+Master.svg
+
+Trace.svg
+
+Holes.svg
+
+## slide 10
+.gcode File Start Example - Commented
+
+G01 S1; endstops
+G01 E0; no extrusion
+G21; millimeters
+G91 G0 F300.0 Z20.000; make sure the toolhead is out of the way.
+G90; absolute positioning
+G28 X; home X = 0
+G28 Y; home Y = 145ish (Jeremy Machine is a little backwards, this could be 0 or 150)
+G28 Z; home Z = 0
+G29 ; level bed - sensor only sees metal , think about if the drill will hit the bed during this process.
+; Do the leveling with the bed empty, and set the z positions manually based on what tool head is ;used.  Bed leveling important for plotting, not important for punching holes.
+G00 F300.0 Z20.000; pen park !!Zpark
+G00 F2400.0 Y20.000; !!Ybottom - slight offset from home - this assures that later you can move the drill to this position.  if start at 0,0 drill bit cannot get to that position. (drill y coordinate will be negative)
+G00 F2400.0 X0.000; !!Xleft
+G00 F300.0 Z3.000; pen down to 3.00
+M0 ;pause 1 - insert pen manually adjust here with cmd line gcode to get height correct.
+;leave a small amount of room for z-axis to move down
+;after pen is clamped for good contact with paper etc.
+;G00 F300.0 Z2.50; pen down to 2.50 reference - in full contact with work area. Adjust to get good contact.
+;G92 Z0 ;z- set to new 0 to keep drill out of work area.
+
+## slide 11
+.gcode - Practice Plotting
+
+Practice a few times to get a feel for how everything works together to make the plot.
+
+## slide 12
+Drilling Exercise - Safety and Operations Notes
+
+Make sure the Motor, Bit, and Coupler are properly aligned and very secure.  Test everything by hand before applying power.
+A simply way to check for good alignment is to use a AA or 9v battery to provide low voltage to the motor after it is mounted.  This will allow observations of the spindle at low speed, and is a quick and easy way to verify initial balance and alignment.
+If a “wobble” is observed, take apart, locate cause, then recheck.  At high RPMs any misalignment will be greatly amplified.  Motor runs at ~20,000RPM 24V.
+Weight + Distance from center amplifies “wobble” so assure the coupler is mounted square and tight fitting and the set screws are roughly even depth and very tight, then align the bit and its set screws.
+Apply 18v to 20v (no more than 24v) during cutting operations.  NOTE: 20V results in very high RPMs(~17,000), exercise caution when working around the bit while in operation.  Motor optimally rated to 18V.  Always power off the motor then sticking hands or tools near the print bed.
+Motor can draw 8A to 10A under high load.  1.2A at idle.  Some older Dell laptop PSUs supply 19V at up to 7amps, and make excellent power sources for these 555 motors.
+When Drilling, Wear Safety Glasses and be ready to hit the E-STOP if you start to drill into your bed plate, or anything else odd happens.
+
+## slide 13
+Drilling Exercise - Overview
+
+Generate a path for the drill with the same process used to generate path for plotting.
+Add M0 Pauses into the gcode file for manual adjustment and depth setting.
+Basic Drilling Procedure:
+1. Load gcode and run auto leveling
+2. Pause (Place M0 in gcode after bed leveling)
+a. add any sacrificial backing and work piece to bed and secure firmly.
+b. With work attached to bed, assure drill out of way, and start drill motor.
+c. Use command line gcode to bring drill down to maximum desired drill depth.
+i. I.e. G00 F180.0 Z4.0 ; bring down to 4mm above 0,
+d. At desired drill depth, Manually set this height to 0 using G92 Z0 (This sets the current height as the 0 point for all further operations.  The bit should not ever go below this height)
+i. Note, if deep holes needed, or thick work piece the Z-probe will need to be moved out of the way at this point as well.
+e. Use command line to place the bit at the height that will not collide with work area (i.e. G00 F300.0 Z25.000 ; Move to 25mm above 0 in current XY position)
+3. Resume the rest of the file and be ready to stop machine if issues during further operations.
+a. Do not walk away from a machine that is actively running a milling program, assure one set of eyes on machine incase of a problem.
+NOTE:  The Z reset (G92 Z0) is a “work around” that allows using gcode meant for a plotter to be used to provide a path to mill.  There are likely many better methods, but this keeps the software tool chain very simple!
+
+Master.svg
+
+Holes.svg
+
+## slide 14
+Drilling Exercise - Export from Inkscape
+
+Open KiCAD B.cu.svg export in Inkscape.
+Adjust file as need, for first test with Drilling
+Do export according to Wiki.
+Verify in https://ncviewer.com/
+Add required items in .gcode as needed.  See prior Slide for sample.
+Open Cura and “Load Model” -> .gcode file from export.
+Cure will not show model, but you may now open “control”
+On the Control Screen “print” to run the plot.
+Assure that your Z-probe can read the bed without the drill bit hitting the bed.
+Don’t start the drill motor until after all leveling is completed.
+At the pause for z-height calibration, install the backing board and work piece, start the drill motor, and conduct pilot hole and Z zero checks.
+Once satisfied with all settings, click “resume” in Cura to continue the file after the pause
+Basic Workflow
+Export gcode => Add Start code to top of gcode file=> import into Cura => Start Print => after leveling, pause => Install sacrificial base and work piece, adjust drill depth by manually setting Z, verify =>Resume to Do Drilling.
+IMPORTANT: When Drilling, Wear Safety Glasses and be ready to punch the E-STOP if you start to drill into your bed plate, or anything else odd happens.
+
+Master.svg
+
+Holes.svg
+
+## slide 15
+Practice Drilling
+
+Drilling Video Link - Click Here
+
+## slide 16
+Plotting and Drill Combined Exercise - Key Things to Remember:
+
+Verify position of each export in Inkscape.
+Start with the KiCAD export, move drawing to the location to plot at in Inkscape, then save 3 copies (i.e. Trace.svg, drill.svg, master.svg)  Start with a single file to assure everything aligned.  KiCAD does produce a “hole” export as well, which could be used if properly aligned.
+Edit each .svg file to contain only what is needed
+Drill file has only pads (remove traces and outer portion of pad)
+Trace file has only copper routes (can leave pad stroke around mounting points if plotting with very fine marker)
+To get a good drill path, make the holes as small as possible by adjusting stroke down to 0 in Inkscape.
+Adjust accuracy setting on export, then verify in https://ncviewer.com/ - less accuracy (i.e. .5 instead of .01) results in less movement of the drill.  Less accuracy results in portions of the drawing not being converted into gcode.
+Line size doesn’t matter for traces, only 1 vector per line.  If lines are not dark enough, run the trace draw multiple passes to get good coverage.
+Remember that paper will “bleed” more than when the trace is done on copper.  A thin piece of particle board with a slick finish is a good approximation for both plotting and drilling.
+
+## slide 17
+Plotting and Drill Combined Exercise - Cleaning up the SVG for trace
+
+To get a clean trace file remove all the pads from the svg.
+After cleanup, export to gcode file.
+
+Before
+
+After
+
+## slide 18
+Plotting and Drill Combined Exercise - Cleaning up the SVG for drilling
+
+To get a clean drill file remove all the trace lines and “outer rings” from the pads.
+Ideally left with single points that are very small.
+The gcode export for this exercise will try to “draw” a circle, which is not helpful when drilling.  If these circles are very small, then the drill just comes down, moves a fraction of a mm and then moves back up.  This limits the horizontal stress cause by milling.
+Best drill result is:
+Move to point
+Down to depth
+Up to clearance height
+No movement while drill is down.
+After cleanup, export to gcode file.
+
+Before
+
+After
+
+## slide 19
+Plotting and Drill Combined Exercise - Merge the gcode
+
+Open the gcode files in a text editor.
+Import plotting file (trace.svg) into https://ncviewer.com/
+Simulate the plot to assure locations seem correct.
+Copy and paste the contents of the holes file to the end of the plot file.
+Repeat verification with ncviewer
+Load to Cura and print according the steps in previous exercises
+
+## slide 20
+New Curriculum
+
+1. Chris - continue practicing existing skillsets as focus of After Day 1
+a. Learning plotting was helpful in going the CAD workflow, documenting, drawing shapes, looking at gcode, continue to calibrate,
+b. Arduino sketch to plot from Europe - was good
+c. Asynchronous chat - ongoing - modules into the OSE IRC.
+d. Video - familiarize with many assets  before that. Give people as much access as possible - to CAD files
+2. Jeremy - continue printing parts for the printers. Focus on practice.
+a. Jeremy did great. Frustration - not having a good way to ask questions
+b. Recent Google doc for Communication -
+3. Don - features vs benefits - what is the benefit?
+a. Ex - really handy to go to a part catalog in the world. Take existing designs from out there in the world
+b. FreeCAD should not be a dependency for operating with a printer
+c. Enterprise for running a printer does not rely on modeling
+d. 1 hour exercise - find something on the internet, sub 30 minute print. Learn working with other peoples’ models. Ex - xiong’s screwdriver.
+e. Ex - tolerances of a print output. Explore different nozzle heads. Data collection with different.
+f. Don - when he goes home, he will try to narrow production engineering.
+g. Runthrough - before the STEAM Camp actually occurs
+4. Tom - flow of curriculum was relatively good on flow on schedule - but could be streamlined
+a. Z axis on a more stable footing. Suggests feet instead of a flat. So if you con’t have a flat mounting surface, you can still do really well
+b. Go with the Pro for a better quality printer’
+c. Mobile phone access to Zello
+5. Marcin - laser cutter addition for the future
+6. Jessica-Assuming its D3d, RasPi, and dimmer light with arduino and circuit.
+a. present 'time lapse' of iterative  collaborative design and prototyping that led to the current printer attachments  / Rasp Pi / Dimmer/Batt development from which they are starting
+
+## slide 21
+New Curriculum Cont’d
+
+a. The collaborative process and the implication of DIT requitre software and product protocol for this to be effecient working together.  Expert industry standards, while familiar and developed for goals of specific sectors, fail at inclusion.  Am I going to suffer with free cad?  Yes, but hey it's not about me ;)  While no one will leave experts in the OSE Linux patform the introduction to the specifics and the larger OS idea are important
+b. With the pen/ knife/ router attachment and a simple method for attaching PCP plate and chipboard (dense card board ) to the table we can make the circuit for the dimming light and draw/ cut a box for the RasPi.
+c.  As a designer/ creative with a high tolerance for ambiguity, I really appreciated that every project wasn't figured out.  It  made it easier for me to engage comfortably.  In the position of facilitator having many participants with questions  and likely dramatically varied tolerances for ambiguity would be stressful so having the curriculum we use focus on those that we have a ‘usable/working’ product still in development stages makes sense
+2. MARKET and PRICING -
+1/2/3  Different price points reflect purchase of material for projects and expected rate of curriculum
+ $500/ $800/ $1000
+1 printer/ pen attachments/ motor parts  OSE Linux workflow freecad cura +image vector G-code
+2 circuit light dimmer/battery pack/ welder  OSE Linux workflow above + Kicad arduino codes +solar?++
+3 Raspberry Pi Fablet   OSE Linux workflow above + coding + video/ communications studio development + advanced product design on open platforms - assume extended participation in open source economy

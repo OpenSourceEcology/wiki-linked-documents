@@ -1,0 +1,42 @@
+Title: 1" Universal Axis and CAD Standards
+Source: https://docs.google.com/presentation/d/1c2i6YHNu4x31uj4JNYqp6-3Ltj6CbAdC10hyBMpIdZE
+Linked from: https://wiki.opensourceecology.org/wiki/1"_Universal_Axis_+_CAD_Standards
+
+CAD Standards
+
+Concept: proper Suppression of Details allows for rapid manipulation of complex designs - no matter how complex. This is done by suppressing details, while maintaining the integrity of the overall design.
+
+
+
+
+Implementation: in order to make the design of complex objects easy - each machine must be broken down in such a way that CAD never slows down. That means that the farther we go towards a complete machine - the more details must be suppressed to allow the entirety to be manageable.
+The idea is to keep a file to a certain maximum size.
+OSE recommended size standard is 5MB for instant manipulability of objects
+If a file exceeds this size - Abstraction should be used - ie - Detail Suppression 
+
+Detail Suppression (Abstraction)
+
+Implementation:  dfa 
+
+D3D Final Assembly - Orientation
+
+Y1 motor is at Left Back Side, Y2 motor is at
+Right Back side
+Front
+Back
+Right
+Left
+Y2
+Y1
+Z Motor is at the bottom
+Z Motor is at the bottom
+Defined by location of Z axis
+Belt peg on top on Y
+Peg on bottom on X
+Peg on right on Z
+X Axis
+Z Axis
+Heated
+Bed
+Cable Chain
+Controller

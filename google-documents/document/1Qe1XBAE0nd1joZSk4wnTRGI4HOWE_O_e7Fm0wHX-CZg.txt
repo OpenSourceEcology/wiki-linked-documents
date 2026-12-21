@@ -1,0 +1,379 @@
+Title: open mold sdm feb 25 general overview partly done for potential collaborators
+Source: https://docs.google.com/document/d/1Qe1XBAE0nd1joZSk4wnTRGI4HOWE_O_e7Fm0wHX-CZg
+Linked from: https://wiki.opensourceecology.org/wiki/Open_mold_sdm
+
+﻿Open Mold SDM
+
+
+
+
+
+
+The great excitement around existing printers, and the expectations and hopes of the printer-naive, shows clearly that people have a pent up need for what they pretend and are falsely promised to be: the world changing connection between digital design and physical reality.  I think that a mold SDM based object production approach can get us way closer to this than any available printer, and probably more so than even systems on the horizon that other groups are developing.
+
+
+To summarize at the highest level, the process of Mold SDM entails a) Produce a mold cavity that is remarkably nice.  Highly accurate, whatever shape you want, almost no limits. Smooth sides, everything.  We could hardly ask for better.  Now, from a material suitable for caging and easy removal from the cast object.  Suitable strength, chemical compatibility, thermal expansion, thermal stability, phase stability at temperatures.  Maybe even beyond this, we may wish to impart compressibility, or down the line even phase transition volume change properties that match the material being cast.  Then, we follow it with a super premium molding or casting process.  We can do some types of plastic right of the bat, such as two part “zero” expansion polyurethanes, perhaps fiber reinforced.  Down the line, other plastics and even metals.  Gel casting of ceramics is perhaps a side note, but is there.
+
+
+
+
+Critical points:
+* Very wide range of geometries. Almost anything you can draw on the computer.  That is more than can be said for any 3d printing process except powder bed printing.  Other processes have problems left by the difficulty of removing the support structures, and damage to the surface they leave.  You cannot always reach in to remove them either. Case in point: the interior of Mold cavities. This is one of the reasons that simply printing a mold and filling the mold is not more common. With 3d printers you have to make the mold in parts and then glue it together at best.
+* Wide range of materials, with suitable triad development.  Very little effort needed for e.g. A good range of polymers. Including very strong material, fiber reinforced plastics as strong as aluminum, but also potentially steel.  We can use normal engineering material to a high degree. We may even be able to perform heat treatments upon the steel while it is still in the ceramic block, preventing distortion.
+* Low cost. No lasers, etc.
+* No layer bonding issues. Objects are produced as a single mass in one go
+* Fast, may work ok for larger objects. Much more so than machining or 3d printing.
+* No proprietary materials.  We can use stock commodity pellets, even.
+* Highly accurate.  The accuracy comes from milling, which with enough effort can be highly accurate. Some plastics change shape almost none upon setting in the mold, and they have good properties and low cost.  For those that do, computer compensation could compensate quite a bit. Same for metals.  Also this is a sort of super premium casting process, not the relatively crude kind usually used. We can control the process and cast shape and material from which the cast is made to a much, much higher degree, opening the door to accuracy much higher than usually considered possible with casting. Perhaps international tolerance class 5 or better.
+* Greatly reduced or eliminated internal stress problems. No curling or anything due to layer by layer stress accumulation.
+* It is all these things put together at once that really matters. They don't stand alone.  The big picture challenge is to get to the final destination of accurate, smooth, strong, temperatures resistant parts of whatever shape, and sizes large and small. Anything less than that is mostly useful as part of the process to eventually get there. Rubber parts, conductive wire, ceramics through gel casing, are also very useful and we hope to be able to produce, although each additional material entails a bit more figuring out, sometimes more, sometimes less, also depending on tolerance demands.  They are all possible here though, which is a very broad range. Anything moldable is fundamentally on the menu.  
+
+
+Unfortunately, the system wouldn’t be as small and inexpensive as a reprap.  However, the ratio of usefulness to cost may be greatly superior.  As long as the capital cost of a single production machine is manageable enough, cost per unit of usefulness is the main factor.  Secondly, it can produce a large fraction of its own parts, which improves the viral replication viability to beyond what is reflected in the cost of the initial prototypes.
+
+
+ Open sourcing SDM, especially mold sdm, in which a mold is made then carefully filled in with a range of materials, may easily have many times the impact of the reprap project.  Fundamentally, because SDM can produce actually useful objects, with little limitation on geometry, whereas FDM never will. Through this document I will try to convey some of the accumulated knowledge which points to the promise, and this entails some discussion of existing limitations on subtractive and additive manufacturing of mechanical objects.
+ 
+
+
+  
+
+  
+  
+
+Note: These illustrations borrowed from a document linked to below.  This process has been around for a long time, and many such documents are out there to be found.
+
+
+This is an exceptionally important project, for all the most important reasons that people get excited about 3d printers, and actually realizing and delivering on those dreams, which no other printing approaches I have seen ever will.   This includes the combination of capability and cost.  But also for a range of reasons which are not commonly thrown around.  
+
+
+ Some even more important and interesting reasons are apparent to those of us more in the trenches of trying to do grassroots technological development.  One of these is the way that this *type* of system will be an important part of the exponential growth of grassroots-by-us-for-us technological development.  
+
+
+The core fundamental drive behind this project is that there is actually currently no practical, affordable, way at all to convert most of what is drawn in CAD software to a physical object of sufficiently close tolerances, and material properties, and this is a very important thing for humanity to be able to do.   It is a remarkable vacuum. That’s the most major thing by far.  In times when it seems unclear where this is going or why it is needed, this is a good thing to refer to.  This is very fundamental and basic. We need it. We don't have it.
+
+
+Shape tolerance extends beyond dimensional tolerance, including surface finishes, as well as the linear size of various features of an object, and things like their concentricity.  It is about, generally, how much it deviates from the computer 3d model.   The model is usually an almost mathematically defined shape of perfect smoothness, although the designer includes in the shape of it accomodations for some anticipated variation from the model which the real world part is bound to have.  Such allowances for variation are sort of shlepped in there, by, for instance, leaving gaps of whatever size the engineer estimates is good, between parts that need to fit together.  The model is like a goal, not an ideal in which parts fit perfectly, but the goal is set knowing you won’t be able to hit it exactly, and some decided upon and specified, communicated, deviation will be ok.  The degree and nature of the deviation being dependent on the manufacturing process you anticipate using....  A very interesting subject, actually. Methods like tolerance analysis and the taguchi method help us grapple with decision making here.
+
+
+Material properties includes tensile strength, but also thermal resistance, wear resistance, etc.  The SDM process could make multi material parts, like a gear with a hard outer surface and softer inner region, if they are compatible in the variety of ways they need to be during the manufacturing process, but that is definitely of secondary importance. For the most part, it makes more sense for now to focus on objects of uniform, homogeneous material properties.  BTW, I think the general development approach taken on a project like this is an important issue, and focussing on just getting to first base with homogeneous objects first is part of the more lightweight approach needed.
+
+
+There is just nothing.  The closest thing is probably high resolution STL printing, multi axis machining, and some on the horizon 3d printing approaches, such as the nanojetting approach.  The integration of more equipment allows us to consider stl followed by moulding or casting using the stl-made shape as the pattern for the mold.  The process we would them be talking about is not 3d printing only any more though, which is fine, as long as things like cost and usability are still within range. Add the process includes more steps, though, they tend to get out of range.
+
+
+ Given the constraint of pursuing a relatively low cost, easy to develop approach to producing parts to tolerance with a wide range of geometries, useable productivity rate and capital cost for the finished system, low training requirements etc.  mould SDM is the most promising option we have found.  Light-based machining (in which focussed light removes material from within a mostly transparent block) and a couple other approaches that I won’t try to elaborate on here yet also have potential though.  A longer more detailed document is in order to share what we sorted through and the thinking exhibited.
+
+
+Current paltry state of affairs
+
+
+One of the runner-ups, a five-axis mill turn based system, does deserve some attention, even here, though.  Because it is thoroughly known, you can have a close look at it and see we are not just dreaming about stuff here, the capabilities, potential, and desirability of tight tolerances, strong materials, etc.
+
+
+Machining of all kinds, and a five axis mill turn is able to implement most of them (not all, notably some types of grinding although there are attachments that do some types) is now and has of course long been the first step on the road from CAD to reality.  For almost everything all the time.  Even if a part is injection molded or cast, earlier up the production process, the mold was machined.  Machining, but the way, is essentially material removal, and so called conventional machining is removal of material by cutting it away with a blade. Milling means the cutting tool moves, lathing means the object being cut rotates.
+
+
+It’s how it’s done, basically, including right now.  
+
+
+That’s why, for a year and a half, I was trying to get into being a sort of craftsman that uses multi axis mills to make various things.  It was interesting, useful, a reasonably good job ahead, and with an open future that fits in well with open source hardware development.
+
+
+  I learned a great deal about machining on a fundamental level, and the toolchain, of course, while doing this, including the limitations.  I was not disappointed; an open source mill turn system would be a really good project to work on, and I think might have greater impact than the reprap project, for instance.
+
+
+But, in the end, when you are really complete about considering all the bits and pieces that it truly takes to be at a point where you are able to produce say 80 percent of objects that are ultimately possible with the process, in terms of geometry types and tolerances and materials, in a reasonable timeframe, it is looking very expensive.  Not just for the first machine but also for subsequent generations as there are many of its own parts it cannot practically make.  This includes a supply of stock material in various shapes as bar, not pellets.  Fixturing stuff.  Cutting tools.  Measuring tools.
+
+
+  Then, the geometries are actually rather limited.   The running costs are quite high to us real people, although they appear low to the engineer, the excessive profit margins, including on shipping, multiply things a great deal.... The training to use it is totally tractable, I think, despite the reputation, but certainly more substantial than 3d printing.  The programming and retooling cost is significant even after much attempt to automate things, and with the current state of the art requires a lot of manual intervention, from trimming and putting a suitably sized block of stuff in the machine, to solving various little puzzles along the way, especially as you push to the limits of what is possible.  
+
+
+Schemes to allow the tool to resharpen its own tools are very interesting, but add to the cost and complexity still further.   It can’t make much of its own parts due to the geometries, materials and size involved, which means the cost to the community will remain high well into the future, seriously limiting the viral replicability potential, and therefore the real game-changing power.
+
+
+ And it is not at all a trivial development project, even though the technology is plenty old, partly because of the design for manufacture and the challenge of keeping the costs down.  It wastes a lot of material. It produces noise, dirt making it require housing, and consumes lubricants, etc.   It’s main apparent strength over mold sdm is higher tolerances, a wider variety of higher quality materials, it can be faster for smaller or simple objects, and higher ultimate certainty of success if the project gets enough attention.  And doesn’t go over budget.
+
+
+An open source mill turn capable of competing with typical market machines would be a big machine, easily costing $10k or more even after a lot of design tricks like polymer concrete are used, a cost that won’t go down over time.  The price (“cost”) of a workplace to store and use it is also a major problem, actually.  If you need a garage that’s another $50k or something, depending on location of course, after you really reckon all the details (including interest on the mortgage).  The software to do the programming is relatively sophisticated, overpriced in some cases, and requires a more powerful computer than most people have - so add a couple thousand bucks perhaps for one.
+
+
+Some more details on Mold SDM
+
+
+Considering, SDM, in contrast, it would also have some of these downsides.  But they are reduced, at least, on almost all counts.  
+
+
+I should clarify that SDM is a process that, like milling, can use different materials, but less like milling, you have at least two materials that need to be compatible in various ways, for example to be able to deposit them upon each other.  The deposited layers have to be well bonded at the interface.  Also, you need to be able to selectively remove them after, and they should stick to each other reasonably well during the SDM process, exhibit similar thermal expansion if there are temperature variations during deposition, and a few other things. 
+
+
+Given the substantial range of possibilities for the different materials, deposition and removal processes, it helps a lot to think in terms of compatible biads and triads. You need a biad, basically, a build material and a support material, or in mold sdm a triad, in which a mold is produced with a biad process, and then filled with a third material.
+
+
+  Trying to get to the finish line with at least one biad or triad before searching for others, sounds like a good idea.  At the same time, keeping an eye on the reality that the system will need to be adapted later to other sets of materials/deposition/removal processes. 
+
+
+
+
+The characteristics of sdm, with emphasis on mold sdm include: 
+* It can make a much larger geometrical range of parts.  This is a critical and hard to find advantage, as even most printing processes have major issues with this, especially the tolerances of the underside of parts, where support structures are often attached. In some areas, notably the interior of a mold cavity, the support structures cannot be removed, or the surfaces where they attached post processed.  Also the underside of threads, for instance.
+      SDM is one of the few approaches that does very well, there.  There are still limits imposed by the geometries and minimal sizes of the milling tools, but they are really not too bad, especially with a bag of tricks, like changing the order in which the different materials are deposited and milled away in stages, and layer height thickness.  This reality, and the bag of tricks, is one of the more important things to explain further, but for now suffice it to say that really almost anything you can draw on the computer, within minimal feature size limits a small fraction of a millimeter, it looks like you can make - with useable tolerances, like a thousandth of an inch over five inches.  More if we push it. That’s big.  That right there is totally world-changing, even if it was just plastic output parts.  The parts can certainly be improved through the addition of reinforcing fibers, and some carbon reinforced plastics are stronger than some aluminum alloys. 
+
+
+* It can make a larger fraction of its own parts, partly due to the larger geometrical range and relatively larger working volume compared with the size of the machine (reduced machine rigidity requirements, and margins for distorting and tool stickout and reach are responsible for a lot of this. When you go to actually program a five axis mill you realize how small the parts you can make in it are, especially if they have deep holes), reducing the cost to the community for subsequent generations of machine.  It makes a good replicating rapid prototyper, able to make a much larger fraction of its own parts than a reprap. It is the only system I have been able to find that can do this to anywhere near such a degree.
+
+
+* Depending on the materials used and deposition processes, it may fundamentally require less force and horsepower than milling, reducing cost and size complications.
+
+
+*  It can use a smaller variety of cutting tools that may last longer.  Since the material that gets milled can be soft, because it is not the final object material.  We could use cemented abrasive tools, so tool scanning or even dressing (reshaping an abrasive based tool) becomes more practical.  A rod of material could be sharpened like a pencil, allowing the use of small diameter cutting tool without prohibitive costs due to the short life of such tools. (That would just be one tool in the tool changed thigh, we still need an automatic tool changer).  Because the tool can be, generally, much shorter, that reduces tool costs in some ways as well, and should eliminate breakage. (it also concentrates wear on the tip of the tool, but in the balance, if the tool needs to go less deep into the material, that is good). There are similar tricks that can be employed with carbide tools, like removing the end of the tool to allow the use of the flutes higher up, like snapping of the end of an exacto knife.
+
+
+*  No fixturing complications, or planning issues with the order with which features need to be machined. 
+ 
+* The process is fundamentally better suited to full automation directly from cad files, because there are less problems associated with trying to push to the limits of material strength of the cutting tools, little puzzles involving fixturing, or the order in which different features are cut to reduce deflection or vibration, etc.  
+
+
+* There are some fundamental advantages that are interesting here; the time it takes to mill something, and the cost, goes up very fast with the size of the object, because the volume of material that needs to be sliced away with a knife blade goes up as the cube of the linear size.   This makes larger objects relatively impractical (although innovations here are pretty amazing), even if you can get the tool in there, which is another problem.  Plus you need a huge chunk of stock that can be hard and (very) expensive to get, especially in the desired material.  Mold SDM also suffers from this to some degree of course, but less so.  Less material, and much softer material, needs to be removed, with way smaller cut depth (how far the tool has to reach), and no fixturing challenges, allowing it to scale up to car chassis sized parts better.  There is no practical way you would mill a car chassis.  You don’t need to, but we still face the challenge of making it one way or another, through some laborious combination of processes.  This will reduce the amount and variety of equipment and retooling and planning etc to make a wide range of things, and that is very important.  
+* It is looking like some promising biads and triads might allow for the support and build materials to be fully recycled a great many times.  Bonded powders, for instance, fit the bill in many ways as good materials.  This would allow for highly efficient material usage, even for large objects.  The only excess material would be anything left in the sprue of the cast.
+
+
+That said, there are some challenges that need to be acknowledged:
+* Finding suitable biad or triad.  This is not exactly basic science, but there is nothing that can just be taken off the shelf.  There is a remarkable variety of inexpensive materials available on the market with useful properties, and we can draw upon the research that has been done for investment casting, other additive manufacturing of casts, etc. as the requirements are similar.
+* For mold sdm, when filling the mold the volume changes upon solidification are still a challenge, but they are reduced as compared with layer by layer addition.  Mostly due to the build up of stress that occurs during the layers process (which causes e.g. curling in FDM). There is also a huge body of high quality research, which gives us a good bag of tricks to use to render this problem tractable.  It is not trivial, to get good tolerances, at least.  There are some materials that are a shoe in, though, simply by having zero volume change, and pretty good performance, like some of the thermoset polyurethanes, including ones reinforced with glass or carbon fiber.
+
+
+Ultimately, the challenges start to look either substantial or minor, depending on how fast you insist on solving them, the tolerances you demand, etc.  But for a first version, which is still extremely useful, we could even just resort to material/deposition processes that have no volume change or whatever, allowing us to surely deliver at least something, quickly, even if the build times are pretty long.
+
+
+The volume change problem is so major it deserves a moment’s attention even here.  In FDM it is obvious: when you put the soft, hot plastic down, while cooling, it contracts.  For some stages of the cooling process, it contracts, but flows to some degree, relieving the contraction.  In others, it pulls on the lower layers, and in the end, the material is always in some state of being stretched.  This adds up over the subsequent layers, like people pulling on the same rope in a game of tug of war, leading to delamination and curling, yes, but more subtly, a deviation from the planned shape of the object.  Poor dimensional tolerances.
+
+
+Attempts to render this problem tractable do include computer compensation for expected contraction, but that is ultimately limited by predictability of the mechanisms, and cannot stop the stress accumulation.Even if the dimensional changes are compensated for, though, the state of being stretched or compressed which the material the object consists of is subject to, is a big problem.  It causes dimensional changes over time, as the material relaxes, as most solids do at least to some degree, and also reduces greatly the effective strength of the object. 
+
+
+ Internal stress is bad. 
+
+
+The use of mold sdm can allow the final material to not be produced in an additive manner, but put in as a liquid into a single void.  It may even be heat treated while still in the, quite rigid, mold, preventing distortion during treatment.  Although similar and new problems arise during cooling or solidification in this context as well, they are not as fierce.  That said, the use of the biad approach may allow the whole thing to be done at a higher temperature, for instance, so the material relaxes before the next layer is added, but there is no problem with it sagging in unsupported areas (since they are all supported).  You have problems machining a material in such a state though. Another possibility is to combine material which contracts with some which expands upon deposition, leading to no net volume change. There are many more possibilities.
+
+
+ Presently, I am thinking that the use of powders combined with a binder, which are pressed together so the particles touch before the binder sets, sound promising. Another possibility is to press the powders and subject them to very high frequency, high power ultrasound, causing ultrasonic welding at their interfaces.  
+
+
+Also, for now, to focus on the triad process. If we can make highly accurate molds out of such materials, then we will promptly be able to fill the mold with a wide range of excellent polymers without any further effort, including the polyurethanes which exhibit no volume changes and may be fiber filled, giving tight tolerances and high strength immediately.  If we focus on refractory binders and powders, they don't sound much harder to work with, except for abrasiveness, but zinc oxide and graphite are soft, and there might be more.(zinc oxide might have phase changes with elevated temperatures). Zirconia slightly sintered together is often milled with carbide and diamond coated carbide tools in dental milling and they seem to get reasonable tool life.  Then at least low accuracy metal casting is also right around the corner.
+
+
+There are a lot of potential approaches to grapple with this challenge and get to a good system, but it will take some grappling.  But it will be well worth it. 
+
+
+ Also, importantly, most of this doesn’t need to be done to get to the Mark 1, but can be left to later development; it is just important to know the possibilities ahead, to know how worthwhile the earlier development is.  I don’t think we will get too stuck.
+
+
+
+
+But why do we need this, again?
+
+
+You will hear, and I have read in books on 3d printing, that it doesn’t make sense to produce parts that can be ordered as stock parts.  But when you go look at the prices that at the end of the day, we are forced to pay, due to profit margins and the cost of rules like border restrictions that the ruling class imposes, actually the costs are totally out of range. 
+
+
+ It can cost hundreds of dollars to buy parts that are pennies to make.  It can take weeks or months to obtain parts that take only a second to make.
+
+
+        The point is how far away the on the ground reality that real people face is from the engineering-calculation cost of things.
+
+
+ If things are important, this capacity must be in our hands, or the price we are charged to access it will rise to meet the value of it, leaving nothing left for us; we pay everything it is worth, never getting any forwards progress, any surplus value.   That is rent seeking for you.  This is partly why despite massive advances in technology, we are still treading water every day to avoid basic stressors like excess heat and cold. We have a bad bargaining position.
+
+
+Secondly, even things like a pump of a certain capacity and type, which should be available, can be nearly impossible to source.
+
+
+We need to be able to make, finally and at least, homogenous objects of reasonable material properties, and little to no limitation on geometries, with good enough tolerances to match a lot of the products we see around us, and spend much of our money on.   We need all those thing together at once.  Both for direct use, and to enable grassroots technological development.  
+
+
+In mold SDM there is the so called primary, or build material, which becomes the mold, there is the secondary, or support material, which is removed from the build material to form the mold.  Then there is the tertiary material, the  final moulding material is used to fill the void in the mold.
+
+
+The idea of using the same sort of bonded powder based material used in investment (lost wax) casting, and milled with a low cost abrasive tool, or hopefully even just stock carbide, looks promising.  They are powders of e.g. Zirconia, Ceria, Alumina, bonded with zirconia or alumina etc. gels (long chain molecules or fiber like solid fraction) or colloids (small particles like spheres).  The gel is formed, powder mixed in, the mix applied in a layer, the water or other solvent evaporated or boiled off.  It is easier in several ways for us to apply a layer than in an investment casting process, because the layer is planar.
+
+
+ They can be mixed to adjust the temperature of coeffiicient to be the same as steel.  The particles are very small (micron sized) so the material can have a smooth surface after milling. It they may be relatively soft.  It may be a mixture of large soft particles and smaller ones, even if they all ultimately are bound aggregates of the same micron sized particles.   They are highly recyclable.  They can stand the temperatures of even steel casting without breaking down, a rare property.  They are not super strong, but some recipes found in patents give solids that are several times stronger than gypsum plaster.  They can be deposited with little shrinkage, although there is some while the solvent evaporates…that is a concern.  There is potential to reduce or eliminate this in various ways, like causing close packing before evaporation, or even supercritical drying, or using as large as possible a ratio of binder to aggregate (apollonian packing, for instance, the use of an optimal particle size distribution to reduce voids volume.  The larger particles could consist of the exact same bonded micron sized particles, prepared ahead of time, allowing the cutting tools to cut them reducing supply issues, improving recycling and a few other things).
+
+
+One drawback imo is the brittleness, another is the lack of water resistance (they can have some, though), another is compressibility (space between particles allows that. In some scenarios it may be useful anyway though, for instance to accommodate distortions during cooling of metals without breaking).  The binder systems need to not disturb each other, or previous layers.
+
+
+In the end, it is clear this is about finding a compatible triad, not fully general purpose materials, though; the lack of water resistance and brittleness, for instance, might be valuable during the removal of the material.  There will be no such thing as fully general purpose materials, although bonded particulates of highly temperature stable and reasonably non abrasive solid particles may have relatively broad applicability.
+
+
+A good support material may be a highly particulate filled thermoset polyurethane, maybe, which has no volume change upon deposition, and could be removed by heat and/or burned out (reacted with oxygen).  Or some kind of low expansion meltable material, filled with solids, may be practical.  Wax, or even a very low melting point metal (metals have lower thermal expansion coefficients and there are some alloys for casting that have low overall volume change, but they can still be boiled off). If the process proceeds at a temperature close to its melting point, the contraction from thermal expansion is also minimized, and the material will relax as the process proceeds. Because the layer is planar, the material does not need to flow particularly well.  We could force it into indentations and spread it across the surface even as a paste.
+
+
+If course it would be nice to do everything at room temperature, with user friendly pastes.  Probably something like it can be achieved. The disruption of previous layers is a concern. It has to become solid and not return to liquid when exposed tip the same solvent or temperatures etc.
+
+
+ Metal might be electro-peened to remove the stress at each layer (a pulsed electromagnet induces a current in the metal surface, causing a repulsive force much like the impact of the spherical balls used in shot peening, but without affecting the brittle ceramic nearby).   The use of an alloy that expands upon solidification with a filler that contracts upon the relevant temperature change, could work.  Some options allow most or all material to be recycled.
+
+
+          I have been making notes on this, but more research is needed; at this stage, the most critical thing is to know there are bound to be options.  Again, the bag of tricks expands, and ways to make the problem tractable become apparent.
+
+
+The final material can just be zero volume change thermoset polyurethane, to start with.  Another remaining challenge is removing the mold material, but it may be a relatively weak, brittle solid that returns to a liquid or paste or gel when soaked in water.  Ultrasound has some promise to break up material as well.
+
+
+A remaining concern is small amounts of material stuck to the object.  Release lubricants can probably solve that. With casting, the prior art indicates this occasionally happens in investment casting, and a common solution is to dissolve the ceramics in certain strong acids.
+
+
+There are still uncertainties that will take on the ground experimenting, like how well the materials will stick to each other, if they might chip during milling, or whatever.  Layer cycle time might be an issue with some of these.  To do some further research, then to order a bunch of suitable materials and get on with some good experimenting would surely give results, though.
+
+
+Some further tricks bear revealing to show more of the promise:
+* Instead of trying to produce a thin shell of the bonded powder material, it may be a block with a cavity in it, including a generous margin around the cavity.  This causes there to be a large quantity of reinforcing material during the molding phase.  This allows the use of a relatively weak build material, yet give a mold of sufficient strength.  Since the material is highly recyclable, consumption of material is not a problem.  Since the material is deposited as a planar layer all at once, the layer cycle time is not much or any increased by this extra material.   To further increase strength and and allow e.g. High pressure injection molding, although there is not a pressing need for high pressures as the mold can be preheated to slow plenty of time for flow, the block could be slightly tapered, and then placed into a precisely fitting thick walled container.  This would allow some serious pressures inside the cavity without requiring a strong build material.  It may also have applications in preventing distortions during heat or ultrasonic treatment of metals.
+
+
+* Sometimes it is the build material that is machined, sometimes it is the support material.  This allows underside surfaces to be reached - so called undercut surfaces, which are otherwise impossible for the mill tool to get at.  You could even do some things like machine very thin walls by doing multiple deposition/removal cycles per planar layer (thereby engaging in a short of horizontal build process)
+
+
+* The use of hydrostatic bearings throughout and other tricks will allow the machine to make a large fraction of its own parts, and also allow higher accuracy at relatively low price for subsequent generations. Right now, designing a machine that has all kinds of internal flow channels in it to allow for the use of hydrostatic bearings quickly leads to manufacturability problems, and you are faced with exactly one of the main problems the machine is so badly needed to alleviate:  the cost of using anything other than off the shelf parts, which are still quite expensive and not exactly what you want, is too great to even try, it would blow the budget immediately.  So it’s funny how fast the need for the machine is noticed during the actual development of it; this is clearly an important, primary problem to be working on.
+
+
+* Especially for later generations, the approach of making a machine that exhibits a high degree of repeatability, which is then calibrated and imbued with accuracy using a software based compensation table, may improve the cost to performance ratio, and eliminate concerns about loss of accuracy with subsequent generations.  This is in contrast to the conventional approach of trying to build the machine out of highly accurately made parts, all highly straight and square and moving in a linear way, and then just mostly assuming it is accurate, and will remain so after assembly. Such an open loop approach requires parts more accurate than the machine can make.  The closed loop calibrated approach allows higher accuracy that the constituent parts (excluding the calibration apparatus, unless it is based on optical measurement approaches or something).
+
+
+* It can be expected to be possible to perform annealing, stress relief or hardening heat treatments on the material while it is still in the mold, which is quite important for getting good material properties. 
+
+
+Is this escaping from slavery, or just becoming better slaves for the masters?
+
+
+Because if the latter, that implies they will claw back any excess we produce for ourselves anyway, or allow a few of us to get ahead, but no one else.  Which is exactly the story of how we have such advanced technology around us everywhere but *still* are faced with such challenges just to avoid basic stressors like cold, heat and poor quality diet. 
+
+
+This whole thing is deeply political, by which I mean power relationships, not the joke which is electoral politics.
+
+
+But fundamentally, the closer we are to getting what we need without bargaining with the ruling class, the stronger our bargaining position will be where we do deal with them.  Filling in this gap between thought and physical reality is clearly useful.
+
+
+Sometimes a project like this seems to me like an undu detour to getting quality housing, or food independence and things we really need like that.   Especially when it is clear that 90% of these problems are caused by the power imbalances in society and the discretionary behavior of the wealthy class, not the lack of powerful tools and equipment kicking around.  Certainly, in many ways there is even more promise and immediate, accessible potential in improving our collaborative methods, and organizing to improve our bargaining power, and this should never be forgotten.  But people are working on that all the time, whereas there is a relative vacuum or attention directed at infrastructural, foundational technological improvements.  
+
+
+When we proceed to solve “challenge of nature” (and by nature I don't mean forests etc, I mean things like cold, communicating over long distance, etc. rather than predatory people) problems more directly than by wading through the morass of the existing supply chains and power imbalances, we promptly bump into a whole array of problems that, it becomes clear, are part of the foundation that causes these problems to remain so stably, intractably unsolved.  To target the particularly intractable roadblocks that lie on the path to a better place, rather than perpetually trying to soldier on despite them, is in order.  The ability to make practically real even modest objects of homogeneous materials lies near the beginning of success upon these subjects. 
+
+
+The usual approach in open source hardware is to try to soldier on, whether by repurposing things bought at Walmart, trying to figure out to make useful things with poor tolerances of the parts, or trying to return to century old technology.  I believe much more promise lies in leapfrogging, steering technology to a better place, circumventing excessive profit margins by reaching around, drawing directly from the knowledge and technological base with a relatively short and direct path to what we need, and other approaches.
+
+
+Even more of a low hanging fruit, to me, is improved collaboration and thinking and decision making as a group of people.  This project still fits into that, though, as something to focus on which is itself also remarkably worthwhile.  The opportunity to use it to catalyse something with even more earth shaking potential through development of the manner in which people work together down here in the working class, is even more interesting.
+
+
+From a process standpoint, this approach combines the greatest strength of machining - relatively accurate, smooth surfaces - with the core underlying advantage of additive manufacturing - which is that the upper layers are only added later, after the lower layers are finished, so that you can reach the lower layers to work on them.  This leads to much of the advantages that additive manufacturing has.  The drawbacks come from other places.  Things like net cost and processing speed, divisibility of capital, etc, those vary greatly depending on the particulars of given systems in their ready to use state, but these two things are close to fundamental.
+
+
+Lastly, it can provide high divisibility of capital, that is, a relatively low price tag per quantity of equipment needed to make a wide range of things, at at least some non zero rate of production.  This actually encapsulates a lot of the other supposed advantages of (the more interesting varieties of) 3d printing that are thrown around, and gets closer to the truth of what we are after.  Especially when you include operator training time as part of the capital. And the relatively low labor input and retooling cost.
+
+
+This will lead to a lower price tag for objects we consider producing with it vs. through other means.  And I say price tag rather than cost, because the idea of cost has too much baggage - the reality is that the prices we are faced with paying for things includes a lot of unproductive rent-seeking profiting, and to write this off as “cost”, refusing to look further back up the balance sheet as if it didn’t matter, doesn’t work very well to tell us the way forwards.  Put blame where it is due, or there will never be change.  Writing prices off as costs avoids blame.
+
+
+For the larger scale, this is not even so much about cheaper products like what we see around us, but radically different objects that the ruling class will not allow us to make otherwise; free of planned obsolescence, vendor lock in, undesirable fuel types, less encumbered by IP stuff.   Suitability for the real purpose of advancing our well being instead of being farmed by the rulers, basically.  A production process that does not entail enabling and worsening their enslavement of others, planetary environment destruction, things like that.
+
+
+This in turn will allow the greatly increased viability of other hardware development initiatives, including bringing a lot of previously unviable options into the viable zone.  The cost difference may be cents vs. hundreds or thousands of dollars for a single part of a single prototype easily, so it is not about saving some bucks, but a whole world of viability and real motion into the future vs a desert of opportunity, stagnation.
+
+
+There is a time to stand on our toes for a hasty reach up, and there is a time for foundation building.  This is more of the foundation building type of thing; they destroy our villages and equipment, they exile us, blow apart our communities (including eco villages), but they have a harder time taking our knowledge away.  The development of the knowledge of how to make homogenous objects in a way that is powerful, flexible, and difficult for them to control and destroy or wall off and charge, charge charge for till it’s not worth it any more, is long due.  The development of a proof of concept Open Source Mould SDM system, even a basic one like the Cupcake reprap, would herald a very large and interesting change.
+
+
+I envision a thingiverse filled not with useless trinkets, but pumps, complete or nearly complete engines, superior quality cpap machines or other medical devices, bicycle and vehicle parts, shoes, electrical connectors, mechanical tools like socket wrenches and most of a cordless drill, all kinds of useful things.  And for what cannot be produced directly, the upstream production equipment needed to produce it maybe be made much more possible, at least.  I think that when people acquire the ability to make truly useful things, not just depressingly useless trinkets that cost way too much, the quantity of design effort, already present in such amounts seen on shapeways, thingiverse, etc, will explode enormously.
+
+
+Ultimately, if we look into our crystal ball, the hypothesis is that 3d printers “will develop”.  “The technology will advance”.  For those of us who understand the engineering, we see where the output capabilities of the system need to go.  Sooner or later, a system that has the sort of capabilities I talk about here must be developed, if the excitement around printers is to be realized.  And if human development continues long enough, wouldn’t it? Some kind of fabrication machine that can make whatever is on the computer screen must come to be.  Well, this perhaps is it then, the next thing around the corner that will happen sooner or later, but we need it to be sooner.  If left to where FDM, for instance, came from, it would take decades at least.
+
+
+ An important question: What sort of thing could you make with mold SDM, and what sort of thing do we want to make?  What we spend the most money on is the obvious starting place to consider what we want to make, but it goes well beyond that.  We want radically different things, really.  But even these things are likely to for the near future at least, consist mostly of certain elemental building blocks, which we do know.
+
+
+Things an SDM system could produce, with a suitable triad or biad process, which may be different in each case.  Some might take more than one triad:
+
+
+-Linear bearing (hydrostatic)
+-Hydrostatic leadscrew
+-Engine block.  Surface finish?
+-Cam and shaft
+-Piston ring. Surface finish?  A companion polishing process with so called non abrasive vibrating finishing is relatively cheap and easy while retaining good tolerances.
+-A journal bearing - not clear, it depends on the surface finish I think.  Also the materials. A big one, yeah.  Maybe sintered ceramic ones through gel casting.
+-Gears, gearboxes - not a perfect gear with hard outer surface and softer inner, not with perfectly smooth surfaces, or the journal or rolling element bearing they rotate around. Plastic or metal.  Again a companion polishing process would help.
+
+
+-Electrical connectors? Co molding would help. You could do a sort of manual co molding.  The metal parts can be made, then placed in a second mold, and polyurethane poured around, the mold closed and allowed to set, then the build material removed, and the connectors cut apart.  A lot of work for one connector, but if you make a hundred at once maybe.  An array of ten by ten, sure.  Nickel plating could be employed; more work, and specialized materials, but it is valuable to know is is within the range of diy.
+-Laptop case, hard shell. Or rubber or foam.
+-Pulley - plastic or metal
+-Metal wire.  The removal of a long column of support material might be hard in some biads.
+-Gasket - there are a lot of moldable polymers that are suitable.
+-Fasteners.  Nuts and bolts, screws, nails.  The conventional wisdom is that it makes no sense to make these, but actually they can be quite expensive, clearly overpriced, hard and expensive to source, and an enormous number of them can be fit into a print volume. 
+
+
+-Wrenches, pliers, hex keys, wire cutters, socket wrench. If steel can be cast, yes.  But the hardening of the steel is not clear.  These do not need to be accurately made, so hardening can be done after, though, without too much concern about distortion. So pretty much yes.  The material properties are much more a matter of the composition and heat vs time treatments than cast vs cold rolled, or whatever.  So we can cast in tool steel and harden it thigh heat treatment, and that should work well.  Most such tools are forged anyway, which gives similar results.
+
+
+-Thin walled stuff like a muffler.  Yes, if the molding process is suitable, for example a temperature controlled oven with full preheat of the mold, and maybe done under vacuum, so the fluid can flow into the large thin walls.  There would have to be the odd hole in the side of a thin walled tank like object, so the interior mold sections would be supported, of course. Similarly for a tubular object.  Also, removal of the support material from thin sections would have to be tractable somehow.
+
+
+-Hydraulic motor. Tolerance might be less than perfectly desired, not clear.  You could certainly make a working one.  Ceramic bead non abrasive vibratory polishing could give sufficient surface finish. The rubber seals, see gasket above.
+
+
+Maybe you could make part of:
+-Structural Cable like aircraft cable - like a thin walled object, it would require a high quality casting process, to allow the fluid to flow through long narrow channels to form the constituent wires of the cable, perhaps under vacuum, again.  You might have to make a widget to use to assemble the wires into cable after manufacturing the wires separately.  The possibility of defects in the wires might be an issue.
+-Cordless drill.  Not the battery of course. A good one, btw, Better than storebought, not inferior, and with no parts sourcing. Multiple triads, especially if the motor is included. Not a permanent magnet. We could tolerate lower energy efficiency of using different motor types, or the use of different magnets.  The rare earth magnets are unnecessary I think, they help with torque but they are conductive.  A higher gearing ratio is fine.
+-Stepper motor. The use of e.g. Uninsulated windings and plastics which are loaded with ferromagnetic powders would make this easier. Of course again the bearings could not be rolling element bearings of high quality.  Hydrostatic bearings might be used, or sintered ceramic bushings, which have relatively long life and are good and widely used in small motors. Or we can just submit to stocking some rolling element bearings, obtained directly from the manufactures at more reasonable cost.
+-Crankshaft for an engine - this requires a level of surface finish which is very high, for it to last a while, at least. You would probably want a vibratory finishing step in the manufacturing process after mold sdm.
+-Brushed or brushless electric motor - again, the challenge of printing coils and insulation already wrapped around a suitable armature is essentially the co-molding problem, but with high temperatures of melted metals to compound things. Also you want the coils to be dense, with minimal space taken for insulation, which means small gaps.   Typical brushless motors don’t actually have that many windings, though, so winding it by hand is totally practical.  See the 600 w 3d printed brushless motor, which gets 80% efficiency (which is pretty good for an electric motor)
+-Spark plug, glow plug.  Requires gel casting or something for the ceramic.  The metal part could be screwed together with it, and a metal to ceramic seal used, maybe a soft material like copper but that is not really necessary probably, steel is still malleable enough of the gap is small enough.
+-Carburettor - the small holes involved might be pushing it.
+-Shoes.  No fabric, though. Elastomers for the sole, yes.  I would like to avoid discussing shoes made out of solid polymers, for instance, because they would probably end up inferior shoes (not breathable, less strong, heavier, the rigidity is generally undesirable etc).  To discuss such second rate product production is less valuable. 
+
+
+-Clockwork like mechanisms.  Useful for drug pumps, servos, whatever.  It would allow a lot of design freedom here.
+
+
+-Having recently been stuck needing a hydro excavator, which is basically a giant vacuum cleaner+ pressure washer, and a small clamshell shovel, I would like to note that it appears that with a larger format machine, the custom parts involved in most of such a machine could be made, with the right triad.  And better yet a machine which suited my purposes even better.  And even with just one triad with some plastic, not even fiber reinforced, the most important and otherwise impossible parts like the impeller, would be easy to make.  There is no other way to make such relatively large parts even from plastic.  It would cost way to much to print, or machine.  To machine a mold and fill it may work, but it would still cost thousands of dollars to have an object that size custom machined out of wood, even. Not just because they charge $200 an hour either, it does take a lot of planning and figuring out and cutting tools and wood, and there is no one in the business locally ding that, because it is too niche (although an interesting process), so add shipping. If the cost to performance and applicability to different materials were broader, a local shop might be I the business, cutting shipping and profits margins.
+
+
+-Syringe pump, there is that interesting document estimating the economic value of an open source printable syringe pump design.  The author excluded shipping costs, I noticed, in the supposed cost of the parts, though, which is a problem.
+
+
+-An electrical switch - multiple components.  Produce the parts in separate batches and assemble.
+
+
+-Electrical wiring.  By printing a coil of wire, and  dipping it in a suitable polymer or ceramic slurry and then firing it to coat the wire, maybe.  Or a co-molding process; essentially a quad of compatible materials is needed for co-moulding of two materials.
+
+
+-Electrical connector.  Again, sort of a comolding application, but if you are willing to glue some parts together, made in different batches, you could do it without co-molding.  No nickel coating or anything, though.  It may be solid nickel or some other suitable material unless we want to complicate the process with a separate nickel plating step.
+
+
+-A tire.  Again, there are moldable elastomers, but the fiber reinforcements etc. might be a problem. This kind of comolded object is a harder problem.
+
+
+-Larger objects like furniture.  Not until a larger machine.  As mentioned, though, the process is relatively well suited to making larger objects without additional equipment, compared with other 3d printing or milling approaches.  Thermal expansion becomes more of a problem at larger scales, but it might be tractable to  furniture or vehicle chassis sizes. Plus furniture has low tolerances.
+-Bicycle frame, with a larger machine.  The reality is that such rolling element bearings are not accurately shaped anyway during most of the life of the bike, so on this case you could sort of get away with making the rolling element bearings. Especially if they were polished as mentioned above.  If they were not polished they might not last very long.
+-lower quality optical elements.  The transparency of the glass might be a problem. It can be and often is injection molded. It can be polished after.  Even 3d printing can be used for lenses of low quality.
+
+
+No:
+High quality rolling element bearing - requires too much accuracy,  What about the machines needed to make rolling element bearings?
+
+
+High quality optical elements.  Looking at the typical production methods would reveal more about how much it would help with the upstream production.
+
+
+Textiles - and these play an important role in our world.
+All things that require chemical manipulation, and electronics, of course.  Would help with the production equipment, but not immediately, as the materials are again a bit unusual in many cases.
+
+
+To address the subject of printing living tissues, objects with functional gradients, fully assembled assemblies, micro scale objects, and other possibilities that are on the list of reasons to be excited about 3d printers, frankly I don’t think those are relatively important.  Not compared to the bread and butter of, at the very least, homogenous objects of high tolerance, wide geometric range, and strong materials.  That is really where the great bulk of the value is.  To compromise on those three output properties in order to pursue, say, functional gradients or exotic materials, does not make sense except within the world of the ruling class, who already have everything else.   We hear about these things because they are glamorous something, not because that’s where the value is.
+
+
+Perfect hollow objects, foams or honeycomb structures are a little more interesting, but not an emergency.

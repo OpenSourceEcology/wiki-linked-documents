@@ -1,0 +1,18 @@
+Title: Power Supply Presentation
+Source: https://docs.google.com/presentation/d/1Y1zsd6oYwKa1JdSXy3bzswW5YfVC6J6c6HS8PW8RtUk
+Linked from: https://wiki.opensourceecology.org/wiki/Miles_Log
+
+Arduino Power Supply
+
+Fuse: FUSE GLASS 1A 250VAC
+Cac: CAP FILM 10UF 5% 400VDC
+Cac discharge resistor: RES 1M OHM 1/4W
+Bridge rectifier: RECT BRIDGE 2A 40V
+Filter capacitor: CAP ALUM 680UF 10% 10V
+Output zener: DIODE ZENER 9.1V 5W
+Voltage reference: IC VREF SHUNT 4.096V TO92-3
+Voltage reference resistor: RES 5.6K OHM 5W 5%
+Total cost of components ~$10 + shipping
+
+Reducing voltage with capacitor might be inefficient(will prototype to see how hot it gets) but this isa low power circuit so it may be negligible
+Prototyping without voltage reference at first(simpler and store didn’t have component in stock)

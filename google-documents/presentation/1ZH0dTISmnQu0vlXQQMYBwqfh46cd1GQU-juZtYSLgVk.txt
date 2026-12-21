@@ -1,0 +1,97 @@
+Title: Simplified Universal Axis
+Source: https://docs.google.com/presentation/d/1ZH0dTISmnQu0vlXQQMYBwqfh46cd1GQU-juZtYSLgVk
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v20.04_BOM_Optimization; https://wiki.opensourceecology.org/wiki/OSE_Lesson_-_Universal_Axis; https://wiki.opensourceecology.org/wiki/Universal_Axis_v20.07_Conceptual_Design; https://wiki.opensourceecology.org/wiki/Universal_CNC_Axis
+
+Bottom Base Detail
+
+vs.
+
+Needs to be fixed to frame so it doesn’t slide laterally
+
+Note set screw holes already have a chamfer.
+Screw threads in through bracket piece. Use 25 mm m6 bolt, which threads in 7 mm. 
+This works for mounting axes on vertical members as well
+Bottoming out of Carriage still needs to be addressed. Solve by autoparallel piece:
+M6x10mm Set screw fixes plastic to frame so it doesn’t slide sideways
+carriage
+
+
+D3D Pro - Axis Frame Mounting - Design Rationale
+
+Holes in top bracket for spool holder
+Second set screw for motor piece for spool holder
+Bottom bracket has screw go in from front, not bottom. Reduce holes so they allow self-threading for 6 mm bolts - which means we can bolt through or thread through
+Chamfer bottom holes to allow easier threading
+Chamfer holes to allow easier threading
+Bracket and overall axis holds tight by securing the 2 top screws
+If standard motor piece is used, then carriage must be lifted accordingly
+Monolithic, specialized carriage with bed bracket
+Make belt holes symmetric
+Why was idler moved down in new version?
+
+Initial Results
+
+
+Initial Results
+
+End Pieces have thread-in plastic, no nuts in nut catchers. Use chamfer for holes, so they are easier to thread.
+Latch has choice of 3 bolt holes. Belt holes need to be wider, they come out too small.
+Set screw is right next to motor, move it away 1 mm.
+Idler OK.
+
+Simplified Universal Axis Slide 1
+
+Goal: Build simplification of D3D Universal (and other printers)
+
+Issue: Clamshell is typically 2 pieces + 4 bolts + 4 nuts. 
+Simplify from 10 pieces to 1 piece
+5x+ part count reduction.
+Unique part count is reduced, and overall part count is reduced significantly.
+
+Solution:
+Make monolithic pieces instead of clamshells
+Account for insertion of inner components
+Use set screws to fix rods and bearings - 6 mm x 10 mm set screw is already used in GVCS
+Or avoid set screws and dab a little crazy glue
+
+Motor Side
+
+
+Transform nut catcher into a thread-in nut-catcher - meaning 4.7 mm plastic hole at 30 mm separation
+Add set-screw hole
+Function of 6 mm hold is mounting only, not clamping of 2 clamshells.
+
+Simplified Universal Axis - Idler Side 
+
+Goal - Simplify Idler Piece
+Old - 3 bolts, 3 nuts, 2 clams, 2 bearing
+10 pieces
+New - 1 clam, 1 nut, 1 bolt, 2 bearing
+5 pieces
+Notes - light duty nut catchers: only plastic; fine for most applications with 6 mm hole
+Goal - Simplify Carriage Piece
+Old - 4 bolts, 4 nuts, 2 clams, 2 bearings
+12 pieces
+New - 1 clam, 1 nut, 1 bolt, 2 bearing, 2 set screws
+5 pieces
+Notes - light duty nut catchers: only plastic; fine for most applications with 6 mm hole
+Symbolic diag of MVP
+
+
+Simplified Universal Axis - Carriage Side
+
+Goal - Simplify Carriage Piece
+Old - 4 bolts, 4 nuts, 2 clams, 2 bearings
+12 pieces
+New - 1 clam, 1 nut, 1 bolt, 2 bearing, 2 set screws
+5 pieces
+Notes - light duty nut catchers: only plastic; fine for most applications with 6 mm hole
+Belt hole
+
+Belt hole
+
+Bearing Hole
+
+Bearing Hole
+
+Cover piece with 2 bolts

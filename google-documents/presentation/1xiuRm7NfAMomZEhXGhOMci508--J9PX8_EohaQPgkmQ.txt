@@ -1,0 +1,147 @@
+Title: Dev Team - Mar 20, 2018
+Source: https://docs.google.com/presentation/d/1xiuRm7NfAMomZEhXGhOMci508--J9PX8_EohaQPgkmQ
+Linked from: https://wiki.opensourceecology.org/wiki/March_2018
+
+OSE Dev Team Meeting Agenda
+Tue Mar 20, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - D3D PVC frame drilling jig. Biodigester, Earthquake walls
+Midwest RepRap Festival
+Jon - D3D 
+Michael - wiki + varnish integration
+Ruslan - 
+Abe - Power Cube
+Lex - assembled Prusa i3 mk3
+Task Allocation
+Note taker
+Meeting Maintainer
+Embed meeting on Dev Team Log
+Insert current Effort Graph
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+Notes
+
+http://opensourceecology.org/wiki/Biodigester#Build_Documentation 
+Biodigester Work - Toilet Macerator Pump
+
+Got gas?
+Inlet
+FreeCAD
+
+D3D PVC Frame Drilling Rig - Wiki
+
+
+
+Stephen Jig for PVC drilling. Issues:
+Requires bottom Vee
+Requires back stop
+Does one hole at a time so multiple holes 
+                   must be measured
+Does not locate holes on frame itself 
+Concept
+Use Jig like Stephen - but modified
+Work with 1” PVC as a start - for 12” print bed versions 
+Note: ¾” is also quite valid for “D3D Mini” with 8” bed
+½” may be valid for “D3D Micro” - 5” print bed for tiny parts such as precise fittings.
+Engrave OSE Logo with OSE D3D mini laser cutter
+Modified Jig 
+Drilled after frame is made
+PVC
+Correct spacing for nut catchers
+Uses corner piece as a stop for locating Drilling Jig
+corner piece 
+Jig
+
+Earthquake Construction
+Basket Construction
+
+CEB Wall
+Mesh
+Mesh
+Ties
+
+D3D OHIO - Takacs Log
+Made a new CAD drawing using simplified Models
+Still more work to do - need to add extruder (in progress) and adjust all axis so that extruder hotend can travel over full 12” bed (Certainly need some more space on the x :D)
+http://opensourceecology.org/wiki/File:D3DOH18.01_V0.2_FULL_ASSYM.png
+3D printed parts are being shipped by steven. I’m fully stocked for the build once I “know my cuts” with all parts
+I’ll use my mk8 (figured out extruder steps finally) to print the i3 Extruder.
+Did a bit of documentation work and clean up on 3D3.
+Heavy work this week at day Job, may not be able to make meeting. Avaiable after 21:00 EST anyday
+Issues:
+Thoughts on merging the timing belts? How will I fuse these after cutting to proper length? I’ve found some internet solutions would like to know ours (thinking ahead to build) 
+
+
+Prusa i3 mk3 - Lex’s build - P.I.N.D.A. height sensor
+
+Prusa i3 mk3 - Lex’s build - Print Quality (mm)
+
+D3D Workbench - Frames Work
+Install OSE piping workbench
+Install OSE 3D3 workbench
+
+$ mkdir ~/.FreeCAD/Mod (don’t make dir if already exists)$ cd ~/.FreeCAD/Mod$ git clone https://github.com/skaiser/D3D-Printer-Workbench.git
+Use instead:
+$ git clone https://github.com/krenzler/D3D-Printer-Workbench.git
+$ git clone https://github.com/rkrenzler/ose-piping-workbench.git 
+
+
+
+
+Comment (Ruslan): I replaced drop-down  lists through  edit fields and selection dialogs. Now all the dimensions are visible.
+Steps 1-4 work:
+Step 3 for corner name is not transparent
+Should be labeled by inch size - not part numbers.
+
+
+Ruslan Log - T Slot
+3D Printer status: I am still choosing between PVC-frame and T-Slot-profile frame. Costs 32.00 EUR (40 $)  /  51 EUR (63 $) - 
+Our system is not designed to mount into T-slot, but into regular bolt holes
+😞, but it is OSHW 😀 and can be modified.
+Can you show
+What are the advantages of particular PVC sizes?
+The larger the size - the stronger. We are determining if ¾” is good enough for the 8” print bed, and 1” for the 12” print bed
+Why 12” bed? What we need it for?
+You can print about 2x more per print, so it’s 2x less labor to print. For production printing, this matters, for hobby printing, it doesn’t. 
+You can print objects 2x the size.
+What are the large objects, we need to print?
+What about environmental properties of PVC?
+They suck if you burn PVC, otherwise, it is fine. It can be recycled in 3D printing, there are PVC filaments.
+Reevaluate advantages of PVC frame
+Lowest entry barrier option based on cost and effort
+But what about Quality? Do we have some tests?  A good tool makes working enjoyable.
+Initial tests only. Jon is testing, and I’ll be testing at home. Plus, see THIS
+T 
+slot
+axis
+
+Tslot mounting - 
+
+OSE piping workbench
+
+Current task:
+Integration of the Flamingo-workbench
+First task is to create Flamingo pipes and tees to use Flamingos placement and rotation tools. See dialog with the author of Flamingo
+https://github.com/oddtopus/flamingo/issues/6
+
+Workbench download and install:
+https://github.com/oddtopus/flamingo 
+
+Ruslan’s priority: Integrate Flamingo with Piping Workbench
+
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+
+Power Cube - Abe Log
+Welding inside of PC tank. Google Drive pictures.
+
+Michael Altfield Log 
+osemain post-migration optimization
+staging mediawiki + varnish integration

@@ -1,0 +1,376 @@
+Title: Tractor Design Guide
+Source: https://docs.google.com/presentation/d/1iUqyPbil4284FwcwQP0VMUbrjtJJpBB1uab9QnHwn3Q
+Linked from: https://wiki.opensourceecology.org/wiki/Bulldozer_Industry_Standards; https://wiki.opensourceecology.org/wiki/Tractor_Design_Guide; https://wiki.opensourceecology.org/wiki/Tractor_Industry_Standards
+
+Produced By:
+Marcin Jakubowski + Add Your Name
+v20.10.15
+
+
+Tractor Design Guide
+How to Produce Tractors and Heavy Equipment with Open Source Modules
+
+Table of contents
+
+Unique Value Proposition
+Design Pattern Language
+Relevant Machines
+Admissible Tooling
+Admissible Parts
+Calculations
+Power Units
+Basic Design - Drive Train
+Frame
+Universal Rotor
+Hydraulics 101
+Remote Control and Automation
+Economic Analysis
+Productization
+
+
+Notes On Using this Guide
+ABOUT: This guide teaches you how to design tractors and related heavy equipment. Design guides teach one how to design various products and derivatives - not just one single product. This can be applied to any of the  50 Global Village Construction Set machines or products in general. OSE will be producing design guides for all of its machines. Our goal is to teach average individuals about design so that technology becomes appropriate. We believe that this can happen by creating a technically literate public.  The intended audience is anyone interested in creating a more democratic society, based on distributed production.
+
+
+
+
+
+
+
+
+
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org 
+
+TED Talk Link
+
+Unique Value Proposition
+OSE offers a construction set approach. 
+Engine units snap right in for ready scalability from 1 kW electric to 190 hp
+Completely modular design that can be implemented at budgets from $1000 and up with common, off-the-shelf parts.
+Electric generator can be used for a hybrid electric-hydraulic drive train
+Track drive units scale from a single one at 3000 or 9600  pounds of drive at 19 hp to  40 or 60 thousand pounds of drive force at 120 hp. 
+Interchangeable drive system can switch from tracks to wheels including dually 
+Hydraulic pumps are swappable via a quick-connect system.
+Cabs, track unit, frame units are switchable, and implements mountable to build anything from a walk-behind tractor to a 30 ton pullbar force bulldozer.
+Because the design is modular, this offers 10 year appreciation as opposed to 10 year depreciation - the produc improves with time.
+Remote controls can be implemented with simple joystick controllers and solenoid valves at $100 each, or automation can be implemented using Ardupilot, which also allows for logic scripting in Python. 
+Distributive Enterprise-friendly open source business model for production and services
+TED Talk Link
+
+Design Pattern Language
+Process
+Ideation - concept
+CAD
+Modular Breakdown
+Industry Standards
+Calculations
+Quality Control
+Crowd Collaboration
+Training
+Build Procedure
+Iterative Development
+
+Documentation
+
+Test-Driven Development
+
+Engine
+Power Cube
+
+Frame and Structure
+Cylinder
+Universal Rotor
+Hydraulic Motor
+Cooler
+Pump
+Solenoid
+Filter
+Breather
+Fittings
+Hydraulic Quick Coupler
+Check Valve
+Valve
+Hoses
+Pipe
+Controller
+Pump Mount
+Strainer
+Wheel
+Shaft Coupler
+Building Blocks
+Clamp Coupler
+Bearing
+Sprocket
+Chain
+Fan
+Clamp Collar
+Shaft
+Bushing
+Nut
+Bolt/Thread
+Tracks
+Seat
+Arduino
+Ardupilot
+Joystick
+Processing
+Etc for automation
+
+Relevant Machines
+
+Admissible Tooling
+Basic Workshop
+Includes acetylene torch, MIG welder, drill, 5-15A grinder, and abrasive metal cutoff saw + hand tools. 
+Costs - US$1-2k 
+Allows for fabrication of tractors, CEB press, heavy equipment
+Advanced Workshop
+Add CNC Torch Table - automated cutting
+3D Printer in metal - MIG on Universal Axis gantry
+3D Printing and plastic recycling (Shredder) - allows large-scale plastic parts (seats) and rubber (tracks, tires, o-rings) and structures (building materials) using the Universal Gearless Extruder
+CNC circuit mill - making related circuits
+Automation - remote control, GPS control via Universal Controller 
+
+Hydraulics 101
+Prior work:
+Hydraulics 101
+Use vBOM to explode hydraulics designs out to every single part, such as 
+
+In the simplest case, a hydraulics supplier such as Surplus Center is your design guide - pick and choose your components
+3D printed belts and geardowns are good for up to tractor-grade drive (15,000 in lb with heavy 3D printed belts)
+Recycled TPU Resources are important here
+3D Printed accessories such as seats 
+3D Printed rubber - wheels and tracks
+3D Printed bulk metal steel structures such as sprockets or couplers via WAAM
+Any easy to source, off the shelf parts such as stock steel, Hardox, bolts, couplers, engines, and more
+Eventual transition relies on moving to open source, CNC machined engines and hydraulics, and solar hydrogen drive systems based on water as the working fluid for lubrication and drive, and a hydrogen source
+Admissible Parts
+
+
+
+Water-Based Hydraulic Drive - Calculations
+Radial piston engines have the advantage of compact form for large cylinder area for good power density and stackability. This could lend itself well for fluid power using water.
+Radial hydraulics are modern technology, and lend themselves to 3D printing at lower pressures.
+According to first principles, water-based hydraulics with 3D printed plastic cylinders can produce torques at a level comparable to industry standard hydraulic motors.
+
+Basic Calculations - 3D printed hydraulic radial engine with steel crankshaft.
+Use 200 PSI water via water hose. Pumps available? High pressure pumps like hydraulic pumps but made of stainless steel may need to be developed.
+
+Lower pressure can be obtained with a 50 gpm trash pump, but 200 psi at high volume may cost more. Trash pumps are not particularly efficient.
+
+Take 2” diameter cylinders. Area is about 3 square inches for 600 lb of force. First principle limit for a 6 cylinder engine is 1800 lb of push at low speed (3 cylinders active at a time) using hydraulic valves and Universal Controller. This can be stacked indefinitely as cooling is not an issue. For torque - assume the radial engine has inner rotation radius of 3 inches (6” stroke). The limit here, not counting geometrical issues, is about 5k in lb, which is a good hydraulic motor equivalent for medium motor sizes. This is for a single radial stack, so this may work after multiple stacks are considered and real performance of a water-based engine is evaluated. If 3D printed from trash plastic, this would be cost effective for the pistons and rubber seals. Or stainless cylinders could be press fit into plastic housing.
+
+Power Units
+Changfa style diesels go from 9-33 hp but are not available in the USA.
+Briggs & Stratton type Poulan engine - low cost, comes with muffler and air cooling
+Currently, engine units are expensive. Currently, there is no optimal engine. 
+
+Best lower tech engines are the changfa style diesels at a price point of $10/hp when bought in units of 10, but they are not available in the USA
+These still need a radiator system
+Air cooled would be good
+Disposable Briggs&Stratton-type engines come in 16-19 hp at $20/hp
+Come with muffler and air cooling
+Good modular engine choice
+Above 19 hp, the cost jumps to about double - at $30+/hp, where the engines also need a muffler, adding another ~$10/hp
+Lifetime of consumer engines is 500 hrs, but 1000 hrs for professional engines
+Car engines appear to be 4000 hours (200k miles)
+Diesels appear to  be 8000 hours (400k miles)
+All options can be used as the hydraulic unit is completely modular
+Smaller vehicles: 1-3 kW for school projects and hobby
+Electric generator for hybrid electric-hydraulic drive
+Such as treadmill motor with a $100 hydraulic pump
+Gas engine for gas-hydraulic drive
+Autonomous slow solar with PV panels, 1 kW
+High peak power solar-electric with battery.
+Treadmill motor 3kW + 3.5 kW generator
+420 cc is generic cheapo for crowd design. Add EFI, and you have a decent engine. $15/hp.
+
+Power Unit Scaling
+For crowd design - there is an easy option to scale power, as long as turn-on can be guaranteed. A pull cord system in cab could do this.
+
+$15/hp - can’t beat it
+Open source it - add EFI, turn this to lifetime design.
+Ubiquitous
+Can we scale to 10 units for an 8000 lb Truskar? Why not.
+45 hp is almost industrial
+45 hp is almost industrial
+
+Power Unit Selection
+4 power cubes total 76 hp - just the right amount for a skid loader or mid-size tractor comparable to JD5075E but with more hydraulic take-off flow
+Until an optimized engine is designed, use a 19 hp Poulan x4 
+
+Power Cube Modularity - v17.11 features one mother Power Cube feeding multiple other Power Cubes
+Single Cooler, hydraulic tank, battery, filter, gas tank is used for multiple Power Cubes
+Baby power cubes just have the engine and hydraulic pump
+Industry standards - 
+John Deere 5075E - 72 hp
+Terex V350S - 74 hp
+Bobcat T76 - 76 hp, 2900 lb capacity’
+ASV RT25 is smallest tracked loader, 25hp
+LifeTrac v17.10 is the latest design, not prototyped yet.
+
+Basic Design - Direct Drive Train
+4 power cubes total 76 hp - just the right amount for a skid loader or mid-size tractor comparable to JD5075E but with more hydraulic take-off flow
+Start with 4x19 Power cubes
+Calculate flow and speed for wheels and tracks.
+Match 45.6 cu in wheel motors
+Select valves
+Design tracks and wheels that can be interchanged
+Design with 3” shaft for maximum wheel load
+Calculate weight balance and lift of arms
+Aim for 4000 lb load on bucket, 10’ high to pivot of loader
+Allow for self-propping for wheel exchange
+Use 4 motors - as there is only 1000 lb drive for r=15, and 3750 with r=4
+45.6 cu in motor
+25 gpm
+2500 psi
+130 rpm
+15750 in lb
+See Hydraulic Motors for choices
+Dynamic 9300 in lb
+1500 psi
+100 rpm 
+20 gpm
+
+9600 in lb
+2500 psi
+160 rpm 
+20 gpm
+
+15750 in lb
+2500 psi
+130 rpm 
+25 gpm
+
+Dynamic 6200 in lb
+3000 psi
+290 rpm 
+20 gpm
+
+
+5 dekanewton Drive - 10,000 lb Drive
+4 power cubes total 76 hp - just the right amount for a skid loader or mid-size tractor comparable to JD5075E but with more hydraulic take-off flow
+Use :
+This is 6000 in lb
+Use OSE standard sprocket from Microtrac v17.10 with 4” drive radius
+Use a 100 weight chain sprocket, radii 2” and 8”, for 4x geardown
+This results 6000 lb drive per track unit
+Compare to Bulldozer Industry Standards
+
+
+
+100 chain
+9600 in lb
+2500 psi
+160 rpm 
+20 gpm
+
+
+Basic Design - Geared Down  Drive Train
+Using geardowns of 3-4, hydraulic motors in the 3000 in lb range, which are easy to source and low cost - become admissible
+Equivalent of 9-12k in lb of the direct drive applications
+~
+100 chain and geardown is planned for LifeTrac v20.12
+Choice of OSE motor for geardown in 2021:
+White $120
+2800 in lb
+2300 psi
+450 rpm 
+16 gpm
+10 cu in
+
+Bucher $150
+3300 in lb
+2000 psi
+220  rpm 
+12 gpm
+12 cu in
+
+Extreme
+3000 in lb
+3000 psi
+742  rpm 
+20 gpm
+6.1 cu in
+
+
+Track Module
+Track module in various configs.
+1, 2, 4, 6 track drive
+Dually configuration stackability:
+Motor ambidexterity - rhs or lhs mount on track unit
+Shaft extension to second side for single-sided drive
+Motor mountbility with quick release for direct drive vs geardown
+Shaft extension allows for mounting of wheels superposed on track drive for moving around or travel 
+Or another mechanism for mounting wheels
+Point: use small, powerful, flexible drive modules
+Front view
+Front view of track
+3
+Front view
+Front view of track
+
+
+
+
+
+Track Tread
+Direct sprocket drive
+Geared down drive
+
+Level 2 Scalability
+Make larger track unit from multiple tracks
+Estimated minimum drive per track is 10,000 lb for one track with 10” wide track, 12” ground engagement length
+12” engagement equals largest tractor tires engagement? JD9630 has weight of 40k lb + drawbar pull of 53k. Both for tracked and wheeled versions.
+Tracked JD9620T version has 49k lb pull, 40k weight.
+Strategy: add more drive to 1 track, do not add more tracks.
+Each added drive costs $350, each added track set costs 2-3x this amount.
+Matching the traction of largest tractors should be easily doable using a small triangular drive set.
+
+Doesn’t make much sense because track is longer and heavier to handle. What is advantage over 2 individual tracks? Could use 1 motor, but track drive is ½ over 2 track case.
+Has 3 drive motors. Since tracks themselves can handle up to the limit of ½” drive sprockeor shear of a 1” pin (about 20000 lb) - the limit is the number of motors that can drive track. This is the lowest cost way to add drive strength. Once traction is lost, track engagement area to ground must be increased. 
+
+Basic Design - Push Force
+Design for 8000 lb push force - heavy bobcat
+Drawbar pull of Cat D9 is 71 tons, with weight of 50k kilos   (>1 traction coefficient)
+Cat D5 is 15 tons weight.
+Cat D2 was the smallest bulldozer at about 8000 lb
+Average skid loader is 7500 lb
+OSE LT v17.10 Weight
+202 hole lengths without cab - 1800 lb
+Motors - 1000 lb
+Bucket - 500 lb
+Cab  500
+Hydraulic valves - 500
+Power cubes - 1250 total
+Cylinders 300
+Tracks - 1000
+Shafts + idlers - 500
+TOTAL - 7350 lb
+
+Motor Selection 1
+15 cu in 6000 in lb - $300 price range -
+With Sprocket drive at 4” radius, delivers 1500 lb of push force.
+4 wheel drive thus delivers 6000 lb push
+Uses up to 40 hp of drive!
+$300
+20 gpm
+6000 in lb
+290 rpm
+3000 psi
+19 hp drive
+19 hp gives 10 gpm
+2 engines required to feed one of the above motors
+
+Universal Track Unit + Frame - Design Rationale
+Simple frame made of 4”x4” stock steel. ¼” wall for light structures (up to 2000 lb), ½” for 10k+ lb scale
+Mount the Universal Track Unit (UTU) around the 4”x4” frame
+Use a 4.25” ID sleeve on the Universal Track Unit
+This allows 1 or more UTUs to fit on a 4x4 tube
+Sleeve is fixed in place with 1” bolt
+4.25” ID of sleeve allows easy slip-on mounting once 1” bolt is loosened
+If 3” bearings are used with 3” shaft, and shaft protrudes beyond UTU, a quick-release clamp-on wheel (1” bolt clamps) can be attached:
+This gets us less traction force
+But higher speed
+May be too much in first instance
+But good idea for product evolution

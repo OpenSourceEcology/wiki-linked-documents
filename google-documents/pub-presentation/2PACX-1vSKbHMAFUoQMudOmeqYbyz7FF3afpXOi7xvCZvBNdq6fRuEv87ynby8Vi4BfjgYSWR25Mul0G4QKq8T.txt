@@ -1,0 +1,364 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSKbHMAFUoQMudOmeqYbyz7FF3afpXOi7xvCZvBNdq6fRuEv87ynby8Vi4BfjgYSWR25Mul0G4QKq8T/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Shredder_Conceptual_Design
+
+## slide 1
+Use Belt Customizer
+
+## slide 2
+Stage 2
+10x
+From 0.014 kg-m to 0.28 kg m
+Force on the 26 mm proposed diameter pulley -
+Force at ~1 cm is 100*0.28 kg = 28 kg
+Belt is 16 mm wide, 3 mm thick measured by width of thin part
+Belt = 48 sq mm / 645 sq mm = 0.075 * 7000 PSI = 500 lb max tensile strength, well within limits
+Make it Modular!
+Can put on different hubs after 20x geardown, helps in experimentation
+
+Stage 2
+10 mm pitch - 9 teeth -  3 mm wall for belt
+
+## slide 3
+Stages
+
+Stage 1
+20x
+1 kg pull (0.014 kg-m)
+On 8mm shaft, with skate bearing
+½” to 10”
+2 mm x 8 mm flat belt
+No teeth for more strength
+Belt = 16 sq mm / 645 sq mm = 0.025 * 7000 PSI = 173 lb max tensile strength, well within limits
+Pulley is 9 mm wide; can be 8 mm
+Large pulley - 10” diameter - 254 mm
+8 mm shaft
+
+2 hr 45 min
+100%
+
+3 hr
+20%
+
+## slide 4
+Stage 2
+10x
+From 0.014 kg-m to 0.28 kg m
+Force on the 22 mm proposed diameter pulley -
+Radius is 11 mm
+Force at 1 cm is 100*0.28 kg = 28 kg
+Belt is 16 mm wide 4 mm thick
+Belt = 64 sq mm / 645 sq mm = 0.1 * 7000 PSI = 700 lb max tensile strength, well within limits
+
+Stage 2
+6 mm pitch
+
+3 mm teeth too small?
+
+## slide 5
+Stage 2
+10x
+From 0.014 kg-m to 0.28 kg m
+Force on the 22 mm proposed diameter pulley -
+Radius is 11 mm
+Force at 1 cm is 100*0.28 kg = 28 kg
+Belt is 16 mm wide, 4 mm thick measured by width of thin part
+Belt = 64 sq mm / 645 sq mm = 0.1 * 7000 PSI = 700 lb max tensile strength, well within limits
+
+Stage 2
+10 mm pitch
+
+4 mm wide, 5 mm teeth, 10 pitch, 29 diameter
+
+Try 9 teeth first
+
+## slide 6
+Belt Size
+
+1. Small pulley is ½” diameter, large one is 5”
+2. Pi-D= 15.7”
+a. Add length = to 2 diameters, or 30 mm, + 1” for security.
+b. Make it 18” total x 25.4 = 458. Teeth are thus 229. piD=458. D=458/pi=
+3. Go to  download for belt. Relevant parameters -
+a. p = pitch
+b. H = belt thickness - try 2 mm
+c. h = bump size - set it to zero for smooth
+d. i = 1.2 * 1;
+e. PLD = 0.254 * 1;
+f. thickness = 8; - for vertical height
+g. teethAmount = 141;
+
+p = 2 * 1;
+R1 = 0.15 * 1;
+R2 = 1 * 1;
+R3 = 0.555 * 1;
+b = 0.4 * 1;
+H = 1.38 * 1;
+h = 0.75 * 1;
+i = 1.2 * 1;
+PLD = 0.254 * 1;
+
+thickness = 8;
+teethAmount = 141;
+
+## slide 7
+Last Stage Belt
+
+1. 1.2 kg
+2. 24 hour print
+3. Needs large nozzle and free rubber
+
+## slide 8
+Shredder Options
+
+1. 555 motor - 100W at 18V
+2. Torque - peak is 1/7 stall according to similar motor like  this
+a. Stall torque is 500 mNm
+i. So torque is 70 mNm
+b. If 12v, take ½ as conervative - 40 mNm
+i. That is, 0.04 Nm
+ii. Requires 750x geardown.
+iii. Pretty high! About right
+3. Will to 10 RPM if 1000x geardown
+a. 10x10x10x is 1000 geardown
+
+Model RS-550S 18v
+Shape of Motor Housing: Round
+Type of Motor: Carbon Brushes
+Construction: Anisotropic Magnet or Rare Earth Magnet
+Operating Voltage: ~6v - 24v
+No Load RPM: ~19300
+No Load Current: ~1.2A
+Stall Torque: ~70.55oz-in (498.2mN-m)
+Efficiency: ~70% RPM
+Peak Efficiency: ~17250
+Current Peak Efficiency: ~8-10A
+Dimensions/Weight: ~7.7oz (218g) L: 2.24in (57mm) D: 1.46in (37mm)
+Mounting holes (2): M3
+Mounting Holes: 25mm apart
+Shaft Diameter: 3.175mm (~1/8in)
+Shaft Length: 8.2mm
+Motor Body Diameter: 35mm-37mm
+Motor Body Length: 57mm
+Weight: 7.8oz
+
+## slide 9
+Comparison to Precious Plastic
+
+1. PP LINK
+2. 1100-3000Nm (110-300kgm)
+a. BS?
+3. Jameco - 0.7 kg-cm  or or 0.007 kg-m at max efficiency
+a. This means 3000x geardown? Insane.
+b. But correct - from 10000 rpm to 3 rpm.
+
+## slide 10
+High Geardown - Is It Practical?
+
+0.04 kg-M
+
+½”
+
+5”
+
+0.4 kg-M
+
+10,000 RPM
+
+1000 RPM, 8 mm shaft
+
+100 RPM
+
+4 kg-M
+
+6 mm belt, 2
+
+pulley
+
+## slide 11
+High Geardown - Is It Practical?
+
+0.04 kg-M
+
+½”
+
+5”
+
+0.4 kg-M
+
+10,000 RPM
+
+1000 RPM, 8 mm shaft
+
+4 kg-M
+
+6 mm belt, 2 mm thick
+
+pulley
+
+## slide 12
+Belt Size
+
+1. Parameters - 20 mm/sec print speed, 0.4 nozzle
+p = 2 * 1;
+R1 = 0.15 * 1;
+R2 = 1 * 1;
+R3 = 0.555 * 1;
+b = 0.4 * 1;
+H = 2 * 1;
+h = 0.75 * 0;
+i = 2 * 1;
+PLD = 0.254 * 1;
+
+thickness = 8;
+teethAmount = 229;
+
+p = 2 * 1;
+R1 = 0.15 * 1;
+R2 = 1 * 1;
+R3 = 0.555 * 1;
+b = 0.4 * 1;
+H = 1.38 * 1;
+h = 0.75 * 1;
+i = 1.2 * 1;
+PLD = 0.254 * 1;
+
+thickness = 8;
+teethAmount = 141;
+
+## slide 13
+Shredder Concept
+
+Treadmill Motor 0.7 Nm
+
+3D Printed Belt
+
+shaft
+
+8.5”/1.2” =
+7x geardown
+5 Nm
+
+3D printed planetary or ball bearing
+
+3D Printed Belt
+
+3D Printed Belt
+
+1.5 hex shaft                                   .
+
+1.5 hex shaft                                   .
+
+Herringbone
+4” diameter
+
+Herringbone
+4” diameter
+
+## slide 14
+Dual Axis Gear
+
+3D Printed Belt
+
+3D Printed Belt
+
+1.5 hex shaft                                   .
+
+1.5 hex shaft                                   .
+
+Herringbone
+4” diameter
+
+Herringbone
+4” diameter
+
+6 hr print w/1.2 nozzle
+275 grams
+100% infill
+3.5” diameter
+
+24 hr print w/1.2 nozzle
+1100 grams
+100% infill
+5.5” diameter
+4” tall
+
+## slide 15
+1” Shaft                               .
+
+Material Cost Only
+Total:  $316 vitamins cost
+Not including cutting, labor, wood, screws, other steel
+
+3D Printed Belt
+
+3D Printed Belt
+
+1.5 hex shaft                                   .
+
+1.5 hex shaft                                   .
+
+Herringbone
+4” diameter
+
+Herringbone
+4” diameter
+
+200g
+100% infill
+3” OD
+1.5” tall
+$3 in off-shelf plastic solid, assume ⅔ volume after races
+
+$20
+
+$20
+
+$25
+
+Treadmill Motor 0.7 Nm
+
+3D Printed Belt
+
+$3.03 - 30 4.5 mm bb balls per 3D printed bearing.  cents/bearing + plastic
+
+$90
+With ship
+
+$2
+
+$1
+
+$1
+
+$1
+
+$2
+
+$2
+
+$2
+
+$2
+
+$2
+
+$25 (218/ft)
+
+$5
+
+$2
+
+$10
+pulley
+
+$3
+
+$100
+
+## slide 16
+Blades - $100 Material Cost
+
+1. 4 lb each, ½” steel
+2. 12 blades for a 1’ long shredder mouth to handle up to 6” round stock, easily 3” PVC pipes
+3. 24 blades total - about 100 lb rotor - $100 in steel without CNC labor

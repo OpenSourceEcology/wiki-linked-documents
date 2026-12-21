@@ -1,0 +1,117 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS9_FZIRZpflbq2WDUN3pv1UKoDlnxwFdCJGhdqSoYXGW37fFmwdcfuphpc7EBuDXBjpOaxSOtmvqCa/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Foundation_Calculations
+
+## slide 1
+Calculations for Simple Stem Wall Foundation with Rebar
+
+## slide 2
+gravel
+
+Concrete Footer 8"x12"
+
+Gravel
+
+Gravel
+
+6 mil poly Barrier
+
+6" wider pea gravel on each side of footer
+
+2” EPS insulation
+
+CEB Brick
+
+Brick
+
+Flashing
+
+6 mil black poly
+
+Soil level
+
+4"x6" brick face
+
+2" insulation stretches 4' around house
+
+2 layers of 6 mil poly below entire foundation
+
+Ground Level
+
+½” rebar
+
+(Outside)
+
+Brick
+
+sand
+
+Washed Gravel Base - 6"
+
+Shallow Insulated Footer Foundation Design
+
+CEB Floor
+
+metal lath
+for stucco
+
+stucco
+
+## slide 3
+First Principle Foundation Calculations 1
+
+Goal: what is the required thickness of foundation and rebar density to achieve 10x factor of safety for static loads of the CEB wall, with 1/800 deflection?
+Note that industry standard allowable foundation deflection is 1/240
+Method and assumptions: the standard here revolves around defining a reinforced concrete structure that allows for a deflection limit of ⅛” (<span/800) - exceeding code requirements 3x - by assuming the concrete structure is supported at both ends only (limit of complete soil heave underneath structure).
+
+Using 4000 PSI concrete - and ½” rebar .
+#4 rebar, grade 60 rebar
+No ties within 5 feet of corner
+Calculate deflection in mid-point of model wall section assuming that scale length of ground heave is equal to wall height (8 feet).
+Weight of wall - every foot of wall weighs 16x3x15lb = 720 lb. Pressure on footer is 5 psi.
+Compressive strength of block is 600+ PSI
+Modeling the foundation as a beam supported by 2 end-supports at the length scale of heave, and allowing no more than ⅛” of deflection of bond beam (or 5 thousandths of an inch of slippage between bricks as a non-cracking obvious safe limit), we calculate what structure of the beam (width, height, and rebar density) would be required to achieve the ⅛” deflection
+Use deflection formula - the Euler-Bernoulli beam equation, reduced to the following form for uniform beam loads: (next page)
+Formula uses material stiffness (Young’s Modulus or Modulus of Elasticity)
+
+## slide 4
+First Principle Foundation Calculations 2
+
+The next question is - what is the modulus of elasticity of reinforced concrete?
+Reinforced Concrete - wikipedia
+Modulus of elasticity
+Modulus of elasticity of concrete - 4x10^6 PSI)
+Modulus of elasticity of steel (A-36)  - 29x10^6 PSI)
+The answer lies somewhere between the modulus of elasticity of steel and concrete
+See area moments of inertia
+Calculate a value of  h (if b=12”) if we had pure concrete, then fill in sufficient rebar to provide tensile strength to hold weight of wall with 10x safety factor
+The formula simplifies to: deflection = (FL^3)/48EI, and
+I=h^3 based on base of concrete being  12 inches
+so height of concrete required for ⅛” deflection is:
+h=L(F/6E)^(⅓)= 96(5760/24x10^6)^(⅓)=6”
+Summary: the height of a 12” wide foundation - exceeding code deflection requirements threefold - is 6”, with 5 #4 rebar lengthwise reinforcement. For moisture or flooding reasons, raise that to 10”.
+This assumes that tensile strength of rebar is sufficient                                                         to hold the entire weight of the wall. For a safety factor of 10 on the rebar reinforcement - needs to hold 5760 lb of wall - or about 60k lb for 10x safety - need 5 rebar pieces based on tensile strength of 60 KSI and cross sectional area of .2 sq inches.
+Note: this foundation will be placed below the frost line by insulating the earth around the house
+
+10”x12” foundation w/
+5 pieces of #4 rebar
+
+Ref: Handbook of Concrete Engineering
+
+## slide 5
+OSE MicroHouse Version History
+
+MicroHouse 2
+April, 2014
+$5k in materials, no utilities,
+216 sf with loft, 1 foot  brick wall
+
+MicroHouse 3
+August, 2014 (in progress)
+$29k in materials, 512 sf, 2nd floor loft, full utilities
+double wall, code-compliant design
+
+MicroHouse 1
+October, 2013
+$12k in materials, 216 sf with loft,
+full utilities, 1 foot  brick wall

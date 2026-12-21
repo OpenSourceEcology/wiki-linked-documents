@@ -1,0 +1,32 @@
+Title: Iconic CAD Schema Canon
+Source: https://docs.google.com/presentation/d/1jV60qj0NOKDzm-8o8s_2_fH6_Uah1g32nv8dD9m9ahk
+Linked from: https://wiki.opensourceecology.org/wiki/ICHL_Interfaces_and_Design_Rationales; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Integration_Schemas; https://wiki.opensourceecology.org/wiki/Schema_Canon
+
+Structure (schema ontology) is key to large-scale contribution 
+Goal is thousands of people collaborating on Iconic CAD
+First goal is Village Construction Set, with scope of buildings and infrastructures for an open source R&D campus. The Seed Eco-Home is the basis for construction knowledge,  and the Global Village Construction Set provides the infrastructure-building machines.
+General structure for schemas is:
+Iconic CAD Schemas
+1
+2
+
+Schemas define content for all generated documentation
+Schemas must include critical build knowledge:
+Instructions for generating fabrication drawings
+Cut lists 
+Parts and materials lists, fasteners
+Fastener schedules
+Tools needed (contributes to  fabrication instructions) 
+Overview of build process presented in an easy-to-understand way - possibly as Language-Agnostic Instructionals.
+Detailed build procedures - these can be specified from best practice knowhow for the specific module in question, and can be derived logically from the design based on build order requirements and other factors
+Other assets may be required based on the situation. These can include plan check documents, site plans, open source reference engineering docs, etc.
+Detailed Anatomy of an Entry
+1
+2
+Critical build knowledge. As complexity increases, it may be useful for the library to include multiple small schemas and compilers so that they are easier to debug and track, allowing for larger teams to collaborate using more granular work breakdown structures
+
+Schema Ontology - defines levels of complexity from part to product ecosystem
+For housing, we consider the build system for easy comprehension of process.
+Iconic CAD Integration Schemas
+1
+2

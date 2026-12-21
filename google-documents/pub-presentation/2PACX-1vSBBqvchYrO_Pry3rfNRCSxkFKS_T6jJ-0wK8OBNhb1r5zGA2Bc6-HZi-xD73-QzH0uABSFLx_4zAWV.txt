@@ -1,0 +1,255 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSBBqvchYrO_Pry3rfNRCSxkFKS_T6jJ-0wK8OBNhb1r5zGA2Bc6-HZi-xD73-QzH0uABSFLx_4zAWV/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Final_Five_Minute_Control_Panel_Test
+
+## slide 1
+5 Minute Control Panel Test
+Plug this all in, and test: (1)  4 motor motion (how do you test extruder motion?; (2) heater; (3)fan; (4) blower; (5) relay; (6) 3 endstops. Note: All components should be mounted on Control Panel for electrical safety. Power wires to GFCI are live.
+
+Huh?
+
+## slide 2
+Identify Every green wire circled. Identify the number of wires in that circle ( single, double, etc). Which wire is missing?
+Extra Credit (D3D Pro only): Explain the Red Circled Wires
+
+17
+
+6
+
+6
+
+8
+
+9
+
+11
+
+11
+
+4
+
+5
+
+1
+
+16
+
+2
+
+10
+
+12
+
+7
+
+3
+
+13
+
+14
+
+15
+
+18
+
+19
+
+## slide 3
+Identify Every green wire circled. Identify the number of wires in that circle ( single, double, etc). Which wire is missing?
+Extra Credit (D3D Pro only): Explain the Red Circled Wires
+
+17
+
+6
+
+6
+
+8
+
+9
+
+11
+
+11
+
+4
+
+5
+
+1
+
+16
+
+2
+
+10
+
+12
+
+7
+
+3
+
+13
+
+14
+
+15
+
+18
+
+19
+
+1. Power from plug to power supply
+2. Power from power supply to RAMPS
+3. Power from RAMPS to fan
+4. Signal power to SSR signal
+5. 5V power to Arduino
+6. SSR signal wire from RAMPS to SSR
+7. Blower wire from D9 to blower
+8. X stepper wire from RAMPS to stepper motor
+9. Y stepper wire from RAMPS to stepper motor
+10. Z stepper wire from RAMPS to stepper motor
+11. LCD Screen wires from RAMPS to screen
+12. Extruder thermistor wire from RAMPS to thermistor
+13. Z probe wire from RAMPS to Z probe
+14. Y endstop wire from RAMPS to endstop
+15. X endstop wire from RAMPS to endstop
+16. Heatbed power wires from plug to SSR/Heatbed
+17. Heater wire from D10 on RAMPS to heater
+18. Bed thermistor wire from RAMPS to bed thermistor
+19. Extruder stepper wire from RAMPS to stepper motor
+
+## slide 4
+Wire:
+
+hello
+
+## slide 5
+Wire:
+
+hello
+
+## slide 6
+Wire:
+
+hello
+
+## slide 7
+Wire:
+
+hello
+
+## slide 8
+Wire:
+
+hello
+
+## slide 9
+Wire:
+
+hello
+
+## slide 10
+Wire:
+
+hello
+
+## slide 11
+Wire:
+
+hello
+
+## slide 12
+Wire:
+
+hello
+
+## slide 13
+Wire:
+
+hello
+
+## slide 14
+Wire:
+
+hello
+
+## slide 15
+Wire:
+
+hello
+
+## slide 16
+Wire:
+
+hello
+
+## slide 17
+Wire:
+
+hello
+
+## slide 18
+Wire:
+
+hello
+
+## slide 19
+Wire Bundle from Extruder
+Not including stepper wires or extruder heater
+
+Legend:
+1. Z probe
+2. Bed thermistor
+3. Extruder thermistor
+4. Blower
+5. Fan (for Pro, fan extension is included)
+6. Endstops
+7. Signal to RAMPS (Can it be power supply to RAMPS ?)
+8. Power from Power Supply to RAMPS
+9. USB power to Arduino
+
+1
+
+2
+
+3
+
+4
+
+4
+
+5
+
+5
+
+6
+
+6
+
+7
+
+7
+
+8
+
+8
+
+9
+
+## slide 20
+Wire:
+
+hello
+
+## slide 21
+Wire:
+
+hello
+
+## slide 22
+Extra Credit
+
+How many stepper motor wires are shown here? Is this the complete set of stepper motor wires for D3D Pro?
+This question tests how well you understand both the Universal Axis geometry and wiring system of D3D. Even though this is not D3D Universal, you should be able to use basic logic to determine the answer if you understand the difference between Prusa-style moving beds of the Universal  vs gantry-style of the Pro.

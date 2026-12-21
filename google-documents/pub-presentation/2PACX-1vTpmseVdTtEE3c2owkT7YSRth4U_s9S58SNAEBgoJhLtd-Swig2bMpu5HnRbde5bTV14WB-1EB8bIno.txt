@@ -1,0 +1,392 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTpmseVdTtEE3c2owkT7YSRth4U_s9S58SNAEBgoJhLtd-Swig2bMpu5HnRbde5bTV14WB-1EB8bIno/pub
+Linked from: https://wiki.opensourceecology.org/wiki/PWM_Power_Control
+
+## slide 1
+Editors:
+Tom Griffing
+
+Contributors:
+Holger Kienle
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Arduino PWM Power Control
+v0.01; manual v 0.01
+First Edition - 1, 25, 2020
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+This work builds upon these great open source projects:
+
+Table of contents
+
+Prelude: Notes on Using this Guide
+
+1. Introduction
+2. Course Goals
+3. Circuit Theory
+4. Calculating Power
+5. Pulse Width Modulation
+6. Arduino PWM
+7. Use Case 1: Light Dimmer
+8. Use Case 2: Battery Charger
+9. Use Case 3: Cordless Welder
+10. Summary
+
+
+Appendix
+
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Chapter 5
+Chapter 6
+Chapter 7
+Chapter 8
+Chapter 9
+Chapter 10
+
+## slide 3
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+Front
+
+Back
+
+## slide 4
+1. Introduction
+Course goals
+
+This course provides an introduction to the basics of electric power and how to control power delivery with Pulse Width Modulation (PWM).
+First, we will cover some basic circuit theory, then explore how to use PWM to control power delivery.
+Next, introduce each of three use cases for controlling electrical power delivery:
+1. Light dimmer
+2. Battery charger
+3. Welder
+In each case, the circuit principles will be explained and participants will build and test the circuit.
+
+## slide 5
+
+
+## slide 6
+
+
+## slide 7
+
+
+## slide 8
+2. Circuit Theory
+
+A resistive circuit is described as follows:
+volts = amps * ohms
+
+
+
+
+
+Let’s simulate a car radio with a 12 volt battery, delivering 2 amps to the radio:
+12 v = 2 a * ohms
+Note that the car radio is modelled with a resistor, which often is a sufficient abstraction to understand the behavior of the real circuit.
+Divide both sides by amps and solve for resistance (ohms):
+12 v / 2 a = 6 ohms
+
+## slide 9
+3. Calculating Power
+
+Electric power is measured in watts and is the product of voltage and amps:
+voltage * amps = watts
+Car radio example: 12 v * 2 a = 24 w
+
+DC power delivery is limited by the resistance (ohms) of the load:
+volts / amps = ohms
+P = A2 * R
+
+Solving for the resistance in our example above:
+P / A2 = R
+24 w / 4 A = 6 ohms
+
+This is the same resistance we found before.
+
+## slide 10
+4. Pulse Width Modulation (PWM)
+
+Power delivery can be controlled by switching power ON and OFF for regular intervals to create pulses, then adjust the pulse width to control the average amount of power delivered.
+First, set the frequency and period for the pulses:
+
+
+
+
+Next, switch the voltage ON and OFF to create pulses:
+
+## slide 11
+Pulse Width Modulation (PWM)
+
+Finally, “modulate” the width of the pulses to adjust the power:
+
+## slide 12
+5. Arduino PWM
+
+Use the Arduino to generate a PWM output signal controllable by a potentiometer, as shown below:
+
+Note that the default output frequency of the Arduino is 490.2 Hz, but it can be changed in steps.
+
+## slide 13
+Arduino PWM (continued)
+
+Load the following code into the Arduino, noting that it does not change the frequency:
+int led_pin = 6;
+int pot_pin = A0;
+int output;
+int led_value;
+
+void setup() {
+  pinMode(led_pin, OUTPUT);
+}
+
+void loop() {
+  // Read the reference voltage from the  potentiometer
+  // (Typically the resolution is 10 bits for a range of 0..1023)
+  output = analogRead(pot_pin);
+
+  // Scale reference voltage from 0..1023 to 0..255 scale
+  led_value = map(output, 0, 1023, 0, 255);
+
+  // Set duty cycle of PWM output wave to drive LED
+  // (255 is 100% duty cyle, 127 is 50%, 0 is “off”)
+  analogWrite(led_pin, led_value);
+
+  delay(1); // Pause for 1 millisecond
+}
+
+Use an oscilloscope to view the PWM output on pin 6. Adjust the pot to see the change in PWM output, similar to the graph below:
+
+
+
+(Most Arduinos have 5V operating voltage, some have 3.3V.)
+
+## slide 14
+6. Use Case 1: Light Dimmer
+
+Use an Arduino to generate a PWM signal to control power delivered to dim a light source (3 parts).
+7.1: Drive an LED directly from the Arduino
+
+Use Arduino Pin 6 to send power to the LED.
+
+## slide 15
+Use Case 1: Light Dimmer (cont)
+
+7.2: Drive an LED powered by an external power supply
+
+The Arduino operates on 5VDC, but the IGBT requires a 15V input for switching, so use a transistor with a “pull up” resistor to generate a suitable signal for driving the IGBT.
+Note: This circuit inverts the signal driving the IGBT
+Connect Arduino pin 6 to the transistor as shown and use an oscilloscope to verify the PWM output to the load.
+
+## slide 16
+Use Case 1: Light Dimmer (cont)
+
+7.3: Use power from the wall to power an incandescent light bulb.
+
+The transistor max output voltage is limited to 17V by the zener diode - this protects the IGBT from excessive gate voltage.
+
+The bridge rectifier converts the AC voltage to DC for to power the lamp. Even though the lamp is usually powered by AC, it will work with rectified AC as well.
+
+Here is the sketch code:
+int led_pin = 6;
+int pot_pin = A0;
+int output;
+int led_value;
+void setup() {
+  pinMode(led_pin, OUTPUT);
+}
+void loop() {
+  //Reading from potentiometer
+  output = analogRead(pot_pin);
+  //Mapping the Values between 0 to 255 because we can give output
+  //from 0 -255 using the analogwrite funtion
+  led_value = map(output, 0, 1023, 0, 255);
+  analogWrite(led_pin, led_value);
+  delay(1);
+}
+
+## slide 17
+7. Use Case 2: Battery Charger
+
+Use power from the wall to charge an 18650 battery pack using 2 stage charging:
+1. Charge with constant current until cell voltage reaches its “float voltage” (4.1v - 4.3v, depending on battery chemistry*).
+2. Charge with constant voltage until the current falls below 3% rated current.
+3. After charging has completed, if the battery voltage drops below 4.05V, Stage 2 charging can be resumed.
+
+* Li-ion with the traditional cathode materials of cobalt, nickel, manganese and aluminum typically charge to 4.20V/cell. The tolerance is +/–50mV/cell. Some nickel-based varieties charge to 4.10V/cell; high capacity Li-ion may go to 4.30V/cell and higher. Boosting the voltage increases capacity, but going beyond specification stresses the battery and compromises safety. Protection circuits built into the pack do not allow exceeding the set voltage.
+
+Source: https://batteryuniversity.com/index.php/learn/article/charging_lithium_ion_batteries
+
+## slide 18
+8. Use Case 2: Battery Charger (cont)
+
+Arduino Code:
+ I haven’t programmed an arduino, but have made some starts. If someone would like to help, I would appreciate the assistance.
+
+We need the main loop to function like this: First: start the processing with charging set to 0 volts, 0 amps. Each iteration, calculate values for battery voltage & charge current, then incrementally increase charging, as follows:
+
+1. Charge with constant current until cell voltage reaches its “float voltage” (4.1v - 4.3v, depending on chemistry*).
+2. Charge with constant voltage until the current falls below 3% rated current. Once it reaches 3%, stop charging, turn on “Fully Charged” LED until battery disconnected.
+
+
+const double ShuntVolts = A0;
+const double ChargeVolts = A1;
+double BattVolts = 0;
+const Int ShuntResistance = 0.1;
+double ShuntAmps = 0;
+double BattAmps = 0;
+
+int ChargeState = 0;
+int mVperAmp = 185; // use 100 for 20A Module and 66 for 30A Module
+
+int RawValue= 0;
+int ACSoffset = 2500;
+double Voltage = 0;
+double Amps = 0;
+boolean bCharged = false;
+
+void setup(){
+ Serial.begin(9600);
+ pinMode(nRelayDrive,OUTPUT);
+ digitalWrite(nRelayDrive, HIGH);
+ Serial.println("BEGIN");
+ }
+
+void loop(){
+  if(!bCharged){
+    digitalWrite(nRelayDrive, LOW);
+    delay(2000);
+    chargeBattery();
+    digitalWrite(nRelayDrive, HIGH);
+  }
+}
+
+void chargeBattery(){
+  Do{
+     BattVolts = ChargeVolts * 11 - ShuntVolts;
+     RawValue = analogRead(analogIn);
+     Voltage = (RawValue / 1023.0) * 5000; // Gets you mV
+     Amps = ((Voltage - ACSoffset) / mVperAmp);
+     Serial.print("Current = "); // shows the current measured
+     Serial.println(Amps,3); // the '3' after voltage allows you to display 3 digits after decimal point
+     delay(1000);
+  }while (Amps > 0.130);
+  bCharged = true;
+  Serial.println("Battery is Charged");
+}
+
+## slide 19
+Other sample code to study
+
+int pwmH = 11; // Assign pwm pin 11 to PWM-High
+int pwmL = 12; // Assign pwm pin 12 to PWM-Low
+int volt_sense = A1; //Assign analog input pim A1 to output voltage as voltage feedback
+
+// Establish variable used within the program and initialize to zero
+int dcycle = 5; // set pwm width as 5
+int volt_feedback = 0; // Set voltage feedback as 0
+int volt_feedback_ref = 900; // Set voltage feedback reference as 4.892
+unsigned int time = 25;
+
+
+void setup()
+{
+  // Initialize the Inputs and Outputs Pin
+  pinMode(pwmH, OUTPUT);
+  pinMode(pwmL, OUTPUT);
+  pinMode(volt_sense, INPUT);
+  Serial.begin(9600);
+}
+
+void loop()
+{
+  volt_feedback = analogRead(volt_sense); // Read value from volt_sense (pin A1) and save in volt_feedback
+  dcycle = constrain(dcycle, 5 , 120);    // Limit the value of the increment of PWM from 0 to 120
+  Serial.println ("start loop");
+  delay(1000);  // Delay the start of the loop for 1 sec
+  Serial.println(volt_feedback); //ADC converter 0 - 4.8v, 0 - 1024, 0.1v = 21
+  SetPinFrequencySafe(11, 20000);
+  SetPinFrequencySafe(12, 20000);
+
+ if (volt_feedback == volt_feedback_ref)
+      {statusquo();}
+
+  else if (volt_feedback < volt_feedback_ref - 42)
+      {increase();}
+
+  else if (volt_feedback > volt_feedback_ref + 42)
+     {decrease();}
+  }
+
+void statusquo()
+{
+  dcycle = dcycle;   // pwm status quo when feedback voltage is equal to reference point
+  analogWrite(pwmH, dcycle); // Maintain PWM for High side MOSFET
+  delayMicroseconds(25);     // Pause for 25uSec before start pwm for Low side MOSFET
+  analogWrite(pwmL, dcycle); // Maintain PWM for Low side MOSFET
+}
+
+void increase()
+{
+  dcycle = dcycle ++; // pwm increment when feedback voltage is less than reference point
+  analogWrite(pwmH, dcycle); // increase PWM for High side MOSFET
+  delayMicroseconds(25);     // Pause for 25uSec before start pwm for Low side MOSFET
+  analogWrite(pwmL, dcycle); // Increase PWM for Low side MOSFET
+  }
+
+void decrease()
+{
+  dcycle = dcycle --; // PWM decrement when feedback voltage is more than reference point
+  analogWrite(pwmH, dcycle); // Decrease PWM for High side MOSFET
+  delayMicroseconds(25);     // Pause for 25uSec before start pwm for Low side MOSFET
+  analogWrite(pwmL, dcycle); // Decrease PWM for Low side MOSFET
+}
+
+## slide 20
+9. Use Case 3: Welder
+
+We will use the Arduino to drive a buck converter to use power from the batteries and output power to the welding rod.
+Note: We have not had a successful test weld with a circuit directly driving the welding from an IGBT - all the IGBTs failed. We will revert to “Plan B” and connecting welding leads directly to the battery pack.

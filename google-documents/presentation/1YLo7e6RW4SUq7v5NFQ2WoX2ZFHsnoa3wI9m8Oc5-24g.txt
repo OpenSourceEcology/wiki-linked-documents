@@ -1,0 +1,479 @@
+Title: CEB Controller 2019
+Source: https://docs.google.com/presentation/d/1YLo7e6RW4SUq7v5NFQ2WoX2ZFHsnoa3wI9m8Oc5-24g
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v19.01
+
+Parasitic Cylinder Motion
+Main Cylinder  moves when not powered
+Reason: differential pressure on 2 ends of cylinder makes the cylinder rise
+We have to consider this when designing pressing sequence in order to allow 60% higher flow by using a motor valve rather than a cylinder valve
+
+Pressing Sequence with C3 Motor Valve 2019
+Requires downward release of main cylinder in case there is interference with drawer. 2 sec down.
+Drawer retracts fully
+Main cylinder extends fully
+Result: Compression chamber emptied
+Hopper blocked
+Reset
+Secondary cylinder extends fully
+Time of travel, text, is measured for secondary cylinder
+Main cylinder retracts by brick thickness setting
+
+Optional: Drawer can move back and forth as an inertial shaker in bad soil conditions. Will this help?
+
+Soil Loading/Brick Removal
+Secondary cylinder retracts fully
+Main cylinder is pushed up fully to eject a brick
+Ejection
+ 
+Go to Step 1 
+Cycle Repeats
+Chamber Closure
+Drawer moves right - compression chamber closes. Travel time is based on text
+Keep main cylinder moving down after high pressure trigger for another 1 sec
+Brick Pressing
+Main cylinder moves up
+High pressure is reached, and upward motion continues for another ½ second to finish brick compression
+ 
+ 
+R
+1
+4
+ 
+ 
+2
+3
+Notes: Because main cylinder drifts, in 7” of drawer travel, main cylinder will float 1.3” up. Based on this, we need to keep it down for 0.5 sec (see Calculations)
+
+Hydraulic Valve: double it for 32-36 HP
+Subplate Mounting
+Needs:
+Mount brackets. 5/16” holes
+Thread tape
+Notes:
+Testing the Vickers 2009 solenoid - polarity on a solenoid doesn’t matter - +12 or -12 V works and activates solenoid in the same direction
+Motor Valves for Higher Flow
+
+Port and Pin Orientation Conventions
+Port Correspondence to Solenoids  - Work ports A and B correspond to the A and B electrical sections of valve on both Northman and Vickers 2009 solenoids. 
+Port Location - Work ports B are closer to solenoids, and ports A are farther on the Northman solenoid, and opposite of this on the Vickers solenoid
+Polarity of Power and Diode: Polarity of solenoid activation does not matter. But orientation of flyback diode does, and must be oriented correctly. The diode  line is on the positive side. Otherwise, the power would short circuits across thediode. 
+-12 Terminals - Northman solenoids have a jumper between -12 terminals. They also have a ground terminal, which is not connected to anything.
+Arrows - LED indicator light arrows on Northman solenoids are located closest to the terminals that activate them. Arrows correspond to A or B sections of solenoid.
+Up-Down of Solenoids - location peg on bottom of solenoid goes into  hole on substation plate, so there is only one correct orientation in the Up and Down orientation of solenoids on the substation plate. 
+Main cylinder - Mian cylinder is first in line on the pressure side of valve. Valve is a series valve. Fluid enters the solenoid in the neutral position. The open center holes of the diamond hole pattern are the left and right holes.
+Pressure Port Location  - Looking at the solenoids on the front of the base plate - the pressure port is on the right hand side.
+UDLR - AB(1)AB(2) - For UDLR on controller - UD corresponds to AB of first valve section, and LR corresponds to AB of second valve section
+Relay to UDLR Correspondence - Make relay 1,2,3,4 correspond to Up, Down, Left, Right. 1234 to UDLR.
+Relay Correspondence to Arduino Pins - Relays 1, 2, 3, 4 correspond to digital pins 7, 6, 5, 4. 
+Open Center Holes
+Pressure Port
+Locating 
+Hole
+Work Ports
+Bolt 
+Holes
+
+Dupont Connector Design- Connector has sufficient pins for the 4 connections of selector switch - plus a ground 3 selector locations . Thus  a minimum of 5 pins. Dupont housings come in any number. For ease of connection, let’s take a 10-pin Dupont housing so it matches the top right header, which has 10 pins. This avoids ambiguity on how the connection should be made to the Arduino.
+The only source of error could be flipping the connector upside down, which must be attended to.  An 8 pin connector could also be used starting at digital pin 8. 10 is better for ease of matching the 10-pin header to 10 pin connector.
+10 pin dupont connector over entire header for easy connection
+Pressure Sensor + Selector Switch
+Selector Switching Testing - Connect or switch on digital  pin 12, 11, 10 and observe different behavior of solenoid, simulating realisting switching using the selector switch. 
+
+Wiring Detail
+12V
+GND
+Pressure
+Up
+Down
+GND
+Pressure
+Right
+Left
+GND
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+Left
+Right
+GND
+Controller Build -
+Solenoid Plug Convention
+
+Connect power wires to solenoids using 4-wire flat trailer connectors
+Declare convention as we start with Up-Down-Left-Right (UDLR)
+UD are the first:
+Controller starts with female plug, into which UD+Ground connect
+Solenoid for UD gets the male connector
+Since we want to poka-yoke connections to the solenoids (controller is movable so it can be taken out of the weather and for servicing), UD gets male connector - so LR solenoid  gets the female
+Remaining plug is pressure sensor 
+U
+D
+L
+R
+UD
+RL
+1=U
+2=D
+3=L
+4=R
+UD
+RL
+Up
+Down
+GND
+Pressure
+Pressure
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+Controller Build 2
+
+Test solenoid activation with 12V - you will notice sparks after deactivation due to solenoid flyback voltage
+Flyback Diodes are added to suppress reverse voltage
+Diodes  point to positive terminals
+Line on diode should be on the right side (pointing to positive)
+Orientations on electrical box and plumbing:
+Ground is connected in the electrical box of solenoid
+2 positives are individual terminals
+Indicator lights correspond to top and bottom solenoids
+A and B indicator lights are labeled on blue cover plate
+A and B of electrical solenoid correspond to A and B plumbing outlets on substation of solenoid
+
++
++
+-
+A
+B
+A
+B
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+Controller Build 1
+The power cord is used as safety disconnect switch - Kill Switch -. It hangs on the 4 legs and surrounds the machine. One end of the power cord enters the controller box, and the other has the alligator clamps which connect to the Power Cube battery.
+
+Cut power cord 8 feet from the male end
+Solder, crimp, and heat shrink the alligator clips to the female part of the cord. This forms the battery power side.
+Tin and attach male end of cord to barrel jack via terminals
+Connect arduino with shield on top
+Use Test Code for Cylinder Cycling
+8 feet
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+CEB Controller Electrical Components v19.01 vBOM
+
+
+
+Enclosure
+
+
+
+
+
+
+Solenoid 1
+
+
+
+
+
+
+Solenoid 2
+
+
+
+
+Control Code Logic 1
+ 
+text 
+text is the time required to retract the secondary cylinder from Start Position to fully retracted position.
+Auto mode only - no need for manual mode
+Self-calibrating by single measurement of motion time on secondary cylinder
+All motion is based on this, using known dimensions and cylinder sizes
+Cylinder Multiplier is 0.75 (ratio of contraction to extension volume, see wiki)
+User simply needs to turn machine on
+When either fully retracted or fully extended physical limits of cylinders occur, the pressure goes high and pressure sensor triggers
+Software measures the time of motion, text(see next page) until the limit of the secondary cylinder (sensed by pressure sensor)
+text is calculated, and gets the drawer in exactly the desired closed compression chamber position by moving 50% of the way
+Recalibrates at every cycle
+Startup strategy is minimization of blockage with low quality soil (too wet)
+Shutdown/reset procedure: drawer cylinder is retracted first, and main cylinder is extended to eject soil from compression chamber
+2 inputs are used: pressure sensor and selector switch
+Pressure sensor is a normally open,  adjustable on/off sensor - triggering at 1500-3000 PSI
+4 Brick Thickness selections
+Non-selection of anything (0 position on switch) - activates Reset/Shutdown Procedure
+Shutdown procedure should be activated at end of brick pressing session
+If machine power was cut, then start at Reset/Shutdown Procedure
+2 second delay until it checks for selection
+Brick thickness setting - ¼, ½, ¾, and full thickness.
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+Control Code Logic 2
+Startup procedure (While Loop: Reset)
+Power On
+Reset is selected.
+Wherever machine left off - drawer retracts and main cylinder extends
+If machine was shut down properly, start at 1-4 on selector switch
+Delay of  2 seconds after end of reset cycle
+If selection is 0 - nothing happens (pressure triggers immediately, 2 second delay follows)
+2 seconds allows user to set brick thickness to start pressing cycles
+Running Procedure (While Loop: Pressing)
+Pressing cycle when pot is not at the minimum setting
+Full expansion of drawer cylinder both loads soil and measures travel time for calibration
+Brick thickness is read from potentiometer
+Shutdown Procedure (While Loop: Reset)
+Same as startup procedure, but done after machine has been pressing bricks
+Shutting down properly is important so that hopper is blocked off (material does not fall down into pressing chamber while in storage) and compression chamber is cleared of soil (main cylinder extended)
+Machine can transition between pressing and reset cycle after every pressing cycle
+This means that single bricks of varying thicknesses can be pressed in automatic mode
+This is convenient - as we can avoiding manual control buttons while allowing for single bricks to be pressed.
+Manual buttons were used in former versions of the machine
+Brick thickness is set by main cylinder moving down partially, except for full block, which bottoms out 
+Ratio of motion - Brick pressing rate calculations - shows ratio of volumes:
+Expansion volume of secondary cylinder - 69 cu in
+Retraction volume of main cylinder - 118 cu in
+Ratio of motion time for the large cylinder is  1.7 for main cylinder
+Thus, relevant motion time Multiplier of main cylinder is 1.7 text for full block
+Take Multipier to be .5 for quarter, 0.9 for half, 1.3 for ¾ block
+Setup
+Loop
+
+
+
+
+
+
+
+
+While Reset
+While Pressing
+Selector
+Pressure Sensor
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+Pressing Sequence 2019
+Drawer retracts and main cylinder extends
+Compression chamber emptied
+Hopper blocked
+Reset
+Secondary cylinder extends fully
+Time of travel, text, is measured for secondary cylinder
+Main cylinder retracts by brick thickness setting
+
+Optional: Drawer can move back and forth as an inertial shaker in bad soil conditions. Will this help?
+
+Soil Loading/Brick Removal
+Secondary cylinder retracts fully
+Main cylinder is pushed up fully to eject a brick
+Ejection
+ 
+Go to Step 1 (this here
+Cycle Repeats
+Chamber Closure
+Compression chamber is closed
+Travel time is based on text
+Brick Pressing
+Main cylinder moves up
+High pressure is reached, and upward motion continues for another ½ second to finish brick compression
+ 
+ 
+R
+1
+4
+ 
+ 
+2
+3
+
+Future Work
+Brick count display
+Or Smart Controller from D3D? This covers selector switch + brick count - but does it connect directly to the Mega?
+
+
+
+
+Which is easier to program?
+BSD licensed software library
+12864 Graphics LCD library using ST7920
+
+
+Wiring Diagram
+Pinmode Explained
+Digital Pins Explained
+Analog Inputs
+Button/Switch Hookup
+Ground is linked at selector switch and P switch connects to ground on selector for solid connection.
+¼, ½, ¾, and full brick options from 1-4 on selector
+Solenoids
+Pressure Switch  + Brick Thickness Selector
+8 pin dupont connector on Relay Shield
+Control Code v19.01
+Internal pullups can be used to make pins HIGH and switches use common GND? So that no GND resistor(s) are needed.
+Pins connected automatically to Relay Shield, no extra wiring needed.
+
+Rationale/Roadmap for Controller - v19.01
+
+Use the simplest controller using Arduino shields
+Reduces build/wiring time
+Allows anyone in the world to access commonly-available shields that cost $10 or less
+Shields are stackable for multiple functions
+Step 1: Use arduino shield for solenoids. Use a 4 pin male Dupont connector to connect pressure switch directly to arduino shield (only need 2 pins, but more pins are used to stabilize the connection and prevent connector from disconnecting
+Allow single brick pressing via power switch, which is the emergency kill rope
+Step 2: Use a shield with display - to count brick number and allow manual control
+
+Brick Pressing Rate Calculations
+
+Brick pressing rate calculations - shows that with an 18 hp engine and 2400 PSI pressing pressure - we will get
+
+        7 bricks per minute
+
+Hydraulic Purchases
+2
+2
+18” hose
+3
+2
+Electrical Purchases
+
+Machine
+
+
+
+
+
+
+
+
+
+
+
+
+
+System Design vBOM. System BOM.
+
+hydraulics
+Enclosure
+
+
+
+
+
+
+Controller
+
+
+
+Code
+
+Solenoids Connection
++
+-
++
+-
+Enclosure
+
+
+
+
+
+
+Controller
+
+
+
++
+-
++
+-
+Solenoid 1 Electrical Box
+Solenoid 2 Electrical Box
+Different genders on plugs so they are always plugged in correctly
+4-wire trailer plugs are convenient: waterproof and prewired
+Extra 2 wires on Solenooid 2 connector are used to sense the pressure from the pressure switch
+Pressure switch is next to solenoid, so this is convenient and avoids running a 3rd wire to the solenoids
+
+CEB Controller Review Towards Stable Release
+
+OSE added a controller to the manual CEB press in 2009 based on a dedicated board with transistors 
+We did a simpler version in 2013 based on relays, without a dedicated board
+More complicated, 10 channel general version dedicated circuit with the Kliment edition in 2014
+We migrated to open source CAD -  FreeCAD - in 2013
+Via Rob Beddingfield’s export to STEP format
+Now the next step is simplifying to off-the-shelf parts, and improving the user interface in 3 phases:
+Use solid state relays for lifetime as good as transistors and getting rid of a dedicated circuit board to facilitate access anywhere in the world. 4 channels, no shaker, operation in series.
+Use a RepRap Discount Smart Controller as an easy-to-use LCD + control panel, avoiding all the waterproof buttons from former versions. This simplifies the controller build significantly. Manual control is obtained via the knob.
+Use a Raspberry Pi remote control app to remove the LCD controller and operate wirelessly for safety and convenience. Use an open source Pi Tablet with 3D printed weatherproof case.
+
+Connectors - use 6-pin headers for solid connection
+
+8 pin - 9 cents
+6 pin - 7 cents
+4 pin - 6 cents
+8 cents each
+
+Arduino Pinout - Mega
+
+
+Arduino Pinout - Red is contained on Uno - identical
+
+
+
+Requirements
+
+Off-shelf parts
+Code is programmed visually by novices
+3D printable enclosure or off-the-shelf metal box
+Solid state relays. Note they are not easy to get for 10A. So use regular relay
+4 channel
+Arduino Mega
+Runs from 12V battery of Power Cube
+Automated code. Selector Switch or Pot sets brick height
+FreeCAD mechanical design using Universal Controller Part Library
+
+Design
+
+4 channel solid state relay
+5V 4 channel relay
+Controller Box
+
+Solenoid Valve
+
+16 gpm, 5 lb weight, 12VDC, 2.2A 
+Spec Sheet - SWH-G02-C3-D12-10 - D3 subplate, motor valve - 16 gpm
+Riverside - Force America - MO - 816.587.6363. $377 each???? Not. Go to Northern Tool.
+Dual subplate from Surpluscenter
+
+D05 Subplate
+Spec Sheet - SHW-G03 - D5 subplate, 26 gpm
+
+D03 Subplate
+
+
+Relay Lifetime
+
+Electromechanical relays (EMR) cost about ½ of solid state relays (SSR), but have only 1/10 or less the lifetime
+SSRs - many millions of cycles
+EMRs - 100,000 cycles at full load, longer if partial load. Mechanical life of relay is 10 million cycles.
+Standard 10A relay - but 2.2A needed for D03 valve
+For the OSE case - about 2 triggers per relay per brick pressing cycle
+Thus, approximately 100,000 bricks pressed with an EMR
+That is about 20 houses - plenty
+Either SSR or EMR is fine
+
+Use Motor Valve for Higher Flow
+
+Different valve types have different resistance to fluid flows
+Cylinder valves are much more restricted than motor valves
+For higher efficiency, we may want to consider a motor valve for the cylinders in the CEB press
+Compare blue vs red pressure drops, respectively.
+Red is a motor valve
+Blue is a cylinder valve
+So we may want SWH-G02-C3-D12-10 - the motor valve
+
+Learning: if you can use a motor valve, it is more favorable for a given rating in the Northman D03 subplat case -  because motor spool valves have less restriction. This does not have to be so - but for the valve here - it is true.
+
+Power Valve USA 
+Fremont Industrial Supply carries Clone of Northman SWH-G02-C3-D12-10
+Another word for clone is Interchange
+When ordering, give the Northman part number for clarity
+Motor spools have less restriction than cylinder spools according to curve. Link
+P-T-A-B are Pressure, Tank, A&B work ports
+cylinder
+motor

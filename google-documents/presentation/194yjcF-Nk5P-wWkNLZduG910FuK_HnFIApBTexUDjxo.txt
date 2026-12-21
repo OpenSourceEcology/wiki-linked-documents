@@ -1,0 +1,96 @@
+Title: Prusa i3 and Tramming Selection, Working document
+Source: https://docs.google.com/presentation/d/194yjcF-Nk5P-wWkNLZduG910FuK_HnFIApBTexUDjxo
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Bed_Leveling; https://wiki.opensourceecology.org/wiki/Prusa_i3_Development; https://wiki.opensourceecology.org/wiki/Tobben_Log
+
+What this slideshow is
+This is the working document of a meeting held 23rd of Jan.
+
+Participants: Jonathan, Marcin and Torbjørn.
+
+Points discussed:
+Prusa i3 sourcing (kit prices vs part bulk prices comparison wanted, little concrete progress)
+Differences between auto-bed-tramming sensor solutions.
+Requirements table specified (in this working document).
+Decided that Torbjørn makes full comparison table. Will appear here.
+
+Prusa i3 Selection: Which Source of the Prusa i3 3D Printer Should we Use?
+See Distributive 3D Printer Development Page on the OSE Wiki
+Direct extrusion (no bowden tube)
+Z-axis lead screw or threaded rod should be loose in one end (otherwise we get z-wobble disaster)
+Good documentation
+Shipping within 3-5 days total time
+Good price
+Uses a hot end that we can endorse ourselves that will work with D3D.
+All-metal hot end is highly preferred (otherwise we’re limited to < 240 C plastics)
+
+
+Jan 23rd -- Meeting 
+Why the 3D printer?
+What is our goal for today?
+Discuss the Folger 3D Printer
+Automatic bed-leveling (Tramming)
+FSR - Force Sensitive Resistor
+Proximity Sensor Matrix
+Design Requirements
+What are the deliverables for this week?
+Evaluating the Folger 3D Printer
+Useful source
+Economic value
+Report next week
+Next Meeting Friday Jan 29th at 1 PM CST
+
+
+Force Sensing Resistor
+Bed Leveling
+
+RepRap Forum
+
+Infrared sensor - requires additional electronics
+Mechanical probe
+Capacitive, inductive, and ultrasonic
+Example YouTube video of ‘simple modification’ when the print table is made of metal
+
+Requirements for Bed Leveling (Tramming)
+Optimal solution properties:
+Requires no additional movement of parts other than what printer goes through in normal operation
+Requires no additional parts outside of sensor itself
+Low cost
+Adds little to the printing time
+Easy to build
+Easy to reprogram firmware (firmware = program on printer itself)
+Does not require modification of slicing
+Has good support in terms of others who built
+Reliable ⅕ layer thickness +/-50%
+Design 
+Precision and repeatability
+
+Comparison of Automatic Bed Leveling Systems
+Sensors in print bed
+Requires at least three sensors
+Sensors in print head
+Sensor Type
+Pros.
+Cons
+Cost + Effort
+Isimplementation open Isource?
+Examples. Is it proven?
+Accuracy and Repeatability
+Tilt print head, electrical make/break
+Simple, cheap.
+Requires mechanical  parts to move, unknown reliability/longevity
+Low cost. Since reliability is unknown effort is also unknown
+Early Smartfriendz printer
+(microns +/- %)
+Capacitive
+Force Sensitive Resistor
+Reliable.
+Expensive ($7 per sensor)
+Under sprung bed electrical make/break
+Requires bed to move
+IR sensors
+Magnetic
+
+
+
+
+Closed Market Example of Features

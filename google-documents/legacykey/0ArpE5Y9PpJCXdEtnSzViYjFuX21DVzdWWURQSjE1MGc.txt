@@ -1,0 +1,425 @@
+Title: Lasersaur Steps
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdEtnSzViYjFuX21DVzdWWURQSjE1MGc
+Linked from: https://wiki.opensourceecology.org/wiki/Lasersaur_Steps
+
+## sheet: Sheet1
+step number	procedure
+PARTS ASESSMENT
+Nov 4 Timestamp
+NORTD LABS
+step 1	Unpack all the materials and lamb the lamb out on the worktable so that everything is accessible easily check the bill of materials and make sure that the parts inventory is correct otherwise prepared to get additional parts of the beginning of the build
+PARTS	see http://labs.nortd.com/lasersaur/bom-1401-suppliers-usd
+part 1, 8:25 time stamp	Lasersaur Drive board PCB
+Part 2, 8:44 time stamp	Beagle bone black preloaded with Ubuntu and laser sore app. The board later gets a dongle for Wi-Fi USB. Board is either bought from Nortd Labs - or instructions for uploading code are at http://www.lasersaur.com/manual/bbb_setup
+Part 3 8:49	wireless dongle for beagle bone
+Part 4 9:16	Mounts for various parts. You can see job file (DXF) - MechParts v14.01 (dxf) at http://www.lasersaur.com/manual/rev14.01 . Acrylic was used before, but needs explaining as far as how much to tighten - too tight and acrylic will crack. So moved to aluminum. Steel would do it, too - but played it safe on Aluminum in beta. Could use steel.
+Part 5 9:47	Gas nozzle - threaded so optics components can be put on it. Thread is defined 1.035"-40, 23 mm deep on the nozzle. Nozzle is found in CAD - FreeCAD has it. See Thor Labs for Lens Tube for corresponding threads. $1 in aluminum and 2nd order price increase from machining.
+part 6 10:37	Lens - set of 4 - not opened so they are not contaminated. See picture from website - http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=56&currency=EUR . See Lens and Mirrors at bottom of http://www.lasersaur.com/manual/operation for source of mirrors
+part 7 11:12	Mouns - acrylic, for controller and other electronics. About $5/sf for material. Cut with Lasersaur itself.
+part 8 11:34	Gas solenoid - about $20 in the USA - The E-valve can also be sourced from Automation Direct and Landefeld - linked by the 14.01 BOM
+MISUMI
+part 9 12:02	Aluminum bracket extrusion. 1410 at end of part number refers to 1410 mm.
+part 10 12:10	Angle bracket, single. 39 of these.
+part 11 12:15	Angle bracket, single, black. 28 of these.
+part 12 12:19	Angle bracket, single, non-gusseted, 6 of these.
+part 13 12:23	Angle bracket, double, gusseted, 38 of these.
+part 14 12:33	Angle bracket, double, non-gusseted, 7 of these
+part 15 12:35	Angle bracket, double, gusseted, 7 of these.
+part 16 12:38	[6] ball bearing, 5x19x6
+part 17 12:40	[8] ball bearing, 6x19x6 (put in Gallery, not Laser Cutter)
+part 18 12:46	[12] ball bearing, 5x14x5
+part 19 12:50	[15] roller bearing, 4x13x5
+part 20 12:55	[2] cable carrier, 20 links (put in Gallery)
+part 21 as:58	[1] cable carrier, 23 links (put in Gallery)
+part 22 1:01	[2] gas spring
+part 23 1:05	[3] hinges
+part 24 1:24`	[1] powder-coated metal sheet 1166x356x0.8mm. Note that Misumi is sophisticated enough in its web interface that it gives you the hole pattern for the sheets included in the part number! For CNC torch cutting in the future, use the FreeCAD model to generate full hole pattern to cut. The existing sheets, since they are a part order for replicability, do not include all the holes.
+part 25 1:29	[2] powder-coated metal sheet 1166x847x0.8mm (put in Gallery)
+part 26 1:34	[1] powder-coated metal sheet 247x216x0.8mm
+part 27 2:00	[2] more - metal sheet 847x200x0.8mm
+part 28 2:02	[2] metal sheet 847x268x0.8mm
+part 29 2:05	[2] metal sheet 847x356x0.8mm
+part 30 2:07	[1] metal sheet 917x356x0.8mm
+part 31 2:11	[23] nut DIN934-like, M3, (put in Gallery)
+part 32 2:16	[100] m5 locknuts (put in Gallery - now the album tagging is no longer working in the Trovebox App)
+part 33 2:26	[100] m4 locknuts (put in Gallery - now the album tagging is no longer working in the Trovebox App)
+part 34 2:39	panel rubber seal 6m (gallery)
+part 35 2:50	planar bracket (gallery)
+part 36 2;53	plastic handles (gallery)
+part 37 3:04	[2] polycarbonate sheet 170x130x3mm
+part 38 3:04	[2] polycarbonate sheet 600x130x3mm
+part 39 3:04	[2] polycarbonate sheet 800x110x3mm
+part 40 3:04	[2] polycarbonate sheet 807x60x3mm
+part 41 3:04	[2] polycarbonate sheet 847x156x3mm
+part 42 3:02	[2] polycarbonate sheet 892x847x3mm
+part 43 3:16	[1] drive shaft, stepped
+part 44 3:16	[1] drive shaft, stepped
+part 45 3:16	[2] drive shaft, stepped
+part 46 3:16	[2] drive shaft, stepped
+part 47 3:29	[17] screw DIN912-like, M3x06
+part 48 3:29	[29] screw DIN912-like, M3x10
+part 49 3:29	[12] screw DIN912-like, M3x16
+part 50 3:29	[5] screw DIN912-like, M3x25
+part 51 3:29	[8] screw DIN912-like, M3x30
+part 52 3:40	[2] screw ISO7380-like, button, M3x06
+part 53 3:40	[9] screw DIN912-like, adhesive, M4x15
+part 54 3:40	[18] screw DIN912-like, adhesive, M4x25
+part 55 3:48	[134] screw DIN912-like, M5x08
+part 56 3:48	[376] screw DIN912-like, M5x10
+part 57 3:48	[28] screw DIN912-like, M5x12
+part 58 3:48	[29] screw DIN912-like, M5x16
+part 59 3:48	[36] screw DIN912-like, M5x20
+part 60 4:14	[11] screw DIN912-like, adhesive, M5x25
+part 61 4:14	[166] screw ISO7380-like, button, M5x06
+part 62 4:14	[12]screw DIN7991-like, sunk, M5x08
+part 63 4:14	[5] screw DIN7991-like, sunk, M5x12
+part 64 4:25	[6] screw DIN7984-like, low, M5x16
+part 65 4:25	[8] screw DIN7984-like, low, M5x30
+part 66 4:34	[4] 6 mm flexible couplers
+part 67 4:40	[3] slide washers
+part 68 4:46	timing belt GT 3M, 9mm, 109 teeth
+part 69 4:46	timing belt GT 3M, 9mm, 65 teeth
+part 70 4:55	timing pulley GT/HTD 3M, 18 teeth, bore 5mm
+part 71 4:55	timing pulley GT/HTD 3M, 48 teeth, bore 12mm
+part 72 4:55	[3] timing pulley GT/HTD 3M, 20 teeth, bore 6mm
+part 73 4:55	timing pulley GT/HTD 3M, 22 teeth, bore 6.35mm
+part 74 4:55	timing pulley GT/HTD 3M, 60 teeth, bore 12mm
+part 76 5:17, 5:20	extrusion 2020, 1564mm
+part 77 5:17, 5:20	extrusion 2020, 60mm, 45deg
+part 78 5:17, 5:20	[2] extrusion 2020, 80mm
+part 79 5:17, 5:20	extrusion 2040, 100mm
+part 80 5:17, 5:20	[2] extrusion 2040, 1130mm
+part 81 5:17, 5:20	[2] extrusion 2040, 120mm, black
+part 82 5:17, 5:20	extrusion 2040, 124mm, + mount holes
+part 83 5:17, 5:20	[5] extrusion 2040, 1260mm, black
+part 84 5:17, 5:20	extrusion 2040, 148mm, + mount holes
+part 85 5:17, 5:20	extrusion 2040, 1564mm
+part 86 5:17, 5:20	[4] extrusion 2040, 1620mm
+part 87 5:17, 5:20	[4] extrusion 2040, 190mm
+part 88 5:17, 5:20	extrusion 2040, 320mm
+part 89 5:17, 5:20	extrusion 2040, 62mm, + mount holes
+part 90 5:17, 5:20	extrusion 2040, 750mm, black
+part 91 5:17, 5:20	extrusion 2040, 75mm
+part 92 5:17, 5:20	extrusion 2040, 790mm, balck
+part 93 5:17, 5:20	extrusion 2040, 80mm
+part 94 5:17, 5:20	extrusion 2040, 80mm, 45deg
+part 95 5:17, 5:20	[3] extrusion 2040, 830mm
+part 96 5:17, 5:20	[2] extrusion 2040, 858mm, black
+part 97 5:17, 5:20	[2] extrusion 2040, 860mm
+part 98 5:17, 5:20	extrusion 2040, 860mm, black
+part 99 5:17, 5:20	extrusion 2040, 96mm, + mount holes
+part 100 5:17, 5:20	[2] extrusion 2080, 70mm
+part 101 5:17, 5:20	[2] extrusion 4040, 100mm
+part 102 5:17, 5:20	[2] extrusion 4040, 1130mm
+part 103 5:17, 5:20	[6] extrusion 4040, 120mm
+part 104 5:17, 5:20	[2] xtrusion 4040, 120mm, black
+part 105 5:17, 5:20	extrusion 4040, 1418mm
+part 106 5:17, 5:20	extrusion 4040, 1564mm
+part 107 5:17, 5:20	extrusion 4040, 1620mm
+part 108 5:17, 5:20	extrusion 4040, 190mm
+part 109 5:17, 5:20	[2] extrusion 4040, 360mm
+part 110 5:17, 5:20	[3] extrusion 4040, 860mm
+part 111 5:17, 5:20	[2] extrusion 4080, 100mm
+part 112 5:17, 5:20	[2] extrusion 4080, 1620mm
+part 113 5:17, 5:20	[2] extrusion 4080, 940mm
+part 114, 5:38	air tube, ODxID 6x4mm, 10m
+115, 5:41	[3] one-touch air coupling
+116, 5:44	one touch panel mount
+117, 5:48	[15] nut, t-slot, post
+118, 5:51	[23] nut, t-slot, pre
+119, 5:58	[618] nut T-slot, post, M5, lock
+120, 6:04	water hose ID 9mm, 10m
+121, 6:28	[18] washer DIN125-like, form A, M4
+122, 6:28	[213] washer DIN125-like, form A, M5
+123, 6:28	[1] washer DIN9021-like, form G, M4, 50 pack
+124, 6:28	[3] washer DIN9021-like, form G, M5, 20 pack
+125, 6:28	[4] washer precision, ID 6mm
+126, 6:28	[20] washer Schnorr-like, lock, M5
+127, 6:28	[87] washer Schnorr-like, lock, M3
+128, 6:38	washer precision, OD 19mm
+THOR LABS
+129, 6:47	[3] mirror mount
+130, 6:53	lens tube
+131, 6:53	outer lock ring
+132, 6:53	cleaning swabs
+133, 6:53	cleaning tissues
+safety glasses - missing
+COLE TECH
+134, 7:21	40W laser tube (since shipping of 100W laser tube is difficult, we are building the existing laser cutter with a 40W for testing and shipping 100W tube + supply + chiller separately)
+GECKODRIVE
+135, 7:27	[2] g203v stepper drivers
+NANOTEC
+136, 7:29	NEMA 17 stepper motor
+137, 7:29	NEMA 23 stepper motor
+EBAY
+138.0	[11] CAT5 cable
+139.0	cog belt, 6.6m
+ELECTRONICS ASSEMBLY - CONTROLLER BOARD	https://opensourceecology.trovebox.com/photos/tags-lasersaur%20controller/list
+step 1a-e	Mount resistors. There are 12 10k resistors, 2 of another value. Solder on the back.
+step 1f	Use a soldering station such as one shown. It sucks up fumes.
+step 2	mount resonator and 2 capacitors. Solder on the back
+step 3	Cut off all the excess leads from the back.
+Step 4, 4a, 4b	Mount 100 nf capacitors - seven total. Solder on the rear. Cut the excess leads off the back.
+Step 5, Step 5a	Mount 2 air valve relays. The alignment dot on the relay should match the 1 on the board. Mount the 2 diodes - the line on the dioded should match the line drawn on the board.
+Step 6	Mount the logic ICs - alignment is where opening on the board matches the cut out or indent on the IC
+Step 7	Mount the socket and the microcontroller IC. Before mounting the IC, install the bootloader on the IC. See video - http://www.youtube.com/watch?v=xKmqCWTYH04&list=PL6Jpysxw3Ty-809FmZifQTynqCkl2u6aq
+Step 8	Solder the IC socket on the back.
+Step 9	Use 3 sets of screw terminals - which slide into each other in a row
+step 10	Use a set of three and another set of one. Ivert the board for soldering on the back. Make sure the screw terminals are facing out of the board, not into it.
+step 11, step 11a	Turn up heat to 400 from 350 to solder. Be careful about cold joints - as shown with the balled up solder in this picture.
+step 12	Put on headers in in positions shown.
+step 13a, 13b	Put on a flat board to hold them in place. Flip board over and solder.
+step 14	Mount stepper driver headers.
+step 15a, 15b	Solder stepper driver headers on the back.
+step 16	Snap in modular jacks (ethernet jacks) - 15 total. The only caution is that sometimes one of the small wires may not make it through the hole - in which case you need to go from the other side and push it back through the hole.
+step 17	Solder the large pins (grounds) of the modular jacks.
+step 18a, 18b	Solder the 8 pins on each of the modular jacks.
+step 19a, 19b	Put on and solder the 2 remaining larger capacitors.
+step 20	Add AC relay. Solder.
+step 21	Put on bootloader header.
+step 22a, b	Solder bootloader header, upload bootloader to the Atmega 328 IC, and snap in microcontroller chip.
+step 23a-d	Mount Beagle Bone Black, making sure that it is mounted starting at the second header socket (step 23b) so that the USB jack clears the edge of the board.
+Step 24	Mount the 2 Gecko drives, by screwing down all their terminals onto the stepper driver headers.
+Step 25	Clean the back of the board.
+Step 26	Insert the USB extender cable into the back of the Beagle Bone Black to allow better reception for the wireless dongle.
+Step 27	Mount the USB extender on a polycarbonate panel and plug in the wireless dongle.
+BUILD
+Frame - Gantry - Day 1	1 hr
+0.06111111111111111	Take the 4x8 cm extrusions and 4x4 extrusions and make a box. Note: these are called 4080, 4040, extrusions. Each double number corresponds to millimeter dimensions of the tube. For example 2020 is 2 cm x 2 cm sides.
+Take a FreeCAD image snapshot here and throughout.
+0.08402777777777778	Start by taking the 4080 extrusions - the short sides - and mounting the corner brackets to them.
+0.06319444444444444	Take a corner bracket. Use the corner bracket with the ridge in the middle.
+0.06388888888888888	Put in 4 spring nuts. Note that these may be inserted from the top of the rail, not necessarily from the side. Use 4 of these per corner bracket.
+0.06458333333333334	Detail of spring nut. it has a sprung ball on the back side.
+0.0763888888888889	Mount the first bracket on a corner. Put the short side of the bracket on the short frame side, and the long side of the bracket on the long side. Do not tighten yet.
+0.07847222222222222	Insert the next 4 spring nuts. When inserting these, have the bolt holes near each other. Use a screwdriver to roll the spring nuts into the slot.
+0.08055555555555556	To install the corner brackets, put in the 4 screws in first.
+0.08263888888888889	Use the 10 mm long, 5 mm diameter screws here.
+0.09236111111111112	Do the second short side 4080 extrusion - use short side of bracket. Do not tighten yet. Then put the frame in a position to connect the 4 sides together at the corners. Adjust location of corner brackets as needed.
+0.09444444444444444	Insert the spring nuts on all corners, then bolt the 4 sides together.
+0.10486111111111111	With corners loosely in place, now fit the 4040 member next to the short edges of the frame. Do the same on the other side.
+0.10625	Put 4 spring nuts in each corner to mount the 4040 member
+0.10972222222222222	Use a flat bracket.
+0.1111111111111111	Use 4 screws, now 8 mm long. Start screws on all sides. Do not tighten yet.
+Frame Table	1 hr 30
+0.13958333333333334	Prepare parts for frame-table - see http://labs.nortd.com/lasersaur/bom-subsystems-usd
+0.1451388888888889	Insert spring nuts on the ends of long members
+0.1486111111111111	Screw in angle brackets on long members
+0.16111111111111112	Build front corner posts. They are symmetric.
+0.16597222222222222	Build rear corner posts, paying attention to location of brackets.
+0.17847222222222223	Attach long members to shorter members of the frame. Make front offset 54 mm, and rear offset 194 mm to edge.
+0.19930555555555557	Put legs on table
+0.20208333333333334	Frame table done.
+Outer Frame - Day 2	Note: working with 2 people, I'm doing some assembly but mostly documentation to keep up with Stefan. Time - 5 hrs
+0.1388888888888889	FreeCAD image
+0.13958333333333334	Lay out materials for outer frame from http://labs.nortd.com/lasersaur/bom-subsystems-eur
+0.1423611111111111	Preassemble corner pieces, 2 mirror images Use 3 double brackets. Until the very end, leave all connections loose.
+0.1486111111111111	Build second corner bracket for front of frame
+0.15069444444444444	Build middle vertical column, front, use 2 brackets.
+3:44:00, 3:45	Build middle rear vertical column.
+0.17430555555555555	Build rear 3rd corner vertical. Use 2 double and one single bracket. (note later time)
+0.175	Build 4th rear corner vertical. (second pix at same time as last)
+0.1638888888888889	Build rear corner horizontal using a single bracket.
+0.16458333333333333	Do the same on the rear left corner.
+0.1673611111111111	Install rear vertical of overall frame
+4:14:00, 4:18	Install single bracket for rear left vertical, and rear right vertical.
+4:19, 4:20	Install single bracket on right front cutting chamber horizontals.
+4:32, 4:39	Install middle black supports on the floor of the frame, using single black brackets, 1 per meeting point
+0.2	Install 3 short 2040 extrusions on the rear base of the frame.
+0.20277777777777778	Tighten down all joints. Insert spring nuts as needed.
+0.21736111111111112	Inner distance between extrusions for the front compartment should be 86 cm.
+0.2298611111111111	Space between front horizontal and mid horizontal should be 41 cm on the inside.
+0.23194444444444445	Use the small polycarbonate separation panel - mark a .6x.6 cm corner cut out.
+0.23472222222222222	Cut the corner out with a dremel tool. The corner cutout allows the panel to fit against the walls of the frame.
+0.23472222222222222	Do the same for the second of the same panel.
+0.23680555555555555	Peel the protective covering from the small panel, and insert.
+5:46, 5:45, 5:48	Peel the protective covering from the long panel, and insert.
+0.24513888888888888	Take out the panels, insert the table frame.0
+0.24513888888888888	Insert the small separation panels
+5:54, 5:54	Insert the large separation panels
+0.24722222222222223	Measure for parallel of the front and back. Also measure the diagonals to check that they are within 2 mm.
+6:43, 6:44 , 6:44	Mount the base brackets of table to the outer frame - both for the front and back side of the table.
+6:45, 6:46	Mount the middle rear vertical to the outer frame.
+0.28402777777777777	Place the gantry frame on top of the table.
+0.28402777777777777	Cut out the upper corner of the small separation panel, for both panels.
+6:53, 6:53	Place the separation penels in the frame.
+0.3	Measure the diagonal of the gantry frame to see that it's square.
+7:20, 7:27	Tighten down the gantry frame to the bottom outer frame. Start with the 4 corners.
+7:47, 7:48, 7:47	Then tighten down the 3 more single brackets in the front and in the rear.
+7:52:00, 7:52	Cut rubber gasket to size for the long separator windows - 2 seams on top and bottom horizontals. See example of how the rubber gasket fits in the grooves of the aluminum extrusion.
+0.3284722222222222	Insert rubber gasket in the bottom window edge. Poke in with the blunt end of a pen or some other object that helps the rubber to be pushed in the groove to create a tight seal.
+0.33055555555555555	Insert rubber gasket in the top window edge.
+8:27, 8:27, 8:28	Insert small vertical support, a 4080 extrusion - rear post for the door.
+0.35555555555555557	Start with the spring nuts.
+0.35694444444444445	Put in bracket and 2 screws.
+8:35, 8:35	Put in 2 remaining screws. Repeat for the second vertical support.
+Continue to the 4040 extrusion for the front post of the door.
+outer frame continued, Thursday - Day 3	5 hrs
+(These steps should be done before corner post being put in)
+0.3875	Take off protective foil from External Connection Panel.
+0.40625	Mount the power connector, air assist connector, and wireless dongle in the Exterior Connection panel.
+0.40555555555555556	Take out corner post.
+9:20, 9:21	Mount corner post, after putting in the panel.
+10:41-1, 10:41-2	Mount the 2 front corner posts on top of the gantry frame.
+10:42, 10:43	Mount the middle rear support on top of the gantry frame, using a flat bracket (10:43)
+10:46, 10:49, 10:50	Mount side extrusion above the External Connection Panel, usins 2 single brackets.
+11:07, 11:08	Mount double brackket on top of 2 corner posts.
+0.4666666666666667	Mount top flat bracket on top of middle rear surrport above the gantry frame.
+11:49, 11:50, 11:57	Mount rear horizontal, 2040 extrusion with 2 double brackets, and then mount the midpoint with a single bracket.
+12:05, 12:05, 12:06	Mount the side 4040 extrusions.
+0.5645833333333333	Side 4040 extrusions done.
+12:38, 12:43	Mount 2040 extrusion - the mid support at the rear of the frame.
+12:47, 12:48, 12:49	Mount 4040 extrusion for the rear of the cutting chamber - using 2 double brackets at the sides and a double planar bracket in the middle.
+0.04791666666666667	Use small bolts (8 mm long) and a washer for the flat double bracket. Before fixing this rear post in place, we need to install the back separator window.
+1:14, 1:15	Take the rear window and peel the protective cover.
+0.06041666666666667	Cut edges out with a dremel tool.
+0.059027777777777776	Install on the right hand side.
+1:26, 1:28, 1:35	For the second panel, cut edges with dremel tool and then drill out a 16 mm hole, in location as shown.
+1:46, 1:47	Put in upper rear windows and close off with 4040 extrusion on top.
+0.10833333333333334	Cut rubber gaskets and put them in the side external connection window.
+0.10972222222222222	Finish putting in rubber gaskets - on the 2 horisontals in each window - for the 2 upper windows.
+Door Frame	2 hrs 20
+0.1125	Begin preparing door frame.
+2:48, 2:49	Install 3 hinges - two towards the ends, and one in the middle, by eye.
+2:57, 2:58	Mount the 4040 extrusion top door frame, and it should be 2.8 cm off edge on each side.
+2:59, 2:59	When mounting the 4040 extrusion - push it all the way up so that hinges can close fully. The hinges must pushed as far to the corner of the extrusion as possible.
+0.1375	The two 6 cm wide tinted glazing pieces serve as a seal for the door. Mark hole locations and drill bolt holes through these, and mount to the hinged 4040 extrusion.
+3:19, 3:20	Match drill through the second piece of glazing.
+0.13958333333333334	Take the protective covere off the glazing.
+3:24, 3:31	Bolt the seals to the 4040 extrusion.
+3:25, 3:33	Begin assembling the door frame with corner brackets.
+3:34, 3:35	Build the verticals of the door frame.
+0.1638888888888889	Prepare door for mounting,
+0.18958333333333333	Place door on top of the gantry frame.
+4:06, 4:07	Mount 3 door mounts to the 4040 hinged extrusion. Use double brackets on the ends and a single bracket in the middle.
+0.17222222222222222	Mount springs.
+.4:25, 4:26, 4:27	Use 2 larger washers and 5 smaller washers on a 20 mm screw, and then 3 more larger washers.
+4:28, 4:30, 4:32	Mount the rod end to the inner part of the outer 4040 extrusion.
+4:24:00, 4:42, 4:44	Mount the base end of air spring similarly.
+0.19791666666666666	Select the position of base end such that the door is open to a comfortable height at the maximum spring extension.
+0.21736111111111112	Glue sponge shock absorbers on the underside of the door.
+Y Cart	4 hrs 30
+0.22430555555555556	Begin y cart.
+0.2263888888888889	Build ends of the y-cart.
+0.21805555555555556	Use an M5x25 screw to mount the 2080 extrusions. The M5x25 has thread lock on threads.
+0.21875	Do the same for the second end piece of the y cart.
+0.2708333333333333	Add a roller to the 2080 extrusion.
+0.2763888888888889	Start with a M4x25 screws with threadlock, and add a roller
+0.27847222222222223	Add a nylon locknut.
+0.28194444444444444	Add a washer.
+0.2826388888888889	Add thread lock
+0.28402777777777777	Screw the roller assembly into the precision nut in the 2080 extrusion.
+0.28541666666666665	This is a finished roller.
+0.3076388888888889	Each assembly has a set of 4 rollers - 3 for vertical alignment, and 1 for horizontal alignment.
+0.30833333333333335	The orientation of the rollers is outwards. That is - the side with the 2040 extrusion without the holes.
+0.3090277777777778	The the three rollers shown span a 40 mm extrusion. The distance of the bottom roller edge is 3 mm from the 2040 extrusion, and the distance of the two upper rollers from the edge is 7.5 mm toi the center of the screw.
+0.325	Add 2 screws for the pulleys, 14 mm on center from the top. Do that for both ends.
+7:54, 7:57	Mount the shorter end piece to the 4040 extrusion using M5x20 screws.
+8:00, 8:01	Mount the longer end piece to the 4040 extrusion. Do not tighten yet.
+0.34375	See if a gearing mount fits on the y-cart on the long end mount.
+0.34444444444444444	See if square mount bracket fits in y-cart.
+0.3451388888888889	Begin mounting the lower bearing mount.
+0.34652777777777777	Tighten the 4040 extrusion of the y cart to the 2040 extrusion of the y cart by tightening the M5x20 screws.
+0.34930555555555554	Bolt down the lower bearing mount.
+8:28a, 8:28b	Put in bearing spacer.
+0.35347222222222224	Put in bearing.
+8:30a, 8:30b	Put in pulley shaft.
+0.3548611111111111	Mount pulley on pulley shaft, Fix pulley to pulley shaft by tightening set screw.
+0.3701388888888889	Slide top bearing onto the pulley shaft.
+8:56, 8:52	Put in 2 small bearing hold-down screws in upper bearing holder.
+0.3736111111111111	Put belt on pulley.
+9:01, 9:02	Put mounting bracket on the upper bearing holder. Tighten it on the back with nylon lock nuts.
+0.3770833333333333	Place upper bearing holder on the bearing, and mout the mounting bracket to the 4040 extrusion. Use M5x15 screws with a fat washer.
+9:10, 9:13	Mount two M5x30 screws through the back side of the top bearing holder. Put 4 small washers on them, then a bearing, another spacer washer, and then a nylon lock nut.
+0.38472222222222224	Mount the upper bearing holder assembly to the 4040 extrusion with M5x12 screws.
+0.3888888888888889	Mount 18 tooth pulley on stepper motor, tighten set screw.
+9:25, 9:27, 9:30	Mount stepper motor with 4 M3x10 screws and Belleville washer,
+0.4097222222222222	Y cart finished.
+Y Drive
+7:35, 7:36	mount double bracket to stepper motor mount plate. Use M5x20 and put a nylon lock nut on the back.
+7:40, 7:40	Mount pulley on motor, don't tighten set screw yet. Shaft of motor is 6.35 mm.
+0.32083333333333336	Mount motor on the motor mount plate - with wires facing the same way as the base of the bracket. Use M5x20 screws to mount the motor, with nylon lock nuts.
+7:49, 8:07	Use M5x8 screws and washers to mount the stepper motor asembly to the frame.
+0.33541666666666664	Put together the drive shaft assembly. Start with the symmetric stepper shaft.
+0.33611111111111114	Place the 2 bearings on the drive shaft.
+0.3368055555555556	Place 2 washers over the bearings.
+0.3375	Put one flexible coupler on, leave the second one off.
+8:14, 8:15	Mount a small angle bracket on the second part of the drive shaft holder. Use M5x16 screws.
+0.34097222222222223	Put the stepped shaft into the main stepper motor holder plate.
+0.3472222222222222	Mount the second part of the drive shaft holder on the frame - on the middle 2 grooves of the 4080 extrusion. Mount the stepper shaft exactly in the middle of the laser cutter chamber.
+0.3548611111111111	Mount the pulley on the stepper shaft.
+0.3951388888888889	Mount the cog belt on the pulley, and take off the stepper cog as to mount the belt.
+0.3958333333333333	With cog belt on the pulley in place, mount the 2 flexible couplers on the two sides of the stepper motor assembly so the long shafts can be mounted.0
+	Bould the shaft holder components, including one with a magnet sensor. Use M5x30 screws for the bearing holders. These have 8 washers on the bottom, followed by a bearing, another washer, and another bearing. The head of the screw should be above the bearings. The magnetic sensor should be screwed in with an M3x15 screw, The bearings are held in place with an M4x15 screw, washers, and lock niut. The angle bracket is held by an M5x16 screw.
+9:24, 9:25	Build the left holder assembly for the shaft. This entire assembly is screwed in to the back of the gantry frame.
+0.3972222222222222	Insert the long stepped shaft into the flexible couplers and tighten.
+0.42083333333333334	To mount the long shaft, pull the coupler on the narrow part of the shaft, and pull it back so the flexible coupler clears the short shaft. The longer thin part of the long shaft should point to the outside of the machine.
+0.43819444444444444	Mount the second long drive shaft.
+0.4340277777777778	Drill a 6 mm hole through the back window of the cutting chamber, below the stepper motor - to lead all the stepper motor wires to the electronics chamber.
+10:50, 10:51	Cut the wires and lead them through the hole that was drilled.
+10:57, 10;58, 10;59	Build idler assemblies consisting of 2 big washers, 2 small washers, one large nylon washer, bearing, washer, bearing, washer. Screw into the sides of the machine at the front.
+0.5034722222222222	Cut the cog belt to size - around the y motion pulleys - leaving about 10 cm extra for making a connection.
+12:20, 12:29	Wind the cog belt over the pulleys but under the outer idlers on the far side of y motion system, and over the idler assembly on the near side of the y motion system.
+0.5215277777777778	Measure that the x inner dimension of the gantry frame is the same at the front and rear of the machine.
+0.5236111111111111	Mount the y-cart on the gantry frame
+0.5270833333333333	Fasten the ends of the cog belt around the cog belt screws and tie together with a zip tie on each end of the cog belt, on each side of the machine.
+0.5277777777777778	Do the same for both ends of the machine.0
+0.5326388888888889	Once the cable ties are on each end of the cog belt - as close to the cog belt mounting screw as possible - cut the loose ends of the cable ties.
+0.5333333333333333	Repeat on each side of the machine.
+0.5381944444444444	Once all belts are in place, tension the cog belt on each sid by moving the front tensioning pulley forward. Move the gantry all the way back until it hits physical stops. To even the gantry, loosen one of the flexible couplers on the long stepped shaft to allow the gantry to even out. Then retighten the flexible coupler.
+2:28, 2:29	Install the magnetic end stops. Use an M5x15 for the angle bracket, and M3x15 for the magnetic sensor.
+2:33, 2:36, 2:37	Install the magnets for the magnetic sensor on the y cart - one for the forward direction and one for the backward direction.
+2:37, 2:59	After installing the one magnet, mount the second magnet, using M4 screws and spring nuts - and then place the y cart in the machine.
+0.058333333333333334	The machine is now ready for the x axis.
+X Axis Cart
+0.15763888888888888	Begin on the X axis, which can be built in parallel with all the other modules.
+3:48, 3:49	Mount the side angle brackets.
+0.16180555555555556	Mount the platform. Note that it is not symmetric from the CAD, and needs to be oriented the correct way.
+4:12, 4:13	Mount the first roller guide.
+0.1763888888888889	To build the roller guide, take the M4 screw, place the teflon roller on it.
+0.17708333333333334	Put on an M4 nylon lock nut.
+0.17777777777777778	Put on a fat washer.
+0.18194444444444444	Then screw it in to the platfrom of the x cart.
+4:28 nov 8, 1:29 Nov 9	Put roller guides into the upper roller guide holder of the x cart.
+4:54 Nov 8, 1:59, 2:36 Nov 9	Place finished cart on the x axis.
+2:34 Nov 9	Align and fix the x cart to the y cart 4040 extrusion. Move the upper roller guide forward or backward so the vertical of the x cart is perfectly vertical, See video at http://www.youtube.com/watch?v=wayDLcfqfXc
+0.2902777777777778	Install end stops. Use 2 M3x10 screws, 2 Belleville washers, and the magnetic reed switch.
+0.2965277777777778	Screw it down.
+7:19, 7:20	Mount on the y cart as shown.
+0.30625	Mount the corresponding magnet on the x cart using M3 spring nuts.
+0.31180555555555556	Make sure that the spring nut on the bracket of the x cart is pointing upwards, not downwards, so the magnet can go down as far as possible.
+7:40:00, 7:41	This shows the correct position for how far down the magnet should be.
+7:55, 7:56	And this shows the wire connection running towards the controller.
+7:57, 8:47, 8:48	Mount the right hand side magnetic stop.
+0.36736111111111114	Mount the drive belt on the x axis drive pulley.
+0.3680555555555556	Mount air hose in cable guide.
+7:
+Controller Board Wiring + Overall Wiring	about 2 hours to wire up power supplies and mount. Then from 390...
+Nov 8 - 5:16	Solder the power cable to the plug in the side panel.
+0.14027777777777778	Mount the control board on with 3 cable ties to the plexiglas backing. Orient the board so there is a platform where the Beagle Bone sits. Screw the 2 power supplies into the board.
+4:24, 4:25	Solder the power wires from the power connectors on the panel cover. Connect to the 2 power supplies. Make all the wire connections from the power supplies to the terminal block on the controller board.
+0.21875	Wire tie the plexiglas with the plugs to the top of the power supplies.
+0.225	Put into position and screw the control panel to the bottom of the Lasersaur outer frame with 3 M5 screws.
+0.08611111111111111	Cut the Cat 5 cable for the end stops, and lead through the first of 6 holes in the rear of the machine. Likewise, cut 4 more Cat 5 cables and poke through the 6 mm holes. Also, place the air tube through the hole. Note that there are 5 wires in this bundle - 4 to the end stops and 1 to the stepper motor. Note the other, main stepper motor has its own throughhole.
+0.08333333333333333	Strip the wires from the magnetic end stop wire, do the same for the Cat 5 wire, and solder to the Cat 5 cable.
+0.08402777777777778	Place the soldered wire in a groove of the extrusion frame.
+0.08541666666666667	Put the metallic ends on the cable guides, and drill a mounting hole through the metal ends of the cable guides.
+2:07, 2:08	Lead all the wires and air tube through the cable guide.
+0.09097222222222222	Attach the cable guide to the underside of the y cart, and to the bottom of the frame.
+0.08958333333333333	Take the rear end stop wire, strip it, do the same for the respective Cat 5 cable , soldere to each other, and heat shrink.
+0.09027777777777778	Place the rear end stop wire connection in a groove of the outer frame.
+2:35, 2:36, 2:37	Cut off the connector and strip the wires from the stepper motor. Cut off the white and black connectors, and heat shrink their ends off.
+2:39, 2:35:00	Put a heat shrink tubing over the stepper motor wire bundle.
+2:40, 2:41	Twist the wires of the stepper motor and put small heat shrink tubing for the solder joints.
+0.1125	Strip the Cat 5 cable.
+0.11805555555555555	Solder the Cat 5 wires to the end stop wires.
+2:55, 2:56	Shrink heat shrink tubing on the exposed wires.
+0.2548611111111111	The stepper motor wiring should end up looking like this.
+6:08, 6:17	Now work on the main stepper motor. Strip the wires off this motor.
+0.25625	Strip the wires from the Cat 5 cable for the main stepper motor.
+0.2569444444444444	Tin the ends of the Cat 5 cable.
+0.25763888888888886	Tin the ends of the stepper motor wires.
+0.2590277777777778	Solder them together with this wiring - wgr, wor -> green (=A =1,3) gr,or -> black (=A' =2,6) bl,br -> red (=B =4,8) wbr,wbl -> blue (=B' =7,5) red-white -> blue-white black-white -> green-white. Note that the last 2 are stepper motor wires connected to each other.
+0.26319444444444445	Heat shrink the wires. Use the European lighter method - it's faster than a heat gun.
+0.2659722222222222	The final product should look like this.
+0.3111111111111111	Solder the end stop wire to the Cat 5 wire.

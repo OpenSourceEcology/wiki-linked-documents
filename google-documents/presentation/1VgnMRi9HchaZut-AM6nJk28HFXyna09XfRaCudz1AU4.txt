@@ -1,0 +1,2333 @@
+Title: SEH 4 Build Doc Part 2
+Source: https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4
+Linked from: https://wiki.opensourceecology.org/wiki/13_Exterior_Trim; https://wiki.opensourceecology.org/wiki/14_Gutter; https://wiki.opensourceecology.org/wiki/32_Painting; https://wiki.opensourceecology.org/wiki/8_Exterior_Doors; https://wiki.opensourceecology.org/wiki/9_Siding; https://wiki.opensourceecology.org/wiki/Beadboard; https://wiki.opensourceecology.org/wiki/French_Door_Installation_Cheatsheet; https://wiki.opensourceecology.org/wiki/Interior_Utility_Systems; https://wiki.opensourceecology.org/wiki/Interior_Walls; https://wiki.opensourceecology.org/wiki/SH4_Build_Docs_Working_Page; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Documentation; https://wiki.opensourceecology.org/wiki/Service_Entrance; https://wiki.opensourceecology.org/wiki/Stained_Trim; https://wiki.opensourceecology.org/wiki/Terrace_Carpet; https://wiki.opensourceecology.org/wiki/Terrace_Finishing
+
+Utility Pole Connection Review
+Utility Connection
+Grounding Rod
+Meter Base
+Exterior Disconnect
+Main Breaker Panel Inside
+Interior
+Exterior
+2.5” conduit, no bends
+x4
+70’
+
+Proposed Electric Hookup - April 2023
+See Design
+MILB U9551-RXL-QG-AMS 200A 5T HD BY
+See p.45 of Ameren Approved Equipment List
+A shutoff does not turn the main breaker box into a subpanel
+Meter Base
+2.5” conduit, no bends
+Conduit Elbow at pole
+Conduit Elbow under meter base
+Natural ground line to the top of the conduit must be 24" min
+Shutoff
+200A
+ground
+Shutoff goes to main panel. Main panel has main bonding jumper.
+Neutral serves as grounding conductor (250.142)
+Ground level
+
+Drop Process Cheatsheet
+Small:
+Mark the drop location endpoints with electrical tape on front and back sides (not under side trellis location)Mount 3 runners.
+Notch the trellis at the location of corner trim - about ¼” to clear trim
+Mount reinforcement on trellis with 3” T40 screws to frame 
+Mount reinforcement to band side with 2.5” #9 screws? Or is direct mount ok?
+Mount 3 winches
+Mount 3 D-rings
+Run belt from winch hook to D-rings
+Main D-Rings: Under frame and wrapped around 2x6 for safety
+Angle control D-Ring: Through d-ring and around band for safety
+Drop.
+Attach to studs. Use [2] 5” .221” screws per stud. Use a stud finder. 24” below drip cap or 29.5” below roof.
+
+Drop Process
+Use 2 winches (8) and (9) going to frame to control drop
+Use 1 winch (10) going to plywood to control angle
+You can also lift trellis up. To do so, just need a raiser (11) to reduce stress required,  attached to the top of plywood (7) at winch (10)
+To drop - move to the edge keeping 3 winches taught. At tipping point, continue to release winch (10) and trellis starts to fall over the edge. Keep releasing (8) and (9) as needed to continue dropping.
+8
+9
+10
+Mount support boards so they stick out 1.5”over the edge of the roof.
+7
+11
+
+Trellis Drop Step 1: Prepare for Drop of Left Side
+Attach white bands. 2 hr
+Lay left trellis on left of house (1), moving the long trellises out of the way (2). 30 min
+Mount 3 drop support boards (3-5)with outer ones 8’ apart, starting with leftmost runner.  6 heavy screws per board. Add reinforcement board (6), 8 screws. 5 min.
+These support the  weight, about 450 lb.
+1.5” over edge is important to clear the drip cap
+Note belt attachment to frame:
+Belt runs under frame, so once pushed off the edge, trellis hangs 1.5” off the corresponding offset of the mound board to clear drip cap
+D-ring attaches to belt. Safety is to attach belt around 2x6 in case of d-ring failure. Mount 2 support D-rings for (3) and (5) - and use a 2-bolt D-ring for (4).
+Use a 2-screw D-ring for winch at (4)
+2
+1
+3
+5
+Get [5] 14’ boards.
+4
+6
+6
+Do we need this board or do we clear drip cap without it?
+
+Trellis Drop Weight
+
+
+Weights:
+2x6 - 3.2 lb/ft 
+2x4 - 2.1 lb/ft 
+1x4 treated - 0.5 lb/ft
+¾” treated - 4.5 lb/sf
+16’ LP smartside 12” wide - 33 lb (2.06lb/ft)
+16’ LP smartside 6” wide - 16 lb (1 lb/ft)
+Total Weight. Trellis only - 44’: 940 lb
+Frame - 2x6 - 88’ stringers + [23] 13.5” = 26’ + [3] 22.5”=6’ == 120’ * 3.2 lb/ft = 384 lb
+White - about 44’ - 134 lb
+Plywood - about 44’ - 1.7 sf/ft - 330 lb
+Top reinforcement - 2x6 cut in half - 70.4 lb
+Stained 1.75” twice (1x4 cut in half) - 44’ or 22 lb
+Support:
+Use a 2x6 across multiple runners
+
+
+
+Water Supply vBOM
+
+
+
+
+
+
+
+1” Reducer
+$74
+$14 
+$3.5 
+$12
+1” Check Valve
+$18
+5” diameter
+Shoutout on entrance of minitank, and exit of tankless ?
+
+Interior Module 1
+
+
+
+
+
+
+
+
+From foundation cheatsheet - main drain is 72.5 from foundation or 67” from  wall - and 23” from West wall.
+vBOM helps.
+SH2 Plumbing.
+2” insulation outside saves 1.5 yards of concrete!
+
+2nd Floor Tub -  replace
+This will end up higher, which allows us to bring 3” sweep closer to joists
+3” sweep
+
+Interior Build Files
+Roof File 16
+1000sf
+Water
+Plumbing
+Rosebud3 - 1.3k
+1300sf
+Electrical
+Notes:
+Electrical includes heat pump templates, and electrical mount blocks under House-Other-Electrical Mount Blocks
+All ladder blocking is  in Roof File 16
+Water blocking in Water file or Plumbing file
+Move into final house or Rosebud3 -1.3k
+
+Interior Procedure
+
+
+
+
+
+
+
+
+
+Transfer as-built into CAD, making any adjustments. Elements are:
+Main framing and blocking
+Apertures - pipes, boxes, components
+Plumbing
+Water
+Electrical
+Special devices (fan, heater, etc)
+Interconnection - plumbing and its tolerancing
+Water - interconnection + its tolerancing
+Electrical - interconnection + its tolerancing
+Attach sill plate and ceiling plates. Sill plate organized around shower - bottom and top
+Measure and mark
+If beadboard lines are off, they can’t be off too bad, such as ½”
+No gap exists on top - if module doesn’t fit, shave it off.
+Top plate
+Fill in walls
+Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top?
+
+Use string for alignment
+Ramset on first floor, screw into joists on second floor
+5 minutes per module goal - whole interior both floors done in 2.5 hours! With a team of 3 (2 carriers + 1 installer)
+Add blocks so panels can be backed into position, but not for tub wall because tub determines block
+Give ½” inset at start (tub wall) to assure tub wall  fit
+Install panels.
+Data collection - is a 5 minute install time, 5 minute interconnection time achieved? This means 200 minutes + 200 minutes -  under 1 day for installing 40 modules
+Go through Build Procedure to identify blocks in the  installation process:
+Interference
+Is CAD correct?
+Incorrect CAD
+Solution: review as-built, correct the CAD
+Missing parts, such as blocking or special components
+Solution: add them
+Prevention: verify CAD to LOD 500
+Misfit - parts not lining up, connection couldn’t be made
+Solution: Adjust locations 
+Prevention: verify CAD
+
+
+Interior Modules Workflow
+Material flow: to scale. Jig includes Wall Module 1 special case.
+2x4, 8’
+2x4, 9’
+Parts Table
+Electrical Boxes 
+Wire Spools, PEX
+Water
+Plumbing
+Water:
+Water Supply assembly
+PEX fittings
+Shower trim
+Supply valves 
+Supply lines - 3 sinks, 2 toilets, washer, dishwasher
+PEX pipe, ½”&¾”
+PEX hanger clamps, ½” & ¾”
+Electrical
+Plumbing:
+PVC pipe
+PVC fittings
+Test caps + plugs
+Pipe strap
+Glue + Primer
+Washer supply box
+Water heater pan fittings
+Tools:
+Cordless circular saw
+Cordless drill, 1.5” deck screws
+Compressor
+Framing gun with 3.5” nails
+Tape Measure 
+Level
+Wire stripper
+Wire stapler + staples
+Pex removal tool kit
+PEX cutters
+PEX deburring tool
+Electrical:
+1,2,3 gang box
+Regular, heavy, and shallow round box
+Heat Pump shutoff
+30A switch (aux water)
+15A light switches
+Box covers
+Box adapters
+Motion sensor light kit
+12/2, 12/3, 14/2, 14/3, 10/2, 10/3 wire
+2 bath fans
+3 circulation fans
+
+Jig 
+Interior Wall Build Process.
+SEH in 5 Trailer Loads
+SEH Coordinate System
+
+Interior Modules - Jig v1
+
+
+About 33. Number of parts: 12 per module, 16 for door module.with 4 verticals. Measuring is eliminated, cutting only is required. 8 cuts take 2 minutes. Rest is picking up a 9’ precut x4, and 8’ precut, and some more.
+1/16” angle locators
+Edge of ply is on-edge 2x
+Door frame locators
+Angle locators are out of the way of the blocking. Blocking is marked on template.
+4’ Cut guide
+Blocking cut guide (long and short)
+Door blocking
+
+Logistics and Ergonomics
+How best to go all the way up, stay safe, and nail effectively?
+Must go up and down readily
+Use bump mode
+Use scaffolding
+Use human power ladder?
+Notes:
+Carrying materials - power ladder for all roof-related work. PV, gravel, 2x6x16s , even EPDM roll
+Moving - forks for all heavy moving
+
+
+Subfloor Scrailing
+Walking height trigger for nail gun for flooring?
+RC Actuator
+
+2nd Floor Ceiling
+
+
+
+
+
+
+
+
+Blind Screws Suck in against back from Outside
+Toggle screws options
+Requirements:
+Screws right in, no predrill necessary
+Would need to pull from the back.
+Conclusion - there is currently no self drilling toggle screw for wood
+Solution: predrill trim, and regular 1.25” deck screws or interior star drive will work to suck in the beadboard. Need to spackle screw heads prior to painting.
+Trim
+Interior Plywood (⅜” Beadboard)
+Lead wood screw anchor
+Could do 2-piece. Or 3D printed anchors - where you lay out the trim on ceiling, pre-drill holes, take off trim, and inset the anchors. Put trim back on - now it has reinforced attachment points. This could work simply with predrilled trim: grabs beadboard, slides through trim.
+
+Deck Door
+
+
+
+
+
+
+
+
+Cut off sill plate.
+Flash bottom - vert, fold down. 6” to side
+Caulk + flashing corner
+Tape the flashing corner with butyl tape.
+Make U for sill pan - fold over wall
+Magic number is 4.5+¾”=5-¼”
+Side flashing. Just over sides.
+Top flashing corners
+Caulk and install door
+Bottom kick board under sill
+Do drip cap
+Caulk around door
+Install trim
+Install J-Chan
+Mount Box
+J-Chan + starter Strip
+Vinyl!
+Spacer for trellis
+
+
+49”
+1
+3
+2
+4
+5
+7
+6
+8
+9
+10
+11
+12
+13
+14
+
+Finish Vinyl Siding
+
+
+
+
+
+
+
+64’
+20’
+20’
+64’
+44’
+20’
+16’
+16’
+44’
+House only: 120’
+Mount Starter Strip
+3
+3
+1
+2
+2
+2
+2
+2
+2
+1
+Mount Corner Posts  
+1
+Do string line
+2
+2
+3
+Do J channel, and at top as well
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+Gutter hanger
+Mounting Blocks
+
+E side: 150 sf in 90 min =1.7 sf/min inc starter strip
+4
+Z flashing
+4
+4
+4
+4
+4
+4
+4
+
+Superoptimization
+
+
+
+
+
+
+
+64’
+20’
+20’
+64’
+44’
+20’
+16’
+16’
+44’
+House only: 120’
+Starter Strip integrated with exterior wall modules
+Requires +/- ⅛” on the foundation level. Obtainable via sill plate grinding to get it exactly to +/1 1/8” and flow is perfect
+J-channel integration with windows - yes
+J-channel integration with door modules
+Space between door and trim is trimmed after door installation
+Placing 3 vinyl boxes for lights - do it right on top of a row to eliminate all cutout?
+Vinyl-ready j-channel
+Green door trim is temporary - fixed after door aperture flashing and door installation
+
+ Beadboard Ceiling Main House: No Blocking - just trim
+
+
+
+
+
+Long trim
+19 pieces of small trim
+No backing. Trim hides gaps.
+Trim. Screws at midpoint to suck trim into beadboard 
+Can this be some thin seam tape or putty  instead of trim that we can paint over?
+
+Ceiling Build - Blocking Method between long edges
+
+
+
+
+
+
+
+Blocking only - 44*3 = 132’ of blocking for 3 runners, 44*5 = 220’ for 5 runners
+66 or 100 pieces
+
+Ceiling Build - Blocking Method
+
+
+
+
+
+
+
+Long Runners - (green) now 5. 3 later if we make top plate 2x8 - 132’
+Edges -  (orange) 20. - 80’
+Field - 16” scabs - [64] = 100’
+312’ TOTAL OF RUNNERS. About 100 pieces.
+
+Long Trellis Build Procedure
+
+Build Side frames. Make frame shorter by 1/2” n each side and length of trim 1” over, to assure fit.
+Build all 4 sides at once. Lay on the long side of roof - in an orientation ready for dropping so long pieces don’t need to be rotated later.
+Stain. Set on edge to stain underside. Use worm winch to rotate long trellis.  Use paint cloth.. Includes all stained parts.
+When dried, attach the white trim in the measured space.
+When ready to drop - shift the long trellis pieces over to rotate the short piece for the drop. Use winch to pull as needed
+Get ready for drop:
+Reinforce
+Add D-rings, chain, strap, and over-edge guides
+Attach 1-2 and 2-4 winches with 1000 lb min shear each (actual is 4500 lb with [5] 5/16” Spax screws
+Run this trim/ply edge over frame by 1” - cut down at the very end (at height with safety rope). Match to the front trellis
+1
+Run frame shorter by ½”, shim under front trellis trim as needed when installing missing piece
+Add supporting guides blocks for hanging the missing piece at the trellis drop stage. Take off during trim touch-up phase. 
+Run Trim to 12” from edge
+2
+3
+5
+4
+5
+
+Bend flange, avoid doubling up end joist
+Trellis Build Procedure
+
+Use 14’ 2x6 members
+Shorten front + back trellis by 1/2” on each side to assure fit. Shorten trim by 12” on each side. Keep plywood even with frame.
+Shorten side trellis by ½”, but lengthen trim by 1”
+Shave off ¼” from  front + back trellis by 10” on each side to clear edge trim
+Shave off ¼” from  side trellises - 15.5” from end - 8.5” - to fit around edge trim
+44’-2.5”
+
+Trellis Painting - Evaluating Pre-Painting and Post-Painting
+
+
+
+
+
+
+Pre-painting: can be done all at once for trellis, house trim. Requires 16x16 are for house trim, and 16x21 feet for the trellis, not counting the top band. The area is such that the prepainting would take the entire first floor of the house if done inside.
+Post-painting of trellis: Moving a heavy structure. However, for the drop operation, winch is set up already, and can be used to expose the other side. Setup for paint and rollers is required
+Paint one side, put paint cloth underneath
+Lift with winch
+1
+1
+2
+
+Deck Door
+
+
+Opening must be square and sill must be level.
+Use FutureFlash for bottom
+
+
+
+
+
+Rope mounting considerations
+There may be up to 5-10x leverage here - watch it. Each rope does 250 lb. 10x is 2500 lb potential peak loads - minimize them.  Ex - rope mount 1.5” away from frame?
+This rope mount reduces peak rope load to 2-3x excess.
+3” of 7” balance point? Would make a more rapid tipping process, therefore less strain buildup?
+
+Lifting the Trellis Up
+Add material to support top rope so we don’t puncture EPDM. Smooth the wood corner to not break wire. This way the edge of trellis catches, and we can pull trellis back up.
+
+There may be up to 5-10x leverage here - watch it. Each rope does 250 lb. 10x is 2500 lb potential peak loads - minimize them.  Ex - rope mount 1.5” away from frame?
+
+Lifting rotation: Test 1
+
+One way: extend a beam.
+V3 - extend a beam.
+V2
+
+V1
+
+V4 - roller on edge of roof, no beam. Same roller to get the trellis over the edge.
+Summary: just mount a board to protect roof edge. Make board stick out even a couple of inches. Test that the trellis can be righted in the bottom position.
+
+6’ lever above pivot
+
+ 6’ distance on roof to hoist
+Pivot line
+
+Can we right this case? Yes Blue should work - ⅓ the pull in rotation direction (sine 20 degrees or so). No need for extension.
+
+
+Force Amplification
+
+The farther the attachment point, the easier it can tilt - less strain on the structure? You want less downward resistance so we are not caught in a high leverage position that can increase strain on the rope. The control rope (2nd rope) is a good idea - it counteracts the large force on the bottom of the frame.
+
+
+Results and Improvement 3 - Sole rope for drop, mount a second rope after.
+
+The farther the attachment point, the easier it can tilt - less strain on the structure?
+
+
+Results and Improvement 2
+
+Use a better lever
+Dead end! Can’t right it. Extension hits house.
+
+Results and Improvement 1
+
+Connect an extension for better righting geometry.
+Res shows reinforcements used. Do not use the one on the trim side - just use a vertical lever attached to frame. Use a 2x10 (9” width) in 13.5 joist space. Just enough space….
+Next idea.
+2x10
+
+Results
+
+Worm gear winch produces controlled movement up and down in 1/16” increments and is the only self-holding winch type that works here. Requirement is self-holding without activating stops or switching ratchets. Ratchet switching and direction ambiguity prevents any ratchet-based winch from being used safely.
+Mechanics:
+Push trellis towards edge.
+Start pushing trellis off the edge, holding tension on all 3 ropes to observe motion carefully.
+Push trellis over edge, holding its top with winch, so that it can tip over the edge on its own.
+Do a controlled tilt over the edge with the top rope
+Once the angle of tilt is over 45 degrees, the bottom ropes can be extended to begin dropping trellis over edge.
+But - use extension on trellis because the trellis has to be righted
+Can winch be used to lift trellis once dropped over edge?
+Overhang so trellis clears drip cap.
+Rele
+Bad angle. Can’t right the trellis in this position - wire eats into roof edge.
+
+Work Load Limits
+
+740 lb working strength and 3700 lb tensile strength for 3/16” aircraft wire - in worm gear winch. ¼” is 6900 tensile strength. Description says it is a 2000 lb capacity winch. However, weakest point is wire is 3700 lb tensile and 740 lb working load. This one has 840 lb. Maybe replace with ¼” aircraft cable = 1400 lb working load. Or could use strap in the worm gear winch. 1.5” strap seems to 
+
+Spax 3” screws - shear
+
+Side + Front Trellis with Full Frame - 179 frame, 176 face - about equal
+Weight of side trellis - 355 lb. Add 2 2x6x16 @45 lb ea - 450 lb.Weight of front without reinforcements  - 821 lb. Add 2 2x6x16 @50 lb ea. 921 lb.
+2x6 - 19*2+16+2 (scab)=56’ of 2x6 @3.2=179 lb
+Ply - 19’ of 19.25” @116/sheet = 110 lb
+1x12 - 19’ @33 lb/piece = 39 lb
+1x6 - 19’ @16.3 lb/piece = 19 lb
+1x4 - 19’ @ 6 lb/piece = 7 lb
+
+
+1500 lb working strength winch and 3300 working/10000 lb breaking tension for strap.  Strap is 2” wide. 1.5” strap appears to have 1700 lb working strength.
+
+5/16” screws are attractive: shear is 920, pullout is 210 min per inch. 5 screws needed for 1000 lb pullout. But we are operating in shear - so we are much higher on shear.  Note pullout is not significantly different between ¼” and ⅜” screws (under 25% difference).
+
+Monolithic Trellis Installation Challenges
+Issues to resolve
+Weight of side trellis - 305 lb. Weight of front - 706 lb
+2x6 - 19+16+2 (scab)=37’ of 2x6 @3.2=118 lb
+Ply - 19+2=21’ of 19.25” @116/sheet = 122 lb
+1x12 - 19’ @33 lb/piece = 39 lb
+1x6 - 19’ @16.3 lb/piece = 19 lb
+1x4 - 19’ @ 6 lb/piece = 7 lb
+Stability of 44’ structure.
+Add webbing made of ½” OBS 
+Accuracy
+Time to build drop system
+Side + Front Trellis with Full Frame - 179 frame, 176 face - about equal
+Weight of side trellis - 355 lb. Weight of front - 821 lb
+2x6 - 19*2+16+2 (scab)=56’ of 2x6 @3.2=179 lb
+Ply - 19’ of 19.25” @116/sheet = 110 lb
+1x12 - 19’ @33 lb/piece = 39 lb
+1x6 - 19’ @16.3 lb/piece = 19 lb
+1x4 - 19’ @ 6 lb/piece = 7 lb
+
+UP TO 17” lower load
+Tightens to 1-2k lb by hand 
+Pull only - ie, if release, need to hold handle.
+Bidirectional. Self-locking worm.
+
+Trim Install on Trellis
+Strips were cut to 19.25
+Total width is 20.25”
+Top strip has only ¾” for attaching it to plywood. Ok. Next time make cuts wider. Do not use strips. Or use strips and screw the strips together heavily
+$45/sheet
+Trellis length is 88+38=126’
+Need 8 sheets. Need 6.3 if used scraps. Savings of 1.5 sheet are ~$70 saved. Not really worthwhile.
+In production - hang all stained trim - spray with stain, then mount the white trim which was prepainted.
+Paint summary: stain all in place, paint white separate, mount white after structure has been stained.
+Needs to remain flush otherwise it is harder to move into position for hanging the trellis
+
+Strap wrapping.
+4 straps needed. 1 strap per ~10’. Use a 2x6x14 (40 lb) ‘strongback’ to connect individual joists into ‘one’
+Wrap around joist and header
+Use SDWS through 2x6 and top of each joist and header
+Stick strap out in front of house header, so it’s not trapped behind header later when removing the strap
+Attach at corners first so the trellis cannot fall down
+Verify:
+Full control of extension length with strap ratchet mechanism. Otherwise, straps can’t be used.
+Fine-adjustment of location with ratchet - up-down
+Fine adjustment of location - left-right once hanging
+It is easy to pick up entire trellis by one joist
+When trellis rests on each end, jumping up and down on the middle does not cause anywhere near catastrophic deflection
+Prior to the strongback and after 
+
+Close connection + Failure Modes
+Tension=G/2
+G/2
+G/2
+Assuming left-right forces cancel out
+Make sure this board spreads force over a wide area - enough for top rope only to support all weight.
+Failure mode 1: Strap 2 breaks. Assembly rotates down, smacks into house. Right corner does not fall down Strap 1 holds up all weight. Should not damage anything. For safety, use SDWS 5” screws to reinforce the right frame side more. But, disadvantage is that we don’t know how much the 5” screws are contributing to overall integrity - ie, they may be the reason this works at all.
+Failure mode 2: Strap 1 breaks. Bad case. Assembly drops 20” down. It may survive the impact. Worst case is frame breaking off and dropping to the ground. 
+Risk: attachment points of strap are the weak points. Spread that load over ⅓ the structure (8’)
+With this, breakage of up to 4 straps still keeps the structure intact. 
+Strap 1
+Strap 2
+
+Strap Force Prior to Drop
+Tension=G/2
+G/2
+G/2
+Canceled by strap as no acceleration here, so equal and opposite pull is in green
+This can possibly slide right due to upper strap. Need to release upper strap more to make this lean more over the edge
+Works better
+Works better
+The steeper the angle, the less rightward force there is to slide assembly back
+
+Strap Force Prior to Drop
+Tension=G/2
+G/2
+G/2
+Canceled by strap as no acceleration here, so equal and opposite pull is in green
+This can possibly slide right due to upper strap. Need to release upper strap more to make this lean more over the edge
+This can possibly slide right due to upper strap. Need to release upper strap more to make this lean more over the edge
+
+Strap Attachment
+Once dropped.
+Strap attachment - 2x with [4] #9 screws or [2] 3” SDWS
+3” SDWS
+5” SDWS
+1.75” coil siding screws finish
+1-⅝” deck screws start
+5” SDSW
+G
+W/2
+F=
+
+Trellis Structure
+(ie, 2 screws every 16”)
+
+Going Over the Edge 6
+Keep at low angle and keep pushing at bottom. AND>>>>>what happens at edge?
+Extend bottom some, retract top but less.
+Weight of frame:
+
+Going Over the Edge 5
+Pull top rope
+Pull top rope
+Bad leverage on top rope - may not rotate the trellis. Go back… 
+Difficult angles.
+Keep at low angle and keep pushing at bottom
+Q: once it starts to tip, can we keep it at this small angle while pushing it over the edge? Sure. Test it.
+
+Going Over the Edge 4
+Pull top rope
+Pull top rope
+Corner of trellis scratches vinyl
+
+Going Over the Edge 3
+Starting to tip
+Point before tipping
+Huge load in red. Hanle lessens pull force on top rope. DOes not change red force.
+
+Going Over the Edge 2
+Loosen both
+Loosen this
+
+Going Over the Edge 1
+Loosen this
+Huge lever here - force more than weight of the trellis 
+
+Main Supports and Going Over the Edge
+Is there a way to use these main supports for a controlled drop?
+
+Load Diffusion
+
+Over the Edging
+16’ spacing
+
+Over the Edging
+
+Over the Edging
+Issues to resolve
+Safe shove over the edge
+Must use overhang
+
+Trellis Drop Process 2
+Use 2x12 to Span 6 runners over 16’. 6 SDWS each  
+2.5 safety factor (2000lb) system design
+Use 4X4 
+
+Trellis Drop Process
+1
+2
+How?
+Build trellis, add 8’ handle and hinge
+Lay on edge of roof
+Attach sleeve holder to runners
+Attach lowering rope from winch
+Detach sleeve holders from runners
+Lower the trellis with winch into final position
+3
+4
+Calculations
+560 lb trellis - 46’
+340 lb rope load
+5
+Measure this distance exactly to the pivot hinge
+
+
+Trellis Drop
+
+How?
+Like this
+32”
+Pivot or hinge
+Rope - lets thing down
+PV runner
+
+Trellis
+
+Weight calc -
+[9] 2x6 14” = 10.5’ - 3.2/lb = 45 lb
+[9] 2x4 10” = 7.5’ - 2.1/lb = 15.8 lb
+32’ of 2x6 = 102.4 lb
+16’ LP smartside 12” wide - 33 lb
+16’ LP smartside 6” wide - 16 lb
+Total - 201 lb.+ ends/ 580 lb for long side.
+
+
+
+Trellis
+
+Weight calc -
+[9] 2x6 14” = 10.5’ - 3.2/lb = 33.6 lb
+[9] 2x4 10” = 7.5’ - 2.1/lb = 15.8 lb
+32’ of 2x6 = 102.4 lb
+16’ LP smartside 12” wide - 33 lb
+16’ LP smartside 6” wide - 16 lb
+Total - 201 lb.+ ends/ 580 lb for long side.
+
+
+Ground Mounted Hoist
+
+
+
+Build:
+Assemble 3 plywood strips using 10” narrow strip as binders. Use a string line to keep straight. Attach string line with loose connection of scabs, then straighten and fix scabs. 18’11.5”
+
+
+
+
+
+
+Trellis Build Procedure - CAD
+Here is potential hell: string line it for straightness. If 2x6 assembly is not straight, straighten it by adding a strongback to it.
+Cut joists to size - [11] 15” stubs and [2] 13.5 for the 2 joints. Edge joists are inset and doubled with blocking. Total 16’ of 2x6 for joists..
+Stain assemblies. Attach white trim and brown trim to stained assembly (20.25” total height)
+Attach joists with joist hangers - to the 2x6 and to the trim band. Once attached, fill in 2x6 scab area + [2] blocking on ends. Remove scab.
+
+
+
+
+Build the second end trellis quarter - as mirror image
+13’                                                                                         6’ minus ½”
+Cut 13’ and 6’ (½” under) 2x6s. Scab together with a 22.5”, but on back side as joist hangers will be hung first then the 22.5 will be inserted. Thus, use a scrap 2x6 to bind the 2 on the back side:
+Scab is another ~2’=22.5”
+
+Double up the ends
+
+
+
+
+
+
+Build:
+Stagger trim for added strength
+If using strips - double up the mid
+Backing ¾” ply is 19.25” (19.25*2=38.5”, leaving 9.5”)
+If 20.25” length, put a space down the middle of the backing
+Use vertical scabs on trim side
+Use horizontal scab on frame side
+Shorten joist on trellis side
+
+
+
+
+
+
+Side trellis:  18’11.5” Long Frame
+                            CAD
+Use 2x6 scab, shorten the joist
+
+
+
+
+
+
+Frame joint here
+
+
+
+
+
+
+13’
+
+
+
+
+
+
+6’-0.5”
+
+
+
+
+
+
+
+Trellis Engineering
+
+
+
+
+
+
+How to keep straight?
+Size is 2.5” over 44’. 
+(2 osb, 2 trim thicknesses)
+24” down from roof. and 9” above window trim.
+
+Shorten the long side by exactly ¼”  on each side, can’t afford non-fit
+Double up stud to rest front on side trellis
+Remove Trim
+Trellis Build Detail
+
+
+
+
+
+
+Front monolithic trim assy is installed after trellis is mounted
+Double up block, exterior block is used as blocking, without joist hanger.
+Exterior block has no joist hanger
+Side trellis:  18’11.5”
+
+Trellis
+
+
+
+
+
+
+47’2” + 19’1”
+Total length of trellis - 132.5’
+Materials usage:
+Rip 1x4s in half
+Do 12’. 132.5/12=11.04. Need 12 sticks
+Plywood - each sheet gives us 2.5 strips.
+ 132.5/20=6.6 sheets
+Strips are 19.25, 19.25, 9.5 inches.
+Need 7 sheets
+Nails - 1.5” galvanized roofing nails
+Joist hangers -  about 133
+
+Total Materials
+[12] 1x4s 
+Stain, Rip in half
+Restain edges
+[7] ¾” ply sheets
+[16] 2x6 14’ - 211’’ (13’ extra)
+126’ base - 8 full, 2 2’, 2 5’
+[68] 15” ladder=85’ ladder
+[8] 1x12 - 126.6’ of LP = White Trim
+Get 1 extra (need 7.9)
+[8] 1x6  LP 
+Get 1 extra
+
+
+
+
+
+
+30 degree angle for 1.75” siding nails
+
+Side Walls - Vinyl Siding
+
+
+
+
+
+
+47’2” + 19’1”
+Total length of trellis - 132.5’
+Pattern: 
+Use 2-4-6-8-10 or 3-6-9-12 pattern - separate joints by 3 rows
+Do not stair step
+More insights
+
+
+<15’
+0.6” under . With ¼” gap, gets us to 1.1” overlap if use 15’ of siding.
+
+
+
+
+
+
+
+12
+
+
+
+
+
+
+12
+
+
+
+
+
+
+6
+
+
+
+
+
+
+
+3
+
+
+
+
+
+
+3
+
+
+
+
+
+
+6
+
+
+
+
+
+
+
+9
+
+
+
+
+
+
+
+9
+
+
+
+
+
+
+
+7
+
+
+
+
+
+
+
+6
+
+
+
+
+
+
+
+2
+
+
+
+
+
+
+
+10
+
+
+
+
+
+
+
+5
+
+
+
+
+
+
+
+
+Back Vinyl Siding - v2
+
+
+Hang a piece of siding on top to determine stained trim locus
+Miter on the bottom of the stained trim
+Hang all  vertical stained trim 10 footers
+At bottom, mount a piece of siding to determine bottom location of stained trim.
+Miter bottom stained trim, then hang it to fit the top piece. It will run 4” short. 
+Check for correct distance (using a piece of siding) midway up the house  prior to fixing trim
+Run the string across the back, all way to garage start
+Cut the bottom 3rd bit of stained trim and mount. Do this for all 4 wall sections
+Install starter strip
+Trim top of bottom j-channel for overlap
+Install j-channel at the bottom. Finish top of house later to save a trip to roof
+Start the vinyl. 1 hr prediction for bottom 8 feet.
+
+Back Vinyl Siding - using 12’ lengths
+
+
+1
+Hang top j Channel,  use a piece of vinyl for a spacer to determine the correct length, hang the 10’ vertical stained trim next to it as a spacer - continue until you have this guaranteed spacing.
+Do the cut on the bottom of the j-channel before hanging
+Do the miter on the bottom of the trim for water overlap before hanging
+Attach trim and its j-channel only on top
+Hang a string line from the top so the verticals can be perfect and no issues arise with vinyl fit.
+1x8x10’ treated 
+2
+Do the bottom J channel, starter strip. Miter the trim before hanging
+Use string line for starter strip. Mount first row of vinyl
+Pull the vertical string line using the vinyl as the measure
+Then attach rest of trim and j-channel with string line as guide.
+Continue until all trim, J-channel, and starter strip is done.
+
+Garage Door Trim
+Garage Door Trim - measure and make the 2 vertical angles. Both white and stained are same length. Front is 1x6 and treated is 1x8. Scrail with a couple scrails.
+Angle assemblies are made by predrilling and holding with trim screws, then scrail it.
+Measure cross width,and make top assembly. Front flange extends 6.25” to each side. Scrail into place to hold it
+Possibly use trim screws at red arrows to align trim flush to itself
+Scrail off everywhere, at 2 feet - 2 scrail
+1
+1
+2
+3
+
+House to Garage Detail
+
+
+Framing lines up. 
+You can tell from CAD in that there is a ½” gap between garage frame (green) and the garage deck. 
+That space must be closed to keep framing aligne - use a spacer?
+
+
+
+In actual build, framing of garage lined up with sheathing of house:
+
+Corner Trim
+
+
+Framing lines up. 
+You can tell from CAD in that there is a ½” gap between garage frame (green) and the garage deck. 
+That space must be closed to keep framing aligne - use a spacer?
+
+
+
+In actual build, framing of garage lined up with sheathing of house:
+
+1
+3
+4
+Premake Corner Trim
+
+
+2
+5
+6
+7
+8
+
+White Trim
+
+
+J channel
+
+
+Drip Cap
+
+
+Edge on side of house
+
+
+Edge on front of house
+
+
+Drain side trim inserted ½” into corner
+
+
+
+Back vinyl.
+
+
+
+
+Miter back vertical trim. Trim is prepainted and mitered.
+Mount first j channel for Bay 1 at the white trim.
+Mount first full lengths of siding in Bay 1 at bottom, top, mid low, and joint. Hang on a mid elongated slot.
+Bottom can be hung on starter strip
+Mid low is about 8’
+Joint is at the 16’ mark where the trim joint happens.
+Top is under the drip cap
+ Install first stained trim - all way to the top. This determines the first bay width. Check for proper side-to-side of the vinyl in all 4 locations, and remove all but the bottom strip. Install the second J-channel of Bay 1, including the top. The top one may be done easiest from the roof, in which case you can use the full lengths of J channels at the top as spacers (instead of the vinyl siding)
+Install left J-channel on Bay 2.
+Mount the 4 strips just like before. Install next vertical trim. And so on.
+Mitered vertical joint on stained treated. Not on LP.
+
+
+
+
+1
+2
+3
+4
+1x8
+1x8
+1x8 corners
+
+Trim Notes 2
+
+
+
+
+Garage door trim angle - install as angle? pREMAKE THE TOP?
+pREMAKE THE SIDES?
+Space of 1x6 + edge of treated = 6.25”
+1x6
+1x10
+1x10
+At garage, edge of treated is visible.
+
+Trim Notes
+
+
+
+
+Start at corner
+1x10 sticks out on front and back. Sticks out ¾” outside, ½” inside
+
+
+
+
+
+5.5”
+
+
+
+
+0.5”
+
+
+
+
+0.75”
+
+
+
+
+0.5”
+
+
+
+
+7.25”
+
+
+
+
+Elegant that this adds up to exactly 7.25” (it is actually ⅛” different, as OSB is 0.44” and not 0.5”)
+
+
+
+
+1x10 not shown
+Bottom of garage assembly sits right on the ground
+
+
+
+
+
+1x2 is cut,
+ 1x4 at bottom
+
+
+
+
+
+Garage Door 1x10s
+
+
+
+
+Preassemble vertical on the ground as an Angle
+
+
+
+
+
+Staining
+
+
+
+
+Stain all stained rim in place prior to installing white trim so there is no need for separate staining step.. Only trick is - leave 1/16” gap under trim at corners so corner trim flange can be insterter under stained trim..
+Stain top, outside, inside. Stain back 3 verticals, + deck sheathing.
+Top: 1x10
+Out: 1x8
+In: 1x2
+Bottom: 1x4
+Back: 1x8
+But: also 1x10 at garage door
+
+Edge at side
+Edge at front
+
+Vinyl Notes
+
+
+
+
+
+If overlap like this:
+
+If overlap like this:
+This is a leak point for any water that gets behind the siding and runs down the back of the j -channel. 
+
+Ideal would be to not cut the back of the j-chan, only front. I did that. Works if hidden. A bulge is on the back, but it it not seen thus I question this official method. It feels better, but functionally it sucks and aesthetically it is good as is it is hidden. 
+
+Stain all trim in place prior to installing white trim so there is no need for separate staining step.
+
+Insert trim ½”
+
+Trim Correction
+
+Build Sequence:
+Measure on door to verify dimensions below
+Cut boards
+Paint
+Build side trim assembly, 2 sides
+Finish nail from back side for clean attachment.
+Use some deck screws with hole predrill for durability
+Mount side trim assembly to door, do both sides
+Use siding or framing nails into house.
+Build top trim assembly. 
+Mount top assembly - framing nails into house, deck screw + predrill on top
+
+Materials:
+1x6 quality boards
+White paint
+Paint roller
+Paint tray
+Finish nailer
+Finish nails
+Deck screws, 2”
+Pre-drill bit
+Short framing nails (2.5”)
+Small bit hex chuck for impact drill
+
+1
+
+Bottom Window Trim
+1st Floor
+Overview
+Installed after siding (for j-channel-integrated windows).
+Build frame. Build window box, paint it.
+Undersize circled dimensions by ¼”, as those are nominal window dimensions and actual size is ½” less. This leaves a ⅛” tolerance.
+Install after siding is done
+Dry fit trim assembly, locate window box right above bottom horizontal
+Attach window box to framing using deck screws for 200 lb design load.  Caulk holes. 4 deck screws, 4 framing nails.
+Place plastic liner with inside box
+
+Build Sequence:
+Cut [2] 35.75””, [2] 63.5”, [1] 43.75”
+Drill pocket holes, 2 per end. Screw together.
+Caulk the holes and cover with sealer
+Test fit to window.
+Materials:
+ 
+42.75”
+35.75”
+41.75”
+
+Top Window Trim - 36x60 Nominal Window 2
+Build Sequence:
+Cut [1] 35.75”, [1] 38.75”,  [2] 61.25” from treated. 1” strips.
+Finish nail into frame - ends or toenail. 8 nails total.
+QC - plane should be stable, but can parallelogram. When attaching front layer, measure cross diagonals to ⅛”
+
+Inner Frame
+35.75”
+61.25”
+38.75”
+Build Sequence:
+Cut [2]63.25”, [1] 42.75”, and [1] 35.75” from LP
+Drill pocket holes, 1 at outer edge. Screw together.
+Caulk the holes and cover with sealer.
+Add the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk
+Caulk on back side. Mount with 3”+ nails or deck screws. Cover and paint holes.
+Outer Frame
+42.75”
+63.25”
+35.75”
+Use 1 pocket screw towards outside to keep outer edge flat. Backing against inner frame assures corners are in a plane. Final Nail within 1.5” of inside of outer frame at 12” OC.
+
+
+Top Window Trim - 36x60 Nominal Window
+Overview
+Installed before siding to provide  j-channel
+Build rear frame - deck screw + predrill
+Build front frame - use 1 pocket screw on outer side.
+Finish nail front and back together
+Form and attach J-Channel, using 1” deck screws
+No  need for bottom j-channel.
+Attach - 3.5” deck screws - through both layers
+
+Build Sequence:
+Cut [2] 35.75”, [2] 61.25” from treated. 1” strips.
+Cut [2]63.25”, [1] 42.75”, and [1] 35.75” from LP
+Drill pocket holes, 2 per end. Screw together.
+Caulk the holes and cover with sealer.
+Add the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk
+Mount with 3”+ deck screws. Cover and paint holes.
+Materials:
+1” deck screws
+Sealer
+pocket hole jig
+pocket hole screws
+paint brush
+White bright paint
+1x4 trim
+2 treated lumber
+1.5” trim screws
+trim screw bit
+3” screws
+Wood filler
+Caulk gun
+Caulk
+42.75”
+61.25”
+63.25”
+35.75”
+Layer 1
+Inner Frame
+38.75”
+
+Integrated Trim Assembly
+Build Sequence:
+Cut [1] 36”, [2] 63.5”, [1] 43” from 1x4
+Cut [1] 36”, [2] 61.5”, [1] 39” from treated
+Connect 1x1.5 together
+Screw 1x4 to underlying 1x1.5. If needed use trim screws to connect 
+Caulk the holes and cover with sealer
+Add j-channel on 3 sides, not the bottom. Use 1.5” screws into the treated lumber, towards front of J-channel away from water
+Test fit to window. Install after trim is done.
+Build Notes:
+J-channel not required under the sill on 2nd floor
+Trim screws hold structure. Screwing in to wall provides final structure
+Materials:
+Sealer, pocket hole jig, pocket hole screws, paint brush, 1x4 trim, 2 treated lumber stock, 1.5” trim screws, trim screw bit, 3” screws, 1.75” siding nails?
+2nd Floor
+1st Floor
+Build Sequence:
+Cut [2] 36”, [2] 63.5”, [1] 43”
+Drill pocket holes, 2 per end. Screw together.
+Caulk the holes and cover with sealer
+Test fit to window. Install after trim is done.
+Materials:
+Sealer, pocket hole jig, pocket hole screws, paint brush 1x4 trim
+
+2nd Floor
+1st Floor
+
+Trim Assembly with Integrated J-Channel and Window Boxes
+Build Sequence:
+Garage Deck surface trims
+[6] Corner Trims, [3] back verticals, [2] door trims (front and garage)
+[10] Windows  (unless windows have built-in J-channel)
+Starter Strip
+
+Build Notes
+First floor window trim for windows with integrated j-channel  - installed after siding
+Allows for hanging the box before or after the trim is installed
+Second  floor window trim assembly for flange-only windows - installed prior to siding, as assembly has j-channel
+
+Calculations
+12.5 gallon window boxes
+Weight about 10 lb per gallon. Plan for 200 lb planter weight when full
+
+
+Siding
+Links: materials for SH2. Black siding.
+
+There are 3 steps:
+Starter strip. Assume siding bottom will be ¼” below starter strip. 
+That means starter strip bottom is ¼” above corner trim.
+Bulk of job - J-channel + siding. 
+J-channel sizing. Quora sez - ¾” good for ½” siding, or same nominal, but definitely ⅛” gap so ideal is ⅝” for ½” siding?
+Top
+Use undersill trim as the finish on top. Sez manufacturer. This leaves out an edge condition: siding ending up with slotted area on top. This is addressed in this video: caulk-connect the top row. This 30-year contractor (AlwaysFloored) suggests silicone (instead of undersill trim + tabs). Standard procedure is this - may need to shim last piece to maintain correct angle.
+Glue and notch (hint 12)
+
+Hints
+Overlap at least an inch, and add ⅜” if installing on a hot day (hint 9)
+See about Drip Cap
+J-Channel
+Lineal - is wider J-channel. Such as 3.5” like our trim. $1/ft at Menards.
+Can use as starter strip when you are shifting in height.
+Tip - send water running down J-channel to the outside - hint 7
+Nails
+Galvanized roofing nails Menards. This article says 2” roofing nails.
+
+Supplies:
+Fine blade
+Silicone caulk for top row.
+
+Trim Strategy
+
+Collect data on actual lengths required. Cut all at once. Seal edges on the ground with paint.
+
+There are 3 steps:
+Cut out housewrap, butyl tape over screw holes on window fins  at tops and sides.
+Take data. Measure regularity of lengths for the 3 Window Cuts below, taking 10, 20, and 14 data points
+Cut all lengths, paint edges, and install with framing nailer.
+
+Windows (1x4 trim):
+[10] 43” - All windows - Top. Real:_______________________________________________. Seal edges
+
+[20] 63.5” - All windows - Side Trim. Real:________________________________________. Seal 1 edge.
+
+[14] 36” - Sill bottoms (Double on first floor). Real:______________________________. Seal not needed.
+1
+3
+2
+Supplies:
+Butyl tape
+Paint
+Small paint brush
+
+Trim Nailing Schedules
+
+See Fastener Doc
+
+Trim Paint
+Lay out on floor.
+Paint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.
+Second side edges, + 2nd coat. Let dry.
+1
+2
+3
+
+Trim Material Picking List
+
+Corners:
+LP 1x2 - 145.75”. ¾+ stick.
+LP 1x8 - 125.5’ total. 10+ sticks
+Window + Door:
+LP 1x4 - 80’8”+103’+37’2-½” ~221’ - 13.8 sticks of 16’
+LP 1x6 - 20’2-¾” ~1.3 sticks of 16’
+LP ⅜ x12 trim - 13’9.5” ~ 0.9 of a 16’ stick 
+Back and Terrace
+LP 1x6 - 31’2” ~2.0 sticks of 16’
+LP 1x8 - 19’8-¾” (1.3 sticks of 16’)
+1x2 treated - 42’-½”+ 31-⅜”=73-⅞” 
+1x4 treated 42’ - 2.6 sticks of 16’
+1x8 treated - 60’3-⅜”+ 64’8” =124’11-⅜” or 10+ sticks of 12’
+1x10 treated (grooved) - 95’4-½” 
+
+Grand Total
+LP 1x2 - 145.75” ~ ¾ stick of 16’.
+LP 1x4 - 220’10-½” ~ 13.8 sticks of 16’
+LP 1x6 - 51’4-¾” ~ 3.3 sticks of 16’
+LP 1x8 - 144’2-3/4” total. 9.01 sticks of 16’
+LP ⅜ x12 trim - 13’9.5” ~ 0.9 stick of 16’ 
+1x2 treated - 44’7-⅞” (cut this)
+1x4 treated 42’ - 5.3 sticks of 8’
+1x8 treated - 124’11-⅜” or 10.3 sticks of 12’
+1x10 treated (grooved) - 95’4-½” - 11.9 sticks of 8’
+
+
+Garage Build 4
+Add top plate and Trim
+Notes
+2x8 top plate on right side
+2x6 top plate on front and back
+
+2x8 top plate
+(20’, spans over front and back)
+2x6 top plate
+(trim is larger)
+1x8 outer trim
+1x2 inner trim
+1x4 baseboard trim
+1x10 top trim
+T1-11 does not go to trim, it ends under 2x8 top plate
+
+Back + Terrace
+
+
+Garage door: 1x6 - 31’2”, treated 1x10 - 30’1-½”
+[2] 1x6 garage front right and left vertical, 84-¾” (white)
+[1] 1x6 garage top - 192” + 12.5” stub (white)
+[1] 1x10 stained treated - 84.75 + 84.75 + 96” + 96”=361.5”
+
+Terrace
+[1] LP 1x8 -16’ + 3’8-¾”
+[1] 1x2 treated 31-⅜” (treated) 
+[1] ledge verticals - 1x8 treated  - 48” + 144”+ 104 +144 + 97+ 144 + 96 = 64’8”
+[1] ledge top - 1x10 treated- 48¾” + 144 + 105.5” + 144 + 100 + 96.75 + 144 = 65’3”
+[1] Ledge inner (none on drainage railing because 2x is already there)- 1x2 treated - 40.75+144+87.5+144+88.25=504.5”=42’-½”
+[1] Base 1x4 treated- 40.75+144+89.5+144+90.25=508.5”= 42’4-½”
+
+Back Verticals - 60’3-⅜” total - 
+[3] 1x8 stained treated, 36’ total
+[3] 1x8 stained treated, 8’1-⅛” - 24’3-⅜” total
+
+
+Totals
+
+
+
+1x6 LP - 31’2” ~2.0 sticks of 16’
+1x8 LP - 19’8-¾” (1.3 sticks of 16’)
+1x2 treated - 42’-½”+ 31-⅜”=44’7-⅞” 
+1x4 treated 42’ - 2.6 sticks of 16’
+1x8 treated - 60’3-⅜”+ 64’8” =124’11-⅜” or 10+ sticks of 12’
+1x10 treated (grooved) - 95’4-½” 
+Just make it treated
+1x10
+1x8
+1x4
+1x2
+1x6
+1x10
+1x8
+1x8
+PVC corner
+PVC corner
+PVC corner
+
+Window + Door Trim
+CAD
+
+
+Material Count (do cut list later): 
+1st floor windows: 242” per window, 80’8” total 1x4 trim
+[1] 43”, [2] 63.5”, [2] 36”
+
+2nd floor windows: 206” per window, 103’ total 1x4 trim
+[1] 43”, [2] 63.5”, [1] 36”
+
+Doors (1&2 fl) 1x4 - 37’2-½”
+[2] 1x4 - 82”
+[2] 1x4 - 86”
+[2] 1x4 - 45.25”
+
+Double Door: 1x6 - 20’2-¾”
+[2] 1x6 sides 80”
+[1] 1x6 top 82-¾”
+
+Canopy Header 3/8x12 - 13’9-½”
+[2] 3/8x12 - 82-¾”
+
+
+
+Totals:
+
+1x4 trim - 80’8”+103’+37’2-½” ~221’ - 13.8 sticks of 16’
+1x6 trim - 20’2-¾” ~1.3 sticks of 16’
+3/8x12 trim - 13’9.5” ~ 0.9 of a 16’ stick
+
+TW1-2
+TW1-1
+TW1-3
+TW1-4
+TW1-5
+TW5-2
+TW5-1
+TW5-3
+TW5-4
+
+Corner Trim
+
+
+1x2 - 145-¾” - ends at bottom of exterior railing trim
+T1
+T2
+Front Side: 1x8 - 88-⅛”+x - ends right under drip cap. Garage side overlaps front side.
+T2
+T3
+T3
+Garage Side: 1x8 - 124.5”+x - ends right under drip cap - but will be higher than adjacent drip cap by 1”
+T5
+T5
+Back of garage. 1x8, 241”+. Back side overlaps garage side.
+T4
+T4
+Garage Side: 1x8 - 88”+x - ends right under drip cap
+T6
+T7
+T6
+T7
+Back side overlaps. 1x8. side. 241”+, 241”+
+Build order: whichever side overlaps - must be attached first so the other corner butts to it. Long corner piece at bottom, so seam is not visible. 
+Material Total: 1x8 - 125.5’ total. (T2-9) = 
+88” +125” +88”+full length + 4’1” + [2](full length + 4’1”) +[2]( Full length+ 4’1”). 1x2 - 145.75” (T1)
+T8
+T9
+Side overlaps front. 1x8. 241”+, 241”+
+T8
+T9
+                Corners: 
+1x8 - 125.5’ total. (T2-9)
+88” +125” +88”+full length + 4’1”
++ [2](full length + 4’1”) +[2] Full length +
+1x2 - 145.75” (T1)
+
+
+T1
+
+Notch 1” from side
+Exterior Trim
+
+
+BOM from Catarina, ordered - to be inventoried, it’s a pile outside
+Treated stuff is also trim, that gets Jarrah Brown
+CAD
+1x8
+1x8
+1x4
+1x6
+1x12
+1x4
+1x8
+1x10 
+1x2
+1x8 
+1x2 
+1x4
+1x6
+custom
+1x8 
+Vinyl corner
+1x4
+1x8
+1x8
+1x8
+1x8
+
+Double Door (French Door) Install
+SH2 door dimensions. SH2 install-note flex pan is not shown. SH4 Door Dimensions. 
+Plain door, Menards.
+Do Vycor on sill for the width of door, and go 6” up the sides. Peel as you go. Stick in on at the front, then fold down to subfloor.
+Caulk and attach flashing corner
+Tape the flashing corner with butyl tape.
+Next is flexible flashing pan - Future Flash - ¾” behind door sill.
+Use 2 beads of caulk under pan
+This time start at subfloor, make a U in the door opening, fold down over foundation
+Use 2 beads above, let water drain.
+Do the flashing up the sides to the top of door. Note it does not go only on front face of house. Could use either Future Flash or Vycor?
+Vycor is $1/ft
+Future Flash is 62 cents/ft for 9”
+Use flashing corners on top when installing door.
+Plumb (2 dir) and level and not twisted.
+For twist, guy calls it within cross sight - Use string test
+Fold up flashing pan after attaching with sealant to back side of door, may use tape to hold
+Finish with top flashing. But only if you have a nailing fin. We don’t - we have a canopy.
+Fix astragal head pin
+1
+2
+6
+Synthesizing former docs.
+
+3
+4
+Materials and Supplies:
+String
+Caulk + caulk gun
+4 Flashing corners
+Vycor for base
+Future Flash for flex sill pan, ¾”
+Shims
+Level - 4’
+Stapler for string
+Door
+Not. Paste like a dog gate across the front, then fold down.
+
+Double Door
+Manufacturer Instructions
+g
+With door open, affix top right hinge with one screw. Use shims. 
+Check plumb, level, and gaps around frame
+Close door - shim remaining 5 hinges - 
+Keep adding shims everywhere until all gaps are equal.
+Open door - fasten it to frame - and add second screw at top
+Do not pull on frame, gentle
+Check plumb, level, and gaps around frame
+Close and check spacing between 2 doors
+Open inactive door - screw in one screw, close, screw in other screws. Always use 2 screws on the top hinge since doors are heavy.
+Also: 
+fasten mid top of door (head jamb)
+insulate all cracks
+
+Key right here
+
+
+Carpet Install 
+Blade
+
+Cut through 2 layers of carpet
+Tape under
+Pinch sides under trim
+Cut around post bases, tape to edge close to gutter
+Run perpendicular to bumps to smooth bumps
+Outdoor carpet
+Unroll, let it smooth itself for 1 hour
+For double sided tape installation - do edge and then a tape X mark every 2 feet 
+Overlap is ghetto. Do a double cut seam - use 2 layers on each other and cut through the 2 layers at the same time.
+About:
+Carpet padding weight - in lb/cu ft
+⅜” pad at menards 40c/sq ft
+Seam roller - makes seams disappear
+Another video for short pile carpet seam
+
+
+
+
+
+
+
+
+
+
+
+
+GDoor
+Foundation Garage Door Trim Detail 
+Front View
+
+
+
+Built-in Door Trim
+
+
+
+
+
+
+
+
+
+
+
+
+1” ramset nail
+Trim starts on top of drip cap. ¾” flange of foundation flashing is attached to OSB.  
+Vinyl is notched starting at dotted line but continues in front of the garage door. Insulation also continues, probably notched 2” down for geogrid driveway.
+Foundation top
+
+
+
+
+
+
+
+
+
+
+
+
+GDoor
+Foundation Garage Door Trim Detail 
+Front View
+
+
+
+
+
+
+
+
+
+
+
+
+Trim starts on top of drip cap, which starts ½” above foundation
+Trim starts on top of drip cap, which starts ½” above foundation
+Vinyl is notched starting at dotted line but continues in front of the garage door. Insulation also continues, probably notched 2” down for geogrid driveway.
+
+
+
+
+
+
+This trim is not raised. Drip cap ends at black. Ie, drip cap ends at beginning of garage door framing.
+
+
+
+
+
+
+
+
+
+
+
+
+Door
+2nd Floor Exterior Door 
+
+
+                  Floor Joists
+Vycor
+Flashing Corner
+Door (4.5”)
+Built-in Door Trim flush with OSB
+1.25”
+OSB
+¼” ledge
+Side View
+Front of Door View
+Deck Height
+2x4
+Built-in Door Trim
+
+
+
+
+
+
+2x4 step to hold door sill
+
+
+
+Stater strip starts ½” above foundation (need to nail into OSB) and ends
+
+
+
+White Door Trim
+Subfloor height
+1” ramset nail
+2x4
+Same detail for 2nd floor door?
+Old. New is 4-9/16” frame width.
+Exterior Framing
+Framing inset is about 1.5”
+
+
+
+Cant Strip
+
+
+
+
+
+
+
+
+
+
+
+
+Door
+Foundation Double Door Trim Detail 4
+
+
+Foundation
+Vycor
+Flashing Corner
+Door (4.5”)
+ledge
+Built-in Door Trim flush with OSB
+1.25”
+OSB - ½”
+ledge made from 2x4 cut to 2” wide. Ledge protrudes even with insulation + drip cap so there is no gap between porch and house
+2” Insulation
+Side View
+Front View
+
+
+
+Insulation
+
+
+
+Built-in Door Trim
+
+
+
+
+
+
+Notch in insulation for ledge
+
+
+
+1.5” drip cap starts ½” above foundation (need to nail into OSB)
+
+
+
+Floating Porch
+White Door Trim
+Foundation Height
+1” ramset nail
+2x4
+Same detail for 2nd floor door?
+Drip cap goes all the way to garage door trim, not to the door framing. Door should be installed before drip cap to define the end of drip cap..  White Door Trim is above drip cap
+Garage door trim
+Ledge built out 2”,  even with insulation.
+
+
+
+
+
+
+
+
+
+
+
+
+Door
+Foundation Double Door Trim Detail 3
+
+
+Foundation
+Vycor
+Flashing Corner
+Door (4.5”)
+Built-in Door Trim flush with OSB
+1.25”
+OSB
+¼” ledge made from 2x4 cut to 2” wide
+2” Insulation
+Side View
+Front View
+
+
+
+Insulation
+2x4
+2x4
+
+
+
+Built-in Door Trim
+
+
+
+
+
+
+Notch in insulation so 2x4 is inserted
+
+
+
+1.5” drip cap starts ½” above foundation (need to nail into OSB) and ends
+
+
+
+Floating Porch
+White Door Trim
+Foundation Height
+1” ramset nail
+2x4
+
+
+
+
+
+
+
+
+
+Door
+Foundation Trim Detail 2
+
+
+Foundation
+Vycor
+Flashing Corner
+Door (4.5”)
+Built-in Door Trim flush with OSB
+1.25”
+OSB
+¼” ledge
+Insulation
+Side View
+Front View
+
+
+
+Insulation
+2x4
+2x4
+Treated ply
+
+
+
+Built-in Door Trim
+
+
+
+
+
+
+Notch in insulation so 2x4 is inserted
+
+
+
+1.5” drip cap starts ½” above foundation (need to nail into OSB) and ends at door trim
+
+
+
+Floating Porch
+White Door Trim
+Foundation Height
+1” ramset nail
+
+Foundation Trim Detail
+12” 
+6” 
+6” 
+housewrap
+vinyl flashing
+vinyl clapboard siding
+finished grade
+
+foundation
+French Door Install
+Vycor
+Double Door ‘23- Menards.
+Pictures.
+Flashing Corner
+Door (4.5”)
+Built-in Door Trim flush with OSB
+1.25”
+OSB
+½” ledge
+insulation
+
+Garage Deck Detail - With Cant Strip
+(house side, missed the front + back) 
+EPDM
+Poly /  Pond Liner
+Felt Paper 
+Carpet
+Carpet
+Pond Liner
+Tar Paper
+Poly
+EPDM
+
+Vinyl 
+Siding - ⅝”
+
+
+Carpet and Moisture
+Front of Door View
+Cant Strip
+
+
+1”
+Carpet
+Leave gap so edge can dry. Use EPDM coverage for UV protection.
+Trim offset 1.25” to outside to allow for trim that already comes with the door.
+Our j-chan is ¾”
+
+Garage Deck Detail - With Cant Strip
+(house side, missed the front + back) 
+Front + Back Side
+
+1x4 baseboard trim
+T1-11
+EPDM
+carpet
+Carpet Tape
+Tar paper
+Small gap for drying out
+Pond Liner
+Poly
+Cant strip
+Add house wrap as added protection for rain
+
+Garage Deck Detail
+Front + Back Side
+
+1x4 baseboard trim
+T1-11
+EPDM
+carpet
+Carpet Tape
+OSB
+Trim
+K-Snap Gutter
+EPDM
+carpet
+Carpet Tape
+Garage Gutter Detail
+
+Termination Bar
+
+UV Detailing 2
+OSB
+Trim
+K-Snap Gutter
+EPDM
+carpet
+Carpet Tape
+Termination Bar - covers EPDM so that EPDM has minimum PV exposure. Use EPDM  glue to cover exposed EPDM completely
+EPDM glue covers EPDM from UV exposure completely
+Water Stop
+¾” OSB
+
+UV Detailing
+OSB
+Trim
+K-Snap Gutter
+EPDM
+carpet
+Carpet Tape
+Termination Bar - covers carpet and EPDM so that EPDM is not exposed. Issue - carpet replacement is hard
+
+Gutter Detail
+
+In the meantime, in terms of materials, you'll need: 20 ft total of termination bar and (8) u-type gutter hangers. It doesn't make sense to notch the edpm for the other kind of hangers. It looks like they only have that kind of hanger for vinyl gutters, but if that's the case, I think this is reason enough to go with vinyl. So we'll also need (2) 10 ft sticks of u-style vinyl gutter + 1 joint connector + 1 drop outlet + 2 end caps + downspout + downspout holder + outlet + PVC cement
+
+Downspout Table: 160 sq ft of roof /sq in of downspout. 2.5” square downspout handles 1000 sf of roof
+
+
+Deck Build Procedure
+Install T1-11
+Nail only the top, so you can mask the bottom and spray T1-11 with HVLP sprayer and stain.
+
+
+
+Ideal:
+Cant strip
+EPDM
+Loose T1-11
+HVLP stain
+
+Brake Rental
+$30 for 50 feet of the 10” tall flashing
+$30 for 30 feet of the 14”
+
+$30 for 30 feet of the 14”
+29 ga capacity
+
+Foundation Flashing Technique
+[10] pieces of 16’ flashing Riveter at corners
+Riveter tool and rivets
+Ramset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails
+Ramset 1” up from the bottom edge of vinyl. Slip extra vinyl in if needed. This holds insulation and vinyl firmly against foundation
+1
+6.5”
+8.5”
+6”
+2.5”
+4”
+1.5”
+1”
+            gravel
+
+Foundation Flashing Plan
+Perimeter outside of doors: 168’-16’ garage - 6’ front door = 146’ required
+16 foot lengths for convenience
+6” overlap
+Needs 121’ length and 25’ length covered
+ 7 pieces of 16’ make 112’. 9 feet left to 121’ total. 7 overlaps at 1’ extra each make extra length on last piece = 16’ - for a total of [8] pieces 
+16’ and 10’ combine to the 25’ length on the front
+Totals: need [10] 16’ pieces. Last one is 10’ long.
+
+25’/26’ with overlaps
+121’/128’ with overlaps. [8] pieces of 16’
+1
+If installed before door, make it run long, cut off after door is installed
+
+Reality - Correcting for Foundation Bottom Detail 
+Ideal case.
+Use filler - insulation, etc.
+Replace with thinner material to 7” down.
+
+Trim Design - Vinyl with Brake. 10” Flashing. Ideal case.
+2”
+1”
+7”
+Notes:
+Would work. Use a 5
+5”
+2” gravel
+2” insulation - 
+12+ inches out
+soil
+3” treated wood washer ramset into foundation holds insulation in place
+
+Pole barn screws hold down vinyl
+
+3” nails
+
+
+Trim Design - Vinyl with Brake. 10 or 14” vinyl flashing.
+Most common case. Use vinyl bent with metal brake.
+2”
+1”
+7”
+Notes:
+Would work. Use a 5
+5”
+2” gravel
+2” insulation
+What is industry standard for protecting buried horizontal insulation from rodents? 
+
+Foundation Trim - Take 2
+Perfect Case
+Foundation Sticks out 1”
+Foundation inset 1”
+Build up 1.5” to make it even
+Replace insulation with 1” insulation
+Foundation Sticks out 1”
+Replace insulation with 1” insulation
+
+Foundation Trim
+1.5” drip cap 
+1.5” roof edging
+Roofing Direct x2”x0.75”
+https://www.menards.com/main/building-materials/roofing/metal-roofing/12-residential-rake-trim/white1564040-01/p-1444448668643-c-5815.htm 
+https://www.menards.com/main/building-materials/roofing/metal-roofing/10-roof-edge/ashgray1564095-65/p-1444448467121-c-5815.htm 
+3" x 3" x 10' Galvanized Angle Flashing:
+
+3.5”x2
+2”x2”
+1.4”x1.4”
+1.5”x1.5”
+Painted + galvanized
+3.8”x2”
+2x4
+
+Notch 1” from side
+Canopy 
+
+
+2 layers of thin material is ½ price of a single layer of the thick
+vs

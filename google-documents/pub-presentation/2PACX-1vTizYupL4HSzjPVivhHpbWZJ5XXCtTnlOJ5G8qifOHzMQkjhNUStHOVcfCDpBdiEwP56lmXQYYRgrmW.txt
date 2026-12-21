@@ -1,0 +1,138 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTizYupL4HSzjPVivhHpbWZJ5XXCtTnlOJ5G8qifOHzMQkjhNUStHOVcfCDpBdiEwP56lmXQYYRgrmW/pub
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v17.08; https://wiki.opensourceecology.org/wiki/CEB_Press_v17.08_Design_+_Function
+
+## slide 1
+CEB Press v17.08 Controller
+
+Solenoid Connector
+
+Solenoid Connector Positive
+
+Sensor
+Sensor
+
+Right
+Left
+Down
+Up
++ battery
+-
+
+Green Connector:
+
+battery
+
+## slide 2
+CEB Press v17.08 Controller
+
+Manual
+
+Auto
+
+Solenoid Connector
+
+Solenoid Positive
+
+Left
+
+Right
+
+Up
+
+Down
+
+## slide 3
+CEB Press v17.08 Solenoid Wiring
+
+Right
+
+Left
+
+Up
+
+Down
+
++
+
++
+
+Switching occurs on the   negative side
+
+Pressure
+Sensor
+(polarity does
+not matter)
+
+Pressing Cylinder
+
+Drawer Cylinder
+
+## slide 4
+Power Cube
+
+CEB Press v17.08 Hydraulic Hookup
+
+Pressure
+Bypass
+
+Solenoid Inlet
+(left side)
+
+Drawer Cylinder
+
+Main
+ Cylinder
+
+Power
+
+Return
+
+Solenoid Outlet
+(right side)
+
+Note: Cylinder connections are marked A and B on the valve. Power and Return are marked P and T (Tank) on the valve
+
+Solenoids
+
+## slide 5
+CEB v17.08 Pressing Sequence
+
+Move main cylinder down 1 second to release any pressure
+Move Secondary cylinder right all the way until high pressure triggers
+This is ‘start position’
+This is a reasonable position because soil does not load the chamber here and reduces chance of bridging
+
+Initialization (Power On)
+
+Secondary cylinder extends fully, and time of extension is measured, text (until pressure is high)
+Needs to happen or otherwise machine won’t learn how to close chamber
+
+Calibration
+
+3
+
+Main cylinder moves all the way down to load soil
+Secondary cylinder retracts half way to ‘compression chamber closed’ position (using Calibration result + a time multiplier that accounts for rod volume)
+Main cylinder presses up until compression, and continues for 1 second after high pressure is triggered (2200 PSI trigger set point)
+
+Pressing
+
+4
+
+5
+
+Main cylinder moves down ½ sec to release pressure
+Secondary cylinder opens the chamber by moving right to Start Position
+
+Release
+
+Primary cylinder moves all the way Up to eject brick
+Secondary cylinder extends left all the way to eject brick
+Ongoing recalibration occurs here (electrons are cheap) - Time is measured as secondary cylinder moves all the way out
+
+Ejection
+
+2
+
+1

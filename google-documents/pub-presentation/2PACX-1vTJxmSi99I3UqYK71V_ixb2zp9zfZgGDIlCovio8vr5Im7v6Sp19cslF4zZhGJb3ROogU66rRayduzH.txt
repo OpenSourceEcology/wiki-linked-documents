@@ -1,0 +1,266 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTJxmSi99I3UqYK71V_ixb2zp9zfZgGDIlCovio8vr5Im7v6Sp19cslF4zZhGJb3ROogU66rRayduzH/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Protocol; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Workflow_Example
+
+## slide 1
+g
+
+6 Ports for a Canonical Module
+
+Canonical module runs E-W - with OSB facing south
+Continuation of wall - happens on E or W side
+Corners occur on E and W side - there are 4 of these
+When we define schema, we do not consider rotations yet
+OSB Angle between OSB of 2 walls determines notch in OSB
+270 deg OSB angle requires no notching
+90 degree OSB angle requires notching for framing to meet
+OSB Angle between wall 1 and 2 is 270 deg
+OSB Angle between wall 1 and 3 is 90 deg
+OSB Angle between wall 1 and 4 is 90 deg
+OSB Angle between wall 1 and 4 is 270 deg
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+E-W Wall
+
+Interior
+
+Exterior
+
+1
+
+Exterior
+
+Exterior
+
+Exterior
+
+Exterior
+
+Exterior
+
+Exterior
+
+2
+
+3
+
+4
+
+5
+
+## slide 2
+E-W Wall
+
+g
+
+Corner Detail - 12 Actual Possibilities
+
+There is a total of 12 possibilities- one for  different classes of cases, each with 3 different wall placements per side, with actually 12 total possibilities because we are parsing in one direction, therefore each of the 4 wall type has only 3 possibilities per wall type, for 12 possibilities total.
+Arrow shows direction of parsing
+There are 4 wall orientations: E-W, N-S, each with different inside-outside orientations. OSB is outside.
+Each of these can have 3 valid possibilities at each end.
+E-W walls can be inside or outside oriented
+N-S walls can be inside or outside oriented
+Note a North or South wall means a wall going E-W (also called E-W Wall), and E or W walls are walls going N-S (also called N-S Walls spoken North-to-South-Walls)
+Wall labels - upside down (180 deg) means OSB is facing north.
++90 degree text - OSB faces right (East)
+-90 degree text - OSB faces left (West)
+Arrow shows direction of wall build in CAD
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+E-W Wall
+
+In
+
+In
+
+Out
+
+Out
+
+## slide 3
+g
+
+Corner Detail - 12 Actual Possibilities
+
+But note the other N-S cases:
+OSB notching is required in 2 cases or otherwise OSB would be caught between framing members (bad for structure)
+
+E-W Wall
+
+N-S Wall
+
+N-S  Wall
+
+In
+
+Out
+
+E-W Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S  Wall
+
+Out
+
+In
+
+N-S  Wall
+
+In
+
+Out
+
+N-S  Wall
+
+In
+
+Out
+
+N-S  Wall
+
+Out
+
+In
+
+N-S  Wall
+
+Out
+
+In
+
+E-W Wall
+
+OSB must be notched out on E-W wall
+
+OSB must be notched out on E-W wall
+
+## slide 4
+E-W Wall
+
+g
+
+Corner Detail - 24 But Redundant
+
+There is a total of 24 possibilities.
+There are 4 wall orientations: E-W, N-S, each with different inside-outside orientations. OSB is outside.
+Each of these can have 3 valid possibilities at each end.
+E-W walls can be inside or outside oriented
+N-S walls can be inside or outside oriented
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S Wall
+
+E-W Wall
+
+E-W Wall
+
+E-W Wall
+
+E-W Wall
+
+N-S Wall
+
+E-W Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S  Wall
+
+In
+
+In
+
+In
+
+Out
+
+Out
+
+Out
+
+E-W Wall
+
+E-W Wall
+
+N-S Wall
+
+E-W Wall
+
+E-W Wall
+
+N-S Wall
+
+N-S  Wall
+
+Out
+
+In
+
+Get away from upside down icons

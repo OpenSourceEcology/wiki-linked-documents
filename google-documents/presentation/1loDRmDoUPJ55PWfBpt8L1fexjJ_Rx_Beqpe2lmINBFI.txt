@@ -1,0 +1,77 @@
+Title: OSE Design Guide
+Source: https://docs.google.com/presentation/d/1loDRmDoUPJ55PWfBpt8L1fexjJ_Rx_Beqpe2lmINBFI
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Guide_2019
+
+OSE Design Guide
+How to design the 50 GVCS Machines and related technologies. Say you want to design a tractor...or a car…or a 3D printer...
+Index:
+Introduction
+Areas of Design
+How it Works...In Detail.
+Design Principles
+Systems Breakdown and Test-Driven Design
+Concept Refinement
+Back of the Envelope Calculations
+CAD
+CAE
+CAM
+Part Library
+Admissible Parts
+Bills of Materials
+Instructionals
+Prototyping
+Assembly
+Validation
+Documentation
+
+Tractor Construction Set
+Heavy Machines
+Materials Processing Machines
+Housing
+CNC Torch Table
+CEB Press
+Continuous Charcoal Production from Biomass
+Biofuels and Oils
+Multipurpose Machining Center
+Mechanical and Electric Valves
+Engines, Hydraulic and Electric Motors
+Cordless Power Tool Construction Set
+Power Electronics Construction Set
+Gases: Wood Gas, Methane, H2, O2, C02, N2
+Metal Rolling
+Solar Energy
+Wind Power
+
+Introduction
+
+
+OSE is interested in developing a scalable, open source product development (OSPD) method. The current state of art in open product development is summarized in Open Design Platforms for Open Source Product Development (Bonvoisin and Boujut 2015). OSPD is a generalized case of Open Source Appropriate Technology (Pearce 2011).  OSE is developing a method of scalable OSPD. Viral scalability is measured by the ability of products to come to market on 6 month time scales with a bootstrapped budget. This work proposes a method by which self-funding OSPD eliminates the need for 6 figure R&D budgets via Distributive Enterprise (DE) creation, where development effort is shared among a set of voluntary actors. The potential is that of open source, Distributive Enterprise products dominating the market share compared to non-
+
+Areas of Design
+
+
+Heavy Machines
+CNC Torch Table and CNC Machining Center
+3D Printer
+CEB Press
+Open Source Car
+Part Library
+Admissible Parts
+
+Test-Driven Design
+
+
+The main principle of Test-Driven Design is that we build the smallest possible part that is worth building, prior to building a complete product. This means partial, minimum prototypes - until the complete product is built.
+
+This keeps in mind that we are interested in virally replicable, high quality products. We are not interested in building for the sake of building - but building because there is a clear value proposition. There must be some proof to be gained  for that partial build - otherwise, we can simply wait for the final build.
+
+The critical skill required here is to understand what is worth building - why it makes sense to build something. This involves understanding clearly what the resulting data point will be - as opposed to no new information coming from a build.
+
+“Building” can occur in many ways - the least effort for the desired data outcome. 
+
+If we step out of this for a broader perspective: this means that a “build” must start with a complete model on paper or in 3D CAD. This means that the 3D CAD model must be complete and accurate.
+
+Gases
+
+
+Medium pressure production of hydrogen occurs at 33 atmospheres., which can be stored in a 1” PVC pipe [ref] at a storage cost about 20x less than lead acid batteries. This would require engines that run on hydrogen.

@@ -1,0 +1,83 @@
+Title: D3D Universal Wiring
+Source: https://docs.google.com/presentation/d/1RxrJ4SuNfm-0TTPAfSI-Qtd1hl8zH1h31LwdDwjZ1cM
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Build_Manual; https://wiki.opensourceecology.org/wiki/D3D_Universal_Wiring; https://wiki.opensourceecology.org/wiki/D3D_Universal_v20.07_Build_Instructions
+
+D3D Universal - Controller Wiring
+RAMPS
+Screen
+USB 5V Supply
+Power Plug
+24V Power Supply
+Fan
+Blower
+Heater
+
+Position 1, 4, 5 from right.
+Signal wire on top
+D3D Universal - RAMPS Wiring
+z
+x
+E
+5
+4
+1
+Z probe
+y
+x
++
+-
+Motor
+End Stops
+Extruder Thermistor
+Extruder Blower
+Extruder
+y
+Power from Supply + Extruder Fan. Top 2 connections.
+Polarity 
+matters!
+Motor
+Motor
+Motor
+Polarity matters.
+For Z motor: either of 2 connectors works
+For endstops: Signal wire is the wire located under the location where lever connects to the body of limit switch
+LCD Screen Connector
+
+D3D Universal Stepper Wiring
+PHR-6 connector (white) connects to the stepper motor, and Dupont Connnector (black) connects on the board
+Order of wires must be the same on controller and on the stepper motor 
+Re-pin if you have to at the black end of the wire which plugs into the board, not at the PHR-6 side. To do this, lift the latch that holds the metal crimp using a needle, and pull out the wire. Push the latch back in to insert.
+            
+X
+Z
+Y
+E
+Extruder Heater
+Endstops
+(next page)
+Thermistor
+
+Note: plugs are in correct location. Plug wiring is not correct. Correct this with NZ team.
+D3D Endstop + Thermistor Wiring
+Extruder Thermistor
+Y
+X
+Z probe
+Signal
+Ground
+Signal
+
+Height Probe - 2017 Build
+
+Take the 5V heigth sensor, and connect it to an endstop wire
+
+Use heat shrink to wrap the wire
+Connect the black wire of the height sensor to the green wire of the endstop plug
+Connect the blue wire of the height sensor to the black wire of the endstop plug
+Connect the brown wire of the height probe to the red wire of the endstop plug
+
+Height Probe
+Endstop Plug
+Power
+Ground
+Signal

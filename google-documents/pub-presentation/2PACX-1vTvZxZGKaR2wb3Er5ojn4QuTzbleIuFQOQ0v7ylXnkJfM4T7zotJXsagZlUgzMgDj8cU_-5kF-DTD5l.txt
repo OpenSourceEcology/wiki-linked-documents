@@ -1,0 +1,227 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTvZxZGKaR2wb3Er5ojn4QuTzbleIuFQOQ0v7ylXnkJfM4T7zotJXsagZlUgzMgDj8cU_-5kF-DTD5l/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Lesson_-_Plotting_and_Drill_Combined_Exercise
+
+## slide 1
+Plotting and Drill Combined Exercise
+Overview
+
+Background: Combined plotter and drill was suggested during January camp.
+Use exported KiCAD .svg in Inkscape to generate tool paths from .svg files. See Using Inkscape to Generate Gcode
+Create separate tool paths for each type of tool.
+Combine these paths into a single .gcode file so that all positional information for the entire process is preserved.
+Add “M0” pauses into the gcode so that manual adjustments can be made, tool heads can be switched, and positional height information can be modified.
+Load via Cura so gcode command line tool can be used during pauses to accomplish manual adjustments.
+Files:
+KiCAD Export .zip with .svgs
+Toolhead Link
+Example .gcode File
+
+## slide 2
+Plotting and Drill Combined Exercise - CURA Command Line Practice
+
+Connect printer to computer running OSE Linux
+Open Cura and load a model of your choice (will not be printing)
+Navigate to print screen(Control Botton) and use the controls to move the head out to a safe position roughly in the middle of the print area
+In bottom right of Cura Print Control Dialogue is a command line interface for sending g-code to the printer.  This is where manual commands can be input.
+
+
+
+Do some practice here to see how the machine responds and learn some Gcode!
+G00 F2400.0 X0.000; !!X to 0
+G00 F2400.0 X120.000; !!X to 120
+Use (up arrow) and (down arrow) keys to recall recent commands
+Gcode Reference Sheet
+This is useful for testing, calibrations, and when running multiple operations with multiple tool heads on a single workpiece.
+
+## slide 3
+Plotting Exercise - Export from Inkscape
+
+Open KiCAD B.cu.svg (KiCAD.zip/plots/arduino-B.Cu.svg) export in Inkscape.
+Adjust file as need, for first test with plotting, save as Master.svg file.
+Do export according to Wiki.
+Verify in https://ncviewer.com/
+Add required items in .gcode as needed.  See Next Slide for sample.
+Open Cura and “Load Model” -> .gcode file from export.
+Cure will not show model, but you may now open “control”
+On the Control Screen “print” to run the plot.
+If you inserted M0 Pause, click “resume” in Cura to continue the file after the pause
+Gcode that is commented out near a pause is for reference, and will need to manually entered or copied into Cura Command line. See ORANGE TEXT
+Basic Workflow
+Export gcode => Add Start code to top of file=> Save => import into Cura => Start Print => after leveling, pause, insert pen, verify => resume plot with pen in correct position.
+
+Master.svg
+
+Trace.svg
+
+Holes.svg
+
+## slide 4
+.gcode File Start Example - Commented
+
+G01 S1; endstops
+G01 E0; no extrusion
+G21; millimeters
+G91 G0 F300.0 Z20.000; make sure the toolhead is out of the way.
+G90; absolute positioning
+G28 X; home X = 0
+G28 Y; home Y = 145ish (Jeremy Machine is a little backwards, this could be 0 or 150)
+G28 Z; home Z = 0
+G29 ; level bed - sensor only sees metal , think about if the drill will hit the bed during this process.
+; Do the leveling with the bed empty, and set the z positions manually based on what tool head is ;used.  Bed leveling important for plotting, not important for punching holes.
+G00 F300.0 Z20.000; pen park !!Zpark
+G00 F2400.0 Y20.000; !!Ybottom - slight offset from home - this assures that later you can move the drill to this position.  if start at 0,0 drill bit cannot get to that position. (drill y coordinate will be negative)
+G00 F2400.0 X0.000; !!Xleft
+G00 F300.0 Z3.000; pen down to 3.00
+M0 ;pause 1 - insert pen manually adjust here with cmd line gcode to get height correct.
+;leave a small amount of room for z-axis to move down
+;after pen is clamped for good contact with paper etc.
+;G00 F300.0 Z2.50; pen down to 2.50 reference - in full contact with work area. Adjust to get good contact.
+;G92 Z0 ;z- set to new 0 to keep drill out of work area.
+
+## slide 5
+.gcode - Practice Plotting
+
+Practice a few times to get a feel for how everything works together to make the plot.
+
+## slide 6
+Drilling Exercise - Safety and Operations Notes
+
+Make sure the Motor, Bit, and Coupler are properly aligned and very secure.  Test everything by hand before applying power.
+A simply way to check for good alignment is to use a AA or 9v battery to provide low voltage to the motor after it is mounted.  This will allow observations of the spindle at low speed, and is a quick and easy way to verify initial balance and alignment.
+If a “wobble” is observed, take apart, locate cause, then recheck.  At high RPMs any misalignment will be greatly amplified.  Motor runs at ~20,000RPM 24V.
+Weight + Distance from center amplifies “wobble” so assure the coupler is mounted square and tight fitting and the set screws are roughly even depth and very tight, then align the bit and its set screws.
+Apply 18v to 20v (no more than 24v) during cutting operations.  NOTE: 20V results in very high RPMs(~17,000), exercise caution when working around the bit while in operation.  Motor optimally rated to 18V.  Always power off the motor then sticking hands or tools near the print bed.
+Motor can draw 8A to 10A under high load.  1.2A at idle.  Some older Dell laptop PSUs supply 19V at up to 7amps, and make excellent power sources for these 555 motors.
+When Drilling, Wear Safety Glasses and be ready to hit the E-STOP if you start to drill into your bed plate, or anything else odd happens.
+
+## slide 7
+Drilling Exercise - Overview
+
+Generate a path for the drill with the same process used to generate path for plotting.
+Add M0 Pauses into the gcode file for manual adjustment and depth setting.
+Basic Drilling Procedure:
+1. Load gcode and run auto leveling
+2. Pause (Place M0 in gcode after bed leveling)
+a. add any sacrificial backing and work piece to bed and secure firmly.
+b. With work attached to bed, assure drill out of way, and start drill motor.
+c. Use command line gcode to bring drill down to maximum desired drill depth.
+i. I.e. G00 F180.0 Z4.0 ; bring down to 4mm above 0,
+d. At desired drill depth, Manually set this height to 0 using G92 Z0 (This sets the current height as the 0 point for all further operations.  The bit should not ever go below this height)
+i. Note, if deep holes needed, or thick work piece the Z-probe will need to be moved out of the way at this point as well.
+e. Use command line to place the bit at the height that will not collide with work area (i.e. G00 F300.0 Z25.000 ; Move to 25mm above 0 in current XY position)
+3. Resume the rest of the file and be ready to stop machine if issues during further operations.
+a. Do not walk away from a machine that is actively running a milling program, assure one set of eyes on machine incase of a problem.
+NOTE:  The Z reset (G92 Z0) is a “work around” that allows using gcode meant for a plotter to be used to provide a path to mill.  There are likely many better methods, but this keeps the software tool chain very simple!
+
+Master.svg
+
+Holes.svg
+
+## slide 8
+Drilling Exercise - Export from Inkscape
+
+Open KiCAD B.cu.svg export in Inkscape.
+Adjust file as need, for first test with Drilling
+Do export according to Wiki.
+Verify in https://ncviewer.com/
+Add required items in .gcode as needed.  See prior Slide for sample.
+Open Cura and “Load Model” -> .gcode file from export.
+Cure will not show model, but you may now open “control”
+On the Control Screen “print” to run the plot.
+Assure that your Z-probe can read the bed without the drill bit hitting the bed.
+Don’t start the drill motor until after all leveling is completed.
+At the pause for z-height calibration, install the backing board and work piece, start the drill motor, and conduct pilot hole and Z zero checks.
+Once satisfied with all settings, click “resume” in Cura to continue the file after the pause
+Basic Workflow
+Export gcode => Add Start code to top of gcode file=> import into Cura => Start Print => after leveling, pause => Install sacrificial base and work piece, adjust drill depth by manually setting Z, verify =>Resume to Do Drilling.
+IMPORTANT: When Drilling, Wear Safety Glasses and be ready to punch the E-STOP if you start to drill into your bed plate, or anything else odd happens.
+
+Master.svg
+
+Holes.svg
+
+## slide 9
+Practice Drilling
+
+Drilling Video Link - Click Here
+
+## slide 10
+Plotting and Drill Combined Exercise - Key Things to Remember:
+
+Verify position of each export in Inkscape.
+Start with the KiCAD export, move drawing to the location to plot at in Inkscape, then save 3 copies (i.e. Trace.svg, drill.svg, master.svg)  Start with a single file to assure everything aligned.  KiCAD does produce a “hole” export as well, which could be used if properly aligned.
+Edit each .svg file to contain only what is needed
+Drill file has only pads (remove traces and outer portion of pad)
+Trace file has only copper routes (can leave pad stroke around mounting points if plotting with very fine marker)
+To get a good drill path, make the holes as small as possible by adjusting stroke down to 0 in Inkscape.
+Adjust accuracy setting on export, then verify in https://ncviewer.com/ - less accuracy (i.e. .5 instead of .01) results in less movement of the drill.  Less accuracy results in portions of the drawing not being converted into gcode.
+Line size doesn’t matter for traces, only 1 vector per line.  If lines are not dark enough, run the trace draw multiple passes to get good coverage.
+Remember that paper will “bleed” more than when the trace is done on copper.  A thin piece of particle board with a slick finish is a good approximation for both plotting and drilling.
+
+## slide 11
+Plotting and Drill Combined Exercise - Cleaning up the SVG for trace
+
+To get a clean trace file remove all the pads from the svg.
+After cleanup, export to gcode file.
+
+Before
+
+After
+
+## slide 12
+Plotting and Drill Combined Exercise - Cleaning up the SVG for drilling
+
+To get a clean drill file remove all the trace lines and “outer rings” from the pads.
+Ideally left with single points that are very small.
+The gcode export for this exercise will try to “draw” a circle, which is not helpful when drilling.  If these circles are very small, then the drill just comes down, moves a fraction of a mm and then moves back up.  This limits the horizontal stress cause by milling.
+Best drill result is:
+Move to point
+Down to depth
+Up to clearance height
+No movement while drill is down.
+After cleanup, export to gcode file.
+
+Before
+
+After
+
+## slide 13
+Plotting and Drill Combined Exercise - Merge the gcode
+
+Open the gcode files in a text editor.
+Import plotting file (trace.svg) into https://ncviewer.com/
+Simulate the plot to assure locations seem correct.
+Copy and paste the contents of the holes file to the end of the plot file.
+Repeat verification with ncviewer
+Load to Cura and print according the steps in previous exercises
+
+## slide 14
+Day 3 OSE New Zealand
+
+Day 3 Mill and Gcode
+Build CNC Drill. Note: 8A 12V supply is not sufficient; startup inductive load draw is too high.
+Practice G-code - sending it via Cura or via gcode file
+Drill a piece of paper, drill circuit board
+Drill spaces for a chip - on circuit board. Solder and draw lines to etch a circuit!
+Place Chip in there, draw connections to other components for DIY Arduino
+Day 3 Arduino
+See the DIY Arduino Video
+Simplify! Program with another Uno in Marlin
+Make it work to turn on a large load
+Use simple connect-on converters
+
+## slide 15
+Day 3:
+
+Building Your Own Arduino From Scratch. Morning discussion of tools produced. KiCad lesson + (Adapting an Arduino circuit with KiCad) + Plotting an Arduino circuit + Etching + Drilling a Circuit with 555 motor either by CNC or by hand using a 3D printed stencil for hole locations + soldering. Simplified Arduino with 1 channel for power control of an SSR to handle large AC loads
+Breadboard Arduino
+Stripboard Arduino
+Copperclad Arduino
+Day 3 Resources:
+DIY Arduino
+PWM Power Control
+Arduino Uno Pin Diagram
+Fritzing Tutorial
+File:Oseino.fzz.zip - Arduino basic model Fritzing file
+Jessica Log Etching and Plotting Notes

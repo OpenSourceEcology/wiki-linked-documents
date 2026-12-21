@@ -1,0 +1,52 @@
+Title: Dev Team Meeting Nov13
+Source: https://docs.google.com/presentation/d/1F2omv4bpu39wZK4EJ3N5qtO0QtLmcv6Mso-MKhuZqow
+Linked from: https://wiki.opensourceecology.org/wiki/November_2018
+
+OSE Dev Team Meeting Agenda
+Tue  Nov 13,  2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - Professional Development. Kit build today.
+Abe- D3D Mini
+
+
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+Cluster Back Up
+
+
+Abe
+Would printing simpler, but more unique parts for the PVC printer be advantageous? 
+Pro faster printing?
+Pro separately identifiable parts
+Con recesses/magnets useful
+Con more parts to manage
+D3D part Library
+update organization
+Universal Axis Part Library
+What are the limiting factors for print bed size other than frame & heater?
+
+Continuing work on D3D Mini PVC part gallery
+
+Exploring freecad python macro functionality
+
+
+DC/DC Converter
+~$45 for parts shown here
+7V - 60V input
+5V - 60V output (can change input by factor of 5)
+30A max current
+82% - 98% efficiency (can be improved by replacing diodes with FETs)
+Next steps:
+Switching between buck and boost modes or finding a different PWM controller
+Arduino code for controlling potentiometer
+Replacing diodes with FETs to increase efficiency
+
+Simplified Lyman Filament Maker

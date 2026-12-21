@@ -1,0 +1,39 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTaPwqRlCHr_SEGNbAwkVul_m7V36HUt8G63wQQfs0Ayv5DCsK-JqcWGXmXGF1QZfFTErhPOO2NfHlI/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Gutter_Notching
+
+## slide 1
+Gutter notching
+
+Goal: create gutter design instance with successfully notched hole for the coupler (ideally done with claude). Figure 1 displays proper gutter design instance without the notching.
+Given assets: Marcin’s existing gutter files including compiler, schema, and instance & information PDF.
+
+Figure 1
+
+A proper gutter instance already exists however for reference here are details on the gutter design.
+“The gutter is built up from 2x10s front and back and a sloped 2x6 in the middle, with a gutter drop being a 6" coupler. This handles 1" of rain per hour from the Hangar - about 5000 gal a pop. There is a 7.3" hole for this coupler in the gutter base.”
+
+## slide 2
+Approach
+
+My approach is to setup an organized environment for claude code to work on this problem inside of. The environment should include all given files (Marcin’s compiler, schema, and instance & information PDF) and a sufficient prompt. You can see my entire terminal log here.
+I gave claude a simple prompt (which was actually intended to help my understanding of the problem - not to straight up solve it). I include all details including the original email from Marcin. In under 10 minutes the notching issue was solved with a verified 40’ notched instance. The below figures contain images of the output. (The real meta lesson here is the power of proper environment setup and then letting claude loose)
+What changed: Marcin already had a working cylinder-cut on the 2x6 base; he just hadn’t applied it to the 2x10 sides. The fix is to reuse the same cut pattern: build a notch cylinder sized to the 1.5” coupler interference band and subtract that from any 2x10 segment whose x-range overlaps the outlet. The net change is about 15 lines of code.
+
+Is this the correct link?
+
+Still no notch in 2x10 - is this a fault in my FreeCAD version?
+
+Notch ok.
+
+## slide 3
+Alternative segmentation
+
+Claude also recommend an alternative approach specifically for the 40’ instance. The instance shown on the figures in slide 2 has four sections of 2x10 per side. Two 192” boards on the end and two 48” boards who meet in the center - and who share the circular notching. This segmentation is used due to material constraints. Claude recommended a three board approach in which a 96” center board takes place of the two 48” boards. This singular center board could contain the entire circular notch shaving off some shop time. The instance is located here - and figures displaying it are shown below.
+
+## slide 4
+Workflow Assessment
+
+Collin’s route appears to be running Claude right within a terminal, with Claude able to view files of interest. This way, you don’t have to feed the files separately using the web browser interface.
+To run claude in Terminal, just do this.
+But, can Iconic CAD workflow be done in GPT-OSS-120B?

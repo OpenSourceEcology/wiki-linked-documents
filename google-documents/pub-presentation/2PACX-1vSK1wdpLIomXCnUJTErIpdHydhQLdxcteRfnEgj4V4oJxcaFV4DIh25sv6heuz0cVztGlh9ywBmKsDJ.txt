@@ -1,0 +1,711 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSK1wdpLIomXCnUJTErIpdHydhQLdxcteRfnEgj4V4oJxcaFV4DIh25sv6heuz0cVztGlh9ywBmKsDJ/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Film_Studio
+
+## slide 1
+TOC
+
+1. Canon SL3 Manual
+2. Akaso Manual
+3. Memory Calculations
+
+50W $50
+
+## slide 2
+Long-Term Power for Canon D6
+
+DC Coupler
+1. There is a slot where the wire comes out - it looks like part of the case but its actually a rubber-covered slot.
+2. Use 12V battery, AC Inverter
+3. Replacement dummy battery, no transformer
+DC Coupler + External Battery
+4. Thread on demanding battery requirements
+
+$25
+
+Outdoor charge controller
+
+50W $50
+
+## slide 3
+Tripods - ¼-20 Thread
+
+Canon 6D
+1. PV Panel
+2. DC coupler
+3. Inverter
+4. Battery
+Canon SL3 x2
+5. PV Panel
+6. DC coupler
+7. Inverter
+8. Battery
+Akaso v50 Pro x2
+1. Buck converter -
+2. PV Panel
+3. Battery
+4. USB C to USB mini
+5.
+6.
+7.
+Notes:
+4-5” wire bend radius of 4-0`
+
+## slide 4
+Long Term Power
+
+Canon 6D
+1. No, it’s 8v
+2. DC coupler - frikkin $27
+Canon SL3
+3. DC coupler - $28
+Akaso v50 Pro
+1. Buck converter -
+2. USB C to USB mini - from buck converter to camera
+a. Ideally get a 5v buck converter with USB mini
+i. One option is to cut off a mini USB connector and splice it in, or use small inverter in case of antenna setup
+`
+
+$25
+
+50W $50
+
+Outdoor charge controller
+
+## slide 5
+RP-SMA
+1. Asus RT-AC66U manual
+a. RP-SMA antenna
+2. Directional antenna
+3. Tomato USB has support for USB
+4. RP-SMA to N adapter
+a. Yes, you can adapt an RP-SMA to N
+`
+
+Asus RT-AC66U
+
+RP-SMA male to N male
+
+## slide 6
+Solar Battery Packs
+
+5V from 12V!
+Use standard 12V equipment, which is common and robust.
+PV Panel - 50W power, but on cloudy days may get 5W (down to 10%)
+Storage of a full battery is say 10-20Ah - 100-200Whr.
+If GoPro uses 2W, then battery lasts 50 hours.
+This fails in periods of excessive bad weather, and 2 batteries would be useful, for 100 hours or 4 days of good storage
+50W of solar is really 12W on average (6 solar hours/day)
+12W is a safety factor of 6 for the 2W average draw
+50W is good for daytime use on 7W Canon SL3, but can be marginal for long duration exposure, in which case 2 batteries would be useful.
+$25 unit,  20Ah @5v - 100Whr. 1.7W solar panel assuming 15% efficiency. Almost enough for standby of gopro. Needs more solar.
+$10 panels
+$8 inverter
+USB C has up to 3A at 5V
+Use buck converter to go from 12v to 5V. Forget about 5V wallworts, avoid the inverter.
+However, use case for inverter is a remote power source, such as power tools
+Can do a winch for a short time, emergency use.
+Inverter
+Outdoor inverter 3002
+Inverter 150W
+Canon SL3 is 7Whr battery -
+6D has 13whr bat. 1.5 hours of movie.
+
+$10 panels
+
+Waterproof 12V-5V DC-DC
+USB C $12
+
+$25
+
+50W $50
+
+Solar battery can be used up to winch drive.
+
+Outdoor charge controller
+
+## slide 7
+Shopping
+
+Action Camera
+1. Akaso v50 pro
+a. Ebay $70 refurb  Nov 10
+b. Ebay $65 new Nov 10 - $240 after discount for 4
+c. Nov 13 Walmart $99
+d. Mon Nov 9 - Amazon $119
+e. Pro SE - 4k60 - Nov 9-12 -  $90 - $360 - stabilization issues . Manual.
+2. 20Ahr bat bank - 27 hr run time
+a. 24Ahr - 350g - $27
+3. 10 Ahr bat bank - 15 hr run time acc to reviews.
+a. $13 - 243g
+b. 220g, $10 ea
+c. 200g - U$13 Amazon’s Choice - x4
+d. 182g - small form factor $15. Is 6.5 ahr acc to reviews
+Camera
+4. D6 - $600. 50 mm lens.
+5. 2 Auto Stitch time lapse, Canon SL3 - $549 x2 = $1098
+a. $549, $409 E-, $629 bundle. ,positive seller; $700 bundle but 4k4less has bad reviews
+b. Ted’s Electronics bundle $630, by Nov 6. $699 amazon. $650 amazon. 540 with lens. $760 with 300 mm lens
+c. With 55 and 250 mm lens $650; 780 with 55, 250, wide, and 2x tele; $830 kit of all times; $760  4 lens
+6. Tripods.
+7. 3rd person vest
+Remote Power
+1. PV cell
+2. Battery
+3. Buck converter to USB power
+a. Akaso v50 pro - Mini USB
+b. Buck converter - usb c
+Memory Cards
+1. SD card  x3
+Photography
+1. 80%
+
+`
+
+## slide 8
+Calculations
+
+Action Camera
+1. Picture size for 1 second all day- 2-20 megapixel size (24x compressed over normal) for 3600 pictures/hr - 29k pictures/day =
+a. With Full HD 2.1MP - should be 600k per picture.
+b. 4K image - 8 MP - 2.4 MB/picture
+2. 20 minute clip - at 24fps
+a. 4k - 69 GB
+b. Full HD - 17 GB/day at 1 second.
+3. Best route - don’t take so may pictures?
+a. Ideal - for detailed instructionals - 1 second misses nothing. 10 seconds - miss some things.
+Camera
+4. Memory - 20 GB/hr on 4k, 8GB/hr on Full HD, 4GB/hr on HD.
+5. Time Lapse - SL3
+6. D6 - high quality footage from far
+Drone
+7. Mount a camera on it, facing down for at height video.
+
+## slide 9
+Camera Choices - Time Lapse Cameras
+
+Cameras
+1. Article on clean HDMI output camera.
+a. Canon SL3
+b. Sony a5100
+c. Other streaming cams at all budgets - says you need USB video capture card
+2. Can computer, graphics card, or motherboard display HDMI input? Doesn’t look like it. Needs usb video capture card. Why?
+3. GeForge GTX 1650 Super - multiple monitors supported.
+4. Nikon DSLR
+a. D7000 - $274 used. Manual. Can do HDR time lapse, but not auto stitched.
+b. Nikon D7000 power use - 16Whr bat. 1000 images per charge
+5. Most settings affect RAW files - certainly speed, f stop, iso. ISO no to a degree.
+6. Olympus OM/D has time lapse built in - Buy.
+a. E-M10 Mark 3. Buy.
+b. OM-D E-M1 Mark 1. $349 . Manual. Has Time Lapse Movie, or individual shots.
+c. Mark 2 - https://en.wikipedia.org/wiki/Olympus_OM-D_E-M1_Mark_II
+d. OMD E-M5 Mark II
+7. Sony A6400 - $800; A6100 $750. Internal time lapse.
+8. Nikon D5100 FX - $279 used. Comparison to DX
+9. Nikon D5300 - $270 used
+a. Wifi; Interval Shooting - but not auto stitch.
+10. Nkon D600
+11. Canon M50 has timelapse
+12. Eos 77d
+13. Bat life 20 days - Brinno
+14. Canon 6D mark 2
+15. Canon SL3 has timelapse movie mode- one second to 60 minutes. $549. $649. Manual. Wifi. No clean HDMI outside of EOS Webcam Utility, not for linux.
+a. Has HDR movie setting.  But cannon do HDR timelapse movie.
+16. Canon 6D has wifi, full frame. Manual. Magic Lantern supports 6D. u
+a. Full frame, $639. Has HDR, but not HDR video.
+b. Has HDR timelapse? Or was it Canon 6D Mark 2 - Manual.
+
+## slide 10
+Action Cam Choices
+
+Cameras
+1. Runcam 3 - definitely better color saturation than gopro. Looks great. sO
+2. RunCam5 - really good quality
+3. Yi vs GoPro - Yi is less curved. Needs waterproof housing though.
+a. Has time lapse
+4. Mobius B - not bad
+5. Akaso EK7000! $50. 2016 technology.
+a. The $50 akaso doesn’t compare to GoPro.
+b. With image stabilization (EIS) - $70
+i. Sucks compared to GoPro and Yi
+c. Time lapse - either speed up video, or take pictures + stitch.
+6. Campark 4k - $33 - wifi - EIS - color quality not best
+7. Best 2020 alts
+a. Oct 2020 reviews
+8. Campark v30, akaso v50x - great in 2020
+a. Another review - Campark v30 has better sound. EIS
+9. Akaso Brave 7e is decent
+10. Akaso v50 Pro - best alt in 2020, But $120.
+a. V50x has better EIS, interestingly. Manual.
+b. Power via USB? Yes, charges inside camera for long life.
+i. 1.1 Ahr - 4Whr of power used over 90 minutes - so about 2.6W or let’s say 3W to be safe.
+ii. 20Ahr bank - about 27 hr of run time. 3x factor of safety for daily use.
+c. Timelapse - speed up video. Auto stitch of timelapse.
+
+1. Akaso v50 Pro
+
+## slide 11
+EOS 4000D
+
+4000D 4k, wifi, not clean
+Not clean HDMI
+Gopro has clean HDMI
+Canon 4000D v 7D
+Neither has built-in time lapse
+Does Magic Lantern work with 4000D?
+EOS utility provides timelapse? Ref. No Linux version.
+Canon 6D has wifi, full frame
+Full frame, $639
+Has HDR timelapse?
+Canon 7D - hdmi, no wifi
+Can be controlled remotely with Darktable
+Can do wireless tether, with extra wifi card
+Virtualhere allows control of USB devices via ssh
+This is called USB over IP
+
+Cheap action cam for clean USB out
+
+Wireless router with USB can turn your camera to wireless tethered. Requires firmware mod on this router.
+
+Canon 6D is cheapest full frame.
+7D is fully featured but aps-c
+
+Open source firmware for
+Canon cameras
+
+## slide 12
+Wireless USB Hub - Long Distance USB Cable without the Cable?
+
+Can we connect remotely via USB? Wireless USB hub.
+Effectively works as if the USB cord was made infinite in length?
+Wireless USB Cable?
+Wifi usb extender - a wifi dongle that is really powerful. Not same as USB over IP. Not what we want.
+Wireless USB Sender appears to be what we want.
+Limit may be USB 2.0 speed here.
+Wired USB Extender - uses ethernet cable up to 50m instead of USB cable
+This also appears to be called a Wireless USB Hub
+Requires no drivers and works in Linux
+But says it’s too slow for video
+Wireless bridge appears to be a wireless to wired connection
+Powerline Ethernet Kit - sends the network over power lines???
+Appears so, but distance may be limited?
+Yes, and wiring matters. On the same breaker is faster?
+You can also connect through Coax lines
+Wireless WiFi repeater - takes signal in wirelessly, and can direct it far away? Yes. It has a receiving and sending radio. Need to configure it to log in to your router.
+WiFi appears to go through router all the time, not directly from computer via wireless
+Wireless media hub? A form of wireless hub?
+On using far-away camera as in input device to OBS - can yuo take a HDMI wireless transmitter, feed into a USB capture device, and use it as an OBS input? Seems yes, without any computer in between.
+Wireless USB port - seems to be the same as upper right diagram. Manual for how it works.
+
+Repeater appears to be what we need, and put a directional antenna on it?
+
+Wireless media hub
+
+This would be ideal if you could put a USB-to-ethernet converter in between.
+
+Gigabit Ethernet connectivity through a USB 3.0 port
+
+HDMI wireless video transmitter
+
+Clicking on the “Connect” icon simulates an actual USB device plug-in. 2.	Now you can use the device as if it were connected directly to your PC’s USB Port.
+
+## slide 13
+Full Frame vs APS-C
+
+Lighting, composition, retouch is more important than sensor size.
+
+## slide 14
+Magic Lantern
+
+Firmware
+Should work with any Canon EOS camera in various timelapse modes
+Other option is remote control via usb
+
+## slide 15
+Drones
+
+State of art performance:
+Autopilot pre-program for capture at planned interval, docking on charging station automatically
+Scenic flythrough
+Acrobatic flythrough - indoors and outdoors
+Manual control as needed
+Stabilized camera
+Very high altitude
+High quality lens for high res at high altitude
+Best Drones
+Some options
+
+## slide 16
+Open Source Film Studio
+
+An open source film studio is a general framework for capturing video and producing media assets using open source technology. Some elements include:
+
+Use case definition
+Memory Requirement and Public Uploads - allows for remote edit, free or paid
+Ideal State
+Auto Upload - wifi-enabled, or FlashAir
+Time Lapse Equipment - timelapse feature included
+Camera choices - look for clean HDMI
+Solar Battery Pack
+Action Cameras - get cheap one with high time lapse quality
+IP Cameras, Wifi Cameras, and USB Cameras
+Drones
+Programmed flight for time lapse series
+Scenic flythrough, including inside buildings
+Blender and visual effects
+OBS Software
+Podcast and broadcasting studio
+Instructionals
+Studio
+Build/assembly video area
+Photo shoot area
+Green Screen
+OBS with many scenes - Blender, FreeCAD, SweetHome, Web, Inkscape, Cura, etc. Cursor highlight, etc.
+Blackboard drawing setup
+News room scene
+Sound blocking walls
+Mike
+Lighting
+Webinar camera + other cameras on permanent power
+Remote control that turns on all cameras at the same time, so this is seamless and automated
+
+Capture - Act
+Action camera
+First person video
+First person Time lapse
+Stationary mounted
+Stationary camera
+Long timelapse strategy
+Equipment
+Camera on tripod
+Lights
+Selfie stick with gimbal stabilizer
+Open source camera
+UV, thermal, IR camera
+Media Assets
+Intro
+Outro
+Subtitle template
+Video templates for Solving a Pressing World Issue
+Brand
+Solving pressing world issue
+Regenerative solutions at scale
+Collaborative design for a transparen and inclusive eoc
+
+## slide 17
+Wireless Streaming from Cameras
+Getting video via OBS?
+
+HD streaming is realistic
+Can OBS record time lapse?
+
+Bandwidth
+801.11n should be more than enough.
+2.4Ghz is up to 600 Mbps, 5Ghz is 1300 Mbps
+Memory
+Cool timelapses or howto video can be generated from 1 second interval video (24x compressed over normal) for 3600 pictures/hr. With Full HD 2.1MP - should be 600k per picture
+
+## slide 18
+Use Case Definition
+What are we trying to do?
+
+Define Realistic Use Case
+Many timelapses per day. No manual stitching. Other videos and pictures.
+Data collection - each person wears a GoPro on a hardhat, all day. It is also a security feature.
+
+Howto
+But wdfa
+Memory
+Cool timelapses or howto video can be generated from 1 second interval video (24x compressed over normal) for 3600 pictures/hr. With Full HD 2.1MP - should be 600k per picture
+
+## slide 19
+Auto Upload
+
+Auto Upload
+FlashAir seems to work on Linux Mint.
+FlashAir
+Demo of flashair app on android
+Apply a script and stitch the pictures together, for long-term time lapse
+But distance of flashair is only 2m
+EZ Share
+Class 10 storage device is capable of recording 1080p video
+Phone-mediated upload to Google Photos - but requires Google One
+Wifi SD explained
+Different Cards
+Top 6
+Linux
+Transcend Wifi - auto upload of pictures only
+Auto jpg transfer from camera TransSVR with TranscendWiFi SD cards
+Tether Apps - Remote Control + Auto Upload
+Tethering Apps. But this may be USB-connected only. Good for remote control.
+Entangle - Linux Mint
+Darktable - tethered download. Can do tethered shooting. Powerful export system supports G+ and Facebook webalbums, flickr upload, disk storage, 1:1 copy, email attachments and can generate a simple html-based web gallery
+Gtimelapse for Gphoto2. Can be scripted.
+Wireless IP Camera
+Is a route to offloading from memory card?
+FTP
+Can set up an FTP server on a computer or laptop? Yes. Cameras can do FTP. Here is how.
+
+## slide 20
+FlashAir
+
+Auto Upload
+FlashAir seems to work on Linux Mint.
+FlashAir
+Demo of flashair app on android
+
+Class 10 storage device is capable of recording 1080p video
+Phone-mediated upload to Google Photos - but requires Google One
+Wifi SD explained
+Different Cards
+Top 6
+Linux
+Flashair handler for Ubuntu - full control and read/write via wireless.
+Seems good, but may be tricky. Then looked at some 3D printing - where flashAir is known to work.
+04 generation works on Debian
+2020 article looks good - shows how to mount FlashAir in Linux to change some of its config settings.
+Transcend Wifi - ABOUT. Conclusion - FTP is too slow for large volumes of data.
+Instruction Manual - not clear whether you can delete pix just by logging in via IP address
+Auto jpg transfer from camera TransSVR with TranscendWiFi SD cards
+Tether Apps - Remote Control + Auto Upload
+Tethering Apps. Tethering is controlling a camera via computer and USB. Good for remote control.
+Entangle - tethering in Ubuntu, thus Linux Mint
+Darktable - tethered download. Can do tethered shooting. Powerful export system supports G+ and Facebook webalbums, flickr upload, disk storage, 1:1 copy, email attachments and can generate a simple html-based web gallery
+Gtimelapse for Gphoto2. Can be scripted.
+Wireless IP Camera
+Is a route to offloading from memory card?
+FTP
+Can set up an FTP server on a computer or laptop? Yes. Cameras can do FTP. Here is how.
+
+## slide 21
+Time Lapse Equipment
+
+About
+Day to night timelapse is the holy grail
+DSLR Cameras
+Canon Eos 4000D has time lapse - [
+Tripods
+Heavy duty, can be fixed to ground with stakes
+Waterproof camera cover must be included, say it rains during a shoot.
+Lights
+LED rechargeable light that doubles up as a workshop light
+Diffuse light for indoor
+Night+Day Time Lapse
+Can aperture and sensitivity be expanded automatically at night? Or in post production?
+Number of Shots
+Typical Cameras allow only 1000 shots- or 41 seconds
+That is only less than 3 hours.
+Battery Life
+Can’t do without external pack, and waterproof
+Power draw of GoPro timelapse
+GoPro
+Has 4k Video Timelapse where it automatically stitches for you. You set the interval. Can set night time exposure. Time lapse is pretty decent.
+2W power use for later models in time-lapse mode.
+Has DC couper or any usb power
+
+## slide 22
+Ideal State
+
+1. Long term time lapse that spans art and historical evolution of a site
+a. Up to year time lapse of a site, or 15 years for nut planting
+2. Self-sufficient energy - solar panel?
+3. Auto upload - wifi access, so uploads automatically to google photos free storage
+4. Large cards so that they don’t need to be replaced too often.
+5. 1 year of time lapse at a time.
+6. Time lapse works at night
+
+## slide 23
+Internet, Memory, Image and Battery Management
+
+Storage, upload, and sharing
+All footage must be uploaded immediately after taking for collaborative editing
+Google Drive is one good option
+YouTube upload is a good option
+Local save is done as well.
+$30/TB
+Memory calculation:  See video memory
+One day of 4k time lapse -
+One day of video clips - HD - 3GB/hr , full HD, 7GB/hr
+Battery -
+Must have 24 hour capacity for timelapse
+Must have 8 hour capacity for video
+DC Coupler - plug in ‘wired battery’
+Example for Canon
+Internet-
+5 Mbps  HD
+25 Mbps - 4k
+GIMP GAP - extracts video clip from footage
+Upload & Edit Protocol
+Auto upload to Drive
+Photos->Settings-> High Quality (free unlimited)
+Up to 1080p video, but some loss may occur
+Photos up to 16MP
+15GB/day limit
+Assets downsized by Google accordingly
+Create video libraries in the wiki by uploading thumbs, description, and link to respective video clip, or taking noteworthy clips from clips.
+5 second sizzle clips
+15 second sizzle clips
+1 minute sizzle clips
+See [[Collaborative Video Protocol]]
+However, use local backup, as video
+
+## slide 24
+Action Camera with Time Lapse and WiFi
+
+Action
+Time lapse, 16Mp, wifi
+Akaso - Waterproof, wifi - $100
+Campark $90
+Time lapse, slo mo - $. Review - says it’s in the top 5. GoPro is on top.
+Crosstour 9500. Manual. Only 1-60 second timelapse. Auto stich?
+Looks like an IP Camera system, connect to the machine as an SSID - so it looks like a network. P.19 (or 15)
+IP Cameras can work without internet connection - can use local network without internet.
+Difference between CCTV and IP cameras is that first uses Coax, while IP uses ethernet, which simplifies cabling with Power Over Ethernet.
+It appears to be Network Video Recorder?
+Campark - HDMI, Wifi, 4k, Waterproof $50
+Mike is inside case, so can’t get sound and waterproof
+It is 2.7k (still decent)
+Stabilization mode not great
+Has threaded connection, though only on waterproof case
+Can be used as webcam
+File Transfer via USB; included usb is only charging
+Videos capped at 15 min segments
+Not good for low light
+You can video stabilize in Ffmpeg or Kdenlive
+Memory
+A 4K (same as 8 MegaPixel)  jpg is 2.4MB each. RAW file is 24 MB
+JPG is 1/10 of a RAW file (24 bit Raw)
+24 bit is 16M colors, or true color. 8 bits per R, G, B.
+2 hour life even in time lapse. Camera stays on.
+6 hr life battery, 4k, $50
+1 shot every 10 seconds -  (can try that with huge interpolation for special effects)
+8 hrs - 3000 shots x2.4MB = 7.2 GB
+Batch resize is quick
+
+Power Over Ethernet.
+
+## slide 25
+IP Cameras - Converting DSLR and GoPro to IP Camera
+Points: access via IP allows one master computer to control all uploads.
+
+Distinction
+IP Cameras can work without internet connection - can use local network without internet.
+Difference between CCTV and IP cameras is that first uses Coax, while IP uses ethernet, which simplifies cabling with Power Over Ethernet.
+It appears to be Network Video Recorder?
+
+Wireless IP Camera
+100’ max
+But with directional antenna wireless access points - distance is unlimited
+Are they a way to offload video automatically?
+GoPro as an IP camera? You can view livestream, but can you offload images?
+type in the address 10.5.5.9:8080, which will allow you to access the FTP area of your action cam
+Can you offload and erase camera via FTP?
+EyeFi works for DSLR with SD, but not for microSD (gopro)
+Yes to wireless transfer - there are in Python scripts, and FTP routes
+SD cards are used in DSLRs; do not use microSD cards with sleeve, sleeve slows it down
+Thread on GooglePhotos API implies that  we can enable automatic upload somehow
+
+Use Case: backup and auto upload of video. Point: managing
+
+## slide 26
+Wifi Cameras
+
+2-way Speaker Wifi Camera
+$50
+Outdoor
+Apps exist for taking and recording timelapses from any IP camera.
+IP cams can have SD cards for recording
+Can use a simple script to connect a smart phone for time lapse
+
+Linux
+Webcamoid appears to be compatible with time lapse.
+Security cam software - Zoneminder - works with USB and IP cameras.
+Motion - invoke scripts when activity happens
+Ivideon - web cam server, shares many different IP streams from all over
+Kerberos - motion surveillance by time and space
+
+Use a regular camera
+HDMI out of camera to USB adapter and OBI Studio !
+DSLR with USB output in Linux with Gphoto
+
+Why not just HDMI direct from a camera, then photo capture on computer?
+Another HDMI-USB converter approach
+Camera Must have a clean HDMI output source source 2
+DSLR via USB adapter. But you can just do HDMI directly to computer for image capture?
+Another
+
+USB Cameras + Regular Cameras
+
+$14 1020p
+
+## slide 27
+Whiteboard and Blackboard Videos
+
+State of art performance:
+How does Khan Academy do it?
+How do people do whiteboard videos?
+How to do transparent board videos?
+Hand-drawn pictures software, open source:
+fasd
+
+## slide 28
+Explainer Videos
+
+Hand-drawing video software, open source:
+How does Khan Academy do it?
+How do people do whiteboard videos?
+How to do transparent board videos?
+Animated explainer videos
+Blender 2D workflow?
+
+## slide 29
+Studio Design
+
+Background 50 inch $229 monitor can serve as greenscreen also
+
+Auto camera follower. Keeps you in field of view without someone holding the camera.
+
+Panoramic tripod head
+
+Tracking camera
+
+Tracking camera mount with sensor
+
+2 axis nontracking
+
+## slide 30
+Long Exposure
+
+8 minute night tracker
+
+## slide 31
+Studio Software
+
+Greenscreen software
+OBS
+
+## slide 32
+Camera Equipment
+
+Camera types:
+First person mounted waterproof action camera including under water
+Stationary mounted waterproof action camera including under water
+High quality camera with lenses - mirrorless
+Canon EOS 4000D
+4k4less - $275
+Canon Eos Rebel T3i - EF Mount Lens
+Brinno camera - 80 day battery + waterproof
+Review
+Long timelapse - solar for months
+Wifi camera - Nest Cam with online connection live
+Stream the whole time
+Can do the same with a computer
+Lens
+4x zoom - $129
+Tripods
+Heavy duty, can be fixed to ground with stakes
+Waterproof camera cover must be included, say it rains during a shoot.
+Lights
+LED rechargeable light that doubles up as a workshop light
+Diffuse light for indoor
+On-camera light

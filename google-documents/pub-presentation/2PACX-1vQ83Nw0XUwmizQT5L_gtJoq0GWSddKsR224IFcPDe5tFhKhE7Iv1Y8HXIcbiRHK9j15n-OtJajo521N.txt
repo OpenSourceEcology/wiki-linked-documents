@@ -1,0 +1,16 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQ83Nw0XUwmizQT5L_gtJoq0GWSddKsR224IFcPDe5tFhKhE7Iv1Y8HXIcbiRHK9j15n-OtJajo521N/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Foundation_Automation
+
+## slide 1
+Foundation Automation
+
+Beacons
+
+Lidar or laser emitter for Z + accuurate (6”) XY
+Base station is set up
+
+Sensor detects Z position
+
+Logic: machine digs a hole, pre-programmed. Dig end occurs when wheel system pressure triggers corresponding to full bucket dig.
+Soil is spread on pad uniformly in bucket loads. Z sensor on tractor levels pad by detecting z location and digging deeper or adding more soil from pit. Advanced algorithm includes computer vision to detect height map of pad, and send that info to the tractor.  All done with Ardupilot.

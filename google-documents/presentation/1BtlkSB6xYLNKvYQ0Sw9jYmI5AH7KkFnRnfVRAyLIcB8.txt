@@ -1,0 +1,86 @@
+Title: Foundation - Incremental Housing Construction Set
+Source: https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8
+Linked from: https://wiki.opensourceecology.org/wiki/3_Foundation_(Slab_or_Portable); https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_Construction_Set_Build_Instructions
+
+Iconic Foundation: Slab
+Foundation Specifications 
+3000 PSI concrete
+3.5” thick for body of foundation
+#4 Rebar schedule is 18” for light residential, but can be from 12” to 24”.
+Footer of the slab is a thickened area around the perimeter, and is 18” deep from top of slab
+For interior walls, use12" wide × 12" deep thickening, with two #4 rebars continuous near bottom.
+Use #4 rebar for slad
+Interface Design
+Matches the wall framing of structure above foundation
+Build Procedure - Slab
+Page 18 - SH2 forms and digging. SH4 - P5. 
+P1 - squaring. For squaring a non-square of SH4 - P3
+P28 - rough plumbing
+P9 - Frost Protected Shallow Foundation 
+P2 - Horizontal Insulation Skirt
+Use ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor.
+If using slab for SH6 model, use an anchor bolt assembly as shown on p10
+
+
+
+Iconic Foundation: Stabilized Subgrade
+
+Build Procedure - Stabilized Subgrade
+Diagram  is on Slide 1.
+Layout is on Slide 2.
+Grade site to 10’ outside of the building footprint.
+General procedure is Slide 3.
+Step sequence is in slides 4-6
+Pictures of actual build are on Slide 7
+How It Works
+Subgrade stabilization+geotextile+6” gravel  adds 1000 psf to soil capacity, starting from 1500psf baseline  for soft clay.
+Make geotextile and vapor barrier go out 4-6 feet from base of house to keep base dry.
+Treated-lumber house base goes right on top of compacted gravel, needs earth anchors to bond to ground.
+
+
+Process:
+Define specifications, interface design to another same module and to other modules 
+Refactor included Build Procedure for the generalized case.
+In meeting - discuss the generalized case, and record in ChatGPT to enable AI collaboration. 
+Look up specific details in AI.
+Once done, validate description with AI
+Instruct AI to produce a schema, compiler, instance, and torture test all kinds of cases
+Create a wiki page by the same name. Incude code, and add a Gallery for representative instances, and icons fo those instances.
+Iconic development workflow includes determining a compiler instance for simple drag and drop of created instances from library.
+
+
+Stabilized Subgrade Validation 
+Validation Schema
+Is the area around house graded 10’ beyond the house footprint?
+Is the insulation ~2’ out from the house? (4” of insulation slip under the house)
+Is subgrade dropping 6” per 10’ around structure?
+Is base correction layer present to 2’ outside the base of the house?
+Is there geotextile over the base correction?
+Does a moisture barrier cover the geotextile and stretch 4’ away from house? Does it also cover the horizontal insulation?
+Does horizontal insulation exist and slope away from the house?
+Is there a moisture barrier between house floor and insulation so that area under floor can be dry?
+Is the insulation filler present?
+
+
+
+Slab Foundation Forms - Validation 
+Validation Schema
+Is the thickness of slab 3.5?
+Is rebar included for slab and thickenings?
+Do the thickenings have 2 strangs of continuous ½” rebar parallel at the bottom, 3” embedment into concrete (distance from surface of concrete) minimum?
+Is ½” rebar on 18” grid?
+Is the thickening of the foundation 18” tall?
+Are there 2 chords of ½” rebar throughout the opening, and overlapping 2’?
+Is there a minimum of 4” gravel on undisturbed soil?
+Is the vapor barrier present?
+Is rebar stock 20’ long?
+Are there chairs under the rebar?
+Is teh corner rebar an L with legs 24” long?
+If there are interior walls, is there a 12” total thickness, and 2 strands of rebar near bottom minimum 3” from the bottom and sides?
+Is the trench such that it is 18” to the top of the forms?
+Is 2x10 or 2x8 lumber used for the forms?
+Is 2”x18” insulation used inside the forms?
+Are there ⅝” anchor bolts every 6’ and embedded 7” into concrete?
+Is the plumbing area framed and stubbed for water and sewer?
+For the forms, do we have 1.5” insulation inside the forms?
+Do we have supports, long horizontal and to the top, every 3’?

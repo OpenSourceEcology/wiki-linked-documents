@@ -1,0 +1,83 @@
+Title: D3D 16" CAD Spreadsheet - Parts
+Source: https://docs.google.com/spreadsheets/d/1M2w62M2R3VroZmcR0L6eSjr3apw92zMDun4ZXwcj1Zo
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Part_Library; https://wiki.opensourceecology.org/wiki/Israel_Log
+
+## sheet: RAMPS Version
+ITEM NUMBER	ITEM DESCRIPTION	Purchasing Link	2.0	3.0	Who?	CAD File Link	Size (k)	Simplification Notes	Simplified CAD File Link	Size (k)
+PARTS
+1.0	m6x18 ss socket screw	https://www.mcmaster.com/#91292a136/=1769l8i				http://opensourceecology.org/wiki/File:M6x18.fcstd	145.0		same
+2.0	m6 ss nut	https://www.mcmaster.com/#91828a251/=172lctd
+3.0	m6x30 ss socket screw	https://www.mcmaster.com/#91292a139/=172ldkz
+4.0	m3x25 philips pan head screw	https://www.mcmaster.com/#92005a130/=172lk4m
+5.0	5/16" chrome rods or 8 mm rods	https://www.mcmaster.com/#8938k315/=1735pg3				http://opensourceecology.org/wiki/File:D3D_8mm_rod.fcstd	3.0			2.0
+6.0	PEI surface, 8"x8"	https://www.mcmaster.com/#8685k42/=1736cc4
+7.0	nema 17, 84 oz in stepper motors	http://www.ebay.com/itm/LOT-Nema-17-Stepper-Motor-Bipolar-83-6oz-in-42Ncm-CNC-3D-Printer-Reprap-Robot-/262867898135?var=&hash=item3d3425cf17:m:mF2MGnnmDdS1SkemVNGWv4w		http://www.ebay.com/itm/5-x-Stepper-motor-NEMA-17-76-oz-in-CNC-MILL-ROBOT-REPRAP-MAKERBOT-GT2-2mm-P4V-/111005363513?hash=item19d86f6d39:g:7nkAAOSwu1VW6vwm		http://opensourceecology.org/wiki/File:Nema_17_stepper_motor_freecad.fcstd	16.0			6.5
+8.0	8 mm linear bearing	http://www.ebay.com/itm/100pcs-LM8UU-8mm-Linear-Ball-Bearing-for-use-with-REPRAP-3D-and-CNC-/331007080257?hash=item4d118f3741:g:TgoAAMXQtRxSH86b				http://opensourceecology.org/wiki/File:8mm_bearing_lmuu.fcstd	29.0
+9.0	GT2 belt, 6mm wide	https://www.amazon.com/Witbot-Meters-Width-Timing-Printer/dp/B01MRVXQ3Y/ref=sr_1_4?ie=UTF8&qid=1491535651&sr=8-4&keywords=10+m+gt2+belt				http://opensourceecology.org/wiki/File:8mm_belt_x_axis_freecad.fcstd	496.0
+10.0	GT2 pulley, 5mm bore, 6mm wide, 20 teeth	https://www.amazon.com/Qunqi-10packs-Aluminum-Timing-Printer/dp/B01MCZ0AQS/ref=sr_1_fkmr0_1?ie=UTF8&qid=1491536228&sr=8-1-fkmr0&keywords=Qunqi+20packs+Aluminum+GT2+Timing+Belt+Pulley+20+Teeth+Bore+5mm+Width+6mm				http://opensourceecology.org/wiki/File:GT2_pulley.fcstd	549.0
+11.0	m6x12x4 flanged bearing	http://www.ebay.com/itm/25-PCS-MF126ZZ-6x12x4-mm-Metal-Shielded-FLANGED-Ball-Bearing-Bearings-MF126z-/291210701733?hash=item43cd82aba5:g:-IkAAOSwGvhT4kdr#shpCntId				http://opensourceecology.org/wiki/File:Pulley.fcstd	65.0
+12.0	3x12mm N52 magnets	http://www.ebay.com/itm/Strong-Neodymium-Disc-Super-Strong-Rare-Earth-N50-Fridge-Magnets-Wholesales/272428421350?_trksid=p2385738.c100677.m4598&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D20160908110712%26meid%3D4dc2e3c15e0e436fbb6cb8aaff4a70bd%26pid%3D100677%26rk%3D3%26rkt%3D37%26sd%3D222263882733				http://opensourceecology.org/wiki/File:Neodymium_magnet_freecad.fcstd	5.0
+13.0	frame	Seaman and Schuske, St. Joseph, MO USA				http://opensourceecology.org/wiki/File:Single_Frame_16in.fcstd	9.0
+14.0	belt-holding peg	3D Printed				http://opensourceecology.org/wiki/File:Peg_8mm_rods.fcstd	14.0
+15.0	motor printed piece	3D Printed				http://opensourceecology.org/wiki/File:Universal_axis_motor_side.fcstd				5.0
+16.0	carriage printed piece	3D Printed				http://opensourceecology.org/wiki/File:Universal_axis_carriage_side.fcstd				5.0
+17.0	idler printed piece, short	3D Printed				http://opensourceecology.org/wiki/File:Universal_Axis_Idler_Side_short_version.fcstd				5.0
+17b	idler printed piece, long					http://opensourceecology.org/wiki/File:Universal_axis_idler_side.fcstd			http://opensourceecology.org/wiki/File:Universal_Axis_Idler_simple.fcstd	5.0
+18.0	cable chain link	3D Printed				http://opensourceecology.org/wiki/File:Link.fcstd	239.0	https://docs.google.com/presentation/d/1EWm0lNaCr92g0MquUUs3muMRL2QX2YmhN9z6hiNbr8M/edit#slide=id.g21d66ed9d3_0_60	same - just new version of large one	59.0
+19.0	cable chain beginning	3D Printed				http://opensourceecology.org/wiki/File:D3dcablechain.zip		https://docs.google.com/presentation/d/1EWm0lNaCr92g0MquUUs3muMRL2QX2YmhN9z6hiNbr8M/edit#slide=id.g21d66ed9d3_0_60
+20.0	cable chain end	3D Printed				http://opensourceecology.org/wiki/File:D3dcablechain.zip		https://docs.google.com/presentation/d/1EWm0lNaCr92g0MquUUs3muMRL2QX2YmhN9z6hiNbr8M/edit#slide=id.g21d66ed9d3_0_60
+21.0	cable chain springs	3D Printed				http://opensourceecology.org/wiki/File:D3dcablechain.zip		https://docs.google.com/presentation/d/1EWm0lNaCr92g0MquUUs3muMRL2QX2YmhN9z6hiNbr8M/edit#slide=id.g21d66ed9d3_0_60
+22.0	end stop holder	3D Printed				http://opensourceecology.org/wiki/File:D3D_End_stop_interface.fcstd	328.0		http://opensourceecology.org/wiki/File:D3D_End_Stop_Interface_simple.fcstd	5.0
+23.0	extruder mount	3D Printed				http://opensourceecology.org/wiki/File:Motor_interface.fcstd	377.0
+24.0	sensor holder	3D Printed
+25.0	heated bed + thermistor + wire	https://www.amazon.com/RepRap-Heatbed-Aluminum-Printer-Thermistor/dp/B00TCL9OR8/ref=pd_sbs_328_5?_encoding=UTF8&pd_rd_i=B00TCL9OR8&pd_rd_r=CCSARYVDR5E65CKFNT7F&pd_rd_w=tbaOk&pd_rd_wg=j7Bxs&psc=1&refRID=CCSARYVDR5E65CKFNT7F
+26.0	bed thermistor - if not with bed	https://www.amazon.com/dp/B01FPCMB3G?psc=1
+27.0	14 ga bed wires - if not with bed	https://smile.amazon.com/gp/product/B00J36SUWC/ref=od_aui_detailpages00?ie=UTF8&psc=1
+28.0	extruder assembly	http://www.ebay.com/itm/272468455710
+29.0	inductive sensor	https://www.aliexpress.com/wholesale?ltype=wholesale&d=y&origin=y&isViewCP=y&catId=0&initiative_id=SB_20170405191346&SearchText=5v+m12+inductive&blanktest=0&tc=af				Cedric has file for sensor
+30.0	end stops + wires	https://www.amazon.com/CTYRZCH-Mechanical-Endstop-Switch-Printer/dp/B01NBR3V4C/ref=sr_1_4?ie=UTF8&qid=1491538822&sr=8-4&keywords=3d+printer+end+stops	http://www.ebay.com/itm/50-pc-TEMCo-Micro-Limit-Switch-Lever-Arm-Subminiature-SPDT-Snap-Action-LOT/281353660095?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIM.MBE%26ao%3D2%26asc%3D40130%26meid%3D68bc36a8dc7646da96069d505695fc9b%26pid%3D100005%26rk%3D6%26rkt%3D6%26sd%3D400513269695			Emmanouil has it			http://opensourceecology.org/wiki/File:D3D_End_Stop_Switch_simple.fcstd	19.0
+31.0	stepper motor wires	http://www.ebay.com/itm/252834678909
+32.0	30A 12V power supply	https://www.amazon.com/BMOUO-Universal-Regulated-Switching-Computer/dp/B01EWG6YT8/ref=sr_1_2?ie=UTF8&qid=1491447649&sr=8-2&keywords=30A+12+v+power+supply				Find online
+33.0	power cord	http://www.ebay.com/itm/3-prong-power-cord-lot-of-12-/121899069490?hash=item1c61c03032:g:URcAAOSwG-1Wxocm				Find online
+34.0	RAMPS + MEGA + drivers + USB	http://www.ebay.com/itm/RAMPS-1-4-Mega2560-5x-A4988-Controller-3D-Printer-Kit-For-Arduino-Reprap-/381903875488?hash=item58eb3eada0:g:hvEAAOSwEzxYZcly				find online
+35.0	heat shrink	https://smile.amazon.com/JawayTool-Assortment-Electrical-Connection-Durable/dp/B018G6CQAG/ref=sr_1_1?ie=UTF8&qid=1492824033&sr=8-1-spons&keywords=heat+shrink&psc=1
+36.0	solder	http://www.ebay.com/itm/63-37-0-8mm-Tin-Lead-Rosin-Core-Solder-Flux-Soldering-Welding-Wire-Reel-100g-/162417409960?hash=item25d0d4ffa8:g:DBUAAOSw32lYuaEU
+37.0	5 minute JB Weld, 10 oz	https://smile.amazon.com/J-B-Weld-8270-Industrial-Professional/dp/B005UYVIXO/ref=sr_1_1?s=automotive&ie=UTF8&qid=1492825807&sr=1-1&keywords=jb+weld+quick
+38.0	superglue, pack of 6 tubes	https://smile.amazon.com/BAZIC-0-10-Super-Glue-Pack/dp/B003BSF7ZG/ref=sr_1_19?ie=UTF8&qid=1492824642&sr=8-19&keywords=superglue
+39.0	capton tape	http://www.ebay.com/itm/10-Rolls-1-8-Hi-Temp-Polyimide-Kapton-tape-108-NEW-/280743421227?hash=item415d9ca52b:g:Aj0AAOxye3BRvlD4
+## sheet: Original
+QUANTITY NEEDED	ITEM DESCRIPTION	ORDERING LINK 1	2.0	3.0	4.0	5.0	PRICE EA 1	2.0	3.0	4.0	5.0	SUPPLIER SHIPPING	2.0	3.0	4.0	5.0	MOQ SUPPLIER	SUPPLIER PRICE	USAGE PRICE	LEAD TIMES	PREFERRED VENDORS	PREFERRED PART #	WEIGHT EACH (lb)	WEIGHT TOTAL	NOTES
+Actuators
+2.0	M4x40 socket head screw	http://www.hexcrews.com/m4x40-socket-cap-screw.aspx					0.1					0.25					5.0	0.7	0.7
+1.0	Part cooling fan [type: 50mm radial fan]						1.16
+5.0	Stepper motors[type:NEMA17 stepper motor]
+1.0	Extruder MK8	https://www.aliexpress.com/item/3d-printer-nozzle-Accessory-Kit-extruder-MK8-latest-update/32472360691.html?spm=2114.01010208.3.218.Y2gGHa&ws_ab_test=searchweb0_0,searchweb201602_4_10065_10068_433_434_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10119_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10120_10126_6000000_10124,searchweb201603_9,afswitch_1_afChannel,ppcSwitch_2,single_sort_0_price_asc&btsid=fb00d909-4ce5-4151-803d-a80986a3c7d9&algo_expid=1227b62d-0d41-485f-945d-ebea6d8ecac4-29&algo_pvid=1227b62d-0d41-485f-945d-ebea6d8ecac4					17.98
+1.0	Hotend Extruter liner[type:2x4mm bowden tube]	http://s.click.aliexpress.com/e/Eqf6MBA
+1.0	Extruder [type:E3D v6 Jhead with fan and thermistor]	https://www.aliexpress.com/premium/E3D-v6.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161537&SearchText=E3D+v6&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489158301133&sk=V33zzBI&aff_trace_key=cf666c61a0a94cc29a52bbb2ed0ff59b-1489158301133-06983-V33zzBI					5.0
+1.0	Extruder 2[type: MK8 ]	https://www.aliexpress.com/item/2015-3D-printer-latest-MK8-extruder-Makerbot-Prusa-i3-Printhead-full-metal-extrusion-head-single-exturder/32380303211.html?spm=2114.01020208.3.19.xWylRy&s=p&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_433_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10126_10124,searchweb201603_3,afswitch_1,ppcSwitch_3_ppcChannel,single_sort_0_default&btsid=dd8752f0-6219-4e20-8d4f-07093a8b35db					30.6
+1.0	LCD module[type: LCD Controller, character-based version]	https://www.aliexpress.com/premium/ramps-2004.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222154840&SearchText=ramps+2004&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489157302136&sk=yfeEu3r&aff_trace_key=3f1b20a86a5040e3814232055c49e375-1489157302136-07792-yfeEu3r
+1.0	Heated bed [type:Reprap heated bed aluminum ]	https://www.aliexpress.com/premium/heated-bed-aluminum.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161025&SearchText=heated+bed+aluminum&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489157186691&sk=RRVnaMz&aff_trace_key=9b380576c02b433999f8c4886940dfcc-1489157186691-06014-RRVnaMz					6.42
+sub-total							61.26
+Sensors
+1.0	Heated bed temperature sensor	https://www.aliexpress.com/premium/thermistor-100k-cable.html?ltype=wholesale&d=y&origin=y&isViewCP=y&minPrice=&maxPrice=0.6&isBigSale=n&isFreeShip=n&isFavorite=n&isRtl=n&isLocalReturn=n&isMobileExclusive=n&shipCountry=DE&shipFromCountry=&shipCompanies=&SearchText=thermistor+100k+cable&CatId=0&g=y&initiative_id=SB_20170222160809&needQuery=y&tc=ppc&aff_platform=link-c-tool&cpt=1489156206068&sk=nqvJUrN&aff_trace_key=59a840afa8524c1f87af21486ed9896b-1489156206068-07705-nqvJUrN&blanktest=0					0.52
+1.0	Z-probe[type:5V M8 inductive sensor]	https://www.aliexpress.com/premium/5v-m8-inductive.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161220&SearchText=5v+m8+inductive&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489157463609&sk=UnYVZFe&aff_trace_key=4170021dfdb44482873bd03945af3c6e-1489157463609-04908-UnYVZFe
+Wiring
+	Reprap 14pcs wire set						3.05
+Boards/ Power
+2.0	endstops boards [type: ]	https://www.aliexpress.com/premium/reprap-endstop.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161143&SearchText=reprap+endstop&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489155181463&sk=aUJURJy&aff_trace_key=fa5699bec097475792834e6caadeb431-1489155181463-06810-aUJURJy					0.68
+1.0	Power supply	https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170310060905&isPremium=y&SearchText=dc12v+20a						20.7
+	MotherBoard [Rambo]	https://www.aliexpress.com/item/Geeetech-Rambo-1-2G-reprap-3d-printer-controller-board-compatible-for-arduino/32240183085.html?spm=2114.01020208.3.1.3DzB52&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_433_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10126_10124,searchweb201603_3,afswitch_1,ppcSwitch_3_ppcChannel,single_sort_0_default&btsid=15bb1255-7407-4fd2-a165-255eced0e52f&algo_expid=4f1622b0-2f7d-4bb4-a4de-b4f6674b7d0e-0&algo_pvid=4f1622b0-2f7d-4bb4-a4de-b4f6674b7d0e					79.99
+Alternative Boards components
+1.0	Main Board [RAMPS1.4]	https://www.aliexpress.com/item/RAMPS-1-4-3D-printer-control-panel-printer-Control-Reprap-MendelPrusa-with-Retail-Box/32716345405.html?spm=2114.01020208.3.17.YhTHGI&s=p&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_433_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10126_10124,searchweb201603_3,afswitch_1,ppcSwitch_3_ppcChannel,single_sort_0_default&btsid=17912aa6-a2f3-4e34-abc7-9f417cbec4b0					3.69
+1.0	Arduino Mega 2560 clone						7.13
+4.0	Stepper motor drivers[type:A4988 driver]						$0,73
+sub-total							38.46
+Motion
+10.0	X, Y, Z linear bearings: LM8UU bearings						5.7	9.76
+2.0	X, Y belt idlers : GT2-2M 16T idler pulley, 3mm bore						2.48
+2.0	X,Y, belt pulleys GT2-2M 16T pulleys, 5mm bore (set with belt)
+	Flexible couppers	https://www.aliexpress.com/premium/flexible-coupler-5x5x25mm.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170304161704&SearchText=flexible+coupler+5x5x25mm&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489154800212&sk=6m6yFq3&aff_trace_key=4b573a5d2cb24167b25d7dedb8511e06-1489154800212-05536-6m6yFq3
+Embodiment
+	Frame
+	Magnet [type]
+Printed/CAD parts

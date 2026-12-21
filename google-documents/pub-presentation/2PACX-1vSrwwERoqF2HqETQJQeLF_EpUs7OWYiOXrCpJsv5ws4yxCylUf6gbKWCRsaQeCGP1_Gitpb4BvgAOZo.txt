@@ -1,0 +1,104 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSrwwERoqF2HqETQJQeLF_EpUs7OWYiOXrCpJsv5ws4yxCylUf6gbKWCRsaQeCGP1_Gitpb4BvgAOZo/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Graphics_and_CAD_Design_Protocol; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Protocol
+
+## slide 1
+Visual Design Icons
+Mar  2, 2026
+
+Visual Design Icons
+
+Incremental Housing CS
+3DP Construction Set (CS)
+CNC CS (torch, lathe mill, 3DP)
+Tractor + Implement CS
+Power Cube CS
+
+Visual Workshop Signage
+
+CAD
+
+AI Collaboratrion
+
+Site Signage
+
+Machine Design
+
+House Design
+
+Applied Civilization Design
+
+Part Library Thumbnails
+
+Website Design
+
+Publishing Icons
+
+Software Drag and Drop Icons
+
+Enterprise Modeling
+
+Workflow / Process Design
+
+Infographics
+
+Viral Videos
+
+Development Template Thumbnail
+
+Backcasting
+
+Development Template Steps - Icons
+
+Use icon-based visual design, where the visual design is converted into CAD by using technically-correct part library
+The potential here is to democratize design
+
+## slide 2
+Visual Design Workflow Meta
+Mar  2, 2026
+
+Meta:
+Part Libraries: Specification or schemas are used with FreeCAD to generate part libraries via compilation into CAD
+Icon Assets: are used in visual-based design
+Uniform, Universal Icon Standard: An icon generation workflow produces icons from  inputs: CAD, pictures, SVG, BMP images and AI converts them to a uniform stylistic:
+OSE Brand Identity - Stylistics are defined in OSE Branding
+Democratization of Production - core outcome of Applied Civilization Lab.
+Value Proposition: anyone can design anything, and can obtain easy access to production capacity - to build a better world. Visual design workflow does this on the design side, yielding technically correct design via the Expertise-Embedded Design Principle.
+Visual Design Workflow: arrange icons in Google Slides, and workflow allows you to produce real FreeCAD design of assemblies or systems from modules. This can be swarmed, as Slides allows wide collaboration.
+Civilization as a Service. We provide open source infrastructures for scalable prosperity
+
+## slide 3
+Visual Design Workflow Test - 1
+Mar  2, 2026
+
+Practical Shakedown of AI-assisted visual design. Such visual design is defined as graphically-facilitated design (pictures or stories) - which actually yields engineered, technically-correct CAD design.
+
+Example: designing a house from wall modules:
+
+1. Generate a part library in FreeCAD using a schema compiled into CAD. Take Wall 1 + Wall 2 - which are 2 wall modules, say one 24” on center studs, other is 16” on center.
+2. Create icons corresponding to the modules, such as Wall 1, Wall 2 as minimal examples.
+3. Using a Google Slides, generate a building of an arbitrary shape, simply by copy and pasting these modules into a Google Slides. First create just a 2 wall house - 2 modules placed next to each other
+a. Drag the wall modules next to each other
+b. Ask Chat to identify them as wall 1 and wall 2, placed next to each other in a straight line.
+c. Ask chat to compile this graphic into a CAD output in FreeCAD.
+i. Big question: does AI recognize spatial order, and can it use spatial orientation in a graphic to inform CAD design?
+ii. Here is the breakthrough: compiling visual instructions into CAD - enabling designers to convert icons into real CAD.
+iii. Icon Compiler - compiles icons into CAD
+4. Once you prove that FreeCAD can recognize the icons, then you can create a 4-wall house, copying and pasting these as needed. You need to define a corner as well.
+5. Generate walls of a house as an example of putting 2 wall modules together
+
+## slide 4
+Visual Design Workflow Test - 2
+Mar  2, 2026
+
+Detailed Steps:
+1. Generate wall schema
+2. Generate wall icon schema
+3. Compile wall schema into FreeCAD
+4. Compile wall icon schema into SVG
+5. Use SVG in Google Slides to design simple 2 walls.
+6. Create a compiler to convert iconic image into technically-correct CAD
+7. Extend to full walls of a house.
+Start with basics that can be replicated easily for practice:
+1. Create wall schema (yaml) and hardcode it within the compiler (python). Use Macro to run the python with embedded schema. This is a simple workflow, no need to save files in FreeCAD directories.
+a. See example: schema, compiler. Note we are embedding parameters in compiler, not standalone yaml schema. But in reality - we have schema, semantic validation, syntactic validation, and finally compilation. There is a schema definition, and a schema instance. There are 2 layers of validation to make this robust and scalable.

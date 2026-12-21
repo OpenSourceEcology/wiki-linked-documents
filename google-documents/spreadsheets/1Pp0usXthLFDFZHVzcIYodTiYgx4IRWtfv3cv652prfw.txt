@@ -1,0 +1,88 @@
+Title: D3D 16" Assemblies
+Source: https://docs.google.com/spreadsheets/d/1Pp0usXthLFDFZHVzcIYodTiYgx4IRWtfv3cv652prfw
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Part_Library
+
+## sheet: RAMPS Version
+ITEM NUMBER	ITEM DESCRIPTION	Purchasing Link	Who?	CAD File Link	Size (k)	Simplification Notes	Simplified CAD File Link	Size (k)	File Build Documentation Video
+ASSEMBLIES + SUBASSEMBLIES	Howto Video
+1.0	x axis	see http://opensourceecology.org/wiki/D3D_Integration	Israel	http://opensourceecology.org/wiki/File:D3D_16_Sub-assembly_X_Axis.fcstd	6500.0	Keep correct dimension of printed pieces (turn them into a block), while removing all details. Get rid of belts. Keep the 2 holes in the carriage piece for the belt and peg. Keep the pegs. Keep a block for the stepper motor, and keep the stepper plug location. Keep the nut catcher holes in motor and idler piece. Keep the rods. Everything else can go. Keep the end stops, but greatly simplified so we know they are there, and we know how far out they reach. This determines our range of motion.	http://opensourceecology.org/wiki/File:D3D_16_Sub-assembly_X_Axis.fcstd	24.0
+2.0	y1 axis		Israel	http://opensourceecology.org/wiki/File:D3D_16_Sub-assembly_Y_Axis_Left.fcstd	6600.0	Same as X axis, but don't keep the nut catcher holes. Add the 2 bolt holes where the X axis connects to y axis.
+3.0	y2 axis		Israel	http://opensourceecology.org/wiki/File:D3D_16_Sub-assembly_Y_Axis_Right.fcstd	6600.0	Same as Y2
+4.0	z axis			http://opensourceecology.org/wiki/File:D3D_16_Sub-assembly_Z_Axis.fcstd	7400.0	Same as Z
+5.0	MK8 extruder assembly with quick mount		Cedric	http://opensourceecology.org/wiki/File:D3D_Extruder.fcstd	3400.0	Just strip all the internal parts and details - just make the dimensions of the extruders correct - but simplify/delete all you can.
+6.0	Prusa i3 MK2 OSE Adapted extruder		Cedric	http://opensourceecology.org/wiki/File:Prusa_i3_mk2_extruder_adapted.fcstd	3200.0	Just strip all the internal parts and details - just make the dimensions of the extruders correct - but simplify/delete all you can.
+7.0	heated bed assembly with heated bed support			http://opensourceecology.org/wiki/File:Heated_bed_06.fcstd	1250.0	Get rid of the wires. Just keep the shape of the platform. Strip details from the bed mounts - but keep the nut catcher holes in the 3d printed piece.
+8.0	cable chain		Ayo - see items 18-21 above			Once we have individual links as above, we can create an even simpler shape for the entire cable chain for use with the Draft Path Array - http://opensourceecology.org/wiki/Draft_Path_Array. Path Array should be used to get any shape of chain - we would want to create an instructional on that.	http://opensourceecology.org/wiki/File:CableChain_Link_Simple.fcstd	61.0
+9.0	controller
+10.0	power supply
+11.0	spool holder assembly with spool	https://www.facebook.com/groups/398759490316633/permalink/648375152021731/
+12.0	frame	?		http://opensourceecology.org/wiki/File:D3D_16_Sub-assembly_Frame.fcstd	15.0
+13.0	PVC frame		Ayo
+14.0	Endstop Subassembly			http://opensourceecology.org/wiki/File:End_Stop_Assembly.fcstd	111.0		http://opensourceecology.org/wiki/File:D3D_End_Stop_Assembly_simplified.fcstd	24.0
+FINAL ASSEMBLY	Howto Video
+1.0	complete machine	DIY		http://opensourceecology.org/wiki/File:D3D_CAD_Assembly.fcstd	29000.0
+2.0	wiring
+EXPLODED PART ANIMATION SOURCE FILES
+	Assembly name	FreeCAD file link		Video Link	Kdenlive File Link		Script Link		Howto Video
+1.0	short idler piece	http://opensourceecology.org/wiki/File:Idler_side_03.fcstd		https://youtu.be/elQsxGo2xZo	http://opensourceecology.org/wiki/File:D3D_Short_Idler_Side_03.kdenlive
+2.0	heatbed support	http://opensourceecology.org/wiki/File:Heated_bed_01.fcstd		https://youtu.be/HbNsdIl6Kp0	http://opensourceecology.org/wiki/File:D3D_Heatbed_support_01.kdenlive
+3.0	heated bed	http://opensourceecology.org/wiki/File:Heated_bed_06.fcstd		https://youtu.be/5m-xtuGvrAU	http://opensourceecology.org/wiki/File:D3D_Heated_bed_01.kdenlive
+4.0
+5.0
+6.0
+7.0
+8.0
+9.0
+10.0
+11.0
+12.0
+LANGUAGE AGNOSTIC INSTRUCTIONAL FILES
+		freecad file link		google doc link	video link				Howto Video
+1.0	Short Idler	http://opensourceecology.org/wiki/File:Axis_Idler_Side_LAI_01.fcstd		https://docs.google.com/presentation/d/195F4q8wCz6bnAqh-EXPE7_NdXODoJu5ShVaLBm9y1TM/edit?usp=sharing
+2.0
+3.0
+4.0
+5.0
+6.0
+7.0
+8.0
+9.0
+10.0
+11.0
+12.0
+## sheet: Original
+QUANTITY NEEDED	ITEM DESCRIPTION	ORDERING LINK 1	2.0	3.0	4.0	5.0	PRICE EA 1	2.0	3.0	4.0	5.0	SUPPLIER SHIPPING	2.0	3.0	4.0	5.0	MOQ SUPPLIER	SUPPLIER PRICE	USAGE PRICE	LEAD TIMES	PREFERRED VENDORS	PREFERRED PART #	WEIGHT EACH (lb)	WEIGHT TOTAL	NOTES
+Actuators
+2.0	M4x40 socket head screw	http://www.hexcrews.com/m4x40-socket-cap-screw.aspx					0.1					0.25					5.0	0.7	0.7
+1.0	Part cooling fan [type: 50mm radial fan]						1.16
+5.0	Stepper motors[type:NEMA17 stepper motor]
+1.0	Extruder MK8	https://www.aliexpress.com/item/3d-printer-nozzle-Accessory-Kit-extruder-MK8-latest-update/32472360691.html?spm=2114.01010208.3.218.Y2gGHa&ws_ab_test=searchweb0_0,searchweb201602_4_10065_10068_433_434_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10119_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10120_10126_6000000_10124,searchweb201603_9,afswitch_1_afChannel,ppcSwitch_2,single_sort_0_price_asc&btsid=fb00d909-4ce5-4151-803d-a80986a3c7d9&algo_expid=1227b62d-0d41-485f-945d-ebea6d8ecac4-29&algo_pvid=1227b62d-0d41-485f-945d-ebea6d8ecac4					17.98
+1.0	Hotend Extruter liner[type:2x4mm bowden tube]	http://s.click.aliexpress.com/e/Eqf6MBA
+1.0	Extruder [type:E3D v6 Jhead with fan and thermistor]	https://www.aliexpress.com/premium/E3D-v6.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161537&SearchText=E3D+v6&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489158301133&sk=V33zzBI&aff_trace_key=cf666c61a0a94cc29a52bbb2ed0ff59b-1489158301133-06983-V33zzBI					5.0
+1.0	Extruder 2[type: MK8 ]	https://www.aliexpress.com/item/2015-3D-printer-latest-MK8-extruder-Makerbot-Prusa-i3-Printhead-full-metal-extrusion-head-single-exturder/32380303211.html?spm=2114.01020208.3.19.xWylRy&s=p&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_433_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10126_10124,searchweb201603_3,afswitch_1,ppcSwitch_3_ppcChannel,single_sort_0_default&btsid=dd8752f0-6219-4e20-8d4f-07093a8b35db					30.6
+1.0	LCD module[type: LCD Controller, character-based version]	https://www.aliexpress.com/premium/ramps-2004.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222154840&SearchText=ramps+2004&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489157302136&sk=yfeEu3r&aff_trace_key=3f1b20a86a5040e3814232055c49e375-1489157302136-07792-yfeEu3r
+1.0	Heated bed [type:Reprap heated bed aluminum ]	https://www.aliexpress.com/premium/heated-bed-aluminum.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161025&SearchText=heated+bed+aluminum&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489157186691&sk=RRVnaMz&aff_trace_key=9b380576c02b433999f8c4886940dfcc-1489157186691-06014-RRVnaMz					6.42
+sub-total							61.26
+Sensors
+1.0	Heated bed temperature sensor	https://www.aliexpress.com/premium/thermistor-100k-cable.html?ltype=wholesale&d=y&origin=y&isViewCP=y&minPrice=&maxPrice=0.6&isBigSale=n&isFreeShip=n&isFavorite=n&isRtl=n&isLocalReturn=n&isMobileExclusive=n&shipCountry=DE&shipFromCountry=&shipCompanies=&SearchText=thermistor+100k+cable&CatId=0&g=y&initiative_id=SB_20170222160809&needQuery=y&tc=ppc&aff_platform=link-c-tool&cpt=1489156206068&sk=nqvJUrN&aff_trace_key=59a840afa8524c1f87af21486ed9896b-1489156206068-07705-nqvJUrN&blanktest=0					0.52
+1.0	Z-probe[type:5V M8 inductive sensor]	https://www.aliexpress.com/premium/5v-m8-inductive.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161220&SearchText=5v+m8+inductive&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489157463609&sk=UnYVZFe&aff_trace_key=4170021dfdb44482873bd03945af3c6e-1489157463609-04908-UnYVZFe
+Wiring
+	Reprap 14pcs wire set						3.05
+Boards/ Power
+2.0	endstops boards [type: ]	https://www.aliexpress.com/premium/reprap-endstop.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170222161143&SearchText=reprap+endstop&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489155181463&sk=aUJURJy&aff_trace_key=fa5699bec097475792834e6caadeb431-1489155181463-06810-aUJURJy					0.68
+1.0	Power supply	https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170310060905&isPremium=y&SearchText=dc12v+20a						20.7
+	MotherBoard [Rambo]	https://www.aliexpress.com/item/Geeetech-Rambo-1-2G-reprap-3d-printer-controller-board-compatible-for-arduino/32240183085.html?spm=2114.01020208.3.1.3DzB52&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_433_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10126_10124,searchweb201603_3,afswitch_1,ppcSwitch_3_ppcChannel,single_sort_0_default&btsid=15bb1255-7407-4fd2-a165-255eced0e52f&algo_expid=4f1622b0-2f7d-4bb4-a4de-b4f6674b7d0e-0&algo_pvid=4f1622b0-2f7d-4bb4-a4de-b4f6674b7d0e					79.99
+Alternative Boards components
+1.0	Main Board [RAMPS1.4]	https://www.aliexpress.com/item/RAMPS-1-4-3D-printer-control-panel-printer-Control-Reprap-MendelPrusa-with-Retail-Box/32716345405.html?spm=2114.01020208.3.17.YhTHGI&s=p&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_433_10136_10137_10138_10060_10062_10056_10055_10054_302_10059_10099_10103_10102_10096_10052_10053_10050_10107_10051_10106_10084_10083_10080_10082_10081_10110_10111_10112_10113_10114_10078_10079_10073_10070_10122_10123_10126_10124,searchweb201603_3,afswitch_1,ppcSwitch_3_ppcChannel,single_sort_0_default&btsid=17912aa6-a2f3-4e34-abc7-9f417cbec4b0					3.69
+1.0	Arduino Mega 2560 clone						7.13
+4.0	Stepper motor drivers[type:A4988 driver]						$0,73
+sub-total							38.46
+Motion
+10.0	X, Y, Z linear bearings: LM8UU bearings						5.7	9.76
+2.0	X, Y belt idlers : GT2-2M 16T idler pulley, 3mm bore						2.48
+2.0	X,Y, belt pulleys GT2-2M 16T pulleys, 5mm bore (set with belt)
+	Flexible couppers	https://www.aliexpress.com/premium/flexible-coupler-5x5x25mm.html?ltype=wholesale&ltype=wholesale&d=y&d=y&origin=y&origin=y&isViewCP=y&isViewCP=y&catId=0&initiative_id=SB_20170304161704&SearchText=flexible+coupler+5x5x25mm&blanktest=0&blanktest=0&tc=ppc&aff_platform=link-c-tool&cpt=1489154800212&sk=6m6yFq3&aff_trace_key=4b573a5d2cb24167b25d7dedb8511e06-1489154800212-05536-6m6yFq3
+Embodiment
+	Frame
+	Magnet [type]
+Printed/CAD parts

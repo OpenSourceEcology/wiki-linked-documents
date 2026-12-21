@@ -1,0 +1,369 @@
+Title: Gasifier Workshop
+Source: https://docs.google.com/presentation/d/1zxfI785rtyjLC4r_dT3ZGrj_aUXKOqSirhRq7artD6s
+Linked from: https://wiki.opensourceecology.org/wiki/Gasifier_Construction_Set_Workshop; https://wiki.opensourceecology.org/wiki/Gasifier_Infographic; https://wiki.opensourceecology.org/wiki/Gasifier_Workshop_Event_Description
+
+Power Cube Gasifier Workshop
+with Dan Hartman
+see OSE Workshops
+Documentation Spreadsheet
+Gasifier Wiki Page 
+Charcoal van. Metal bucket. Openfire. OF on Driveonwood. Charcoal driveonwood. Charcoal Fiat.
+Agenda for Today: 
+Decide on Main Design Points 
+Decide on Scope of Phases Achieved for July 16-17
+Clarity:
+Test-driven design - terative phases
+
+Cyclone Filter
+Removes dust particles from the gas so that the engine receives pure gas.
+Gas Out Pipe
+Gas is fed from the gasifier outlet to the engine intake.
+Exhaust Gas Recirculation
+Controls gasification rate to prevent gasifier from overheating by recirculating a portion of the exhaust gas
+(We can leave the EGR at top conceptually, but in real life, I think this should go in at the bottom with a tee for selecting the fraction of air vs. exhaust gas, so there is a  tee valve for selecing the correct fraction of air and exhaust. Otherwise, we can have one port for EGR and one port for air intake.)
+Charcoal Hopper. The bulk of the gasifier is charcoal storage.
+Gasification Core 
+Charcoal is converted into H2 and CO in the active hot zone.
+(need to show gas out pipe - see diagram on next page. Just a stub would do. Connect it to Gas Intake. Gas intake is a pipe that goes into the air filter of the engine. You can show it located on top - in real life - it is under the engine cover on top )
+Power Cube 
+Universal Power Unit with Gasoline Engine
+Air Port
+Controls the amount of air that the gasifier uses to pyrolize the charcoal.
+Ignition
+Gas production begins with ignition of charcoal. (looks like Air Port)
+Gas Intake Gasifier gas enters through the engine air intake.(Use a tee so that engine can run on gasifier gas or gasoline. For gasoline, gas is shut off, air inlet is opened.
+a charcoal-fueled gasification system that can power engines by using biomass as fuel - here powering the Micro-Tractor
+Gas Feed Tube
+ Flexible delivery tube conveys the gas to the engine (hide it more than I did)
+
+We don’t really need the blower in the diagram - we will probably have one - but let’s keep the infographic simple. 
+
+
+Website Announcement - 1
+Open Source Ecology Gasifier Workshop
+Open Source Gasifier
+Source (needs to increase contrast)
+http://resiliencemovement.com/eng/Energy (CC-BY-SA from author)
+
+
+Website Announcement - 2
+July 16-17, 2015
+Maysville, Missouri, USA
+Build Yourself. Build Your World.
+The Open Source Gasifier workshop is a 2 day event where we will build a charcoal gasifier and a charcoal kiln as a practical solution to power an engine - with wood.  This workshop follows immediately after the open source MicroTractor Workshop, and we will add the gasifier as a compact unit onto the 27 horsepower MicroTrac. 
+The goal of this workshop is to do a rapid, immersive build. Participants will participate in and experience a build of a practical gasifier system to replace gasoline fuel in standard engines. The gasifier runs on locally produced charcoal. To this end, we will break into two parallel teams during this workshop, where we produce both the gasifier - and a continuous charcoal-producing kiln.
+The intent is to demonstrate the practicality of a renewable and CARBON NEGATIVE energy system. Open Source Ecology will be using one half of the charcoal that it produces as biochar to fertilize the soil by providing for the growth of the soil food web - and use the other half to power its agricultural machines.
+This is part of demonstrating a local fuel ecology, where future developments of the charcoal-based system can be used for fueling machines, generating electricity, heating water, cooking, combined heat and power, and rebuilding of soil. We will show how this can be done by using coppiced and pollarded renewable perennial crops such as willow, mulberry, and hazel wood - while increasing the biodiversity and rebuilding the soil.
+
+
+Website Announcement - 3
+Workshop immersion involves concept and practice, and includes crash courses on key elements of fabrication, OSE’s modular design methods, CAD, and documentation. Participants become part of OSE’s design and build process, where we produce open source blueprints for the infrastructures of civilization. This workshop focuses on one of the 50 machines of the Global Village Construction Set – the gasifier burner.
+
+
+
+
+
+Website Announcement - 4
+
+
+
+The first day includes crash courses in welding, torching, and other tool use. The workshop features use of OSE’s open source production machines – including the open source 20-ton hole puncher, ironworker machine, and CNC Torch Table. This workshop is intended for people interested in immersion, hands-on skills training and practical results. This immersion course may be especially useful to people who would like to master their own machines and tools, such that the machines can last a lifetime.
+We are inviting those individuals who are interested in building their own gasifier and charcoal maker – or entrepreneurs interested in starting a business producing charcoal or gasifier-powered MicroTractors. OSE’s goal is to create open, collaborative, ethical enterprise ecosystems. We are particularly interested in developing open Working Teams and Open Source Consortia for bringing regenerative enterprise into the marketplace. We are also inviting dedicated documenters and videographers to participate in documentation.
+The overall workshop is designed for people interested in transitioning from Zero to Maker, and we elco though those with experience will also learn a number of skills. Can’t weld? We’ll give you a crash course. This course assumes no prior skills outside of general body awareness. Some people will be given documentation tasks if appropriate.
+Weekend Workshop (July 16-17): Design, Build, and Get Skills.
+Documentation Track (July 16-17): Document for replicability.
+As a bonus, we are also screening a pre-release of a documentary film on one of OSE’s collaborations – Reversing the Mississippi.
+Have questions? Drop us an email: info at opensourceecology dot org
+
+
+
+Website Announcement - 5
+Instructors
+Dan Hartman is a Java programmer by day and creative builder by night at Dan’s Workshop. He has built a wide range of practical homebrew devices spanning mechanics and electronics - such as running his car on charcoal, a MIG welder gun, and CNC Router, to name a few. He is bringing his experience in gasification and wood heating to this workshop.
+Marcin Jakubowski was trained as a fusion physicist. He left academia right after finishing his Ph.D. to start a farm – in Missouri. For the last 7 years, he has been working on the Global Village Construction Set – a set of enabling tools and machines for building regenerative infrastructures. Marcin is passionate about creating the Open Source Economy – a new operating system for Earth. See Marcin’s bio.
+
+
+
+Website Announcement - 6
+Learning Outcomes
+Design
+Basic design principles of a gasifier
+Basic design principles of continuous charcoal production
+Modular design 
+System integration of gasifier, power generation, water heating, space heating and cooling, oxy-woodgas metal cutting, and grid interconnection
+Workflow from biomass harvest to continuous charcoal gasification power
+Build
+Fundamentals of metal fabrication including MIG welder, plasma cutter, oxyacetylene torch, and angle grinders
+Use of open source CNC Torch Table, Hole Puncher, and Ironworker Machine
+Parallel build techniques
+Reading blueprints
+Collaboration - we will touch on the basics of OSE’s collaborative design practices to foster open collaboration beyond this workshop
+Documentation using realtime video uploads, pictures, and social media
+Realtime data collection
+Creating working teams and Open Consortia for open source design
+Collaborative cloud editing, use of wiki
+FreeCAD documentation basics
+
+
+Website Announcement - 7
+Schedule
+Note: schedule is being refined and may change slightly.
+Day 1 – Introduction , Crash Courses, and Build
+8AM: Workshop Introduction, OSE Presentation, Site Tour
+9:30AM: Introduction to the Gasifier and Charcoal Maker design and  build process. Using FreeCAD for manipulating design, Documentation Procedures, Contributing to OSE Development.
+10:30AM: Break
+11AM: Safety training and workshop introduction
+11:30AM:Crash Courses in workshop + custom fabrication tools training. Welding, torching, grinding, drilling, CNC Torch Table. Making sample parts. Data collection.
+1-2PM: Lunch
+2-5PM: Extreme Build: Breakout into work stations. Parts Inventory and Layout; Pre-cutting; Fabrication
+5-6:30PM: Dinner
+6:30-7:30PM: Quality Control Briefing and Continuing the build.
+7:30-9 PM: Movie Night Bonus – Reversing the Mississippi – a pre-release screening of a documentary on the collaboration and tractor build with OSE and the Our School at Blair Grocery projects.
+
+Day 2 – Build Completion and First Fire
+8AM-Noon: Build continues.
+Noon-1PM: Lunch
+1PM-5PM: Build completion and first runs.
+5-5:30: Workshop Cleanup
+5:30-6:30: Dinner
+6:30-7:30:  Discussion, Feedback, and Closing
+
+Website Announcement - 8
+Registration
+Registration Fee for 2-day Workshop: $250
+Registration Fee for Documentation Track (3 days): $150
+Sponsor another participant: Sponsor $250 to fund attendance of someone who is on the waiting list for financial assistance.
+Discounts for Students and Low Income Individuals: If you are a student or in need, your cost is 50% off for any of the options. If this is still beyond your means, we can consider Work Exchange, where you stay an extra day to help with site preparation and cleanup. You pay a deep discounted rate of $15/day. Email us for details.
+2-for-1 Discounts: Bring a family member or friend with you for free.
+Group Rate: If you can bring a group of 3 or more people including you – we can give you a discount.
+True Fans of OSE: As supporting members of OSE, True Fans receive a 25% discount on all of our workshops – on top of the discounts above. You can sign up as a True Fan now to become eligible for the True Fans discount on future workshops.
+Donate to OSE: We are a nonprofit organization with 501(c)3 status. You can make tax-deductible contributions to us.
+Workshop fee includes workshop tuition. We can pick you up from the airport, Kansas City International (about an hour away). Participants may secure a hotel in Cameron, Missouri, (15 miles away). Participants are also welcome to camp at Factor e Farm. We have a camping location which includes a composting toilet. Showers and a bathroom are located in our main house, HabLab. Meals will be done as a combination of catered dinner and potluck lunch. For lunch – bring your own or bring some to share. OSE will provide continental breakfast and make-your-own sandwiches for lunch. A kitchen is available for basic food preparation. We also have a swimming pool that is open during daylight hours for relaxation.
+
+Website Announcement - 9
+Payment Options: PayPal, Credit Card, Dwolla, Bitcoin, Check, Money Order, or Cash
+Registration for the choices above is found on Eventbrite, but Eventbrite accepts only PayPal or Credit Card. If you would like to pay by other means you can select that option at Eventbrite, but then you have to submit your payment independently of Eventbrite. We accept Dwolla, Bitcoin, Check, Money Order, or Cash. Your registration will be confirmed upon receipt of payment. Please make checks payable to Open Source Ecology. Our mailing address is OSE, 909 SW Willow Rd, Maysville, MO 64469. For mailings, please write “Gasifier Workshop” along with number of days on your instrument of payment.
+Cancellation Policy
+If for any reason you can’t attend a workshop you registered for we will be happy to (a) transfer you credit towards another Gasifier workshop in the future; (b) or equivalent credit towards any other other OSE workshop; (c) substitute the name on your ticket and have a friend take your place.
+Pay with Dwolla
+Dwolla charges lower transaction costs than PayPal. If you are paying by Dwolla, register at Eventbrite and select the Dwolla option, then pay independently via Dwolla (Dwolla is not currently integrated into Eventbrite). Use Open Source Ecology or ops@opensourceecology.org as the Dwolla recipient.
+Pay with Bitcoin
+Bitcoin is a decentralized payment system. You can pay via bitcoin for your particular choice via a bitcoin amount translated by the current bitcoin exchange rate on the day that you register. OSE’s Bitcoin Address is 166yC48RakrZdtsBj36vY9q29CpzknHbxY
+Pay with Paypal / Credit Card
+To pay with paypal/credit card, please use the the Eventbrite form below. Eventbrite charges a 6% fee on top of the ticket price.
+
+Website Announcement - 10
+‘student’ as code for 50% off
+‘workexchange’ as code for $15/day
+$250
+$150
+$500
+$250
+max tickets - 40
+
+
+Design Choices: General
+
+Suggesting a highly modular design
+Even if modules are not used today, think of this as a Gasifier Construction Set that follows OSE Specifications and is part of a Product Ecology:
+Modularity
+Scalability (stackability and multiple units)
+GVCS Product Ecology (think of a Shipping Container Experiment)
+Modules:
+Burn Chamber
+Heat exchange jacket 
+Modern steam power
+Hopper/Auger
+Water Drip
+Systems/GVCS Product Ecology Design needs to conisider other GVCS Machines
+Charcoal generator (not in GVCS)
+Heat exchanger
+Modern Steam Engine
+Solar Concentrator
+Auger and hopper for automatic feed 
+Power Cube
+MicroTractor
+Bulldozer
+MicroCar (probably Aluminum Power Cube)
+
+
+Design Choices: Product Ecology
+
+Stackability
+Modules:
+Burn Chamber
+Heat exchange jacket
+Modular Inlet
+Modular Cyclone
+Modular Filter
+Hopper/Auger for continuous duty operation
+Water Drip Module
+Systems/GVCS Product Ecology Design needs to consider other GVCS Machines
+Charcoal generator (not in GVCS)
+Heat exchanger
+Modern Steam Engine
+Solar Concentrator
+Auger and hopper for automatic feed 
+Power Cube
+MicroTractor
+Bulldozer
+MicroCar (probably Aluminum Power Cube)
+Laimet Screw Chipper
+
+Power Cube
+Gasifier
+Hopper
+Char Maker
+Modern Steam Engine
+Solar Concentrator
+Laimet Screw Chipper
+Heat Exchanger
+Catalytic Burner for Cooking
+Sawmill
+Pelletizer
+
+Design Choices: Modularity of Parts
+Tends to Construction Set Approach  
+
+
+Start with Power Cube
+
+
+
+
+
+
+
+
+Can stack vessels for larger or smaller size, etc:
+Vessel
+
+Cyclone
+Ash
+Air Inlet / EGR
+Fuel Feed
+Gas Feed
+Nozzle
+Heat Exchanger
+Hopper
+Blower
+5 hp cooking
+Stove Application
+Vessel
+
+
+Nozzle
+
+
+Vessel
+
+
+
+
+Vessel
+
+
+Cyclone
+200hp
+
+
+Vessel
+
+
+Vessel
+
+Cyclone
+Ash
+Gas Feed
+Nozzle
+Hopper
+Hopper
+Vessel
+
+Cyclone
+Ash
+Gas Feed
+Nozzle
+Heat Exchanger
+Modern Steam Engine
+Steam Engine
+Application
+Feed Pump
+
+Phases
+Cyclone
+Ash
+Air Inlet / EGR
+Fuel Feed Auger
+Gas Feed
+Heat Exchanger
+Hopper
+1
+Burn Chamber
+
+
+Nozzle
+3
+Blower
+2
+4
+5
+6
+7
+Timing change
+0
+Char Maker
+hopper and burn chamber one and the same, in the Gilmore design
+(I guess an extra tall barrel would give more capacity)
+Simplest case: firebrick + this. Chemistry link. Use soft firebrick. About 1.5x4” in Chevy Lumina Case
+Charcoal Sifting Trommel. And Source.
+Gary Gilmore’s Method.
+
+Burn Chamber
+charcoal falls
+in around firebrick
+charcoal fill
+level
+gas outlet
+burn zone - 18” diameter. Combustion 
+burn zone if air leaks in on side
+
+Design Choices: Geometry
+
+1. Decide on size and location of main gasifier vessel on power cube (i.e.top, left side, rear etc)
+  a. Decide on dust/ash filtration (i.e. Thien baffle or such cyclone) 
+  b. Decide whether gas cooling will be needed. (item 1a usually solves this) - Use Thien baffle
+  c. Decide on hearth design, I'm inclined to use a simple refractory bottom - soft firebrick with tube
+  d. design refill port / pop valve (probably copy the Lumina's design) - Lumina Design. Flat toilet flange + improvements
+
+
+
+Make gasifier its own "cube" that butts up to the power cube, and is a self-contained outdoor cook stove.
+
+Design Choices: Exhaust Gas Recirculation
+
+
+2. Decide on feasibility of EGR (exhaust gas recirculation) or other intake hearth heat abatement - this is reaction rate control?
+  a. EGR takes a little exhaust gas and routes it to the intake, and helps control reaction
+  b. Water drip adds hydrogen to the mix and helps with the timing issue but leaves your charcoal damp - make accommodations for water drip, implement if there’s time
+  c. A water cooled hearth made of cast aluminum can help heat domestic hot water in stationary situations, not applicable to the power cube if it's powering a tractor - suggesting a jacket module with spiral heat exchange coil that can be retrofitted in heater application
+
+
+
+Design Choices: Intake + Start
+3. Engineer intake and mixture control
+   a. simple choke cable with push/pull knob
+   b. simple arduino with RC servo and potentiometer for manual control
+   b. fancy arduino electronic setup with oxygen sensor and fully automatic control
+
+
+
+4. engineer starting draft design (could be part 3a actually, as it always involves the intake)
+   a. Gas outlet shutdown valve to prevent fresh air backflow to gasifier (it causes explosions)
+   b. Draft fan, valve and burner possibly serve dual purpose as cook stove
+   c. draft fan: electric or hand crank
+
+
+Scoping the Workshop
+Make a char maker 
+Simplest Haitian drum method

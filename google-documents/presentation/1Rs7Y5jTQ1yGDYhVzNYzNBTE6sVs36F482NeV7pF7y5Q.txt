@@ -1,0 +1,148 @@
+Title: Wordpress Event Posting
+Source: https://docs.google.com/presentation/d/1Rs7Y5jTQ1yGDYhVzNYzNBTE6sVs36F482NeV7pF7y5Q
+Linked from: https://wiki.opensourceecology.org/wiki/Website_Event_Posting; https://wiki.opensourceecology.org/wiki/Wordpress_Instructions
+
+Wordpress Event Posting
+5 Steps:
+
+Create Eventbrite Announcement
+Event Announcement on Wordpress 
+Countdown of Days on Wordpress Site
+Embed order form
+Change colors of order form 
+Putting Event in Website Menu
+Updating the Upcoming Workshops Section on Workshops Page
+Change Workshops Page
+
+
+Start
+Log in to Wordpress.
+Go to pages, Copy and paste last relevant workshop, such as this. Format should be same.
+At Pages, last workshop will be towards top.
+Create New Page
+Start with New Title, date, and 1 paragraph inspiration
+Continue to Workshop Options
+Continue to Learning Outcomes
+
+Concepts
+
+There is the main post, and Widgets.
+To have widgets appear, we must select 2 column, left navigation in the main post
+Widgets go in sidebars. Menus go on top. 
+Navigation and countdown are widgets
+Widgets are organized by the pages where they appear:
+Widgets 
+
+
+
+Event Announcement on WordPress
+Video - https://www.youtube.com/watch?v=iS0dMVk5OHc
+Copy entry from an old workshop page - use old page as a template. Then format:
+To start a workshop page - under Template on RHS select 2 Column Left Navigation:
+We are editing under Pages; go to Appearance -> Theme Options
+Under Theme Options, go to Sidebar.
+There are various existing Sidebars there, so Add New
+Call it whatever the name - Miracle Orchard Workshop
+Give it an ID, such as mo1 - use only lower case, no spaces
+Do not do Add New, but Save Chages
+New sidebar has been created. Now need to add content
+Go to Widgets, and you’ll see the new Sidebar, Miracle Orchard Workshop
+Content for Sidebar must be added (it’s empty now)
+Drag a Text into the Sidebar
+Copy and paste content from an earlier sample event (Info)- and replace the text with updated links, click automatically create paragraphs
+and then Save. 
+Click done
+1
+2
+3
+
+Day Countdown
+Go Back to workshop Page being edited and on RHS select Primary Sidebar Choice,
+         select the sidebar that we just created and click Update.
+Summary: one place you create sidebar, in another place you add content to it, and in post, you select the sidebar to use.
+Then the Info sidebar appears, so you click on the different 
+links in sidebar to test they work (works only after page is published)
+Now add Countdown. Create a widget, by dragging a text box.
+Do not give the text box a name
+Go to eventbrite, and get embed code for countdown widget
+Under Invite and Promote in Eventbrite it has Widgets. Select 
+Countdown (the last widget)
+Deselect options for countdown: header, logo; rest we want
+Change Text to white and link color to white 
+Click Create Widget in Eventbrite
+Select Widget in Eventbrite, then paste the widget embed
+For order form - create another Widget in Eventbrite
+ Eventbrite likes to insert advertising, so remove that from
+                  the embed code. Remove everything after the iframe except
+                  for the last div.
+Save, then go to post and refresh - and countdown 
+                                    should be there
+
+4
+5
+5.5
+
+Putting Event in Menu 
+Now need to add the Workshop to Navigation, so go to Appearance and Menus
+Under Worskhops-> Menu need to archive past workshops
+Under Menu, click on the old workshop and click Remove
+You need to add the new Workshop
+Make sure you are under Main Menu
+Click on the correct workshop,
+                                                       and add to menu. It will add at the
+                                                       bottom, so you click and drag it
+                                                       up. Remove workshop from the
+                                                       name since it’s already under 
+                                                       workshops. Save Menu.
+                            	     
+6
+
+Change Workshops Page
+Go to Pages list, search for Workshops page
+On workshops page, rearrange workshops to arrange them with most recent at top
+Change dates, links, etc. to make the correct workshop entry
+Click Update, refresh page, and new one should appear
+Past Workshops
+Upcoming
+Workshops
+Edit this Page
+7
+
+Change the Upcoming Workshops List on the Workshops Page Widget
+Copy template text with correct link and description
+8
+
+Go to Create Event - https://www.eventbrite.com/create 
+Eventbrite Announcement 1
+Name of workshop
+Location: 909 SW Willow Rd Maysville MO 64469
+Start and end date
+Event Image: use yellow OSE logo
+Event Description
+
+Appearance - go to the Design tab (afer the Edit tab)
+Eventbrite Announcement
+Choose blue color
+Choose black for Event Title and Header Text
+?
+
+Eventbrite Announcement 2
+Sample Description
+Build Yourself. Build Your World.
+Workshop Description
+
+See full event description and terms at the Open Source Ecology website. Student discounts and work exchange may be available.
+
+
+
+
+Discount Codes
+Discount Codes
+Embed Code - Countdown
+Widgets -> Select Countdown
+
+Embed Code - Countdown
+Widgets -> Select Countdown
+Deselect Eventbrite Header and Event Logo
+Deselect Eventbrite Header and Event Logo
+Select Link Color and Text Color White

@@ -1,0 +1,288 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vStvIoyN2ekYW9jvpvjjyLIzo0xV0bXxDVj2OHjyvaWrTQ8idbs4YdVMZWhEpzcBI8TcaeQBZcDOx-0/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Rubber_Extruder; https://wiki.opensourceecology.org/wiki/Rubber_Printing
+
+## slide 1
+25 mm 12V
+Fan
+
+Design Rationale
+
+Drive cog as close to nozzle as possible, traveling through minimum distance of heat sink
+Dual geared drive like in Bondtech extruder for improved feed
+How to set spacing between gears?
+3x geardown on stepper motor
+Front is exposed to manage filament feed
+Heat break stretches from entry of filament by drive gear to the nozzle
+Heat break is clamped in the heat sink and in the heater block to allow easy attachment of heater block
+Clamping of heat break allows for easy adjustment of heater block angle
+Also allows for easy switching of nozzles
+Also allows for easy service, such as easy replacement of heater cartridge without having to take the enire extruder apart
+-> Goal: nozzle replacement or any service in under a minute of time, and without risk of heat break or nozzle breakage
+Nozzle screws in to Heater Block and bottoms out against the heat break
+
+Drive gear
+
+Drive gear
+
+Clamp-on heater block
+
+Heat Break
+
+Heat
+Sink
+
+25 mm 12V
+Fan
+
+Neckless
+design
+
+In order for this to work, the nozzle must consider leakage: needs threads to butt against heat break
+
+## slide 2
+Concept Using Simple Parts
+
+Use standard short nozzle
+Before that, use a hollew tube
+Tube diameter could be anything, such as starting from 6 or 8 mm stock
+Larger stock is better for heat transfer, but worse for size of heater block required
+
+25 mm 12V
+Fan
+
+Drive gear
+
+Drive gear
+
+Clamp-on heater block
+
+Heat
+Sink
+
+25 mm 12V
+Fan
+
+See detail on the left
+
+Hollow 3mm tube from tube stock
+
+That part is threaded.
+So need a smaller hole there. Needs precise drilled distance. Then can use common nozzles
+
+DIY heater block
+
+Copper Rod - can have integrated nozzle
+
+All clamp screws accessible to make for serviceability
+
+## slide 3
+Complete Hack
+
+Use standard short nozzle
+Before that, use a hollew tube
+Tube diameter could be anything, such as starting from 6 or 8 mm stock
+Larger stock is better for heat transfer, but worse for size of heater block required
+
+## slide 4
+Complete Hack
+
+Use supervolcano nozzle
+Lathe down supervolcano to remove threads - automatically provides a heat break
+If too weak then leave some threads in the heat break section
+Alternatively - use the Supervolcano with threads, and tap the heat sink and heater block - but still slit the sink and heater - so we retain the clamp-on design
+
+## slide 5
+Leakage Solution: Female Nozzle Thread
+
+Leakage in a clamped system can be prevented when there are no gaps or threads in the filament path.
+This is accomplished by using a single Filament Tube from the neck to nozzle
+But - how to attach threaded nozzle to a tube?
+This is accomplished by screwing filament tube into the nozzle
+First, thread the Filament tube, but only at the end
+Nozzle must be female threaded
+Only the tip of the filament tube is threaded
+These do not exist on the marketplace
+Need to thread it yourself
+
+Filament tube
+6 mm (just like regular nozzles)
+
+Only tip of filament tube is threaded
+
+Nozzle is female threaded
+
+Slit in heater block
+
+## slide 6
+Make Your Own Nozzle
+
+Use female 6-1 mm acorn nut
+Drill a small hole
+Thread the Filament Tube prior do drilling out a 3.5 mm inner hole for the filament
+Do it straight, though
+May want to do 3.2 mm through hole using a ⅛” drill bit
+May want a Teflon coat or nickel plate
+
+Filament tube
+6 mm (just like regular nozzles)
+
+Only tip of filament tube is threaded
+
+Nozzle is female threaded
+
+Slit in heater block
+
+## slide 7
+Don’t Make Your Own Nozzle
+
+Aliexpress has it - 1 and 2
+
+## slide 8
+Study of Industry Standards
+
+Link to MK8 extruder
+
+Only tip of filament tube is threaded
+
+## slide 9
+Flexion Extruder
+
+Link to Flexion extruder
+
+Only tip of filament tube is threaded
+
+## slide 10
+Bontech Gears
+
+Bondtech review
+Bondtech Quick Release for tightneting gears
+Bondtech Gears - 8 mm _ $12 each
+Banggood $4
+$9 each
+Extruder
+
+## slide 11
+Minimalistic MK7 - 1.75 mm filament
+
+Thingiverse
+MK7 gear
+Idler bearing
+
+Side Mounted Fan
+
+Front Mounted Fan that Can Pivot out of Way
+Shown in pivoted orientation
+Like William Neal’s.
+
+## slide 12
+Geared Down Nema 17
+
+Amazon $37
+
+pivot
+
+cooling
+
+Thermonuclear Heater Block
+
+## slide 13
+Front-Mounted Fans
+
+Same as last page but fans at front below the drive gears to keep filament hole accessible
+
+Drive gear
+
+Drive gear
+
+Clamp-on heater block
+
+Heat Break
+
+Heat
+Sink
+
+25 mm 12V
+Fan
+
+25 mm 12V
+Fan
+
+## slide 14
+Wade Extruder
+
+Belt geared down on Ebay
+Can have <5 geardown if using a Nema 17 72 oz in motor
+Wade original
+Genealogy
+
+## slide 15
+Planetary Geardown, Compact
+
+Link
+
+## slide 16
+Planetary Geared Extruder for 3 mm Filament
+
+Link
+
+## slide 17
+Arduino
+
+Printing Rubber: Baler Belts
+
+Closed belts on a 1 cubic meter print area
+Easily 10m long belts could be printed if they are folded
+The question is the amount of time
+Nylon reinforcement would be useful
+
+## slide 18
+Geared Down Nema 17 Stepper
+
+Shaft must match off-shelf drive gears
+Stepper must have 4 or 5:1 geardown and 300 oz in
+8mm shaft
+
+Electrical Specification:
+* Part Number: 17HS19-1684S-PG5
+* Holding Torque: 2Nm
+* Rated Current/phase: 1.68A
+* Phase Resistance: 1.65ohms
+* Inductance: 2.8mH+/-20%(1KHz)
+Gearbox Specifications:
+* Gear Ratio: 5.18:1
+* Backlash at No-load:<=1 deg.
+* Max.Permissible Torque: 2Nm(283oz-in)
+* Shaft Maximum Radial Load: 100N
+Physical Specifications:
+* Frame Size: 42 x 42mm
+* Motor Length: 48mm
+* Gearbox Length: 27.3mm
+* Shaft Diameter: 8mm
+* Shaft Length: 20mm
+* D-cut Length: 15mm
+* Lead Length: 500mm
+* Weight: 520g (compared to 350g)
+
+Extruder Gear:
+1. Canada Ebay - 6 days -
+2. Aliexpress - 25 days
+3. Hong Kong - 3 week
+4. Bondtech
+5. 5 mm but can  be bored - Prime
+
+## slide 19
+Making a Hobbed Bolt
+
+Video 1 - grind groove, then spin a tap in a drill press while holding the bolt in bearings
+Video 2 - mill 20 grooves, with a stepper motor indexing jig
+Vid 3 - Beautiful simple jig. Download on Thingiverse.
+Go to Settings -> Subtitles -> Auto Translate
+
+Design Rationale:
+1. Hole for bolt
+2. Hole for tap
+3. Bearings hold bolt and tap
+4. Tap hole is below bolt hole
+5. Turning bolt on top raises the tap to contact bolt
+6. Clever and simple, A+

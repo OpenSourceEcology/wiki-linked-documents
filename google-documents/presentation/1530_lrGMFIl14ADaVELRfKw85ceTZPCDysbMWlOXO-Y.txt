@@ -1,0 +1,127 @@
+Title: Motor Design Guide
+Source: https://docs.google.com/presentation/d/1530_lrGMFIl14ADaVELRfKw85ceTZPCDysbMWlOXO-Y
+Linked from: https://wiki.opensourceecology.org/wiki/Electric_Motor_Design_Guide
+
+Motor Design Guide
+
+How to Design a Motor
+Brushless motors are used for lifetime design, no wearing brushes
+Permanent magnet DC motors - allow magnets to rotate, so you you don’t get wires tangled
+Pancake Motors
+Halbach array motors
+Stepper motors - controlling the amount of rotation. Can a brushless motors with multiple poles act like a stepper motor
+
+OSE Requirements
+
+Scalability
+Modularity
+Arduino control
+Geardowns
+Universaility - not a standard universal motor, but one that can operate as a stepper or as a continuous run motor 
+3D printability 
+Efficiency
+
+How to Design an Electric Motor
+
+Magnets exert a magnetic field
+Wires produce a mangetic field
+Arduino can control magnetic fields in coils to get useful motion
+Efficiency is provided by controllin magnetic field geometry so most of it is spent on useful work as opposed to resistive losses
+
+Good design principles:
+
+Rotor is as light as possible if weight is an issue. Otherwise weight can be high to achieve large torque
+Heat dissipation must be addressed when high torque is needed
+
+Double Sided Axial Motor
+
+Pancake windings, no cores.
+Magnets on 2 discs outside.
+Stackable infinitely
+Scalable
+Stator with coils
+Rotor with magnets
+Rotor with magnets
+Stator with coils
+Rotor with magnets
+Rotor with magnets
+Stator with coils
+Rotor with magnets
+Stator with coils
+Rotor with magnets
+Stator with coils
+Rotor with magnets
+Rotor with magnets
+P=100W is Significant
+7000RPM is too fast
+Heat dissipation is good
+Efficiency?
+
+Lower Speed
+
+
+Axial flux 
+7000RPM is too fast
+2” diameter, 260 g weight
+10” diameter - 5x power?
+Efficiency?
+
+Need to address bending of rotor to stator
+Stator will be ok - we can set up rotors to balance the stator
+But rotors must be stabilized by alternating atrraction/repulsion - one magnet is attracted, next one is repelled so forces balanace out
+Stator with coils
+Rotor with magnets
+Rotor with magnets
+
+
+Rotor between 2 stators
+Pancake
+
+
+Lorentz force vs magnetic attraction
+Calls for no iron core
+
+
+Brushed and brushless
+slotless brushless versions exist
+of some coreless designs do have eddy current losses at high speeds
+More confusion on brushless and coreless
+Axial Flux
+
+Coreless Motor	
+
+
+Is this different
+Has iron core
+
+Coreless slotless with laminations outside
+Radial Flux 
+Coreless Slotless 1
+
+Coreless Slotless 2 
+
+
+Air core linear, slotless rotary
+Axial flux?
+
+No cogging
+Slotted Brushless
+
+Slotless Brushless
+
+
+Highest motor constant (torque/watt^½)
+Cogging 1-5%
+
+Axial Flux BLDC
+
+
+82% efficient -  17W out, 20W in
+Low power at this stage
+
+500W at 2500 RPM, 33V - good
+73% efficient
+Looks like [40] ½” magnets
+Price - $6 magnets
+Includes ESC circuit with 555 timer
+Brushless double-sided axial flux permanent magnet DC

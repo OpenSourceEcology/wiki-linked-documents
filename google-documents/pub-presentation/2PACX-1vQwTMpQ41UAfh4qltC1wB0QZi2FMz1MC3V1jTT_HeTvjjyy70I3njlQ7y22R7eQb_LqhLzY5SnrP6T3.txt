@@ -1,0 +1,206 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQwTMpQ41UAfh4qltC1wB0QZi2FMz1MC3V1jTT_HeTvjjyy70I3njlQ7y22R7eQb_LqhLzY5SnrP6T3/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_D3D_Autosampler
+
+## slide 1
+1 Meter Linear Gantry with 4 kg Toolhead:
+Axis interface to frame
+
+Frame
+
+X
+
+Z
+
+X axis of Gantry
+
+Attachment point at end of X axis
+
+Attachment point at end of X axis
+
+Detail of Frame Attachment:
+1. There are 2 long X axes that attach to the frame. Y axis is hung between the 2 X axes.
+2. Each axis attaches to the frame using 4 bolts. 2 bolts are used at the X minimum location, and 2 bolts are used at the X maximum location.
+3. The bolt pattern is 2 vertical bolt holes, 6 mm, separated by 30 mm center to center distancce
+
+## slide 2
+X, Y, and Z range of motion of 1130, 285, and 240 mm
+
+30 mm
+bolt
+
+18 mm
+bolt
+
+Stepper
+motor
+
+X Axis Notes
+1. See how Motor, Carriage, and Idler pieces are assembled in Video
+2. Nut Catchers not required in in Motor or Idler Pieces
+3. Motor, Carriage, and Idler Pieces are 3d printed
+4. L1 + L2 = 1140 mm (10 mm allowance for end stop)
+5. Rod length must also span the inside of 3d printed pieces, for total rod length of 1280 mm
+6. Depends on where controller is located, 22 ga stepper wires may need to be extended with the 22 ga wire pairs
+
+Motor Piece
+
+Carriage Piece
+
+Idler Piece
+
+L1
+
+L2
+
+30 mm
+bolt
+
+## slide 3
+X Axis BOM
+
+Stepper
+motor
+
+## slide 4
+Y range of Motion  - 285 mm
+
+All bolts
+18 mm
+
+Stepper
+motor
+
+Y Axis Notes
+1. Nut Catchers ARE required inside Motor and Idler Pieces. See idler video. Y axis is connected to the X axes with the nuts in the nutcatchers.
+2. L1 + L2 = 295 mm (10 mm allowance for end stop)
+3. Rod length of 295 + 135 = 430 mm
+4. The m6 x 30 mm bolts go through X axis carriages and into nutcatchers of Y axis
+a. (Motor pieces also has internal nutcatchers)
+
+Motor Piece
+
+Carriage Piece
+
+Idler Piece
+
+L1
+
+L2
+
+Nuts go in nutcatchers
+
+## slide 5
+Y Axis BOM
+
+Stepper
+motor
+
+## slide 6
+Z range of Motion - 240 mm
+
+Stepper
+motor
+
+Z Axis Notes
+
+1. Nut Catchers not required in in Motor or Idler Pieces
+2. Use long idler piece (167 mm total space of 3D printed pieces)
+3. Springs prevent exis from dropping down when power is off
+4. Each of the prings specified allow  2.2” compression distance (0.8” less than 3” spring length)
+5. Use 6” of springs on each rod
+6. Need to add 1.6” to length to accommodate springs = 40 mm
+7. L1 + L2 = 250 mm (10 mm allowance for end stop)
+8. Total rod length of 250 + 167 + 40 = 457 mm - make it 460 mm
+9. Z axis carriage attaches to carriage of Y axis
+
+Motor Piece
+
+Carriage Piece
+
+Idler Piece
+
+L1
+
+L2
+
+## slide 7
+Z Axis BOM
+
+Stepper
+motor
+
+50 mm bolts - attach to carriage of Y axis
+
+## slide 8
+Axis Configuration Concept
+(lengths not to scale)
+
+Spring prevents axis from dropping when power is turned off
+
+Notes
+
+1. Dual axes are used on X, Y, and Z
+2. Carriage pieces of Y and Z axes are fixed to each other
+3. Tool holder is between the 2 idler pieces on the bottom of the Z axis
+
+X
+
+X
+
+X
+
+X
+
+Y
+
+Y
+
+Y
+
+Z
+
+Z
+
+Z
+
+## slide 9
+Z Axis Configuration
+(Not to scale)
+
+X
+
+Z
+
+Spring prevents Z axis from dropping when power is turned off
+
+Y axis
+
+X axis
+
+## slide 10
+Z Axis Configuration (Top View)
+
+X
+
+Y
+
+Tool Holder is located between Z axes for balanced support
+
+## slide 11
+Overall BOM (Link)
+
+Cost: $272 + Rods + 3D printed pieces
+
+## slide 12
+Reference - Axis Dimensions of Motor, Carriage, and Idler 3D Printed Pieces
+
+Long Idler
+
+Carriage
+
+Motor
+
+13
+
+Short Idler

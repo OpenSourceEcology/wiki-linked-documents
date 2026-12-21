@@ -1,0 +1,79 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTqZEZbZtYBv7a6wd9p8nMq3urB3-DnZhqT1WWelVatzI0z4iFjCz6FNG9r-EhrbfLqIt87XVaWIwkE/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Drill_Initial_Design_Research
+
+## slide 1
+https://www.youtube.com/watch?v=0pFq8S_gkBk&t=232s
+
+## slide 2
+2 Sided, 4 screws
+
+https://www.ifixit.com/Guide/Ridgid+Brushless+Drill+Driver+R860054+Reverse+and+Forward+Switch+Replacement/160097
+
+## slide 3
+Dimensions
+
+42 mm
+
+5 mm
+
+12 mm
+
+6 mm
+
+## slide 4
+Links to part listings
+
+https://www.walmart.com/ip/Heavy-Duty-Metal-Gear-Box-Assembly-For-12V-16-8V-21V-Brushless-Lithium-Drills-Electric-Screwdriver-Power-Tool-Parts/19308870218
+
+https://www.walmart.com/ip/Lithium-Electric-Dril-Brushless-Motor-Assembly-21v-12teeth-Control-Board-Brushless-Lithium-Drill-Motor-Assembly/16754811798
+
+## slide 5
+Switch
+
+4mm nubbin on top of switch
+
+~4mm Diameter
+
+12.5mm, pivot to center of nubbin
+
+## slide 6
+Handle
+
+-Bosch Brushless Drill TEARDOWN & Rebuild GSB 18v-50 - Burton Builds
+-length: wires & trigger + battery? Or does the battery just snap on battery snaps on
+-main considerations:
+-enough room for trigger and pcb
+- how to support the PCB inside the handle
+-The battery slides in at the bottom.
+Dimensions
+- distance between PCB and battery:  ~ 5.2cm (horizontal PCB) -6.2cm (vertical PCB)
+- The distance between top of base and top of trigger is 12.4 cm
+- distance between trigger and PCB: ~10.5 cm
+
+https://www.ifixit.com/Guide/Ridgid+Brushless+Drill+Driver+R860054+Reverse+and+Forward+Switch+Replacement/160097
+
+## slide 7
+Drill head sketch
+
+## slide 8
+Clamp
+
+https://www.printables.com/model/303550-customizable-stackable-tubepipe-clamp-updated
+
+https://www.reddit.com/r/3Dprinting/comments/1j2el6f/how_do_i_design_such_a_clamp_in_a_way_that_it/
+
+Nut and bolt  (blue part) combination to avoid having to worry about threading the model and decomposition over time this with also having hose clamps as a backup in case nut and bolts fail
+
+## slide 9
+
+
+## slide 10
+Connector segment draft:
+-idea is to print the halves of the casing for the gearbox and motor as one part
+-motor portion has a greater thickness to allow for the same outer diameter (46 mm)
+-gearbox has opening for part that sticks out (made opening 1 mm tall but I dont remember what the dimensions needed to be) + 2 mm thickness on outside to not make anything too thin
+
+## slide 11
+-part between the motor and gearbox casings simulates a hose clamp (slits all around)
+-diameter gradually increases throughout connector section from 3 to 4 mm

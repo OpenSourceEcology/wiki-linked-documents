@@ -1,0 +1,325 @@
+Title: CNC Torch Table v21.08 Conceptual Design
+Source: https://docs.google.com/presentation/d/18M6Qw-2pqrRgK4g3G3Nkc_5tjLEJcZgKSP9BI0gHOqM
+Linked from: https://wiki.opensourceecology.org/wiki/120_Design_Lessons; https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_v21.08_3D_CAD; https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_v21.08_Conceptual_Design; https://wiki.opensourceecology.org/wiki/Ken_Log
+
+CNC Torch Table Data Collection
+
+
+Tension, backlash, and drive force on carriage
+g
+
+New Carriage Design
+New Belt Tensioner
+Concept - turn belt with a screw after capturing belt in slit of screw
+Moving Belt
+
+
+Belt Tension 1
+Bushing holder
+Bushing holder
+
+Bushing holder
+
+Belt Tension 2
+
+New Carriage - Individual Pieces
+
+
+File
+Split into 2 halves
+g
+
+CNC Torch Automation Pathway 1-3
+Phase 1 - relays on, manual cutting. 12V power supply
+Hard wire relays to always-on position via 12v supply
+Hang torch handle on frame
+Control manually
+Add motion and control manually
+Requires endstops (including Z foldup), bed leveling, new firmware for 4’x4’x6” area
+Add water in bed
+Phase 2 - Gases on permanently, cut using D9 - trigger automatically via post-processing
+Phase 3 - Gases on permanently, cut using D9 -  add ignitor via D8; turn off D8 after ignition
+
+
+Mount X Axis to Y - Bolt Holes
+Ream this larger than thread size. This way, the bolt clamps down and eliminates space, allowing for both bolt strength and clamp force to hold X to Y 
+X axis piece
+Y axis carriage
+
+CNC Torch - Gas Connection
+Bottles
+
+Gas
+Oxygen
+
+CNC Torch - Gas Connection 2
+Photo Album
+Bottles
+
+
+CNC Torch - Gas Connection 3
+Photo Album
+Warming: do not follow diagrams online.
+center hole: cutting oxygen (triggered by lever in torch handle)
+
+CNC Torch - Gas Control
+Use existing DC signal for 1 channel of gas control 
+Use RAMPS D9
+Add 1 more
+2 solenoids can be triggered at once (acetylene + oxygen)
+Since control is automatic, both oxygen and acetylene can be turned on at the same time (unlike manual control, where one has only 2 hands). Thus, only one switch is needed
+This may work out of the box with on-board transistors at D8-D10
+But, is bad design as RAMPS should not be treated as a power-handling device (beyond 2 amps, or with flyback devices such as solenoid switches)
+Thus - use external relays and flyback protection	
+Disabling temp control may not be necessary for temporary loads such as the ignitor
+Simply turn on D10 momentarily in post-processor phase, turn off at end of a line of Gcode.
+For continuous loads such as gas - Since Gcode response time is on the microsecond range, and solenoid response time is on millisecond-scale - the solenoids will not notice and flame stays on if we reset pin 8 or 10 at end of each line
+See more notes on Marlin for generic CNC control
+M42 P44 S1 turns pin 44 on, as an example
+
+Available Pins
+Servo and aux pins appear to be available
+All of Aux 4 is good
+2,4,5,6,7,11,12,13,44,45 and 46 are available
+
+1” Universal Axis - Requirement for Rapid Prototyping - Motor Mount
+
+
+Motors screw on with threading into plastic.
+Can use ⅛” screws, 4 mm bolts 
+Use 3 mm hole for this
+g
+
+2 - 3.5” Rod Separation - For D3D Universal Printability
+
+
+
+g
+
+3 - 5-⅛” separation of Small Holes
+
+
+
+g
+
+Carriage - Multiple Separate Pieces
+
+
+Belt Tension needs to be considered
+Multiple separate bearing holders such as
+Closures exist on bearing holders
+Holes for bearing holders are oversized for adjustability. ⅜” hole for ¼” bolts
+g
+Moving Belt
+
+
+Fixed Belt 1
+
+
+Fixed Belt 2
+
+
+Springs - can grab 1-2 belts or use 3D printed tensioner 
+
+
+
+Belt Tensioner
+Bearing Holder
+Quick Autoparallel
+
+
+
+g
+0.67 radius of bearing hole
+0.55 radius of rod hole
+3.5 rod separation
+
+How to Design a 1” Universal Axis - 120 Design Lessons Day 25
+
+Abstract: We are redesigning the 1” Universal Axis for monolithic design as opposed to clamshell design of the original 5/16” (7.92 mm) Universal Axis. This simplifies the design and reduces part count. We design around existing common parts to make this highly reproducible anywhere in the world. There are 3 Universal Axis pieces: motor side, carriage, and idler. Here are the essential features for a minimum viable product of each of the 3 pieces. We consider generative flexibility of connecting the 1” universal axis to other Universal Axes and to frames - to create many geometries.
+Design Guidelines:
+All bolts accessible
+No hidden nuts as in nut catchers - this is in general replaceable by threading into plastic
+To thread into plastic to connect 2 pieces - make one hole oversize, make second hole undersize
+Maintain maximum symmetry
+Since 3D prints take a long time - optimize for minimum printed material
+Allow for as much different interconnection geometry as possible
+Ex - allow X axis to connect to Y - Y to Z, X to Z, etc etc
+Allow X to X, Y to Y, etc
+Allow horizontal + vertical connection
+For connection - use a uniform grid pattern of holes
+g
+
+Results - MVP
+FIles
+
+5.5” size
+1 Inch Rod
+
+Idler
+FIles
+
+5.5” size
+94.6 mm rod spacing?
+2hr 12 min 
+ 1.2 nozzle 
+20% 92g
+
+
+
+Carriage
+FIles
+
+5.5” size across
+94.6 mm rod spacing?
+
+Next Steps
+FIles
+
+Wire up TB6600
+TB6600 hardware
+Power supply
+wires
+Create attachment of idler to carriage
+Motor side
+Reduce carriage size + put in bearing mounts
+Reduce 9 hr print time
+Add carriage closure
+Add belt cylinder
+Add belt clamp
+Recess bolt heads for 50 mm m6 bolts to get 20 mm of threading
+
+Electronics 1 - Signal Side
+See reference
+
+
+Take D3D Universal Controller
+Remove X driver
+Use available X driver slot
+Extract signal from it
+Pump signal into TB6600
+
+
+Electronics 2 - Power Side
+
+
+Wire up 24V or 12V  power supply 
+Power up TB6600
+Connect large stepper to TB6600
+
+Features of Motor Piece
+Attachment for motor
+Insertion of 1” rods
+Belt throughway
+Attachment to frame (or other axes)
+Set Screw to hold rods
+
+Admissible Parts Determine Dimensions
+Nema 23 Stepper - mounting pattern - square - 2.3” across
+8 mm shaft of stepper
+15 mm pulley, 8 mm shaft (like Stepper)
+Same as rods of 8 mm Universal Axis
+15 mm belt
+¼” or 6 mm fits with thread-in holes
+
+
+g
+
+Features of Carriage Piece
+Bearings insertion - 4 bearings for 1” rods
+Belt throughhole
+Attachment to other axes (but usually not to frame)
+Keep spacing same as other axes
+Belt attachment means
+Carriage closure to keep bearings inside
+g
+Features of Idler Piece
+Motor Piece
+Carriage
+Carriage
+
+Idler to Carriage Connection(X axis idler connecting to 2 Y axis carriages)
+g
+Idler x
+shaft
+MOtor X
+Carriage x
+Carriage y
+Idler x
+shaft
+MOtor X
+Carriage x
+Carriage y
+Carriage y
+Top View
+Top View
+shaft
+shaft
+5.5”
+4.5”
+
+Carriage Detail
+Carriage y
+shaft
+shaft
+5.5”
+4.5”
+bearing
+bearing
+0.125”
+0.5”
+0.375”
+bearing
+bearing
+2.5”
+Diameter = 5.5 mm in CAD
+
+Print Area
+
+CNC Torch Table v21.08 - Review of v19.10
+CAD of v19.10
+g
+Hangs too far down and is thus unstable
+(instability is from torsion of Y axis)
+ v19.10
+https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_v19.10
+Y axis
+X axis
+
+Use a 5 Axis Configuration instead of 4 Axis Configuration
+But - 6 axes is a bit of overkill
+Instead - use 5 axes as on next page
+g
+Good stability with 6 axes as in this CNC circuit mill
+https://wiki.opensourceecology.org/wiki/D3D_CNC_Circuit_Mill
+
+5 Axis Configuration - X, X, Y, Y, Z 
+g
+Good stability with 5 axes. 
+[1] z axis.
+[2] y and x axes.
+Torch head file
+Good stability with 5 axes. 
+[1] z axis.
+[2] y and x axes.
+X axis not shown.
+Y axis
+Y axis
+Z axis
+
+Idler prototyping 
+3hrs 35 min print time
+139g 17.54m filament
+1st iteration
+3hrs 48 min print time
+151g 19.05m filament
+2nd iteration 
+- Added bumps for bolts to hold 1” rods
+
+Carriage prototyping
+6hrs 4mins print time
+232g 29.28m filament
+1st iteration
+3hrs 55mins print time
+151g 19.08m filament
+2nd iteration - reduced height of carriage from 4” down to 2.5”

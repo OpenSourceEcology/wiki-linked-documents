@@ -1,0 +1,235 @@
+Title: 3D Printer Design Guide
+Source: https://docs.google.com/presentation/d/1LPQz4m9IMxhNhfy_-dYv6yeDh_CMFhNUCwvLJ9d80SE
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Design_Guide; https://wiki.opensourceecology.org/wiki/3D_Printer_Metal_Casting
+
+Editor: Marcin Jakubowski 
+Contributors: Michel Dhoore, Emmanouil Karamousadakis, Ruslan Krenzler 
+Attribution: RepRap, Marlin
+
+
+
+
+
+3D Printer Design Manual
+February 15, 2021
+v18.03
+
+Table of contents
+Solving Pressing World Issues and 3D Printing - Applications
+Collaborative, Module-Based Design
+Modules
+Universal Frame
+Universal Axis
+Universal Gearless Extruder
+Scalable Heater Block
+High Temperature Chamber
+Modular Heatbed
+Plastic Shredder
+Filament Maker
+Controller and software including filament width sensing
+Scalability	
+Frame
+Axes
+Heat Bed Calculations
+Multiple print heads
+Shredder
+Filament Maker
+Building-size printers
+Printing in metal
+Printing in ceramics and slurries
+Air filters
+Adding a rotary axis
+Adding a vacuum chamber
+Adding inert atmosphere enclosure
+Tool changer
+Casting with 3D Prints
+Conveyor belt for infinite 3D printing
+
+Plastic Recycling and FIlmant Making
+Plastic types and sources
+Shredding and using pellets
+Making filament
+High Temperature 3D printing
+High Temperature Print Chamber
+Casting applications - glazing
+Metal plastic composite casting
+Applications
+Pipes and vessels
+Plumbing fittings
+Geardowns, pulleys, shafts, belts
+Brushes
+Ball-bearings and bushings
+Construction materials - structural and nonstructural, trim, utilities
+Concrete Printing Techniques - form foundations, free foundations
+Plastic-fiber composites - high pressure tanks
+Rubber goods
+Shoes
+Electric power tools
+Metal-plastic composite structures
+Rubber tracks
+Pneumatic and non-pneumatic wheels
+Calculations
+Printing rates in plastic, metal, and concrete
+Strength calculations
+
+Notes On Using this Guide
+ABOUT: This guide teaches you how to design 3D printer and their infrastructure related to the circular economy. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+COLLABORATION: This is a collaborative effort - we’d be fooling ourselves if we didn’t allow for collaboration on this guide. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org 
+
+TED Talk Link
+
+Introduction to 3D Printing
+3D Printing is a very general concept - it means 3-dimension motion + toolhead to manufacture 3D objects from just about any material imaginable. Hence we can talk about applications to just about any sector of the material economy.
+
+
+First - Get on the Same Page
+
+OSE has a construction set approach
+Start by using the same software - FreeCAD 16. Use either OSE Linux 2 or Appimage
+Download OSE Linux 2 and make a Live USB - so you boot from it instead of your regular operating system
+Or download the Appimage for FreeCAD 16 and run it right
+Critical workflow for OSE so you can collaborate with 1000s of people is:
+Keep a work log on the wiki - you paste all links to what you’re working on
+Use FreeCAD 16 - learn the basic Feature on a Feature exercise
+Get a FreeCAD Badge 
+Learn how to create a Product Development Template. More about OSE Dev Template.
+Learn how to create Part Libraries 
+Lesego exercise: create a D3D Pro 3 South Africa development page on the wiki, and link to your log. Make sure you have FreeCAD 16 ready to use, either as a OSE Linux 2 or appimage.
+
+Scaling Consideratiuons
+
+See 3D Printer Scalability for considerations
+See how to achieve a 1 cubic meter print volume 
+Lesego exercise: create a D3D Pro 3 South Africa development page on the wiki, and link to your log. Make sure you have FreeCAD 16 ready to use, either as a OSE Linux 2 or appimage.
+
+Welcome to D3D - 3D Printer with the Lowest Unique Part Count in the World
+
+This is the world’s only modular 3D printer construction set, which can be used to make many types of machines.  The Universal Axis is the heart of the machine.
+As of 4/18 we built a 3D printer and a CNC circuit mill.
+Low part count means that it’s quicker to build and parts are easier to source
+
+Here we show how to design a 3D printer with 16” frame and a 12” print bed
+Any size up to 24”x24” by any height can be made using 5/16” or 8 mm rods
+For a 36”x36”  print area, axes must be doubled up
+Larger than 36”x36” - 1” rods should be used
+
+Step 1. Create a Frame
+
+Draw a Frame in FreeCAD
+Download 16” frame in FreeCAD.
+Or draw a new frame from scratch.
+Or use the D3D Workbench to generate the frame from PVC
+T-slot may also be used, but it increases part count
+Ultimately, the D3D Workbench may include the PVC and metal frame
+
+Fabrication/Design Rationale:
+Note that the metal frame can be CNC cut including bolt holes for hanging the axes
+Frame is only 1 unique part count + weld or JB Weld or spot weld
+However, if traveling and building 12 of these - the frames would be very heavy. Each frame is 20 lb for ⅛” steel.
+PVC pipe is very light, and easy to source.
+This can be 3D printed - so it is a solution that works for a printer that can build itself.
+PVC can be filled with plaster of paris or cement
+For metal frames, as little as 1” wide frame is acceptable, so that 16”, 14”, and 12”, 10”, 8” frames can be cut, nested from the same material.
+
+Step 2. Insert Axes
+
+Insert Axes
+Download Universal Axis and insert into frame
+Download X axis,  Y  Axis, and Z axis 
+For 16” frame with 12” print bed - place the axis on the outside of the frame so there is more room for motion
+Otherwise, the print head will not reach all of the print bed
+Merge axes into the FreeCAD frame document
+Two Y  Axes hang on the frame horizontally
+X axis hangs between the 2 Y Axes and is connected with a bolt using the nut catchers in the Y axis  
+Two Z axes hang on the frame vertically
+5 Axes Total
+
+
+
+Step 3. Hang the Y1 axis. 
+
+Hang the Y1 axis on the right YZ plane
+Hang it outside the frame
+Motor faces to the Rear 
+Pay attention to the XYZ coordinates so that 
+
+ Y1 
+Rear
+Right
+Left
+Forward
+
+Step 4. Hang the Y2 axis. 
+
+
+Hang the Y2 axis on the opposite side
+Hang it on the outside of the frame
+Hang it on the same plane - the YZ plane  as the Y1 axis
+Motor also faces to t
+
+ Y2 
+ Y1 
+
+Step 5. Hang the Z1 axis
+
+
+Hang t
+
+Step 6. Hang the Z2 axis
+
+
+Hang t
+
+Step 7. 
+Attach the extruder on the X axis
+
+
+Extruder faces to the rear
+
+Step 8. 
+Attach the heated bed 
+
+Wires of heat bed point left
+
+Step 9. Verify Range of XY Motion
+
+This is the critical step.
+This determines whether the entire print bed will be used
+Extruder must be able to reach all corners of bed
+If extruder does not reach, then:
+Move the location of the bed (if possible)
+Use spacers on the Y axis mounts to remount Y axes to allow for an increased range of X motion
+Move the mounting points of the Y axes in the Y direction to increase the range of Y motion
+Determine that the range of motion spans the entire range of the print bed - or as close to that as possible
+Verify that te
+
+Plastic Casting
+Concept: Using nichrome heaters for heat beds that go up to 1000F with enclosed, high-temperature heat chambers with continuous operation up to 400F,  we can extrude plastics onto a higher-temperature heat-bed such that the plastic remains molten and thus produces a flat sheet. This can also be done with forms, such that a metal or other form can be used to shape a cast in plastic.
+
+Automated ZA Alloy Metal Casting 3D Printer
+Concept: 3D prints can be used as forms for casting. The 3D print is cased with casting material such as casting cement or green sand and is them melted out, and then filled with molten metal to create a casting in low temperature alloys such as aluminum, zinc, or Zinc-Aluminum (ZA) alloys. If this is automated, a highly valuable process is created. First, object is 3D printed in a container. 2. Plaster of Paris is poured. 3. Mold is burned out by melting through a weephole in base of container. Or is burned out like Lost-Wax casting. Print-fill-cast is automated. Person just removes the part from plaster of paris. 
+3D Printed object with sprues
+Container
+Cast material slurry nozzle for casting mold,  and baking soda pour to free object from plaster of paris.
+High T Chamber
+500C
+Plaster of Paris prep mixing chamber.
+ZA alloy pour
+3D print head parks out of the way
+Weep Hole for Plastic in bottom of container so plastic is melted out. ZA cannot squeeze out because it will solidify before squeezing out. Length of weep hole channel is determined by type of casting made. Mold is kept at 350, or below the melt temp of ZA alloy.

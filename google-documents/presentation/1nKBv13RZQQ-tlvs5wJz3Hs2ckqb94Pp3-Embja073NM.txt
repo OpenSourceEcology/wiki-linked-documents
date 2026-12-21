@@ -1,0 +1,122 @@
+Title: OSE Garden Tractor
+Source: https://docs.google.com/presentation/d/1nKBv13RZQQ-tlvs5wJz3Hs2ckqb94Pp3-Embja073NM
+Linked from: https://wiki.opensourceecology.org/wiki/Garden_Tractor
+
+Multipurpose Garden Tractor
+Download
+SWOT:
+S: Consists of Power Cube, Rotors, Clamps, Tracks, Sprockets - all are available already
+O: Develop in Sketchup, porting to FreeCAD as progress moves along.
+T: Avoid risky developments - do simple, proven components with low risk.
+Add a cab over the rotors, but between tracks
+Work out proper loader arm geometry + use flexible loader arm geometry
+Add 3 point hitch to back
+Add Universal Implement Bar to back
+Build Universal Quick Attach Plate
+1
+Sprocket w/ Clamps
+Track
+Platform
+Tensioner
+Idler Mounts
+Power Cube
+2
+3
+Sprocket
+4
+5
+6
+Add Sprung Keyline Plow
+Add Modular aggressive treads (every 4th pad)
+6
+7
+
+Basic Collaboration Architecture Methodology and Strategy for Prototyping Heavy Machinery:
+Metalevel 
+Identify Immediate Needs
+Create RP Strategy with FreeCAD + Collab Architecture
+Identify SMEs for longer term, harder dev such as oxyhydrogen
+Define Weekly Build Schedule
+Define Weekly Build Schedule
+Recruit Machine Build EIR
+
+Basic Collaboration Architecture Methodology and Strategy for Prototyping Heavy Machinery 
+Requirements
+Admissible Parts
+Design Guides
+Wiki Infobox Template
+SWOT:
+Includes documentation (wiki infobox) and versioning
+Rapid Prototypying via CNC
+Threat: ambitious schedule
+Opportunity: mastering the Systems Engineering Breakdown to achieve optimal Depth of Modularity allows the ambitious schedule to be realized
+FreeCAD Part Library
+FreeCAD Design
+CAM Files
+Weekly Build Schedule - 40 Weeks  
+Design Sprints
+Master’s Student
+Identify Immediate Needs + Priorities + Sequencing
+Process Manager Training
+Tractor Build Workshop - Nov. 12, 2016
+Chicken Enterprise Immersion Workshop, Nov. 4
+OBI Builds 
+(Nov 6, Sep. 1, Oct 1)
+3DP Scale Models
+Laser Cut Models
+CNC Torch Table Build Workshop
+CEB Press Build Workshops 
+(1, 2, 3)
+
+Priorities and Sequencing 
+Universal Rotor
+Base Frame
+Power Cube
+Tracks
+Clamp Sprocket
+Track Tensioner
+Tracks
+Idlers
+Idlers
+Universal Rotor
+Clamp Sprocket
+Hydraulic Controls
+Base Tractor
+28 hp
+6300 lb drive torque at 2500 PSI - 2 driven tracks
+low speed - with one power cube, 7 gpm = 36 rpm from [25 gpm @ 130 RPM]. 36 rpm at 5” track surface = 5652 feet per hour = . To plant 12,000 hazelnuts at 2’ spacing would thus take 4 hours: acceptable. 3 person team one person 
+3600 rpm @ 1.0 cu in pump = 15.8 gpm (how long will pump last if it’s 3200 rpm max, and engine is 3600?)
+2-speed - parallel valve; series valve; and 2 speed patent
+3
+1
+2
+4
+5
+6
+7
+8
+1
+2
+3
+4
+8
+6
+Parallel Cylinder valve
+Series Cylinder valve
+Motor
+Motor
+Tank
+Selector Valve
+
+Known Bugs - These should Go on the Fix Roadmap
+Known Power Cube Bugs:
+Pump too low RPM (3200)
+Fuel priming issue is persistent
+Quick attach hydraulic pump should be used - 1500 PSI vs 2500 PSI operation for speed - gives 1.7x the speed, and 4200 lb torque (acceptable torque)
+Bolting Conflicts
+Gasifier system needs upgrade
+Control system for series and parallel drive needs to be robustified
+Tracks Bugs
+Wear on idler sides needs to be addressed - perhaps sprocketed idlers
+Controls
+Design series or parallel circuit for speed.

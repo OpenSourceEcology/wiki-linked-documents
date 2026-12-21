@@ -1,0 +1,29 @@
+Title: Radiator Sourcing
+Source: https://spreadsheets.google.com/ccc?key=0Ani3apcWYfzDdGhGblBJczdZTVBHVi1GdzduVkotQlE
+Linked from: https://wiki.opensourceecology.org/wiki/Wood_Stove_with_Heat_Exchanger
+
+## sheet: Radiators
+	Price	Price per BTU	Dimensions	Heating BTU/h	Material	Connect Size (in)	Connection Location	Notes
+http://ecomfort.com/products/biasi-b1216-eco-flat-panel-hot-water-steel-hydronic-radiator-12h-x-16l-1705-btu/3006?utm_source=adwordsfroogle&utm_medium=product_search&utm_campaign=adwordsfroogle&utm_content=3006&gclid=CJOq6qGDpLICFahFMgodnjgAnw	168.0	0.09853372434	12"H x 16"L X 5-1/4"D	1705.0	Steel	0.5	Side bottom
+http://www.pexsupply.com/Runtal-UF-4-72-12-x-72-6-ft-Baseboard-Radiator-5580-BTUH-6019000-p	504.0	0.09032258065	12"H x 72"L x 1.625"	5580.0	Steel	0.5	Multiple	Uniform fittings allow radiator to be piped 8 different ways. Continuous Mounting eliminates need for backing. Can accomodate monoflo
+http://www.pexsupply.com/Runtal-UF-2-72-6-x-72-6-ft-Baseboard-Radiator-3600-BTUH-5988000-p	371.0	0.1030555556	6"H x 72"L x 1.625"	3600.0	Steel	0.5	Multiple	Uniform fittings allow radiator to be piped 8 different ways. Continuous Mounting eliminates need for backing. Can accomodate monoflo
+http://www.pexsupply.com/Runtal-UF-2-108-6-x-108-9-ft-Baseboard-Radiator-5400-BTUH-5992000-p	427.0	0.07907407407	6"H x 108"L x 1.625	5400.0	Steel	0.5	Multiple	Uniform fittings allow radiator to be piped 8 different ways. Continuous Mounting eliminates need for backing. Can accomodate monoflo
+http://www.pexsupply.com/Runtal-UF-2-60-9007-6-x-60-5-ft-Baseboard-Radiator-3000-BTUH-in-Runtal-Steel	352.0	0.1173333333	6"H x 60"L x 1.625"	3000.0	Steel	0.5	Multiple	Uniform fittings allow radiator to be piped 8 different ways. Continuous Mounting eliminates need for backing. Can accomodate monoflo
+## sheet: BUThr Rough Calculations
+MONOFLO SYSTEMS	http://www.comfort-calc.net/monoflo_system.html
+BTU Calculation Parameters
+Cubic Volume * .133 * Temp Chg.
+Avg Low	0.0
+Min Desired Temp	70.0
+Temp Chg.	70.0
+Good Insulation Factor	0.15
+Calc Coefficient	0.133
+BTU Needs by Room	Cubic Volume	BTU Requirement	With Insulative Bonus
+South Right Room 1	1080	10054.8	8546.58
+South Right Room 2	640	5958.4	5064.64
+South Right Room 3	640	5958.4	5064.64
+South Right Room 4	1280	11916.8	10129.28
+South Left Room 1	910	8472.1	7201.285
+South Left Room 2 (BR)	1092	10166.52	8641.542
+South Left Room 3	1232	11469.92	9749.432
+54397.399	Total BTU

@@ -1,0 +1,47 @@
+Title: Insulation Energy SavingsUni - 450 Watt Bed
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vRWKrznSaWAE5p7XSHLAFr6nLuT6A0L6wWuNPYgBHO5ILn16mmccKVL0Nucjn1ZSPCYG95Q-Ih5yl8z/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Energy_Use
+
+## sheet: Sheet1
+Uninsulated
+100C			duty cycle
+on time	off time	off duration (s)	on duration (s)
+0.08055555555555556	0.1	92.0	29.0
+0.1638888888888889	0.17847222222222223	77.0	23.0
+0.23194444444444445	0.25	85.0	26.0
+0.3090277777777778	0.325	83.0	23.0
+0.38263888888888886	0.4	25.0
+0.12986111111111112	0.14722222222222223	83.0	25.0
+0.2048611111111111	0.22291666666666668	26.0
+	avg:	84	25.28571429	0.231372549	uninsulated duty cycle	104 W average (if 450W heater)
+178C
+32.0	44.0
+31.0	46.0
+31.0	45.0
+31.0	39.0
+31.0	45.0
+31.0	40.0
+30.0	45.0
+31.0	41.0
+avg	31	43.125	0.5817875211	uninsulated duty cycle	261 W average
+Insulated
+100C
+119.0	20.0
+114.0	20.0
+113.0	21.0
+113.0	21.0
+113.0	20.0
+113.0	20.0
+114.1666667	20.33333333	0.1503759398	insulated duty cycle	30% less	68 W average	saves 36 W on average
+178C
+62.0	30.0
+64.0	30.0
+57.0	25.0
+51.0	31.0
+56.0	32.0
+57.0	30.0
+62.0	30.0
+58.0	30.0
+60.0	28.0
+56.0	31.0
+58.3	29.7	0.3375	insulated duty cycle	41% less	153 W average	saves 108 W on average

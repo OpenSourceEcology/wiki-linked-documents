@@ -1,0 +1,32 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTn8CIFIGcUtzPkoC3-9EmTiszNKbWSemVQGdrIIyZOW8Rw_OduNsHMp3lP79md_balrg5nnnA6NQoY/pub
+Linked from: https://wiki.opensourceecology.org/wiki/FreeCad_+_SweetHome3D_+_Blender_Interoperability
+
+## slide 1
+Scaling in Blender
+
+Import From Sweet Home
+Weird scale in Sweet Home by default, loads a sink as about 2” wide
+Solution: scale it in Blender?
+Yes.
+Make sure that in SweetHome3D, you work at the 0,0 location - as location is imported in obj files.
+But, scaling too much in Blender (could do it 6x) before object would not fit any more. How to increase scale of what fits?
+Don’t know.
+But, even if you can’t see the full object, that object is scaled.
+Go to FIle->Export-> OBJ and you are good to go. Now what is the desired scale factor between Sweet Home and Blender?
+
+Object Properties
+
+Select the sink
+
+20x larger
+
+Original export from SweetHome3D
+
+## slide 2
+Notes
+
+Sink converted back to solid.
+However, solid is 800k, while STL or OBJ is only 32k in the correct size
+
+Conclusion: scaling works, but need to keep it as a mesh file so file size is low.

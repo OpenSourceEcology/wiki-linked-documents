@@ -1,0 +1,338 @@
+Title: Joe's D3D Pro build Manual
+Source: https://docs.google.com/presentation/d/1E8S8OIMtwHDiSvkiEOu2gkIu53aaHULApXQB331OgSU
+Linked from: https://wiki.opensourceecology.org/wiki/Joe_Log
+
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck 
+
+
+
+
+Version:
+Date:
+D3D Pro - Build Manual
+v1.0
+February 11, 2020
+Open Source Ecology Production Manual Series
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Table of contents
+Prelude: Notes on Using this Guide
+
+Introduction + Basic Procedure
+Build Instructions
+Bill of Materials
+Tools
+Cut + Prepare List
+Weld List
+Finish Checklist
+First Run
+Troubleshooting and Repair
+
+
+Appendix
+
+
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Chapter 5
+Chapter 6
+Chapter 7
+
+
+Notes On Using this Guide
+ABOUT: This guide - the D3D Pro  Build Guide- is part of a production manual series for the  50 Global Village Construction Set machines. The intended audience is people interested in producing kits, running immersion build workshops based on this kit, and anyone else interested in collaborative, open source production.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org 
+
+TED Talk Link
+
+The D3D Pro is a production printer with an 8” insulated, heated bed.
+This manual walks a builder through the build process. This builds on the Manual from 2018.
+Building the kit involves:
+Assembling the Frame
+Steel Anglle - 1.5”x1/8”
+3D Printed Corners
+Plain
+Top ones - mount axes to them
+Top corners are mirror images - 2 left, 2 right
+Assemble frame by sticking metal angle into the 3D printed pieces
+Draw a line 1.5” away from end of angle
+Use a rubber mallet or wood block and a hammer to 
+General procedure:
+Make bottom
+Make 2 opposite sides
+Then connect them
+Make top
+Insert vericals after top and bottom
+Assembling Axes - 
+Cutting PEI to size
+Painting the frame
+Cutting insulation material
+Preparing all wiring - extruder, bed, endstops
+Testing the controller with endstops, motors, heatbed SSR
+Link to Product Page
+Picture
+Front
+Back
+Y1
+Y2
+Z1
+Z2
+Introduction 
+How to build a D3D Pro from Kit. See wiki page for CAD files.
+
+X
+
+Build Base
+Build each opposite side
+Connect 2 members between 2 sides
+Build the top
+Put vertical members last 
+Link to Product Page
+Frame Build Order 
+Follow this frame build procedure
+
+
+Build motor piece
+Put pulley on the motor shaft
+Attach motor with 4 screws
+Build the Carriage Piece -
+Slip in 4 bearings
+Mount closure of carriage piece
+Build the Ideler piece
+Mount the 2 flanged bearing  halves on a m6x18 screw
+Take 3 pieces, insert the rods
+Set screw the rods down
+Wind belt through.
+Don’t need to fix belt until final mounting on frame
+Axis Build Order
+General guidelines
+Build manual from 2018
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+See playlist from old version
+
+See LAIs 
+Study idler assembly
+Study assembly of carriage
+Study assembly of motor piece
+Study assembly of idler to rods. Nuts are needed inside for the Z axis, but not for the Extruder Axis.
+Study final assembly of one axis.
+Build - Axes 
+How to build D3D Pro axes.
+See Universal Axis.
+
+
+2. Gantry Orientation
+Main motion system
+
+The gantry is the main motion system of the 3D printer, which moves the 3D print head in the X and Y direction. The print bed moves slowly up and down. See CAD of Gantry
+To build... pay to orientation:
+Looking from the front:
+Y1 is on the left
+Y2 is on the right
+Z1 is facing you
+Z2 is on the back facing away
+X spans between Y1 and Y2
+X is on left 
+Y1 Motor
+Extruder Motor
+Back
+17.5” rods are X rods
+Rods:
+[4] 13" verticals
+[6] 17.5" X and Y
+[3] 14" for spool holder
+17.5” rods - Y
+Auto Parallel Piece
+Idler
+idler
+Carriage
+
+2. Gantry Detail 1 - X Axis to Y1 Connection
+Main motion system
+
+X Motor Piece to Y1 Axis connection
+
+New piece as in conference call.
+
+
+Y1 Axis
+X Axis
+X Axis
+X Motor
+X Motor
+
+2. Gantry Detail 2 - X Axis to Y2 Connection
+Main motion system
+
+Motor Piece to Y2 Axis connection
+Idler Piece
+Half-carriage Piece (allows rods to slip in and out for auto-paralleling of Y1 and Y2) (Auto Parallel Piece)
+Y2 Carriage
+Half
+Y2 Axis
+
+2. Gantry Detail 1 - X Axis to Y1 Connection
+Main motion system
+
+X Motor Piece to Y1 Axis connection
+
+
+Y1 Axis
+X Axis
+X Axis
+X Motor
+
+2. Wire routing detail from X and Y to control panel
+Main motion system
+
+Motor Piece to Y2 Axis connection
+X Motor
+Y1 Motor
+Y1 Carriage
+Y1 Idler
+Extruder Wires
+X Axis Wires
+
+2. Motor, Bed Holder, Z Rod Detail
+Main motion system
+
+Y1 Motor
+X Motor
+Z2 Motor
+X Motor
+ExtruderMotor
+Bed Holder
+(Link)
+Z Carriage
+Y1 Motor
+Z2 
+Motor
+Y2 
+Motor
+Note small break in rod:  the Z2 Rod goes in half way into Z2 motor piece, the top part is a separate spool holder rod
+
+2. Connection to Frame
+Main motion system
+
+....
+Y axis connection to frame: The corner pieces have holes
+Use the 30mm bolts to connect these
+Note that most bolts are 18 mm long - they make the actual axis parts
+Z axis connection to frame: uses snap-on connection: 
+Back
+Slip spool holder in there
+Z connection to bed
+
+2. X axis to Y axis connection
+Main motion system
+
+....
+Y axis connection to frame: The corner pieces have holes
+Use the 30mm bolts to connect these
+Note that most bolts are 18 mm long - they make the actual axis parts
+Z axis connection to frame: uses snap-on connection: 
+Back
+Auto Parallel Piece
+
+William’s Build Guide
+DIY Collaboration
+
+Take picture
+Irvin’s Build Guide
+Endstops
+
+Y1
+Y2
+                                                    X
+
+Wiring
+Diagram
+
+See wiring manual
+Needs proper stripping
+
+Bent capacitors are ok.
+Ship heat sinks unattached - they come off too easilly in transport.
+
+Heater Build - Understand the Anatomy of the Heater Element
+See FB post picture stream
+
+Core - (under sleeve) consists of 4’ fiberglass sleeve core
+
+D3D Pro Startup Procedure
+
+Plug in all the wires
+Plug in 6 stepper motors
+Plug is 3 endstops
+Plug in thermistor for bed and heater
+Connect 5V to RAMPS
+Connect 5V to bed heater signal
+Connect bed heater signal to Solid State Relay (SSR)
+Connect heat bed through SSR
+Connect 120V to power supply
+Connect 24V to RAMPS
+Connect blower, fan, and heater
+Connect LCD
+Connect power to GFCI
+Reset the GFCI - and this powers the system on
+Check that LCD turns on and thermistors are reading room temperature for bed and heater
+Check whether the fan turns on. Blower should remain off.
+Check whether Z probe light turns on when a metal object is placed by the probe
+With all this done - you have verified that Z probe, fan, and thermistors are functioning
+Go into Menu and Control and turn on the extruder heater
+Observe if temperature of extruder rises. Set temp to 230C.
+Observe if Move Axis -> Extruder is working, such that extruder extrudes (not retracts) when positive extrusion is selected.
+Go into menu, and do Prepare-> Home Axes. This tests motion and endstops
+Keep hand on reset button, and observer for correct motion. Correct motion means motion towards endstops
+If motion is reversed, click reset and reverse Dupont connector. Try again. Shake down the X, Y, and Z in this manner
+After motion is correct, you are ready for the first print.
+Upload a file to the SD card, and do a test print
+Upon first print, go to Menu->Tune->Babystepping Correction
+Correct the first layer height. Touch the print, and observe whether it is more or less flat with the surface. You can do a tactile test or visual inspection for layer height
+Go into Control->Motion->Z-Offset  - adjust Z offset by value of babystepping
+Go into Control->Motion->Save Settings
+You’re done! Finish print and observe result - such as flatness of first layer (no lines visible, it’s smooth against the print bed)>
++
+-
+->

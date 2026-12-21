@@ -1,0 +1,127 @@
+Title: 5day_training_permaculture.odt
+Source: https://docs.google.com/document/d/1kDihJo4rYTBopsF3YshcyXer6OqztfG0qkEO7GwDBdo
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Site_Design_and_GIS_Workshop; https://wiki.opensourceecology.org/wiki/Open_Source_Farm_Design_Workshop
+
+﻿Open source site design using GIS and remote sensing data
+
+
+Spatial Ecology - registered as a corporation, charter number, address. Agreement from U. to do special jobs.
+Invitation as a tourist. Donation to not for profit.
+Training trainers.
+Assoc Research Fellow, ESI - Envi & Sust Institute. Full time, but a possibility of other activity. Trainings are allowed. Stefano is doing 2 workshops this year. Everything is open source. Typically 5 day course, $400 Euro. In Italy - 60 people wanted - 30 limit.  https://www.exeter.ac.uk/esi/people/casalegno/ 
+
+
+July 18-22, 2015
+
+
+Day 1 8-5 - Intro to GIS and Site Design
+Morning
+* OSE Introduciton
+* Intro to OSGeoLive
+   *  Linux environment - OSGeoLive. Runs in Virtual Machine.  Virtualbox.
+   * Any issues for install? Guide people before the workshop. 20-30GB of space. 
+* Intro to GIS and Qgis - OSE-Specific Tutorial
+   * Plugins in Qgis
+Afternoon
+* Usage exercise - getting everything running
+* GIS Planning
+   * Raster vector data format and manipulation
+   * data filtering and harmonization (projections, clipping, mask).
+   * Map editings
+   * GRASS functions in QGIS
+   * QGIS cloud
+* Intro to Site Planning - webcast or presence of landscape architecture SMEs
+   * John Motloch ?
+Darren Dougherty, Permaculture ?
+Day 2 - Accessing Available Data and Collecting Site Data (Trees, etc)
+
+
+Morning
+On the FIELD: The Land Meets GIS - data collection and input into GIS
+* Online DATA acquisition: Remote Sensing Data + Open Access Data Repositories
+   * Lidar Digital Elevation Model (DEM), 
+   * Climatic data: Worldclim, XXX USA datasets. (rainfall per month)
+   * Open street map and other auxiliary data.
+   * Geology, soil maps / landcover, vegetation maps.
+* Usage exercise - importing a data set
+Afternoon
+   * GPS - Field data acquisition
+   * Sample in the field / upload data into GIS (example tree species - garden mapping).
+   * Tree Maping
+   * Other
+* Usage exercise - collation of data and input
+   * Crash Design for Factor e Farm - Baseline Composite Layers Map
+   * From input data to decision making and site planning. Data overlay, map creation, simple queries.
+Day 3 - Data Modelling
+* Earth Works - Permaculture Design - How to Reshape land to Retain all Moisture on Site: 
+   * Data required:
+      * Personal weather station?
+      * Topography
+         * ->Slope
+      * Surface water
+         * ->Water accumulation for water catchment ponds
+      * Subsurface water
+      * Soil properties
+* BASIC GIS for site planning - extract knowledge from geo-data to deliver actionable results
+   * DATA MODELLING - process data to acquire key layers 
+      * Raster to vector conversion and data manipulation
+      * Raster data manipulation
+      * Digital Elevation Model data processing
+         * Contour Maps: From dem to isoline r.contour and detection
+         * Slope and slope direction maps: r.slope.aspect
+         * Ponds & Streams: Hydrological modelling : r.watershed r.hazard.flods (Water accumulation /  Flow direction / flood risk areas).
+         * Soil erosion risk modelling: r.sim.sedimen
+Afternoon
+         * My Topsoil Carbon Mapping 
+         * Field Data acquisition (GPS / organic matter / soil water retention capacity / soil structure).
+            * Specific data: 1. inches of topsoil baseline; 2. Water infiltration (design this test for locations + methods) 3. Jar test - caly/sand/silt
+         * Point - surface interpolation methods (splines/ modeling algorithm).
+
+
+
+Day 4 - Interpretation & Application of Data to a Site Plan: Earthworks, Plantins, Roads, Buildings
+Morning
+FARM MONITORING - Climate data / microclimate modelling  TO BE CONFIRMED
+
+
+   * Point to surface methods for microclimate mapping v.surf.bspline / v.surf.idw
+   * Personal weather stations data and GIS.
+   * minimum/maximum temp (r.mapcalc frost risk mapping, heat zones, potential evapotranspiration ).
+   * Wind maps ( r.ros wind direction / max speed / dominant wind)
+Afternoon
+Laying out Keyline Plowing Plan, Treelines, Pastures, Irrigation Tubing, Ponds, Berms, other Earthworks
+FARM PLANNING - LANDSCAPE MODELLING
+                        Data model integration r.mapcalc
+                        Scenario maps
+* Contour Planting - pattern simulations v.mkgrid v.buffer
+                        Animated time series and 3d Modeling http://grasswiki.osgeo.org/wiki/LIDAR
+* Advanced Design - Requirements and
+* Develop More Data Layers
+Day 5
+Morning - integrate the plan
+* Criteria Setting for FeF Long Term Vision
+* Finalize Plan
+   * Map generation - print maps out
+      * Generate different plan options - 4-5 people per group - propose 
+Afternoon - Presentations
+Laying out Keyline Plowing Plan, Treelines, Pastures, Irrigation Tubing, Ponds, Berms, other Earthworks
+FARM PLANNING - LANDSCAPE MODELLING
+                        Data model integration r.mapcalc
+                        Scenario maps
+* Contour Planting - pattern simulations v.mkgrid v.buffer
+                        Animated time series and 3d Modeling http://grasswiki.osgeo.org/wiki/LIDAR
+* Advanced Design - Requirements and
+* Develop More Data Layers
+
+
+
+
+* Future Developments
+* Share data and experience (ex.: document soil organic mapping procedure)
+* Monitoring Tools requirements - what IoT/ sensor  are needed?
+* Exchange / Generate Ideas.
+
+
+
+
+Other: open source drones; or RGB images for reconstructing detailed elevation models

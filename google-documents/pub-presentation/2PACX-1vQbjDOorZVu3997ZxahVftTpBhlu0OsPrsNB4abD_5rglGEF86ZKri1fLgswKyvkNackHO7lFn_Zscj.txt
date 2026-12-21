@@ -1,0 +1,1044 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQbjDOorZVu3997ZxahVftTpBhlu0OsPrsNB4abD_5rglGEF86ZKri1fLgswKyvkNackHO7lFn_Zscj/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Module_Specification
+
+## slide 1
+Iconic CAD Module Specification
+
+Table of contents
+
+02   Two routes for the tutor
+03   Parts, bills of materials & fabrication
+04   Tools from the build photos
+05   Development priorities
+06   Housing at scale
+07   Housing library taxonomy
+08   Structure library
+09   The 11 schemas
+10   Slides and Inkscape interoperability
+11   Parametric icons
+12   Creating a parametric icon
+
+13   Contributing a module
+14   From a Slides icon to FreeCAD
+15   Publishing a wall variant
+16   Structure library inventory
+17   Generating module geometry
+18   Why build a master part list?
+19   Parametric CAD geometry
+20   Finding design evidence
+21   Semantics and design rationale
+22   Contributing a part to the registry
+
+Executive summary
+
+Iconic CAD uses editable icons to turn a house design into FreeCAD models, bills of materials and build instructions. A learner can use the tutor to model, check and publish either one part or one light-frame module. Seed Eco-Home 4 photos and the parts and tools registries connect those designs to actual build steps and the cost of making each part.
+
+[notes]
+Each entry in the table of contents opens the corresponding slide. The deck connects OSE’s housing-scale goals to the module taxonomy, 11 schemas, editable icons, FreeCAD workflow and publishing process.
+
+OSE project overview and linked resource index
+https://wiki.opensourceecology.org/wiki/Iconic_CAD
+
+## slide 2
+House Design Guide
+
+Start with…
+
+House Design Guide, which distills what OSE has done in terms of a degenerate set of techniques
+
+[notes]
+Each entry in the table of contents opens the corresponding slide. The deck connects OSE’s housing-scale goals to the module taxonomy, 11 schemas, editable icons, FreeCAD workflow and publishing process.
+
+OSE project overview and linked resource index
+https://wiki.opensourceecology.org/wiki/Iconic_CAD
+
+## slide 3
+Two routes for the Iconic CAD Tutor
+
+Minimum viable product · One wall lets learners test spans, headers and load paths.
+
+1. Contribute one part
+
+Identify a part in a build photo or bill of materials. Give it a registry ID, model its dimensions and publish a checked example that another contributor can reuse.
+
+2. See how one light-frame wall module is design + 11 schemas
+
+Start with a 4 ft wide × 8 ft high wall. Use one bottom plate, one top plate and three studs spaced 24 in. on center. Change the height to suit the design. Use OSB on exterior side. Generate fabrication drawings and detailed build instructionals for optimized technique (15 minutes build vs 1 hour build). Metric of success - novice gets down to 15-20 minutes to build  in 4 iterations with optimized workflow
+
+What changes when the wall has an opening?
+
+Frame a door, window or service penetration. Trace gravity loads around the opening. Check the header span and bearing, then show how the opening affects the shear wall and its connections.
+
+4 ft × 8 ft wall
+
+From walls to platforms and roofs
+
+Floors, decks and canopies repeat the frame horizontally. Size joists for the load and span, or use engineered trusses. A mono-pitch truss has a level bottom chord and a sloped top chord (OSB is cut at an angle), so the roof gets its low slope without tilting the platform.
+
+[notes]
+First exercise for a parts contributor: Pick a component already visible in a build photo, match it to the bill of materials, record its units and dimensions, and test one variant. Publish the icon, source and checked output under the same part ID.
+
+First exercise for a structural contributor: Change a plain four-foot panel into a window module. Sketch the path of gravity loads through the header and supporting studs to bearing below. Identify the remaining sheathed segments and their connections in the lateral load path. Compare a floor joist and a truss at the same span using the relevant loads, member properties, bearings and deflection criteria. For a low-slope roof, show the pitch in the top chord. The three-stud diagram is the starting geometry. A change in wall height, opening or loading calls for checking the member sizes, bracing, connections and plate configuration.
+
+https://wiki.opensourceecology.org/wiki/Iconic_CAD_Tutor
+https://wiki.opensourceecology.org/wiki/Wall_Module_Schema
+https://awc.org/resources/2024-wfcm/
+https://www.sbcacomponents.com/truss-configurations
+
+## slide 4
+The Wall and Truss Module
+
+4 ft × 8 ft wall
+
+Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide
+
+4 ft × 8 ft wall
+
+Horizontal 24 OC and with 2x12 instead of 2x6 and it becomes the second  floor spanning 16’
+
+Or narrow and long and it becomes a trellis
+
+4 ft × 8 ft wall
+
+Replace studs with trusses and you have a 52’wide roof for hangar
+
+[notes]
+First exercise for a parts contributor: Pick a component already visible in a build photo, match it to the bill of materials, record its units and dimensions, and test one variant. Publish the icon, source and checked output under the same part ID.
+
+First exercise for a structural contributor: Change a plain four-foot panel into a window module. Sketch the path of gravity loads through the header and supporting studs to bearing below. Identify the remaining sheathed segments and their connections in the lateral load path. Compare a floor joist and a truss at the same span using the relevant loads, member properties, bearings and deflection criteria. For a low-slope roof, show the pitch in the top chord. The three-stud diagram is the starting geometry. A change in wall height, opening or loading calls for checking the member sizes, bracing, connections and plate configuration.
+
+https://wiki.opensourceecology.org/wiki/Iconic_CAD_Tutor
+https://wiki.opensourceecology.org/wiki/Wall_Module_Schema
+https://awc.org/resources/2024-wfcm/
+https://www.sbcacomponents.com/truss-configurations
+
+## slide 5
+The parts library builds the bill of materials
+
+Each installed part has one ID, wherever it appears in the house. (TBD today)
+
+Count parts across every module
+
+One plain wall calls for three studs and two plates. Ten identical modules call for 30 studs and 20 plates. Group by part ID and length, then apply unit prices to produce the house bill of materials.
+
+Design a joist hanger
+
+Buy one from Menards. Or start with steel strip, use the CNC torch table, and cut your own then do a small HDG bath.. Document the blank, hole pattern and bends that form the seat and flanges. Publish the drawing, specified fasteners and tested capacity.
+
+Design a cordless drill
+
+Break the tool into its housing, motor, gearbox, chuck and battery. Publish the component bill, CAD files and assembly steps so others can reproduce or repair it.
+
+Open design challenge · save $20,000 per house
+
+Choose a purchased part and prototype an open-source version with CNC or 3D printing, sawmill, induction furnace from scrap alu and steel, etc. where suitable. Score each tested design by net savings per house after materials, machine time and labor. Publish the files and unit cost so another shop can make and sell it. 3D printing is the low hanging fruit.
+
+[notes]
+The quantity example counts the framing members in the tutor’s plain module. Add sheathing, fasteners and other specified components to produce a complete assembly bill. The whole-house rollup multiplies each part quantity by the number of module instances.
+
+For the savings challenge, enter the purchase price, fully costed fabrication price and quantity per house. Multiply the price difference by the quantity and total across products. Count a saving once, even when a component appears inside a larger assembly. Compare products with equivalent function and tested performance. A load-rated hanger also needs material, fastener, installation and capacity data for its intended use. The $20,000 figure is the challenge target.
+
+https://wiki.opensourceecology.org/wiki/Iconic_Part_Icon_Protocol
+https://wiki.opensourceecology.org/wiki/Iconic_CAD_Tutor
+https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4
+
+## slide 6
+Tools from the Seed Eco-Home 4 build
+
+Use Fab Tool Icons as further reference.
+
+Read the photograph
+
+A hammer lies in front of the wall panel. A circular saw sits behind it. Give each tool its own record and link both to this framing photo.
+
+Group tools by job
+
+Use the wiki’s toolbox groups for framing, roofing, PEX plumbing and other trades. Each procedure can then list the tools a crew needs to bring.
+
+SH4 Framing  ·  December 28, 2022
+
+What belongs in a tool record?
+
+Record the tool name, ID, icon, toolbox, operation, compatible blade or bit, and a photo of the tool at work. Link each record to the relevant build step. Then a proper BOM for sourcing tools.
+
+Fab Tool Icons    ·    Build photo albums
+
+[notes]
+The framing photo from December 28, 2022 shows a hammer in the foreground and a circular saw behind the frame. Create one tool record for each and link both to the same photograph. The photo establishes their presence. Use adjacent photos and build notes to confirm the operation and step sequence. Fab Tool Icons supplies the icon set and the proposal to organize toolboxes by work context. Apply the same method to framing, roofing, plumbing, electrical, finish work and site equipment.
+
+https://photos.google.com/share/AF1QipMDwxRM39jH_wYpc3jYwxLtQOb9tAC8a4vgv0Z8_sY8Tkd_BlYopFvhT7mCKzjTWQ/photo/AF1QipPRsyTbMcoUnHrysWl1hnvsIeeum_1R4uUgsZAJ?key=RVNtVTV6SzFNbHdma0hIZ1gzcEN0MWRmR2hOMXZ3
+https://wiki.opensourceecology.org/wiki/Fab_Tool_Icons
+https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Pictures_and_Video
+
+## slide 7
+Development priorities
+
+Three tasks for the first release of the tutor
+
+1. Index the roughly 30,000 build photos
+
+Tag each Seed Eco-Home 4 photo by timestamp, build phase, module ID, visible parts and tools. Group the photos into steps, check their order against build notes and publish illustrated instructions. This could be an AI first pass - eventually build procedures will come out of it, especially for example cabinets build and interior finishing work.
+
+2. Create the dedicated parts registry page
+
+Marcin will develop the Master Parts List registry. Give each part an ID - that is the start of a swarm. Link each entry to the modules and bill-of-materials lines that use it.
+
+3. Create the tools registry
+
+Start with Fab Tool Icons, then add tools identified in the photos. Merge duplicate names, group tools into trade toolboxes and link each tool to a procedure and a reference photo.
+
+Build photo albums    ·    Fab Tool Icons
+
+[notes]
+The OSE album index identifies two main collections of roughly 20,000 and 10,000 pictures, alongside subject albums such as Framing, Joists, Roof, Canopy, Doors, and Apertures & Penetrations. Retain the original photo link, group duplicate appearances across albums, and flag uncertain tool or part identifications for review. Compare the photo sequence with the build documents before publishing an instructional.
+
+The parts registry is Marcin’s task. Cross-reference its stable IDs to bills of materials and CAD. Maintain the tools registry separately and connect it to the same photos, operations and module IDs.
+
+https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Pictures_and_Video
+https://wiki.opensourceecology.org/wiki/Fab_Tool_Icons
+https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library
+
+## slide 8
+Iconic CAD Regen  Housing at Scale - Scalability Goals
+Critical Needs. This can contribute to Proposal Construction Set Tutor/Harness/Wrapper, for proposals such as the AirBNB Innovation Challenge. 1000 Homes in a Weekend program funds regional production facilities (Universal Basic Resources) as OSE nodes for self0
+
+2700 +/- 10%
+
+1. 4 Hour Design time for complete, swarmable blueprints. - 4 hours instead of 1000-2000 hours of drafting and documentation creation. Enables even a team of novices, under the guidance of 3 construction managers, to complete a house in 5 days. (show economics of this - management cost, labor cost). Without this, cost rises by several tens of thousands of dollars per custom  home. This is relevant for production - and public interest + nonprofit + economic development + training programs - builds with unskilled workers. The solution is Iconic CAD.
+2. Cohort Recruiting - our model revolves around highly trained core crew of at 12 or 24 people, each able to manage a helper, such that a 24-team completes each house in 5 days. Getting the bodies on board is the challenge, with our Summer X 27 cohort being the first proof of a replicable, 5 day production build (Savannah, MO) outside city limits, and another 5 day production build in the city limits of St. Joseph, MO. Goal is to develop a leadership recruiting pipeline from elite tech schools and colleges, and replicate widely through numerous locations .
+3. Capital architecture - revolving credit line is needed, $600k per 3 month cohort.
+4. Cost Reduction - Reduce Capital requirements for build by 50% materials cost reduction by using a sawmill, 3D printer, and CEB press to produce materials in house.  Reduce machine cost with open source machines
+5. 1000 Homes in a Weekend - Scale proof of concept. 6 month campaign where 1000 clients are selected, tained in a 2 week crash course, and each leads a crew of 12 from their local community in building an ADU as part of a self-help housing time bank.
+6. Develop 2-6 week programs for the Financial Independence Package
+7. Standardize both PV and passive house technique for every home.
+8. Scale to 12 houses per year proof of concept in 2027 as a replicable operation (3 cohorts of the 3 month cohort type - demonstrating the first cohort only). Demonstrate 10x recruiting pipeline for 10x scaling the year after.
+9. Scale  to 120  house per replicable operation proof of concept by 2028, $12M net revenue model goes back to education (FBA) and open source manufacturing ecosystem development.
+10. 100% open source, distributive enterprise.
+
+## slide 9
+Housing Library Taxonomy - Extended Identifier
+Sufficient for multiple construction sets, 1k scale of modules, 10k  schemas,  and 100k instances for the technosphere.
+ICHL-NNN is the container. More precise identifiers are used for the various assets. Once in production, they gain canonical status (C) or they are development versions (D)
+
+16’ extension at tipping point
+
+2700 +/- 10%
+
+1. Add type of module to ICHL library taxonomy as right now there is only a 300-item list. Useful categories are:
+a. Struc - structure  - foundation, walls, platforms, roofs, decks, canopies. Includes structural lumber + structural sheathing. Organization is by structural design (roof and deck are the same), not by part of the house - which facilitates integrated design across house systems. Includes blocking and apertures. Apertures are defined as a separate layer for accounting, but the structural modules include them.
+b. Skins - Very broad term. Nonstructural sheathing and finish surface detail - house wrap, siding, roof membrane, flooring, wall covering, drywallwater detail, critter detail, etc. Includes semistructural detail (such as drywall) whenever the structural function is obtained from parts other than the skin kin’s primary function is  Keeps out moisture, drafts, and unwanted critters from interior.
+c. Apertures - windows, doors, penetrations - incuding vents and utilities. This includes both interior and exterior penetrations which must be identified and planned for the build to be effective. Includes sealing of gaps and penetrations for water and air. Closet doors.
+d. Elect - electrical and communications from rough wiring to internet and automation wiring, but not the KBA devices.
+e. Water - plumbing, biodigester, water, catchment, purification, generation, wastewater, septic fertigation. Includes rough connections, and hookup is under Detail.
+f. Thermal - insulation, heat pump, thermal battery, Passive House technique.
+g. PV - Photovoltaics and renewable energy  - photovoltaic system, inverter, battery, backup, generator, hydrogen, biogas, etc.
+h. Site  - utilities trenches, grading, anything to prep the house for integration with surrounding   . Later, it includes landscaping, hardscaping, waterscaping. Includes biological systems integration such as ecotope and natural habitat.. The finished look of the site. Includes food production - food forest, greenhouse, aquaponics, vermiculture, mycoculture, bathouses, edible landscape, and other elements of food production such as grow beds, grow towers, fish pond, etc.
+i. Detail - exterior and interior trim finish detail across structure and all other systems, specialty detail. Includes receptacles (electrical) and, water system after rough-in, but final connections are in KBA. Detail includes shelves or closet interiors
+j. KBA - Overall Kitchen, Bath, Appliance/Fixture including lights, smoke alarms, and electronic devices such as house automation systems. This is the fine detail, final hookups, and punch list stage including mailbox..
+k. Part - this is the individual part list. Could be used in any area of house. Contributes to BOM.
+l. Method - a build technique.
+m. Tools  - comprehensive ecosystem of admissible tools and machines from hand tools to bulldozers  allowing for all trades.
+
+Taxonomy name from  construction sets
+
+ICHL-Struc-015-schema-24oc-mj-C.py
+
+Category of module from list on this page - Struc, Skins, Apertures, Elect
+
+Library part number
+
+schema-compiler-validator method reference
+
+Variant
+
+Author attribution (initials)
+
+C or D for Canonical or Dev Versions
+
+Th e last 3 are optional but useful
+
+## slide 10
+Structure Library
+
+16’ extension at tipping point
+
+2700 +/- 10%
+
+1. Struc  - walls, platforms, roofs, decks, canopies. Includes structural lumber + structural sheathing. Organization is by structural design (roof and deck are the same), not by part of the house - which facilitates integrated design across house systems.
+a. The critical takeaway: for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses. Heavy headers can be engineered from laminations of OSB, and trusses are 2x4s with OSB web. Posts can usually do well built-up from 2x material.
+b. For framing, standard tables from code books provide the correct values
+c. Various examples:
+i. Walls - simply 4x8 or larger modules. Can be window or door modules. All information here can be obtained from code books. Advanced framing can be used. See  House Design Guide. Blocking of all types can be added: ladder, vertical for transverse walls. Corner modules. Blocking is required for hanging any structural components, or framing penetrations.. Ledgers do not require blocking if studs or other structure can be used.
+ii. Heavy Headers - see example of 12’ header made of laminated OSB used in Hangar and RLF.
+iii. OSE Trusses -  See Truss Design for DIY engineered trusses. Key is that we are able to use 24OC with 16” tall trusses to span 32’ by using multiple bottom chords, and using the concept of hanging a truss from another supported truss to achieve wider spans. This reduces cost 3x over using joists or 6x off-the-shelf i-joists.
+iv. Floors, ceilings, decks, balconies, terraces, flat roofs  - these are simple framed structures - ’large and wide flat wall modules’. These use OSE trusses for longer spans.
+v. Canopies - such as in SH4 - this is another simple framed module, with either straight or angled joists
+vi. Railing - SH4  uses extended framed wall modules  on the garage - such as front and back of the terrace were simply framed wall modules - only the rainwater side which needs a water gap was different - but could also be designed as a wall module with a gap. Thus, railing design can be simplified significantly in next iterations. Railings are notorious time sinks.
+vii. Trellis - framed support for trellis is a ‘long flat wall module’
+viii. Unsupported OSB Technique  - it turns out that insteas of 2x blocking, a 1” crown 16 gauge crown stapler is the magical solution - allowing you, for example, to double up unsupported 7/16” OSB by using 1” long 1” crown staples - effectively removing need for blocking at OSB joints. This turns out to be a universal time-saving technique replacing 2x blocking with OSB strips.
+ix. Posts - we can build up posts from multiple layers of 2x. For example, 6x6 posts can be made from 3 or 4 layers of 2x6 material and ring shank nails.
+
+## slide 11
+Schemas
+There are 11
+
+16’ extension at tipping point
+
+2700 +/- 10%
+
+1. There are 11 Schemas:
+a. Parametric CAD Geometry
+b. Connections and Connectors
+c. Semantics and Design Rationale
+d. Bill of Materials (BOM)
+e. Build Instructions
+f. Fabrication Drawings
+g. Construction Cheat Sheets
+h. Cut Lists
+i. Quality Control Procedures
+j. Interface Specifications
+k. Parametric Icons
+2. Additional ones for consideration:
+a. VBOM - derived from BOM and assemblies. Individual items are pictures from websites, in standard size of 256x256 pixels. Memory size must be such that an Iconic Status Diagram-size iconic designs load readily.
+b. Language agnostic instructionals - derived from CAD and build instructions
+c. OSRE - Open Source Reference Engineering - whole layer on top of quality control, where OSRE feeds the quality control procedures
+d. AI QC - AI-based quality control, with real-time photos connecting the as-built to CAD for immediate feedback and error correction
+e. Curriculum/Lesson Plans - pedagogy that comes out of the technical design
+f. Productization - economics and business dev aspects
+
+## slide 12
+Interoperability - Slides (Swarm Realtime Collab) + Inkscape (SVG)
+Introducing text-based and graphical schemas.
+
+16’ extension at tipping point
+
+2700 +/- 10%
+
+1. Iconic CAD Style Guide - refers to SVG icons. Let’s make them interoperable with Google Slides as a way to make real-time editable CAD design happen via iconic communication - visual design in Google Slides updated in realtime to the whole collaborating crew. To make them interoperable with Iconic CAD, use an AI to compile Google Slides image screenshots - such that realtime 3D design iteration can occur via compiled icons. To do this we create icon compilers (.py).
+2. Therefore - we introduce the concept of an icon being a graphical schema. We already have an icon schema (one of original 11 schemas) to generate icons. We can thus also use the graphical schema (editing in Slides) as a visual route to modifying a schema.
+
+## slide 13
+Parametric Icons
+
+Truss
+
+Wall
+
+2× Lumber
+
+Sheet
+
+A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.
+
+Example: Change one wall parameter
+
+The wall shown is 9 ft high and 48 in wide, with 2×6 studs at 16 in on center. Change the spacing to 24 in and the same icon describes a different wall.
+
+Example: create an icon for screws and nails
+
+Choose the fastener type, length, diameter or screw gauge, and finish (galvanized or plain steel). For nails, specify a ring shank or a smooth shank.
+
+## slide 14
+How to create a parametric icon
+
+ICHL-098  ·  Electrical box variants
+
+1. Compare two variants
+
+Compare two real parts in one registry family. List what stays fixed and what varies.
+
+12 candidates from the ICHL registry
+
+The box widens for a second device. Depth stays fixed.
+
+2. Define the parameters
+
+Give each field units or allowed choices. For a box, use gang count and depth (in).
+
+3. Draw an editable master icon
+
+Create icon as in Icon Style Guide or examples  - use Google Slides or ask AI for help to get an SVG
+
+4. Change one value and test
+
+Change one field and redraw. Ask the LLM to read both screenshots. Verify its values.
+
+ICHL-041
+
+Screws and nails
+
+Type, length, gauge or diameter, shank or thread, finish
+
+ICHL-246
+
+Foundation anchors
+
+Anchor type, diameter, embedment depth
+
+ICHL-016
+
+Window framing
+
+Rough opening width × height, sill height, header size
+
+ICHL-302
+
+Door framing
+
+Rough opening width × height, header size, ply count
+
+ICHL-240
+
+Floor joists
+
+Member size, span, on-center spacing
+
+ICHL-022
+
+Stairs
+
+Rise, tread depth, riser count, stair width. See FreeCAD stair generator.
+
+ICHL-029
+
+Penetrations
+
+Host assembly, opening shape, diameter or width × height. Ex: hole for a water pipe through  2x lumber. Vent hole through OSB. Floor hole.
+
+ICHL-079
+
+Insulation
+
+Material, thickness, R-value - for fiberglass. Faced vs unfaced, etc.
+
+ICHL-096
+
+Wire runs - simple primitives for later complex runs
+
+3 directions, endpoins, conductor gauge and count, run length
+
+ICHL-098
+
+Electrical boxes
+
+Gang count, box depth, screw hole locations, mounting flanges, etc.
+
+ICHL-111
+
+Water supply runs - primitives
+
+Pipe material, nominal diameter, hot/cold, endpoints
+
+ICHL-149
+
+PV panels
+
+Width × height, flanges,  watts, connector type. Accurate replica.
+
+1 gang
+
+3½ in deep
+
+2 gangs
+
+3½ in deep
+
+→
+
+5. Match the manufacturer’s box
+
+Use the maker’s drawing for dimensions, wall thickness and mounting holes. Save each model as a variant. For OSE, use one standard box design and export its 3D model as an STL for printing. Next is the compiler to turn this to CAD.
+
+[notes]
+Contributor procedure
+
+1. Find the family in the Iconic CAD Housing Library Registry and read its scope. Collect a drawing, spec sheet or measured example for each of two variants. Choose a single part or repeatable assembly, and write down what another contributor must know to distinguish one variant from the other.
+
+2. Define the inputs before drawing. For each field, record its name, definition, units or allowed choices, and one example value. Keep the same meaning on every variant. For framing, distinguish rough-opening size from the size of the finished window or door. Mark unknown values explicitly. Record design limits only when supported by the source specification.
+
+3. Sketch the features shared by the family. In Google Slides, arrange native shapes on a square canvas and put a black border around all four sides. Pick a single view. Give each changing value its own editable text label in a fixed location. Write a simple drawing rule for each field that controls geometry. A field that cannot be seen in that view can be carried by its label.
+
+4. Try a controlled variation. For ICHL-098 Electrical Boxes, the two example input records are {"gang_count":1,"box_depth_in":3.5} and {"gang_count":2,"box_depth_in":3.5}. Gang count is a whole number. Depth is measured in inches. In front view, the two-gang box should be wider and show two device positions. Its depth is still 3½ in, so its depth label stays fixed. These are illustrative values. Copy either editable icon from this slide to start a variant.
+
+Check the result at normal viewing size. Paste each icon screenshot into an LLM and ask: “Return the gang count and box depth in inches. Flag unclear labels.” Compare both answers with the source records. Ask another contributor to identify the changed feature. If a value disappears, is ambiguous, or must be guessed, revise its label or the drawing and repeat.
+
+5. Match the box geometry to a specific manufacturer and model. Record the manufacturer, part number and drawing revision with each set of dimensions. Model the enclosure in 3D, including outer dimensions, wall thickness, mounting-hole diameters and positions, and any openings shown on the drawing. Different makes and models can produce many variants of the same electrical-box icon.
+
+For OSE’s own 3D-printed boxes, define one predictable parametric design with standard mounting features and explicit gang-count and depth inputs. Keep the editable FreeCAD (.FCStd) file as the master. Export the solid as an STL in millimeters for slicing and check the displayed part dimensions against the CAD model before printing.
+
+6. Save the editable Slides master, export an SVG from an icon-only slide, and store the field definitions and tested example values with the registry entry. Where a CAD compiler exists, regenerate the model and compare the affected geometry with the selected inputs.
+
+Proposed next icons and starter parameters
+These families were chosen for reuse across house modules or trades. The fields listed here are starting points for a contributor to validate against the registry scope and actual variants.
+
+ICHL-041 · Master Fastener List (proposed icon: Screws and nails) — Type, length, gauge or diameter, shank or thread, finish.
+ICHL-246 · Foundation Anchors — Anchor type, diameter, embedment depth.
+ICHL-016 · Window Framing — Rough opening width × height, sill height, header size.
+ICHL-302 · Door Framing — Rough opening width × height, header size, ply count.
+ICHL-240 · Floor Joists — Member size, span, on-center spacing.
+ICHL-022 · Stairs — Total rise, tread depth, riser count, stair width.
+ICHL-029 · Penetrations — Host assembly, opening shape, diameter or width × height.
+ICHL-079 · Insulation — Material, thickness, R-value.
+ICHL-096 · Wire Runs — Endpoints, conductor gauge and count, run length.
+ICHL-098 · Electrical Boxes — Gang count, box depth.
+ICHL-111 · Rough Water (proposed icon: Water supply runs) — Pipe material, nominal diameter, hot/cold, endpoints.
+ICHL-149 · PV Panels — Width × height, rated watts, connector type.
+
+Registry: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library_Registry
+Icon Style Guide: https://wiki.opensourceecology.org/wiki/Icon_Style_Guide
+
+## slide 15
+OSE Basic Contribution Harness - Modules
+
+Turning individual knowledge into structured, open-source documentation—
+one guided contribution at a time.
+
+Start with one housing library item
+
+Choose an item such as Wall Framing (ICHL-015). The AI uses OSE’s prompts, specifications and examples to guide you through the contribution.
+
+Create an icon
+
+Draw or adapt a Google Slides icon. Label the dimensions and options that define the part.
+
+Build a part library
+
+Record the part’s ICHL ID, parameters, units and an example that others can reuse.
+
+Create a compiler
+
+Write a FreeCAD macro or .py compiler that turns those parameters into geometry. Run it on the example.
+
+Publish the contribution to the OSE wiki in a Gallery format
+
+The harness guides the upload and supplies ready-to-paste MediaWiki code for a gallery. AI  guides user through Gallery wiki code block, file upload. Done.
+
+[[File:Truss-Icon.svg|thumb|ICHL-068 truss]]
+
+## slide 16
+From a Google Slides icon to FreeCAD
+
+Worked example   ·   Wall Framing (ICHL-015)
+
+Google Slides icon
+
+Schema values
+
+FreeCAD model
+
+Height
+Width
+Studs
+Spacing
+
+9 ft
+48 in
+2×6
+16 in on center
+
+→
+
+→
+
+Build the compiler once
+
+Give the AI the labeled icon and its OSE specification. Define the schema’s fields, units and defaults. Use them to write a FreeCAD Python macro that places the plates and studs.
+
+Run it for each variation
+
+Read a slide screenshot or spoken dimensions into the same schema. Confirm the values, run the macro, then check the model’s dimensions and stud spacing in FreeCAD.
+
+Publish the icon, schema, compiler and verified FreeCAD example together on the wiki.
+
+Wall Icon Specification
+
+Schema–Compiler–Validator Method
+
+## slide 17
+Modify and Publish a wall variant
+
+Wall Framing (ICHL-015)   ·   Worked example from slide 14
+
+1. Modify and Provide the  icon to your AI
+
+Modify icon in Slides, ex. 14’. Copy and paste from Google Slides into the AI. Copy and paste the compiler for that icon so the AI doesn’t hallucinate. AI gives you the new FreeCAD file.
+
+2. Upload the files
+
+Ask the AI to give you new Gallery placeholders - so you can upload the new SVG and FreeCAD file. The compiler doesn’t change. If you find the compiler cannot handle an edge case, improve the compiler. AI guides this improvement process.
+
+Paste an icon screenshot into the LLM and ask it to read the labels and give you a new CAD output..
+
+Open ICHL-015 → Variants
+
+Upload file
+
+3. Add the gallery to ICHL-015
+
+Ask the AI to assist you in generating the mediawiki raw code block for the updated gallery.
+
+Include thumbnail of asset
+Include description of asset
+Use SVG for images
+Use .fcstd for FreeCAD files
+Compiler is .py or macro in FreeCAD
+
+14′
+
+48″
+
+2×6
+
+16″ OC
+
+Editable Slides icon
+
+[notes]
+Publishing the worked wall example
+
+The source icon on this slide is a group of native Google Slides shapes and text boxes. Click the group once to copy it as a unit. To change a value, click its label inside the group and edit the text. In a separate presentation, paste the group on a blank slide and choose File → Download → Scalable Vector Graphics (.svg, current slide). Slides exports the entire current slide.
+
+Open the SVG in Inkscape, select the icon and resize the page to the selection. Check that the outer black border is fully visible. The artwork can be edited as vector objects. If a label was exported as a path, replace it with live text using Inkscape’s Text tool. Keep the exact parameter values in the accompanying JSON. When a value changes, update the icon and JSON together, regenerate the FreeCAD model and verify its dimensions.
+
+For LLM input, paste a screenshot of the labeled icon. Try asking “Read the wall height, width, nominal stud size and on-center spacing. Include units and flag any unclear label.” The expected values are 108 in high, 48 in wide, nominal 2×6 studs, 16 in on center.
+
+Upload these four files at https://wiki.opensourceecology.org/wiki/Special:Upload using these exact destination filenames:
+ICHL-015-H108-OC16.icon.svg — editable vector icon
+ICHL-015-H108-OC16.preview.png — screenshot of the matching FreeCAD model
+ICHL-015-H108-OC16.FCStd — verified native FreeCAD model
+ICHL-015-H108-OC16.source.7z — archive containing the schema instance with exact JSON values and the Python compiler used for the model. Include the schema definition if maintained as a separate file.
+
+The H108 suffix distinguishes this 9 ft worked example from the existing 96 in high OC16 entry. Open https://wiki.opensourceecology.org/wiki/ICHL-015#Variants and edit that section. Append the following block below the existing variants table. The last line links back to the editable Slides icon. Preview, then save and open both downloads.
+
+=== 9 ft wall with 16 in stud spacing ===
+48 in wide × 108 in high. Nominal 2×6 studs at 16 in on center.
+<gallery widths="160">
+File:ICHL-015-H108-OC16.icon.svg|Editable wall icon
+File:ICHL-015-H108-OC16.preview.png|FreeCAD preview
+</gallery>
+[[Media:ICHL-015-H108-OC16.FCStd|FreeCAD model]] ·
+[[Media:ICHL-015-H108-OC16.source.7z|Schema values (JSON) and compiler (Python)]]
+
+[https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.ose_wall_wiki_gallery Editable icon in Google Slides]
+
+## slide 18
+Structure Library Inventory
+
+Related structural inventory
+
+Foundation & wall details
+
+Foundation
+Foundation Plumbing
+Slab Foundation Forms
+Slab Foundation Frost
+Protected Footer
+Universal Stabilized
+Subgrade Foundation
+Foundation Base Cover
+Ufer Ground
+
+1. Foundations
+
+2. Wall Types
+
+3. Truss Types
+
+ICHL-004
+ICHL-003
+ICHL-005
+ICHL-006
+
+ICHL-007
+
+ICHL-008
+ICHL-012
+
+ICHL-015
+ICHL-023
+ICHL-035
+ICHL-302
+ICHL-016
+
+Wall Framing
+Interior Walls
+CEB Walls
+Door Framing
+Window Framing
+
+ICHL-068
+ICHL-069
+ICHL-070
+
+Truss
+52' Truss Assembly
+Tapered Truss
+
+ICHL-107
+ICHL-246
+ICHL-247
+ICHL-248
+ICHL-249
+ICHL-250
+ICHL-251
+ICHL-252
+ICHL-259
+ICHL-262
+ICHL-272
+ICHL-276
+ICHL-085
+
+Foundation Water Rough-In
+Foundation Anchors
+Foundation Pour
+Foundation Form Removal
+Concrete Control / Relief Cuts
+Sill Plate Layout
+Sill Plate Gasket
+Sill Plate Anchoring - Ramset
+Blocking
+Top Plate
+Exterior Sheathing / OSB Band
+Garage Door Header
+Window Boxes
+
+Floors, decks & stairs
+
+ICHL-245
+ICHL-024
+ICHL-263
+ICHL-265
+ICHL-267
+ICHL-018
+ICHL-019
+ICHL-025
+ICHL-291
+ICHL-279
+ICHL-280
+ICHL-022
+ICHL-260
+
+First Floor Platform
+Second Floor Platform
+Rim Joist
+Joist Squeak Gasket
+Subfloor
+Terrace Framing
+Deck Framing
+Deck
+Floating Deck
+Deck Railing Posts
+Deck Railing Sheathing
+Stairs
+Stair Stringers
+
+Roof & other framing
+
+ICHL-017
+ICHL-268
+ICHL-269
+ICHL-075
+ICHL-277
+ICHL-020
+ICHL-021
+ICHL-027
+ICHL-026
+ICHL-028
+ICHL-264
+ICHL-266
+ICHL-285
+
+Roof Framing
+Roof Joists
+Roof Tapers
+PV Runners
+Garage Roof Ledger
+Canopy Framing
+Enclosed Porch Framing
+Enclosed Back Porch Framing
+Garage Framing
+Quad Modules
+Plywood Clips
+Hurricane Ties
+Trellis
+
+## slide 19
+Generate geometry for one structural module
+
+AI prompt for the Structure Library Inventory · Schema 1, Parametric CAD Geometry
+
+1. Choose one item and describe it to the AI
+
+Open the item’s ICHL page. Tell AI about it: its shape, the parts it contains and how they fit together. Use any sketch, photo or drawing that you examine. Converse with AI like to a partner.
+
+2. Ask the AI to Confirm the geometry
+
+Ask if everything is clear, if the AI needs any more info, and ask the AI to generate a schema.
+
+3. Generate the 3D model
+
+Ask the AI to generate a compiler, and to compile the schema. Open the schema in FreeCAD - and see if everything looks good.
+
+4. Check the model and one variation
+
+Have the AI instruct you on uploading. If FreeCAD file looks good,, ask AI for help to upload your schema, compiler, and result in a gallery for that module - based on teh ICHL Module Registry.
+
+ICHL-015 wall framing · Test the stud spacing
+
+In the 48 × 96 in. wall, changing the spacing from 16 to 24 in. on center reduced the stud count from four to three. Both models had three plates.
+
+CCT wall walkthrough   ·   OSE Tutor MVP
+
+## slide 20
+OSE Basic Contribution Harness - Parts
+
+WHY: Parts are the basic building blocks. We must start here - with a complete inventory. This helps us later to produce the parts, understand defects, compose modules from parts, generate BOMs, and to understand modules more clearly. Producing all parts saves 100% of house cost, and 3D printing accounts for 30% alone, and sawmilling can do 30% cost reduction.
+
+1. See 30000 pictures, Fab Tool Icons, and BOM and extract every single part.
+2. 11 schemas are relevant and must be created
+a. Parametric Icons - Used to compose modules, so these are very important
+b. Geometry - to be converted into CAM files and manufacturing source worth $60k per house (100%)
+c. vBOM icon - for simple vBOMs
+d. BOM - is relevant for sourcing, and if ‘part’ consists of many parts - we need to know
+e. Connections and connectors - fasteners are relevant for repair and reconstruction
+f. Semantics and design rationale - absolutely relevant once we’re designing and building an integrated open source product ecology for the same
+g. Build instructions - relevant for in-house manufacturing of the part.
+h. Fabrication drawings - absolutely relevant
+i. Cut lists - relevant for manufacturing a certain part
+j. Quality Control - relevant to understanding possible defects
+k. Interface specifications - these depend on use and should be defined
+3. Once parts are documented - CAD files can be upgraded to complete BOMs
+4. Build instructions are filled with specific part names - so parts are particularly important for build instructions
+5. Quality control procedures are facilitated by understanding of parts - some defects can be traced to the nature of the parts
+6. AI guides person in identifying parts, and creating a Master Part List by creating a Master Parts List Registry - the equivalent of the ICHL Registry.
+a. We use only MPL-NN (1-36) for the Registry - as tools (37) are a separate category
+b. Taxonomy: MPL
+c. Since the Master Part List is not stated up front - it develops as time goes on and therefore AI checks for the last part number and continues from there. From the Registry - the 11 schemas  are documented.
+7. AI guides the user in selecting a part, documenting schemas, and uploading them to the registry.
+
+Master Part List
+
+MPL-01-xxxx-schema-mj.py
+
+Lumber
+
+SCV Method
+
+Attribution initials
+
+Part name
+
+## slide 21
+1. Parametric CAD Geometry
+
+1. Describe what you’re trying to build
+
+Tell the AI which parts you know, how they fit together and how they’re oriented. Give any dimensions you already know. Ask AI to help you find more info: in CAD files, build docs, etc.
+
+2. Ask what you still need to know
+
+Ask the AI, “What information is missing?” Work through its questions together. Check relevant industry standards and OSE documentation to fill the gaps.
+
+3. Ask for a schema and a compiler
+
+Ask the AI to write a schema that records the parts and dimensions, then a compiler that turns those values into a 3D model. Have it run the compiler.
+
+4. Validate the model by examining it
+
+Open the model in FreeCAD. Check dimensions, part placement and orientation against what you intended. Tell the AI what to fix, then check the revised model.
+
+5. Ask the AI to help you upload
+
+Have the AI walk you through uploading the schema, compiler and checked model to the module’s OSE wiki page.
+
+AI prompt in speaker notes
+
+ICHL-015 wall library
+
+All 11 schemas
+
+Schema–Compiler–Validator
+
+[notes]
+Start the conversation with this prompt:
+
+“I’m trying to build [describe the part or module]. Here are the parts, dimensions and orientations I know: [add what you have]. What do we still need to know before you can model it? Ask me questions and help me check the relevant industry standards and OSE documentation. Once we have the answers, write the schema and a compiler that generates the 3D model. Run it and help me open the output in FreeCAD so I can check it. After we fix any discrepancies, guide me through uploading the schema, compiler and finished model to the module’s OSE wiki page.”
+
+## slide 22
+1. Parametric CAD Geometry - Knowledge Discovery
+
+1. Existing assets
+
+Ask AI to help you find more info: in CAD files, build docs, etc. AI should be able to scan 30000 pictures, 800 pages of build docs, design guides, additional info in other versions SH1-SH7, and BOMa. For pictures - divide into ~30 folders based on the phase of the build. Index the 800 build pics carefully by ICHL module number. Index BOM to different Google Slides work docs, etc. Detailed process definition.
+
+2. Industry standards
+
+Common build technique, code books, general practice, existing manufacturer instructions, videos on Youtube. Information found in part calalogs, books, manuals, etc.
+
+3. Logic and Functional Reasoning. First principles.
+
+Lead the user to clarifying questions that synthesize knowledge, based on functionality, design rationale. Interpret design rationale into instantiation using logic. Use first principles logic to forget all industrial knowledge and derive possible solutions from scratch.
+
+4. Validation Methods
+
+Check against part fit  and interference, OSE Specifications, OSE Filters, X0, Factor 10 Engineering, etc. Validate against engineering reference materials, material properties .This is similar to first principles reasoning.
+
+5. Ask the AI to help you generate missing knowledge
+
+Have AI hallucinate with impossibility, then  modify and derive ways that those impossibilities can be realized.
+
+AI prompt in speaker notes
+
+ICHL-015 wall library
+
+All 11 schemas
+
+Schema–Compiler–Validator
+
+[notes]
+Start the conversation with this prompt:
+
+“I’m trying to build [describe the part or module]. Here are the parts, dimensions and orientations I know: [add what you have]. What do we still need to know before you can model it? Ask me questions and help me check the relevant industry standards and OSE documentation. Once we have the answers, write the schema and a compiler that generates the 3D model. Run it and help me open the output in FreeCAD so I can check it. After we fix any discrepancies, guide me through uploading the schema, compiler and finished model to the module’s OSE wiki page.”
+
+## slide 23
+3. Semantics and Design Rationale
+
+Record what a feature does, why it was chosen and which changes need another design review.
+
+Step
+
+What you do
+
+What to ask the AI to do
+
+1. Interview
+
+Choose one feature and ask its designer what problem it solves, which alternatives were considered and what drove the choice.
+
+Turn the interview into specific questions. Separate documented facts, recollections, assumptions and open questions.
+
+2. Trace
+
+Attach the drawing, build note or test behind each reason. Identify who can confirm a claim that lacks a source.
+
+Draft a decision record with feature ID, function, chosen option, reason, evidence, scope and unresolved items.
+
+3. Set limits
+
+Identify changes that preserve the rationale and changes that require review. Have the responsible person confirm the distinction.
+
+Encode those conditions and generate a readable decision register. Link each decision to the affected geometry or interface.
+
+4. Challenge
+
+Try a proposed change. Check whether the stated reason still applies and whether the correct reviewer is called in.
+
+Flag assumptions invalidated by the change. Show which choices remain supported and which need new evidence.
+
+Try this check
+
+Publish after review
+
+OSE’s wall notes identify 8 ft beadboard stock as a finish constraint. Propose a 9 ft wall. The record should flag the finish layout for review and point back to that note.
+
+Publish the decision schema and input, generator, checks and PDF decision register. Include source links, open questions, review triggers and the reviewer’s decision.
+
+AI prompt in speaker notes
+
+ICHL-015 wall library
+
+All 11 schemas
+
+Schema–Compiler–Validator
+
+[notes]
+Copy this prompt into your AI session
+Interview me about one design choice. For every explanation, ask what evidence supports it and when it stops applying. Then show how changing the wall height affects the decision record.
+
+Attach the source files or links for your chosen part or module. Give its registry ID, named variant, units and source revision. Work one row at a time. Ask the AI to pause wherever a value, source or judgment is missing so you can supply it or log an open question.
+
+Worked example and contributor instructions
+Pick a feature that someone might change without knowing its purpose. Capture what the designer selected, the alternatives considered, intended conditions and evidence. The public Wall Framing notes give stock beadboard height as a finish consideration. Keep this reason tied to that material and project context. If the interview suggests a second reason, cite it independently or mark it for confirmation.
+
+Generate a decision register from the confirmed records, with links back to the feature and source revision. Test a change from an 8 ft to a 9 ft example. A reader should be able to identify the original reasoning, the assumption that changed and the person or workstream that must review it. Check for uncited claims, dangling feature IDs and contradictory decisions. Record unresolved questions rather than filling them from inference.
+
+Run this check
+OSE’s wall notes identify 8 ft beadboard stock as a finish constraint. Propose a 9 ft wall. The record should flag the finish layout for review and point back to that note.
+
+Review and publish
+Expected generated asset: design decision register (.pdf).
+Publish the decision schema and input, generator, checks and PDF decision register. Include source links, open questions, review triggers and the reviewer’s decision. Run the code validator, then run the output validator on the generated example. Save each report and its actual result. If a check fails, correct the governing source, regenerate and repeat the test. Ask a qualified human reviewer to compare the output to the evidence and record the result. Mark unfinished work as Draft and record any remaining gap. Apply Reviewed only after review.
+
+For ICHL-015, open the Wall Framing module page and the matching workstream under Library. Use Upload file for the assets, then Edit source to index them. Record exact filenames and links for the schema, compiler, validators and generated example, plus variant parameters, version, reviewer and validation status. Keep the final schema and Python compiler in separate files. For another module, use its own permanent ICHL page. Link any affected downstream assets that need regeneration.
+
+OSE references
+https://wiki.opensourceecology.org/wiki/Iconic_CAD_Schemas
+https://wiki.opensourceecology.org/wiki/Schema-Compiler-Validator_Method
+https://wiki.opensourceecology.org/wiki/Schema_Canon
+https://wiki.opensourceecology.org/wiki/ICHL-015
+https://wiki.opensourceecology.org/wiki/Wall_Framing
+
+## slide 24
+OSE Basic Contribution Harness - Parts
+
+Give each part one registry ID so the CAD model, bill of materials and build instructions all refer to the same physical item.
+
+Compare SH4 build photos, Fab Tool Icons and the SH4 bill of materials (BOM). All of these have been used. Just pick one, validation comes later.
+
+01 = lumber   ·   xxxx = part name = 2x6   ·   mj = contributor
+
+MPL-01-2x6-schema-mj.py
+
+Example · 2×6 framing stud
+
+Schema–Compiler–Validator method
+
+Start with the roughly $60,000 Seed Eco-Home materials bill. Rweduce cost with sawmilling, 3D-printing, or fabricating each part using regenerative energy and resources.
+
+1. Identify one part
+
+2. Reuse or assign its ID
+
+Search the Master Part List category (01–36) and assign its next unused part number. Check used part numbers in Master Part List Registry (create this page) and start numbering
+
+3. Create the part record
+
+Use the AI to complete the 11 schemas. Publish the files and sources in the Master Parts List Registry. Link the part to each module that uses it.
+
+Publish 11 schemas
+
+1. Validate that the output is correct
+2. Have AI assist the person on all 11
+3. Do all the schemas - ask AI to walk you through each schema if stuck
+4. Based on ID - publish at MPL-01-2x6 wiki page
+
+Which parts could OSE make for less?
+
+Why?
+
+1. Make all parts lifetime design and locally adapted for 10x energy savings
+2. Use resources that otherwise would be ‘waste’ or ‘unusable’
+3. Reduce the cost of home ownership for everyone
+
+## slide 25
+Power Tools and Machines
+
+Add skid steer implements::
+power trowel,
+skid steer backhoe,
+RTK gps tractor with remote, vibratory rolling compactor, tree spade,
+bucket,
+brush-hog,
+finish mower
+Chipper
+Grapple
+Rototiller
+Concrete mixer
+Mower
+Baler
+Hay rake
+Lumber mill
+Bale processor
+Heavy duty water pump
+3 point hitch converter

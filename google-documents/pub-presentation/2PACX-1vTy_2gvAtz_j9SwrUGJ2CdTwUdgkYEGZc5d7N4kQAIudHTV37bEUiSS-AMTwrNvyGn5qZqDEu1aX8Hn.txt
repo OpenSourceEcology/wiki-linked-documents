@@ -1,0 +1,230 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTy_2gvAtz_j9SwrUGJ2CdTwUdgkYEGZc5d7N4kQAIudHTV37bEUiSS-AMTwrNvyGn5qZqDEu1aX8Hn/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v19.06_Mega
+
+## slide 1
+BOM
+
+1” Bushings
+Torch - recycle from old one.
+2” Bushings
+6 axes need 24 of them
+Toshiba 6600 drivers
+1 for 3D printer
+3 for Torch
+6 for Heavy Duty CNC
+Stepper Motors
+6 with 8 mm shaft  (21 in lb) for torch/metal 3D printer/router
+6 with 10 mm shaft (26 in lb) for Heavy Duty CNC
+8 mm bearings
+Torch - 6 axes, 15 mm width total - 12 total
+Heavy Duty CNC - 6 axes - 45 mm width total (6 or 9) - need 36 or 54
+10 mm to 8 mm shaft coupler
+Need 6 of these for heavy duty cnc
+10.7 lb/ft weight of rod - 50 lb for 2.5 ft, 40 lb for 2 ft
+Force on Nema Stepper - 100 lb per motor, with 200 total. 120 lb tooth jump torque.
+40 pulleys
+105 meters of GT2 belt, 15 mm
+
+Torch
+2 X axes
+2 Y Axes
+2 Z Axes
+
+6 motors, direct couple to 8 mm pulley = $300 drive
+
+Heavy Duty CNC
+2 X axes, 2 motors
+2 Y Axes, 2 motors
+2 Z Axes, 2 motors
+
+12 motors,
+
+## slide 2
+2” Universal Axis
+
+Heavy Duty CNC
+2 X axes, 1 motors
+2 Y Axes, 1 motors
+2 Z Axes, 1 motors
+
+6 motors,
+
+coupler
+
+## slide 3
+3D Printer
+
+Use 4 Nema 17 motors to drive the gantry up and down - not the heated bed!
+
+Full heated bed could be heavy, so this avoids any issues
+
+Weight calculation: 4 lb force at 1” indicates 16 lb force at ¼”
+   -> This should clearly work! No extra
+parts needed.
+   -> point is to test the Supervolcano
+
+## slide 4
+D3D CNC Torch Table
+
+Y2 axis
+
+Design Concept = Modularity
+Applicable to Torch Table, Large Printer, CNC Router
+
+Use the Universal Frame System
+Use the Universal Axis - with 1” shafts
+Use the Universal Controller
+
++
+
++
+
+## slide 5
+D3D CNC Torch Table
+
+Y2 axis
+
+Motor Side 1
+
+Use Nema 23 Motor - bolt pattern already accommodated
+1 hr 12 min print time per half with 0.8 mm nozzle
+Live prototyping:
+Swarm print with 10 print cluster for full 6 axis machine = 14 hrs/10 -> Under 2 hours
+Full machine prints in under 6 hours
+Total print cost for 12 pieces (6 axes) - $15 at $16/roll in bulk
+
+## slide 6
+D3D CNC Torch Table
+
+Y2 axis
+
+Motor Side 2
+
+Latest version accepts both Nema 17 and 23 motors
+Accepts same Nema 17 motor screws as the 8 mm Universal Axis
+Main bolt pattern is compatible with the 30 mm spacing of 8 mm Universal Axis
+Compatible with 15 mm belt
+Belt hole is 24 mm wide
+
+30 mm
+
+## slide 7
+D3D CNC Torch Table
+
+Y2 axis
+
+Motor Side Evolution
+
+Shortened for quicker printing
+Belt hole widened for 15 mm belt
+
+## slide 8
+D3D CNC Torch Table
+
+Y2 axis
+
+Motor Side Critical Details
+
+Shaft Size should be 8 mm to match pulleys for 15 mm belt
+
+Bolt pattern matches Universal Axis motor side
+
+Bolt length accounts for Universal Axis thickness
+
+Motor torque corresponds to maximum 25 lb/inch of belt tension
+
+## slide 9
+D3D CNC Torch Table
+
+Y2 axis
+
+Parts needed
+
+1. Stepper Motors
+2. Pulleys - 15 mm
+3. Belt - 15 mm
+4. Bolts for mounting stepper to motor piece - m4
+a. Length of bolts is determined by the Universal Axis mounting.
+
+## slide 10
+D3D CNC Torch Table
+
+Y2 axis
+
+Pulley and Belt
+
+15 mm belt
+8 mm bore pulley, 20 teeth GT2
+
+## slide 11
+D3D CNC Torch Table
+
+Y2 axis
+
+Carriage Side
+
+Use a single unit with or without metal plate
+Metal plate not needed for 3D printer because forces are low
+15 mm belt fits
+
+## slide 12
+D3D CNC Torch Table
+
+Y2 axis
+
+Carriage Side 2 - Print Time
+
+Use a single unit with or without metal plate
+15 mm belt fits
+Use with or without metal plates
+
+## slide 13
+8
+
+Electronics
+
+Minebea Stepper Motor- http://www.eminebea.com/en/product/rotary/steppingmotor/hybrid/standard/data/17pm-k.pdf
+
+## slide 14
+In 6 pin mottors, omit the 2nd and the 5th pin from the 6pin connector (they are wired to the middle of the coil, which are useless to us
+
+If the motors have 4 pins, no modification is needed
+
+The colors are non-important, but I used them as a reference. For half of the Fem Cat5s connect: Blue from motor pin to #4 on Female Cat connector Red from motor pin to #6 on Female Cat5 connector
+Green from pin to #8 on Cat5
+Black to #7  For the other half, connect the opposite ones. So  Blue to #5
+Red to #3
+Green to #1
+Black to #2
+
+## slide 15
+Cat5 male ends are made IDENTICAL (no reverse in cables) as the T568-B color scheme. But the colors are not important as long as they terminate to the same pin at each end.
+Cat5 cables for 1 Y axis is cut to length: [2] 7’
+[2] 13’
+[3] 2’
+
+## slide 16
+
+
+## slide 17
+GT2 Belts, 6 mm wide Offer 8-9 In-Lb of Torque Capacity. 20 tooth pulley
+
+source
+
+## slide 18
+1” Linear Bearings
+
+1” Bearing Part Name
+Bronze bushings
+
+
+
+
+
+
+
+
+
+
+3D Printed

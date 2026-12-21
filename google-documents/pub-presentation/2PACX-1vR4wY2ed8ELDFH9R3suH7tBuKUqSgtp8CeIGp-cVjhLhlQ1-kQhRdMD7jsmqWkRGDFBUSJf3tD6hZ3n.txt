@@ -1,0 +1,130 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR4wY2ed8ELDFH9R3suH7tBuKUqSgtp8CeIGp-cVjhLhlQ1-kQhRdMD7jsmqWkRGDFBUSJf3tD6hZ3n/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Nmap:Alex_Au_Log::18.9_X_18.8_X_18.7
+
+## slide 1
+Alex’s DIY Laser
+
+Requirements + Specifications
+Minimalist laser tube that works that will burn through paper
+Industry Standards
+Firebreathers
+Former art on DIY Laser Tubes
+DIY Laser Diode Projects
+10KV Transformer
+
+Note
+Don’t need a cooling water jacket, simplifying design greatly
+Lead location… opposite sides, or adjacent? Experiment w/ this
+Mirror must be airtight.
+How much pressure is needed? (1/10th of an atmosphere?)
+Pinhole in mirror: 1mm?
+Special mirror: $20
+Aim to add more pics and links
+Mirrors should be smaller than the diameter of the PVC pipe
+Theory: bouncing, getting excited, then they go out the hole
+“Ionized gas”
+Optical hole, not a physical hole.(otherwise the gas will leak out)
+1 regular miror, 1 hole mirror?
+Option: a glass blocker to keep it in, and then… a “window”
+Google: lens adjuster
+Google: laser lens adjuster open source
+Google: open source laser adjuster
+Google: open source laser beam lens holder
+Google: MTU == optics collection
+
+## slide 2
+Alex’s DIY Laser
+
+Mirror
+
+1/2” PVC (link)
+
+Drill a small hole for wires (electrodes)  and epoxy the hole shut
+
+Neon Sign Transformer
+10kV
+
+Needs to be air tight and that is the hardest part
+
+Mirror
+
+Use tap and die to put in a fitting
+
+Filler + vaccuum fitting
+
+Off-the-shelf special mirror
+
+Optical
+Hole not physical
+
+If it’s a physical hole - need a window to prevent gas from escaping
+
+## slide 3
+Getting up to speed Q&A
+
+What is:
+Extruder - part of 3D printer that extrudes or spits out molten plastic for 3D printing
+Tool head - the part of a machine that actually does the work - such as an extruder for 3D printing, a router for a CNC circuit mill, a laser head for a laser cutter, etc.
+Give me an intuition of “how much” is:
+10 watts - 5 cell phones
+100 watts - the heat you emit. That is energy usage of a human or the energy of an incandescent light bulg
+What does a transformer do again? (converts AC into DC energy?) Converts AC from one value to another, can be higher or lower
+How important is it for me to understand the thoery of how a CO2 laser works, as in: how does something go from energy + C02 into laser
+It isn’t, but if you do know it, you will be able to answer more questions for yourself regarding design. Otherwise the design must be spelled out for you.
+What is the mechanics for how does laser actually works? (as in: light or energy bounces into C02 into a mirror a few times and then it comes out of a hole, out through the mirror? Or out of another hole in the pipe) - a tiny focused light beam of high energy density ablates or burns away material in its path
+What is:
+Plasma? An ionized molecule or atom - meaning a molecule that has its electrons stripped away by being subjected to high energy, and light is emitted when the electrons jump back to the molecule or atom
+Leads (the eletrical component wire…?) - electrical wires
+When you drill the hole, is it that you wire it through.. For what purpose, and then you need to “caulk” it up or “epoxy” it… what is epoxy and caulk… is that 2 different ways of saying the same thing? (to fill in a hole)
+When I’m going through the process of improving on an existing design… how do I make improvements? Why not just use the existing DIY design that’s available?
+
+Will i be going through the process of remaking the design in freeCAD? What are the total responsibilities … or what are the varying set of deliverables for making this DIY laser?
+When is “recursion” -- I know about it from programming, but is this said in a specific way just to mean that you can make more of the pieces earlier in the pipeline of whatever tool you’re making.
+What is a fitting? (fits into a pipe)
+What is a valve fitting? (shuttable, keeps it airtight, but lets things in)
+
+## slide 4
+Marcin’s Questions
+
+Where are the electrodes located?
+Are electrodes just wires or disks?
+What pressure of gas is required inside tube? Can it be atmospheric pressure?
+How much power will you get out of breath? Can we use just breath, or should we use 100% co2?
+How do you design the mount for focusing? Answer:
+
+End of PVC
+
+Lens holder, air tight
+
+Epoxy it airtight
+
+back
+
+Flexible Neck
+
+When one screw is screwed in, the back angle a particular direction
+
+6 mm
+
+## slide 5
+How do you design something
+
+1. To begin, get a structure. Make it strong that it doesn’t break, but not too much material that you are wasting material
+2. Use minimum parts
+3. Design things that are easy to work with
+4. Use easy to handle, common parts
+
+## slide 6
+Work Items
+
+1. Design the electrode - produce a tech design of an alectrode
+Specify the materials. JB Weld Epoxy.
+Sourcing
+Dimensions. See Fab Drawings.
+Any special details
+2. Design the Laser Tube. Length of ¾” schedule 40 PVC? 2’
+Where are the fittings? It will be shuttable. Valve.
+3. Design how you fill this with gas.
+4. Big deal: design the lens adjuster.
+5. Go to McMaster.com for STEP files of everything - you can import STEP into FreeCAD.

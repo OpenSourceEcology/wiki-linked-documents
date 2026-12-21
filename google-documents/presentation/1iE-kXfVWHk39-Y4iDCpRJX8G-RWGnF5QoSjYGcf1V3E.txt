@@ -1,0 +1,1047 @@
+Title: Strategic Plan 2015
+Source: https://docs.google.com/presentation/d/1iE-kXfVWHk39-Y4iDCpRJX8G-RWGnF5QoSjYGcf1V3E
+Linked from: https://wiki.opensourceecology.org/wiki/Crowdsourcing_Fundamental_Solutions_for_Pressing_World_Issues; https://wiki.opensourceecology.org/wiki/Development_Template_and_Transitions; https://wiki.opensourceecology.org/wiki/Emily_Aiken; https://wiki.opensourceecology.org/wiki/Strategic_Plan_2015; https://wiki.opensourceecology.org/wiki/True_Fans_Community_Management; https://wiki.opensourceecology.org/wiki/True_Fans_Hangout_-_January_2015
+
+OSE Strategic Plan - Rough Draft
+Links: 
+Development Method Strategy
+
+
+OSAT Development Methodology: Continuity of Development
+Issue: The development methodology for rapid, open source, continuous, interdisciplinary, iterative, integrated systems-based development must include access to rapid learning across disciplines. Such a requirement is inherent to an integrated systems approach. For development continuity of focused projects, all of prior work assets must be documented clearly. For rapid onboarding of new developers, documentation must be accessible readily - and quick digests, such as explainer videos, should be available. Open source, interdisciplinary development of appropriate technology thus presents significant documentation challenges that need to be addressed for such development to be effective. 
+
+Further, in order to tackle complex problems from an integrated systems perspective, a vast amount of knowhow needs to be documented and embodied by an open community of problem-solvers. This difficulty is aggravated when volunteer developer turnover occurs, or when new team members are brought on board, or when tag-team development occurs across successive time zones. Continuity of development needs to be addressed in transition events - such as when projects are completed or as projects change over time. New projects, new versions, and project forks need to be created effectively to achieve scalability and flexibility within the open development method.
+
+For complex, interdisciplinary problems - the potential of rapid learning and development lies in propelling open development techniques to solving wicked problems or global grand challenges. Specifically, the solution is regenerative development. Regenerative development has not yet caught hold within the mainstream of the proprietary, broadcast technology approach, as evidenced by continued degradation of human and natural ecosystems.
+
+Transition events (new machine versions, forks, design changes) have historically been a troublespot in OSE’s documentation. New machine versions or design changes typically broke the documentation. Specifically, in our module-based documentation platform, it was no longer clear whether a new module would fit with an older module in an overall machine.  New machine versions further had the issue of prior art not being carried forward effectively into the new version. This collapses the time-binding aspect of human development capacity, and reduces the open source approach to inefficiency that is common in the proprietary, broadcast approach. In order to address the continuity issue, OSE has developed a methodology that addresses the continuity issues as follows.
+
+OSAT Development Methodology: Continuity of Development 2
+Solution: For continuity in transition events, a smooth transition protocol has been proposed. 
+
+New Version Creation - Simply - whenever any design change is made in any module - the documentation of a new machine is started. A new step has been introduced on the overall machine level to track the version of the overall machine and the versions of the modules. Since the overall machine always changes when any of the modules changes - a new version of the machine is created in order to preserve integrity of the entire documentation - not allowing ANY documentation inconsistencies to enter. This must happen even if the change to a module is minor. Period. On Dozuki, 2 links must be updated only: the link to the documentation of the overall machine and the link to the module that has been changed. Any machine that has been documented at Dozuki receives and icon. If the icon is grey, it hasn’t been prototyped. If it is black, it has been prototyped in real size.
+Scalability Analysis- The requirement for this methodology is that a wiki remains infinitely scalable given the above method of new version creation - or scalable to thousands or millions of different projects. The issue is redundancy of data. On dozuki, the link to the former version simply is put into Earlier Versions. On the wiki, 2 spreadsheets are created - so about 500 new page holders - the only memory requirement is new page title to set up the new pages - say about 10 kilobytes. Thus, this is completely scalable - a new placeholder for a new project is set up with 10k of memory. All the remaining modules remain the same - a redundancy issue is not encountered because new machine versions can have valid older module versions.
+Forking - OSE encourages forking into new versions that may be later pulled back into the main trunk as a sub-version. Forks are to be documented on the wiki, where a page is set up for the specific fork to mimic the Dozuki graphical index.
+New Machine Creation - same as New Version Creation, except that the main machine and all submodules must be created. New Machine creation currently takes a couple of hours to set up.
+
+Note: once it is proven that a rapid development process (2 weeks for the complete design of any product from scratch) can occur and can be replicated, it will be time to formalize the process into an automated platform that manages all dependencies as needed. For now, we should examine how Github tracks a bunch of different modules, not just versions of one program. The difficulty in hardware is that the documentation of the product changes in addition to the product itself changing - so the versioning software has to track not only the product, but product documentation. Has software development figured this out?
+
+OSAT Development Methodology: Continuity of Development 3
+Diagram of New Versioning - Forking - and New Machine Creation - in cases of System, Machine, Module, and Component. 
+
+OverallModule
+submodule
+New Module
+submodule
+change
+Solution: Need to carry over all development work without any changes to modules that were unchanged, but changing the submodule that changed and the Overall Module. This needs to happen for ANY new version, fork, or replication. To keep track of changes, change log should be documented on Overall Module. 
+Process: When a single module changes, new Overall Module must be changed to reflect the correct versions of modules it consists of. 
+
+Distinction must be made also between documentation being updated vs. design changed. Documentation updates can be made in old versions, but design changes can be made only in current versions.
+
+Issue: new Dozuki placeholders must be created manually.
+
+Issue: new spreadsheets can be made via scripts locally
+
+Issue: naming of pages must be uniform, so if index breaks (Google goes down), a manual search on wiki still succeeds and can reconstruct the documentation.
+these are Dozuki pages with links to wiki
+
+OSAT Development Methodology: Continuity of Development 4
+Assumptions: 
+Quick on-boarding of collaborators - 4-6 minutes on process, ½ hour on technical subject matter.
+Open boundaries to project - anyone can join with 2 minute orientation, and  1/2 subject matter prep.
+Assumes massive parallel participation, so rapid, cross-disciplinary learning is critical
+Assumes selection of roles and commitments PRIOR to joining the Sprint.
+Preparation involves you assessing by doing. You commit to work product generated by event.
+Instead of design sprints, focus on Hackathon Sprint - 48 Hours of Power.
+Adaptability to any project, swarmability with 200 people.
+Assumes Extreme Learning and Development.
+Focuses on the Extreme Approach
+Requires enabling, ubiquitous tools
+Is rewarded with Badges
+Requires people to learn skills not known, so assumes prep of many different learning assets.
+
+Strategic Plan 2015
+Table of Contents
+Schedule
+State of the World Discusses Making Positive Change, and how OSE is working on addressing critical issues in its claim of “Providing Fundamental Solutions to Pressing World Issues”. Summary: A serious attempt is made at distilling the complexity of proposed, generally accepted solutions - as improved via the explicit addition of Open Source. Builds upon existing, generally accepted solutions from RMI to Open Source Everything Manifesto to other thought leaders - and focusing on an integrated, systems ecology, and integrated life cycle assessment. Motivation: when discussing a Strategic Plan for Solving Pressing World Issues, we must begin with a clear, undisputed assessment of global affairs - focusing on positive change that literally everyone agrees upon - from maintainers of the status quo to radical changemakers.   la 
+Research top efforts with stated purpose of ‘improving the world’ and refactor these
+A la Democracy OS, vote/comment on these, and implement them according to OSE principles. This could become the Transformation Manifesto.
+Centalization vs. Distributed Economies for generating economic surplus towards Human Evolution - advantages and disadvantages of both
+Environmental and Global Geopolitical Issues
+Distributed vs Broadcast approach
+Mental Model behind OSE Strategy
+Strategic Evolution of OSE Discusses history of Goals and Execution Plan from 2004 to 2014. Summary: General goals are relatively stable, but Execution is undergoing radical evolution. Refinenments of Mission and Vision.
+Core Values and Approach The One Word current summary of approach is Distributive Enterprise. Summary: key to an ethical transformation of empire is people taking personal responsibility for ceasing to fund their own oppression - via lifestyle of direct investment in creating in an ethical economy. To this end, we provide an education program for open source production
+Positioning Strategy
+Bootstrapping Approach - Due to the program scope, the transformative goals, and the ethical approach that centers on responsibility, recruiting for OSE is especially difficult. (Describe qualities of potential collaborators). Summary: our approach focuses on slow onboarding that demonstrates commitment to values and capacity to produce results.
+Providing fundamental solutions to pressing world issues
+Collaborative Development
+Distributive Enterprise (DE)
+Systems Ecology and Integrated Humans
+GVCS as platform for creating a generalized product-service system development method
+Communications Strategy -  elements
+Publishing Strategy
+Character Stand and Promise
+Table of Contents (continued)
+The Vision The vision is to create a world based on Ethocracy: rule by ethics, not special interests and propaganda. Summary: world peace, end of artificial scarcity, education and material security for all
+Milestones Several key milestones are required for the overall program, with the depth . Summary: basic proofs of concept have been achieved, with higher than expected results in general, with specific goals set to address some points of slower-than-predicted adoption.
+Metrics Open Source Ecology is the means, an Ethocracy is the goal. Summary: metrics are presented by which every initiative of the OSE movement can be assessed. This includes Lifecycle product assessment, tarnsformative goals, ethical approach, lifestyle investment, and Health assessment of participants and their environment, based on generally-accepted principles of prosperity. Fundamental principles of war, peace, and prosperity. On nonviolence and crushing of bastards. Relevance of direct connection of humans to their life support systems. Keywords: Lifecycle Assessment, Emergy, Systems Ecology, Distribution of Wealth, Transparency, Odum, RMI. 
+DE Continuity Metric - for assessing the progress stability of a lean, scalable-impact, distributive (as opposed to distributed) organization based on Partenerships, Contractors, and Volunteers, which is intended to address turnover onboarding via sophisticated process clarity and transparency for rapid learning
+20-Year Timescale Goals Summary - one OSE Campus per 100,000 population (8.7B projection)
+General Business Scaling Strategy
+OSE Mental Model of Transformation
+Collaborator Strategy - Partners, Workshop Participants, OSE Fellows, OSE Senior Fellows, Volunteers, Contractors
+Distributive Enterprise collaboration - modular enterprise
+Develop Enterprise Models
+Workshop Model
+Immersion Training (3 month)
+Scaling projections
+Towards Zero Marginal Cost of Scaling
+Outsourced Open Source Production Model
+Scaling Projections
+2 Year Curriculum
+The OSE Campus - an integrated education facility
+Scaling Projections
+Dogfooding Enterprise Models
+Workshops, Outsourced Production, and Curriculum
+Keys to success - legal and business planning, templating, wrappers
+Rollout + Sequencing
+GVCS
+Associated and enabling hardware technologies
+Product Ecologies - Modular Open Source House (energy, ag,  construcion), Tractor Construction Set (Industrial), Open Source Fab Lab Construction Set
+
+	
+Biz plan
+Expansion Model
+Dev Template
+Dev Template
+
+Table of Conents 2
+Positioning Discuss how OSE positions itself with respect to its core competencies
+Extreme Learning - “The Lynda.com of Applied Skills Learning for the Common Good.” All free access, motivated by ultimate distribution of power. Value model: driving traffic to OSE development by providing solid skills to developers, and good relations with the global community. This contributes to the OSE brand via creating recognition as the definitive space for education towards: “Aplied Skills for the Common Good.” Positioning gains its power from an ethical stance. Focus is on open tools, such that these become the preferred option. Requires metrics for the adoption of open tools - check in with existing communities regarding user base, and how we can track it.
+
+Review + Contribution Strategy - review refers to existing work; contribution refers to value input. Concept is that if a mechanism for micro-time-binding is developed, then advanced technology developent can happen. Micro Time-Binding requires documentation. Conjcept: micro-review can distill widsom of crowds if a mechanism is created. Concept: while micro-contributions can be not helpful if mismanaged, the trick is to create a platform for micro-time-binding contributions.
+Crowd -  upvoting content, submitting content
+Calculations - given certain designs - calculations or other upgrading/processing can be made upon them for refining the design
+SMEs - doing more formal review, calculations
+Improvement - general feedback for organizational learning.
+
+
+	
+
+Character Stand and Promise
+Summary:
+
+Ambitiously standing on the shoulders of giants for the systems ecology perspective, yet grounded and immensely practical towards getting there
+Extreme, One Day
+Collaborative, inclusive, transparent, teaching
+Distributive towards the Open Source Economy
+Regenerative
+Transformation of economy so humanity can begin on Ethics
+
+Also:
+OSE is a personal and lifestyle brand of responsibility for the surrounding world
+
+
+
+
+
+
+Link to Working Document
+
+Key Lessons Learned: Distributive Enterprise 
+Open hardware has great potential to solve pressing world issues, but the disruptive effect remains largely unrealized
+To date, only one product on the market appears to have a majority market share compared to proprietary versions - the Arduino microcontroller
+The open source RepRap 3D printer project is a foundation for a majority market share in the 3D additive manufacturing arena, though majority market share involves proprietary products that built on the open RepRap base
+Open source is extremely significant in that if open source technology dominates the marketplace, a positive chain reaction can happen:
+A distributed framework of production and development (Jeffersonian democracy) can be created to accelerate innovation under the assumption that monopolies are not created and more economic agents can bring about better products by collaborating
+Distributed production acts as an antidote to centralization to close the ever-widening wealth disparity gap
+Technological inequality stops being created if technology transfer is being carried out effectively - addressing first world vs third world disparity, thereby correcting the ongoing trend of economic colonialism
+More adapted and localized production can happen, within a higher level of balance with natural life support systems
+wealth enables education, and distributed technology inherently requires distributed education, so there is a positive feedback loop in education
+economic inequality within nations is reduced as barriers to entry are lowered. ‘Unemployment’ falls
+Invalid regimes propped up artificially by economic monopolies get a funding cut, addressing a host of global issues
+Vast amounts of people do meaningless or destructive work that should be minimized: secret codes, not valid laws, in the legal arena; military establishment; bureaucracy; meaningless or dangerous jobs in factories, mines, and sweat shops; competitive waste of companies competing in the same space instead of collaborating to make a superior product; advertising or sales where people try to sell surplus or unwanted items, etc.
+Given the above, it is the absolutely imperative that the market share of open source products increase, and that sound economic models and frameworks be created to bring about more open source collaboration. This is an imperative and a moral duty for any person interested in creating a better world.
+Given the above, Open Source Ecology is proposing Distributive Enterprise as a tactical mechanism for advancing the market share of open source products.
+What is OSE’s Distributive Enterprise Model?
+
+Key Lessons Learned: Distributive Enterprise 
+Open hardware has great potential to solve pressing world issues, but the disruptive effect remains largely unrealized
+To date, only one product on the market appears to have a majority market share compared to proprietary versions - the Arduino microcontroller
+The open source RepRap 3D printer project is a foundation for a majority market share in the 3D additive manufacturing arena, though majority market share involves proprietary products that built on the open RepRap base
+Open source is extremely significant in that if open source technology dominates the marketplace, a positive chain reaction can happen:
+A distributed framework of production and development (Jeffersonian democracy) can be created to accelerate innovation under the assumption that monopolies are not created and more economic agents can bring about better products by collaborating
+Distributed production acts as an antidote to centralization to close the ever-widening wealth disparity gap
+Technological inequality stops being created if technology transfer is being carried out effectively - addressing first world vs third world disparity, thereby correcting the ongoing trend of economic colonialism
+More adapted and localized production can happen, within a higher level of balance with natural life support systems
+wealth enables education, and distributed technology inherently requires distributed education, so there is a positive feedback loop in education
+economic inequality within nations is reduced as barriers to entry are lowered. ‘Unemployment’ falls
+Invalid regimes propped up artificially by economic monopolies get a funding cut, addressing a host of global issues
+Vast amounts of people do meaningless or destructive work that should be minimized: secret codes, not valid laws, in the legal arena; military establishment; bureaucracy; meaningless or dangerous jobs in factories, mines, and sweat shops; competitive waste of companies competing in the same space instead of collaborating to make a superior product; advertising or sales where people try to sell surplus or unwanted items, etc.
+Given the above, it is the absolutely imperative that the market share of open source products increase, and that sound economic models and frameworks be created to bring about more open source collaboration. This is an imperative and a moral duty for any person interested in creating a better world.
+Given the above, Open Source Ecology is proposing Distributive Enterprise as a tactical mechanism for advancing the market share of open source products.
+What is OSE’s Distributive Enterprise Model?
+
+Tractor Construction Set
+Overall Strategy
+CEB Press
+Modular MicroHouse
+Generate Icons
+Permaculture Application
+Approach
+Development Template
+2 Week Dev Cycle + 
+Auto Funding Generation
+Distributive Enterprise Accelerator
+Rollout and Sequencing
+Gamification
+Requirements Publishing
+Key LCA, regenerative development, and Emergy Metrics can be developed for scoring of game results
+Communications Strategy
+Crowdsource Everything
+The general strategy is to keep true to the Extreme Manufacturing rapid builds as a transformative social production model, which has been shown to have real economic power ($10k net revenue for a weekend event). Develop the world’s first Distributive Enterprise as a proof of concept for the brick press (testing whether attaining viral replicability criteria is feasible, as evidenced by market domination of open source in any given sector), and thereby start a Distributive Enterprise Incubator, position as ‘addressing pressing world issues’ - as the key differentiation from the ‘competition.’ MicroHouse may be our killer app, with large market and ability to gamify. Clear communications protocol needs to replace OSE winging it, and global collaborative acceleration for OSE can happen when task/microtask requirements are published cosistent with a 3-10 year rollout and sequencing plan. The crown jewel is devleoping the dev method itself so a complex product can be designed, funded, and built on 2 week cycles.
+Build Upon Others
+Leverages large and existing community of regenerative development
+Critical development in extreme manufacturing platform to deliver the promise of accelerated innovation including funding. Make IP and centralizing funding irrelevant.
+Generate Infographics for all Development Protocols
+Tests societal diffusion of distributive enterprise
+Platform for wide public participation including CV, wood gas and solar power cubes
+Large market including housing, food + energy security
+100 Person Build of Workshop
+Modular Construction XM Proof of Concept
+ April 30 v1.0
+1 month prep, 2 month Tractor Design Challenge - Aug 1 build
+5 month Design Challenge with SweetHome Modules + Landscape Design in Game Engine Prototype
+$10k
+ 1 week
+ Feb
+6 week
+ 1 week
+ Parallel Feb
+3D Printing Prototyping
+Laser Cutter Prototyping
+Animations
+Gamification Requirement
+
+Pivot: Unleashing Mass Parallel Effort to Develop Tools, then Products 
+Generate Icons
+Enterprise Dev
+2 Week Dev Cycle + 
+Auto Funding Generation
+Communications Strategy Development
+Crowdsource Everything
+The crown jewel is developing the dev method itself (Tools and Processes) so a complex product can be designed, funded, and built on 2 week cycles - by developing mass parallel protocols for Design, Build, Funding, Enterprise, Communications, Collaboration Development. Dive into the community - collaborate. GVCS remains as testbed for the effectiveness of an open source development platform.
+Build Upon Others
+Generate Infographics for all Development Protocols
+Laser Cutter/3DP/Circuit Mill Scale Model Prototyping
+Animation Production
+Video Production
+Crowd Communications
+Construction Game Development 
+Extreme Construction Workshop Development 
+Regenerative Agriculture Development 
+Precision Machining Development 
+Prototyping Development
+Design Sprint Development
+Collaboration Development - Social Technology
+Distributive Enterprise Accelerator Development
+Cloud CAD Development
+Design Challenge Development
+Simple Manufacturing Development
+XM Workshop Development
+$
+$
+$
+Start with CEB, apply to 3DP (Jeff, Joshua)
+Development Charrette Development build the high level direction - for OSE International and Chapters
+
+Baseline Build Time Calculation
+Extreme Construction Workshop Development 
+Simple Manufacturing Development
+$
+Simple Manufacturing Development 
+
+Tiered approach: different length for different skills
+Accelerator Development
+$
+Primitive v1 Accelerator Development
+Simple Model - Test Driven - Hack it together - don’t charge a lot - Learn a lot
+Workshop: How to Go into Production with a Local Fabricator
+finding, working with, supervising, educating, contracting
+Certification to Produce: Fabricator
+Certification of the Entrepreneur
+Virtual Faculty
+Marcin writes Requirements
+Outsource Education in Workshop
+Work with Companies that Provide Volunteer Hours
+Free Faculty, Heavy on the Recognition
+Agreement: someone sets up a brick press business. Workshop participant gets Level 1 Certificate. Value of certificate is OSE transparency on skills learned. Certificate contributes to OSE Cred like TED Cred. Continuing education credit. Finder’s Fee for OSE clause. Moral open book license? Provide material sourcing, cost/time of build data, margin data. Say it in a positive way in the workshop. Here’s what we think believe belongs in the public domain. Central machine register. “If you don’t share with us, we don’t share info with you.” Serial number - registry. 
+Other Certificates
+Welding
+Torching
+CNC Torch, etc.
+Certification Process for the DE - Featured on website if they document or develop
+Set up name collection for people interested in Workshop?
+Models: OSE builds; 100%, OSE farms out the building to sweiger,, OSE supervises a build for someone else to sell, someone else sells, - matrix: who sells, who produces
+
+Key Lessons Learned 2011-2014 -1
+Replication
+Publishing heavy machine blueprints is sufficient for others to replicate the machines, without any direct involvement from OSE - CEB Press, James Slade, 2011, but not sufficient for replication to go viral. Number of replications is under 1 dozen per year in 2012-2014
+Prototyping	
+It is possible to build heavy machines in a single day - CEB Press, 1 ton,  2012, with 10 people
+Using modular components, it is possible to prototype new heavy machines in a single day - Ironworker machine, 2013, 12 hour build, 2 people. 
+Modular Construction Set approach allows a wide variety of related machines to be built from common parts - from a microtractor, bulldozer, backhoe, to ironworker machine, to CNC torch table frame. 
+Novice participants are sufficient to build heavy machines provided crash course training and quality control by a skilled leader. This allows serious production to occur in a social production model.
+Documentation
+First ever realtime documentation of a build was performed.  Complete instructional and bill of materials was produced at the same time as the build itself - via remote team and upload of multimedia content to the cloud. 
+Proof of concept of how documentation can be produced on the fly in a lean prototyping environment.
+Design Sprints
+Design Sprint participants max out under 2 dozen people using current documentation methods. Limiting factor is tag-teaming efficiency, determined primarily by the effectiveness of documentation
+SMEs
+By far the most fruitful collaborator to date has been the retired SME, followed by the committed hacker
+and significance
+
+Strategic Conclusions for 2015
+Modularity and Scalability
+Tractor has been run successfuly with 1 to 3 Power Cubes - or 27 to 81 hp.
+Down-Scalability: small 1 hp Micro Power Cub can run tractor (4000 lb pushing force)
+Universal rotor has been used for multiple purposes from wheel drive, tree-planting auger, string trimmer, trencher, honey extractor to show the versatility of the device.
+Development of Single Products vs Overall Set
+Overall set-centric development works well if project is funded primarily via foundations
+Individual machine-centric development leads to product release and bootstrap funding (no external funding is needed) 
+Developer Turnover
+Volunteer turnover is common when the developers are not generating revenue from OSE work
+Solution is building in revenue generation, such as production, workshops  
+Entrepreneurship has proven successful in long-term developer retention.
+Modular Design and Swarm Build (Extreme Manufacturing)
+Open source design allows design effort to be reduced by a factor of 10
+Modular design allows build effort to be reduced by a factor of 5
+Swarming on builds can compress duration by a factor of 10, though not the effort
+Modular design with a swarm build can reduce build time by a factor of 10-100
+               Weekend build of a house?
+
+
+and significance
+
+Program Area Strategies
+Develop LifeTrac Construction Set (20 machines) as end-goal of regenerative agriculture package.	
+Reframe LifeTrac around an existing, large permanent agriculture (permaculture) and  sustainable agriculture development community
+Collect open enterprise models (such as Farm Finance Challenge)
+Develop crowd development mashup site for farm/landscape design 
+Reframe around Permaculture Workshops to showcase and dogfood the technologies, thereby also generating revenue to fund builds directly
+Host machine-based Permaculture Workshops where we build and use a tool from the Tractor Construction Set
+Permaculture Workshops
+Since we are able to attract top names, we can leverage this for accelerated development of regenerative agriculture
+Contributes to various agriculture, materials (charcoal fuel, strawboard), and energy enterprises
+Our current program for Housing involves integrated distributed systems of landscaped MicroHouses with aquaponics and building integrated photovoltaics, as well as biochar gas and electrolytic hydrogen 
+Feasibility of low-cost high pressure electrolysis must be evaluated
+Include game engine as a design platform for 3D construction models
+Include SweetHome3D libraries, Blender, and FreeCAD protocol as a mashup design platform
+Collaborate with a professional Socially Conscious Game company
+
+Program Area Strategies 2
+Precision Machining Construction Set
+Use a generalized box beam+precision construction set frames for universal precision machines, integrated with Tractor Set
+6 axis using linear and rotational precision components
+$5/hp milling head power via hydraulics (we welcome a lower cost option:))
+Combine heavy duty precision machining (engine blocks) and light duty (torching and laser cutting)
+Integrate with oxyfuel (hydrogen and char gas) energy infrastructure
+Utilize generalized Encoder Module (for hydraulic or electric drive)
+Use a generalized, modular controller
+Building Construction Set
+CEB Press is core of masonry/natural materials program
+Strawboard is compressed heated straw
+Various mixes with lignocellulose or lightweight inorganic aggregate are possible
+Optimized mixes lead to 3D House Printing
+Distributive Enterprise Model
+First proof-of-concept: CEB Press - need to complete this
+Paves way for Modular MicroHouse
+3D Printer is a great candidate after the Brick Press:
+Large and growing market
+Large open source community
+Lends itself to small scale production and workshop model
+
+Program Area Strategies 3
+Documentation/Development
+Use realtime, cloud collaborative documentation stack as proofed in 2013
+Build stack vertically to include realtime CAD, storytelling, and funding
+Build stack horizontally to involve other supporting groups in CAD work
+3D Printing Construction Set
+Develop 3D Printer as a product for sale 
+Use proceeds to fund rapid prototyping capacity, including certain parts like rubber o-rings	
+Blends into high performance seals for hydraulics
+Evolve to construction materials for 3D house printing
+
+
+
+Process for Crowdsourcing “How To Make a Better World” 
+Summary: Open Source Ecology’s approach is to create “fundamental solutions to pressing world issues.” To do this, we are building upon existing knowledge. To communicate and refine our approach, we are writing a book on OSE. As a starting point, we are assessing existing proposals for “fundamental solutions to pressing world issues.” The goal is to survey known solutions, and build upon them, while including OSE values:
+
+A distributed network approach, as opposed to centralization
+Regenerative approach to nature and society -  as opposed to creating new problems and trying to fix them
+An open approach - one based on transparency and open source everything
+A systems-thinking, ecological approach
+Harmonious and ecological balance between humans and natural life support systems
+Integrated approach combining indigenous wisdom and modern technology
+A long-term, essential solution, not a band-aid on deep issues
+Nonpartisan, non-political, non-violent, secular approach
+Tending towards freedom, prosperity, and pursuit of happiness
+
+Process: 
+Google Form - collects entries. Entries are then transferred to and voted upon in an upvote mechanism. Or just do it on an upvote platform directly. Platform allows upvotes and comments. This is then processed. Very loose and freeform. In the meantive, start  a Solutions Page.
+Set up a platform - rank different areas as critical for improving: wealth distribution, internet freedom, education, food security, energy security, housing, financial system, resource conflicts, imperialism, loss of meaning, health epidemics, environmental regeneration, quality of life, militarism, prison system, corporate media and government, gender inequality, global geopolitics, human rights, corporate crime, taxation, political reform, legal reform, indigenous rights, manufacturing, slavery. If an issue is not mentioned, select Other and write it in. 
+Platform captures crowd feedback where people propose a deep solution. 
+Along with solutions, we identify the leading practitioner, authority, expert on solutions to the topic, upon whose shoulders we can stand in making your proposal.
+Discover who else is working on producing such fundamental solutions, and collaborate with them.
+Conditions of Satisfaction: This search will be deemed complete once 1000 of the top thought leaders in various global
+grand challenge areas will have provided feedback, such that an integrated program can be created based on the common 
+ground found in the different solutions
+To provide feedback on this page, click here for OSE’s Feeback Form.
+
+Rollout and Sequencing
+One Item 
+Second Item
+
+2014 Budget Report
+To provide feedback on this page, click here for OSE’s Feeback Form.
+
+Development Template
+List of 
+All Steps 
+Requirements
+Readily Forkable
+Allows Different Views
+Low barriers: Does not Require Programming
+Embeddable Anywhere
+Display by Different Views 
+Not Redundant
+Prioritized in Default View
+Simple: add a column which identifies view; organize by sorting view column
+Link to Product
+Third column
+Level of Completion
+Custom Displayable in any format
+weak AI-capacity
+Can Generate Infographics
+Generates a Construction Set: options
+Spreadsheet Parseable to Display any Content in any Platform
+Generates Burndown Graph
+Newsletter Generator
+Generates Statistics Dashboard
+Generates Credits and Product Label
+AI: produces work announcements when steps become doable
+Generates Posts, Media, Updates, etc.
+Icons for
+All Steps 
+Front End Graphical Index 
+Feeds All Communications
+Team + Contribution Transparency via Link to Work Log
+Shows Rollout and Sequencing
+Link to Product
+Includes Open Source Browser-Collaborative 3D Design
+You work on Desktop in FreeCAD or Wings3D, and browser parses your file and uploads/downloads any diffs. You control your browser view, independent of the desktop view. All design activity is local, all display is global.
+Generates Crowd Funding Campaigns
+
+Communications Strategy
+Basic Requirements
+Establish Baseline Data/Metrics
+Media Ecology Team is created
+Participation only after earning Badge for Specific Task
+Use resources to create assets, not to buy advertising
+Tag Team: 1 hour prep by MJ 5x per week, tag team by a Media Ecology Team
+Maintain Metrics
+Gamify: leaderboard, badges, score, rewards to community for spreading our word, celebrates accomplishment
+Begun only when Minimum Team is Collected
+Start with Volunteers earning Badges as trial period
+Self-funded: community/media person runs a weekend Media Strategy Workshops for social entrepreneurs to fund their position. This 
+Documents Templates/Protocols for Future OSE Campus Operations
+Super-simple, access non-restricted protocol Template that can be given to crowds
+Sprint Leaders Team runs the sprint
+Self-funded: community person runs workshops on 3D printing + laser cutting, and develops rapid prototyping capacity across the community
+Find a Mentor for This to Develop
+Includes: tag team workflow (MJ+Team) + social media strategy, media assets generation, network creation, crowd video, crowd graphics, crowd publishing, collaborative content creation, Development + social integration, addresses link of: forum, wiki, Dashboards, Statistics, IRC, email,  FB/Diaspora/Tsu/ Twitter/ Google+/ YouTube/ LinkedIn/ Instagram, stack overflow, reddit, podcasts; top 100-OSE-related: podcasts, news, blogs, FB groups, FB pages; Press Kit, Press Release
+Communications Advisor
+Social Media Protocol
+Press
+Video
+Graphics
+Animation
+Development Channels
+Blog/Vlog
+Branding
+Network Building
+
+Mass Parallel Sprint Concept
+Basic Rules
+200 People = # Dev Steps
+People work in pairs to collaborate or to cover absence
+Participation only after earning Badge for Specific Task
+Badge System
+Development Template
+Summary of  Rollout and Sequencing
+1D
+30-60D
+30-60D
+Tag Team Continuity
+2 hr focused commitment
+Meaning: Global Challenge Orientation and How this is Addressing It
+Burndown is kept: to measure performance and to gamify
+Principles
+Gamify
+Clear Rewards
+Culmination in a Physical Event 
+Meaning + Purpose: global challenge and how this is addressing the challenge
+Celebration is Included
+Begun only when Minimum Team is Collected
+Attendance is Kept
+Crowdfunded Reward is Included, Voted by Funders. Weight of vote is weighed by amount paid up to 25% of vote.
+Protocol is Documented
+Super-simple, access non-restricted platform Template
+Sprint Leaders Team runs the sprint
+Effort never wasted - preparation builds community, produces assets, etc..
+Icons for Development and for Skills  Badges
+Module Icons
+Full Deployment of CEB Press
+Full Deployment of CEB Press
+
+Mass Parallel Sprint 2
+Basic Components
+CAD
+Requirements
+1h
+Gamify
+Clear Rewards
+Culmination in a Physical Event 
+Meaning + Purpose: global challenge and how this is addressing the challenge
+Concept
+Design Rationale
+Usable Modules
+Module Graphical Concept Diagram
+
+Communications Strategy:
+Assessment of OSE Presence
+Status:
+Intro site is available - main site. Needs work.
+Wiki - is not well organized, needs to be made crowd-contributable like Wikipedia
+Key issue: version tracking. With every new prototype developed, the information architecture is corrupted as some parts remain the same and others become outdated. This is not possible to maintain because all old information must be kept intact.
+Platform for any User (not developer) to see our material is not really available
+Developers do not see overview of status or specific needs
+Website gives information on present state of machines, 
+Solution: provide Sequencing and Rollout, and updates, but final states are found on social media platforms 
+Needs: 
+a self-directing platform for contributing to Projects
+Status visible
+Protocols visible
+Explainer video on How to Contribute once all protocols are developed
+After protocols are developed, they are beta tested with a large group for scalability
+Simple Explainer Videoplainer Vi
+TED Talk at front of main website - this is the front face of OSE
+May need an up
+
+Solution:
+Group by product ecologies for understandability, not machines - emphasise these on website, then do the individual ones as secondary
+Develop Wikipedia-like platform for OSE
+Everything is thus modular. Use Dozuki
+Allows for different viewpoints
+Overall Activities of Network (Dev Template)
+Zachman Viewpoints
+Collaborative Wiki  Cleanup Effort
+New Development
+
+Badges + Profile + Crowdmap
+Development Social Network = Tsu
+Badges from Graphics Template
+Graphics Assets:
+Icons
+Development
+Community Building
+
+Zachman-based Dev Board
+Development Strategy: Reframe Collaboration as a Network
+Product Owners Seed Requirements 
+Metrics Dashboard
+Funding Strategy + Dash
+Produce Wiki Template which seeds the protocols (AI-like capacity)
+Technical Paper on Dev Method
+Simple Explainer Video
+Key: treat everything is modules. A system is a module of a system ecology
+Develop
+Crowd Video Protocol
+Crowd Graphics Protocol
+Crowd Upvoting Protocol
+Clear Criteria / Calculations / Metrics
+Common Video Venue as Embeddable Page
+Common Ground: Collaborative Open Source Hardware Development Community
+Crowd 
+Fund
+Extreme Meetup
+Extreme Build
+Development of Protocols
+Google Ads free to 501c3
+Machine + Module + Skills Badges Icons Dev
+T-Shirt Construction Set
+True Fans + Total Transparency
+Microdonor: flattr, bitcoin, Dwolla, etc
+http://www.goodsearch.com/
+Documentation Publication Template
+Press Releases
+Vote on which Prototype to Build
+Criteria for Build-Readiness
+Bookstore
+Personal Funding
+Charitable Contributions
+Network Enterprise Development
+Experimental Workshop Revenue
+IoT 3DP
+Crowd CAD
+Crowd Animations
+Community Reputation, Credit
+Online Training and Exams ; Portfolio
+Crowd Video Protocol
+Each Development Step Earns a Badge
+Poster
+Computer and Bumper Sticker
+Crowd Image Creation - Gamify for Points
+Chicken, Lettuce, Bread CSA
+MediaGoblin STL Repo
+Communications Channels
+
+Communications, Media, and Community Building Strategy Construction Set
+Vlogging
+Blogging
+Limewire
+FB
+Diaspora
+Twitter
+Wiki
+Website
+OSE Podcast
+“Stack Overflow”
+Concept
+Current State
+Desired State
+Comments 
+Concept Suggestions
+Metrics
+History
+RSS Feed / General News Feeds
+Analysis of Industry Standards
+A collection of Open Source Media Strategies from other orgaizations for organizational learning
+Key Resources that Should be followed by all Social Entrepreneurs working for systems disruption
+Media Advisor
+Role Description and How to Find An Advisor
+Linked-In
+Tsu
+YouTube
+Vimeo
+Forum
+Social Network Building
+Explainer Videos
+RSA Animate
+Picture Repository
+Crowd Design Platforms
+Reddit
+Collaborative Video Edit
+Metrics
+Dashboard
+TED
+FB Network Building
+Diaspora
+Network Aggregation
+Network Curation
+Network Collaboration
+OSE Developer
+Profile
+OSE Cred Score
+Jae’s Working Page
+Content Creation and Promotion
+FB Network Building
+Top 100 Podcast Guest
+Top 100 Podcast Guest
+Collaborative Swag Creation
+Define 
+Collaborative Funding Development
+Ecology of Flattr, Bitcoin, Donate, funding basket, donation with various services - so a wide range of contributions can be tapped, while remaining ethical and developing the Highest Good of All
+Publishing Strategy
+Noun Project Icon Curation
+Badges
+
+Publishing Strategy
+Issue: effective media/communications strategy is the most important part of a group’s media/communications plan
+Solution: it is important to establish a structure and protocol for communicating thought leadership in an integrated way. This includes developing ways in which the community can support this communication in order to clarify the message and make it consistent. There are numerous channels and means of communication, and these need to work together smoothly and efficiently.
+
+True Fans Hangout Invite
+Blog Post expanding and clarifying main points 
+True Fans Hangout
+Monthly Newsletter
+Premiere access to the latest thinking and direction of OSE, the movement. Published as a preview on Social Media with a brief summary. 
+Note Taker: provides a transcript from recorded file
+Voice Recording: using freeconferencecalls.com
+Publish on social media
+Newsletter Template
+Mass Email Service
+
+Communications: FB Strategy
+Identify top 100 communities related to OSE and produce a Collaboration vlog invite  for them
+Develop Vlog script for publishing for each venue
+Identify Top 100 Allied FB Groups
+When posting on, alert key contacts
+
+Communications: Crowd Video Edit
+Existing Protocol - http://sustainablehuman.me/video-remix-project/
+Develop OSEdit - http://opensourceecology.org/wiki/OSEdit 
+
+
+Communications: Collaborative Content Creation
+Sustainable Human collaboration -  http://sustainablehuman.me/content-curation-project/
+
+Communications: Collaborative Swag Creation
+Good Starting Point - Collaborative production of a Sticker Pack - with many open source projects collaborating
+Contract between collaborating groups regarding usage license, fulfillment service, and any other relevant details. Requires clearly declared license for product.
+Legal opinion on tax issues from sticker sales
+Book sales - from OSHW Definition compliant projects. Book shopping basket. May be a simple link to existing shops. Featured titles: Open Source Lab, Building Open Source Hardware, Open Source Everything Manifesto, Civilization Starter Kit v0.01 PDF in hard copy
+Problem Statement for Collaborative Sticker Pack: Computer Stickers are cool. Further, they are a form of advertising, and can be used to raise awareness of open source efforts. This proposal is for at least 6 groups to get together and develop a fulfillment and embeddable template for buying and fulfilling sticker orders - a sheet of stickers from different groups with a pleasant form factor - as a group of projects intended to foster collaboration . The level of turnkey-ness involves simply embedding a widget onto a web page . The widget provides full information about all the OSH groups featured - in the form of an explainer video. Challenges: Fulfillment and money handling details need to be worked out.
+Opportunities: This is an opportunity to ‘force’ building of community between different groups. The program allows different groups to raise a small level of revenue that may help. Candidates: RepRap, OSE, One Community, Lasersaur, FarmHack, OpenFire, etc. Open documentation of this process will raise awareness to the meaning of Open Source Hardware.
+Future Development: as the open source color laser printer will be brought to life, the turnkey nature of this will involve a Ubuntu software package in a turnkey Linux Distribution, where any time an order is made, the stickers are printed automatically in a self-sealing envelope that includes the pre-printed address and postage stamp.
+
+
+2nd OSE Fellows CEB  - 1st Pilot Scaling - CEB 
+Top Priorities and Rationale
+Strategic Plan
+CEB Press Release
+Development Process
+Publish Book
+Rollout and Sequencing
+Lean Operations Protocol 
+Business Plan
+Pilot OSE Fellows - Founding Class of 4-6
+2015
+2016
+Develop the Killer App: Modular Regenerative House 
+2017
+2018
+Pilot OSE Senior Fellows
+Pilot OSE Fellows - Regenerative House
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+$200k
+$100k
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OSE
+
+
+
+
+
+
+
+
+$1M
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+$2M
+$100k
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DISTRIBUTIVE
+
+
+
+
+
+
+
+
+$10M
+2020
+critical
+point
+2
+4
+# of full time developers - OSE + Distributive Effort 
+2nd OSE Fellows CEB  - 1st Pilot Scaling of 12 - CEB 
+10
+Communications Strategy
+
+
+
+Communications Startegy. Place people in discussion with allied communities. Position this a s DE Group. Chapters. True fans. Blog. FB plus tsu + Diaspora. Create an app for Diaspora. Develop other technologies only with revenue from Workshops.
+strategic plan. Clear positioning in milieu of Save the World Efforts.
+business plan for scaling via OSE Campus. Fellows - people running XM workshops, then Senior Fellows - people training Fellows. Leave plenty of room for innovation.
+Training first 4 people. Pilot OSE Fellows on CEB. Technically savvy individuals. Specific learning outcomes. Specified in syllabus. Yes, one can do it. But can one get the whole picture of how design dev, community, XM workshop, theory, all fit together? You pay for the integration. Clarity on measurement and testing procedures. Once graduate, can move on to organizing the first event. 24 paying people at $300. Goal: have these 4 people succeed at starting their own operation. 2 in the USA, one in Europe, and one in Africa. And one in SA. One in Asia. One in Australia.Such as South Africa. Absolute clarity on
+Top Priorities: Rationale
+
+Schedule
+Strategic + Business Plan
+Jan5     12    19    26    Feb2    9   16     23     Mar2     9     16    23    30   Apr6     13   20   27   May4    11   18     25    Jun1    8    15    22   29   Jul6   13   20    27   
+CEB Press Release
+Development Process
+Publish Book
+Rollout and Sequencing
+Operations Plan: Admin
+Jan5     12    19    26    Feb2    9   16     23     Mar2     9     16    23    30   Apr6     13   20   27   May4    11   18     25    Jun1    8    15    22   29   Jul6   13   20    27   
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+Pilot Class
+
+Schedule
+Jan5     12    19    26    Feb2    9   16     23     Mar2     9     16    23    30   Apr6     13   20   27   May4    11   18     25    Jun1    8    15    22   29   Jul6   13   20    27   
+Publish Book
+Jan5     12    19    26    Feb2    9   16     23     Mar2     9     16    23    30   Apr6     13   20   27   May4    11   18     25    Jun1    8    15    22   29   Jul6   13   20    27   
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+
+Positioning Strategy - 
+OSE - Home of Distributive Enterprise. Position centers around creation of an ethical economy, with open source transparency and collaboration being the key value, followed by Ethocracy as the new operating system of the world.
+Collaborators are motivated with direct livelihood incentives
+“The most significant vehicle for livelihood creation in the world”
+Transformative goals start with lifestyle investment in change, not weekend warrior-ing
+Create a trillion dollar movement via a network structure that focuses on partnerships, contractors, and volunteers
+The decentralization/distribution (Mota 2014)  platform for humanity
+Decentralized Society via distributed approach via Distributive Enterprise
+Operational plan for bringing about economic justice, and transformation of economic + legal frameworks
+Motivation is increasing responsibility and helping society grow up as global stewards
+Political Ponerology and ‘New World Order’ addressed
+
+General Business Scaling Strategy
+What? Products of OSE
+Product Design, Production Process Design
+Distributed Enterprise Product Modules
+Extreme Manufacturing Workshops
+Outsourced open source production model - Outsourced OS goods - OOS
+Immersion Education
+OSE Campus and other Village-Scale micro-state entrepreneurship
+How?
+Distributive Enterprise Working Group - open product development collaborative
+Production of high quality economic modules
+Dogfooding - for Authority and Meaning
+Publishing exquisite replication materials
+Langauge agnostic instructionals
+Exhaustive explainer videos on Complex Concepts
+Absolute reduction of entry barriers
+Dogfooding and documenting full enterprise plans
+Immersion Training (3 month)
+2 Year Training - for OSE Campus Replicators
+Capitalization Assistance - open plans for supporting infrastructure
+Collaborator Access to 
+Strategic Summary: In order to obtain full authority for creating products and product service systems, OSE intends to develop and dogfood all of its products. The End Product is a “Village-scale endeavor”, biuilt from individual product modules - such as a Campus comparable to institutions of higher learning. Education is our main revenue model, but it also includes land stewardship in that all campus facilities will be sites of regenerative development (balancing nature, production, and human habitat). This campus will be land-based and environmentally-regenerative, while featuring the production of autonomous habitats: local economies from local resources, enhanced by global information flows and global trade for luxury (non-essential) items. The system will feature close monitoring of energy and material flows of the system, with full life cycle awareness as part of the learning community. 
+
+OSE offers plans for goods as one offering, and we will develop high quality turnkey products with intent of replication by others producing the goods in their own communities, free from any restrictions. We will teach people to produce goods, product service systems, up to entire infrastructures - through our immersion training and open plans. Our revenue model will include, mainly, workshops, production via dogfooding of the Outsourced Open Source goods (OOS), and immersion education (3-6 months or 2 years). OOS is a model where we contract independent fabricators to produce for us from our open source plans, while we market the goods. For all of our products, we intend Absolute reduction of entry barriers by documentation, training, and capitalization assistance.
+
+Whenever we develop an enterprise, we have economic significance, replicability, and ethics for the highest good of all as the prime objectives. Whenever we design, we design for interoperability, transparency - to distribute maximum economic potential. For example, when we develop a product, we also develop legal, financial, logistic, training, templating, and any other resources that help that product gain viral replicability, and accelerated product evolution via open collaboration - supported by the economic significance of the product. Thus, on top of product design, we develop enterprise design - intended for traing others to create livelihoods based on open source technology.
+
+This approach is intended to replicate OSE facilities to one facility per 100k population - typical class size of 12 OSE Fellows - producing 12 graduates per 2 year immersion program. The Immersion Program is intended to produce graduates who can start integrated enterprises, or even more ambitious microstate endeavors. Given that OSE focuses on integrated enterprises and product ecologies- such as Housing, Education,Agriculture, Energy, Manufacturing - etc - spanning key infrastructures and sectors  - a dozen or few dozen graduates per 100k population should be enough to capture at least 1% of overall economic power. This is under the assumption that OSE products are the best from an integrated and ethical standpoint. Our intent is creating an ethical economy by virtue of values produced in the training program, and expressed through regenerative enterprise.
+
+OSE Mental Model of Transformation Requesting comments, including on missing relevant aspects
+Ethical transformation and responsibility within individuals comprising the world civilization can happen under the condition that basic needs are met. Under this condition, individuals can pursue autonomy, mastery, and purpose according to Self-Determination Theory.
+
+The dominant economy is based on violence and coercion. Such an economy deprives the vast majority of the population of incentives and opportunities for self-determination. Diminished opportunities for the pursuit of autonomy, mastery, and purpose lead to decreased opportunities of peak performance, efficiency, and evolution of individuals and societies.
+
+To remedy this situation, the first step requires the provision of basic needs without violence and coercion. From this point, a dialogue on human prosperity - in balance with nature - can begin.
+
+To do this, a centralized approach cannot suffice. Centralized organizations break down after they reach a certain size. Centralized authority is inconsistent with democracy. On the other hand, distribution of  power by definition promotes democracy and autonomy. Only a distributed approach can produce a healthy, regenerative system of social and environmental integrity. (Mota, 2014). Fruther, the OSE model assumes that structures in society have intentions, and are not accidental. For example, the economic system of today is meant to work the way it is working.
+
+To this end, OSE promotes the democratization of productive power, as economic power for the provision of needs is one of the most essential and controlling sources of power. The challenge to such democratization is a dominant paradigm of specialization - an inherent feature of centralized economies. The remedy is open source transparency and a systems ecology approach - fundamental to the work of OSE. Another challenge to the democratization of power is that an integrated, systems approach, and interdisciplinary applied skills - have been obliterated by the education establishment. Thus, OSE must create the future wave of responsible producers capable of creating a distributed economy - by re-training them for provision of human prosperity via industrial ecology.
+
+As such, OSE is developing product ecologies for a distributed economy, and training people to be the stewards of such economies. The training program is an immersion, integrated, systems-based approach to interdisciplinary, applied learning. The immersion program culminates in the students’ ability to create regenerative physical infrastructures for a new world. This is done by seizing individual, adaptive, raw productive power afforded by open source, distributed, distributive production. 
+
+A critical challenge is the seed of evil in all of us, which must be addressed by personal growth and evolution within the context of a globally-connected society. The OSE Immersion program is intended to address this via its study of peak psychology, sociology, peak performance, ethics, and political ponerology - and their relation to natural resources, ecological integrity, and self-determination theory.
+
+One major assumption that we have in our goals of Distributive Enterprise is that only by unrestricted, collaborative sharing of information can civilization optimize its rate of innovation and creativity. 
+
+The key to scalability is positioning of the OSE program as education towards ethical, regenerative agency. The transformative potential of the OSE training model is that it focuses directly on livelihood creation. Further, the Immersion Program selects for leaders who demonstrate visible transcendence of violence. This allows participants to engage  in regenerative and ethical development as a lifestyle, consistent with the higher values of self-determination theory. The key to livelihood creation are robust, open source product designs that are shared freely, with intent to create open enterprise. The key to open enterprise is the absolute reduction of barriers to entry via open design and collaboration. The key to scaling is the quality of the products, and the intent of the immersion education program to generate social entrepreneurs who build new, land-based facilities - the OSE Campuses, worldwide. The key to the success of replicating OSE Campuses is inculcating an ethical approach for producing fundamental solutions to pressing world issues via democratization of regenerative productive power. The high value of democratized productive power, combined with open, collaborative design for optimizing and distributing productive power - are the key criteria for the viral replicability of the OSE model. The end result is a massive, parallel, regenerative economic effect on the planet. Such an effect is intended to bring about a re-balancing of human and natural ecosystems, while providing a basis for stability and peaceful relations across the globe.
+
+
+
+OSE Mental Model of Transformation - Critique and Response
+The OSE mental model involves the a large volume of capital ($1T at least, but undefined because it’s intended to be exponential). It does so without external investment, because the Extreme Manufacturing (XM) Workshops are self-funding, and the OSE Campus is self-funding via tuition and XM. By design, the entire transformation is bootstrapped through the value generated, requiring no external investors. Non-reliance on external investors is a route to mitigate a formidable capitalization risk.
+
+The essential goal of the program is to steward sufficient capital assets that the program carries its own political transformative power, based on the ethical economic paradigm of the embodied economy.
+
+Properties of method:
+Distributed - carried out in a decentralized manner by publishing hardware blueprints for viral technology replication and by publishing enterprise blueprints for viral enterprise scaling (extensive scaling, ie, multiplying the number of such operations)
+Deliberate - careful refinement of development and replication protocols in order to make them highly replicable
+Distributive - distributes productive power via open enterprise blueprints; not centralizing in terms of economic power
+Capital intensive - absorbs one trillion dollars of tangible value within two decades, and produces as much value annually from that point
+Transformative - because the current system selects for unethical people in leadership positions, the OSE paradigm begins to shift that balance to ethical people
+Lifestyle based - involves people living the change that they want to make
+Resource-based economy - the fundamental drivers of the OSE model are based on the ethical stewardship of natural resources, resulting in regenerative development (a state where the quality of the environment improves with time)
+
+Collaborator Strategy
+The Collaborator Strategy identifies key collaborators that OSE seeks to engage with to realize its mission
+Goals: OSE instigates a $1T ethical economy (1% of globe) via a distributed network by 2035
+Means: Distributed Network of Partners, Contractors, Volunteers, OSE Fellows.
+Motivation: Lean operation, as pace of innovation favors an agile approach. Network structure allows us to leverage highly-aligned collaborators and allocate funding directly to collaborative R&D as opposed to employees, which have significant onboarding and maintenance costs on OSE’s part.
+Key Metric: 
+Regenerative Enterprise Volume resulting from effort. Integrated metric of Regenerative Development must be developed based on Ecological Footprint, including baseline regeneration level, and OSE-related regeneration. 
+Individual Scale Regenerative Footprint 
+Partners: 
+Partners are defined as any individuals contributing directly to:
+OSE’s Development Protocol
+Its application and evolution on the GVCS, or on  other projects
+Scaling the OSE operation
+First full OSE Campus by 2025
+2 classes of OSE Fellows per year (12 people each) evolved to x classes by 2025 
+1 class of OSE Senior Fellows (
+	
+
+Collaborator Strategy 2
+
+Collaboration Contract: 
+Remote collaborators - independent free agents; OSE product label shared; share in development and documentation of Distributive Enterprises
+Contract-based collaborations with emergent developmnents
+Long term view: contribution to long term, OSE goals (viral replication of Campus)
+Conflict resolution is clear
+Roles and responsibilities are clear
+On-site collaborators
+OSE is the owner of infrastructure
+Co-ownership by contract, with aim to simplify legal issues and facilitate tenure
+Tenure by contract
+Responsibilities and duties by contract
+
+
+Research and Development Center
+R&D Center:
+Long Term Vision: assists in developing a training center for Senior Fellwos to replicate OSE Campus via a 2 year, financially-sustainable model. Sustainabiliy guaranteed via performance evaluation of Junior Fellows.	
+R&D Center may or may not be a part of the ‘formal OSE Campus’  - that economic package intended for viral replication
+Short Term vision (needs careful assessment regarding projections): 
+1 year: development of Junior Fellow training pilot project (people who run XM Workshops). 
+5 year: development of Senior Fellows pilot program (people who replicate OSE Campuses)
+10 year: freedom: modern prosperity with 2 hours of work per day
+Optimized production model for village food, energy, housing, transportation, and manufacturing
+Viral replicability criteria nailed
+20 year: one OSE Campus per 100k population as means to creating an ethical economy with a 1% market share of the globe
+Relationship to OSE - it is a project that OSE contributes to
+University/Xerox Parc model - invite people to do specific development
+Draft contract - TBD via Strategic and Business Plan
+Separate organization with its Open Source Advisory Board
+Non-corruptibility principles and ethics must be clear
+Governance - by contract stemming from Strategic and Business Plan 
+Strategic protection mechanism for OSE and open source ethics
+Relatonship contributes to long term land stewardship
+Brand - a Distributive Enterprise, a collaborator of OSE, Collaborator-in-Residence
+Property transfers to OSE in case of termination
+OSE property transfers to it in case of OSE termination
+
+Research and Development Center II
+Specific Activities
+Lightweight version of OSE Fellow
+Residency: handpick a select group of open developers who run a lightweight workshop at end, and have a product at end
+Requires independent residents like Yann
+Requires demonstrated proficiency at select topic
+Lighter than full-blown school
+Organize charettes and meetings
+
+The Menu
+Of priority technologies
+Dovetail with GVCS as ‘Allied Technologies’ or components - when scaled or adapted fit the GVCS model
+Business models?
+OS Community Collaboration platform
+
+OSE Campus
+
+Education facility
+Fellows
+Senior Fellows
+XM Workshop Facility
+Replicable University Farm Model
+Replicable Housing Construction/Energy/Transportation Model
+Replicable Manufacturing Facility Model
+Full economy

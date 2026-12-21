@@ -1,0 +1,763 @@
+Title: Microfactoryprojections5FEB22
+Source: https://docs.google.com/spreadsheets/d/18WufvsXBzXXduA5F8nYv-BHIzCqg8EkeUnAklWWd5l0
+Linked from: https://wiki.opensourceecology.org/wiki/Ken_Log
+
+## sheet: Directions
+	Step 1 - Enter info about your company in yellow shaded boxes below.
+		Preparer Name	Company Name	Starting Month	Starting Year
+		Ken	OSE-Mantshadidi
+	Step 2 - Read the following instructions
+		-10000
+	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12
+## sheet: 1-StartingPoint
+	Start-up Expenses Year 1 (Starting Balance Sheet)
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Fixed Assets	Amount	Depreciation (years)	Notes
+	Real Estate-Land	960000.0	Not Depreciated	128ha at Mantshadidi valued at P7,500/ha
+	Real Estate-Buildings	997650.0	20.0	workshop foundation + PV roof + inverters + Batteries (off grid)
+	Leasehold Improvements		7.0
+	Equipment	928800.0	7.0	Microfactory Equipment
+	Furniture and Fixtures		5.0
+	Vehicles	100000.0	5.0	1 mini-bus + 1 van P50K ea.
+	Other	300000.0	5.0	Borehole drilling+Pump+Accessories+water storage tanks
+	Total Fixed Assets	3286450
+	Operating Capital	Amount	Notes
+	Pre-Opening Salaries and Wages	1284000.0	1 Dir, 14 Apprentices + 1 R&D Dir/mentor
+	Prepaid Insurance Premiums
+	Inventory	388800.0	2 off CEB Press + Power Cube + Tractor
+	Legal and Accounting Fees
+	Rent Deposits
+	Utility Deposits
+	Supplies
+	Advertising and Promotions
+	Licenses	250.0	Manufacturing License P50 Admin fee + P200 Annual fee
+	Other Initial Start-Up Costs	500.0	Business formation and registration (for profit or Non-profit?)
+	Working Capital (Cash On Hand)
+	Total Operating Capital	1673550
+	Total Required Funds	4960000
+	Sources of Funding	Percentage	Totals	Loan Rate	Term in Months	Monthly Payments	Notes
+	Owner's Equity	0.1935483871	960000.0
+	Outside Investors	0	0.0				Need to find funding
+	Additional Loans or Debt
+	Commercial Loan	0.8064516129	4000000.0	0.075	180.0	37080.4944	CEDA Manufacturing Loan
+	Commercial Mortgage	0		0.09	240.0	0			See Loan Amortization & Depreciation Schedule
+	Credit Card Debt	0		0.07	60.0	0
+	Vehicle Loans	0		0.06	48.0	0
+	Other Bank Debt	0		0.05	36.0	0
+	Total Sources of Funding	1	4960000	Cell D 42 must equal cell C31		37080.4944
+	Total Funding Needed		0	You are fully funded (Balanced)
+	Existing Businesses ONLY -- Calculating Cash on Hand
+	Cash	0.0
+	+ Accounts Receivable	0.0
+	+ Prepaid Expenses	0.0
+	- Accounts Payable	0.0
+	- Accrued Expenses	0.0
+	Total Cash on Hand	0
+## sheet: 2a-PayrollYear1
+	Payroll Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+Employee Types	Number of Owners /Employees	Average Hourly Pay (to 2 decimal places, ex. $15.23)	Estimated Hrs./Week (per person)	Estimated Pay/Month (Total)	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Annual Totals
+Owner(s)	1.0	173.076923	40.0	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	29999.99999	359999.9998
+Full-Time Employees	4.0	86.53846155	40.0	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	60000.00001	720000.0001
+Part-Time Employees	16.0	17.3076923	40.0	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	47999.99998	575999.9997
+Independent Contractors	1.0			0	0	60000.0	120000.0	120000.0	120000.0	0.0	0.0	0.0	0.0	0.0	0.0	0	420000
+Total Salaries and Wages	22	276.9230769	120	138000	138000	198000	258000	258000	258000	138000	138000	138000	138000	138000	138000	138000	2076000
+Payroll Taxes and Benefits	Wage Base Limit	Percentage of Salary/Wage		Estimated Taxes & Benefits/Month (Total)	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Annual Totals
+Social Security	110111.0	0.062		8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	8555.999998	102672
+Medicare	--	0.0145		2001	2001	2001	2001	2001	2001	2001	2001	2001	2001	2001	2001	2001	24012
+Federal Unemployment Tax (FUTA)	7000.0	0.008		102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	102.6666667	1232
+State Unemployment Tax (SUTA)	7000.0	0.0345		442.75	442.75	442.75	442.75	442.75	442.75	442.75	442.75	442.75	442.75	442.75	442.75	442.75	5313
+Employee Pension Programs	--	0.0		0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Worker's Compensation	--	0.0		0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Employee Health Insurance	--	0.0		0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Other Employee Benefit Programs	--	0.0		0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Total Payroll Taxes and Benefits		0.119		11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	11102.41666	133229
+Total Salaries and Related Expenses				149102.4166	149102.4166	209102.4166	269102.4166	269102.4166	269102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	2209229
+## sheet: 2b-PayrollYrs1-3
+	Payroll Years 1-3
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Employee Types	Year 1 Totals	Growth Rate 1 to 2	Second Year	Growth Rate 2 to 3	Third Year
+	Owner(s)	359999.9998	0.2	431999.9998	0.3	561599.9998
+	Full-Time Employees	720000.0001	0.2	864000.0001	0.3	1123200
+	Part-Time Employees	575999.9997	0.1	633599.9997	0.3	823679.9996
+	Independent Contractors	420000	0.03	432600	0.03	445578
+	Total Salaries and Wages	2076000		2362200		2954058
+	Payroll Taxes and Benefits
+	Social Security	102672	0.2	123206.4	0.3	160168.32
+	Medicare	24012	0.2	28814.39999	0.3	37458.71999
+	Federal Unemployment Tax (FUTA)	1232	0.2	1478.4	0.3	1921.92
+	State Unemployment Tax (SUTA)	5313	0.2	6375.6	0.3	8288.28
+	Employee Pension Programs	0	0.0	0	0.0	0
+	Worker's Compensation	0	0.03	0	0.03	0
+	Employee Health Insurance	0	0.03	0	0.03	0
+	Other Employee Benefit Programs	0	0.1	0	0.1	0
+	Total Payroll Taxes and Benefits	133229		159874.8		207837.24
+	Total Salaries and Related Expenses	2209229		2522074.8		3161895.239
+## sheet: 3a-SalesForecastYear1
+	Sales Forecast Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Complete This Chart First:
+	Product Lines	Units	Sales Price Per Unit	COGS Per Unit	Margin Per Unit
+	CEB Press	Presses	99547.0	72000.0	27547			72000.0
+	Tractor	Tractors	163094.0	108000.0	55094			108000.0
+	Power Cube	Cubes	28174.0	14400.0	13774			14400.0
+					0			194400
+					0
+					0
+	Product Lines	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Annual Totals	Category Breakdown	Category / Total
+	CEB Press
+	Presses Sold				2.0	4.0	6.0	8.0	8.0	8.0	10.0	10.0	10.0	66		0.4074074074
+	Total Sales	0	0	0	199094	398188	597282	796376	796376	796376	995470	995470	995470	6570102	1	0.5814966908
+	Total COGS	0	0	0	144000	288000	432000	576000	576000	576000	720000	720000	720000	4752000	0.7232764423	0.6303724928
+	Total Margin	0	0	0	55094	110188	165282	220376	220376	220376	275470	275470	275470	1818102	0.2767235577	0.4835112757
+	Tractor
+	Tractors Sold				1.0	1.0	1.0	2.0	2.0	2.0	2.0	2.0	2.0	15		0.09259259259
+	Total Sales	0	0	0	163094	163094	163094	326188	326188	326188	326188	326188	326188	2446410	1	0.2165231711
+	Total COGS	0	0	0	108000	108000	108000	216000	216000	216000	216000	216000	216000	1620000	0.6621948079	0.2148997135
+	Margin	0	0	0	55094	55094	55094	110188	110188	110188	110188	110188	110188	826410	0.3378051921	0.2197778526
+	Power Cube
+	Cubes Sold				3.0	5.0	7.0	10.0	10.0	10.0	12.0	12.0	12.0	81		0.5
+	Total Sales	0	0	0	84522	140870	197218	281740	281740	281740	338088	338088	338088	2282094	1	0.2019801381
+	Total COGS	0	0	0	43200	72000	100800	144000	144000	144000	172800	172800	172800	1166400	0.5111095336	0.1547277937
+	Margin	0	0	0	41322	68870	96418	137740	137740	137740	165288	165288	165288	1115694	0.4888904664	0.2967108717
+	Product 4
+	Units Sold													0		0
+	Total Sales	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total COGS	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Margin	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Product 5
+	Units Sold													0		0
+	Total Sales	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total COGS	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Margin	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Product 6
+	Units Sold													0		0
+	Total Sales	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total COGS	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Margin	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total Units Sold	0	0	0	6	10	14	20	20	20	24	24	24	162
+	Total Sales	0	0	0	446710	702152	957594	1404304	1404304	1404304	1659746	1659746	1659746	11298606
+	Total Cost of Goods Sold	0	0	0	295200	468000	640800	936000	936000	936000	1108800	1108800	1108800	7538400
+	Total Margin	0	0	0	151510	234152	316794	468304	468304	468304	550946	550946	550946	3760206
+## sheet: 3b-SalesForecastYrs1-3
+	Sales Forecast Year 1-3
+	Prepared by:	Company Name:
+	Ken	OSE-Mantshadidi
+	Growth Rate Year 1 to Year 2:	0.1
+	Growth Rate Year 2 to Year 3:	0.1
+Product Lines	Year 1 Totals	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Year 2 Totals	Category Breakdown	Category / Total	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Year 3 Totals	Category Breakdown	Category / Total
+CEB Press
+Presses Sold	66	10.0	10.0	10.0	10.0	10.0	10.0	10.0	10.0	10.0	10.0	10.0	10.0	120		#REF!	11	11	11	11	11	11	11	11	11	11	11	11	132		#REF!
+Total Sales	6570102	995470	995470	995470	995470	995470	995470	995470	995470	995470	995470	995470	995470	11945640	1	#REF!	1095017	1095017	1095017	1095017	1095017	1095017	1095017	1095017	1095017	1095017	1095017	1095017	13140204	1	#REF!
+Total COGS	4752000	720000	720000	720000	720000	720000	720000	720000	720000	720000	720000	720000	720000	8640000	0.7232764423	#REF!	792000	792000	792000	792000	792000	792000	792000	792000	792000	792000	792000	792000	9504000	0.7232764423	#REF!
+Total Margin	1818102	275470	275470	275470	275470	275470	275470	275470	275470	275470	275470	275470	275470	3305640	0.2767235577	#REF!	303017	303017	303017	303017	303017	303017	303017	303017	303017	303017	303017	303017	3636204	0.2767235577	#REF!
+Tractor
+Tractors Sold	15	3.0	3.0	3.0	3.0	3.0	3.0	3.0	3.0	3.0	3.0	3.0	3.0	36		#REF!	3.3	3.3	3.3	3.3	3.3	3.3	3.3	3.3	3.3	3.3	3.3	3.3	39.6		#REF!
+Total Sales	2446410	489282	489282	489282	489282	489282	489282	489282	489282	489282	489282	489282	489282	5871384	1	#REF!	538210.2	538210.2	538210.2	538210.2	538210.2	538210.2	538210.2	538210.2	538210.2	538210.2	538210.2	538210.2	6458522.4	1	#REF!
+Total COGS	1620000	324000	324000	324000	324000	324000	324000	324000	324000	324000	324000	324000	324000	3888000	0.6621948079	#REF!	356400	356400	356400	356400	356400	356400	356400	356400	356400	356400	356400	356400	4276800	0.6621948079	#REF!
+Margin	826410	165282	165282	165282	165282	165282	165282	165282	165282	165282	165282	165282	165282	1983384	0.3378051921	#REF!	181810.2	181810.2	181810.2	181810.2	181810.2	181810.2	181810.2	181810.2	181810.2	181810.2	181810.2	181810.2	2181722.4	0.3378051921	#REF!
+Power Cube
+Cubes Sold	81	13.0	13.0	13.0	13.0	13.0	13.0	13.0	13.0	13.0	13.0	13.0	13.0	156		#REF!	14.3	14.3	14.3	14.3	14.3	14.3	14.3	14.3	14.3	14.3	14.3	14.3	171.6		#REF!
+Total Sales	2282094	366262	366262	366262	366262	366262	366262	366262	366262	366262	366262	366262	366262	4395144	1	#REF!	402888.2	402888.2	402888.2	402888.2	402888.2	402888.2	402888.2	402888.2	402888.2	402888.2	402888.2	402888.2	4834658.4	1	#REF!
+Total COGS	1166400	187200	187200	187200	187200	187200	187200	187200	187200	187200	187200	187200	187200	2246400	0.5111095336	#REF!	205920	205920	205920	205920	205920	205920	205920	205920	205920	205920	205920	205920	2471040	0.5111095336	#REF!
+Margin	1115694	179062	179062	179062	179062	179062	179062	179062	179062	179062	179062	179062	179062	2148744	0.4888904664	#REF!	196968.2	196968.2	196968.2	196968.2	196968.2	196968.2	196968.2	196968.2	196968.2	196968.2	196968.2	196968.2	2363618.4	0.4888904664	#REF!
+Product 4
+Sold	0	0	0	0	0	0	0	0	0	0	0	0	0	0		#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0		#REF!
+Total Sales	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Total COGS	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Margin	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Product 5
+Sold	0	0	0	0	0	0	0	0	0	0	0	0	0	0		#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0		#REF!
+Total Sales	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Total COGS	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Margin	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Product 6
+Sold	0	0	0	0	0	0	0	0	0	0	0	0	0	0		#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0		#REF!
+Total Sales	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Total COGS	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Margin	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!	0	0	0	0	0	0	0	0	0	0	0	0	0	0	#REF!
+Total Units Sold	162	26	26	26	26	26	26	26	26	26	26	26	26	312			28.6	28.6	28.6	28.6	28.6	28.6	28.6	28.6	28.6	28.6	28.6	28.6	343.2
+Total Sales	11298606	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	22212168			2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	24433384.8
+Total Cost of Goods Sold	7538400	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	14774400			1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	16251840
+Total Margin	3760206	619814	619814	619814	619814	619814	619814	619814	619814	619814	619814	619814	619814	7437768			681795.4	681795.4	681795.4	681795.4	681795.4	681795.4	681795.4	681795.4	681795.4	681795.4	681795.4	681795.4	8181544.8
+		Week	Day 1	Day 2	Day 3	Day 4	Day 5	Day 6	Day 7
+		1.0	CEB1	CEB2	CEB3	CEB4	CEB5/PC1	PC2/3	OFF
+		2.0	CEB6	CEB7	CEB8	CEB9	CEB10/PC4	PC5/6	OFF
+		3.0	Tractor 1 + PC					PC7/8	OFF
+		4.0	Tractor 2 + PC					PC9/10	OFF
+		PC = Power Cube
+		CEB Press 40hrs build time. 5 people in 1 day. 14 Apprentices available manpower
+## sheet: 4-AdditionalInputs
+	Additional Inputs
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Accounts Receivable (A/R) Days Sales Outstanding
+	Percent of Collections	Year 1	Year 2	Year 3
+	Paid within 30 days	0.5	0.5	0.5
+	Paid between 30 and 60 days	0.5	0.5	0.5
+	Paid in more than 60 days	0.0	0.0	0.0
+	Allowance for bad debt	0	0	0
+	This should equal 100% ---->	1	1	1
+	Accounts Payable (A/P)
+	Percent of Disbursements	Year 1	Year 2	Year 3
+	Paid within 30 days	0.0	0.0	0.0
+	Paid between 30 and 60 days	1.0	1.0	1.0
+	Paid in more than 60 days	0.0	0.0	0.0
+	This should equal 100% ---->	1	1	1
+	Line of Credit Assumptions
+	Desired Minimum Cash Balance		0.0
+	Line of Credit Interest Rate		0.08
+	Additional Fixed Assets Purchases
+	Fixed Assets	Depreciation (years)	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Year 1 Totals	Year 2 Total	Year 3 Total
+	Real Estate	20.0	997650												997650
+	Leasehold Improvements	7.0													0
+	Equipment	7.0	928800												928800
+	Furniture and Fixtures	5.0													0
+	Vehicles	5.0	100000												100000
+	Other Fixed Assets	5.0	300000												300000	0.0	0.0
+	Total Additional Fixed Assets		2326450	0	0	0	0	0	0	0	0	0	0	0	2326450	0	0
+	Income Tax Assumptions
+	Effective Income Tax Rate - Year 1	0.2
+	Effective Income Tax Rate - Year 2	0.2
+	Effective Income Tax Rate - Year 3	0.2
+	Amortization of Start-Up Costs
+	Amortization Period in Years	3.0
+## sheet: 5a-OpExYear1
+	Operating Expenses Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Annual Totals
+	Expenses
+	Advertising	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	12000
+	Car and Truck Expenses	500.0	500.0	500.0	500.0	500.0	500.0	500.0	500.0	500.0	500.0	500.0	500.0	6000
+	Commissions and Fees													0
+	Contract Labor (Not included in payroll)													0
+	Insurance (other than health)	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	1000.0	12000
+	Legal and Professional Services													0
+	Licenses	250.0												250
+	Office Expense													0
+	Rent or Lease -- Vehicles, Machinery, Equipment	5000.0												5000
+	Rent or Lease -- Other Business Property													0
+	Repairs and Maintenance													0
+	Supplies													0
+	Travel, Meals and Entertainment													0
+	Utilities													0
+	Miscellaneous (Internet services)	1500.0	1500.0	1500.0	1500.0	1500.0	1500.0	1500.0	1500.0	1500.0	1500.0	1500.0	1500.0	18000
+	Total Expenses	9250	4000	4000	4000	4000	4000	4000	4000	4000	4000	4000	4000	53250
+	Other Expenses
+	Depreciation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Interest
+	Commercial Loan												294912	294912
+	Commercial Mortgage	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Credit Card Debt	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Vehicle Loans	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Other Bank Debt	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Line of Credit		1055.682778	2483.40344	4320.642241	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	45308.49619
+	Bad Debt Expense	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total Other Expenses	21880.68452	22936.3673	24364.08796	26201.32676	26561.78049	26561.78049	26561.78049	26561.78049	26561.78049	26561.78049	26561.78049	321473.7805	602788.7105
+	Total Fixed Operating Expenses	31130.68452	26936.3673	28364.08796	30201.32676	30561.78049	30561.78049	30561.78049	30561.78049	30561.78049	30561.78049	30561.78049	325473.7805	656038.7105
+## sheet: 5b-OpExYrs1-3
+	Operating Expenses Years 1-3
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Line Item	First Year	Growth Rate 1 to 2	Second Year	Growth Rate 2 to 3	Third Year
+	Advertising	12000	0.03	12360	0.03	12730.8
+	Car and Truck Expenses	6000	0.03	6180	0.03	6365.4
+	Commissions and Fees	0	0.05	0	0.05	0
+	Contract Labor (Not included in payroll)	0	0.03	0	0.03	0
+	Insurance (other than health)	12000	0.03	12360	0.03	12730.8
+	Legal and Professional Services	0	0.03	0	0.03	0
+	Licenses	250	0.05	262.5	0.05	275.625
+	Office Expense	0	0.03	0	0.03	0
+	Rent or Lease -- Vehicles, Machinery, Equipment	5000	0.03	5150	0.03	5304.5
+	Rent or Lease -- Other Business Property	0	0.03	0	0.03	0
+	Repairs and Maintenance	0	0.05	0	0.05	0
+	Supplies	0	0.03	0	0.03	0
+	Travel, Meals and Entertainment	0	0.03	0	0.03	0
+	Utilities	0	0.03	0	0.03	0
+	Miscellaneous (Internet services)	18000	0.03	18540	0.03	19096.2
+	Total Expenses	53250		54852.5		56503.325
+	Other Expenses
+	Depreciation	262568.2143		262568.2143		262568.2143
+	Interest
+	Commercial Loan	294912		283262.3895		270708.9231
+	Commercial Mortgage	0		0		0
+	Credit Card Debt	0		0		0
+	Vehicle Loans	0		0		0
+	Other Bank Debt	0		0		0
+	Line of Credit	45308.49619		56173.1516		56173.1516
+	Bad Debt Expense	0
+	Total Other Expenses	602788.7105		602003.7553		589450.289
+	Total Operating Expenses	656038.7105		656856.2553		645953.614
+## sheet: 6a-CashFlowYear1
+	Cash Flow Forecast Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Beginning Balance		0	0	0	0	1447.487395	205536.9748	587902.4622	898422.9496	1193742.461	1631983.948	2025146.436
+	Cash Inflows
+	Cash Sales	0	0	0	223355	351076	478797	702152	702152	702152	829873	829873	829873	5649303
+	Accounts Receivable	0.0	0	0	0	223355	351076	478797	702152	702152	702152	829873	829873	4819430
+	Total Cash Inflows	0	0	0	223355	574431	829873	1180949	1404304	1404304	1532025	1659746	1659746	10468733
+	Cash Outflows
+	Investing Activities
+	New Fixed Asset Purchases	0.0	0	0	0	0	0	0	0	0	0	0	0	0
+	Additional Inventory													0
+	Cost of Goods Sold	0	0	0	0	295200	468000	640800	936000	936000	936000	1108800	1108800	6429600
+	Operating Activities
+	Operating Expenses	9250	4000	4000	4000	4000	4000	4000	4000	4000	4000	4000	4000	53250
+	Payroll	149102.4166	209102.4166	269102.4166	269102.4166	269102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	2209229
+	Taxes	0.0	0.0	0	0.0	0.0	0	0.0	0.0	15200.97625	0.0	0.0	163786.6817	178987.658
+	Financing Activities
+	Loan Payments	0	0	0	0	0	0	0	0	0	0	0	444966	444966
+	Owners Distribution													0
+	Line of Credit Interest		1055.682778	2483.40344	4320.642241	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	45308.49619
+	Line of Credit Repayments													0
+	Dividends Paid													0
+	Total Cash Outflows	158352.4166	214158.0994	275585.8201	277423.0589	572983.5126	625783.5126	798583.5126	1093783.513	1108984.489	1093783.513	1266583.513	1875336.194	9361341.154
+	Net Cash Flows	-158352.4166	-214158.0994	-275585.8201	-54068.05888	1447.487395	204089.4874	382365.4874	310520.4874	295319.5111	438241.4874	393162.4874	-215590.1943	1107391.846
+	Operating Cash Balance	-158352.4166	-214158.0994	-275585.8201	-54068.05888	1447.487395	205536.9748	587902.4622	898422.9496	1193742.461	1631983.948	2025146.436	1809556.241
+	Line of Credit Drawdown	158352.4166	214158.0994	275585.8201	54068.05888	0	0	0	0	0	0	0	0	702164.395
+	Ending Cash Balance	0	0	0	0	1447.487395	205536.9748	587902.4622	898422.9496	1193742.461	1631983.948	2025146.436	1809556.241
+	Line of Credit Balance	158352.4166	372510.5161	648096.3361	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395
+## sheet: 6b-CashFlowYrs1-3
+	Cash Flow Forecast Years 1-3
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Year 1 Totals	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Year 2 Totals	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Year 3 Totals
+Beginning Balance		1809556.241	2199630.709	2562939.177	2713531.054	3076839.522	3440147.99	3590591.57	3953900.038	4317208.506	4467500.992	4830809.46	5194117.928		5344256.468	5746659.697	6118493.627	6271885.502	6643719.431	7015553.36	7168785.426	7540619.355	7912453.285	8065522.526	8437356.456	8809190.385
+Cash Inflows
+Cash Sales	5649303	925507	925507	925507	925507	925507	925507	925507	925507	925507	925507	925507	925507	11106084	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	12216692.4
+Accounts Receivable	4819430	829873	925507	925507	925507	925507	925507	925507	925507	925507	925507	925507	925507	11010450	925507	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	1018057.7	12124141.7
+Total Cash Inflows	10468733	1755380	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	1851014	22116534	1943564.7	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	2036115.4	24340834.1
+Cash Outflows
+Investing Activities
+New Fixed Asset Purchases	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Additional Inventory	0													0													0
+Cost of Goods Sold	6429600	1108800	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	1231200	14652000	1231200	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	1354320	16128720
+Operating Activities
+Operating Expenses	53250	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	4571.041667	54852.5	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	4708.610417	56503.325
+Payroll	2209229	210172.9	210172.9	210172.9	210172.9	210172.9	210172.9	210172.9	210172.9	210172.9	210172.9	210172.9	210172.9	2522074.8	263491.27	263491.27	263491.27	263491.27	263491.27	263491.27	263491.27	263491.27	263491.27	263491.27	263491.27	263491.27	3161895.239
+Taxes	178987.658	0.0	0.0	212716.5913	0.0	0.0	212864.8878	0.0	0.0	213015.9823	0.0	0.0	213169.9276		0.0	0.0	218442.0542	0.0	0.0	218601.8633	0.0	0.0	218764.6877	0.0	0.0	218930.5841	874739.1893
+Financing Activities
+Loan Payments	444966	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	444965.9328	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	37080.4944	444965.9328
+Owners Distribution	0													0													0
+Line of Credit Interest	45308.49619	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	56173.1516	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	56173.1516
+Line of Credit Repayments	0													0													0
+Dividends Paid	0													0
+Total Cash Outflows	9361341.154	1365305.532	1487705.532	1700422.123	1487705.532	1487705.532	1700570.42	1487705.532	1487705.532	1700721.514	1487705.532	1487705.532	1700875.46	17730066.38	1541161.471	1664281.471	1882723.525	1664281.471	1664281.471	1882883.334	1664281.471	1664281.471	1883046.158	1664281.471	1664281.471	1883212.055	20722996.84
+Net Cash Flows	1107391.846	390074.468	363308.468	150591.8767	363308.468	363308.468	150443.5802	363308.468	363308.468	150292.4857	363308.468	363308.468	150138.5404	4386467.616	402403.2293	371833.9293	153391.8751	371833.9293	371833.9293	153232.0659	371833.9293	371833.9293	153069.2416	371833.9293	371833.9293	152903.3451	3617837.262
+Operating Cash Balance		2199630.709	2562939.177	2713531.054	3076839.522	3440147.99	3590591.57	3953900.038	4317208.506	4467500.992	4830809.46	5194117.928	5344256.468		5746659.697	6118493.627	6271885.502	6643719.431	7015553.36	7168785.426	7540619.355	7912453.285	8065522.526	8437356.456	8809190.385	8962093.73
+Line of Credit Drawdown	702164.395	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Ending Cash Balance		2199630.709	2562939.177	2713531.054	3076839.522	3440147.99	3590591.57	3953900.038	4317208.506	4467500.992	4830809.46	5194117.928	5344256.468		5746659.697	6118493.627	6271885.502	6643719.431	7015553.36	7168785.426	7540619.355	7912453.285	8065522.526	8437356.456	8809190.385	8962093.73
+Line of Credit Balance		702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395		702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395	702164.395
+## sheet: 7a-IncomeStatementYear1
+	Income Statement Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Annual Totals
+	Revenue
+	CEB Press	0	0	0	199094	398188	597282	796376	796376	796376	995470	995470	995470	6570102
+	Tractor	0	0	0	163094	163094	163094	326188	326188	326188	326188	326188	326188	2446410
+	Power Cube	0	0	0	84522	140870	197218	281740	281740	281740	338088	338088	338088	2282094
+	Product 4	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Product 5	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Product 6	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total Revenue	0	0	0	446710	702152	957594	1404304	1404304	1404304	1659746	1659746	1659746	11298606
+	Cost of Goods Sold
+	CEB Press	0	0	0	144000	288000	432000	576000	576000	576000	720000	720000	720000	4752000
+	Tractor	0	0	0	108000	108000	108000	216000	216000	216000	216000	216000	216000	1620000
+	Power Cube	0	0	0	43200	72000	100800	144000	144000	144000	172800	172800	172800	1166400
+	Product 4	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Product 5	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Product 6	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total Cost of Goods Sold	0	0	0	295200	468000	640800	936000	936000	936000	1108800	1108800	1108800	7538400
+	Gross Margin	0	0	0	151510	234152	316794	468304	468304	468304	550946	550946	550946	3760206
+	Payroll	149102.4166	209102.4166	269102.4166	269102.4166	269102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	149102.4166	2209229
+	Operating Expenses
+	Advertising	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000	12000
+	Car and Truck Expenses	500	500	500	500	500	500	500	500	500	500	500	500	6000
+	Commissions and Fees													0
+	Contract Labor (Not included in payroll)													0
+	Insurance (other than health)	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000	1000	12000
+	Legal and Professional Services													0
+	Licenses	250												250
+	Office Expense													0
+	Rent or Lease -- Vehicles, Machinery, Equipment	5000												5000
+	Rent or Lease -- Other Business Property													0
+	Repairs and Maintenance													0
+	Supplies													0
+	Travel, Meals and Entertainment													0
+	Utilities													0
+	Miscellaneous (Internet services)	1500	1500	1500	1500	1500	1500	1500	1500	1500	1500	1500	1500	18000
+	Other Expense 1
+	Other Expense 2
+	Total Operating Expenses	9250	4000	4000	4000	4000	4000	4000	4000	4000	4000	4000	4000	53250
+	Income (Before Other Expenses)	-158352.4166	-213102.4166	-273102.4166	-121592.4166	-38950.41664	163691.5834	315201.5834	315201.5834	315201.5834	397843.5834	397843.5834	397843.5834	1497727
+	Other Expenses
+	Amortized Start-up Expenses	35687.5	35687.5	35687.5	35687.5	35687.5	35687.5	35687.5	35687.5	35687.5	35687.5	35687.5	35687.5	428250
+	Depreciation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Interest
+	Commercial Loan												294912	294912
+	Commercial Mortgage	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Credit Card Debt	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Vehicle Loans	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Other Bank Debt	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Line of Credit		1055.682778	2483.40344	4320.642241	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	4681.095967	45308.49619
+	Bad Debt Expense	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Total Other Expenses	57568.18452	58623.8673	60051.58796	61888.82676	62249.28049	62249.28049	62249.28049	62249.28049	62249.28049	62249.28049	62249.28049	357161.2805	1031038.71
+	Net Income Before Income Tax	-215920.6012	-271726.2839	-333154.0046	-183481.2434	-101199.6971	101442.3029	252952.3029	252952.3029	252952.3029	335594.3029	335594.3029	40682.30287	466688.2899
+	Income Tax	0	0	0	0	0	0	0	0	15200.97625	74256.36057	74256.36057	15273.96057	178987.658
+	Net Profit/Loss	-215920.6012	-271726.2839	-333154.0046	-183481.2434	-101199.6971	101442.3029	252952.3029	252952.3029	237751.3266	261337.9423	261337.9423	25408.3423	287700.6319
+	Income Tax Calculations
+	Monthly Taxable Income	-180233.1012	-236038.7839	-297466.5046	-147793.7434	-65512.19713	137129.8029	288639.8029	288639.8029	288639.8029	371281.8029	371281.8029	76369.80287
+	Cumulative Taxable Income	-180233.1012	-416271.8851	-713738.3897	-861532.1331	-927044.3302	-789914.5274	-501274.7245	-212634.9216	76004.88125	447286.6841	818568.487	894938.2899
+## sheet: 7b-IncomeStatementYrs1-3
+	Income Statement Years 1-3
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Revenue	First Year		Second Year		Third Year
+	CEB Press	6570102		11945640		13140204
+	Tractor	2446410		5871384		6458522.4
+	Power Cube	2282094		4395144		4834658.4
+	Product 4	0		0		0
+	Product 5	0		0		0
+	Product 6	0		0		0
+	Total Revenue	11298606	1.0	22212168	1.0	24433384.8	1.0
+	Cost of Goods Sold
+	CEB Press	4752000		8640000		9504000
+	Tractor	1620000		3888000		4276800
+	Power Cube	1166400		2246400		2471040
+	Product 4	0		0		0
+	Product 5	0		0		0
+	Product 6	0		0		0
+	Total Cost of Goods Sold	7538400	0.6671973516	14774400	0.66514894	16251840	0.66514894
+	Gross Margin	3760206	0.3328026484	7437768	0.33485106	8181544.8	0.33485106
+	Payroll	2209229		2522074.8		3161895.239
+	Operating Expenses
+	Advertising	12000		12360		12730.8
+	Car and Truck Expenses	6000		6180		6365.4
+	Commissions and Fees	0		0		0
+	Contract Labor (Not included in payroll)	0		0		0
+	Insurance (other than health)	12000		12360		12730.8
+	Legal and Professional Services	0		0		0
+	Licenses	250		262.5		275.625
+	Office Expense	0		0		0
+	Rent or Lease -- Vehicles, Machinery, Equipment	5000		5150		5304.5
+	Rent or Lease -- Other Business Property	0		0		0
+	Repairs and Maintenance	0		0		0
+	Supplies	0		0		0
+	Travel, Meals and Entertainment	0		0		0
+	Utilities	0		0		0
+	Miscellaneous (Internet services)	18000		18540		19096.2
+	Other Expense 1
+	Other Expense 2
+	Total Operating Expenses	53250	0.004712970786	54852.5	0.002469479791	56503.325	0.002312545947
+	Income (Before Other Expenses)	1497727	0.1325585652	4860840.7	0.2188368421	4963146.236	0.2031297045
+	Other Expenses
+	Amortized Start-up Expenses	428250		428250		428250
+	Depreciation	262568.2143		262568.2143		262568.2143
+	Interest
+	Commercial Loan	294912		283262.3895		270708.9231
+	Commercial Mortgage	0		0		0
+	Credit Card Debt	0		0		0
+	Vehicle Loans	0		0		0
+	Other Bank Debt	0		0		0
+	Line of Credit	45308.49619		56173.1516		56173.1516
+	Bad Debt Expense	0		0		0
+	Total Other Expenses	1031038.71	0.09125362106	1030253.755	0.04638240425	1017700.289	0.04165203869
+	Net Income Before Income Tax	466688.2899		3830586.945		3945445.946
+	Income Tax	178987.658		851767.389		874739.1893
+	Net Income/Loss	287700.6319	0.02546337414	2978819.556	0.1341075556	3070706.757	0.125676683
+	Income Tax Calculations	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Total
+	Taxable Amount Year 2	354446.1181	354527.4826	354609.3558	354691.7406	354774.6403	354858.0582	354941.9974	355026.4612	355111.453	355196.9759	355283.0334	355369.6287	4258836.945
+	Total	354446.1181	708973.6007	1063582.956	1418274.697	1773049.337	2127907.396	2482849.393	2837875.854	3192987.307	3548184.283	3903467.316	4258836.945	27670435.2
+	Income Taxes	70889.22361	70905.49653	70921.87115	70938.34812	70954.92806	70971.61164	70988.39948	71005.29225	71022.29059	71039.39518	71056.60667	71073.92573	851767.389
+	Taxable Amount Year 3	363982.2265	364069.9076	364158.1367	364246.9173	364336.2528	364426.1466	364516.6022	364607.6232	364699.213	364791.3754	364884.1137	364977.4316	4373695.946
+	Total	363982.2265	728052.134	1092210.271	1456457.188	1820793.441	2185219.587	2549736.19	2914343.813	3279043.026	3643834.401	4008718.515	4373695.946	28416086.74
+	Income Taxes	72796.44529	72813.98152	72831.62735	72849.38346	72867.25055	72885.22931	72903.32044	72921.52464	72939.84261	72958.27507	72976.82273	72995.48632	874739.1893
+## sheet: 8-BalanceSheet
+		Balance Sheet Years 1-3
+		Prepared By:	Company Name:
+		Ken	OSE-Mantshadidi
+		ASSETS	First Year	Second Year	Third Year
+		Current Assets
+		Cash	1809556.241	5344256.468	8962093.73
+		Accounts Receivable	829873	925507	1018057.7
+		Inventory	388800	388800	388800
+		Prepaid Expenses	856166.6667	428083.3333	0.0000000001164153218
+		Other Initial Costs	333.3333333	166.6666667	0
+		Total Current Assets	3884729.241	7086813.468	10368951.43
+		Fixed Assets
+		Real Estate -- Land	960000	960000	960000
+		Real Estate -- Buildings	997650	997650	997650
+		Leasehold Improvements	0	0	0
+		Equipment	928800	928800	928800
+		Furniture and Fixtures	0	0	0
+		Vehicles	100000	100000	100000
+		Other	300000	300000	300000
+		Total Fixed Assets	3286450	3286450	3286450
+		(Less Accumulated Depreciation)	262568.2143	525136.4286	787704.6429
+		Total Assets	6908611	9848127	12867696
+		LIABILITIES & EQUITY
+		Liabilities
+		Accounts Payable	1108800	1231200	1354320
+		Commercial Loan Balance	3849946	3688242.457	3513985.447
+		Commercial Mortgage Balance	0	0	0
+		Credit Card Debt Balance	0	0	0
+		Vehicle Loans Balance	0	0	0
+		Other Bank Debt Balance	0	0	0
+		Line of Credit Balance	702164.395	702164.395	702164.395
+		Total Liabilities	5660910.395	5621606.852	5570469.842
+		Equity
+		Common Stock	960000	960000	960000
+		Retained Earnings	287700.6319	3266520.188	6337226.945
+		Dividends Dispersed/Owners Draw	0	0	0
+		Total Equity	1247700.632	4226520.188	7297226.945
+		Total Liabilities and Equity	6908611	9848127	12867696
+		Balance sheet in or out of balance?	0	0	0
+			Balanced!	Balanced!	Balanced!
+## sheet: BreakevenAnalysis
+	Breakeven Analysis Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Gross Margin % of Sales
+	Gross Margin	3760206
+	Total Sales	11298606
+	Gross Margin/Total Sales	0.3328026484
+	Total Fixed Expenses
+	Payroll	2209229
+	Operating Expenses	656038.7105
+	Operating + Payroll	2865267.71
+	Breakeven Sales in Pula (Annual)
+	Gross Margin % of Sales	0.3328026484
+	Total Fixed Expenses	2865267.71
+	Yearly Breakeven Amount	8609509.942
+	Monthly Breakeven Amount	717459.1618
+## sheet: FinancialRatios
+	Financial Ratios - Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Ratios	Year One	Year Two	Year Three	Industry Norms	Notes
+	Liquidity
+	Current Ratio	0.6862375431	1.2606384	1.861414158	2.14
+	Quick Ratio	0.4662552588	1.115297393	1.791617532	1.41
+	Safety
+	Debt to Equity Ratio	4.537074239	1.330079262	0.7633680416	0.99
+	Debt-Service Coverage Ratio - DSCR	0.09720500905	0.5765945318	0.5983830926	1.25
+	Profitability
+	Sales Growth	0.0	0.9659211057	0.1
+	COGS to Sales	0.6671973516	0.66514894	0.66514894
+	Gross Profit Margin	0.3328026484	0.33485106	0.33485106	0.328
+	SG&A to Sales	0.2002440832	0.116014218	0.1317213555
+	Net Profit Margin	0.02546337414	0.1341075556	0.125676683	0.016
+	Return on Equity (ROE)	0.2305846647	0.7047924589	0.4208046125	0.006
+	Return on Assets	0.04164377353	0.3024757455	0.2386368746	0.006
+	Owner's Compensation to Sales	0.03186233769	0.01944879941	0.02298494475
+	Efficiency
+	Days in Receivables	26.44169378	15	15
+	Accounts Receivable Turnover	13.61486155	24	24	67.0
+	Days in Inventory	18.56733524	9.605263158	8.732057416
+	Inventory Turnover	19.38888889	38	41.8	96.0
+	Sales to Total Assets	1.635438151	2.25547132	1.898815825
+## sheet: DiagnosticTools
+	Diagnostic Tools - Year 1
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	General Financing Assumptions	Value	Findings
+	Owner's Cash Injection into the Business	0.1935483871	Owner's injection might be too low in relation to the amount of money needed
+	Cash Request as percent of Total Required Funds	0	Cash request seems reasonable with respect to total request
+	Loan Assumptions	Value	Findings
+	Commercial Loan Interest rate	0.075	Interest rate seems reasonable
+	Commercial Loan Term in Months	180	Loan term may be too high for this type of loan
+	Commercial Mortgage Interest rate	0.09	Interest rate seems reasonable
+	Commercial Mortgage Term in Months	240	Loan term seems within range for this type of loan
+	Debt-Service Coverage	0.09720500905	Calculated loan payments relative to operating profit seem reasonable
+	Income Statement	Value	Findings
+	Gross Margin as a Percent of Sales	0.3328026484	Gross margin percentage seems reasonable
+	Owner's Compensation Lower Limit Check	359999.9998	An owner's compensation amount has been established
+	Owner's Compensation Upper Limit Check	1.251300692	Owner's compensation may be too high relative to profitability of business
+	Advertising Expense Levels as a Percent of Sales	0.001062077924	Advertising as a percent of sales may be too low
+	Profitability Levels	287700.6319	The business is showing a profit
+	Profitability as a Percent of Sales	0.02546337414	The projection does not seem highly unreasonable
+	Cash Flow Statement	Value	Findings
+	Desired Operating cash Flow Levels	702164.395	The financial projection provides the desired level of cash flow
+	Line of Credit Drawdowns	702164.395	The business will need at least this level of a line of credit
+	Accounts Receivable Ratio to Sales	0.07344914939	Accounts receivable amount as a percent of sales seems reasonable
+	Balance Sheet	Value	Findings
+	Does the Year 1 Balance Sheet Balance?	0	The balance sheet does balance
+	Debt to Equity Ratio	4.537074239	Debt heavy
+	Breakeven Analysis	Value	Findings
+	Do Sales Exceed the Breakeven Level?	2689096.058	The sales projection exceeds the projected break-even sales level
+## sheet: COGS Calculator
+	COGS Calculator
+	Prepared By:	Company Name:
+	Ken	OSE-Mantshadidi
+	Variable Costs of Products
+	Timeframe:	Month
+	Product Line:	Widget
+	Raw materials
+	Labor used to produce product
+	Costs associated with shipping and storing raw materials
+	Production facility expenses (use fraction of total if facility is used for other items)
+	Total Product Expenses	0
+	Number Units Sold in timeframe used
+	Cost of Goods Sold Per Unit	Please enter all information.
+	Variable Costs of Services
+	Timeframe:	Month
+	Product Line:	Project
+	Amount spent on labor during timeframe
+	Amount spent on materials during this timeframe
+	List any other variable costs associated with the delivery of your service during this timeframe.
+	Total Service Expenses	0
+	Number Units Sold During Timeframe
+	Cost of Goods Sold Per Unit	Please enter all information.
+		Return to Sales Forecast Year 1
+## sheet: Amortization&Depreciation
+	Amortization & Depreciation Schedule
+	Prepared By:	Company Name:		Return to Starting Point
+	Ken	OSE-Mantshadidi
+	Commercial Loan
+	Principal Amount	4000000
+	Interest Rate	0.075
+	Loan Term in Months	180
+	Monthly Payment Amount	37080.4944
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Interest												294912.0	294912
+	Principal												150054.0	150054
+	Loan Balance	4000000	4000000	4000000	4000000	4000000	4000000	4000000	4000000	4000000	4000000	4000000	3849946
+	Year Two
+	Interest	24062.15982	23980.79523	23898.92211	23816.53729	23733.63755	23650.2197	23566.28048	23481.81665	23396.82491	23311.30198	23225.24452	23138.64921	283262.3895
+	Principal	13018.33458	13099.69917	13181.57229	13263.95711	13346.85685	13430.2747	13514.21392	13598.67775	13683.66949	13769.19242	13855.24988	13941.84519	161703.5433
+	Loan Balance	3836927.665	3823827.966	3810646.394	3797382.437	3784035.58	3770605.305	3757091.091	3743492.414	3729808.744	3716039.552	3702184.302	3688242.457
+	Year Three
+	Interest	23051.51268	22963.83154	22875.6024	22786.82182	22697.48637	22607.59257	22517.13693	22426.11595	22334.52609	22242.36378	22149.62547	22056.30754	270708.9231
+	Principal	14028.98172	14116.66286	14204.892	14293.67258	14383.00803	14472.90183	14563.35747	14654.37845	14745.96832	14838.13062	14930.86893	15024.18686	174257.0097
+	Loan Balance	3674213.475	3660096.812	3645891.92	3631598.248	3617215.239	3602742.338	3588178.98	3573524.602	3558778.633	3543940.503	3529009.634	3513985.447
+	Commercial Mortgage
+	Principal Amount
+	Interest Rate	0.09
+	Loan Term in Months	240
+	Monthly Payment Amount	0
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Two
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Three
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Credit Card Debt
+	Principal Amount
+	Interest Rate	0.07
+	Loan Term in Months	60
+	Monthly Payment Amount	0
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Two
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Three
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Vehicle Loans
+	Principal Amount
+	Interest Rate	0.06
+	Loan Term in Months	48
+	Monthly Payment Amount	0
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Two
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Three
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Other Bank Debt
+	Principal Amount
+	Interest Rate	0.05
+	Loan Term in Months	36
+	Monthly Payment Amount	0
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Two
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Year Three
+	Interest	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Principal	0	0	0	0	0	0	0	0	0	0	0	0	0
+	Loan Balance	0	0	0	0	0	0	0	0	0	0	0	0
+	Depreciation
+	Real Estate-Buildings	20
+	Leasehold Improvements	7
+	Equipment	7
+	Furniture and Fixtures	5
+	Vehicles	5
+	Other	5
+		Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Starting Depreciation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Additional Depreciation	0.0	0	0	0	0	0	0	0	0	0	0	0
+	Ending Depreciation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Year Two
+	Starting Depreciation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Additional Depreciation	0	0	0	0	0	0	0	0	0	0	0	0
+	Ending Depreciation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Year Three
+	Starting Depreciation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Additional Depreciation	0	0	0	0	0	0	0	0	0	0	0	0
+	Ending Deprecation	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	21880.68452	262568.2143
+	Amortization of Start-Up Costs		Monthly
+	Prepaid Expenses	1284250
+	Total Expensed each Year	428083.3333	35673.61111
+	Other Initial Costs	500
+	Total Expensed each Year	166.6666667	13.88888889
+	Prepaid Expenses	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Amount Amortized	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	428083.3333
+	Total Amortized	35673.61111	71347.22222	107020.8333	142694.4444	178368.0556	214041.6667	249715.2778	285388.8889	321062.5	356736.1111	392409.7222	428083.3333
+	Year Two
+	Amount Amortized	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	428083.3333
+	Total Amortized	463756.9444	499430.5556	535104.1667	570777.7778	606451.3889	642125	677798.6111	713472.2222	749145.8333	784819.4444	820493.0556	856166.6667
+	Year Three
+	Amount Amortized	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	35673.61111	428083.3333
+	Total Amortized	891840.2778	927513.8889	963187.5	998861.1111	1034534.722	1070208.333	1105881.944	1141555.556	1177229.167	1212902.778	1248576.389	1284250
+	Other Initial Costs	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Totals
+	Year One
+	Amount Amortized	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	166.6666667
+	Total Amortized	13.88888889	27.77777778	41.66666667	55.55555556	69.44444444	83.33333333	97.22222222	111.1111111	125	138.8888889	152.7777778	166.6666667
+	Year Two
+	Starting Depreciation	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	166.6666667
+	Ending Depreciation	180.5555556	194.4444444	208.3333333	222.2222222	236.1111111	250	263.8888889	277.7777778	291.6666667	305.5555556	319.4444444	333.3333333
+	Year Three
+	Starting Depreciation	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	13.88888889	166.6666667
+	Ending Deprecation	347.2222222	361.1111111	375	388.8888889	402.7777778	416.6666667	430.5555556	444.4444444	458.3333333	472.2222222	486.1111111	500
+## sheet: Revision Notes
+Date Last Revised	Revised By	Notes
+41446.0	Heather Hendy	Tab 3a, cell O55: added margin from 6th product. Tab 3b, cells O49 and AD49: added margins from 6th product. Tab 7b: added % sales for lines 23 and 59 for all three years.
+41469.0	Heather Hendy	Updated Tabs 5a, 5b, 7a, and 7b to automatically carry over debt categories from Tab 1 in case they are edited. Updated Tabs 5b, 7a and 7b to carry over expense categories from tab 5a in case they are edited.
+## sheet: Sheet2

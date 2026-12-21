@@ -1,0 +1,13 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS7MyGDdUHfpMut-ZAzuRXaDDCiun1VztUDFSeKebsUoJqwQXgPdJv4pc3XfUWiSYkvPBaUzL-UTNQw/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Beck
+
+## slide 1
+Podcast Studio - with Greenscreened Background
+
+1. Use OBS studio for Live (real-time) Editing and recording
+2. Use greenscreen to get background, in OBS add a ChromaKey filter
+3. Ubuntu 20.04 or higher - does virtual cam - for any device to see it as a video stream. It’s a plugin for OBS. https://gitlab.com/-/snippets/1984182
+a. V4l2 sync in OBS - loopback - exists in 18.04 but need
+b. Usually Mint follows Ubuntu, so Mint should have it.
+4. In OBS, use the OSE logo background, stack the ChromaKey Webcam on top of the BG

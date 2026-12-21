@@ -1,0 +1,153 @@
+Title: Dev Team - Feb 27, 2018
+Source: https://docs.google.com/presentation/d/1NPZRZcyYXkjihCLpL8x6sOKrahiacq9t6clFGtrmSXs
+Linked from: https://wiki.opensourceecology.org/wiki/February_2018
+
+OSE Dev Team Meeting Agenda
+Tue Feb 27, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - Critical Path - Roadmap 
+Marcin - BioDigester
+Marcin - Aquaponic Greenhouse - Swirl Filter 
+Catarina - Seed Eco-Home Docs
+Michael - websites migrations
+Ruslan - PVC pipe fittings macro glory
+Ruslan Cube Macro - AWESOME!
+Abe - 
+Open Source Everything Store
+Task Allocation
+Note taker
+Meeting Maintainer
+Embed meeting on Dev Team Log
+Insert current Effort Graph
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+Staffing an
+RoadMap
+Open Source Leadership summit OSH tipping point 10%
+Common tools for OSH to connect more people in the loop
+DE Store
+Thermal Camera
+Networked OSH products on the web
+Kit.com Refrigerator conversion
+OS templates for product design and sales of everything
+HeroX needs broader financial funding for projects
+CNC Circuit Mill
+Cordless Drill
+Biodigester
+Out/Inlets
+Nearly finished
+Aquaponics GH
+Sweet potatoes coming back and fish 
+Swirl Filter
+Only towers filtering so far, but water getting cloudy
+Bucket floats above level of pond to pump water
+Solids got to bottom of bucket clean water out
+Periodically have to drain fertilizer/muck
+
+
+Notes
+OSE piping WB and frame Macro by Ruslan
+PVC fittings and pipe selection
+D3D PVC Frame generating macro
+
+D3D PVC frame can be filled with concrete for better frame stiffness
+Seed Eco-Home
+Sweet Home 3D good modeling and rendering, but FreeCAD has better technical abilities
+Full detail documentation coming soon
+Power Cube
+Pump-engine assembly pipe coupler sleeve ~¼” short now
+CNC Torch table must be ready to start cutting
+Need to remove extra cross piece in bottom of PC’s
+
+Need to add Burn Down and update template to show automated chart
+Design and build instructions to enable easier builds
+D3D printing John doing accurate CAD design for PVC frame version
+Michael porting website to better server for jitisi meet etc.
+
+Link - CP
+DE Store
+
+http://opensourceecology.org/wiki/Biodigester#Build_Documentation 
+Takacs received feedback from a mobile sanitation solution engineer on the design? 
+Biodigester Work
+
+Got gas?
+Inlet
+FreeCAD
+
+Aquaponics Reviving
+
+Sweet potatoes are starting to sprout
+Slips planted
+Aquaponics Log
+
+
+Swirl Filter Design
+
+Frame Macro
+Make sure you’re in ~/.FreeCAD/Mod folder
+
+Make sure the filenames are not capitalized
+
+Seed Eco-Home
+Continued progress on documentation
+Due date: end of June for opus dei
+
+Testing Ruslan’s Pipe Macro - http://opensourceecology.org/wiki/How_piping_macros_are_made 
+
+Macro Testing - PVC Pipe
+
+Started to integrate Piping code into Stephen’s 
+https://github.com/skaiser/D3D-Printer-Workbench
+Bug Report:
+¾” bushing
+⅜” bushing
+1½” to 1¼” bushing
+Excellent.
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+
+45 cu in Motor - CAD ok?
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+
+Jon Log Updated 2/27
+Modeling of Runout sensor ~75% done in freeCAD
+Imported STL and started working with what was imported.
+Diddnt move on this this week
+Home printer now has all three axis moving ( I have an older airwolf 3D from matterhackers) Had endstop issues. 
+Will use home printer to print parts for D3D, and the runout sensor for a mechanical test / evaluation. 
+Still hoping to do this, but now lookong for a contact to order a set of 3D3 oarts from
+Quick test of runout sensor software concept slated for today on a dry printer run to see how cura  / the printer responds to “servo 3” having an open connection.
+Still having issues adopting Cura to my prusa i3 style old unit. Ill wait till I have the 3D3 replicated to test this.
+Ordered all parts for a 3D3 replication per: 
+http://opensourceecology.org/wiki/D3D_v18.01_BOM
+Mosy parts here, rest will arrive this week!
+I live next to a mcmaster primary distribution center so can use will-call
+I was able to start modeling the PVC 3D3 on Sunday I worked with Ruslan on running the PVC workbench. Got everything up and rendered a frame.
+
+
+
+Michael Altfield Log 
+fixing osemain
+improved hardened standard wp & mediawiki permissions. updated documentation.
+awstats
+got mediawiki mostly working
+mediawiki hardening
+2FA documentation
+
+
+
+D3D Australia - German Log
+Issues with bed leveling.
+Bilinear subdivision leveling is working with 
+
+
+
+Questions/Comments

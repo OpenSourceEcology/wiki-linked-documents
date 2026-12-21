@@ -1,0 +1,83 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQVpCr4l4znaERO4xb2QzWN5tlorVIE_BNHabLZTI5TTevLED-35nT1-vjyMT6KdxP1ujDfe40KJ7jh/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Precious_Plastic_Extruder
+
+## slide 1
+Precious Plastic Extruder Design Issues
+
+6 mm extruder hole is typical - so it has much higher throughput than Lyman or other desktop models
+26x600 drill - fits tube
+Motor - 70 RPM
+Torque -
+Bearing - UCFL 204 ¾”
+[2] 0-400C PID controller
+[2] SSR - 2-24V
+[2] Type K thermocouple
+[3] 35x45mm band heater
+[1] 40x45 band heater
+14” of barrel after hopper
+There are video tools - intro
++script+storyboard
+
+
+
+
+“With @enviro s links I calculated Dave Hakkens's 2kw motor at 70rpm to have 272Nm (200 ft lb)”. Lyman has 17 Nm motor.
+
+Motor
+
+Barrel
+
+Heat
+
+Heat
+
+Heat
+
+Tip
+
+Nozzle
+
+Hopper
+
+Heat Control
+
+Speed Control
+
+## slide 2
+Tip
+
+## slide 3
+Sourcing Issues
+
+1” bits are available easily at 18” length for $17 but 24” length jumps in price
+
+BOM:
+1x18” - $17
+1x12” - $30
+1x29 - $100
+26x600mm Germany - $78
+1.25” earth auger - $23
+1x24 - $63
+1x17 prime - $22
+1x24 - $54 prime
+
+## slide 4
+Motors
+
+750W, 56 RPM - Euro 370 (128NM from Engineering Toolbox calculator)
+Lyman uses a 30W motor - 15 rpm., ½” shaft. 17 Nm, 12 ft lb - or 288 lb at ½” radius. 173 kg cm. (1/25 hp). Equivalent to 120W at 60 RPM. Just slower, but should have the necessary torque.
+Hydraulic motor has 10x the torque at the same price, small power cube would be practical.
+That is the more scalable choice.
+Use Hydraulic Power Unit
+DC wheel chair motor with Nylon locknut -
+135 RPM, 200W, 17 Nm, wheel chair, 24V - example
+7 Nm example - 350 RPM - 250W - $50 -
+Conclusion - Lyman has highest torque, low rpm. Should work well.
+
+## slide 5
+Heater
+
+Lyman - 100W, 120V, 1”, 900C
+35x45 PP - $5
+40x45  - $? Not found easily on Ebay.

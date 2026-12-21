@@ -1,0 +1,150 @@
+Title: STEAM Camp Working Doc
+Source: https://docs.google.com/presentation/d/1AhCfZYDhu3aRq_e0no7a-alnCd8ABl8faWykuk83hpA
+Linked from: https://wiki.opensourceecology.org/wiki/Git_Tutorial; https://wiki.opensourceecology.org/wiki/STEAM_Camp_Team
+
+STEAM Camp - Vertical Carriage Discussion
+
+Latest Plotter file - 
+
+STEAM Camp - Vertical Carriage Discussion
+
+Horizontal
+
+Pro:
+Possible symmetric position of the motor
+
+
+
+
+
+Contra:
+Less rigid in z-direction
+Vertical
+
+Pro:
+More rigid in z-direction
+Easier accommodation of long tools like pencil
+
+
+
+Contra:
+Asymmetric, forces will twist the axis
+
+Extruder Build
+
+ 
+Chris’s products online-
+https://www.amazon.com/s?k=3D+Central&ref=bl_dp_s_web_0
+Etsy - https://www.etsy.com/shop/3dcentral
+Ring Pop - https://www.etsy.com/listing/699638448/ring-pop-box-3d-printed-proposal-wedding?ref=shop_home_active_4&amp;frs=1
+Single Speaker - 300 frikkin sales at $80! But not high Profit per Printer Hour. https://www.amazon.com/Yuni-Single-Sided-Headphone-Headphones-Glassophonic/dp/B06XYJ1WT3/ref=cm_cr_arp_d_product_top?ie=UTF8#customerReviews 
+Profit per printer hour (PPH)
+Etsy - likes it more than Amazon
+Motor
+3d printed parts + Spring + drive wheel
+Volcano Heater Block
+Off the Shelf
+
+Can we find this off the shelf?
+One al
+
+Heat sink - cut piece of al + threaded hole +2 mount holes
+Fan?
+
+Sensor?
+
+
+Make sure you have git installed:
+Open a “Terminal”
+Type 
+git --version
+This should output  something like 
+git version 2.23.0
+
+
+
+Using git on Linux
+
+How to clone a repository
+
+Navigate to the folder where you want to add the repo (link to quick command-line tutorial)
+type
+git clone https://gitlab.com/feadi/ose.git //clone OSE repo
+This will download the contents of the online repository to your computer to the current directory. Probably it will appear in a folder with the same name. In this case “ose”
+
+http://archive.fabacademy.org/archives/2016/fablabbcn2016/docu/ferdi/htm/week01_git.html
+
+Cloning a Gitlab Repo onto a Local Desktop Windows
+
+
+Download and install: git (https://www.git-scm.com/)
+If it offers you to install git-bash, choose yes.
+For all the other choices you can leave the default option.
+
+http://archive.fabacademy.org/archives/2016/fablabbcn2016/docu/ferdi/htm/week01_git.html
+
+
+Using git on Mac
+
+
+http://archive.fabacademy.org/archives/2016/fablabbcn2016/docu/ferdi/htm/week01_git.html
+
+
+GitLab - what are your accounts?
+
+Ferdi: 	Ferdinand Meier @feadi
+Michel: 	Michel Dhoore @mi_shell
+
+Videoconference
+
+Since https://meet.jit.si/ is a bit sluggish, we might think of alternatives.
+FabAcademy used to have a Multipoint Conference Unit (MCU) which was running on a big blade-server@MIT. (now they use bluejeans, which I managed to install on Linux, but not OS)
+
+For connecting we used Linphone, Ekiga or Emapthy (all opensource, cross-platform?)
+If somebody wants to, we could try to setup Linphone (they offer a Free SIP service)
+
+Gitlab is integrating a chat-client called “mattermost” that interfaces with several video applications like Jit.si, skype, and others.
+
+Any other alternatives?
+
+
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi$ sudo git clone https://gitlab.com/marcin_ose/d3d-universal.git
+[sudo] password for feadi: 
+Cloning into 'd3d-universal'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0)
+Unpacking objects: 100% (3/3), done.
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi$ cd d3d-universal/
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi/d3d-universal$ ls
+README.md
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi/d3d-universal$ subl README.md 
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi/d3d-universal$ git add .
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi/d3d-universal$ git commit -m "Ferdis' first commit"
+[master cb634ad] Ferdis' first commit
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi/d3d-universal$ git push
+Username for 'https://gitlab.com': feadi
+Password for 'https://feadi@gitlab.com': 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 307 bytes | 307.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0)
+remote: GitLab: You are not allowed to push code to protected branches on this project.
+To https://gitlab.com/marcin_ose/d3d-universal.git
+ ! [remote rejected] master -> master (pre-receive hook declined)
+error: failed to push some refs to 'https://gitlab.com/marcin_ose/d3d-universal.git'
+feadi@DESKTOP-Q5163R7:/media/Dateien/Ferdi$ sudo git clone git@gitlab.com:marcin_ose/d3d-universal.git
+Cloning into 'd3d-universal'...
+The authenticity of host 'gitlab.com (35.231.145.151)' can't be established.
+ECDSA key fingerprint is SHA256:HbW3g8zUjNSksFbqTiUWPWg2Bq1x8xdGUrliXFzSnUw.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'gitlab.com,35.231.145.151' (ECDSA) to the list of known hosts.
+git@gitlab.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.

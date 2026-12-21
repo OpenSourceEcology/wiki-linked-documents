@@ -1,0 +1,351 @@
+Title: D3D Assembly Animation Scripts
+Source: https://docs.google.com/presentation/d/1OqKUevEI1rkghw-lN43nsyBH72SoM7VoRHX_u6KtpF8
+Linked from: https://wiki.opensourceecology.org/wiki/April_2017; https://wiki.opensourceecology.org/wiki/D3D_Exploded_Part_Animations_Scripts; https://wiki.opensourceecology.org/wiki/LaszloLG_Log; https://wiki.opensourceecology.org/wiki/Mon_Apr_10,_2017
+
+OSE Development Team April 10, 2017:
+Exploded Part Animations
+With the D3D Part Library. See D3D Integration.
+
+Agenda:
+Welcome 5 new OSE Devs
+Exploded Part Diagrams
+Universal Controller
+Work Report from Last Week
+Task Division
+
+OSE Development Team April 12:
+Exploded Part Animations
+With the D3D Part Library. See D3D Integration.
+
+Intro
+See Sizzle Reel Links - to get a feeling for what is possible with the  Exploded Part Animations
+Using Exploded Part Animations (EPAs) - effective build instructionals can be created by a remote working team
+EPA basics - automatic movement of a part in the direction of any face
+
+Exploded Part Animations (EPAs) Introduction
+With the D3D Part Library. See D3D Integration.
+
+EPAs allow for production of high quality build instructionals by a distributed team
+EPA basics - automatic movement of a part in the direction of any face allows you to visualize the part breakdown in an effective way
+When edited and narrated according to an accurate procedure script, these can be used as effective build instructionals
+See Sizzle Reel Links - to get a feeling for what is possible with the  Exploded Part Animations
+
+Procedure
+
+Download EPA workbench ZIP file and put into the /home/user/.FreeCAD/Mod directory on your computer (Note: caps matter Mod not mod)
+To view hidden folder (FreeCAD is hidden), select Show Hidden Files (CTRL+H on Ubuntu)
+
+Procedure
+
+Click on face that you want to move, and click the explosion button. Download sample file.
+
+Procedure
+
+Keep exploding the object as needed. You can vary the speed, extent, and order  and extent of the explosion. As the sequence plays,  you can rotate the view.
+Record a voice-over of step-by-step procedure. See voice training
+Voice-over should be rapid, no dead space
+Descibe every step
+Create an explosion that matches your voice-over, and play it
+Synchronize your voiceover in Kdenlive by speeding up or slowing down the video as needed
+Make 15 second chunks
+
+Video Editing Guidelines
+
+D3D with 16” Frame is the working model
+For every module download the correct parts from the D3D Part Library wiki page
+Most parts are currently at D3D Integration page or Manolis Log
+Tight script needs to be written and refined
+Use FreeCAD, Kdenlive, Vokoscreen, and Audacity or similar for recording voice
+Based on Script, prepare FreeCAD explosion sequence. Save file.
+Take a video of yourself initially as an intro for a personal touch as in OSE FreeCAD 101 Video 1 (1-2 seconds)
+Capture screen videos - as many clips as needed;Use FreeCAD’s Perspective view
+Add voiceover
+Edit out all empty space in Kdenlive and make it flow
+Use OSE Intro Template in Kdenlive - using your module name.
+Upload 4 source files to the internet so others can modify or update the video 
+FreeCAD explosion file
+Kdenlive editing source file
+Video Source file - to make this, put all your clips into one file and upload a single video source file (including your voiceover) to YouTube, which can be then downloaded by collaborators.
+Upload your finished video to YouTube. So you are uploading both the source clips, and your final video to YouTube.
+Video Intro Template
+
+
+Universal Controller
+
+Instead of small Pololu stepper drivers, we can wire large external drivers to RAMPS:
+See post and suggestion:
+
+
+
+
+
+
+
+
+
+
+
+Continued at Universal Controller 
+
+
+Exploded Part Animations Scripts
+
+Axis Motor Side - Chas
+To start the axis motor side, take 2 of the axis motor side 3D printed pieces. These are the 3D Printed pieces with the hole in the middle.
+Insert 2 m6 nuts into the nut catcher on one of the sandwich pieces. For the Y and Z axis, you don’t need to use the nuts.
+Sandwich the other half  together symmetrically such that all the bolt holes line up, and the belt opening is on the right side.
+Use the m6, 18mm long  socket head screw to screw the sandwich together.
+Insert 4 of these screws through the underside, and screw the nuts in on the top side.
+Use a 5 mm Allen wrench to tighten the screws, but only loosely as the rods will be inserted later.
+
+
+
+
+Take the Nema 17 Stepper Motor, and attach the GT2 pulley onto it. Bottom the thick part of the pulley against the stepper motor body. Tighten down the 2 set screws. Spin the shaft to make sure the stepper motor spins freely.
+Face the belt opening of the motor side sandwich to the right, with the socket screw heads on the bottom side. Put the  nuts on the top side, and tighten the nuts, but only loosely.
+Place the motor on top of the Motor Side sandwich, with the motor plug facing to the bottom right.
+Use 4 of the m3x25 mm philips head screws to attach the stepper motor in a diamond pattern through the small bolt holes on the bottom. Do not tighten down fully as rods will be inserted later.
+Do the entire procedure above  3 more times for the Y1, Y2, and Z axis, but now without using the nuts in the nut catcher
+40 seconds 
+40 seconds 
+Notes: magnets come later, not now.
+
+Exploded Part Animations Index
+
+Use D3D Part Library + D3D 2 Week BOM + D3D Integration for parts
+Or simply - take Overall Assembly and strip parts out from there
+Axis Sub-Assemblies:
+Axis Motor Side 
+Part 1 (see next slide) - Chas
+Part 2  - Chas
+Carriage Side - Jean Baptiste
+Idler Side - Roberto
+Axis Assemblies:
+X Axis 
+Part 1 - Abe
+Part 2
+Y + Z Axis
+Part 1 - Laszlo
+Part 2 
+Other Parts
+Heated Bed - Roberto
+Frame - Frank
+Extruder - Cedric?
+Cable chain 
+Spool Holder
+
+Initial Script Written
+Explosions done in FreeCAD
+Video done
+Kdenlive file+ FreeCAD+video source+voice source to YouTube
+MORE:
+Magnet attachment
+Tool Mount
+Motor, Carriage, Idler
+Power Supply, Controller, Cable Chain
+Endstops
+Electronics Wiring
+Cable chain threading
+Power supply
+Controller connections
+Final assembly
+Y Axes to Frame
+X Axis
+Z Axis
+Electronics Mounting
+Cable Chains
+Wiring
+Filament Holder and loading  the extruder
+
+Exploded Part Animations Scripts
+
+Axis Carriage Side - Jean-Baptiste
+To start the axis carriage side, take 2 of the carriage side 3D printed pieces - the ones that hold  the linear bearings. 
+Insert 4 of the linear bearings into the slots on one piece. 
+Sandwich the other half  together symmetrically. Make sure that the belt holes line up - the smooth against smooth, and ribbed against ribbed.
+Use the 6x 25mm long  socket head screw to screw the sandwich together.
+Put 5 of these screws in on one side, and put the 6 mm nuts on the other side.
+Tighten the screws.
+
+
+
+30 seconds 
+Script rewrite https://docs.google.com/document/d/1F09wkbevr9l8zvyHF82BQq7vh3VKvPUFqSAfl0zQp34/edit
+
+Exploded Part Animations Scripts
+
+25 seconds 
+Axis Idler Side - Roberto (let’s do the short idler piece)
+
+
+To start the axis idler side, take 1 of the short idler side 3D printed pieces - the ones that hold the idler.
+Insert 2 M6 nuts into the nut catchers.
+Put 3 of the M6x25  Bolts in.
+Put the 2 flanged idler bearings through the middle bolt, with the flanges facing out.
+Sandwich the other plastic half together symmetrically. 
+Put m6 nuts on the screws.
+Tighten the screws, but not fully as the rods will be inserted later.
+
+
+
+
+Exploded Part Animations Scripts
+
+30 seconds 
+X Axis - Abe 
+Begin with the carriage assembly. Stick 2 of the 13-¼” rods inside the carriage assembly into the idler bearings. Spin the rods into place very gently, or you will knock out the bearing balls.
+With the Rods in place, place the assembly in front of you horizontally so that the ribbed hole of the carriage is away from you and the smooth hole is closer to you.
+Take the idler piece with the belt opening facing left, and insert over the right end of the  rods until the rods reach the end of the printed piece.
+Tighten the bolts on the rods.
+
+
+X Axis - Part 2 - Abe 
+
+Take the motor assembly with the motor facing towards you and the belt opening to the right. Insert over the left end of the rods, until the rods reach the left edge of the motor assembly. Tighten down the socket heads, but only to hold the rods in place, as the length of the X axis assembly will be adjusted later. 0
+Take a 25” length of belt - and insert around the motor pulley with the teeth toward the pulley. 
+Continue to wind the belt, through the smooth hole of the carriage, and around the idler - until the belts meet.
+
+
+
+35 seconds 
+
+Exploded Part Animations Scripts
+
+30 seconds 
+Y1 + Y2 + Z Axis - Laszlo (Z axis is the same as y)
+
+Begin with the carriage assembly. Stick 2 of the 15.5” rods inside the carriage assembly into the idler bearings. Spin the rods into place very gently, or you will knock out the bearing balls.
+With the Rods in place, place the assembly in front of you horizontally so that the ribbed hole of the carriage is away from you and the smooth hole is closer to you.
+Take the idler piece with the belt opening facing left, and insert the right end of the rods all the way through the idler piece.
+Tighten the bolts on the rods.
+
+
+
+Take the motor assembly with the motor facing towards you and the belt opening to the right. Insert rods all the way into the motor assembly. Tighten down the socket heads.
+That completes Y1. Repeat this exactly to build the Z axis.
+To build Y2, build the mirror image of Y1 - meaning the motor will be on the right side of the assembly, not on the left side.
+Once finished, wind a 29” belt through each axis, just like for the x axis.
+
+
+
+
+
+
+30 seconds 
+25 seconds 
+
+Exploded Part Animations Scripts
+
+25 seconds 
+Heated Bed - Roberto
+
+To build the heated, take 1 of the short idler side 3D printed pieces.
+Insert 2 m6 nuts into the nut catcher.
+Sandwich the other plastic half together symmetrically. 
+Put 3 M6x18  Bolts in, and start tightening the nuts. 
+Put 2 of the 7” long 5/16”rods into the idler as you finish tightening, with the rods sticking out on the idler side. 
+
+
+
+Take two wires for the aluminum heated bed - strip their ends -  and solder them to the bed. Solder the positive on the single pad and solder the negative to the two negative pads.
+Take an 8”x8” piece of PEI, and glue it to the surface of the bed that doesn’t have the wiring.
+Flip the bed and put the head of the thermistor into the center hole of the heated bed on the wire side.
+Bend the thermistor wires towards the heatbed wires. Bend them so they are flat against the heated bed. Tape the thermistor wires to the bed with Kapton tape.
+Place the heated bed on top of the rods, with the PEI surface facing up and the wires away from the printed piece.
+Use superglue to attach the heatbed to the rods.
+
+
+
+45 seconds 
+
+Exploded Part Animations Scripts
+
+25 seconds 
+Frame
+Take 12 pieces of angle, each 6 iches ” long, and the 6 frame pieces, and 48 magnets. You will use JB Weld epoxy for fast set.
+Make 12 magnetic holders by attaching 4 magnets on the outside of the angle
+Place a frame piece flat on the table in front of you. This is the Bottom. 
+Attach 4 angles on the outside edge of this frame member, with the magnets facing out
+Take the remaining frame members and attach one magnetic holder to the outside edge with magnets facing out
+
+Take a second frame piece - for the First Side.
+Stand the First Side vertically, with the First Side magnetic holder on a vertical side facing inside. 
+Attach First Side magneticTake another frame piece to make the Second Side - attaching magnetically to both the bottom and the First Side magnetic holders. 
+Attach magnetically to the Bottom.
+Orient the Second side so the third can be attached with 2 magnetic holders, and so on. 
+Continue until the 4 sides are attached.
+Attach the magnetic holders to the tops of the 4 sides
+Put on the top.
+
+Line up all the sides so that the edges are tight against one another.
+Use gloves. Mix JB Weld or use self-mixing 2-part fast epoxy. 
+Epoxy the 4 inside edges of the Bottom, except for the location of the magnetic holders.
+Epoxy the vertical edges together on the outside. 
+Epoxy the top 4 corners on the outside.
+Once epoxy cures, spray paint the frame black.
+Front outside and bottom has magnets
+25 seconds 
+25 seconds 
+holder
+Corner detail for all edges
+
+Exploded Part Animations Scripts
+
+74 seconds 
+Extruder 1 - LEMOFACK Cédric
+
+ Insert the two M3 * 4 nuts in their positions and screw them. 
+Make sure to screw the spring screw not tightly 
+Mind the correct orientation of motor cables (given by the arrow).
+Assemble the stainless steel spring and the M5*8 screw 
+Prepare the MK8 part，the M3*16 screw and the M4*18 screw assembled as seen
+Do not screw the M4*18 screw tightly
+Add to it,  the M4*8 screw，the M4 gasket，and the Bilateral groove bearing
+Install these assembled parts on the assembling extruder
+Please install feed filament wheel.
+Under pressure with your finger release bearing, insert feeding wheel, adjust the position and release your finger.
+Please tighten support screw. Here, the others mounted parts are not visible, just for us to show you where is the support screw.
+Prepare the sensor holder with the sensor and screw it.
+Take the bottom mounting nut off the sensor and insert the sensor into the holder ring
+Screw the nut back on the sensor to fix the sensor in place, not tight as this will be adjusted later
+Take the heat sink, the height sensor module assembled, the cooling fan, the fan grill and the M3x40 screws. Assemble them as shown
+Prepare the nozzle, by tightening the nozzle and metal feed pipe, avoid leakage material. 
+Assemble the nozzle set and the M6 screw nut to the rest of extruder
+Congratulations! Your extruder have been successfully assembled
+
+
+
+Extruder 2 - LEMOFACK Cédric
+Place the M3 nut into the trap of the extruder body.
+Slide the M3 square nut into the trap on the other side of the extruder body.
+Slide the nozzle on the extruder body. Push the nozzle all the way down and make sure that cables are on the right side.
+Now, prepare the extruder cover by placing the M3 nuts into its traps. Note that the top nut needs to be pushed all the way down! 
+Use the M3x18 and M3x25 screws to assemble the extruder cover and the extruder body. Tighten the screws until the nozzle stops moving in the extruder.
+Prepare the extruder motor by pressing the pulley on it with the correct orientation. If you're experiencing trouble, loose the grub screw a bit. Don't tighten the pulley at the moment.
+Mount the motor and the idler on the the extruder body with M3x30 screws, double check proper orientation of the motor cables. Tighten the motor screws gently.
+Use a filament to make sure that the smaller diameter, the pulley throat and the nozzle entrance are perfectly aligned, so that you can tighten the pulley. 
+Place the M3 square nuts into the traps of the extruder body.
+To prepare the shaft with bearing, assemble the 5x16 shaft, the 625 bearing and the two M5 washers.
+Place the shaft with bearing into the idler. Check if the shaft is pressed all the way in!
+Prepare the Extruder idler screws by assembling the M3x40 screws, the M3 washers and the extruder springs.
+Screw these screws into the extruder body. Note that the length of the springs should be circa 13 mm when tightened.
+Screw the print fan on to the extruder with the M3x20 screws. Do not tighten fully at this moment.
+Bring the fan nozzle and assemble it with the M3x20 screw. Gently tighten the screws of the fan and fan nozzle. Double check that the fan can rotate freely.
+Take the bottom mounting nut off the sensor and insert the sensor in its place. Note that the best position for mounting at this point is to align the end of the probe with the end of the hook on the extruder body.
+Screw the nut back on the sensor to fix the sensor in place, not tight as this will be adjusted later.
+Mount the heatsink fan with the M3x18 screws. Note the correct orientation of the fan. 
+Congratulations! Your extruder have been successfully assembled
+
+
+Exploded Part Animations Scripts
+
+30 seconds 
+
+Exploded Part Animations Scripts
+
+
+Endstops - 
+Frame
+Cable chain -  
+Wiring -
+30 seconds

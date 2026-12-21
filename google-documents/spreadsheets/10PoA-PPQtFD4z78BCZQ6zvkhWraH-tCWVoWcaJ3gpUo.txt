@@ -1,0 +1,84 @@
+Title: BoM & Cost Estimates - Roofs
+Source: https://docs.google.com/spreadsheets/d/10PoA-PPQtFD4z78BCZQ6zvkhWraH-tCWVoWcaJ3gpUo
+Linked from: https://wiki.opensourceecology.org/wiki/Seed_Home_2_Calculations
+
+## sheet: Summary
+SUMMARY					0
+Roof	Climate	Cost for 256 sq ft	Cost for 1024 sq ft	Difference
+Flat Roof	Zone <3 / no snow	1599	6396
+Flat Roof	Zone 4 / 30 psf snow	1831	7324	928
+Flat Roof	Zone 5 / 40 psf snow	2071	8284	960
+Flat Roof	Zone 6 / 50 psf snow	2295	9180	896
+Pitched Roof w/ Trusses	Zone 6 / 60 psf snow	1734	6936	-2244
+Insulation and Fenestration Requirements (N1102.1.2)
+Insulation for Condensation Control Requirements (R806.5)
+US Climate Zones (N1101.7)
+## sheet: Flat Roof - zone 3
+16x16 - Flat Roof - 30 psf live load (snow or sleeping zones) - climate zone < 3						1599
+Material + Grade	Purpose	Grade	Size	QTY	Price per Unit	Total	Source
+FRAMING						650
+2x12 #2 douglas-fir	Joists & Fascia	Douglas fir #2	16 ft	11.0	38.0	418	Menards
+OSB	Decking		3/4"	8.0	29.0	232	Menards
+INSULATION | Requirements: R-38 total / R-5 rigid						376
+Batt Insulation R-39	Roof cavity		24" x 48" (64 sq. ft.)	4.0	$64	256	Menards
+Rigid Foam Insulation R-6	Above roof decking		1.5"	8.0	15.0	120	Menards
+ROOFING						573
+OSB	Cover board		1/2"	8.0	12.5	100	Menards
+EPDM Membrane 45 mil	Roofing		15' x 25'	1.0	220.0	220	Menards
+Latex Adhesive	Membrane to osb		3.5 gl	1.0	197.0	197	Menards
+Termination Bars	Membrane edges		10 ft	7.0	8.0	56	Menards
+## sheet: Flat Roof - zone 4
+16x16 - Flat Roof - 30 psf (snow or sleeping zones) - climate zone 4					1831
+Material + Grade	Purpose	Size	QTY	Price per Unit	Total	Source
+FRAMING					650
+2x12 #2 douglas-fir	Joists & Fascia	16 ft	11.0	38.0	418	Menards
+OSB	Decking	3/4"	8.0	29.0	232	Menards
+INSULATION | Requirements: R-38 total / R-10 to R-15 rigid					608
+Batt Insulation R-39	Roof cavity	24" x 48" (64 sq. ft.)	4.0	$64	256	Menards
+Rigid Foam Insulation R-8 (2 layers)	Roof Condensation	2"	16.0	22.0	352	Menards
+ROOFING					573
+OSB	Cover board	1/2"	8.0	12.5	100	Menards
+EPDM Membrane 45 mil	Roofing	15' x 25'	1.0	220.0	220	Menards
+Latex Adhesive	Membrane to osb	3.5 gl	1.0	197.0	197	Menards
+Termination Bars	Membrane edges	10 ft	7.0	8.0	56	Menards
+## sheet: Flat Roof - zone 5
+16x16 - Flat Roof - 40 psf (snow or living zones) - climate zone 5					2071
+Material + Grade	Purpose	Size	QTY	Price per Unit	Total	Source
+FRAMING					802
+2x12 #2 construction lumber (any standard grade)	Joists & Fascia	16 ft	15.0	38.0	570	Menards
+OSB	Decking	3/4"	8.0	29.0	232	Menards
+INSULATION | Requirements: R-49 total / R-20 rigid					696
+Batt Insulation R-39	Roof cavity	16" x 48" (42.7 sq. ft.)	6.0	$40	240	Menards
+Rigid Foam Insulation R-8 (2 layers)	Above roof decking	2"	16.0	22.0	352	Menards
+Rigid Foam Insulation R-4 (1 layer)	Above roof decking	1"	8.0	13.0	104	Menards
+ROOFING					573
+OSB	Cover board	1/2"	8.0	12.5	100	Menards
+EPDM Membrane 45 mil	Roofing	15' x 25'	1.0	220.0	220	Menards
+Latex Adhesive	Membrane to osb	3.5 gl	1.0	197.0	197	Menards
+Termination Bars	Membrane edges	10 ft	7.0	8.0	56	Menards
+## sheet: Flat Roof - zone 6
+16x16 - Flat Roof - 50 psf (snow or living zones) - climate zone 6					2295
+Material + Grade	Purpose	Size	QTY	Price per Unit	Total	Source
+FRAMING					954
+2x12 #2 construction lumber (any standard grade)	Joists & Fascia	16 ft	19.0	38.0	722	Menards
+OSB	Decking	3/4"	8.0	29.0	232	Menards
+INSULATION | Requirements: R-49 total / R-25 rigid					768
+Batt Insulation R-39	Roof cavity	16" x 48" (42.7 sq. ft.)	6.0	$40	240	Menards
+Rigid Foam Insulation R-8 (3 layers)	Above roof decking	2"	24.0	22.0	528	Menards
+ROOFING					573
+OSB	Cover board	1/2"	8.0	12.5	100	Menards
+EPDM Membrane 45 mil	Roofing	15' x 25'	1.0	220.0	220	Menards
+Latex Adhesive	Membrane to osb	3.5 gl	1.0	197.0	197	Menards
+Termination Bars	Membrane edges	10 ft	7.0	8.0	56	Menards
+## sheet: Pitched Roof - zone 6
+16x16 - Flat Roof - 50 psf (snow or living zones) - climate zone 6					1734
+Material + Grade	Purpose	Size	QTY	Price per Unit	Total	Source
+FRAMING					936
+Common Trusses	Roof Framing	16 ft	7.0	72.0	504	Menards
+End Trusses	Roof Framing	16 ft	2.0	76.0	152	Menards
+OSB	Decking	5/8"	10.0	28.0	280	Menards
+INSULATION | Requirements: R-49 total					420
+Batt Insulation R-49	Roof cavity	24" x 48" (48 sq. ft.)	6.0	$70	420	Menards
+ROOFING					378
+Metal Roofing	Roofing	3x10 ft	12.0	26.0	312	Menards
+Ridge Cap	Roofing	10 ft	2.0	33.0	66	Menards

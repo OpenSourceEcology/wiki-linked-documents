@@ -1,0 +1,63 @@
+Title: Backhoe Testing and Data Collection
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdDNUbGpWUXBKSU1BcG9tSVhJMi1BT0E
+Linked from: https://wiki.opensourceecology.org/wiki/Backhoe_Testing_and_Data_Collection
+
+## sheet: Sheet1
+Test Step	Procedure	Part Specs	Data Collected	Video Links	Picture Links	Comments
+META
+DATE - Wed Oct 23, 2013
+PERSON - Marcin Jakubowski, Dan Belamy
+GENERAL
+Hydraulic Pump Pressure		3000 PSI pump on power cube
+Horsepower Used		1 power cube, 27 hp drive
+valve used, 4600psi rated, working pressure relief max at 1450psi		https://www.surpluscenter.com/Hydraulics/Hydraulic-Valves/Directional-Control-Valves/6-SPOOL-16-GPM-WALVOIL-JOYSTICK-BACKHOE-HYD-VALVE.axd
+SYSTEM PRESSURES			2500 psi
+theoretical 6-spool joystick valve pressure	from website			started with preset, 1160 PSI
+actual 6-spool valve pressure	measured
+loader arm pressure	Pressure gauge on left cylinder rod-end port; same result on bottom port	http://www.surpluscenter.com/Hydraulics/Hydraulic-Cylinders/Double-Acting-Hydraulic-Cylinders/2X32X1-25-DA-HYD-CYL-1-PINS-HVY-DUTY-CROSSTUBE.axd		Bad design on loader arms. 2" cylinders currently do not lift backhoe off the ground. Increasig loader arm pressure for lift.
+loader arm pressure required for lift of backhoe off the ground
+typical curling pressure in curl cylinder
+typical stick pressure from backhoe in fully extended position
+typical boom pressure during lift of boom
+typical pressure of leg cylinders with boom in upright position
+TESTING PROCEDURE
+FREE
+increase system pressure on loader arm cylinders (3500PSI max), with system pressure at 3000 PSI max.		point at which liftoff is attained - ____ PSI
+move tractor into position out of workshop
+extend backhoe all way out, measure length at full extension
+curl bucket, measure extended angle
+curl bucket, measure retracted angle
+measure maximum angle between boom and stick
+measure minimum angle between boom and stick
+swing backhoe side to side, measure angle	extend fully to one side slowly, then to the other
+MEASUREMENTS UNDER PRESSURE
+qualitative ability of backhoe to drag tractor on the ground - bucket	allow tractor to freewheel, and observe if backhoe drags entire tractor solely by curling the bucket cylinder. Measure pressure of bucket cylinder.
+qualitative ability of backhoe to drag tractor on the ground - stick	With bucket in fixedstickgrabbing position, move the boom to observe if it drags the tractor forward in freewheeling mode. Measure pressure at which this happens.
+max pressure of bucket, extended position of boom and stick	Do not allow tractor to freewheel, use stabilization by putting the backhoe firmly on the ground. Observe pressure that bucket exerts when digging the soil. Observe rubustness of digging - if digging is complete (full bite) versus partial bite as backhoe moves up without digging
+max pressure of bucket, optimum digging position	Position bucket at 60 degrees to the ground (optimal beginning of dig), while stabilizing backhoe. Observe pressure at which digging occurs. Observe robustness of digging.
+set relief of side-to side cylinder at 1500 PSI	Use hydraulic pressure gauge inline with exit ports of side-to-side cylinder lever. Move cylinder to limit and observe the reading on the pressure gauge once bypassing occurs at limit. If tractor stalls, decrease setting of cushion valve, and observe results. To adjust cushion valve - do both sides of the cushion valve at a time.
+pressure for side-to-side cylinders	Set relief of side-to-side cylinder cushion valve at 1500 PSI. measure pressure upon motion of backhoe under low tractor power, and observe the spike attained upon release
+pressure of curling action of bucket from full extended position	extend backhoe fully out and down on ground; curl bucket, observe pressure on hydraulic guage connected inline with curl cylinder
+digging result - compacted soil	observe if backhoe lifts off ground or digs
+decrease angle of stick to comfortable digging position	observe pressure of boom cylinder and stick cylinder
+DESTRUCTIVE TESTING LIMITS PROCEDURE
+obtain all baseline data above
+measure lateral force limits	measure pressure required for structures to bend or break when hitting somothing laterally instead of using backhoe up and down. Increase lateral pressure of side to side cylinders up to point where sudden left-right motion breaks the side to side turning cylinder mounts. Observe pressure at which this failure occurs. Goal is to have that limit occur at 2x the normal operating pressure of the backhoe.
+measure bending force limits -	increase pressure of stick cylinder
+PERFORMANCE AND SPECIFICATIONS
+Side to side motion angle
+vertical height to top of boom (with backhoe on ground and not elevated with feet)
+length of backhoe at full extension on the ground to tip of bucket edge
+angle rotation of stick
+angle rotation of bucket
+max dig depth, theoretical
+max dig depth, observed
+ISSUES
+stick cylinder is too long		shaft bends around radius of rotation if extended too far
+legs are loose			leg to leg upright attachment needs to be stiff, precision bushings needed
+leg uprights and leg cylinders too tall			leg uprights are too tall, should be shortened by 16"
+power beyond valves missing in tractor valves		this is an issue on tractor, not backhoe per se
+HUMAN FACTORS/USABILITY
+general human factors		difficult to enter tractor cab with valve mounted in front
+operation comfort		person sits in tractor seat comfortably
+hydraulics design		currently, one lever must be held or bungeed at all times to activate backhoe valve

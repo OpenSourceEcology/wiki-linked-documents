@@ -1,0 +1,131 @@
+Title: Modular Tractor Design Workbench
+Source: https://docs.google.com/presentation/d/1OAIN7W4XFJbo_5YN4NY6XOWIE0JkqugDl39-ZV6DmYQ
+Linked from: https://wiki.opensourceecology.org/wiki/Module_Sidebar_Template; https://wiki.opensourceecology.org/wiki/Tractor_Construction_Set_Specification_for_FreeCAD; https://wiki.opensourceecology.org/wiki/Tractor_Design_Workbench_Specification
+
+Module List
+List of Modules - see Wiki
+
+
+
+
+
+
+
+
+
+
+
+
+Background
+GVCS Modules - wiki page with useful spreadsheet
+Dozuki list - pivot, cab, overall
+Tractor Construction Set - wiki page
+Bulldozer modules - track, idler, sprocket, subframe, clamps, angle, tilt, heavy implement pivot
+Modules and interfaces - from Bulldozer design 
+Hello
+
+Modular Heavy Equipment (MHE) or Tractor Design Workbench Specification
+To be implemented in FreeCAD
+TOC
+Specification Summary
+Critical Path
+Design Workflow
+Modules List
+Module Template
+Key FreeCAD instructionals
+Workbench Narrative
+Workflow
+
+
+Workbench Specification Overview
+The MHE Workbench is a Workbench in FreeCAD that is being created by Open Source Ecology (OSE) and collaborators, used to design any of a large variation of experimental heavy equipment. It consists of modules that are sufficient to make tractors, backhoes, bulldozers, trenchers, hay balers, sawmills, agricultural combines, chippers, cement mixers, rototillers, sawmills, well-drilling rigs, and many more - see Module List (in progress). Tractor modules consist of frames, engines, wheel units, rotors, plates, joints, and many special function tool-heads that span agriculture, construction, utility, and other functions. The focus is on a Construction Set Approach, where a finite number of modules is used to build an infinite variety of machines, on a scale from 28-200 hp and from 500 lb to 20 tons. OSE Modules have been prototyped and tested in real life since 2008, and these become available in the Tractor Design Workbench as they are proven and tested.  See Design Guide for basic guidelines on how these modules are used to create more complex machines. A related commercial machine that gives an idea of what can be done is Diverto.
+
+Critical Path
+Specification
+Design Guidelines
+Module List
+Library Creation
+Basic Implementation in FreeCAD
+FreeCAD Instructionals
+Promotional Video
+Bountysource Challenges
+Iteration
+FreeCAD Module Icons
+General Simple Icons used on Wiki
+Wiki Template for Modules
+Wiki
+
+Generalized Module Dashboard Template - Content
+This is a proposed template within wiki markup. Follow example of box at RHS of this page, and integrate with OSHW Dashboard template. See other examples:
+Leave field blank if it doesn’t exist
+Write a universal template adjusted for content from Development Spreadsheet 
+Entity
+     <Module Name> Dashboard
+
+Project Name
+Contributors
+Version
+Completion Status
+Version Date
+Terms of Use
+Summary
+Keywords
+Genealogy
+Content Download 
+Issues
+General maturity level; Stability; Whether built; Phases: R&D, Design, Prototyping, Testing, DE
+Usage
+Gives attribution. Where this version comes from, if from another project. List of older versions, forks, derivatives
+URL to main project repository
+Link to person’s log, or link to person if no log, or name of person if no link
+Known bugs and development points, and if anyone is working on them. Link to Bug Tracker.
+Tags for search engine optimization: OSHW-Entity-Project Name
+Descriptive and unique identifier. Use name and byline.
+Show if this is being used in practice, or plans for such. Or discuss product ecology, how this is used or could be used with other open source products.
+last date of version change
+16.1.15 - for January 15, 2016, referring to last date of design change. Leave out last number if no more than 1 change occurred in month.
+Software, hardware, and other Licenses involved
+Organization(s) involved in the development effort
+Project pitch (140 characters)
+Picture of CAD if available
+Picture of Build if available
+Notes: Google template is limited as it cannot access a database of files and wikilinks as is possible in a wiki. Pictures have to be pasted manually in Docs, whereas they are called by filename in a wiki template. 
+
+Genearalized Module Dashboard Template - Style
+To make it look attractive:
+     <Module Name> Dashboard
+
+
+Design Workflow
+Basic workflow for design using the Tractor Workbench allows for novices to drag-and-drop from a list of modules (each represented by an icon), and then manipulating these around to make interesting machines. At the basic level, this is fun. The next question is: are these actually buildable and practical? To determine that, the more avid user would have to go through a set of validations in order to make a realistic, rather than artistic, design. The process can be inclusive: both artists and engineers can be involved in moving the work forward.
+Modules are dragged and dropped from a set of visual icons in FreeCAD, in the Tractor Design workbench
+People can drag-and-drop sample modules, or build them from scratch using more primitive elements. For example, a different or longer track for the tractor can be built by connecting a custom number of track links.
+People go through a process to build Frame, Wheels, Power Unit, Implements
+Basic Design Guidelines are provided to anable anyone to make valuable designs.
+Any  number of modules can be chosen to make the design as simple or large as needed
+Normal FreeCAD assembly design procedures are used
+The critical part is connecting parts together using bolts and other interface elements. The bolting/assembly pattern must be considered carefully to make sure that bolts and parts fit, or the device becomes unbuildable. 
+Once basic design is finished, then validation occurs. The full process for this is being developed under Design Process Narrative
+Structural calculations via CAE or Basic Design Guidelines
+Bolting pattern validation
+Range of motion interference
+Hydraulic design validation, speed and power analysis
+Force analysis for hydraulics
+Center of mass validation
+Safety features validation
+
+Key FreeCAD Instructionals
+To use the Tractor Design Workbench effectively, individuals have to understand:
+Using libraries or finding parts online. Creating new libraries to extend the project.
+Using Github for design forking and pull requests
+Sketcher Module - drawing new specialized parts
+Assembly Module - assembling various components to build a system
+FEA Module - performing structural analysis on subsystems
+Path Module - generating toolpaths for cutting parts from steel using a CNC torch table. All of the tractor structure can be built using a CNC Torch Table, steel plate, and steel tubing.
+Drawing Module - making build drawings for fabrication.
+FreeCAD Extensibility: Scripts, Macros, Plugins, and Python
+See Scripts for critical scripts for instructionals. 
+Entry Level Participation:
+Pulling in parts via drag-and-drop, and using the Assembly Module to move things around in 3D.
+Advanced Level:
+Drawing new parts, doing FEA analysis, exploded part animations, drawing up blueprints, and generating CAM files

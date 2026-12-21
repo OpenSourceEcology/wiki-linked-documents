@@ -1,0 +1,23 @@
+Title: Plotter and Mill Wiring
+Source: https://docs.google.com/presentation/d/1rHSGFOD5fOj0spDVZuV0ctWAYktUnxDw_7gFshCzyt8
+Linked from: https://wiki.opensourceecology.org/wiki/Universal_Tool_Head_Electrical_Requirements
+
+Circuit Plotter Wiring Requirement
+3 wires
+
+Pen Toolhead
+8mm Height Sensor
+3
+Plug 2
+Mill Wiring Requirement
+5 wires
+
+Mill Toolhead
+5A @ 24V
+8mm Height Sensor
+3
+Plug 2
+Plug into the speed controller
+2
+Requirements:
+5A power source is a PWM speed control circuit etched in the Camp, plugged into the GFCI of the Universal Controller

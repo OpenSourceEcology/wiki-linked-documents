@@ -1,0 +1,811 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRjlhB8YteZPBsVeEQrLri9fP_GKbT4HCWsAh264AfPiXVAhCKV5pbulewJfiYgopF7Lt6zZvrgiUdb/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_Design_Guide
+
+## slide 1
+House Design Crash Course
+
+Open Building Institute
+
+## slide 2
+house design crash course
+
+This webinar covers basic principles for designing a house, with consideration of code compliance.
+Design Parameters
+Conceptual Design
+Technical Design
+Foundation
+Walls
+Floor
+Roof
+FreeCAD - module modification
+Utilities
+Water
+Sewer
+Power
+Heat Pump
+PV
+Thermal Battery
+Direct Geothermal cooling
+Biodigester
+
+## slide 3
+Water System Design Guide
+
+Water from Service Entrance to Appliances:
+1. Water connection: connect to supply and water meter using pack joints and street water connection vBOM
+2. Water supply: start with water service entrance
+3. Water rough-in: add your water distribution (to every sink and appliance etc) using Sharkbite Fittings vBOM
+4. Appliances: finish water system with appliance connections and water heater connections
+Document it!
+5. Draw it up in FreeCAD to create useful vBOMs
+6. Build on SH4 CAD to generate a Water Part Library for FreeCAD
+7. Create a FreeCAD design workbench for the water system
+8. Reconcile Build Pictures and Video from SH2 and SH4 with BOMs and CAD for a reality check. See CAD-BOM-Build concept in Design Guide Design Guide
+
+## slide 4
+Plumbing System Design Guide
+
+Design the components and basic design of a bathroom + laundry
+Learn how to vent
+Learn how to drain
+⅛”-¼” fall per foot
+Learn how to connect to sewer
+
+## slide 5
+Power System Design
+
+Steps
+1. Start with power connection at power wall
+2.
+
+## slide 6
+FreeCAD Module Modification
+
+https://youtu.be/Qx240qpwvg0?t=1464
+
+## slide 7
+Design Parameters
+
+Cost
+Lower costs by reducing inefficiencies and unnecessary redundancy
+Simplicity
+Simple designs are cheaper and easier to build
+Efficiency
+Make the most/best use of every resource (double duty is great)
+Speed
+Rapid builds reduce cost and effort
+Modularity
+Enables parallel, rapid builds and makes house building more accessible to more people
+Human-Scale
+Make it (safely) buildable by humans with human-scale machines
+Tradeoffs
+There are no perfect solutions, know your priorities and the consequences of each choice
+
+## slide 8
+Design Principles
+
+With every single design decision we make, we ask ourselves:
+How much will this cost? Can I reduce it while still meeting structural and usability requirements? When is a higher cost justified?
+Is this simple enough to be built by amateurs? Would simplifying it even further make it better? Or is a certain level of complexity justified by efficiency or other tradeoffs?
+How can I make the best use of this resource? Can it do double duty? Can its cost-benefit ratio be improved by adding functionality?
+How do I break this down into modules? How will these modules be built - do they require special skills? How long will take to build?  How much will it weigh? How practical will it to carry and install it? How are we going to lift it on to the roof?
+When I can’t have cheaper, better, easier and faster - which do I prioritize and which do I sacrifice? How can I balance the tradeoffs?
+
+## slide 9
+Conceptual Design
+
+Shape
+Solar Orientation
+Buildability
+Efficiency
+Utilities
+Usability
+Repairability
+Expansion
+
+## slide 10
+Design: shape
+
+Keep it simple!
+Simple, regular shapes mean simple foundation forms and roof. Simplicity reduces costs and increases build speed.
+
+Complex shapes increase costs, require more specialized skills/labor and take considerably longer to build.
+
+## slide 11
+Design: roof
+
+Skillion roofs (aka monoslope, monopitch, shed roof), although uncommon in the US, are typically simple and easier to build.
+
+## slide 12
+Design: solar orientation
+
+Solar orientation should be one of the first aspects to consider.
+
+In the northern hemisphere, greenhouses and solar panels should face south.
+
+Take into account how sun/heat will affect the house. In hot climates, you may want to locate rooms used during the day on the north side and bedrooms on the south side.
+
+South
+
+## slide 13
+Design: buildability
+
+Study building techniques first.
+Understand the technical/practical implications of your designs in terms of cost, time and skills required.
+
+A building with a 40 x 40 ft open space, vaulted ceilings and no middle posts is buildable - but it will require cranes, custom-order beams, and a specialized crew.
+
+But we are close: we can build 32’ wide spans readily.
+
+## slide 14
+Design: efficiency
+
+Make optimal use of resources.
+
+The foundation and roof are typically the most costly parts of a building. To make the most of this investment, it may make sense to add a ½ or full second story to the house.
+
+Houses with sloped roofs usually include attics. With a small additional investment, these attics could be designed as habitable spaces and double the square footage of the house.
+
+Plan every square foot of the house to make sure it will be put to best use. Take this into account when designing access spaces such as corridors and stairs.
+
+Habitable Attic
+
+## slide 15
+Design: utilities
+
+Consider the utilities and connections in your house’s layout.
+
+Running pipes and wires to all areas of the house adds cost and complexity.
+
+Locating the kitchen and bathroom next to each other and both near the utility room simplifies connections and reduces the amount of materials required.
+
+Utility Room
+
+Bathroom
+
+Kitchen
+
+## slide 16
+Design: usability
+
+Consider everyday use and your particular needs.
+
+Openable windows and glass doors on all walls provide natural light and cross-ventilation.
+
+36”-wide doors and ample turning space improve accessibility. Patio doors are practical when moving bulky items.
+
+In this layout, the kitchen area can be left open or be closed off at a later date.
+
+## slide 17
+Design: reparability
+
+Design for repairs and modifications. Keep the “guts” of the house accessible.
+
+We like to run our pipes and electric wires in accessible channels on the floor (water) or along the ceiling (electrical). This allows us to repair, modify or add to these connections without damaging the floor or walls.
+
+In place of drywall, we use screw-fastened wood panels for interior wall sheathing. Easy access to wall cavities allows us to check on any suspected water infiltration problems, add outlets, etc.
+
+With drywall, things are less flexible - but we can still use hidden doors, stub outlets, etc.
+
+Accessible utility channel
+
+Openable walls
+
+## slide 18
+Design: expansion
+
+Design for expansion.
+
+Know in advance in which direction you’d like to expand the house. Add expansion doors (which may be concealed), make sure expansion walls are flat and roof height is sufficient to accommodate a new wing/addition.
+
+Expansion doorways
+
+## slide 19
+Technical Design
+
+Building & Locale
+Engineering Calculations
+International Residential Code
+Common Practices
+
+## slide 20
+Factors
+
+“Loads are a primary consideration in any building design because they define the nature and magnitude of hazards or external forces that a building must resist to provide reasonable performance (i.e., safety and serviceability) throughout the structure’s useful life. The anticipated loads are influenced by a building’s intended use (occupancy and function), configuration (size and shape), and location (climate and site conditions). Ultimately, the type and magnitude of design loads affect critical decisions such as material selection, construction details, and architectural configuration.”
+—Design Loads for Residential Buildings (HUD)
+
+## slide 21
+Factors: loads
+
+Vertical Loads are considered in the design of floor and roof assemblies:
+Dead loads consist of the permanent construction material loads comprising the roof, floor, wall, and foundation systems, including claddings, finishes, and fixed equipment.
+Live loads are produced by the use and occupancy of a building. Loads include those from human occupants, furnishings, non-fixed equipment, storage, and construction and maintenance activities.
+Snow loads are typically determined by unadjusted ground snow load.
+
+Horizontal Loads are considered in the design of all structural components:
+Wind loads
+Earthquake loads
+
+## slide 22
+Factors: modes of failure
+
+## slide 23
+Factors: common dead loads
+
+## slide 24
+Factors: common live loads
+
+## slide 25
+Factors: locale
+
+The characteristics of a building’s location play a very important role in its technical design. The higher the wind loads and seismic potential, the more complex the design becomes. In this webinar we’ll use as example a building located in the Kansas City area with the following characteristics:
+
+GROUND SNOW LOAD
+
+WIND SPEED
+
+SEISMIC DESIGN CATEGORY
+
+SUBJECT TO DAMAGE FROM
+
+
+
+Speed (mph)
+
+Topographic Effects
+
+Special Wind Region
+
+Wind-borne Debris Zone
+
+
+
+Weathering
+
+Frost Line Depth
+
+Termite
+
+20 psf
+
+90
+
+No
+
+No
+
+?
+
+A
+
+Severe
+
+36 inches
+
+Moderate to heavy
+
+WINTER DESIGN TEMP
+
+ICE BARRIER UNDERLAYMENT REQUIRED
+
+FLOOD HAZARDS
+
+AIR FREEZING INDEX
+
+MEAN ANNUAL TEMP
+
+ 6ºF
+
+No
+
+See Ordinance Chapter 28
+
+1000ºF-days
+
+54.2ºF
+
+WIND EXPOSURE CATEGORY
+
+C
+
+BUILDING
+
+One-story
+Light-frame construction
+Heated
+
+## slide 26
+Factors: building shape & size
+
+The other important factor that determines the technical of a building is its size and shape. In this webinar we’ll be covering a building located in the Kansas City area with the following characteristics:
+1 ½ story light frame construction
+16 x 48 ft rectangular building
+Residential (upper floor is residential sleeping area)
+Roof dead load: 12 psf; Floor dead load: 10 psf
+
+## slide 27
+Materials
+
+Dimensional Lumber
+Panels
+
+## slide 28
+Materials: dimensional lumber
+
+2x2
+
+2x4
+
+2x6
+
+2x8
+
+2x10
+
+2x12
+
+1.5”x 1.5”
+
+1.5”x 3.5”
+
+1.5”x 5.5”
+
+1.5”x 7.25”
+
+1.5”x 9.25”
+
+1.5”x 11.25”
+
+## slide 29
+Materials: wood structural panels
+
+Plywood
+4x8 ft - high/wide
+⅜”, ½”, ¾” thick
+
+OSB
+4x8 ft - high/wide
+⅜”, ½”, ¾” thick
+
+## slide 30
+Foundation
+
+Function
+Transmits loads from building to soil
+Holds building in place
+
+## slide 31
+Foundation
+
+## slide 32
+Foundation: frost protected shallow foundation
+
+The footing of a foundation must be located below the frost line to prevent heaving. In North America this means that many foundations must be between 3 and 4 foot deep.
+Frost protected shallow foundations can be much shallower because they use insulation and the house’s heat to prevent freezing below and around the footing
+
+## slide 33
+Foundation: frost protected shallow foundation
+
+In Northern Missouri, a regular foundation would have to be 36” deep, but a FPSF in the same location may be only 12” deep.
+
+## slide 34
+Foundation: frost protected shallow foundation
+
+Foundations supporting wood walls should project at least 6” above ground (to help keep walls dry). This determines that our foundation should be 18” high.
+
+The table on the previous page also determines the required R-value for the foundation’s insulation. Horizontal insulation is not required in this climate, (although we use it anyway).
+
+18”
+
+Concrete
+
+12”
+
+6”
+
+R-4.5 Rigid Foam Insulation
+
+## slide 35
+Foundation: frost protected shallow foundation
+
+The width of the foundation is determined by the IRC according to the building’s height and load-bearing value of soil.
+
+12”
+
+18”
+
+12”
+
+6”
+
+## slide 36
+Foundation: frost protected shallow foundation
+
+gravel
+
+12”
+
+6”
+
+12”
+
+concrete footing/stem
+(monolithic pour)
+
+light-frame wood wall
+
+6”
+
+4“
+
+rigid foam insulation
+
+18”
+
+flashing
+
+insulation protection
+
+finished grade
+
+In addition to rigid foam insulation, foundations also include:
+A bed of gravel below the footing (4”)
+Flashing to divert rainwater away from walls and foundation
+Insulation protection (aluminum flashing)
+Rebar reinforcement
+A pressure-treated wood sill plate attached to the foundation with appropriate anchors.
+
+## slide 37
+Walls
+
+Functions
+Support vertical loads (top floors and/or roof)
+Resist horizontal loads
+Protect the interior from the elements
+
+## slide 38
+Walls: frame - critical point: 48” wide, same as OSB
+
+Studs
+Support vertical loads (top story and/or roof)
+
+Bottom Plate
+Provides attachment of wall to foundation.
+
+Double Top Plate
+Connects wall sections and transmits loads from top stories and/or roof to studs
+
+48”
+
+## slide 39
+Walls: bottom plate
+
+Bottom Plate
+Same width as studs
+Fastened to studs and to sill plate
+
+## slide 40
+Walls: studs
+
+Studs
+Transmit vertical loads (top stories and/or roof) to foundation.
+
+## slide 41
+Walls: studs
+
+Advantages of 2x6 - 24” oc Framing
+Less parts
+Deeper cavity for insulation
+Less thermal bridges
+
+## slide 42
+Walls: windows & doors
+
+Sill
+
+King Studs
+
+Jack Studs
+
+Header
+
+Cripple
+
+Openings for windows and doors do not have 1 stud every 24”. Therefore, reinforced framing is necessary to support vertical loads.
+
+Header Plate
+
+## slide 43
+Walls: windows & doors
+
+*Building width is measured perpendicular to the ridge.
+
+*Measurements are given in feet and inches.
+
+## slide 44
+Walls: top plate
+
+Bottom End Joint
+
+Top End Joint
+
+Minimum 24” offset between bottom and top end joints.
+
+Overlap at Corners
+
+Double Top Plate
+Connects wall sections and transmits loads from top stories and/or roof to studs
+
+## slide 45
+Walls: exterior sheathing & bracing
+
+Walls must also be able to resist horizontal loads (wind and earthquakes) - this is called bracing.
+
+## slide 46
+Walls: exterior sheathing & bracing
+
+Various methods for bracing
+
+Let-in bracing
+
+## slide 47
+Walls: exterior sheathing & bracing
+
+OBI uses the CS-WSP (continuous sheathing - wood structural panels) method.
+The CS-WSP combines bracing with exterior sheathing (double duty).
+
+Braced Wall Panel
+
+NOT a Braced Wall Panel
+
+## slide 48
+Walls: exterior sheathing & bracing
+
+Bracing requirements are determined by:
+Wind and seismic conditions
+Size and shape of the building
+
+The IRC provides rules for the determining:
+The minimum number of Braced Wall Panels (BWP) required for each wall
+The minimum total length of each BWP
+The minimum length of each BWP
+The position of each BWP along a wall
+
+Bracing requirements affect the number, width and positioning of doors and windows.
+
+## slide 49
+Walls: vapor barrier
+
+Vapor barriers or retarders are one of the controversial and debated challenges of building science.
+
+Accumulation of any kind of water inside wall cavities leads to rot.
+Water vapor comes from showers, cooking and environmental humidity.
+The purpose of a vapor barrier - typically a polyethylene (plastic) sheet -  is to reduce the amount of vapor allowed to penetrate the wall cavity.
+However, it’s widely acknowledged that some vapor will penetrate the wall cavity no matter what. This vapor must be allowed to escape. For this reason, it’s common practice to install a vapor barrier only on one side of the wall - interior or exterior - thus allowing any trapped vapor to escape through the other side.
+Vapor migrates from hot areas to cold areas and condenses on cold materials. Thus, in cold climates vapor barriers are typically placed on the interior side of the wall, and in hot climates on its exterior side.
+Vapor barriers are required by code, but many building scientists have recently began recommending avoiding vapor barriers.
+
+## slide 50
+Walls: insulation
+
+Wall cavity is filled with an insulating material
+
+Insulation slows heat transfer by trapping air in lightweight, bulky materials. Air is a poor conductor of heat, so the tiny pockets of air trapped in insulation minimise the amount of heat which can pass between the inside and outside of a building. The thicker the insulation layer, the higher its R-value (the capacity of an insulating material to resist heat flow). The minimum insulation value is determined by the IRC based on local conditions.
+
+## slide 51
+Walls: insulation
+
+## slide 52
+Walls: insulation
+
+Typically, batt insulation is used on walls: fiberglass, denim, or mineral wool.
+
+Rigid foam insulation or blown cellulose may also be used.
+
+Insulation materials may be faced/lined with:
+A vapor retarder
+A reflective barrier
+
+## slide 53
+Walls: thermal bridges
+
+Thermal Bridges
+
+Gaps in insulation—such as the ones created by wood framing—act as thermal bridges.
+
+“Thermal bridging occurs when a more conductive (or poorly insulating) material allows an easy pathway for heat flow across a thermal barrier.”
+
+## slide 54
+Walls: thermal bridges
+
+Double or staggered stud walls
+Creates some building challenges with windows, doors and roof interface.
+
+Rigid foam insulation
+Is expensive and acts as a vapor barrier.
+
+## slide 55
+Walls: weather resistive barrier
+
+A weather resistive barrier - or water barrier - is installed on the exterior side of a building to protect walls from rain. WRBs are a house’s rain coat.
+
+WRBs typically consist in either housewrap or tar/building paper. Housewraps allow vapor to escape while keeping water out. The WRB should be continuous - with overlapping seams.
+
+## slide 56
+Walls: siding
+
+Siding is the last exterior barrier on a wall. It’s meant to provide one last barrier of protection against rain and UV rays that may damage the housewrap. Siding can be made of wood, vinyl, metal, masonry or composite materials.
+
+## slide 57
+Walls: a typical wood wall
+
+Typical Wood Wall Components
+Interior Sheathing
+Frame
+Insulation
+Vapor Barrier
+Exterior Sheathing (plywood or OSB)
+Weather Resistive Barrier
+Siding
+
+## slide 58
+Walls: OBI’s modules: frame
+
+Right stud offset ¾” - interlocks with next module
+
+## slide 59
+Walls: OBI’s modules: sheathing
+
+Pressure-treated wood structural panels double as sheathing and siding (double duty)
+
+## slide 60
+Walls: OBI’s modules: wrp
+
+Housewrap sandwiched between plywood, studs and top/bottom plates - and left long on 3 sides
+
+Bottom extends over sill plate and foundation
+
+Top wraps over top plate and ceiling/floor
+
+Housewrap overlaps next module and is taped at the seams
+
+## slide 61
+Walls: OBI’s modules: interior
+
+R-19 (6” thick) batt insulation inside wall cavity
+No vapor barrier
+Wood panels instead of gypsum board
+
+## slide 62
+Floor
+
+Functions
+Supports vertical loads (live and dead)
+Acts as a diaphragm (“a diaphragm is a structural element that transmits lateral loads to the vertical resisting elements of a structure” —wikipedia)
+
+## slide 63
+Floor: frame
+
+Joists
+
+Rim Joist
+
+Joist Span
+
+## slide 64
+Floor: frame
+
+For a floor span of 15 ft, we used #2 Douglas fir-larch 2x12s spaced 24” oc according to the following parameters:
+Dead load = 10 psf
+Live load = 30 psf
+
+## slide 65
+Floor: sheathing
+
+Panel’s strength axis across the joists
+
+Staggered end joints
+
+## slide 66
+Floor: sheathing
+
+We used ¾” T&G plywood panels with a span of 24”
+
+## slide 67
+Floor: OBI’s modules
+
+Right joist offset ¾” - interlocks with next module
+
+¾” T&G plywood panels installed across the joists after frame modules
+
+## slide 68
+Roof
+
+Functions
+Supports vertical loads (live and dead)
+Acts as a diaphragm
+Shields the interior from the elements
+
+## slide 69
+Roof: frame
+
+Rafters
+
+Overhangs
+
+Sub-fascia
+
+## slide 70
+Roof: frame
+
+For a roof span of 15 ft, we used #2 Douglas fir-larch 2x12s spaced 24” oc according to the following parameters:
+Dead load = 12 psf
+Live load = 20 psf
+
+## slide 71
+Roof: decking
+
+Panel’s strength axis across the rafters
+
+Staggered end joints
+
+## slide 72
+Roof: decking
+
+We used ¾” T&G OSB panels with a span of 24”
+
+## slide 73
+Roof: insulation
+
+Insulation between rafters (batt or blown cellulose)
+
+## slide 74
+Roof: insulation
+
+In very cold climates, when the roof/ceiling cavity is not sufficient to accommodate insulation requirements, rigid foam insulation can be added over the roof rafters.
+
+## slide 75
+Roof: water barrier
+
+Felt underlayment over panels offers a water resistive barrier.
+
+## slide 76
+Roof: flashing & drip cap
+
+Aluminum flashing and drip cap protect the exposed edges of the roof assembly from water exposure
+
+## slide 77
+Roof: roofing
+
+Metal roofing  or shingles constitute the last layer of a roof assembly
+
+## slide 78
+Roof: vapor control
+
+Vented (Cold) Roof
+Assumes that vapor will enter the roof assembly and allows it to be carried away by ventilation
+
+Unvented (Hot) Roof
+Requires excellent air and vapor barrier
+
+## slide 79
+Roof: ice dams
+
+Ice Dams
+A warm (unvented) roof leads snow to melt. Snow accumulates near overhangs (not insulated) and forms a dam.
+
+Water accumulates above the dam and enters the roof assembly through any crack it can find.
+
+## slide 80
+Roof: our approach
+
+Vented Roof
+A gap above the roof blocking allows ventilation above the insulation layer
+
+Galvanized mesh covers this gap to keep birds and insects out of the roof assembly
+
+Blocking w/ gap for ventilation
+
+## slide 81
+QUESTIONS?

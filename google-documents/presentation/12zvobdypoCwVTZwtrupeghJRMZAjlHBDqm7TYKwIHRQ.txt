@@ -1,0 +1,133 @@
+Title: Dev team meeting Jun 11, 2019
+Source: https://docs.google.com/presentation/d/12zvobdypoCwVTZwtrupeghJRMZAjlHBDqm7TYKwIHRQ
+Linked from: https://wiki.opensourceecology.org/wiki/June_2019
+
+OSE Dev Team Meeting Agenda
+Jun 11, 2019
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - Design Guides, fiber extension through campus
+Jennifer - 
+Eric - Titan aero volcano extruder  
+Jon 5/7 update - MES Programing started! Commercial website Started! D3D startup issues.  
+Abe - D3D PVC Mini CAD/ Simple Extruder
+Anthony - Did some fea for router last week, posted on wiki
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+   
+
+Notes
+
+
+
+
+
+
+Questions
+Answers
+What are some good short term goals for OSE to scale from short term boot camps to a full time educational institution?
+
+What are some ways the dev team can focus to enhance achieving these goals?
+
+CNC machines beyond the D3D may bring more professional interest & revenue. How far can the universal axis be scaled? Is there sufficient interest in scaling modularity of large CNC sheet machining tables?
+
+
+
+Open Source Microfactory STEAM Camp
+
+
+
+
+
+New X+Y Bracket
+
+
+
+Notes:
+Marcin - STEAM Camp, updated D3D.
+Anthony + Gabriel Kind - progress on RUGDMC
+Gabriel in homemade RV
+Calcium aluminate cement, or colloidal binder (silica, zirconia) - still best to go on steel casting
+Abe - d3d pvc continued
+Eric - keep axis vertical - just watch out for interference with fan
+
+https://wiki.opensourceecology.org/wiki/D3D_Simple 
+
+
+
+
+
+Gitlab D3D Mini PVC Parts and Assembly
+Abe working doc
+Estimating Extruder measurements to determine ideal position
+started some FEM analysis testing on simple rods
+
+Abe
+
+https://www.opensourceecology.org/open-source-microfactory-stem-camp/ 
+
+
+
+
+https://www.opensourceecology.org/open-source-microfactory-stem-camp/ 
+
+
+
+
+3D Printed Control Panel 0.8 mm nozzle is tricky
+
+
+D3D 19.04
+
+
+Insulated Heatbed
+
+Rod Mounting
+
+Trick for Printing >8” structures on 8” bed
+
+FreeCAD performance?
+
+
+3D Printed Circuits 
+
+You can print terminal blocks 
+(these here are NOT printed)
+
+
+Jon
+Check out OSE_MES for details on the project. Still on design phase but starting to churn out some basic code. 
+OSE commercial website for dEnterprise partners
+Finding website hosts for OSE commercial website- 
+please advise on people we like for web hosting.
+Considering https://www.a2hosting.com/OpenCart-hosting?gclid=CjwKCAjw2cTmBRAVEiwA8YMgzZVFDClpI6VkxRmsURLEZNDjoRJl6vANhVCcl264K8jv_kRktSGQzBoCJvMQAvD_BwE for opencart. 
+Selected OpenCart as my architecture, check out this nice demo of the admin portal! https://demo.opencart.com/admin/index.php?route=common/dashboard&user_token=KxrFWlRVPdPq9M19o8Zi6JT9wswylKmw
+5/7/2019 - Added GIT site for OSE_MES: https://github.com/takacsjd/OSE_MES
+Will likely manage a great deal of the software project here -  will try to embedded feed for this on MES page
+MES page updated with critical path. 
+5/7/19
+Issues getting D3D oh up still. My endstops are not configured right. Getting into firmware for this. In short, I just show xmin ymax and zmin when I execute a check endstops M119
+D3D firmware is being kept on GIT @ https://github.com/takacsjd/D3D_OH_V18092_FIRMWARE
+Zmin is not working because we have it set to use only the z probe, not both. I still haven't found why the screen dims when the zprobe is energized (part not present in field) assuming this sensor is active low of course. 
+X min works fine.
+Why Y max enabled?. Don’t know why it does not show up when hook it into the actual Y Max pin... when I run a M119 with it energized (switch closed and red LED on) this is concerning. I would expect if it was active high or low at least one of those states should toggle when pressed/depressed. Maybe I have another loose wire Home must be Y min of course so that’s why it is ramming... 
+Multiple issues with wires - I made connectors myself with a crimp as I have non-standard lengths for all the wires. Even tho continuity checked end to end, connectors can still be loose when inserted or the pins can be pushed out on insert.... Need some better way to make connectors for end customer. 
+
+When I have basic prints, I really have to head over to D3D and help out with docs - I learned alot as an outside replicator and need to cover things that werent obvious. 
+
+Eric/Poli
+Ordered Titan aero and other components
+Will modify the magnetic mount plate to hold extruder from underneath or above
+
+
+Gears with FreeCAD
+Create helical gears
+https://www.youtube.com/watch?v=YKH0BEwpUgM
+Combine two helical gears to create double helical gear

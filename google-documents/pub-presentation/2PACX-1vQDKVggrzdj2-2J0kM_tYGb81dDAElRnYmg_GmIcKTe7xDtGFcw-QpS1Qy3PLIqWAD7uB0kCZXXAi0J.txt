@@ -1,0 +1,259 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQDKVggrzdj2-2J0kM_tYGb81dDAElRnYmg_GmIcKTe7xDtGFcw-QpS1Qy3PLIqWAD7uB0kCZXXAi0J/pub
+Linked from: https://wiki.opensourceecology.org/wiki/April_2019
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tues  April 2,  2019
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. Marcin - MRRF, 3DP Production Engineering; D3D replication
+b. Anthony - Model golf cart in fusion
+c. Nathan - Uploaded all existing models with 1:20 scale
+d. Abe - D3D PVC Mini Assembly - 3D Printable Corner
+e. Eric -
+f. Ruslan - [https://wiki.opensourceecology.de/Naives_Entscheidungsmodell]
+2. Meeting Maintainer/Jen
+i. Embed meeting on Dev Team Log, including YT, notes, and edit link
+ii. Insert current Effort Graph-
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 mont
+v. Assign Roles and Introduce the meeting
+
+## slide 2
+Notes
+
+1. https://wiki.opensourceecology.org/wiki/D3D_PVC_pipe_8in_bed#Part_Library
+2. Open source? Router on Kickstarter
+3. Abe working doc -
+
+## slide 3
+Gitlab D3D Mini PVC Parts and Assembly
+Abe working doc
+Redesigning PVC corner for inside fit
+Some trouble with basics in freecad so trying 0.17, but encountering learning curve.
+I had issue with freecad 0.18 running instead of 0.17
+I downloaded an
+Good paint for 3D printed parts does exist
+Next priorities
+More D3D Mini PVC assembly testing in CAD
+Continue exploring python for freecad
+
+Abe
+
+## slide 4
+Eric/Poli
+
+Reinforcing and securing wiring on D3D
+
+## slide 5
+D3D v19.02 Production Engineering
+
+12 printer 1-day production engineering
+Electronics Quality Control
+
+Wire Box
+
+Update Endstop
+
+Modify Stepper Motor Bracket
+
+Weldless Frame
+
+No-hole carriage
+
+## slide 6
+Detail Prints
+
+12 printer 1-day production engineering
+Electronics Quality Control
+
+## slide 7
+Manufacturing Execution Systems
+With Jon Takacs
+
+Small automated 3D Printer-based enterprise with 100% open source hardware and software toolchains.
+
+Simple push ejection video (what we will try first):
+https://www.youtube.com/watch?v=lra0YW3hG6Q
+
+Concept peeler:
+
+Takacs microfactory project planning documents + project execution documents (Readonly)
+https://drive.google.com/drive/folders/1rcVzWSWN1S5JvrkUnPXfVhJ65behOP8T?usp=sharing
+2019 design of projects tracks work to be done to realise factory.
+Execution references an index number in design of projects. I.E. MES is “M for manufacturing 16”
+Will work to get links to these on wiki
+
+## slide 8
+Takacs log
+
+Auto eject - feature one is simple G code that we could custom make per print (to start) https://www.youtube.com/watch?v=KxU3ElVlLPw
+If this works great, great. Then I make a python post slice script for cura that checks the model for an area where the print does not occupy to lower the head a few cm to then drive forward and push it off.
+If this less complex method fails, I have a design here for an attachment to the print bed. Basically there will be a large PVA (or whatever that fancy plastic is) sheet that is expanded to have timing belt attached at the sides. This will be moved by stepper forward off the sheet and will be exposed to a peel bar to detach any print or bib material. Also opens up possibility for continuous printing head variants.
+
+E-Commerce sites (I need a webstore to connect to my MES)
+Various sites: https://www.ecommerceceo.com/open-source-ecommerce/#opencart
+https://www.opencart.com/ Opencart is huge. Has some of the top sites using it.
+Open source and turn key. Just what we need.
+
+## slide 9
+Golf Cart
+
+## slide 10
+3D Printer Production Engineering
+
+Wire Box
+
+Update Endstop
+
+Modify Stepper Motor Bracket
+
+For getting wiring out of way of X endstop
+
+Update Build Instructions
+
+Verify Detail Print
+
+May be done as Spiralize Contour. Holes are required. Can’t do in Spiralize contour mode.
+
+Printing without Cleaning
+
+Verify Self-Replication with 0.8 mm nozzle
+
+Update CAD
+
+Weldless Frame
+
+No-hole carriage
+
+Through wires didn’t work
+
+Brackets that hold the corners. This assresses XY, but Z is in middle so it’s weakly supported. This should not matter, and we can  benchmark against a welded frame.
+
+Double Heater Block
+
+3mm Rubber Extruder
+
+## slide 11
+OSES Collaboration Specification
+
+MES
+Opensourcewarehouse.org
+Osmicrofactory.org
+Opensourceecology.org
+Wiki
+Buy vs Buy Production
+Distributive Enterprise
+[[OSE Specifications]]
+
+## slide 12
+Open Source Golf Cart design sprint Friday
+
+Golf Cart Body
+
+Power Cube
+20x20x30”
+
+8’
+
+5’
+
+Standard Dimensions: 4’x8’
+
+OSE skid steering golfcart: 5’x6’
+
+JD Gator - 5’x8’10” (model comparison). Pictures.
+
+Specs:
+Max speed 20 mph for
+14 or 15 typical industry standard
+Walking is 3 mph
+
+## slide 13
+Notes
+
+Marcin:
+D3D v19.02
+William - open source simple extruder
+Clamp
+
+## slide 14
+https://wiki.opensourceecology.org/wiki/D3D_v19.02
+
+## slide 15
+Nathan - Seed Eco Home Model
+
+Part Library
+
+My New House
+
+## slide 16
+Notes
+
+Nathan - 3D printable OBI house models
+Nathan Log
+Small magnets as connectors
+Scale - is called ½” scale - ½” = 1’
+Eric - https://sciencefestival.msu.edu/Event/View/1165
+Going to build volcano heater nozzle
+70C for bed adhesion
+Jen - homeschool programs to join project
+Open source hackathon in North Seattle Community College
+Abe
+D3D Mini PVC
+Model to determine if axes are clear
+Bolt length and nut catchers
+Marcin
+Book - Solar Car
+Golfcart open source. Motors.
+Control Code
+
+## slide 17
+OSE Clubs
+
+1. 1 Year Online Curriculum for High Schools, Home schools, Universities
+a. Many participants
+b. Used to recruit for OSE Clubs, Dev Team, Workshops
+2. Can we achieve 10% conversion to OSE Clubs?
+a. Market this actively to local high schools and beyond
+
+## slide 18
+DC/DC Converter Module
+
+● ~$35 for parts shown here
+● 5V - 60V input and output (can change
+input by factor of ~3)
+● 30A max current
+
+Next steps:
+● order parts and build prototype
+● choose microcontroller and display
+ARM Cortex M0 with 7-segment display could work, cost ~$15
+● write code for sensing voltage and controlling potentiometer
+
+Instructable on Buck Boost Converter
+
+Can we drive MOSFET with Arduino directly?
+- Maybe with P-channel FET, but they tend to be slower and have more resistance to current flow
+
+Can we measure here directly with Arduino?
+- yes but input resistance of Arduino would be in parallel
+
+https://wiki.opensourceecology.org/wiki/Adjustable_Power_Supply_v18.08#Buck-Boost_Converter
+
+[notes]
+Miles/ �Marcin/Do we need that fast of a frequency? Can drive effectively w/Arduino �Miles/Posted to use P channel/slower/a bit more resistance/
+Faster frequency smaller conductor can use
+Marcin- Scalability? Same driver? What all has to change.
+
+## slide 19
+Jen update and questions
+
+Homeschool communications and progress report
+
+Alternative economic and governance projects
+1. Cultu.re- not financial, blockchain based, free associations of individuals- I would like to invite Toni Lane to speak briefly at a meeting soon- It seems she’s done a lot of the self-governance legwork. WE have the hardware to build the civilization. Her project has the structure.
+2. Michael Tellinger’s Ubuntu project- Can mesh cashless with current governance systems
+3.  https://wiki.opensourceecology.org/wiki/Alternative_Economy_Projects

@@ -1,0 +1,364 @@
+Title: Bulldozer
+Source: https://docs.google.com/presentation/d/1sBipRXQeSxL3bGcT5ZUQ9ZlEyqAQtQ5SS_l86l5KQfA
+Linked from: https://wiki.opensourceecology.org/wiki/Bulldozer; https://wiki.opensourceecology.org/wiki/Bulldozer_Calculations; https://wiki.opensourceecology.org/wiki/Bulldozer_Conceptual_Design; https://wiki.opensourceecology.org/wiki/Drive_Sprocket
+
+Table of Contents
+Evaluation of MicroTrac 1
+Arms
+Machine Height
+Machine Width
+Weight
+Torque
+
+Critical Path
+Requirements (wiki)
+Modules - another document
+Configurations
+
+Design
+OSE Prior Art
+Track Design - Industry Standards
+Wheel Motors
+Holding axial loads on inclines
+Idler Wheels
+Drive Sprockets
+Extensive Scaling of Bulldozers
+Design Evaluation for Machine Height
+Build Procedure
+
+Critical Path - Scrumy
+Jul 28     29       30     31      1     2     3     4     5     6     7       8          9        10          11          12          13         14    
+
+Farm Hack
+Announcement
+Materials Orders
+CNC Orders
+Publciity
+Steel and Shafts
+Bolts
+Hydraulic Controls
+Hackaday Contest
+Concept Design
+Keyline Plow Design
+Rotating Joint
+Side to Side Joint
+Keyline Plow Teach
+Backhoe
+Backhoe
+Control Cab
+Lift Arms
+Hydraulic Controls
+
+power cube
+power cube
+Cab
+power cube
+Configurations
+power cube
+power cube
+tracks
+tracks
+power cube
+power cube
+tracks driven by 2 motors
+power cube
+power cube
+tracks
+power cube
+tracks
+tracks
+Base Unit - 27 hp
+-slow speed -no cab 
++smallest unit
++efficient shaft use
++parallelizable
++scalable to 2 wide + 2 deep
+2000 lb base
+Scalable to 8000 lb?
+Wide Base - 54 hp
+-not direct scaling of Base Unit
++axial torque reduction for turning over narrow unit
+power cube
+tracks
+tracks
+Long Version - 54 hp
++ direct scaling of Base Unit
++acceptable axial torque reduction 
+Cab
+Cab
+power cube
+power cube
+tracks
+tracks
+power cube
+power cube
+tracks
+tracks
+Fully Scalable Version - 108 hp
++direct scaling of Base Unit
++acceptable axial torque reduction 
+2,000 lb + 8000 lb Torque
+4,000 lb min + 8000 lb Torque
+4,000 lb + 8000 lb Torque
+7,000 lb min + 16,000 lb Torque
+8,000 lb max + 8000 lb Torque
+16,000 lb max + 16,000 lb Torque
+power cube
+power cube
+tracks
+tracks
+Wide Base - 108 hp
+-not direct scaling of Base Unit
+-does not use available torque
++axial torque reduction for turning over narrow unit
++minimum amount of track used
+Cab
+7,000 lb + 8000 lb Torque 
+(unless each track is driven with 2 motors)
+Minimum Track, hi/lo Torque, lo weight
+
+Cab
+power cube
+Configurations
+power cube
+power cube
+tracks driven by 2 motors
+power cube
+power cube
+tracks
+power cube
+tracks
+tracks
+Long Version - 54 hp
++direct scaling of Base Unit
++acceptable axial torque reduction 
++fully scalable
+Cab
+power cube
+power cube
+tracks
+tracks
+power cube
+power cube
+tracks
+tracks
+Fully Scalable Version - 108 hp
++direct scaling of Base Unit
++acceptable axial torque reduction 
+4,000 lb min + 8000 lb Torque
+7,000 lb min + 16,000 lb Torque
+8,000 lb max + 8000 lb Torque
+16,000 lb max + 16,000 lb Torque
+Cab
+power cube
+power cube
+tracks
+tracks
+power cube
+power cube
+tracks
+tracks
+Fully Scalable Version - 162 hp
++direct scaling of Base Unit
++acceptable axial torque reduction
+-appears complicated
+ 
+10,000 lb min + 24,000 lb Torque
+24,000 lb max + 24,000 lb Torque
+power cube
+power cube
+tracks
+tracks
+ball hitch
+
+power cube
+power cube
+Simplest Configuration but does not use Scaling of Base Unit
+power cube
+power cube
+Wide Base - 162 hp
+-not direct scaling of Base Unit
+Base platform may be used 2x or 4x
++good torque
++simplest design
++acceptable axial torque reduction for turning over narrow unit
++medium amount of track used
+-higher ground pressure
+-requires very aggressive tracks
+-can’t be broken into parts
+Cab
+13,000 lb + 24,000 lb Torque 
+(one of tracks is driven with 2 motors)
+Medium Track Length 
+power cube
+power cube
+tracks 36”
+tracks 36”
+tracks 36”
+tracks ”
+Basics
+Each track carries 6000 lb - ok
+Each idler carries 3000 lb - ok
+Existing track has 42” of ground contact, but 50” overall top view length
+
+Prior Art - OSE
+Builds upon Concepts:
+OSE Specifications
+Global Village Construction Set
+LifeTrac Construction Set
+Universal Rotor Construction Set
+Construction Set concept
+
+Builds Upon Proofs of Concept:
+Structural Power Cube - a Power Cube with a structural frame that allows the Power Cube to be used as a self-contained module
+Modular Wheel Units, which are an instance of the Universal Rotor
+See 3 types of Wheel Mounts
+Structural Modular Tubing - 4”x4” square tubing for structures, either ½” or ¼” wall - and its scalability by using multiples
+Power Cube Scalability. To date, we have used up to three 27 hp Power Cubes, or as little as a single 1 hp Micro Power Cube to drive a 5000 lb tractor
+Scalable Pivot Joints and stock plates (bonding + pivot plates)
+
+Scalability Questions
+Build relies on simple scaling of the base prototype of MicroTrac 1’s Power Cube - Universal Rotor - Track Unit:
+Does Power Cube scale indefinitely in number?
+Yes
+Track pads were ⅜”x3”x10” on Microtrac
+Is there any reason why ½”x3”x12” would not hold additional weight - increased from 1000 lb to 4000 lb per track?
+Note: it would be favorable if shaft were 3” thick for the idlers. Need to increase idler size if want to go to 3” shaft
+Idlers are  8”, and overall track surface has 12” diameter
+Hi-Trac configuration is the only one possible, as the drive sprocket is small and universal rotors would have zero ground clearance
+Current clarance at shaft  is about 6” from the ground, and 9” overall
+Clearance would increase to 8” at shaft and 11” overall if 10” idler were used
+Clearance is addressed with 6” height for 2’ track separation
+Weight that a 1-⅞” shaft would have to support = 4000 lb at 4” leverage of shaft
+12” diameter
+
+Idler Wheels
+12” diameter
+24” wide space
+
+Idler Wheel on 1-⅞” shaft (legacy from 2” Sch 80 pipe collars)
+
+Designed around 1-⅞” bearing - 4.70” bolt pattern, throught-length 2.15”, 5.63” length
+Shaft is stiff (not rotating)
+Track tightening mechanism occurs around stiff idler shaft at front of track
+Idler geometry determined by bearing
+Front
+idler
+front view
+Diameter of idler determined by Bend Radius of track chain. Goal = 8”. Test it as scale model.
+Double Split Shaft Collar
+Bearing
+1-⅞” shaft
+2” lip bent out 30° from vertical (or enough so it doesn’t hit the pin of the track chain) using 4’ pipe wrench from a welded disk
+disk thickness: ½”
+3”
+12”
+8”
+2-⅜”
+
+Quality Control Checklist	
+Tightening of bearing-to-shaft set screws - see torque table
+
+Wheel
+Motors
+
+Drive Sprockets
+non driven
+driven
+idler
+12” diameter
+12” diameter
+24” wide space
+
+Drive Sprocket
+Designed with minimum number of teeth allowing for a 3” shaft coupler connecting to 3” shaft of Universal Rotor
+7 Tooth Sprocket (see Sprocket Generator) used in scale model
+Coupler needs to fit
+
+Back of Drive Sprocket and Idler must be on this line (in so far as the front and back idlers have identical contact with ground up to 90 degrees of idler. Back of sprocket can’t be to the right of line, but it can be to the left of it)
+4” OD Coupler
+½” wall
+What is the problem that this solves?
+
+Use 8 Tooth Sprocket
+front view
+Side View
+Make the keyway 3” long. Use ¾” key.
+Use 1 hole clamp
+Plate is ¾” thick
+½” collar wall
+Collar is cut at 3” (midpoint) and top piece is removed for milling. See Clamp Coupler Concept
+Sprocket, not disk, in the drive sprocket case
+3” shaft
+See wiki page with source file and concept of coupler
+Front View
+
+Build Procedure:
+One MicroTrac Module
+Frame
+Power Cube
+Universal Rotor
+Idler Module
+Track Section
+Sprocket Module
+Track Tightener
+T
+Power
+Cube
+
+1
+Industry Standards
+Minimum track diameter based on size of track cleats: 6 cleats span curved surface
+The chain links are often broad, and made of manganese alloy steel for high strength, hardness, and abrasion resistance
+Roller Chain exists from ¼” to 3” pitch
+Structuree fo chian
+
+12” diameter
+bulldozer chain structure: 
+
+Track Design Rationale
+lateral balance provided by idlers
+drive sprocket drives tracks, does not provide lateral track balance
+1
+Standard continuous track
+2
+DIY continuous track
+Where is the drive?
+3
+Track where track pads are driven directly, not via track chain? Cat D7e
+
+Track Detail
+track section front view
+From this - 2”x3” angle exists in ¼” and ⅜”
+Use ¼” for prototyping
+Sprockets need to be matched to Pitch of Tracks
+We use 3” pitch 
+
+Track Section Side View
+Front View of drive cog
+drive cog, ¾” wide
+track pad - ½”x2”x3” angle
+12” wide
+
+Bulldozer - Extensive Scaling Industry Standards
+Training
+ Sidewise
+
+Base Module Concept
+pivot
+Microtrac arms:
+
+I made a little spreadsheet but not sure if I had all the right variables‎ or formulas. I used the torque formula.
+
+used ‎12.2 degrees
+
+https://docs.google.com/spreadsheets/d/1aQeiENk6MHzdeZlHems5LpYl13mHXlYPHkAl5pTcOEc/
+
+‎came out to 3,000 lbs lift at the end of the main arms. I haven't calculated the cylinder for the bucket yet or the weight of the arm pieces themselves.
+
+was wanting to also do a rough tipping point calc
+
+Those custom main cylinder mount to to the powercube frame‎ are kinda tricky fitting the bolts in there, probly needs tweaking if we try that. I'll whip up something with cylinder pulling from overhead. 
+
+‎i did this where it pushes behind the pivot from above. I haven't done the calc on it but I don't think it's guna work. 
+https://3dwarehouse.sketchup.com/model.html?id=u001c15f2-4a7f-4e39-b69d-bf048056645f

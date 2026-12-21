@@ -1,0 +1,74 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQKDhJhHEjsgecUGheOscM6oR0DbIIWP_a80x0scSS3J3EKOCiSJtgYnq4smkCSRsrvCD4QE1e39yIS/pub
+Linked from: https://wiki.opensourceecology.org/wiki/FreeCAD_101_Extreme
+
+## slide 1
+Mastering Basics - FreeCAD+
+
+1. Tell me the step by step to  to draw a rectangle shape to start designing a part,  starting from opening FreeCAD 16, all the way to the shape being ready for turning it to 3D?
+2. Which Workbench do we usually work in?
+3. Which Panels do we usually want to see?
+4. What does the Combo View show?
+5. What is the Part Tree?
+6. What do you have to do to complete a sketch and exit out of sketch editing?
+7. How do you select a sketch for editing once a sketch is complete?
+8. When looking at a sketch, how do you tell that it is in edit mode?
+9. What happens when you select a sketch with a single click in the part tree?
+10. What happens when you double click on a sketch in the part tree?
+11. How do you create a 3D object from a sketch?
+12. How do you change the height of a 3D object that you are creating anew from a sketch?
+13. How do you change the height of a 3D object (pad) that already exists?
+14. Does a sketch remain after a 3D object has been created from a sketch? Can you edit that sketch? What happens when you edit that sketch?
+15. How do you change the sketch of a 3D shape so that the shape will change?
+16. Are all sketches capable of being turned into a pad?
+17. Why can’t you sometimes pad a shape when it appears to be a single, closed shape?
+18. How do you select points or lines sketch editing? How do you deselect?
+19. How do you fix the issue of a sketch that you cannot pad even if it appears to be closed?
+
+## slide 2
+Mastering Basics - FreeCAD+ - Answers
+
+1. 1. Open FreeCAD 16. 2. Click on New Document. 3. Open part design workbench. 4. Click on New Sketch. 5. Click on Ok for XY plane. 6. Click on “Create a Rectangle in the Sketch” 7. Click once to draw one corner, drag, then release where you want your rectangle. 8. Click “close”
+2. Part Design
+3. Combo View.
+4. It shows the Part Tree, and Properties.
+5. It is the visual representation of all the elements in a design, such as sketches and 3D objects
+6. Click “Close” under Tasks.
+7. Double click on it.
+8. The lines are wide white, with red points at ends and other constraints in red.
+9. You select the sketch and can change properties (agle, position), but you cannot edit the geometry.
+10. You enter edit mode, where you can actually change the geometry: move vertices, add other shapes, etc.
+11. Simply click on “Pad a selected sketch”. This extrudes the sketch into 3 dimensions.
+12. If you are making the pad for the first time, enter the “Length” in the dialog that pops up. Then click “OK”
+13. Double click on that pad in the Part Tree, and a dialog box will pop up where you can change the length. Change the length. Click “OK”.
+14. Yes, and yes. When you edit the sketch, a new 3D shape will appear based on the new sketch after you change the geometry.
+15. Click on the plus sign of the Pad you want to change. The Sketch under that pad will appear. Double click on that sketch, and you can edit the sketch. Click “Close” when you are done.
+16. No. When there are intersecting lines, or shapes that are not closed, creation of a pad will fail.
+17. It must be that there is a broken line somewhere, which may become visible upon zooming in a lot. Padding will fail if the end points are not actually connected.
+18. Double click on the sketch in the part tree to edit the sketch. Left click and hold to start the selection window. Drag the box over what you want to select, then release the left mouse button. To deselect, just left click anywhere outside the area of any objects.
+19. There must be a broken line somewhere. If you don’t know where the break is, double click on the sketch. Left click on the mouse to open up a selection window.
+
+## slide 3
+Mastering Basics - FreeCAD+
+
+20. Is the sketch from Question 19 editable after you create a 3D object?
+21. What plane do we select for module design prior to final assembly?
+22. How do we save something positionally correct?
+23. Take a wall module with top and bottom, studs, and blocking - all in a pile. How do you arrange all of this into a real module?
+24. How do you make a 3D object transparent?
+25. How do you upload a quick file to wiki like a dropbox.
+26. How do you zoom in infinitely?
+27. In the Sketcher edit window, were are the XY axes?
+28. How do you determine coordinates of a point? Hover over a point in sketcher.
+29. How do you move a sketch?
+30. How do you change an existing dimension in sketch?
+31. How do you move a sketch in sketcher? Edit, select, and drag.
+32. How do you select a sketch on a 3D object that has a sketch? Click on the arrow to expand, then select the sketch\
+33. How do you locate  objects without dimension sketches? Use coordinates in the property box - position.
+34. How do you tell if a file is editable (at the sketch level)? It will have the arrow to expand to show the underlying sketch.
+35. What are the 2 different ways to edit a 3D object? Edit sketch, or pad/pocket.
+36. Do you ever delete sketches before uploading them? No, upload the file with sketches, and then upload file for the assembly without sketches to reduce file size.
+37. Can you type in a dimension as .75 or do you need to do 0.75 in the constraint box?
+38. How do you make a simple copy of an object? Use part workbench, part->make simple copy
+39. How do you navigate in a sketch when the sketch is quite large (house foundation, 16 foot scale)? Describe the process to move from origin, to far end of shape.
+40. How do you navigate a CAD model that is on the scale of a city block (100 foot scale)?

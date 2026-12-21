@@ -1,0 +1,68 @@
+Title: Dev Team - May 15, 2018
+Source: https://docs.google.com/presentation/d/1X1UQryuZB5Y1fJ-k7C3V9SNO-Wunbti8TGnyHfjRGh4
+Linked from: https://wiki.opensourceecology.org/wiki/May_2018
+
+OSE Dev Team Meeting Agenda
+Tue May 15, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+15 Min - Intro. OSE Immersion. Microtrac
+30 Min Ruslan -  How to Design a Workbench in FreeCAD
+30 Abe -5 min - PCv17.11 & FreeCAD
+5 Min - Closing and Dev Narrative Summary
+Task Allocation
+Note taker
+Meeting Maintainer
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+Notes
+Check wiki page on immersion and bootcamp (first week of five week program).
+Microtrac vid on OSE Facebook page.
+Looking at upgrading printers/snap-in replacement drivers/able to be absolutely silent re: electronic noise/Marlin supports
+
+Discussion w/ Ruslan on using workbench
+    Set github to ignore the temporary files set by Python codes.
+    How to set up a workbench.        Only need four or five steps.
+
+Abe/ FreeCAD speed issues/ assembly workbench buildup related
+Not finding plumbing standards per se. Thread is important. 
+Drawing in threads takes up too much in FreeCAD.FreeCAD is still very Beta. Constraints are very confusing, not labeled very well.
+Abe hasn’t used Flamingo workbench/supposed to be good for hoses and pipes.
+
+Marcin/ water/ bulldozing activity for a pond.More from Ruslan on OSE workbench.
+    Doesn’t want feature creep/ no freecad inside freecad.
+
+Workbench Design in FreeCAD in 4 Steps
+Start by going into Mod and observing what happens in D3D Workbench
+See minimalistic workbench by Stephen - https://github.com/skaiser/FreeCAD_Workbench_Starter 
+Steps to experiment with when creating workbenches:
+1. First step - just use FreeCAD without command line, using existing functions
+Python console automatically creates commands there
+Go to View->Panels->Python Console
+2. Do a FreeCAD console command
+3. Do a macro to do the same thing
+4. Write a Python module
+5. When finished testing, put the code into workbench
+
+Dev Narrative
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+
+Ruslan
+OSE-Piping searching for dimensions documentation
+Jen found http://codes.iapmo.org/home.aspx?code=UPC it may contain interesting information. I need to read it.
+http://opensourceecology.org/wiki/Uniform_Plumbing_Code 
+I started new workbench: ose-part-library-workbench https://github.com/rkrenzler/ose-part-library-workbench
+The way it works: using a simple to edit FreeCAD workbench coded in Python - you can create a custom workbench with a number of buttons that allows you to create parts and insert them into a working design. This effectively allows any non-programmer to create - what looks like - new workbenches in FreeCAD. The user simply selects files and puts their URLs into the Python source code - to create both click-on icons as well as the actual CAD. So this is effectively a FreeCAD Workbench Construction Set. Nice!
+
+D3D OHIO - Takacs Log
+
+Michael Altfield Log

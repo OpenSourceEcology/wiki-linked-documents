@@ -1,0 +1,203 @@
+Title: Linear Guide Assembly
+Source: https://docs.google.com/presentation/d/1y4OJj6uhvozVp8MH5PolXLvJt5JYrPxkvBCdeNqNk50
+Linked from: https://wiki.opensourceecology.org/wiki/Brenna_log; https://wiki.opensourceecology.org/wiki/CEB_Press_6; https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Drawer_Guides_-_Build_Instructions
+
+Lead Contributors:
+Brenna Fitzpatrick
+
+Source File:
+OSE CEB Press Development Board
+Fabrication Drawings 
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+Open Source Ecology Developer’s Manual
+CEB 6 Drawer and Linear Guide
+Assembly Summary
+noun project.org
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5EIpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Safety Equipment 
+
+Safety is important during assembly. 
+Be sure to wear:
+ 
+ 
+Be sure to know the location of your emergency equipment:
+ 
+Hard hat
+Ear protection
+Protective gloves
+Steel toed boots
+Safety glasses
+Welding shield
+Emergency shower
+First aid kit
+Fire extinguisher
+Eyewash station 
+
+Tools 
+(Tutorial on tools and their uses)
+3D printer
+Welder
+C Clamp
+Wrench
+Drill
+Add drill for nuts, set screw
+
+Materials 86 total + 4 SCREWS (1-⅝” OR 2”) AND CORDLESS DRILL
+(Bill of Materials) 
+[4] female clampshells (3D-printed) 
+
+[4]  male clampshells (3D-printed)(or fabricated from hard wood, or a block of ABS or PVC plastic) 
+
+[8] MDS-filled nylon bushing for 1" shaft, 1.25" OD (6294K428)
+
+[8]  1" ID, 1-3/8" OD, 3/16" Base Height wiper (9403k61)
+
+[8]  triangular plates (4.42”x3.45”x5.61”) 
+
+[4]  plates 4”x 4.3-4.7” (with 1” hole diameter)
+[4]  plates 4”x 4” (with two holes and four notches)
+
+
+
+
+[8]  1/8th”x4x4 spacer plates (as needed)  plasma cut steel
+
+[4]  1/4th”x4x4 spacer plates - plasma cut steel
+[2]  1in cr round bar X 48in long, preferably high carbon (I.E. 1045 or 4140)
+
+[4]  1” diameter shaft collar (5700k14)
+
+[4]  ¼” set screw (included with shaft collar)
+
+[4]  1/8th” steel plates for clampshell protection 
+
+[16] ½ - 13 x 2 ½” hex socket head cap screw and [16] ½”  nuts
+[8] ¾ x 3” bolts,
+[8] 3/4’ lock washer & [8] ¾” nut
+
+
+
+R4-8
+R9-16
+R17-24
+R25-32
+R33-36
+R49-50
+R51-54
+R55-58
+R45-48
+R59-62
+R63-78
+R1-4
+R79-86
+R37-44
+R87-90
+
+All the parts laid out on the table.
+
+Build Overview
+
+Label parts: 5 min
+3D printing: overnight
+Welding: 30 min
+Grinding:  10 min
+Assembly: 60 min
+
+Total hands on time:  Under 1.5 hrs
+ 
+
+Preparation
+1. 3D print 4 clampshell pairs (R1-R8) (download design for clampshells)
+
+(Costs about $100 per piece from Sculpteo if you do not have access to a 3D printer)
+
+If you do not have access to a 3D printer, this part can be machined from wood or plastic blocks.
+
+RH
+R25
+R26
+R33
+R87
+R51
+R1
+2
+2. Use a magnetic square to weld plate (R33), sideplate (R87), and 2 triangular plates (R25 and R26) to create holders (RH) (x4) (will weld shaft collar (R51) upon final assembly, but not yet)
+
+4. After welding grind down any sharp corners and flatten the outer edge on the face with two holes.
+R25-32
+R33-36
+R25-32
+R51-54
+1
+R2
+R3
+R4
+R87-90
+
+
+
+
+Grind the bottom face of each guide.
+
+DRILL BOLT		
+drill the nut out 1 inch
+on opposing faces of the nut, drill a 13/64 hole
+tap these holes with a 1/4-20 UNC tap
+
+Tack and weld the drilled-out bolt to the guide so that the set screw does not sit above the top of the plate. Repeat this step for all four guides.
+document drilling out bolt to make shaft collar?
+
+6. Insert round bar (R7) into clamshells (x2) just to make sure that the guides work for final assembly
+R7a
+R7b
+6
+7.  slide welded holders (RH) onto bar (x4) to verify fit
+RH
+7
+Preparation (final assembly)
+
+8. For final assembly, weld shaft collar to holder and secure holder with 1/4” bolt (x4)
+R9
+R9
+R9
+R9
+8
+R6
+R6
+R6
+R6
+9
+9. add 1/8” (R6) and 1/4th” (R6a) spacers as needed so that guide holder sits snuggly with arms
+
+
+
+10. secure sidepieces to arm with [2] 3/4 x 3” hex cap screws (R79-80) (x4)
+10
+
+New Bushing Concept
+Issue: 3D prints take time to make. Wood blocks take time to make.
+Solution: use a simple plate, weld a tube, and tack ends to hold bushing in place
+Disadvantage: no wiper is used, but we don’t know how critical the wiper is in practice
+1.25” ID tube (to fit bushing)
+1” MDS nylon bushing
+tack on tube to hold bushing
+Top View
+Side View
+1” MDS nylon bushing
+bolt holes
+notch for metal tube so it lies lower

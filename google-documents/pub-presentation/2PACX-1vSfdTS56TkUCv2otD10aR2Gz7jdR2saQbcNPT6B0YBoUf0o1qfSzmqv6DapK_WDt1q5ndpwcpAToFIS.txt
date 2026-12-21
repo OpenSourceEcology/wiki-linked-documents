@@ -1,0 +1,80 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSfdTS56TkUCv2otD10aR2Gz7jdR2saQbcNPT6B0YBoUf0o1qfSzmqv6DapK_WDt1q5ndpwcpAToFIS/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Ground_Rod_Resistance
+
+## slide 1
+Summary
+
+Science: To measure earth resistance, measure exactly that: stick 2 rods in the ground and measure R between them.
+
+You can use fancy meters to measure actual resistance. This is irrelevant in residential construction because:
+
+1. Path to ground is important, ‘resistance to ground is not relevant’
+2. 25 Ohms is an arbitrary number
+3. 1 vs 2 rods make little difference for the intended (science based) function
+
+Reality:
+
+Some AHJs simply require 2 rods. You just need to do what is required.
+
+## slide 2
+Measuring Earth Resistance
+
+Notes:
+1. Concept: ground rod to ground resistance refers to the combined effect of the entire rod surface area in soil. Measuring resistance between the rod itself and an adjacent rod closeby  should provide a high reading - the resistance actually refers to rod-earth boundary but if 2 rods are used, and not touching, there is the added resistance of the earth separation. Thus, if reading is 25 Ohm or less, we have measured an upper bound to the actual resistance.
+a. 25 O means at 120V, we have i = v/r = 120/25 ~ 5A into the ground.
+2. 2 probe method + multimeter - need to inject current and measure resistance
+3. Note this test tests for the resistance assuming the ground rod itself is working properly. This test does not test whether the ground to earth resistance is proper.
+4. Simple test - measure DC resistance between 2 rods. Battery not needed.
+
+6/2
+
+6 ga for mains, 4 ga for meter base. 5’.
+½” conduit is 50” long.
+
+12v battery
+
+Ground Rod
+
+Second Rod
+
+Measure current here. If current is 0.5A or higher, we are good. For example, blow a ½ A fuse and resistance is 24 ohms, blow a 1A fuse and resistance is 12 ohms. Does this actually work?
+
+R=V/I
+25=12/0.5
+
+## slide 3
+BS Alert - 25 Ohms does not seem to matter - what matters is path to ground for lightning and transients
+
+Yes you tell them it is required to be 25 ohms… then you do this testing… they will procede to ask you why is it required to be 25 ohms? What will be your answer… there is no answer as to the origin of why 25 ohms was chosen. It is not known and most who understand enough about grounding are not able to figure this out, as the figure of 25 ohms makes no sense at all. (MJ note - correct, as at 120V, that would be 5A current allowed into ground, which does not appear to have any significance)
+Testing for grounding is really in the realm of Cell towers and the like as they need very low ohm values. So all kinds of earth studies and ground resistance measurements are taken yearly or more often to make sure the resistance is stable.
+If you really want to prove to your customer how knowledgeable you are, tell them that the resistance to ground is not relavent, just that there is a path to ground for the potential lightning or utility transients.
+I have a ground rod tester - there is approximately an 8% difference in testing than the 3 point testing. I have been testing rods for a couple of years and in the northeast here, I average around 120 - 200 ohms for single rods and 70 - 110 for two rods. Far from 25 ohms, but still effective for the lightning and transient events.
+
+(Pierre is knowledgeable, others say)
+
+Good thread on ground rods, how to measure without expensive meter,  and that ‘25 ohms to ground’ is irrelevant in the first place. https://forum.nachi.org/t/ground-testing/3377/36
+
+## slide 4
+Simple test: just measure resistance between 2 rods
+
+https://forum.nachi.org/t/ground-testing/3377/36
+
+R
+
+Richard L. Bennett, RETIRED
+rbennett
+Apr '06
+Let me pass on some information from my past life about ground testing
+Off the shelf test equipment is very costly
+The cheap way of doing it is beyond the scope of home inspection but is nice to know information
+1. Locate all ground points - there must be at least 2 and they should be 6 feet or more apart
+2. Kill all power
+3. Electrical disconnect the grounds from each other
+4. Measure the DC resistance between all points. (MJ note - Stop here. Is that not the answer?)
+5. Draw the circuit of the grounding systems
+6. Compute the resistance using ohms law. That’s it. R=V/I
+7. Connect all conductor back up
+8. Restore all power
+
+(Assessment of test: this works, but costs you time. Apparently, the expensive meter is faster)

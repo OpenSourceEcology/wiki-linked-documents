@@ -1,0 +1,20 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS4JXQChQUBofClmL2e6lOHclaDnqer9_tfZTvo4rOFRa7o5FRyC4ZYn2g1wJBYyMpAqm-DPFL-DlO5/pub
+Linked from: https://wiki.opensourceecology.org/wiki/1000_Pound_Per_Day_3D_Printer
+
+## slide 1
+1000 lB/Day 3D printer
+
+Concept: take the Universal Gearless extruder, and do a 50 head printer with an extrusion rate of 20lb/day/head, for a total of 1000 lb/day extrusion rate.
+For the D3D Pro 3 and D3D Pro 3+, how many heads fit on a gantry?
+For an 18”x18” bed, we can fit only 16 heads.
+This constitutes a 320 lb/day 3D printer.
+Good start for construction lumber
+Energy requirements: 80W*16=1280W for extruder heater, 5W*16 for stepper = 90W
+Heated bed: 1800W
+Requires two 15A outlets for power.
+Operating cost: 72kWhr/day = $7.20/day - negligible.
+This assumes much higher than an off-grid energy cost case documented at OSE - see [[Seed Eco-Home PV System]].
+For a 24”x24” printer, we can do 6x6 heads - 36*20=720 lb/day - getting us close to the 1000 lb/day printing
+For example, printing 36 2x4 plastic lumber pieces in a heated chamber would make sense.
+Economic analysis: D3D Pro 3 (18”x18” bed) gets you up to 16 boards valued $20 each - or $320/day production revenue.

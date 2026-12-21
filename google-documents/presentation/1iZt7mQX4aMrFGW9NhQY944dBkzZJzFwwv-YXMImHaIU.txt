@@ -1,0 +1,1551 @@
+Title: House Wall Module Design Guide
+Source: https://docs.google.com/presentation/d/1iZt7mQX4aMrFGW9NhQY944dBkzZJzFwwv-YXMImHaIU
+Linked from: https://wiki.opensourceecology.org/wiki/Eric_Lotze_Log_2022; https://wiki.opensourceecology.org/wiki/Extreme_Manufacturing_Guidelines; https://wiki.opensourceecology.org/wiki/OSE_Task_Queue; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_2_Wall_Modules_Build_Cheatsheet_Construction_Set; https://wiki.opensourceecology.org/wiki/Seed_Home_v2_Data_Collection; https://wiki.opensourceecology.org/wiki/Wall_Module_Design
+
+Index
+Wall Module Breakdown - main layout + electrical
+Wall Module Cheat-sheet Example
+Wall Module Collaboration Process Guide 
+Wall Module Instructional Construction Set
+Adjustment Modules
+Trim Detail
+Open Source Hardware Design Guide
+Wall Panel Design Rules
+Extreme Manufacturing Design Rules
+Wall Panel 101-108
+Wall Panel 109 - Utility Channel
+New Utility Channel
+Wall Panel 201: Electrical
+Wall Panel Overall Design Guide
+Inner Wall Build Guidelines
+Now What?
+Wall Module 49: Bathroom Module 1
+Toiled Detail, 2nd Floor
+Water Supply manifold
+Wall Modules Build Prep
+Wall Modules CAD
+Parallel Tasking Strategy
+Cut lists - House Wrap + Utility Channel Cut
+2nd Story Floor
+⅛” screw - Area is 0.012 si
+
+½” bolt - 0.20 si
+This is the main design doc from 2021. 
+Finalization of 2022:
+MEP 2022 
+Electrical Final
+
+Door Fix - Door Does not Sit on Sill Plate Thus Must Make it 1.5” Taller than Standard Panels. This applies to first floor doors only. 
+Lower this line 
+(increse sheathing and cripple size above line)
+Add a bottom plate to the door
+Height is 85.625” to the top of trim from bottom of trim - to determine level of windows.
+Do not add bottom plate, as door module will sit on top of sill plate. This means door cutout in sill plate is 6’ and not 8’. Same concept 5or single door.
+
+Final Level of Double Door and Window
+
+Module must be ~9’
+
+After module sits on sill plate, top of door module is ~9’1-½” 
+
+Module must be ~9’
+
+Drip edge is 1.1” below
+
+Door is 1.5” below bottom plate 
+
+
+Second Story Window Notes and Interiod Plywood sections
+
+
+Height reduced by 12”
+Compared to first floor 9’ modules
+2 studs required under header
+Rough opening is 36x42 or 36x60
+Blocking is 8’ down, typically.
+Utility channel is 12” min - determined by 8’ max panel size
+11.25+1.5=12.75. Make it 12.5” to fit.
+Could be as small as 12” for part fit.
+
+Interior Walls Design Guide
+Edges of panels are trimmed with 1x6 wood, walnut stain
+2x4 faming
+Utility channel all around, outside of stair area.
+Slight roof incline must be considered
+White PVC quarter round trim
+Utility channel cover = 12”-height shortness of module (0.375) - or 11.625”
+Edges of panels are trimmed with 1x6 wood, walnut stain
+63
+
+Upper Trim Detail
+Second story West wall has interior sheathing that goes up close to ceiling so that the West trim has something to screw into.
+The 4” rise of N and S walls provides a complication for easy interior siding. All siding should be at the same height to simplify install. This is done by using a 1x6 trim to cover the gap that goes from about 1” to
+             about 4.5”
+Solution: move interior plywood up 2” on 2 panels on West side
+Cut off 2 interior panels on the W side 2” lower to match the bottom of 
+                          The 2 East side panels
+
+Note the East detail - sheathing is 8’ or slightly taller than 95-⅝” of wall module.  
+4.5”
+W
+
+Upper Trim Detail 2
+
+West side panels are raised so that a 1x6 piece of trim spans the upper gap
+Interior panel provides backing for trim, so that any other blocking is not necessary to attach trim
+Bottom channel thickness - is determined by materials usage of cutoffs. Heee we examine cutoff usage - such as blocking under 2nd story ceiling.
+Minimum blocking for 1st floor ceiling is 12”. Ideal is 12.5”
+Note the stagger of plywood on south wall.
+Should 2nd floor mid wall also have stagger?
+W
+
+Upper Trim Detail 3
+
+1” rise
+
+2”
+3”
+4”
+Stagger of plywood?
+What about triangle at top?
+Is there a joist above wall?
+Do we double up the ceiling joist below bottom of second story wall? 
+Start the ceiling plywood at mid of house since there is a lot of adjustment room at north and south ends of house insulation cavity. Starting in the middle
+
+1st Floor Ceiling Blocking Detail
+
+Use 2x8 lumber - part 1 - 4” long, as spacers, and localizers of the joists upon assembly of second floor. 
+Attach blocking 2 to joist 3 orior to mounting joist. So that the joist can be placed into position by backing it into blocking 1, with blocking 2 already attached to joist 3 on both ends of the joist
+Cut the 2x8 into 3 pieces of blocking (4) - it’s cheaper than using 2x4 lumber because you get 3 blocks of 2.4” width. 1 is pre-attached to rim joist 5.
+Attach a hurricane strap 7 to to joist and top plate prior to cavity closure.
+4 is pre-attached to face-blocking 6, and insulation is also pre-attached to 6, so that this assembly readily provides closure of the cavity between the joists. 
+
+1
+2
+3
+4
+5
+6
+7
+7
+CAD file
+
+CAD file
+
+
+Ceiling 1 Build Procedure
+
+Start with rim joist + blocking over entire perimeter
+
+CAD file
+
+Add joist assembly (blocking included on both ends))
+
+Add second joist
+Add 2nd story flooring
+Add face blocking
+
+1st Floor Ceiling Blocking Detail
+
+Use 2x8 lumber - part 1 - 4” long, as spacers, and localizers of the joists upon assembly of second floor. 
+Attach blocking 2 to joist 3 orior to mounting joist. So that the joist can be placed into position by backing it into blocking 1, with blocking 2 already attached to joist 3 on both ends of the joist
+Cut the 2x8 into 3 pieces of blocking (4) - it’s cheaper than using 2x4 lumber because you get 3 blocks of 2.4” width. 1 is pre-attached to rim joist 5.
+Attach a hurricane strap 7 to to joist and top plate prior to cavity closure.
+4 is pre-attached to face-blocking 6, and insulation is also pre-attached to 6, so that this assembly readily provides closure of the cavity between the joists. 
+
+1
+2
+3
+4
+5
+6
+7
+7
+CAD file
+
+CAD file
+
+
+Ceiling 1 Build Procedure
+
+Start with rim joist + blocking over entire perimeter
+
+CAD file
+
+Add joist assembly (blocking included on both ends))
+
+Add second joist
+Add 2nd story flooring
+Add face blocking
+
+Second Floor Trim Detail (not to scale)
+CAD of 2nd Floor Upper Trim
+Exterior
+ wall
+Top plate
+Roof Joists
+Exterior
+ wall
+Top plate
+2nd story floor
+Interior
+ Wall
+Interior
+ Wall
+Spacer ½”
+0.3” off vertical
+5.5” Trim
+Rigid Insulation
+Decking
+0.11” space
+Sheathing to the Top with quarter round trim
+
+Interior Wall Design Guide
+First panel is narrow adjustment panel
+Work to the right, with lap to the right
+Only one panel is pre-installed on some panels, and on others, no panel is pre-installed
+Work with skeleton first - but add sheathing whenever possible. 4’ interior wall lengths can have both sides of sheathing. When an attachment to another wall is made - the panel may need to be open on one side for screwing to be accesible. Don’t use structural screws through the panels, as that leaves craters.
+Front panel is attached. Work from the back of this panel
+Overlap to the right
+SEH 2 East 
+Direction
+1
+2
+Trim on top and bottom is 1x6. No electrical channel in stair area. But that is over-trim because a simg
+Sheathing must extend above wall module to provide backing for trim. 
+192”
+5.5” frame
+48” panel
+48” panel
+3.875” thick = framing + ply on 1 side
+144”
+134.625”
+38.625” panel
+
+Interior Wall Design Guide 2
+Send interior panels on back wall and stairway wall up towards ceiling so that the trim has a backing for attachment. This also produces the insulation cavity on the back.
+We can install interior walls on the second floor prior to the ceiling. Mid wall can help hold ceiling panels.
+Create alignment mechanism for easy installation of interior panels using the side stud alignment holes + lag bolts.
+Rise of roof is 2” per 8’ (4” rise over 16’)
+Door - 37.5” rough size, needs 38” rough opening acc to website
+Bottom floor uses 8’ interior panels in full, second floor needs less than 8’ because of utility channel.
+Interior siding needs: needs to do first floor joist blocking (12.75”), and first floor utility channel (12”). If we cut off 13” from top floor utility channel - we can use it for the first floor utility channel cover. 
+Rough opening - needs to be 38.5”
+1.75” trim size.
+Rough opening - needs to be 84.5”
+5.5” trim covers floor seam and above-floor seam
+Above floor 
+seam
+floor seam
+18.5” slice
+5.5” rides on top of sanded plywood floor
+13” slice
+
+Trim Detail
+1x6  trim
+⅜” Interior siding
+Ceiling
+Interior wall to exterior wall - ¾” quarter round, white, both sides of wall module
+Interior Outward Corner - 1x6 with 1x6, walnut stain
+Interior Inward Corner - ¾” quarter round, white
+Gap in second story bedroom 2 panel by stairs should not be there
+
+Upper Trim Detail
+Trim goes up to ceiling, not roof.
+
+Doorway Cutout Detail
+Width of the top plate
+
+1st Floor 9’ Wall Modules with Lighting Switches- Source
+Power Meter 
+Cooktop Vent + Exterior Vent  + Adjustment
+Door Pre-Frame
+Window
+ Panels
+Narrow
+Panel
+Dryer/Bath Vent + 1.5” Vent Stack for 10 DFU
+Heat Pump
+Mount
+3
+2
+1
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+GFCI
+4” Rough-in + ½” PEX
+AFCI 
+Round Work Box (for lights, old + new) (light has own switch)
+Motion
+Light
+20
+AFCI 
+30
+AFCI 
+Light Switch
+Double Switch
+Washer
+Dryer x2
+Two of these mean that 
+Light Plug-In (just an outlet)
+Plugged In Hanging Light
+15
+Breaker Box
+Double Switch w/ one 3-Way Switch
+Switched Light Plug-In
+Switched Round Work Box
+(for lights, old and new)
+Door Frame
+
+Second Floor 8’ Exterior Wall Modules
+Narrow Panel
+
+
+Pre-framed Door
+Door 
+Vent Stack
+Window
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+27
+26
+25
+24
+47
+32
+31
+30
+29
+28
+
+48
+49
+50
+52
+51
+53
+57
+58
+54
+59
+1st Floor Interior 9’ Wall Modules - Source
+Toilet pipe ends just with a 48” panel so Panel 25 includes up to the toilet pipe.
+Up for 3-way switch
+56
+55
+Washer: 42” height
+Dryer: 27” high
+Space between: 17”. Total - 86” 
+Laundry: must be 48+
+
+67
+68
+61
+66
+62
+63
+2nd Floor Power Outlets - Wire Rework 2
+Light switch access considerations. 
+60
+65
+69
+64
+Left Inswing
+Left Inswing
+Bedroom light
+Porch 
+Light
+Pre-framed door
+
+1st Floor Power Outlets
+Freezer
+Heat Pump
+Mount
+Washer
+Dryer x2
+Breaker Box
+Curtain
+ 
+Power Meter
+Electrical Expansion to Addition inside closet utility channel
+In bathroom door panel
+
+67
+68
+61
+66
+62
+63
+2nd Floor Power Outlets
+60
+65
+69
+64
+
+67
+68
+61
+66
+62
+63
+2nd Floor Power Outlets - 
+Avoids interior door crossing Wire Rework
+60
+65
+69
+64
+Left Inswing
+Left Inswing
+
+Wall Module Construction Set
+By breaking down the wall modules into submodules, we can facilitate instructionals creation for All Wall Modules - from 17 primitive procedures:
+
+Bulk cut panel edges on exterior, utility channel strips on interior panels, middle band. Cut out window, door apertures
+Drill side studs - bulk drilling station
+Cut remaining framing and blocking
+Hole Saw any holes in studs
+Cut house wrap - bulk cutting station
+Cut gasket - bulk cutting station
+Small Apertures - cut out electrical box outlet locations (round and rectangular) - in interior and exterior plywood
+Cut and strip wiring  - for lights, switches, outlets
+Frame the modules including exterior ply, house wrap, sometimes interior ply, and gasket
+Flash window and door openings: z, corner, butyl tape, and water stop for door.
+Install Windows 
+Mount electrical boxes for switches, lights, outlets, 
+Fasten with cable staples
+Install any plumbing and venting
+Install Gasket
+Cut trim - for windows’
+Install trim
+
+Each of the above has a set of options. We can select the correct option, and we will have the complete procedure.
+
+Does not include:
+Door mounting
+Interior panel mounting
+1
+2
+17
+3
+4
+5
+6
+7
+9
+8
+15
+12
+11
+10
+14
+16
+13
+
+Wall Module Construction Set 2
+X
+
+Exterior Frame - 9’
+Exterior Frame - 8’
+Interior Frame - 9' -
+Interior Frame - 8' 
+Exterior Sheathing 
+Interior Sheathing
+Utility Channel
+Electrical - Outlet Panels 
+Electrical - Switch Panels
+Electrical - Light Panels 
+Gasket 
+Flashing -
+Wiring
+Carport 
+1
+2
+17
+3
+4
+5
+6
+7
+9
+8
+15
+12
+11
+10
+14
+16
+13
+
+Bulk Cutting of All Exterior and Interior Plywood
+
+Exterior Plywood:
+Main wall panels - first floor
+Main wall panels -  second floor
+Middle house band detail
+Windows 
+Walls
+Carport panels
+Upper band - front
+Upper band - sides
+Upper band - back
+Roof slant detail
+Upper band detail of carport
+Canopy over front door
+Interior:
+Stairs
+Bathroom
+Laundry
+Bedroom divider 
+First floor blocking
+2nd floor ceiling
+2nd story bathroom pre-plumb closure
+1
+1
+
+Bulk Cutting of All Exterior Plywood - 1st Floor 
+
+Main wall modules - first floor - 24 panels. Doors - interior - can use panel pieces as structure is covered. Front door - proper flashing and caulking required for piecewise build
+
+21 Modules 
+All modules outside of 3, 22, and 23- which are all door panels - are full sheets
+Cut their edges to make modules exactly 48” wide (panels start slightly larger because they overlap) 
+Module 3 - door:
+1
+3
+2
+1
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+6” sides
+96” 
+36” 
+14.5”
+x 21
+8’
+8’
+14.5”
+36” 
+96” 
+6” 
+x 2
+x 1
+
+Bulk Cutting of All Exterior Plywood
+Front Door
+1
+3
+2
+1
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+96” 
+16.5” 
+x 2
+x 1
+16.5” 
+11-¾” 
+Issues: 
+CAD has same size door as rough opening (bottom plate - 12”; door opening 72”). Note that the rough opening chart is wrong. Our door
+Side exterior ply is 1’-¼”, not 1’
+
+
+Bulk Cutting of All Exterior Plywood
+1st Floor Windows
+1
+3
+2
+1
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+3’7” - sp 2.5” on each side. Battens are 3.5”. 
+Thus, only ¾” space.
+
+Batten
+
+Window Trim
+
+Window 
+
+Edge of panel
+
+2.5”
+
+43”
+
+1.75”
+
+3.5”
+
+0.75”
+
+Exterior Panel Cut Line
+
+
+Window Detail
+1st Floor Windows: (Photos)
+Nominal Window size is 36”x42”
+Actual window size is about ½” under - 35.5” x 41.5”
+Rough window opening should be 36x42
+Window is nailed in via nailing fin.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Because nailing  fin window is slightly under its nominal dimension -trim will likewise be slightly under 36+6 
+Exterior siding on each side is 6” for 36” window. This leaves a tiny gap, which is addressed by moving exterior siding pieces A and B towards window until tight:
+1
+35.5”
+41.5”
+A
+B
+<¼” gap arises, but that is sealed with SAWP tape and battens 
+
+Door Detail
+Note that exterior doors, single - have close to 8” bottom width - so flashing tape at bottom must be larger than 9” to form a pan
+
+1
+
+Door Design Rationale
+Door - 72x80 rough opening (Menards product link)
+Actual - 71.5”x79.5”. Note - just like for windows - the door is labeled by rough opening size. Actual door is slightly smaller. BUT - exterior doors don’t match this pattern: rough opening and door frame are LARGER than the nominal size 
+R20 insulation is 5.5”x15” wide
+Standard blocking is 14” in our design.
+Treat everything as a doubled up 2x6 between 4’ wall sections, meaning that mid insulation gap above door is 14.75”, not 14” (reason this out)
+New design: double mid-plate above door for z-flashing, and no blocking above door.
+1
+Note that 1-1/8” stick out the bottom when top of plywood aligns with bottom of 2x12 header
+Bottom of 2x12 header
+1.5” trim width
+79.5”
+71.5”
+
+Door Design Rationale 2
+Trim detail - necessitates side plywood length to be 82.625”
+1
+Bottom of 2x12 header
+Edge of door trim
+13.375
+96-13.375= 82.625”
+Sheathing Parts:
+[2] 12”x 82-⅝” vertical grooves
+[2] 13-⅜”x48” vertical grooves
+
+French Door Trim Detail Dimensions
+CADadded 
+1
+To the left are dimensions to outside trim: 74” wide x 81” tall.
+Dimensions to outside of door frame are 71.5”x79.5”
+This means that flanges stick 1.25” outside the door frame (as seen from the back)
+As seen from the front, trim appears to be 2” wide.
+This means the trim detail looks like this:
+
+But note a ½” gap on the sides of the outside trim. This is our tolerance. This is easy, because the exterior plywood can be moved right up to the door trim, as plywood will be covered by inter-panel trim.
+½” gap on top must be kept as close to plan as possible -  we cannot move the top seam of plywood above door because this is even with the rest of the house.
+Interpanel trim covers seams
+2”
+1.25”
+0.75”
+Door jamb
+Door trim
+Note that trim detail may not be precut unless rough opening matches the door frame exactly. So probably cut all trim after door is installed as length can easily be off up to ½”
+Both seams line up in the best case. Seam must be z-flashed.
+
+French Door Trim Detail Dimensions 2
+CAD 
+1
+This is the plywood seam - location of this must match the windows so that windows are even. 82-⅝”.
+
+Detail: trim of windows is only 2x because of space requirements so do we match the tops of the upper trim, or bottoms of the upper trim?
+
+Window Detail - Module 18 and 41 
+CAD 
+1
+This is the plywood seam - location of this must match the windows so that vertical level of window trim is even with door trim at 82-⅝” (length of exterior ply), or 81.5” up the frame..
+
+Window width is for 36x42” or 36”x60” rough opening - meaning the window itself is 35.5”x41.5” (module 18) or 35.5”x59.5” (module 41).
+
+To make this compatible with door modules - we need to make rough framing 38.25” wide.
+Inside of window
+Outside of window
+Outside of window
+
+36”x80” Exterior Door
+1
+Design
+Product Link - and glazed version
+See picture folder for dimensions  
+Rough opening suggestion - 38-1/4" W x 82" H
+FreeCAD file 
+104.625”
+48”
+1.5”
+11.25”
+90.375” (104.625”-14.25”)
+1.25”
+38.25”
+4.875”
+6.875”=104.625 - 82-3-11.25-1.5
+To door z-flashing= 81.5”+1.125” bottom + 1.25” trim =
+83.875”
+96”
+96”-1.125”-1.5”-81.5”-1.25”= 10.625”
+Door size, not rough-in size
+Fill gaps with a 2x4 ripped in half
+On exterior side
+Note that door size trim-to-trim is 40”
+
+36”x80” Exterior Door
+1
+Z flashing area around door -¾” flashing
+⅝” flashing
+3.625”
+Flashing - ⅝”
+Flashing - ¾” 
+
+Pre-Framed Door (Wall Module 9)
+1
+37.5 rough width of frame
+Note that door has its own bottom plate, not ramset into the foundation.
+
+Main Wall Corner (Wall Module 23)
+1
+Slit a 2x4 in half with CNC saw.
+Wall Module 17 is Mirrior Image of 23
+1
+
+Wall Module 6 is Plain
+So is 7, 10, 11, 14, and 20.
+1
+Wall Module 8 is Adjustment
+So is 2, 15, and 21.
+Wall Module 8 is Adjustment
+So is 2, 15, and 21.
+
+Adjustment Module 8
+1
+Fold house wrap under at module build stage 
+Attach exterior ply on one edge
+Stick a block under plywood to create a space for cutting bottom plate, top plate, blocking, and plywood to size.
+1
+2
+3
+General procedure: 
+Determine how much you need to trim the panel down
+Mark plywood and cut it with circular saw
+Mark bottom plate and top plate,+ blocking, and cut with reciprocating saw
+Place stud in position on the trimmed side, put sill gasket on it, and wrap with house wrap. This stud will get sucked in later with lag bolts, so attach only to the blocking
+Move panel into place, and tighten lag bolts.
+Finish screwing in plywood to stud
+Finish screwing stud into top and bottom plates
+Top plate
+Bottom plate
+Attach far edge first
+Existing Wall
+Direction of wall build
+Attach far edge first
+This stud is attached to the adjacent panel via lag bolts, so once in position, it will get sucked in to make a tight seal.
+
+Wall Panel Design - Collaborative Design2 Rules
+So, you want to design a wall panel that allows you to build a complete house?
+Advantages of Panel Wall Design:
+If you have a foundation - all you need is wall panels - and 2 platforms for 1st floor ceiling and second story roof - and YOU ARE DONE as far as a house! No, really!
+Panels have plumbing and electrical built in already. They have interpanel connection built in already! Bolt together - 3 bolts - few seconds each
+There are only 4 major panel variations - exterior 4’x9’, 4’x8’ (second floor), and interior panels (9’ and 8’)
+Utilities and other appliances plug readily into these walls
+If walls modules are built, everything snaps turnkey into them.
+The challenge is one - just making wiring/pipe connections as needed.
+Wall panels are connected with three ½” bolts.
+Here is an explanation of how panels are made. After this, it will be possible to
+Design any of the 100 panels that go into Rosebud
+Fit each panel with electrical and plumbing accessories as needed
+Allow for attachment of other functions such as cabinets, shelves, water heater, heat pump, and all other house services.
+End Goal: a large team of 1000 can design the 100 panels for a complete 1000 sf house, fit them with electrical and plumbing, and complete CAD/build instructions over a weekend for a full digital model of the structural panels of a house (with utilities included inside panels or readily attached to panels). 
+This includes Build Cheatsheets for teams in the field where a swarm of 24 builds all 100 panels in one day. 
+g
+⅛” screw - Area is 0.012 si
+
+½” bolt - 0.20 si
+
+Wall Panel Design - Collaborative Design Process Rules
+CAD-BOM-Build-Icon Quadrumvirate - See Collaborative Design Guide
+The short of it is: the 4 above assets are self-reinforcing, and if exhaustively done - can allow large teams to collaborate on swarm design.
+CAD informs BOM, Build, Icons. Source asset is CAD.
+BOM informs CAD, Build, Icons. Source asset is BOM spreadsheets.
+Build informs CAD, BOM, and Icons. Source asset is build video.
+Icons communicate the above as diagrams or language-agnostic communication. Source asset is Icons in GIMP.
+The quadrumvirate can be used to derive revenue models from times (build video) and BOMs.
+We can ship well-documented product and create publications on the above.
+g
+Icons
+Add Icons and obtain the CAD-BOM-Build-Icon Quadrumvirate
+
+Wall Panel 101
+Exterior panel
+2x4x9 precut stud. Is a standard dimensional lumber piece in the USA, measuring 1.5x3.5x104.625 inches exact to ⅛”
+2x4x8. 8’ members from the big box store come in lengt variations to +⅜”. When cutting them in half, measure 4’ and make sure the second piece is 4’ by trimming it if needed. ⅛” variation is acceptable.
+Build Instructions - needed 
+g
+ CAD file - 2x4x9 foot precut stud
+Front View
+ CAD file - 2x4x8 foot cut in half
+[2] 3-¼” screws per joint
+
+Wall Panel 102
+Quality Control
+What if wood is crooked?
+Attach all straight pieces
+Attach one side of crooked one
+Try to straighten it al later step when attaching to exterior plywood
+g
+Front View
+
+Wall Panel 103 - But - plywood is only 8’ and Module is 9’ so need blocking to attach it
+Exterior panel
+Starts at bottom, sticks out 1” below bottom of module
+Exterion Penal Blocking allows panel to rest against middle of blocking and be screwed in
+Blocking is at the front of the panel, face flat, not on edge
+Screw it in with 3-⅛” screws as shown
+g
+Bottom detail CAD
+Exterior Plywood
+
+Wall Panel 104 - Same for Interior Paneling
+
+Interior Panel - 
+⅜” beadboard goes on interior side of panel
+Thus, panel is a sandwich of framing, with exterior and interior plywood.
+What happens to the uncovered parts? They are covered later.
+g
+Interior Paneling
+
+Wall Panel 104 - Attach Exterior Plywood
+Uses 6” screw spacing
+Use 2.5” exterior  screws, 6” spacing on entire edge
+1’ spacing on studs and blocking over the full 8’
+g
+Bottom detail CAD
+Exterior Plywood
+(stained Jarrah Brown 60%+Solvent)
+Plywood goes to middle of Blocking
+
+Wall Panel 105 - Attach Interior Plywood
+Uses 6” screw spacing
+Use 2” trim screws, 12” spacing on edge and frame
+1’ spacing on studs and blocking
+g
+Interior Paneling
+
+Wall Panel 106 - Wrap Housewrap
+Cut 9’ housewrap to 48” + 5.5x2+2x2=63” widths.
+Staple with hammer stapler
+
+https://photos.app.goo.gl/NaQJt3v3nttyLG5o9 
+
+Wall Panel 107 - Insert Insulation
+
+https://docs.google.com/presentation/d/1ObSwoujE1nu9ZxIDkLG-m3EXKqxROXORSD-4rGb16S8/edit#slide=id.gbea7c5817e_0_0
+
+Wall Panel 108 - Corner Panels
+
+Corner panels are special
+Wall modules on long side of house extend all the way to the corner
+Wall modules on short side of house extend to within a wall module 
+Base geometry is 32’x16’
+16’ side has 2 panels that are 5.5” shorter  - these are the corner panels
+In order to bolt these in to long-side panels - we want a flat stud on
+Long side panels go all the way to corner
+Short side panel stops  before corner
+Module  is less than 48” long by at least the width of the module (5.5”)
+Long side corner panels 
+
+Wall Panel 109 - Build Utility Channel
+Every connection must be in a junction box or enclosure.
+Wall panel
+Junction Box
+Outlet
+Switch
+Light or other Device
+Utility Channel is on the bottom of wall panels.
+Interior Side of Wall Panel Exposed (9’ Panels)
+Interior Side of Wall Panel after interior plywood is attached
+
+New Utility Channel Concept - 2022
+Note that no junction boxes can be found inside the Utility channel
+This is because junction boxes must be accessible
+Can’t put junction box on the Utility Channel cover, as cover is somewhat removable by unscrewing - for deeper future modifications
+Wiring goes through utility channel to outlet box/junction box
+This outlet/junction box must have enough wire fill space to connect downstream outlets
+As many wires as needed for other outlets run through the channel
+Use multiwire circuits to simplify wiring
+Wall panel
+Junction Box in utility channel is removed
+Receptacle / Junction Box
+Switch
+Light or other Device
+Utility Channel
+Downstream outlets
+
+Detail of Utility Channel Design: 1st Floor
+Junction Box (inside utility channel)
+Light stubbed in, connected once panel is in place. Other Loads Can be vents, fans, monitors, appliances, hard wired devices. Junction boxes can be on inner or outer sheathing of panels
+
+
+Switch is wired into the wall module. 
+
+Feeder wires end up at junction box in wall module
+
+Connections can be made between adjacent or nonadjacent panels - such as power feed to the next panel or  light switch for a distant light
+
+Other feeders can pass 
+through wall module to their destination
+
+Wiring never crosses studs - no need for drilling or guarding front of drill holes. Wires are in front of studs in utility channel. Electrical boxes are nailed to studs and pre-wired inside the module. Select most convenient of the 3 wall module compartments, noting 12’ requirement of outlets on walls, meaning every third panel needs a receptacle.
+
+Receptacle 
+(above Utilty Channel)
+Utility Channel
+9’
+Old work boxes
+
+Wireless Switch
+Junction Box (inside utility channel)
+Wireless Switch
+
+Receptacle 
+(above Utilty Channel)
+Utility Channel
+9’
+Old work boxes
+
+Detail of Utility Channel Design: 2nd Floor
+Same: just that the interior panel is cut at 1’ as the wall height is 8’, not 9’. 
+Utility Channel
+8’
+
+Electrical Build Sequence 1-2-3
+Build wall modules (both exterior and interior), include all outlets and device receptacles, and include devices if they do not protrude from the wall. Wire in both internal and external devices. Optimize for minimum protrusion to facilitate panel logistics. Use the bottom receptacle as feed point for the wall panel.
+
+Run other feed-through and feeder wires. Make connections between panels. All connections are made in the junction boxes inside the utility channel.
+Cover the utility channel with a 1’x4’ panel, closing off the entire utility channel. Connect any appliances, devices, and lights as needed.
+Connection between panels
+Connection
+Wire
+
+Utility Channel Detail - 1x4 spacer
+Junction Box is mounted inside wall panel, not cover of channel.
+
+Wall panel
+Interior panel
+Junction Box
+Device: outlet, light, hardwired appliance
+Outlet
+7”
+Wires
+1x4 lumber
+1x2 lumber
+
+Utility Channel Trim Detail
+Wall module
+8-⅛”
+Angle trim:
+ ¾”x1.5”
+In sections of 4’, attached to channel closure - so even the trim remains modular at the level of the wall module
+4’ long utility channel closure panel
+Utility Channel Trim Detail
+Wires
+Note also that the Utility Channel can be on both sides of interior wall panels, whenever there’s a room on both sides of the well
+~8” gap is sufficient to fit wires, and a good span for the interior plywood
+Leave this panel edge as factory edge
+13.5-⅜”=13.125
+Sill Plate
+1.5” tall
+3.5” tall
+
+Component  Detail
+Tamper Free outlet
+
+GFCI Outlet
+
+Wall Switch
+
+3 Way wall switch
+
+Wall Plate Cover
+
+Dishwasher - needs disconnect - easier to do a plug. 3 prong power cord. 120v
+
+Laundry outlets, kitchen, bathroom outlets need GFCI
+
+All breakers for inside the house must be AFCI. Including bathroom and kitchen.
+
+30A AFCI/GFCI Breaker for induction cooker
+
+20A AFCI Breaker - Heat Pump
+
+15A AFCI Breaker
+
+Light Switch Cover
+
+Wire Nuts
+
+
+Wall Panel 201 - Electrical Addition
+
+There are basic rules for how many outlets are needed, where, and what wire size. This all relies on wires run from supply to point of use:
+
+Breaker Panel
+Problem statement: how do we include all end-use devices in wall modules? How do we run wires to them?
+Solution: pre-install all electrical devices in wall modules, which divides a large wiring project into a number of small parts that can be done in a swarm. Then, once all wall modules are installed, wires are connected from the breaker panel to  junction boxes in the wall module utility channel. Panels are also interconnected as needed via junction boxes.
+Here is an exploration of all possible cases.
+
+1
+3
+2
+
+Wall Panel 202 - Example Case 1: dedicated outlet or device.
+
+Where it Applies: This is a sample walk through how we connect one device. If can do this, we can connect all the devices.
+How it works: All panels are pre-wired internally. To connect any wall module to electrical service - we connect a wire from the breaker panel through a junction box.
+
+Breaker Panel
+Problem statement: How to run a wire and connect to the wall module?
+Solution: To run a wire, simply connect to the required breaker in the breaker box. Use arc-protecting breakers on all house circuits providing power to 15/20A outlets. Run wire of appropriate amperage: 15, 20, or 30A. The highest amperage device that we use is the induction cooktop, hardwired, at 30A 240. The heat pump is 20A. 
+Specifics: After running wire, make a connection to the wall module inside a junction box using wire nuts. Close the Utility Channel. Done. 
+Outlet or Appliance in wall module
+Junction Box in Utility Channel
+
+Case          - Wire from Breaker Box to Wall Module - Step by Step  
+
+Wire from breaker box to wall module:
+
+1
+1
+Blue Junction Box in wall module. The rest is magic if the wall panel was wired correctly. 
+
+Steps:
+Run wire from breaker panel breakers
+Connect to wire nuts in junction box
+Interconnect wall panels as needed if one panel feeds power into another
+Close Utility Channel cover
+Wire in devices to junction boxes on wall panels
+
+For this all to work - all we need to do is make sure each panel is wired correctly. For a swarm build - we can use a small battery and continuity meter to pre-test panels prior to installation. A wiring diagram for each panel must be created. A large complex task is thus broken down into many small parts by following exact procedures. Safety is optimized because breakers, AFCI, and GFCI protection is built in at the breaker panel.
+
+
+How Do We Detail the Individual Wall Modules?
+
+Back to the wall build diagram: examine floor plan, and specific requirements for each panel
+What does each panel need?
+Find out what functions/ electrical appliances are relevant to that panel from SweetHome3d CAD
+Based on outlets at 12’, need for lights, and light switches including 3 way for the carport and stairway
+Based on known plumbing - what pipes do we need?
+Based on known appliances - what holes/accommodations do we need?
+
+Inner Walls Build Strategy
+
+ 
+
+9’
+8’
+3’
+10’
+7’2”
+9’
+8’
+12’
+10’
+3’
+4’
+3’
+3’4”
+3’
+Inner Walls Build Rules. 
+Panel seams overlap. They overlap in one direction.
+Modules cannot be enclosed in plywood unless provisions have been made for seam joining 
+If wall length is <4’, there is no overlap and lap is cut off. Trim is used for finishing.
+
+
+ 
+
+One direction overlap
+
+ 
+
+4’ mark
+
+We Have Listed the Main Structural + Electrical Design Features of Each Wall Module - Now What?
+We covered Main Design Elements for 69 modules
+9’ tall for 1st floor
+8’ tall for the 2nd floor
+Utility Channel Detail - 1’ wide board that covers all wires
+Connections from breaker box to panels
+Interconnection between panels - then close up the utility channel and electrical is largely done
+We need to include some further detail for other apertures - such as vents and components
+Here we go through each panel in detail regarding component placement
+ 
+
+
+Wall Module 49 - Bathroom Module 1 - The Hardest One
+Elements of Module 49:
+
+2x4 studs are recessed in a 2x6 frame
+Water source from street
+Water distribution divider - 1” plastic potable to PEX sharkbite fitting. This should be fixed in panel.
+Turnoff valve before anything else
+Pressure regulator before water distribution divider
+Shower Valve Assembly
+Standard Height
+Flex Pex to shower faucet, which is also at standard height.
+Shower ends up above shower stall so it doesn’t penetrate shower stall but only the plywood interior
+Drain + Overflow  of tub - attached loosely to panel
+Includes sink drain pipe
+Includes 3” vent stack
+Vent stack reaches to to top, bends right to match toilet location and to stay out of way of shower mixing valve
+Top of panel allows for vent
+Valve location is at standard height
+3” stack vent 
+Faucet  is at standard height
+Flexible connection so we can pre-drill shower stall holes
+heater location is at standard height
+
+2nd floor Toilet Detail
+toilet
+Toilet Detail. 4”-3” is a standard for good flow.
+1.5”
+Vent
+CAD
+
+Water Supply Detail
+1” water supply 
+¾”-½” sharkbite manifold
+1” barb to ¾” NPT
+Pressure reducer (NPTF)
+Cold supply 
+Comes with Cord, no plug. ¾”NPT.
+No cord. Internal restrict to 0.32 gpm
+Heaters
+To Second Floor, capped on top
+Garden Hose
+
+Wall Modules - Prep
+As we embark on wall build, let’s think about alignment and connection, and workflow
+
+Use [3] ½” bolts to make connections between panels. This is very quick with + socket
+
+
+
+
+
+To build wall modules - make OSB work tables 24’ long put them on sawhorses. 3.5’ wide sawhorse.
+2x4
+2x4
+2x4
+
+Table Prep
+Join 2 panels
+
+
+
+
+
+
+Join 3rd panel
+
+
+
+
+
+
+
+Flip
+
+
+
+
+
+Add remaining panels
+
+Wall Panel 1 - Power meter + Breaker
+CAD File
+Note lip that hangs over
+Use bottom knockouts for feeding wires through
+Use side knockout for main feed 
+
+Wall ModuLe 1 working- Breaker Panel Wall module - CAD File
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap
+Pipe strap
+R19 insulation batts
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+1” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 48-5.5-6-28=8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Take 48” top plates, and 
+
+Top Plate 1.5”
+Joists - 11.25”
+Floor - 1”
+Bottom Plate - 1.5”
+Total - 15.25” above 1st floor wall modules
+6’ to top of breaker panel
+16” sticking out above panel
+36”
+Strap Pipe to top blocking
+Total Length of pipe - 52”
+24”
+52-5/16”
+52-5/16”
+24”
+Module Bottom Plate 42.5”
+
+Wall ModuLe 1 - Breaker Panel Wall module - CAD File
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+6’ to top of breaker panel
+16” sticking out above panel. Total Length of pipe - 52”
+36”
+Strap Pipe to top blocking
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left Stud Detail
+¾” holes
+Left Stud
+6” in OC
+
+Wall ModuLes 1-69
+Taken to a new document
+
+Stud spacing - Understanding ‘Off Center’
+SALIENT POINTS
+To make build easy - keep blocking the same length - 14”
+OSE/OBI is not ‘on center’ for studs, but the cavities remain 14” in most places
+
+PRACTICE
+To mark stud location - it’s easiest to mark 15.5” from edge on each side
+
+16” OC
+
+16” OC
+
+16” OC
+
+14”
+15.5”
+INDUSTRY STANDARD -  STUD SPACING AND CAVITY SPACING ARE CONSISTENT
+ose/obi - cavity spacing is consistent
+14”
+14”
+14.5”
+14.5”
+14.5”
+15.5”
+48”
+48”
+
+Stud marking - Understanding how to align studs
+SALIENT POINTS
+Use a speed square to mark locations of studs
+Use 2 3-⅛” screws
+Use
+
+PRACTICE
+To mark stud location - it’s easiest to mark 15.5” from edge on each side
+Mark with tape measure
+Draw line with speed square
+When assembling frame - the line should be on the stud side so that the stud edge is lined up exactly with line
+Screw in from top side using [2] 3-⅛” T-25 Torx drive construction screws
+14”
+15.5”
+ose/obi - cavity spacing is consistent
+14”
+14”
+15.5”
+48”
+Stud side
+Top side
+
+Right Wall
+
+Wall module prep and build prep
+MATERIALS PREP
+[1] Cut all edges of all exterior ply except carport
+[1] Cut all flooring - 8” strips
+[1] Precut all 2nd FLoor Platform joists to length
+
+TASKS
+Foundation - clear forms
+Foundatink - relief cut
+Foundation - level around floor with tiller and rakes, add insulation
+
+
+93” 2x6
+GET TOOLS AND MATERIALS
+4” foam brushes - menards
+Concrete Sealer - 2 gal
+1.5” PVC conduit 
+Rakes - foundation level  - HF
+Tarpaper for foundation cover - got 2 rolls
+Clamps for ripping plywood - holding OSB - HF
+3 more hammer staplers HF
+3 sharp scissors for housewrap HF
+
+
+PREP
+Sawhorses - 
+2 large tables - for 4 panels at a time
+1 large table - 
+Covered Structure  - need it for rain
+Cameras
+Water
+
+Cut 3 Stair Runners
+Post-Foundation Parallel Tasking: Structure + Electrical
+Cut 32 Blocking for 2nd Floor Platform
+Foundation Insulation
+Concrete Sealer Satin
+Staple Sealer to Foundation Boards
+Remove Forms
+Cut Station - Framing for Walls
+Make Heat Pump Hanger
+Cut and Paint Floor Planks
+Cut 2 Ceiling Panels in half, [1] 6’
+Cut Midband and Top Band siding to Size
+Precut HouseWrap - 48 Pieces
+Panel 49
+Panel 50
+Cut 48 Utility Channel Strips
+Cut 2 Roof Insul Panels in half
+Cut 2 Roof OSB Panels in half
+Till and Level for Insulation
+Pre-finish Select Interior abd Exterior Wall Panels
+Cut Carport Siding to Size
+Relief Joint + Air Compressor Blow Clean Foundation
+Assembly Station for Walls
+1
+2
+Cut 2nd Story Joists to Length
+4
+5
+7
+6
+8
+3
+Cut and Stain Every Side of 15  Stair Treads
+10
+11
+9
+Number Mark Tops of 19 of them at 4 and 8, 
+
+2nd Story Floor Build Procedure - New Document
+
+Cut List, ¾” Plywood:
+[3] 4’ long x4’
+[1] 48.75” x 4’
+[1] 72.75’ long x 4’
+[1] 8’ long,  5.5”
+[1] 22.5” x 5.5”
+72.75” long
+48.75” long
+4’ long
+4’ long
+4’ long
+
+House Wrap Cut List
+House Wrap :  total - [44] door modules don’t need it
+[21] 9’ wide -  62”
+[23] 10’ wide - 62”
+Use scraps for door modules - no need to use whole piece
+48”+5.5*2+1.5*2 =62” 
+Utility Channel Cut List - white beadboard
+
+[?] 1st floor - from new pieces. Some panels don’t have electrical, so channel should not be raised, just flat on panel
+[?] 2nd floor- note some panels don’t have channel at all
+
+Plywood Cut List
+[?] 1st floor - from new pieces. Some panels don’t have electrical, so channel should not be raised, just flat on panel
+[?] 2nd floor- note some panels don’t have channel at all
+
+
+Extreme Manufacturing Design Principles
+Why
+Time matters.  Build time is a critical factor that determines whether someone else can replicate something, vs. it taking it so much time that it is not practical for most people.
+Quality matters. Only the highest quality will do. This includes safety, product performance, and user experience. By large-scale, collaborative, open  design, we can attain the quality necessary for distributed market substitution.
+Livelihood matters. We design everything for mass creation of right livelihoods, so that people are liberated from meaningless toil.
+Collaborative creation of genius. Move beyond exclusivity and bring everyone up to a higher level of performance. Use swarms. Include everyone. Provide opportunity to get involved. Eliminate paywalls for information. 
+Making things easy allows access to more people. This is good for inclusive design, leading to collaborative creation of genius.
+Making things easy reduces danger and fatigue. This makes life easy, even saves lives.
+Refined procedures and not obvious and are derived only after significant, specific experience. Refined procedures must be developed intentionally, and this is especially true with our non-standard swarm build technique. This is where separation between architect and builder (builder figures out their own procedures) is rarely optimal - and increases build cost. Many times, people don’t question effectiveness/efficiency of a build process - because they are not aware of drastic improvements that can be made. Drastic improvements can be made all the time - until full automation is achieved.
+How
+Design out Linear Processes. Design the build process to avoid linear build process - ie, steps where the next step depends on completion of the prior step. Allow for maximum simultaneous build. This allows for drastic reduction of build time with a large swarm of people.
+Module-Based Design. Design your product to consist of modules, like legos, that can be built independently of one another.
+Simplicity. Design for the simplest possible build process, so that more people can do it. This starts with simple design. Einstein said, ““Everything should be made as simple as possible, but no simpler.”
+Pre-assemble comfortably as much as possible. Whenever possible, premark and assemble things before mounting in final artifact. For example, premark joist locations  on the ground and attach joist hangers, so you don’t have to mark/attach  at height where the danger of falling from a ladder exists. Reserve working at height or in an uncomfortable position whenever possible. This can make the build easier and faster. If it takes longer to work comfortably, then weigh that against other factors such as comfort or risk.
+Develop specific, refined build procedures and make sure builders do not invent their own techniques. Do not leave any details to the builder! Unless builder was involved in the design or has experience with the OSE/OBI system  - the builder will make wrong assumptions of what is best. Effective building opens up time for feedback - which should be collected  by the build organizer and included in the next iteration if it works.
+
+ Wall Module Collaborative Guide
+Why
+There are 69 wall modules. Each takes about 4 hours to complete for thorough detail. One person could thus do it in about 7 weeks of work. Or, 69 people could do this in an afternoon and still have an extended pool party afterwards before it got dark. Working together, the workload could be reduced significantly.
+Sufficient work must happen. For people to sign up, the product must be significant. That means, we need to contribute sufficient work up front to make it happen. Open source hardware communities are still trying to solve for people showing up - and most communities do not appear to understand that this is a central question.
+How
+Download SweetHome3D source. The technical model is found here. 
+Examine wall numbering. From 1-69. Pick one, and put your name on it at Role Allocation, and  linked your name to your work log.
+Organize. Extract individual wall modules from SweetHome3D CAD file. Post modules, named Wall Module 1-69, at the Sweet Home 3D Part Library for the Seed Eco-Home 2. 
+Create a Cheatsheet. Use this template: parts, cut list, procedure. Start with Parts, Tools, Cut List.
+Publish. Publish your results under the corresponding entry of part library.
+Complete CAD in FreeCAD. Port from SweetHome to FreeCAD, or redo from scratch in FreeCAD. Add to the FreeCAD Part Library for the Seed Eco-Home 2.
+Add Electrical and Plumbing. See power outlets locations for 1st floor and 2nd floor.
+Communicate. On OSE Workshops FB page under the House Wall Modules Collaborative Design Guide thread. Or  Slack.

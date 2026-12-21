@@ -1,0 +1,32 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vThkUsMo8o9esiqqG3R_EZrDsgwHREsILb9GrfuXE5pfLfK358Im7Zk6-0kDMcS_3UIBvaU9Kj8vzEV/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Inverter_Requirements_+_Value_Proposition
+
+## slide 1
+Open Source Inverter
+
+Ideally we would omit the transistor driver
+
+g
+
+Arduino Mega
+
+Transistor Driver
+
+Terminal Block
+
+1-n long terminal
+
+Power Module 1
+
+Power Module 2
+
+Power Module n
+
+….
+
+Power In Terminal Block for 14 ga, 6 ga, up to 4/0 wire
+
+LCD or touchscreen interface
+
+Either one signal is split with transistor driver, or multiple Arduino channels are used for the different power stages without the transistor driver to simplify design

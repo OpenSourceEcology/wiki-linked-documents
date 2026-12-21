@@ -1,0 +1,72 @@
+Title: LifeTrac 6 Review Checklist
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdHJvVFZjR2FJd2tCVmNtc09RXzc5Rnc
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_-_Controller_-_Development_Board; https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Controller_-_Development_Board; https://wiki.opensourceecology.org/wiki/LifeTrac_6; https://wiki.opensourceecology.org/wiki/LifeTrac_6_Master_Review_Checklist; https://wiki.opensourceecology.org/wiki/Master_Quality_Control_Checklist
+
+## sheet: Sheet1
+	Link	Protocol	Date	Approved: Yes/No	Notes and Issues
+Documentation
+Are modules posted on Dozuki?			There is no content, just placeholders.
+Are Dozuki standards being followed?	http://opensourceecology.org/wiki/Dozuki_Documentation_Standards
+Design - Approved?
+Bobcat Standard Quick Attach			no	Complexity of design. Revert to simple quick attach with a latch and no screw mechanism but simple push/pull.
+Loader Arms		41527.0	no	Cylinder mounting.
+Cab Frame		41527.0
+Articulating Pivot		41527.0	no	Still needs proper mounting of turning cylinder.
+Power Module		41527.0	no	2 need to be built or 1 built and second hung if no time
+Rear Ground Hugging Pivot/Rear Axle		41527.0	yes	Welding is a solution, but not welding would be good. Done.
+Quick Attach Wheel Mounts		41527.0	Assess parts - ready for work instructions. Materials?
+Wheel Hubs		41527.0	Find from Jason Fuston - can he do cut?
+Hand Controls		41527.0	?
+Hydraulic Schematics		41527.0	Design detail required. Allow for parallel and series operation.
+Electric Integration/Throttle Cable		41527.0	Starter switch in cab.
+3 Point Hitch		41527.0	yes	Forget for now.
+Seat Assembly		41527.0	?
+Design For Fabrication Review	41527.0	no	make bottom of 2 frames level so machine can be built on the ground and then wheels can be inserted underneath
+Structural Review	41527.0	no	bring top power cube 4x4 (pivot attachment) forward 4 inches, and likewise the top 4x4 on front section forward for added stability
+Scalability Review	41527.0	to make rear scalable to 2 power cubes, recess bolts so 4x4s will be flat against one another
+Calculations
+curl cylinder	no	verify curling force of existing system to make sure we know what we are doing
+main cylinder	no
+weight
+cost
+angle of groundhug pivot	show angle
+bending angle	show bend angle
+Work Instructions - Approved?
+Bobcat Standard Quick Attach			no	probably need round stock
+Loader Arms
+Cab Frame
+Articulating Pivot			need 3" shaft
+Power Module
+Rear Ground Hugging Pivot/Rear Axle			need 3" shafts
+Quick Attach Wheel Mounts	https://docs.google.com/a/opensourceecology.org/presentation/d/1DN5EjAvxotnZWEcKP7_OJuLKQDOTCZZrk-CnwzV9_io/edit#slide=id.g1026cd926_059			no	need 1-7/8" shaft
+Wheel Hubs
+Hand Controls
+Hydraulic Schematics
+Electric Integration			no	need switch extender
+Seat Assembly
+Video Prep
+3D laser cut scale model
+scale model build instructional	work with Resistor hackerspace to get it shipped
+shot list / script	work with procedures to identify key shots
+Are all Materials on site?
+Bobcat Standard Quick Attach	no	need springs
+Loader Arms
+Cab Frame	no	need expanded metal mesh
+Articulating Pivot
+Power Module
+Rear Ground Hugging Pivot/Rear Axle
+Quick Attach Wheel Mounts
+Wheel Hubs	no	When ordered?
+Hand Controls
+Hydraulic Schematics
+Electric Integration
+Seat Assembly
+Bolts?
+Hydraulics?
+Workshop
+Have workshop tools been inventoried?			Do we have all the required tools?
+Have tools been maintained/fixed?			no	Mag drills. Coordinate with Sweiger. Link to the Mag Drill Source.
+Are consumables available (bandsaw blade, annular cutters, cutting wheels, welding supply, etc)?
+Has tool control been established?			When?
+Is safety equipment available and safety equipment in place (first aid, fire extinguishers)?
+Are 6 welders in working shape?

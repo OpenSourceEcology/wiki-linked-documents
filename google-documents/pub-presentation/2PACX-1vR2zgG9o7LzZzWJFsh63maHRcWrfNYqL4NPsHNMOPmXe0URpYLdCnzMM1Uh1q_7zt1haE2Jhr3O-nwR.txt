@@ -1,0 +1,186 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR2zgG9o7LzZzWJFsh63maHRcWrfNYqL4NPsHNMOPmXe0URpYLdCnzMM1Uh1q_7zt1haE2Jhr3O-nwR/pub
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_v17.08
+
+## slide 1
+CEB Press v16.09
+
+Design Improvements:
+Shorter vertical height of guide bars
+Simplified attachment of guide bars to drawer top
+Remove soil blocks
+3D printed bushings for guide bars
+Guide bar system that allows drawer to be removed without removing the hopper
+
+Future Improvements:
+Open source hydraulic cylinder with 3D printed rubber seals
+Use Ninjaflex?
+Controller code optimization
+Visually programmed sequence
+
+## slide 2
+Machine
+
+Jozef
+
+Roberto #6
+
+Abe #4
+
+Antonio
+
+Aljejandro
+
+Israel #1
+
+Ayo #7
+
+Emmanouil #3
+
+Christian #2
+
+Will - #5
+
+Dixon
+
+## slide 3
+Extracting a Sketch from a Face of A Dumb Object
+
+1. Go to Draft Workbench
+2. Press  Downgrade (it is a downwards arrow) in Draft Workbench. This simplifies the solid objects to Faces
+3. From Face, select face, and use Sketcher to Extract Geometries from face.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. On the left you will find all the Faces. Scroll on them to find which one is the one that you want to simplify more and select it.
+4. With that Face selected Press the Downgrade again. It will simplify that Face to Wire
+5. Select the Wire that interests you and press the “Draft to Sketch” command.
+
+## slide 4
+Hole Size Discrepancies
+
+1. Is this a feature of the design or is this a bug in FreeCAD?
+2.
+
+## slide 5
+Procedure for Sprint                                                      vs                             Alternative procedure  in a constrained Assembly
+
+1. Download CEB Press FreeCAD file
+2. Extract the part (copy and paste)
+a. Do not move the part, so it will retain correct position when merged back into the final assembly
+3. Make changes in the part
+4. Save part - Save individual file on your log
+5. Merge into CEB Final Assembly
+a. Just before uploading into Final Assembly, check that you have the latest version
+6. Compress and upload Final Assembly to the wiki
+a. Add the individual file to CEB Press Part Library
+7. Extract DXF file for CNC cutting from the FreeCAD file
+8. Save the DXF to your log and to CEB Press Part Library
+
+1. Download the CEB CAD Assembly Constrained file
+2. Download the part/module/subassembly  from the Part Library
+3. Make changes to the part. No worries about its location. Ideally each part should be designed in the origin, where symmetries are easily aplpied
+4. Save part - Upload individual file to the Parts Library
+5. Press the “Update parts imported in the assemby” from the “Assembly 2” workbench in Freecad. Ignore any error messages of not finding other imported parts, but update the location of the edited part that you download earlier.
+6. Save the CEB CAD Assembly Constrained file as well and upload it back to the wiki. 7. In case the edited part belongs to a module, and that module belongs a subassembly, all the above hierarchy should be updated.
+8. Same as left column for DXF files.   In case of a totally new part, plz constrain the part to the hierachy above. A part is considered fully constrained when the command “Animate Degrees of freedom” under “Assembly 2” workbench shows no movable items.
+In objects with Planes. usually 3 constraints are needed. In objects with circles, usually only 1 circularEdge constraint is needed, plus changing the “lock rotation” property of the constraint to “True”
+
+## slide 6
+Procedure for Sprint
+
+1. Download FreeCAD file
+2. Extract the drawer (delete everything else)
+3. Create a CEB Press Part Library
+a. Drawer, Frame, Hopper, Legs and Feet, Main Cylinder, Secondary Cylinder, Controller, Solenoid Valve
+4. Generate new DXF - single one
+5. Organize CEB Press Part Library  - by updating the DXF  of overall
+a. Use 4x8 sheet for OSE CNC Torch
+
+## slide 7
+Change 1 - Move Rod Holes Down as far as possible
+
+## slide 8
+Change 2 - Add Rods
+
+Length of rods:
+1. Side by the cylinder -
+2. Side opposite cylinder side -
+
+## slide 9
+Change 3 - Design rod holder
+1” brass bushing + 3D printed holder
+
+1. Hole for 1” bushing
+2. Fits 1” brass bushing - this one
+3. 1” bushing holds 1” steel guide rod
+4. 4 of these total, just like in current machine
+5. 3D printed plastic holder
+6. Steel plate on top of plastic 3Dd print
+7. ¾” bolt for attachment
+
+Spacers can be added on the bottom to get height adjustment. Adjustable laterally by ⅛”.
+
+Steel plate
+
+## slide 10
+Change 4 - Shorten reinforcement bar
+
+## slide 11
+Change 4b - Modify the large plate by moving the rectangular hole inwards
+
+## slide 12
+Change 5 -Get rid of hole in cover of drawer
+
+Indent edge ½” for poka-yoke
+
+## slide 13
+Change 6 -Get rid of 8 holes in drawer sides, , add a 3” hole, notch out cylinder side, add to hood side
+
+Indent edge ½” for poka-yoke
+
+## slide 14
+Change 7 -Get rid of soil blocks
+
+Get rid of 1 on each side.
+
+Procedure for getting rid of features, such as the soil block, but could apply to others.
+
+## slide 15
+Frame Parts - Nested Half Inch
+
+## slide 16
+Frame Parts - Nested Half 2 Inch
+
+## slide 17
+Half Inch Parts
+
+## slide 18
+Half Inch Parts 2
+
+## slide 19
+Filament Maker Sprint
+
+1. Take full CAD
+2. Label All Parts with bubbles - reconcile with Master Index
+3. Create a realtime Completion Narrative around FreeCAD
+a. Analyze FreeCAD for missing parts
+b. Other people pick up creation of missing parts
+c. Continue through the FreeCAD narrative
+4. Anyone completing parts:
+a. Generates CAD file
+b. Fills in Master Index with part
+c. Adds sourcing or file link to part in Master Index
+5. End state - a Master Index that is complete upon part analysis

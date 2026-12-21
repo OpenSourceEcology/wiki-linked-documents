@@ -1,0 +1,99 @@
+Title: CEB Press Review
+Source: https://docs.google.com/presentation/d/166kaHpEmVbzC5y4SxjhLR_-oSndciWbsiF0khNMtZtA
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_Review
+
+CEB Press Review
+Overview: A comprehensive review process focuses on technology review based on the current design - CEB 6 - latest version is from April, 2015. . FreeCAD Download of CEB Press - includes grouping into modules. Raw STEP File of CEB Press. Alibre Design File - to be uploaded.
+Evaluation Points of Design
+Sufficiency Criteria
+Machine Evolution
+Functionality Issues
+known bugs
+Simplification of fabrication procedure
+Simplification of design for the required performance
+Reduction in parts count
+Reduction in parts diversity
+Sourcing issues
+Data collection
+
+
+
+
+Rear Hopper Supports
+Grate
+Loading Side Table
+Secondary Arm
+Secondary Arm
+Secondary Cylinder
+Leg
+
+Primary Arm
+Soil Deflector
+Ejection Side Table
+Hopper Shaker Assembly
+Hopper Seat
+Hopper
+Control Valve
+Foot
+Front Hopper Supports
+Support Clamps
+Frame
+
+Sufficiency Criteria
+Acceptable design and performance means:
+Blocks of 300 PSI or higher strength are produced. Actual - 700 PSI typical
+Seamless block production under fully automated condition. Actual - current bushing holders tend to block excess soil at exit table, and must be cleaned out periodically - requiring attention of operator.
+Careful quality control procedures are defined for the build, to allow a high level of replicability for a turnkey machine. Actual - detailed quality control and inspection checklists must still be generated.
+Build procedures must have transparent inventory and quality control procedures. Actual - transparent inventory assessment and quality control procedures must be developed.
+Parts sourceability is uniform and reliable. Actual - supply chain issues exist for the main hydraulic cylinder, so backup sources need to be found
+Promotional materials need to be available. Actual - promotional materials still need to be created.
+Metric and manual-build versions must be available. Actual - metric and manual-build versions are yet to be redesigned and documented.
+
+
+
+Machine Evolution
+See Genealogy for major changes. 
+Blocks of 300 PSI or higher strength are produced. Actual - 700 PSI typical
+Seamless block production under fully automated condition. Actual - current bushing holders tend to block excess soil at exit table, and must be cleaned out periodically - requiring attention of operator.
+Careful quality control procedures are defined for the build, to allow a high level of replicability for a turnkey machine. Actual - detailed quality control and inspection checklists must still be generated.
+Build procedures must have transparent inventory and quality control procedures. Actual - transparent inventory assessment and quality control procedures must be developed.
+Parts sourceability is uniform and reliable. Actual - supply chain issues exist for the main hydraulic cylinder, so backup sources need to be found
+Promotional materials need to be available. Actual - promotional materials still need to be created.
+Metric and manual-build versions must be available. Actual - metric and manual-build versions are yet to be redesigned and documented.
+
+
+
+Functionality Issues
+Press Type
+The press is a vertical pressing machine, which increases the machine height.
+Use Conditions
+Loading hopper with tractor, using a soil pulverizer on the front loader of machine
+In case where soil was too wet after rain, and large clods always formed, hopper can be taken off if many people are available to load machine by hand
+Soil Quality
+High quality, finely pulverized soil creates no problems for flow in hopper.
+Soil with clods means that the grate has to be cleaned every loader dump
+Wet soil means that hopper clogs on a regular basis and has to be poked constantly through the grate
+Moving
+Machine must currently be moved into place using tractor forks. A skid or trailer may be desirable for certain situations.
+
+Known Bugs
+Machine runs at 6 full bricks per minute and 9 half-bricks per minute at 14 gpm, which is using one Power Cube, or half the rated speed. After a speed of about 8 bricks per minute, the solenoid tends to lock up, even though solenoid is rated for 30 gpm. 
+Pressing rate calculations are missing, and are needed to optimize pressing sequence for sequential vs. parallel cylinder motion
+Speed of secondary cylinder is too high at full power, and a code-based solution needs to be implemented to minimize bypassing through its pressure relief
+Shaker and flexible hopper mounting needs to be optimized for the appropriate level of shaking
+Pressure sensor adjustment is overly sensitive
+Code must be modified for high sensitivity, pauses can be applied, or a different pressure sensor must be used
+Small flow of soil around soil barrier inside the frame makes soil pile up over time at the base of machine
+Tolerance of soil barrier must be tightened and any gap must be
+Rapid on-off turn on means that hoses flex. Hoses are exposed and tend to rub, and therefore break over time
+Effective hose protection must be employed by improved routing or fastening
+Challenge: this is not easy if the hoses are quick-connected to an external power source. Careful attention must be given to this.
+There are software issues where height adjustment of block jumps from thin blocks straight to full size bricks, with no medium block size
+Hopper geometry can still be optimized for angle and improvement of soil deflector size and aperture size.
+Bushing holder design must be simplified to tubing instead of cutouts
+Suggestions
+A mirror may be useful on top of the machine to see how much soil is left in hopper
+
+
+Suggesions
+A mirror may be useful on top of the machine to see how much soil is left in hopper

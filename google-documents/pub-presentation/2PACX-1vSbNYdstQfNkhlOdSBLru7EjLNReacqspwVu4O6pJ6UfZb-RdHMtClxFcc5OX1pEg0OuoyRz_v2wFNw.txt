@@ -1,0 +1,188 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSbNYdstQfNkhlOdSBLru7EjLNReacqspwVu4O6pJ6UfZb-RdHMtClxFcc5OX1pEg0OuoyRz_v2wFNw/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_3D_Printer_Extruder_Design
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+3D Printer Extruder Design
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+3D Printer Extruder Design  - Table of Contents 1
+
+Summary  – How to design an optimal extruder – the heart of a 3D printer. Optimized design for filament access and short filament path, and scalable heater blocks. Simple extruder. Non-threaded heat breaks and nozzles for advanced design. Why nobody does this. Material deposition rates. Applications – If we build a large printer, we may want to design our own extruder because the available ones are not big enough and they have parts that cost $100 for a 25 cent piece of machined aluminum. If we understand how to design an extruder, we can build one at low cost. We can also design different extruders for specific applications. For example, there is currently no commercially available 2.85 mm extruder for printing soft rubber.
+
+1. Filament Extruder Design
+1.1. General Design features
+1.2. Direct drive vs Indirect drive (Bowden)
+1.3. Pellet-based extruders and extension to filament making
+1.3.1. The Trash Extruder for 3D Printing
+1.4. Other extruders: metal, paste, ceramic paste
+2. Principles and Design Concepts
+2.1. How it works
+2.2. Why it works
+2.3. The Open Source Wire Feeder: - plastic, wire, etc.
+2.4. Composite extrusion: wire or fiber embedding in plastic
+2.5. Clamped vs screwed extruder design
+2.6. Short feed distance - going neckless
+2.7. Scalability of heater, filament, and drive
+3. Components of a plastic extruder
+3.1. Stepper motors
+3.2. Gearing and pushing force requirements
+3.3. Drive gear and drive mechanism
+3.4. Heat Sink
+3.5. Heat Break
+3.6. Heater block
+4. Scalability
+
+## slide 3
+3D Printer Extruder Design  - Table of Contents 2
+
+4. Scalability
+a. Multiple blocks
+b. Multiple heater elements with single block
+c. Larger filament size from the open source filament maker
+d. Cooling
+e. Heating and heat loss calculations
+i. Conduction in metal and between metal-air
+ii. Convection
+iii. Radiation
+5. Designing an Optimal Plastic Extruder
+a. Optimal Design Checklist
+b. Choosing Stepper motors
+c. Wire/filament feeder
+i. Drive gear for metal and plastic
+ii.  size and shape of drive wheels
+iii. 1 or 2-sided drive
+iv. Other applications: Welding and alloying
+d. Heat sink design
+e. Heat break design
+f. Heater block design
+g. Heat block insulation
+h. Nozzle design
+i. Thermistor design
+j. Marlin configuration for the heating system
+k. Carriage mounting
+l. OSE Extruder Part Library
+m. Performing basic calculations
+n. Thermal Design Workbench in FreeCAD
+
+## slide 4
+3D Printer Extruder Design  - Table of Contents 3
+
+4. Scalability
+a. Multiple blocks
+b. Multiple heater elements with single block
+c. Larger filament size from the open source filament maker
+d. Part Cooling
+e. Heating and heat loss calculations
+i. Conduction in metal and between metal-air
+ii. Convection
+iii. Radiation
+5. Designing an Optimal Plastic Extruder
+a. Optimal Design Checklist - Design Rationale
+b. Choosing Stepper motors
+c. Drive gear size and shape
+d. 1 or 2-sided drive
+e. Heat sink design
+f. Heat break design
+g. Heater block design
+h. Heat block insulation
+i. Nozzle design
+j. Thermistor design
+k. Marlin configuration for the heating system
+l. Carriage mounting
+m. OSE Extruder Part Library in FreeCAD
+n. Performing basic calculations
+o. Thermal Design Workbench in FreeCAD
+6. Designing an Optimal Plastic Filament Maker Extruder
+a. Simple Extruder
+b. Shredding - the open source hydraulic shredder
+i. Comparison to electric shredders and slow shredders
+ii. Particle size
+c. Auger size and drive; temperature lockout; breaker plate
+d. Designing and sourcing heater elements
+e. Overall thermal design: hot and cold parts
+f. Product Ecology: Heater control with the RAMPS Universal Controller
+g. Material feed and Hopper
+h. Puller  and Winder
+
+## slide 5
+3D Printer Extruder Design  - Table of Contents 4
+
+4. Building a 3D Printer Extruder
+a. William :
+i. Milling and drilling small  aluminum with the D3D CNC Circuit Mill
+b. Fasteners used
+c. Mounting on a carriage
+d. Wiring considerations
+e. General workflow - 3D printing, milling, drilling, fasteners, electrical components
+f. Wiring to the RAMPS controller
+g. Overall build checklist - testing and building steps
+h. Quality Control - critical points
+5. Testing
+a. Retraction testing protocol
+b. Determining the heating limit
+c. Feed rate testing
+i. How to determine as a function of heating power
+ii. Filament speed: limits before backing up
+iii. Dependence on nozzle size
+d.
+e. Steps/mm testing
+f. Testing nozzle with flexible materials
+
+## slide 6
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 7
+1. The Trash Extruder
+By Sam Smith
+
+This is the most potentiallly economically significant open source trash  https://hackaday.com/2019/06/19/trash-printer-directly-uses-recycled-plastics/

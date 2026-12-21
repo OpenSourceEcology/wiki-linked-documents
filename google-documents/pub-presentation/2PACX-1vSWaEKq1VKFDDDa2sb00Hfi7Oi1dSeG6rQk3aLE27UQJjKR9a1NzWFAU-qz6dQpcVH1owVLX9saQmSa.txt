@@ -1,0 +1,113 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSWaEKq1VKFDDDa2sb00Hfi7Oi1dSeG6rQk3aLE27UQJjKR9a1NzWFAU-qz6dQpcVH1owVLX9saQmSa/pub
+Linked from: https://wiki.opensourceecology.org/wiki/May_2018
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue May 29, 2018
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. 15 min - Workbench Review + New Extruder + FreeCAD 16 + Github + Nutz + Critical Path + Recyclebot
+b. 10 min Michael - Wiki and Video Conferencing
+c. 15 min Abe - Power Cube continued
+d. 15 min Ruslan
+e. 5 min - takacs D3D OH build updates
+f. 5 min Wrap-Up
+
+2. Task Allocation
+a. Note taker
+b. Meeting Maintainer
+i. Embed meeting on Dev Team Log, including YT, notes, and edit link
+ii. Insert current Effort Graph
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 month
+v. Assign Roles and Introduce the meeting
+
+## slide 2
+Notes
+
+Titan Aero extruder nozzles
+FreeCAD versions and workflow concerns
+Wiki limited to 1MB file uploads (space limitiations in cloud) use github
+Hazelnut growth in 2nd year
+Wiki updates https security and better password requirements added
+Jitsi WebRTC and other distributed vs server-client routed video bridges
+PowerCube adjustments needed to engine model, more pipe parts done
+Libre Solar charge controllers
+Martin, Oliver - working on LibraSolar
+Achmed on VAWT.
+
+## slide 3
+Questions?
+
+## slide 4
+Workbench Design in FreeCAD in 4 Steps
+
+1. Start by going into Mod and observing what happens in D3D Workbench
+2. See minimalistic workbench by Stephen - https://github.com/skaiser/FreeCAD_Workbench_Starter
+3. Steps to experiment with when creating workbenches:
+1. First step - just use FreeCAD without command line, using existing functions
+Python console automatically creates commands there
+Go to View->Panels->Python Console
+2. Do a FreeCAD console command
+3. Do a macro to do the same thing
+4. Write a Python module
+5. When finished testing, put the code into workbench
+
+## slide 5
+Titan Aero Volcano 8 mm Sensing Extruder
+Prusa i3 MK2 8mm
+
+Link
+
+Link
+
+Note: Titan Aero Extruder can be 3D printed except for the aluminum parts.
+
+## slide 6
+Dev Narrative
+
+## slide 7
+Power Cube - Abe Log
+
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd
+
+http://opensourceecology.org/wiki/Power_Cube_v17.11
+
+Multiple changes to PCv17.11 need to be manually added to PCv18.01 including engine dimension corrections requiring a larger frame.
+
+engine model dimensions appear further off in some dimensions than others.
+~1/16” accuracy needed to align parts from CNC cutting? -Yes
+
+## slide 8
+Ruslan
+
+https://github.com/CollectiveOpenSourceHardware/LibreSolarBox
+
+## slide 9
+D3D OHIO - Takacs Log
+
+Busy with work and life, getting some sewer lift stations commissioned!
+Starting to build the frame!
+All axis assym. And belts routed.
+Frame stuck together well from CAD cuts, axis fits.
+Have an Idea for axis mounts to PVC - would be another print though.
+Electronics riging -
+I have the heated bed setup, bed under the metal plate
+Getting the Prusa I3 MK2 extruder printed - Airwolf 3d is up and running but mark 8 is jammed - going to try reprint as soon as I can - If I can’t this week, will get from a buddy.
+Prusa i3 MK 2 extruder - collaborate with Michael and Marcin.
+Short idler
+
+## slide 10
+Michael Altfield Log
+
+Finished Wiki Migration
+Christian - Wiki Kiwix/Zim Offline Archive
+Christian - OSE Linux Persistence
+
+Marcin’s OSE Keepass setup
+Marcin’s backups of essential keys
+Janus POC
+Jellybox 3d printer build
+Hazelnut rabbit protection

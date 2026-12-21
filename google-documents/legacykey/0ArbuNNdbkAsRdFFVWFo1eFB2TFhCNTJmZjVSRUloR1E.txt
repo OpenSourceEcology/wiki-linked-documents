@@ -1,0 +1,83 @@
+Title: Dwiel House Heat Loss
+Source: https://spreadsheets.google.com/ccc?key=0ArbuNNdbkAsRdFFVWFo1eFB2TFhCNTJmZjVSRUloR1E
+Linked from: https://wiki.opensourceecology.org/wiki/Dwiel_House
+
+## sheet: Sheet1
+Name	include	factor	R-Value	dT (C)	Area (ft^2)	hrs/ day	BTU/day	watt hours/day	Area m^2			suns angle in winter	40.0
+Losses				15								loss of afternoon sun	0.8
+Solid Brick Vertical (current)		1.25	6	8.333333333	72		0	0	6.689016			% of solar radiation through window	0.6128355545
+Roof	1.0	1.0	2.7	8.333333333	400.0		53333.36595	15630.46665	37.1612			SGHC	0.7
+Windows (simple)	1.0	1.0	2.7	8.333333333	200	24.0	26666.68297	7815.233324	18.5806			angle of sun mult	1.191753593
+Windows (day)		1.0	3.2	1.333333333	200	14.0	0	0	18.5806			indoor temp	65.0	indoor K	291.4833333
+Windows (night) half wall insulation		1.0	21.2	17	200	10.0	0	0	18.5806			average outdoor temp for 1 day	50.0	outdoor K	283.15
+Windows (night) 3" thick indoor shutters		1.0	6.3	17	200	10.0	0	0	18.5806			dt	15
+Foundation Leak (current)		1.0	2.4	8.333333333	78		0	0	7.246434
+Foundation Leak (air entrained?)		1.5	52.2	8.333333333	153		0	0	14.214159			thickness of wall	24.0
+Foundation Leak (simple fix)		1.5	0.75	8.333333333	39		0	0	3.623217			thickness of inner wall	12.0
+Foundation Leak (double fix wall)		1.0	12.8	8.333333333	39		0	0	3.623217			thickness of insulation	6.0
+Foundation Leak (double fix floor)	1.0	1.0	18.2	8.333333333	114		2254.946434	660.8595652	10.590942			thickness of outer wall	6.0
+Walls (all but South)	1.0	1.0	26.1	8.333333333	1112		15337.94041	4495.106615	103.308136	1
+Walls (South)	1.0	1.0	21.6	8.333333333	146		2433.334821	713.1400408	13.563838	1
+Vertical Pillars (concrete)	1.0	1.0	5.4	8.333333333	64		3383.910115	1250.437332	5.945792	1
+Vertical Pillars (concrete).2	1.0	1.0	8.4	8.333333333	64		1860.09966	803.8525705	5.945792	1
+Vertical Pillars (concrete).3	1.0	1.0	11.4	8.333333333	64		1138.294707	592.3124204	5.945792	1
+Vertical Pillars (concrete).4	1.0	1.0	14.4	8.333333333	64		717.2418179	468.9139995	5.945792	1		cubic feet of rice hulls walls	1258
+Vertical Pillars (concrete).5	1.0	1.0	17.4	8.333333333	64		441.3795803	388.0667582	5.945792	1		cubic feet of rice hulls ceiling	800
+Vertical Pillars (concrete).6	1.0	1.0	20.4	8.333333333	64		246.6532949	330.9981173	5.945792	1		cubic feet of rice hulls total	2058
+Vertical Pillars (concrete).7	1.0	1.0	23.4	8.333333333	64		101.8568262	288.5624612	5.945792	1		cost of rice hulls per cubic foot	0.16
+Vertical Pillars (concrete).8	1.0	1.0	26.4	8.333333333	64		-10.0313541	255.7712724	5.945792	1			329.28
+Vertical Pillars (concrete).9		1.0	29.4	8.333333333	64		0	0	5.945792	1
+Vertical Pillars (concrete) -	1.0	1.0	26.1	8.333333333	64		882.7591605	258.7111721	5.945792	1
+Bond Beam (concrete)		1.0	24.0	8.333333333	1152		0	0	107.024256
+Vertical Pillars (wood)		1.0	29.4	8.333333333	100		0	0	9.2903
+Bond Beam (wood)		1.0	32.6	8.333333333	102		0	0	9.476106			days	1.0
+Glass Door Threshold		1.0	1.4	8.333333333	6.0		0	0	0.557418
+Kitchen Door Threshold		1.0	1.4	8.333333333	6.0		0	0	0.557418			southern glass m^2	14.8644864
+Glass Door Threshold (6in wood)	1.0	1.0	9.8	8.333333333	6		220.4082981	64.59529584	0.557418			average kwh/m^2/day	2500.0
+Kitchen Door Threshold (6in wood)	1.0	1.0	9.8	8.333333333	6		220.4082981	64.59529584	0.557418
+2nd Story Bond Beam?							0	0	0			southern glass
+Walls One Layer		1.0	19.5	8.333333333	1258		0	0	116.871974			1st floor	70.25
+Floor	1.0	1.0	21	5.555555556	400.0		4571.431367	1339.754284	37.1612	btu/hour		over greenhouse	29.16666667
+Floor		1.0		10.0	400.0		0	0	37.1612	0		bedroom	31.5
+Door West	1.0	1.0	2.8125	8.333333333	16.25		2080.001272	609.5881993	1.50967375
+Door South		1.0	2.8	8.333333333	144		0	0	13.378032
+Concrete Pillars		1.0	12.96	8.333333333	144		0	0	13.378032
+Concrete Pillars		1.0	18	1.333333333	144		0	0	13.378032
+		1.0	1.5	11.11111111	400.0		0	0	37.1612	0
+		1.0	6.0	70.0	100.0		0	0	9.2903			square feet of south glass	160
+		1.0	40.0	20.0	1.0		0	0	0.092903			square meters	14.8644864
+Radiant	include	factor	emissivity	-	Area (ft^2)							non-south glass	40.0
+South Glass	1.0	1.0	0.11		200		312.7074449	91.6455056				square feet all house	200
+						total	115310.6319	33794.21033
+Gains
+1 Human Body	1.0						7200
+1 hour cooking	1.0						5000
+200W average electric load	1.0						16000
+Sun							64825.43347	18998.45918	0
+						total	93025.43347	27263.06336	-17.79470082
+Necessary size of secondary heater						---->	22285.19845	6531.146965	-4.262903428
+Sources of External Energy
+Radiant Floor							288000	0	0
+Extra Capacity						total	265714.8015
+thermal masses (btu | 15 dT)
+	gallons	cubic feet	liters	kg/L	heat capacity J/kg	J/L		Joules / degree	BTU / degree	BTU / 15 F	BTU / 126 F (70 C)	BTU / 110 F(storage at 180F indoor at 70F)
+50 gallon water tank	50.0	6.68405	189.25	1.0	4186.0	4186		792200.5	750.8611964	6257.176636		45885.962
+500 gallon water tank	500.0	66.8405	1892.5	1.0	4186.0	4186		7922005	7508.611964	62571.76636		458859.62
+5000 gallon water tank	5000.0	668.405	18925	1.0	4186.0	4186		79220050	75086.11964	625717.6636		4588596.2
+floor	2992.197844	400	11320	1.9222156	1200.0	2306.65872		26111376.71	24748.80987	206240.0823
+inside wall	9410.46222	1258	35601.4	1.9222156	1200.0	2306.65872		82120279.75	77835.00705	648625.0588
+outside wall	10218.35564	1366	38657.8	1.9222156	1200.0	2306.65872		89170351.47	84517.18572	704309.881
+floor	2992.197844	400	11320	1.9222156	2000.0	3844.4312		43518961.18	41248.01645	343733.4705
+inside wall	9410.46222	1258	35601.4	1.9222156	2000.0	3844.4312		136867132.9	129725.0118	1081041.765
+outside wall	10218.35564	1366	38657.8	1.9222156	2000.0	3844.4312		148617252.4	140861.9762	1173849.802
+deep deep floor	8976.593532	1200.0	33960	1.9222156	2000.0	3844.4312		130556883.6	123744.0494	1031200.411
+wood floor	280.5185479	37.5	1061.25	0.427	2000.0	854		906307.5	859.0137645	7158.448037
+annual heat storage		4000.0	113200	1.9222156	2000.0	3844.4312		435189611.8	412480.1645	3437334.705	28873611.52
+floor	1496.098922	200.0	5660	1.9222156	2000.0	3844.4312		21759480.59	20624.00823	171866.7352
+rice hulls				0.144	2000.0	288
+	r	h			vol	surface side	surface top	surface area	foorprint
+cylinder	8.6	17.2			3996.457714	929.4087706	464.7043853	1394.113156	232.3521927
+	l	w	h		vol			surface area	footprint		number of CEBS	hours of pressing	insulation top/bottom	insulation sides	total insulation	cost
+box	15.0	15	15.0		3375			1350	225		13500	22.5	450	900	1350	2025
+radiant heat transfer through windows
+0.11 * 5.6703*10^-8 (W/m^2) * ((294)^4 - (255)^4)) * 160 square feet * hour in btu

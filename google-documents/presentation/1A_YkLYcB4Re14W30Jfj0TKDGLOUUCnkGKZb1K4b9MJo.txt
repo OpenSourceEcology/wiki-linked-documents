@@ -1,0 +1,100 @@
+Title: 3D Printer Critical QC
+Source: https://docs.google.com/presentation/d/1A_YkLYcB4Re14W30Jfj0TKDGLOUUCnkGKZb1K4b9MJo
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_QC
+
+3D Printer QC 1
+g
+axis
+2-sided push test 1
+check first one side, then the other
+While under 2 lb of friction
+use a force gauge
+
+3D Printer QC 3 - 1
+g
+bed (side view)
+Bed level - bed must be parallel to ground or your table
+bed  (side view)
+of
+ground (reference plane)
+It will print and prints will stick to the bed
+Print will be slanted
+
+3D Printer QC 3 - 2
+g
+Bed - Y axis
+X axis - does not have to be level - you can have a clearly visible slant
+of
+ground (reference plane)
+Extruder Axis - X axis
+
+3D Printer QC 3 - 3
+g
+Bed - Y axis
+Skew needs to be corrected
+Z vertical is not necessary
+of
+ground (reference plane)
+Extruder Axis - X axis
+Bed - Y axis
+Extruder Axis - X axis
+
+3D Printer QC 3 - 4
+g
+Skew needs to be corrected
+Z vertical is not necessary
+of
+ground (reference plane)
+Bed - Y axis
+ Z axis
+
+3D Printer QC 2
+g
+carriage
+bearing
+bearing
+bearing
+bearing
+Carriage closure bolt (M6x18mm)
+Belt cylinder
+clip
+End of belt	
+belt
+Before doing all of this - fix the length of axis (typically by set screws)
+Location of cylinder is by the carriage closure bolt
+Belt is between carriage closure bolt and belt cylinder
+Clip goes on same belt side as cylinder on opposite side of belt cylinder
+Allen key head of m6x18 bolt faces to outside of carriage away from belts
+Belt clamp faces top of carriage with V up so you slip belt down into it
+Push the clamp next to the carriage while you pull the belt end away from the carriage
+While you grab with needle nose pliers and twist with metal of pliers touching against the carriage
+Tension data - after tensioning - make friction under 3 lb
+Too low tension - if you move belt to move carriage, and the belt moves and not the carriage - then it is not tight enough.
+
+Thread belt through carriage piece and end pieces, make sure belt is mounted at steppermotor end, as getting the belt through is easier pre installation of stepper motor.
+Mount folded belt inside belt cylinder and force a set screw with driver inside of the loop of the folded belt, thus wedging it .
+Place clip loosely on opposite side of carriage around both belts that have gone through carriage and press it in upwards from underneath while tensioning the belt with your other hand,mount bolt and tension it to make fixture strong.
+When jerking the nonfixed side of the belt on the side belt cylinder side of the carriage make sure clip is not travelling or shaking upside down before the belt starts rolling, this would mean that the stepper motor output becomes jerky while printing.
+Step by step on how to mount and tension belt.
+carriage
+bearing
+bearing
+bearing
+bearing
+Belt cylinder
+CLIP
+End of belt	
+Carriage closure bolt (M6x18mm)
+
+3D Printer QC 3 - Wiring Guide by John
+g
+Side profile of extruder
+Connect to red heater block
++
+-
++
+-
++
+-
++
+-

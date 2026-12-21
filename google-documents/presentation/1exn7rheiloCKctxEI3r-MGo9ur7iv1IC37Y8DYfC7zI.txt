@@ -1,0 +1,39 @@
+Title: CAD Tutorial
+Source: https://docs.google.com/presentation/d/1exn7rheiloCKctxEI3r-MGo9ur7iv1IC37Y8DYfC7zI
+Linked from: https://wiki.opensourceecology.org/wiki/CAD_Tutorial
+
+Extracting Parts from Sketchup Google Warehouse or Other Repositories
+A wealth of CAD assets already exists in Google Warehouse and other online repositories. For 3D printing prototyping purposes of OSE, parts may be extracted from Google Warehouse or from other 3D printing repositories. In principle, a scale prototype for any GVCS machine can be generated readily by using a combination of OSE Warehouse and other online parts repositories. For extracting specific parts, it is useful to understand how to modify or strip any online file for the specific part of interest - the OSE Chop Shop. This process, if documented, can be scaled to a massive parallel online collaborative effort, greatly enhancing the participative nature of appropriate, technological creation. This instructional is intended to document the ins and outs of how to manipulate files such as Sketchup, STEP, and STL to extract and convert useful parts, with assistance of other open source tools such as FreeCAD, OpenSCAD, Wings 3D, and others.
+
+Sketchup Example: isolate an axle to convert it for 3D Printing
+a scale model of the LayFlat Trailer.
+
+
+
+How to Use Cross-Platform CAD
+Table of Contents
+Overview
+Open Source 3D Warehouse
+Sketchup
+Cloud Collaborative Design
+Cura
+FreeCAD
+LibreCAD
+Blender
+Wings 3D
+OpenSCAD
+Upverter
+Online 3D Viewers
+Sweet Home 3D
+3D Scanning
+Advanced
+Game Engines
+Toolpath Generation
+Robotic Simulations
+
+Overview
+Currently, no all-purpose, open source solution exists for CAD/CAM/CAE. Because of the many different functions/products related to CAD, it is by definition impossible to have an all-in one solution for all types of design/display/collaboration functions related to CAD across all disciplines of design. For this reason, it is useful to consider CAD as a mash-up of individual tools depeding on the purpose required. Purposes can span sectors (mechanical engineering, architecture, electronics, etc) and the numerous workflow phases of a collaborative design/build process. File conversion and interoperability consistent with open source standards is an enabling feature for smooth workflows. A focus on cloud collaboration-enabling tools is central to OSE’s approach and software choices.
+
+OSE’s approach focuses on building upon industry standards. To this end, a powerful feature in OSE’s approach is creating extensive libraries built upon existing designs and existing part files. Various repositories of such files already exist, and using these as building blocks allows OSE to increase its prototyping progress. A useful approach is to build upon and modify existing files if their source is available. For example, an existing file may be modified to convert it to OSE Specifications. 
+
+OSE is building a repository of files usable in its design work. Clear procedures for how to use and modify these files are required to enable OSE efforts to build upon the vast amount of available CAD resources. To this end, we are documenting how this can be done by using commonly available, open source tools which can enable a popular CAD movement to take shape for developing appropriate technology.

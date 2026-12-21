@@ -1,0 +1,59 @@
+Title: Water Elf IoT
+Source: https://docs.google.com/presentation/d/1G8RF9Ws97YCoGPDlwLg8iWW7M2anS3dKX8CWTCusoj4
+Linked from: https://wiki.opensourceecology.org/wiki/Water_Elf_IoT
+
+IoT and Controls: Basic System
+IoT 101 for Anyone to Get Started
+Take an absolute minimum system: 
+Measuring temperature of the heater, house,  greenhouse air + ponds, outside.
+Accessing data on the internet
+User interface: Viewing that information in an attractive display
+Logging that information so that an hourly and yearly view can be seen
+Advanced feature: using wireless sensors
+Off-shelf, reconfigurable, DIY parts. building on Aquaponics Lab IoT system
+Software
+Internet
+HardwareModule
+Internet
+Sensor
+Hardware Modules
+Dashboard
+WiFi Microcontroller
+(ESP 8266)
+Your
+Computer
+Control Dashboard
+
+IoT BOM - Water Elf
+BOM Spreadsheet - Waterelf BOM.ods
+
+How to operate:
+Power and program  via USB
+FTDI programmer connection -
+After programming, wifi controller is independent from a computer; interact with it over wifi
+Sensors connect to the ESP via wires
+Interface online connects to multiple ESPs
+Big boyz are interested in reliability, on the scale of $100k
+This system is $100
+Problem addressed: open interface
+Powerful issue: ESP controls power sockets via transmitter
+Actual build:
+
+Arduino 
+Compatible
+Waterproof Temperature Sensor (to 120C)
+Humidity Sensor
+WiFi Microcontroller
+(ESP 8266)
+Lux
+Sensor
+pH Interface
+Transmitter/
+Receiver
+Programmer cable 
+Power Socket
+by Aquaponics Lab
+
+IoT Install
+Prototype
+Diagram

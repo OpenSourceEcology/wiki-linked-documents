@@ -1,0 +1,422 @@
+Title: OSE Draft Work Proposal
+Source: https://docs.google.com/document/d/1-d49YrHHQkfc9QJA6BxaQDG89-p4-KR6hv8qG0RYUVA
+Linked from: https://wiki.opensourceecology.org/wiki/G_Roques_Log
+
+﻿OSE Work Proposal
+
+
+PROBLEM STATEMENT
+Designing 3D printer variants with pre-designed OSE parts and modules in FreeCAD is time-consuming and cumbersome.
+
+
+SOLUTION
+Develop a FreeCAD workbench to streamline the design of 3D printer variants using pre-designed OSE parts and modules.
+
+
+PROPOSAL
+1. FreeCAD macro for changing the lengths of Universal Axis objects
+   1. Creates a FeaturePython object or Scripted object from UniversalAxisSimple.FCStd file within repository allowing users to interact with object at a high-level and modify custom properties like Length.
+   2. Additional properties can be added to this object in a later phase:
+      1. Axis Orientation
+         1. X, Y, Z
+      2. Motor Orientation / Position
+         1. Left or Right
+      3. Belt Catcher Orientation
+         1. Up or down
+      4. Rod size
+         1. 8mm, 1”, 2”
+2. FreeCAD workbench for assembling multiple Universal Axis objects together
+   1. Initialize workbench repository and codebase
+   2. Add 3 buttons to generate Universal Axis objects in different orientationsI:
+      1. 1) Universal X Axis 2) Universal Y Axis 3) Universal Z Axis
+   3. Need to copy and modify import part functionality in A2plus for our purposes
+   4. Main problem with using A2plus functionality as is:
+      1. Combines parts together removing the ability to manipulate individual pieces like lengths of rods (see below screenshot)
+   5. Prove out “assembling” existing FCStd files into a single document
+
+
+ A2Plus Workbench in FreeCAD demonstrating import part functionality. 
+
+
+
+3. Add Frame button to Workbench
+   1. Why start with frame as opposed to considering D3D Universal configurations first?
+      1. D3D pro configurations have more axes, are more tedious to resize, and will benefit more greatly from automation.
+   2. Generates frame from FCStd file in repository
+   3. Assume X YY ZZ configuration to start
+      1. Clicking Universal Y Axis button will generate 2 objects with default placements
+      2. Allow different configurations at a later phase (e.g. 4 Z axes for > 12” beds or 2 X axes)
+   4. Attach Axes to frame when clicked
+   5. Assume static and fixed frame size
+      1. Allow resizing frame at a later phase
+   6. Assume cubic frame shape
+      1. Allow rectangular shapes in a later phase
+   7. Determine if it makes sense to allow resizing axes individually when attached to cubic frame
+4. Assess progress and determine next steps:
+   1. Enhance Universal Axis object with additional properties
+   2. Design and develop interaction between frame and axes when resizing frame
+   3. Explore workbench interactions with designing D3D Universal (self-supporting 3 axes) configuration
+
+
+
+
+Imported part using A2Plus workbench in FreeCAD
+
+
+EXECUTION
+The above proposal is planned to be carried out over the course of three 2-week sprints. Each sprint will culminate in a sprint demo consisting of a video recording posted on G Roques Log and an email will be sent to relevant stakeholders enursing project meets goals.
+
+
+SPRINT PLANNING
+
+
+Sprint 1 (Mon 1/27/19 - Sun 2/9/19)
+* FreeCAD macro for changing the lengths of Universal Axis objects
+   * Creates new document
+   * Creates a FeaturePython object or Scripted object from UniversalAxisSimple.FCStd file within repository allowing users to interact with object at a high-level and modify custom Length property.
+Sprint 2 (Mon 2/10/19 - Sun 2/23/19)
+* FreeCAD workbench for assembling multiple Universal Axis objects together
+   * Initialize workbench repository and codebase
+   * Add 3 buttons to generate Universal Axis objects in different orientations:
+      * 1) Universal X Axis 2) Universal Y Axis 3) Universal Z Axis
+      * Defaults placement to origin
+   * Need to copy and modify import part functionality in A2plus for our purposes
+   * Prove out “assembling” existing FCStd files into a single document
+Sprint 3 (Mon 2/24/19 - Sun 3/8/19)
+* Add Frame button to Workbench
+   * Generates frame from FCStd file in repository
+   * Assume X YY ZZ configuration to start
+      * Clicking Universal Y Axis button will generate 2 objects with default placements
+   * Attach Axes to frame when clicked
+   * Assume static and fixed frame size
+   * Assume cubic frame shape
+   * Determine if it makes sense to allow resizing axes individually when attached to cubic frame
+
+
+CHALLENGES
+
+
+* Assembling existing FCStd into the same document is non-trivial
+   * We could programmatically recreate the geometry in Python using basic FreeCAD modules like Sketcher, Part, and Draft?
+* Multiple Assembly workbenches
+   * Compatible with FreeCAD 16
+      * Assembly2 - no longer maintained
+      * A2plus - based on Assembly2
+         * Import part functionality needs to copied and modified for our purposes
+   * Need FreeCAD 19, but looks very promising:
+      * Assembly3
+      * Assembly4
+
+
+REQUIREMENTS
+* Design any size and shape of 3D printer from standard parts quickly
+   * What are the standard parts?
+      * Frame
+         * Not for D3D universal
+      * Universal Axes
+   * What are the possible sizes?
+      * See production engineering:
+         * https://docs.google.com/presentation/d/1tuxzZBy2f_4UNzvOWJl3DbMqHBh1GtS4frso4Tv86EE/edit#slide=id.g5c3be0cf03_0_0
+      * See workshop 2 for 3 sizes:
+         * https://www.openbuildinginstitute.org/portfolio/3d-printer-construction-set-workshop-2/
+         * D3D Mini - 8”
+            * https://wiki.opensourceecology.org/wiki/D3D_Mini
+            * 8” cube frame
+               * 4”x5”x6” Travel
+            * 5” x 5” (5” build height)
+            * Bed NOT upgradeable
+            * Build volume not as easily enclosable for heated build chamber
+            * Rod lengths (X Y Z same)
+               *  11.4" = 290mm
+            * Belt lengths (X Y Z same)
+               * 24" or 2L+1, where L is rod length
+            * Peg - .85 scale of original works best
+            * Cable chain - 2 begin, one rod end, 22 links. 18 links fit on 6” x6” print bed
+         * 12” (14” frame possible) “Classic version”
+            * 12” cube frame
+            * 8”x8” print area (6” build height)
+            * Bed NOT upgradeable
+         * 16”
+            * 16” cube frame
+            * 8”x8” print area (8” build height)
+            * Bed upgradeable to 12”x12”
+         * ??
+            * 20” x 20” bed
+         * D3D Universal
+            * Standard
+               * 6”x6” bed
+               * 11.25"x12.5” wood base
+               * X Y Z
+            * Mega
+               * 12”x12” bed
+               * X Y Z Z
+      * MVP < 12”
+         * 2 Z axes
+      * Lower bound?
+         * 0”?
+         * 5”?
+   * What are the possible shapes?
+      * MVP
+         * Cube
+* Support multiple configurations
+   * D3D Universal
+      * Standard Configuration
+      * With 2 Z axes
+      * Moveable bed
+   * D3D Pro
+      * Standard Configuration
+         * Moveable bed
+      * With fixed bed
+   * MVP D3D Pro configuration
+   * Any configuration of multiple axis printers
+   * Variable number of printheads
+   * Variable number of axes
+      * stacked axes
+      * axes with a drive motor on each side
+   * including many useful configurations that we haven't thought of because variations are unlimited
+      * Software should be:
+         * As flexible as possible
+         * Not make assumptions about configuration
+         * Allow adding configurations easily
+* Frames should be metal like D3D Pro
+* Base should be wood like D3D Universal
+
+
+STRETCH GOALS (EXTRAS)
+* Generate build volume
+* Generate Bill of Materials (BOM)
+   * Replace manual thing we do on Google Docs
+   * Add hyperlinks to FreeCAD
+      * Links to actual parts
+* Estimate:
+   * Print Time
+   * Cost of materials
+* Wiring
+* Generate Detailed Version
+   * Have all detailed versions in a directory within workbench
+   * Centralize D3D design effort around workbench detailed versions
+
+
+NOTE
+D3D Pro and D3D Universal have:
+* elevated bed mounts
+* custom parts like:
+   * Mount of motor piece on the X axis to the carriage of the Z axis
+   * base mounts
+   * 3 Universal axis pieces
+* “Simple” part equivalent
+   * Less-detailed version of original CAD part file
+   * Useful to reduce the size of the final file when combining parts
+   * Probably best for workbench to use simple
+   * Maybe add button to enhance details of all parts
+TODO: Study part library of Pro and Universal and identify the custom pieces.
+
+
+MVP Version
+* Stick to only the 3 Universal Axis pieces
+* To make different configurations of printers, fake the details in the CAD.
+* Document code enough that a novice can make changes if I’m not available
+* produce D3D Pro of any size, including print bed
+   * Under 12” print bed
+      * 5/16" chrome rods or 8 mm rods
+   * Over 12" print bed
+      * Need 1" (rods) universal Axis to raise the Z.
+      * So in the case of a > 12" print bed estimated <= 3’ bed size
+         * 4 Z axes which hold the XY gantry
+            * Need external stepper driver on the control panel such as https://www.facebook.com/photo.php?fbid=10217912082290851&set=pcb.10217912088050995&type=3&theater
+   * Allow design of both the D3D Pro with the bed on the Z axis
+   * and the configuration with the XY gantry riding on top of the 4 Z axes
+* MODULES
+* Frame
+* Universal Axes
+   * https://wiki.opensourceecology.org/wiki/Universal_Axis_Designer_in_FreeCAD
+   * X Y Z
+   * Geometry
+      * Motor & Motor Side
+         * Plug
+            * Orientation matters 
+            * Can be on any 4 sides of motor
+            * Default upper right
+         * Bolts
+            * Orientation
+            * location
+         * Nut Catchers
+         * Endstop (is this part of motor?)
+            * How important is the little red light?
+         * Rod holes
+      * Belt
+         * No bumps, straight line
+      * Carriage - Piece tools attach to
+         * Belt catcher
+            * Hole
+            * Through-hole
+         * Magnet holes
+         * No need to show bearings on inside
+         * Bolt hole pattern matters
+      * Idler
+         * Bolt hole pattern
+         * Nut catchers
+         * Rod holes
+
+
+* Heatbed
+* Extruder
+* Spool Holder
+* Endstop
+   * For very small machines, build the endstops into the carriage
+      * For large machines, endstop is ok
+      * For smaller machine, simple microswitch is ok
+      * How important is the little red light?
+* Controller
+
+
+* Icons for clicking on the workbench
+   * https://drive.google.com/drive/folders/1Wff4taEHa84Q6d7NSnX6nDLWSTRHF94F
+   * No cable chain or endstop icons as referenced in this Google Slides:
+      * These probably aren’t that important to focus on first
+      * https://docs.google.com/presentation/d/1NE9fumppBmV2IpzdXkAeKqDEbFrFEKuNyIGo9nBRdeA/edit#slide=id.g25f630e9e5_6_74
+   * Additional icons from above Google slides are:
+      * Power supply - don’t worry about right now
+      * Wiring - stretch goal
+* Include the move and rotate functions of the Draft Workbench as designing a new version of the printer would require moving and rotating things.
+* Use the D3D Pro frame corners (state of the art for frames)
+* Include hanging the axes on the frame
+* If you create the frame, the two Y axes should be hung semi-automatically to the frame corner pieces - as the geometry of the frame corners defines exactly where the Y axes are hung.
+* This also determines where the X axis will be, so another click should create the X axis.
+* And the Z axes are determined too, so another click could get you the standard D3D Pro geometry.
+* Modifications needed are:
+   * moving axes to a different location
+      * What do you mean?
+         * Change orientation? Move X axis to Z?
+      * V2
+   * making a frame which is not cubic
+      * V2
+* Variable number of extruders
+   * Assume 1 to start
+* Variable number of carriages
+   * Assume 1 to start
+* Variable number of X axes
+   * Assume 1 to start
+* Variable number of z axes could change for a larger bed, such as an up-down moving bed  >12" supported by >2 z axes.
+
+
+
+
+Simplest implementation:
+* No constrained mountings of any axis
+* Just generation of X, Y, or Z axis where user selects:
+   * length of the axis / length of rods
+      * Everything adjusts automatically (e.g. carriage and idler move)
+   * and orientation (button for X Y and Z orientation)
+   * Axes are almost always the same:
+      * MVP:
+         * Assume default motor and belt catcher positions based on exploded part diagram
+      * Motor orientation / position
+         * Left / right
+      * Belt catcher orientation
+         * Up / down
+         * determines which direction axis moves for a given rotation of the motor
+   * Instead of the standard D3D Pro single X axis
+      * do 2 X axes - Let’s not worry about this for now
+STANDARD CONFIGURATION OF AXES
+
+
+1. Start with frame
+2. Then fill in axes 
+   1. Standard configuration
+      1. X YY ZZ
+
+
+Version 2
+* Consider adding custom pieces
+   * Since these will keep changing slightly
+   * think of a way to design workbench to add custom pieces as needed
+   * and be able to modify them as needed
+   * Try to make your code such that you can substitute new geometry into your workbench easily
+
+
+G’s MVP
+* Configuration Assumptions
+   * D3D Pro
+      * Frame
+* Shape Assumptions
+   * Bed
+      * Cube
+   * Frame (D3D Pro)
+      * Cube
+   * Axis & Rod lengths for each orientation (i.e. X, Y, and Z)
+      * Always equal
+      * Including stacked axes
+   * Base (D3D Universal)
+      * Rectangular
+* Size Assumptions
+   * Bed
+      * Square: 5” - 12”
+   * Frame
+      * 8” frame
+         * 5” x 5” x 5” bed
+* Part and Module Assumptions
+   * Universal Axes
+      * X
+         * 1
+      * Y
+         * 2
+      * Z
+         * 2
+
+
+
+
+
+
+Configurations
+* D3D Pro
+   * Start with metal frame
+      * Cubic
+   * Fixed bed
+   * X YY ZZ
+   * 8mm rods
+* D3D Universal
+   * Start with wood base
+      * Rectangular
+   * Moveable bed
+   * X Y Z
+   * 8mm rods
+PROBLEM
+Right now, you have to manually change 3D printer axis lengths by moving pieces around - taking say 5 minutes per axis.
+
+
+SOLUTION
+FreeCAD macro to make creating universal axes of varying lengths faster.  
+3D Printer FreeCAD workbench to make designing variants of the 3D printer with pre-designed modules easier, faster, and more reliable.
+
+
+User Stories
+1. As a 3D printer designer, I want to change the length of a universal axis with a single parameter, so that designing 3D printers of various shapes and sizes is faster.
+
+
+
+
+
+
+Additional Reading:
+Old description prior to the frame as on D3D Pro:
+* https://wiki.opensourceecology.org/wiki/D3D_Workbench 
+* https://wiki.opensourceecology.org/wiki/Universal_Axis_Designer_in_FreeCAD has all required links.
+D3D Pro:
+* https://wiki.opensourceecology.org/wiki/D3D_Pro
+* Now our standard
+
+
+Auto Parallel on Y
+* Need to understand and not transparent 
+* https://wiki.opensourceecology.org/wiki/Y_Axis_Auto-parallel
+* Add extra half-carriage on the idler side of X axis
+   * Is in the exploded part diagram
+      * https://mi_shell.gitlab.io/models_online/ose_webgl/d3d_explosion.html
+   * to prevent the y axes from jamming if the 2 axes are not parallel
+   * rods of the X Axis inside this half carriage
+      * Allow the X axis to slide in and out of the Y2 axis (Y1 axis attachment point is fixed)
+      * Constrains X axis at the Y2 Axis in the Y direction
+      * but does not constrain the X axis at the Y2 Axis in the X direction
+      * thereby preventing any jamming due to the distance between the Y1 and Y2 axis not being the same.

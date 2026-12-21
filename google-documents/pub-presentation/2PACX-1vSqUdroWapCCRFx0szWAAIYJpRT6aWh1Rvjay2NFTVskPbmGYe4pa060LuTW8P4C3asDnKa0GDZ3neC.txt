@@ -1,0 +1,108 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSqUdroWapCCRFx0szWAAIYJpRT6aWh1Rvjay2NFTVskPbmGYe4pa060LuTW8P4C3asDnKa0GDZ3neC/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Piston_Engine; https://wiki.opensourceecology.org/wiki/Open_Source_Piston_Engine_Module_Breakdown
+
+## slide 1
+Open Source Engine
+
+Problem statement - build the simplest, most reliable engine. Leverages electronic control to eliminate mechanical complexity.
+Industry Standards - Lister engines and Changfa single cylinder diesels are good prior work to build on, as well as concept of modern diesels
+Calculations - compare saturated water, charcoal, char water, and other geometries.
+Optimization - initial model is a heavy tractor motor for traction applications
+Block design - slabs for modular design
+Air cooled - no antifreeze neezed
+
+head
+
+Block - 1-2” thick slabs of plate steel
+
+block
+
+Water jacket
+
+## slide 2
+Modular Breakdown - Hydrogen Powered, Water-lubricated stainless steel, Hybrid Hydraulic Power Train.
+
+Block - 1-2” thick slabs of plate steel
+
+block
+
+head
+
+block
+
+pistons
+
+sleeves
+
+Fuel Pump not needed?
+Just the high pressure of H?
+
+injectors
+
+Cooling Fans
+
+Linear
+Generator
+
+Cooling Fins
+
+Cooling fins - lend themselves well to 3D printing or CNC drilling
+
+H Tank
+
+Hydraulic pistons
+
+pistons
+
+Self-starting by ignition. Just requires a mechanism to move piston into the correct starting position, such as a small 100W motor.
+
+H Generator
+
+H Compressor
+
+Arduino Controller
+
+Self-starting by ignition. Just requires a mechanism to move piston into the correct starting position, such as a small 100W motor.
+
+starter
+
+## slide 3
+Modular Breakdown - Charcoal Powered Iteration Air-Cooled Crankshaft Engine
+Direct Injection, oil lubrication
+
+Block - 1-2” thick slabs of plate steel
+
+block
+
+head
+
+block
+
+pistons
+
+sleeves
+
+crank
+
+rods
+
+bearings
+
+Fuel Pump
+
+injectors
+
+Cooling Fans
+
+Generator
+
+Cooling Fins
+
+Cooling fins - lend themselves well to 3D printing or CNC drilling in full metal WAAM if structural/cooling
+
+Hydraulic Pump/Starter
+
+bearings
+
+Charcoal Tank

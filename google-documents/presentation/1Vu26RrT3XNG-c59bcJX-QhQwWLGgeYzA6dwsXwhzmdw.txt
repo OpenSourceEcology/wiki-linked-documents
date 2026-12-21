@@ -1,0 +1,1456 @@
+Title: [Power Cube v7] OSE Build Instructions
+Source: https://docs.google.com/presentation/d/1Vu26RrT3XNG-c59bcJX-QhQwWLGgeYzA6dwsXwhzmdw
+Linked from: https://wiki.opensourceecology.org/wiki/Emily_Log; https://wiki.opensourceecology.org/wiki/Micro_Power_Cube; https://wiki.opensourceecology.org/wiki/Stephen_Whiting_Log; https://wiki.opensourceecology.org/wiki/Victor_Log
+
+All the red text in the sample templates must be deleted
+Be aware of the instructions in the note box, to better understand when each template should be used
+Note box
+
+Reduce your picture size manually before you insert it in this document. This document is going to be huge, and we want it to load on people’s computers (and if this is going to actually be a global thing, on people’s old slow computers with poor internet access) in a reasonable time. 
+
+Default Icons
+
+Lead Contributors:
+Tom Griffing, Marcin Jakubowski
+Greg Sedbrook, Moriah Baltz, Devin Ward, Brenna Fitzpatrick, Emily Dixon, Victor Macul, Guillaume Coudray, Edo Licina, Michael Hess, Aidan Williamson, Sephen Whiting, Gabriel Kind, Claire Sprenger
+Source File:
+OSE [Machine name] Development Board
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Power Cube - Structural Frame
+Version 8
+Open Source Ecology Build Instructions
+Link for wiki
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Table of Content
+Phase 1: General Orientation
+Phase 2: Pre-Assembly
+Phase 3: Modules Assembly
+Phase 4: Modules Integration
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+SAMPLE TEMPLATE
+
+Files
+Bill Of Materials: PCSF_BOM
+
+Phase 1: General Orientation
+SAMPLE TEMPLATE
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Safety is important during assembly. 
+Be sure to wear:
+ 
+ 
+Be sure to know the location of your emergency equipment:
+ 
+Hard hat
+Ear protection
+Protective gloves
+Steel toed boots
+Safety glasses
+Welding shield
+Emergency shower
+First aid kit
+Fire extinguisher
+Eyewash station 
+Safety Equipment
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+SAMPLE TEMPLATE
+
+Phase 2: Pre-Assembly
+Cutting
+20 short square tubing 
+8 leg holders
+4 feet 
+8 hopper support clamps
+8 long square tubing 
+4 legs
+4 hopper supports
+
+Shearing
+31 slats and the center-piece for the grate members
+Shaker hammer
+Hopper hinges
+
+Punching	
+Marking hopper hinge holes
+Punching hopper hinge holes
+Mag drilling 
+20 clamp tube holes
+2 holes press foot
+
+Rounds Cutting
+1 pin for main cylinder
+2 threaded rods for press foot
+3 pin bushings for the main cylinder
+1 collar for the main cylinder
+2 end collars for the main cylinder
+2 pins for secondary cylinder
+Keyed hammer shaft
+Coupler for the hopper shaker
+
+G06M01
+
+
+
+
+Frame
+G02M2
+
+
+
+
+Fuel Tank
+G02M03
+
+
+
+
+Hydraulic Reservoir
+G02M04
+
+
+
+
+Engine
+G02M05
+
+
+
+
+Hydraulic Pump
+G02M06
+
+
+
+
+Oil Cooler
+G02M07
+
+
+
+
+Control Panel
+
+G02M08
+
+
+
+
+Solenoid
+G02M09
+
+
+
+
+
+Wiring Harness
+
+
+
+
+
+
+
+Phase 3: Modules Assembly
+If this slide isn't enough , create a copy of this slide and add the remaining modules
+Check out the OSE Database for any previously module code. The module code must follow the pattern OSE.Mx (in place of ‘x’ set the module code)
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+[Module Name]
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall module assembly. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3Mx (in place of 'x' set the module codes)]
+Keep the borders
+[Use this image size. This should be the image the overall module assembly, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3MxVz (in place of 'x' and ‘z’ set the module and view codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Finalized Module
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+Part #
+Quant
+Part Name
+Part Image
+[Part Number]
+[Provide a technical name for each part. This name must be used in all documents. Check out the OSE BOM for any previously names]
+[Module Name]
+Bill of Materials
+Its a checklist box to help during the inventory
+If this slide isn't enough , create a copy of this slide and add the remaining items
+SAMPLE TEMPLATE
+Check out the OSE Database for any previously parts numbers. The part number must follow the pattern Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+[Add an image of each part. Check out the Trovebox for any previously images. Search for the module code/part number. If it is a new part, upload this image on Trovebox and label it with the title Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 1 [Step Title]
+[Caption]
+
+[Directions for Assembly]
+
+Keep the borders
+[Module Name]
+4
+08:00
+[Use this image size. This should be the image of a specific assembly step, captured by a CAD file screenshot. Highlight the specific part assembled in this step. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+[Directions for Assembly]
+
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+Step 1 [Step Title]
+[Module Name]
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Keep the borders
+[Use this image size. This should be the image the overall assembly step, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+[Directions for Assembly]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Caption]
+
+[Directions for Assembly]
+
+Step 1.1 [Sub Step Title]
+[Module Name]
+4
+08:00
+[Use this image size. This should be the image of a specific assembly sub step, captured by a CAD file screenshot. Highlight the specific part assembled in this sub step. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+[Use this image size. This should be the picture of the specific assembly sub step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)
+Keep the borders
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. This template should be used to documented the assembly sub steps.
+
+Phase 4: Modules Integration
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall machine assembly. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P4.
+Keep the borders
+[Use this image size. This should be the image the overall machine assembly, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3Vz (in place of ‘z’ set the view code)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Step 1 [Step Title]
+Phase 4: Modules Integration
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P4Sy (in place of ‘y’ set the step code)]
+
+Keep the borders
+[Use this image size. This should be the image the overall assembly step, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P4SyVz (in place of ‘y’ and ‘z’ set the step and view codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Quant
+Piece Name
+Piece Image
+[Provide a technical name for each piece. This name must be used in all documents. Check out the Cad files for any previously names]
+Phase 4: Modules Integration
+Gathering pieces for the Step 1
+SAMPLE TEMPLATE
+Its a checklist box to help during the inventory
+If this slide isn't enough , create a copy of this slide and add the remaining items
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+[Add an image of each piece. Check out the Trovebox for any previously images. Search for the module code/part number]
+
+
+[Directions for Assembly]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Caption]
+
+[Directions for Assembly]
+Step 1.1 [Sub Step Title]
+Phase 4: Modules Integration
+4
+08:00
+[Use this image size. This should be the image of a specific assembly sub step, captured by a CAD file screenshot. Highlight the specific part assembled in this sub step. Upload this image on Trovebox and label it with the title P4SyVz (in place of ‘y’ and ‘z’ set the step and view codes)]
+[Use this image size. This should be the picture of the specific assembly sub step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P4Sy (in place of ‘y’ set the step code)]
+
+Keep the borders
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Build Instructions
+Frame - structural 4x4 steel - Claire
+[2] Hydraulic Reservoir - Aidan + Michael
+[2] Fuel Tank - Gabe + Guillaume
+[2] Engine Module - Engine, Muffler, Engine Mount Plate - Brenna, Stephen
+Coupler - Devin
+Wiring Harness - see Power Cube 7 page - Tom
+Control Panel - Edo
+[2] Pump Module - pump mount + plates - Moriah + Greg
+Cooler Module - Emily
+Solenoid - Claire
+
+
+
+Resources 
+Fabrication.pdf 
+Power Cube v7 WKSP 
+Power Cube v7 wiki
+OSE BOM
+
+Frame
+1. Check to see you have all needed parts
+4
+Step 1 Parts needed
+End Goal
+
+Frame
+2. Cut steel for frame members to form twelve 1’ members.
+
+3. Cut the ends of each member to form 45 degree angles on each side.
+4
+Steps 2 & 3 Cut frame members to size, cut ends
+Above: inside view
+Below: outside view
+Cut the ends of each frame member along the red lines to form 45 degree angles
+3.
+12”
+2.
+
+Frame
+4. Grind the edges of the steel on either side of each end to create 45 degree slopes as depicted. 
+
+(By doing this, we create space for the welds to fill, allowing us to connect the frame members without excess metal distorting the cube shape.)
+ 
+
+
+4
+Steps 4, 5 Grind edges of frame member ends
+There are 12 frame members like the one depicted here in total
+Grind each frame member on both ends along the red lines 
+5.
+4.
+
+Frame
+6. Weld the ends of each member together to form corners in the order depicted.
+ 
+
+
+4
+Step 6 Weld corners to form cube
+(The order captured here is simply what has tried and worked for Power Cube developers thus far. If you find a more effective procedure to follow, please share!) :) 
+ 
+
+
+First form a 90 degree “V” shape using two members.
+
+Repeat.
+Attach your two V’s to form a square.
+Then attach two perpendicular members to both corners on one side.
+Repeat the process to the left with new members once more.
+
+Next, attach both components 
+(Repeat, then...)
+
+Frame
+4. Grind the edges of the steel on either side of each end to create 45 degree slopes as depicted. 
+
+(By doing this, we create space for the welds to fill, allowing us to connect the frame members without excess metal distorting the cube shape.)
+ 
+
+
+4
+Steps 4, 5 Grind edges of frame member ends
+There are 12 frame members like the one depicted here in total
+Grind each frame member on both ends along the red lines 
+
+Frame
+4. Grind the edges of the steel on either side of each end to create 45 degree slopes as depicted. 
+
+(By doing this, we create space for the welds to fill, allowing us to connect the frame members without excess metal distorting the cube shape.)
+ 
+
+
+4
+Steps 4, 5 Grind edges of frame member ends
+There are 12 frame members like the one depicted here in total
+Grind each frame member on both ends along the red lines 
+
+Phase 4: Frame
+2. Grind the ends of the steel frame members where they will connect to one another, ensuring they will align once assembled.
+
+
+
+
+
+
+
+
+
+
+
+
+
+4
+Step ?.2 Grind ends of frame members
+Screenshots of each part portrayed in a CAD file
+
+Two frame members, weld where
+(SketchUp portrayal of step 2)
+(photo of step 2)
+
+picture
+Tubing Frame
+cad
+2
+03:00
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+Part #
+Quant
+Part Name
+Part Image
+[Part Number]
+4
+4x4x36 square tubing
+[Add an image of each part. Check out the Trovebox for any previously images. Search for the module code/part number. If it is a new part, upload this image on Trovebox and label it with the title Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+8
+4x4x32 square tubing
+24
+Bolts
+[Module Name]
+Bill of Materials
+Its a checklist box to help during the inventory
+If this slide isn't enough , create a copy of this slide and add the remaining items
+Check out the OSE Database for any previously parts numbers. The part number must follow the pattern Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Caption]
+
+[Directions for Assembly]
+
+Keep the borders
+08:00
+Step 1 [Step Title]
+[Module Name]
+4
+[Use this image size. This should be the image of a specific assembly step, captured by a CAD file screenshot. Highlight the specific part assembled in this step. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+[Directions for Assembly]
+
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+Step 1 [Step Title]
+[Module Name]
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Keep the borders
+[Use this image size. This should be the image the overall assembly step, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copying the template
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+[Use this image size. This should be the image of a specific assembly sub step, captured by a CAD file screenshot. Highlight the specific part assembled in this sub step. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Caption]
+
+[Directions for Assembly]
+
+Keep the borders
+Step 1.1 [Sub Step Title]
+[Module Name]
+4
+08:00
+[Use this image size. This should be the picture of the specific assembly sub step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)
+[Directions for Assembly]
+
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. This template should be used to documented the assembly sub steps.
+
+Phase 3: Engine, Exhaust, Plate
+
+Phase 3: Engine Plate Fabrication Drawing
+Directions for Assembly: 
+Cut plate: 8“ x 15 1/2“, grind edges
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3
+Step 1.1 [Sub Step Title]
+[Caption]
+
+Directions for Assembly: Link to Drawing with precise measurements. (And in a format you can actually read)
+
+Begin with the center hole and move out from there. 
+Tips on torching a perfect hole! Weld a nail in the center of the central hole. Use a piece of string and tie one end to the nail and the other end to the tip of the oxy/acetylene torch tip so that the torch is just shorter that 1” from the nail in the center. Rotate the torch around the nail 180 degrees, and then go around in the other direction. Another suggestion: use a centerpunch to punch holes around the perimeter of the circle. This will make it easier to see the outline of the circle when you are trying to torch it.
+
+Everything will be measured out from the center, so make sure your placement is precise. Torch and grind the center hole.  
+
+Drill or punch small (5/16“) holes, measuring  out from center hole, grind slots
+
+picture of cutting plate? Torching hole?
+
+Phase 3: Engine Plate Fabrication Drawing
+Directions for Assembly: 
+paint plate, let dry
+
+Bolt plate to engine
+Bolt muffler to engine with gaskets
+Bolt muffler extension to muffler
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3
+Step 1.1 [Sub Step Title]
+[Caption]
+
+
+
+
+
+Engine Coupling
+Cut the 1.5”OD spline shaft coupling and the 1.75” OD keyed shaft coupling in half with the bandsaw. You will only use one half of each for the coupling assembly.
+
+Clean and prep all weld surfaces. Insert alignment plug between one half of the spline shaft coupling and one half of the keyed shaft coupling.
+Note: Mating coupling faces should be factory faces. Cut faces should face away from alignment plug.
+
+Clamp coupler assembly together using alignment jig.
+Precision Note: Coupling halves must be aligned precisely to prevent the shaft from binding.
+
+Weld the coupler halves together around the alignment plug.
+
+Using a cutoff saw, remove ½” from the end of the engine shaft and smooth/chamfer with a grinder. Let the engine shaft shaft cool before proceeding {Tom, should we omit this step since the shaft wound up being a bit short?}.
+
+Secure the coupling to the engine shaft using a key and a set screw.
+
+Phase 3: Hydraulic and fuel reservoir fabrication
+ Cut holes in the top and side faces of the reservior as well as the control panel bracket as follows:
+Drill two 1/2" holes on the front face placed 1” from the top and bottom faces and 6 3/4” from the right face.
+Drill a 7/16” hole to the left of the bottom sight mount hole spaced 1” from the bottom.
+Drill a 7/16” hole on the front face 3 1/2" from the top face and 2 1/4” from the left face.
+Torch a 1 7/16 “ hole on the top plate 1 1/2" from the left plate and
+Torch a 1 7/16” hole 6 1/4" from the left plate and 6 1/2" from the bottom plate.
+Torch a 2 7/8" hole three inches from the right side and 1” from the bottom
+ Using a grinding wheel on an angle grinder, grind a 45 degree bevel on the interfacing edges of the plates and the tube. Also grind the areas around the torched holes.
+Grind the mill scale off the flange as well.
+Clean all edges for welding if necessary after grinding.
+Weld the bungs (weld-in flange) to their proper bung holes
+ Tap hole for tank return using a 1/4" tap. When tapping, ensure that the tap remains perpendicular to the face of the plate. Turn the tap a 1/4 turn (meaning 90 degrees of rotation) and back it off to break chips in the teeth of the tap. 
+Mount sight gauge with supplied bolts
+Weld end plates – Precision Note: Use gap of between 1/8" and 3/16”  between tube and plate. You can achieve this by sliding a drill bit of the proper size along the length of the gap while holding the plate with a mag square.
+Weld mounting brackets together, then to tank
+Weld control panel bracket to reservoir
+Pressure test:
+Mix some soap with some water. Use about 1 to 1. 
+Rub this mixture along alll welded seams
+Cap all holes except for the low pressure return hole 
+Force compressed air into the uncapped hole and look for bubbles along the welds.
+In case of bubbles, mark that spot with soapstone or a marker and grind the weld out
+Re-weld
+Re-test
+
+
+4
+Step 1.1 [Hydraulic Reservoir]
+
+Part #
+Quant
+Part Name
+Part Image
+[Part Number]
+[Provide a technical name for each part. This name must be used in all documents.]
+[Add an image of each part.]
+Bill of Materials[number of pieces] pieces
+Hydraulic and fuel reservoir fabrication
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4
+Step 1 [Step Title]
+[Caption]
+
+Directions for Assembly: [Text]
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+[Use this picture size. This should be the specific step for the module build.]
+Cut holes in the top and side faces of the reservior as well as the control panel bracket as follows:
+Drill two 1/2" holes on the front face placed 1” from the top and bottom faces and 6 3/4” from the right face.
+Drill a 7/16” hole to the left of the bottom sight mount hole spaced 1” from the bottom.
+Drill a 7/16” hole on the front face 3 1/2" from the top face and 2 1/4” from the left face.
+Torch a 1 7/16 “ hole on the top plate 1 1/2" from the left plate and
+Torch a 1 7/16” hole 6 1/4" from the left plate and 6 1/2" from the bottom plate.
+Torch a 2 7/8" hole three inches from the right side and 1” from the bottom
+Hydraulic and fuel reservoir fabrication
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4
+Step 1.1 [Sub Step Title]
+[Caption]
+
+Directions for Assembly: [Text]
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+[Use this picture size. This should be the specific step for the module build.]
+[Number of people involved in step]
+Directions for Assembly: [Text]
+Hydraulic and fuel reservoir fabrication
+
+Wiring Harness
+Schematic
+signal port on hot side of solenoid
+
+Cut Wires
+Keyswitch harness (all 16 gauge)
+Blue - N/C
+Yellow - N/C
+White - 14”
+Red - N/C
+Black - N/C
+Red 16 gauge - 11”
+Black 16 gauge - 28”
+Red 6 gauge - 7.5” and 16”
+Black 6 gauge - 19”
+
+
+
+Cut Copper for Lugs
+Cut 6 ea: 1 ½” lengths of ⅜” copper pipe
+Use flaring tool to expand one end of each piece to accept wire with insulation
+Strip 1 ¼” of wire for copper lugs
+Insert bare wire and ¼” of insulation in copper, use hammer to flatten, then drill ⅜” hole in each lug
+
+
+Finish
+Attach an eyelet lug to the white wire
+Strip wires and crimp male terminals on blue, red and yellow wires per wiring diagram
+
+
+Pump Module
+1
+08:00
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+Part #
+Quant
+Part Name
+Part Image
+1
+Pump
+2 as Pump Supports, 2 as Spacers
+Pump Supports
+1
+Lower Pump Plate (6”)
+1
+Upper Pump Plate (20”) 
+1
+Hosebarb
+Pump Module
+Bill of Materials
+Check out the OSE Database for any previously parts numbers. The part number must follow the pattern Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+Part #
+Quant
+Part Name
+Part Image
+[Part Number]
+1
+SAE10, JIC10 Elbow
+2
+5/16” Bolts
+Pump Module
+Bill of Materials
+Check out the OSE Database for any previously parts numbers. The part number must follow the pattern Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 1 [Step Title]
+[Caption]
+
+Cut plates and angle iron.
+
+Pump Module
+1
+08:00
+20” x 5”
+6” x 6”
+4 ⅛” tall
+(make 4 of these)
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 2 [Step Title]
+[Caption]
+
+Torch large holes, drill small 
+(5/16“) holes
+
+Measurements pdf
+
+Pump Module
+1
+08:00
+DIA 5/16”
+(Four Corners)
+
+DIA ¾”
+
+DIA 2”
+
+DIA1/2”
+
+DIA 3 ½” 
+
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 3 [Step Title]
+[Caption]
+
+Grind edges, test fit pump & bolts
+
+
+Pump Module
+1
+08:00
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 4 [Step Title]
+[Caption]
+
+-Space angle iron evenly on 6“ 
+plate, tackweld inside corner
+
+-Weld inside and out
+
+
+Pump Module
+1
+08:00
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 5 [Step Title]
+[Caption]
+
+-Align plates with spacers, clamp with “C“ clamps
+-Precision note: Plates must be parallel else shaft may bind
+-Tackweld inside corners (do not weld spacers)
+-Weld inside and out, remove clamps & spacers
+
+
+Pump Module
+1
+08:00
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 6 [Step Title]
+[Caption]
+
+Bolt pump to plate assembly
+
+
+Pump Module
+1
+08:00
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 7 [Step Title]
+[Caption]
+
+-Install hosebarb on pump
+-Install elbow on pump loosely
+-Note: keep holes on pump plugged 
+to prevent debris
+
+
+
+Pump Module
+1
+08:00
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+Control Panel
+4
+08:00
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Finalized Module
+
+
+
+Control Panel
+1
+Step 1.1 Overall Fit
+
+Control Panel
+1
+Step 1.1 Overall Fit
+Throttle
+Bracket
+Placeholder
+
+Control Panel
+1
+Step 1.1 Final Result
+
+Oil Cooler
+4
+08:00
+[Use this image size. This should be the picture of the overall module assembly. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3Mx (in place of 'x' set the module codes)]
+Keep the borders
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 1 [Step Title]
+[Caption]
+
+[Directions for Assembly]
+
+Keep the borders
+Oil Cooler
+4
+08:00
+[Use this image size. This should be the image of a specific assembly step, captured by a CAD file screenshot. Highlight the specific part assembled in this step. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+[Use this image size. This should be the picture of the specific assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+[Directions for Assembly]
+
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is simple and well defined. If the assembly step is complex and requires a well detailed explanation, use the template of the next slide and define some sub steps.
+
+Step 1 [Step Title]
+Oil Cooler
+4
+08:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall assembly step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)]
+Keep the borders
+[Use this image size. This should be the image the overall assembly step, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+[Directions for Assembly]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Caption]
+
+[Directions for Assembly]
+
+Step 1.1 [Sub Step Title]
+Oil Cooler
+4
+08:00
+[Use this image size. This should be the image of a specific assembly sub step, captured by a CAD file screenshot. Highlight the specific part assembled in this sub step. Upload this image on Trovebox and label it with the title P3MxSyVz (in place of 'x', ‘y’ and ‘z’ set the module, step and view codes)]
+[Use this image size. This should be the picture of the specific assembly sub step. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3MxSy (in place of 'x' and ‘y’ set the module and step codes)
+Keep the borders
+SAMPLE TEMPLATE
+Time spent during the assembly
+Number of people involved in the assembly
+
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. This template should be used to documented the assembly sub steps.
+
+Part #
+Quant
+Part Name
+Part Image
+G06M06.001
+1
+Cooler
+G06M06.002
+1
+Fan
+G06M06.003
+4
+Fan Brackets
+G06M06.004
+4
+Retaining Clip
+G06M06.005
+8
+EVA Foam
+Oil Cooler
+Bill of Materials
+
+Part #
+Quant
+Part Name
+Part Image
+G06M06.006
+4
+Spring
+G06M06.007
+4
+Plastic Rod
+G06M06.008
+2
+Pipe Elbow
+G06M06.009
+4
+Foam Blocks
+                                       (for final assembly)
+G06M06.010
+4
+Attaching Screws
+                                       (for final assembly)
+Oil Cooler
+Bill of Materials
+
+Oil Cooler 
+Step 1.1 Mounting the EVA Foam on the Fan Brackets
+Keep the borders
+[Use this image size. This should be the image the overall assembly step, captured by a CAD file screenshot]
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Oil Cooler
+1
+Step 1.1 Mounting the EVA Foam on the Fan Brackets
+[Caption]
+
+Directions for Assembly: Place spring on fan bracket (standing up like a pyramid) and the retaining clips on top of the fan bracket
+
+
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+Directions for Assembly: 
+Attach 4 fan brackets to fan in the 45 degree placeholders
+Place fan atop oil cooler (just to see placement of fan brackets, then remove), place 4 foam squares on far side of  oil cooler in alignment with the fan brackets, and remaining 4 squares on back of fan brackets so that the foam will sit between the brackets and the cooler
+
+
+Holes in the EVA Foam
+
+Oil Cooler
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+Step 1.2 Mounting the fan on the Cooler   
+[Caption]
+
+Directions for Assembly: Wrap NPTM elbow threads in teflon tape, going with the groove direction
+
+Screw NPTM ends of elbows into cooler (using a backup wrench), tighten so JIC elbow ends point as in illustration
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+Directions for Assembly: Place fan on cooler, pull plastic rods through foam squares, cooler, and retaining clips. The base of the plastic rods should be on the far side of the cooler. Clip off extra plastic.
+
+
+
+
+Sequence of pieces
+Cut the rods
+
+Oil Cooler
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+Step 2 Preparing the Pipes Elbow to be mounting
+[Caption]
+
+Directions for Assembly: [Text]
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+[Use this picture size. This should be the specific step for the module build.]
+Directions for Assembly: [Text]
+use backup wrench to instal elbows
+
+unpack fan 
+wrap elbow threads with teflon tape (tape should be wrapped counter-clockwise)
+screw elbows into oil cooler 
+attach fan to oil cooler using plastic brackets with springs
+there should be a foam washer on either side of the cooler for protection 
+attach the oil cooler and fan unit to the west side of the powercube using a rubber block and bolt for each corner -- these are friction fit between the round bars of the cooler and fed through the grate on the side of the powercube
+
+Oil Cooler and Fan
+SAMPLE TEMPLATE
+Step 1. [Overview]
+Oil Cooler and Fan 
+
+Phase 4: [Modules Integration]
+Directions for Assembly: [Text]
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+Step 1.1 [Carefully unbox oil cooler]
+[Caption]
+
+SAMPLE TEMPLATE
+Directions for Assembly: [Text]
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+[Use this picture size. This should be the specific step for the module build. Highlight the specific part.]
+[Number of people involved in step]
+Directions for Assembly: [Text]
+
+Phase 4: [Modules Integration]
+Directions for Assembly: [Text]
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+Step 1.1 [Screw NPTM ends of elbow into cooler, tighten so JIC elbow ends point as an illustration]
+[Caption]
+
+SAMPLE TEMPLATE
+Directions for Assembly: [Text]
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+[Use this picture size. This should be the specific step for the module build. Highlight the specific part.]
+[Number of people involved in step]
+Directions for Assembly: [Screw NPTM ends of elbow into cooler, tighten so JIC elbow ends point as an illustration]
+Oil Cooler and Fan 
+
+Phase 4: [Modules Integration]
+Directions for Assembly: [Text]
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+Step 1.1 [Secure fan to cooler]
+[Caption]
+
+SAMPLE TEMPLATE
+Directions for Assembly: [Text]
+[Use this picture size. This should be the specific step for the module using the CAD file. Highlight the specific part.]
+[Use this picture size. This should be the specific step for the module build. Highlight the specific part.]
+[Number of people involved in step]
+Directions for Assembly: [Screw NPTM ends of elbow into cooler, tighten so JIC elbow ends point as an illustration]
+Oil Cooler and Fan 
+
+[Hydraulics Reservoir]
+2
+12:00
+SAMPLE TEMPLATE
+[Use this image size. This should be the picture of the overall module assembly. Attempt to take a pictures with the same view of the CAD file screenshot displayed. Upload this picture on Trovebox and label it with the title P3Mx (in place of 'x' set the module codes)]
+Keep the borders
+[Use this image size. This should be the image the overall module assembly, captured by a CAD file screenshot. Upload this image on Trovebox and label it with the title P3MxVz (in place of 'x' and ‘z’ set the module and view codes)]
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+Use this template if the assembly step is complex and requires a well detailed explanation. Use the template of the next slide to document the sub steps.
+
+
+Part #
+Quant
+Part Name
+Part Image
+[Part Number]
+[Provide a technical name for each part. This name must be used in all documents. Check out the OSE BOM for any previously names]
+[Add an image of each part. Check out the Trovebox for any previously images. Search for the module code/part number. If it is a new part, upload this image on Trovebox and label it with the title Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+[Hydraulics Reservoir: OSE.M18]
+Bill of Materials
+Its a checklist box to help during the inventory
+If this slide isn't enough , create a copy of this slide and add the remaining items
+SAMPLE TEMPLATE
+Check out the OSE Database for any previously parts numbers. The part number must follow the pattern Mx.pn (in place of 'x' and ‘pn’set the module code and the part number code)]
+To better understand when this template should be used, check the note box. Remember to clean the note box after copy the template
+
+hydraulic reservoir notes
+measuring → soapstone beware of offset when drawing lines 
+measure from the outside of the tank bevels 
+measurements in .pdfs are with the side plates attached and not attached → beware of discrepancy 
+for circles use socket to mark
+acetylene → until there is no smoke then add oxygen until  large cone disappears leaving 6 baby cones
+drill small hole in middle 
+pushing works better than pulling
+heat it up a lot → you cant over heat it 
+snail method BABY!! get the junk out of the middle and then worry about cleaning up the sides 
+come at your cut at a soft angle to avoid over cutting 
+
+Hydraulic Reservoir Resources
+http://opensourceecology.org/w/images/8/8c/Reservoir.pdf
+
+http://opensourceecology.org/w/images/6/60/Reservoir_assy.pdf
+
+Bill of Materials (pdf) (for power cube VII)
+(for power cube VI)
+
+Hydraulics Reservoir
+part inventory 
+grind 30 angle on edges of reservoir and two side plates 
+torch holes in reservoir → 
+cut tube piece in half (with the bandsaw)
+welds (3) flanges over two torched holes, and weld the tube over one.
+drill holes for temperature gauge
+drill and tap hole for hydraulic fitting
+pressure test → soap spray 
+grind/reweld if there are leaks 
+weld back brackets together
+weld brackets onto the back side of the tank (use ¼ inch metal length to align and space the brackets)
+weld bolts on top for solenoid bracket → attach but washers and vibration isolators 
+plumbing feature → teflon tape everything → direction matters? 
+machine the brackets (using a mill)
+weld brackets to the tank
+drill two holes in flange for control panel connection 
+weld flange to reservoir 
+Plumbing (final assembly?)
+Cut tubes to length (connecting to the hydraulic pump, to the control panel)
+
+Hydraulics Reservoir
+
+Hydraulics Reservoir
+
+Hydraulics Reservoir
+
+Hydraulics Reservoir

@@ -1,0 +1,118 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRK58GVwn-3VgiI35ktvMY-JwZvFaBHfs8oClfj8ZwkMKbEq0dcC1tvLVDC7K6fuRE6eNbW54q_46BP/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v20.04.27_Build_Instructions; https://wiki.opensourceecology.org/wiki/Wiring_Stepper_Motors_in_Series
+
+## slide 1
+Wire Preparation - 3
+
+Now take the Red and Blue pair of wires, and do the same pattern of cutting and soldering
+Treat  the Red and Blue pair exactly as you have done to the Black and Green pair
+Follow Steps 1-6 exactly but replacing the Red and Blue pair for the Black and Green
+The final results should look like this, with the current path shown:
+
+## slide 2
+Series Z Axis Wiring
+
+Plug to controller
+
+We use series wiring for 4 motors at 24V, so each motor gets about 6V
+Why not 2 motor sets in parallel? Tried that on RAMPS, not enough current
+Keeping current in parallel allows 4 motors to operate with full strength using the simple RAMPS controller - hacking the power of RAMPS to drive more than 2 motors by going in series
+Current is retained, voltage is reduced - but steppers appear to be fine with 6 volts each
+Belt should be caught on the same side of each motor (ex., all on left side) to make all Z carriages go the same direction
+It is easy to move to other belt catcher hole in order to obtain same direction of motion
+
+Plugs to 4 Motors
+
+Black and Green is wire pair 1
+
+Red and Blue
+is wire pair 2
+
+## slide 3
+Wire Preparation - 1
+
+Single Z stepper plug to controller. Plug from Wire Set 1
+
+Combine 4 individual stepper wire sets into one master wire that feeds 4 motors from a single Z plug from the RAMPS controller
+Keep black controller plug on Wire Set 1 only
+Cut off black controller wires on wire sets 2-4, keeping the motor plugs on those wires
+
+Wire pair goes to one set of stepper motor windings. Keep the order of these wires the same for all motors to make motors move in the same direction.
+
+Wire Set 1
+Motor Plug
+
+Wire Set 2
+Motor Plug
+
+Wire Set 3
+Motor Plug
+
+Wire Set 4
+Motor Plug
+
+Keep Black Wire 1 Intact
+
+1
+
+Cut off green wire of Wire Set 1 at 2” mark near the white motor plug and solder to black wire of Wire Set 2
+
+2
+
+Cut off green wire of Wire Set 2 at 2” mark away from white motor plug and solder to black wire of Wire Set 3
+
+Black wire of Wire Set 1
+
+Black wire of Wire Set 2
+
+Black wire of Wire Set 3
+
+Black wire of Wire Set 4
+
+Green wire of Wire Set 1
+
+Green wire of Wire Set 2
+
+Green wire of Wire Set 3
+
+Green wire of Wire Set 4
+
+3
+
+Continue the pattern - and cut off green wire of Wire Set 3 and solder to black wire of Wire Set 4
+
+## slide 4
+Wire Preparation - 2
+
+Continue to Step 4:
+
+Wire Set 1
+Motor Plug
+
+Wire Set 2
+Motor Plug
+
+Wire Set 3
+Motor Plug
+
+Wire Set 4
+Motor Plug
+
+1
+
+2
+
+3
+
+4
+
+Solder green wire of Wire Set 4 to green wire of Wire Set 3
+
+5
+
+Solder green wire of Wire Set 4 to green wire of Wire Set 2
+
+6
+
+Solder green wire of Wire Set 2 to green wire of Wire Set 1

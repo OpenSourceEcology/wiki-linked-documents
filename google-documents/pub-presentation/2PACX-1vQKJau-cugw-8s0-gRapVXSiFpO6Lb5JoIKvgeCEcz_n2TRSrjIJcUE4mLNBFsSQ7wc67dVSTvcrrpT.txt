@@ -1,0 +1,263 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQKJau-cugw-8s0-gRapVXSiFpO6Lb5JoIKvgeCEcz_n2TRSrjIJcUE4mLNBFsSQ7wc67dVSTvcrrpT/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Cordless_Drill_Construction_Set; https://wiki.opensourceecology.org/wiki/OSE_HeroX_-_The_Open_Source_Microfactory_Challenge
+
+## slide 1
+Modules: Technology
+All design in open source 3D CAD, electronics design, and other computation software.  OSHWA-compliant Admissible software list only.
+
+Battery Pack Construction Set
+
+Switch/
+Trigger
+
+1. Electric motor - Must be 3D printed in part, possibly to magnetic PLA core. See Prior Art. Must include design of jigs used to make motors
+2. Battery module - Uses standard small cells that can be packed in a battery pack, or charged independently. Any size battery pack can thus be made. Device can be operated as a corded drill as well.
+3. Transmission - can be off-the-shelf or 3D printed. Nylon reinforced dual material belts are recommended. Pulleys are 3DP. Gears are modular, allowing for different gear ratios for different size machines. Transmission Construction Set emerges. Different transmissions allow for different functions.
+4. Body - ABS + rubber, or other industrial strength materials. Any shape and form is possible. Allows for addition of a  module for mounting the drill as a drill press.
+5. Chuck or Tool Head - any tool head can be used as part of a construction set. Initially - it’s a chuck for a cordless drill
+6. Interfaces - each interface between 2 parts is treated as a module. 8 interfaces
+7. Clutch Module - system can be used with or without it
+
+Charger
+
+Body
+
+Electric Motor Construction Set
+
+Gears/
+Transmission
+
+Clutch
+
+Chuck
+
+## slide 2
+Battery
+
+Battery Pack Construction Set
+
+1. 18650 Cells - each is 3 Ah at 3.7 volts (3000 mAh)
+a. Use Samsung 30Q, the reputed best cell
+b. About 10Whr per cell - or 100 cells for 1 kWh
+i. 48 grams * 100 = 5 kg for 1 kWh.
+c. For much longer life - charge to 80%
+d. For much longer life - do 50% Depth of Discharge
+-> thousands of cycles
+
+2. Battery module - Uses standard small cells that can be packed in a battery pack, or charged independently. Any size battery pack can thus be made.
+
+Charger
+
+## slide 3
+OSE Open Source Microfactory Design Challenge
+
+Design Rationale
+1. Idea is very simple. If we open-source powerful enabling tools of production, and provide open source blueprints for important, valuable products (cars, tractors, houses, production tools) - then we can unleash massive amounts of human potential - eventually eradicating artificial scarcity (poverty, war, hunger, etc).
+a. One big selling point from OSE perspective is lifetime design - you can replace and 3D print new parts for ever if the design is open source
+2. We start with a very basic tool - a cordless drill - which can be manufactured largely with a 3D printer
+a. Billion dollar market in the USA alone, $4B worldwide (USA is 25% of world GDP)
+3. Idea is to promote distributed local enterprise
+4. Clear roadmap exists for other cordless power tools, as we focus on a Construction Set Approach
+a. Battery, motor, gear, body, trigger, toolhead, charger modules
+5. Clear roadmap exists to many other products - such as Aerial drones, Robotic arms, Digital cameras, 3D Priting Filament Makers
+6. Clear roadmap exists for other manufacturing tools:
+a. 3D printers + CNC Circuit Mills - consumer goods and other machines
+b. CNC torch tables - heavy metal machines, such as tractors and excavators
+c. Heavy duty CNC machines - making engines and other
+7. Disruptive promise - 1000x annual return in 4 years ($1B return per year by displacing all consumer throwaway tools)
+8. All IP including enterprise assets are open source (technology, books, storefront, training)
+a. Revenue model for replication is production-as-a-service (production workshops, education workshops
+9. Integrated education - design contests integrate education and production
+
+## slide 4
+Rollout
+
+1. Post on HeroX
+a. Cordless Drill
+b. Greater Vision - but greater vision will be amended based on Year 1
+2. Use that as basis for 10x $10k
+3. Open it up to crowd funding
+4. Based on step 3 - go to corporate sponsors?
+a. Or go to them independently at the beginning
+5. Scoring: more on results than subjective opinion
+a. Design builds upon other
+b. Part of final prize - Integration Day where We Build It
+6. Sub-challenges
+7. Time:
+a. 2-3 months to build community. Sign up here...
+b. 6 months challenge
+8. Prelaunch - pre-registration
+9. Launch - people start scoring points
+10. HeroX entry - on herox page. On challenge page itself
+NEXT
+1. Start HeroX page - pre-registration page
+
+## slide 5
+Manufacturing Technology Developed
+
+Production 3D printer
+Multiple heads
+Must use Universal Axis for scalability, or any other 3D Printing system system that is as easy and low cost to build
+Low cost
+Heated enclosure - for printing ABS without warping
+2’x2’ bed for printing one full part set per print
+Multiple print head capable for producing a minimum of 4 power tools per day
+Could print rubber
+Ceramic printing nozzle is included.
+Circuitry
+Must be produced on an open source cnc circuit mill
+Jigs
+Wire winding for motor, other jigs
+End product is a microfactory with professional grade:
+Cordless and corded power tools
+3D print cluster
+CNC circuit mill
+Filament maker (for producing printing filament while recycling)
+Enables production of construction materials: plumbing, ceramics, plastic lumber, glazing (polycarbonate)
+
+## slide 6
+Collaboration + Rewards
+
+1. License is OSHWA and OSI compliant
+2. Reward structure rewards people building on each other’s work
+3. OSE wiki is used for design contributions
+4. Built prototypes are rewarded, not designs
+5. Grand Prize, second place, third place, top 25, and Crowd contributor prizes
+a. $250k
+b. $100k
+c. $50k
+d. $10k - top 25
+e. $1k - contributors over a certain point rating
+6. Involve First Robotics in Cordless Power Tool Design Challenge
+7. Inolve Crodwsourcing on as many levels of project as possible
+8. Points are gained for original design and for others attributing your work
+a. Attribution is encouraged by featuring commits, and emphasizing that building upon other work gets you ‘free points’. However, originator of idea is also awarded points
+
+## slide 7
+Crowd Sourcing
+
+
+1. Crowdsource the admissible tools of Cordless Power Tool Construction Set
+2. Crowdsource the admissible software tools used in design
+3. Crowdsource potential seed funders ($100k)
+4. Crowdsource matching fund donors
+5. Crowdsource candidates for the Process Manager position
+
+## slide 8
+OSE Role
+
+
+1. Stewards the open source ethic
+2. Sets specifications for the challenge
+
+## slide 9
+OSE Open Source Microfactory Design Challenge:
+Context
+
+Cordless Drill
+
+Any Cordless Power Tool
+
+3D Printer
+
+CNC Torch Table
+
+Heavy Duty CNC Machine
+
+Corded Power Tools
+
+All Cordless Power Tools
+
+Power Tool Construction Set
+
+CNC Construction Set
+
+Any Tool, Any Light or Heavy Machine
+
+## slide 10
+Contest Duration - 2 Years
+
+Phase 1: Cordless Drill technology
+
+Phase 2: Cordless Power Tool Construction Set
+
+Corded Power Tools
+
+Year 1
+
+Year 2
+
+Phase 1: Cordless Drill Manufacturing Technology
+
+Design Contests
+
+Enterprise
+
+Enterprise Training
+
+Open Source Design Capacity
+
+## slide 11
+Documentation
+
+Each Contributor Maintains a Development Template with Burndown
+Attribution of others’ work gets points (borrowing others’ designs and giving credit)
+This is difficult, as true tracking is impossible
+
+## slide 12
+Structure - Cordless Drill
+
+1. $100k seed money from open source enterprises - open source cordless drill; corporate matching funding
+a. Crowd fund to $200k
+b. Corporate matching 5x to $1M
+i. Promise: 1000x return on investment in 4 years ($1B US market for cordless drills alone)
+2. 20% goes to management overhead
+3. Open recruiting call
+a. Process manager manages Development Template burndown of deliverables
+4. 5 areas, $200k Each:
+a. Technology + Production Engineering - year 1. Everything else follows in Year 2.
+b. Documentation - build instructionals. Up to an open source Book and eBook.
+c. Teaching  - open source product design teaching for cordless power tools; AR build teaching; VR build teaching
+d. Contests - develop design contests for students for other cordless tools such as First Robotics
+i. Design new tools using Construction Set approach
+ii. This becomes a teaching tool for schools
+1. 3D printing, machine design. Open source microfactory in general
+e. Enterprise - website template, entrepreneurship training
+i. 3D Printed goods store front via print cluster
+ii. Experience Economy workshops (Extreme Manufacturing)
+
+## slide 13
+Tech Goals
+
+1. Drill meets or exceeds industry standards for professional grade tools
+2. Construction Set for other tools in the future
+a. Construction set for drill body (3D printing)
+3. Includes software
+a. 3D Printer Design Workbench for FreeCAD (Python)
+b. Cordless Drill Design Workbench for FreeCAD
+c. Power Tool Construction Set Workbench for FreeCAD
+4. Tooling is also developed
+a. Open source 3D printer cluster (open hardware and software)
+b. OS Circuit Mill
+c. Open source jigs for motor coil winding + other jigs
+5. Production engineering is documented carefully for 3D printing - how long it takes and how many parts can be printed
+
+## slide 14
+Audience
+
+a. Engineers
+b. Documenters, Artists (graphics, copy)
+c. Educators
+d. Entrepreneurs
+
+## slide 15
+Notes
+
+1. Rewards for Prototypes - not design
+2. Enterprise Website  - website with top 12 product line; sales with on-demand production print cluster; t-shirts + stickers;
+3. Scoring - on production engineering - ease of manufacturing a product line; 3DP, circuit mill, automation, jigs
+a. Esssntially a mirofactory design
+4. Scoring - for ongoing documentation. Dev Template, Burndown, Log
+5. Social network for reporting updates and
+NEXT:

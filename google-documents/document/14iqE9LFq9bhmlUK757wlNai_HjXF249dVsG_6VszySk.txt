@@ -1,0 +1,117 @@
+Title: CNC Torch-Router Table 2 - Overall Machine - Requirements
+Source: https://docs.google.com/document/d/14iqE9LFq9bhmlUK757wlNai_HjXF249dVsG_6VszySk
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Torch-Router_Table_2_-_Overall_Machine_-_Requirements
+
+﻿CNC Torch-Router Table prototype #2 - Overall Machine - Requirements
+
+
+These requirements are regarding the actual physical object in the workshop now, prototype number 2.
+General
+* Open source hardware
+* Open Source controller
+* Has manual height control
+   * If time permits, implement automated height control using capacitance sensing
+* General mechanical design has scaling in mind
+* Interchangeable tool head - oxy torch or laser
+* Low cost - $3-5k in parts for 5x10 table
+* economical recovery for crashes (if the head collides with something at speed)
+* Travel speeds can be modified by using gearing in stepper mount.  
+* Torque can be scaled by using higher torque motors
+* Usable with electric or hydraulic motors
+* Part of OSE product ecology
+* operable from .svg 
+Performance
+* Scalable - frame can be modified to any size, starting with 10 by 5
+* Gantry can be beefed up from non-contact to higher torque like wood routing or metal milling
+* Accuracy - 1/16" over 10'
+* cut speed about 40 inches per minute
+Safety Requirements
+* Safe to operate
+* No fire hazards
+Documentation
+* Operation
+   * Someone should be able to boot it, home, cut stuff, jog, turn it off in an emergency.
+* Electronics wiring and schematics
+   * Wiring information
+   * complete schematic of the electronics.
+   * the lasersaur manual has the stuff for the design of the driveboard.  
+   * There are no designs for the 
+* Mechanics
+   * Completely designed. 
+* Use of the system, including the use of the software.
+
+
+- links to the lasersaur manual, dev board, other things people might find useful when they go to use or modify the machine.
+
+
+
+
+
+
+
+
+What we want to do with this machine, in the near and farther term, and what we want others to be able to do with it.   What role will it play?  Goals for the end of august:  Fully automated, 1/16 inch system, to cut steel up to 1”, on the new gridbeam mechanical system.  To be used for how long before Plasma is wanted?  Then start trying to implement plasma.  
+
+
+Will we use it before it is automated?  Do we want to use it in the near term to save money, in other words, how much?  How much will a system save us if it needs a lot of hand holding, but gets to the finish line?  so good milestone: get to cutting from .svg or .dxf to within tolerance , even with a lot of hand holding and manual intervention.  The work on it will not be highly recyclable, but will be to some degree, and still useable by others.  With keeping an eye to higher automation later.
+
+
+Milestone goals for June 2014:
+* Piercing
+* Capacitance sensing; controlling z axis position,
+* Calibration testing 
+   * What to do in case of bent flats?  that would be a real issue also lack of squareness.  
+   * A python script can use a compensation table to modify the gcode for alignment errors, but not curves.  That will show up as reduced tolerance until we edit the lasaurgrbl.  It may still be within the 1/16 though.  Probably, actually.), the 100 mm not 102 mm issue (mm per step)
+
+
+in parallel: document things ok when it makes sense.  Operation modes, common troubleshooting things, wiring diagrams, pitfalls to watch out for, especially to avoid damaging anything.
+
+
+then, solidification and further documetation: make sure things don’t break spontaneously esp electrical wires, x axis homing is ok they need to home separately or have descrete logic, or good mechanical stops at least with an operator that is well aware of this phenomena of the 2 getting out of step, attach limit switches better and mechanical stops, wiring diagrams and explanation for them.  Power supply for the arduino.  Through switch cable?
+
+
+Documentation testing: give it to someone, leave, and they use the system to boot up, home, cut stuff, jog.  They also acquire a basic understanding of how things work.  The tool chain, and process that occurs when you start from an svg and finish with picking the parts off the table.
+
+
+RF shielding is a long way away, and a fair task.  The system will need an overhaul to implement that.  So we leave it aside for now.
+
+
+
+
+
+
+
+
+
+
+What we want to do with this machine, in the near and farther term, and what we want others to be able to do with it.   What role will it play?  Goals for the end of august:  Fully automated, 1/16 inch system, to cut steel up to 1”, on the new gridbeam mechanical system.  To be used for how long before Plasma is wanted?  Then start trying to implement plasma.  
+
+
+Will we use it before it is automated?  Do we want to use it in the near term to save money, in other words, how much?  How much will a system save us if it needs a lot of hand holding, but gets to the finish line?  so good milestone: get to cutting from .svg or .dxf to withing tolerance , even with a lot of hand holding and manual intervention.  The work on it will not be highly recyclable, but will be to some degree, and still useable by others.  With keeping an eye to higher automation later.
+
+
+
+
+
+
+The information below this line regards the eventual, longer term goals for the torch table project, but not for prototype number 2 -------------------
+General
+* Open source hardware
+* Open Source controller
+* Has automatic height control
+* General mechanical design has scaling in mind
+* Interchangeable tool head - for plasma, oxyacetylene, router, 3D printer, CNC mill, laser.
+* Low cost - $3-5k in parts for 5x10 table, and every 5x10 addition no more than $1k to extend the table
+* economical recovery for crashes (if the head collides with something at speed)
+* Travel speeds can be modified by using gearing in stepper mount.  
+* Torque can be scaled by using higher torque motors
+* Usable with electric or hydraulic motors
+* Part of OSE product ecology
+* operable from .svg 
+Performance
+* Scalable - frame can be modified to any size, starting with 10 by 5
+* Gantry can be beefed up from non-contact to higher torque like wood routing or metal milling
+* Accuracy - 1/16" over 10'
+Safety Requirements
+* Safe to operate
+* No fire hazards

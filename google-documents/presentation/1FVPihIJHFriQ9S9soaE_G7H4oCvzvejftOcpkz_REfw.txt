@@ -1,0 +1,217 @@
+Title: Universal Frame Corners Work Doc
+Source: https://docs.google.com/presentation/d/1FVPihIJHFriQ9S9soaE_G7H4oCvzvejftOcpkz_REfw
+Linked from: https://wiki.opensourceecology.org/wiki/Alexa_Log
+
+Produced By:
+Alexa Little
+
+Universal Frame Corners
+Working Document
+
+Table of contents
+Angle Frame Connector tool examples
+
+Prior Art
+
+OSE 3D Printer Workbench 2020
+3D Printer Workbench: Make Angle Frame Connector
+
+
+Narrative
+I spent a little while playing with the Angle Frame Corner generator that is part of the 3D Printer Workbench in FreeCAD. I may attempt to expose more variables from the connector macro vs restarting from scratch to design a new frame corner for 1/2" rebar. If just a few more things were exposed as variables I would be able to generate a 1/2" square slot for the rebar to be inserted into. Then it's just a matter of tightening down the set screw and you're square. Because only three points of contact are needed for stability, the inside corner of the frame and the set screw/nut are needed.
+
+Ultimate objective: Create rebar corner from angle frame connector tool.
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+These are the default settings for the Angle Frame Connector tool, which outputs a connector for the 1.5” angle iron frame
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+These settings currently fail to create an object. The slot width and thickness cannot be the same.
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+One of the closest settings so far is the above, which would be a large enough slot for ½” rebar, but has walls that are much too thick. , and all of the slots are also too shadow. These sizes are incompatible with the (very necessary) set screw.
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Closer, but the walls are still too thick and the holes for the set screws do not reach all the way through to the slots.
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Same issue,  the walls are still too thick and the holes for the set screws do not reach all the way through to the slots.
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+By playing around with some of the functions in the python files for the corner generator I was  able to modify the length output for the slots. One step closer.
+
+Here is the file I was editing: https://github.com/gbroques/ose-3d-printer-workbench/blob/master/ose3dprinter/part/_frame/angle_frame_connector.py
+
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+I made edits to the definitions for the thickness of the walls vs the slot by adding (read hard-coding) an extra parameter. One step closer again.
+Going to need to revamp a number of things in the workbench to get this to function as smoothly as it does for angle iron frames.
+
+Here is the file I was editing: https://github.com/gbroques/ose-3d-printer-workbench/blob/master/ose3dprinter/part/_frame/angle_frame_connector.py
+
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Edited the file some more, more specifically the functions that define the nut catcher. Just need to adjust the settings for the set screw hole.
+
+Here is the file I was editing: https://github.com/gbroques/ose-3d-printer-workbench/blob/master/ose3dprinter/part/_frame/angle_frame_connector.py
+
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Done! Time to start prototyping :)
+My work is here: (please excuse the fast edits)
+https://github.com/AlexandriaLittle/ose-3d-printer-workbench/tree/Rebar
+
+	set_screw_block_width = 10 (default is 20)
+    	wall_thickness = 4 (mm)
+
+Angle Frame Connector tool examples:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Potential alternative if first design is too loose.
+My work is here: (please excuse the fast edits)
+https://github.com/AlexandriaLittle/ose-3d-printer-workbench/tree/Rebar
+
+	set_screw_block_width = 10 (default is 20)
+    	wall_thickness = 4 (mm)

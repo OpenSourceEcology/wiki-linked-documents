@@ -1,0 +1,107 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTW5FUp7X9upLCZxSxO9S07lm5OsBDIE6gfIiq-54KE-ZyMMainGqvkqrYZF8ejvCe8EXvu6ZEyIk3U/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Workbench_2019
+
+## slide 1
+D3D Workbench in FreeCAD
+D3D Part Library
+
+See existing files at D3D Integration, and also Emmanouill Log
+Frame is filled with axes
+Standard config - X, YY, ZZ
+Key issue: size the frame to whatever size you need, and axes must be of a particular length
+Axis:
+Belt length
+Rod length
+Belt catcher has to be in the correct orientation
+Motor orientation
+For very small machines, build the endstops into the carriage
+For large machines, endstop is ok
+For smaller machine, simple microswitch is ok
+
+## slide 2
+Interface
+
+X  Axis
+
+Click an icon, and it gets you the part automatically
+
+Frame
+
+Heatbed
+
+When you click on icon -
+1. Part appears
+2. Parameters that you select are:
+a. Length of rods - this allows you to build axes of various length - a critical feature of scalability
+b. Belt catcher up or down  - this determines  which direction the axis will move for a given rotation of the motor
+
+Cable Chain
+
+Spool Holder
+
+Controller
+
+Endstop
+
+Y  Axis
+
+Z  Axis
+
+Extruder
+
+Generate Build Volume
+
+Estimate Print Time
+
+Total Cost of Parts
+
+Generate Detailed Version
+
+Wiring
+
+BOM Generator
+
+Just use the
+
+## slide 3
+Required Features of Axis
+
+See File Simplification Doc
+
+Motor
+
+Plug orientation (default is upper right)
+
+Bolt orientation and location
+
+Nut catchers
+
+Strategy:
+Belt - without bumps
+Carriage belt catcher - without bumps
+
+endstop
+
+Magnet holes
+
+Bolt pattern
+
+Belt catch hole
+
+Belt through hole
+
+Bolt hole pattern
+
+Nut catchers
+
+Rod holes
+
+Rod holes
+
+## slide 4
+Extruder - official simple extruder is Prusa i3 MK2 with 8 mm distance sensor
+
+File is over 2MB - need to reduce it by taking out internal components for the purpose of the D3D Workbench.
+We can always replace with the detailed version
+For purpose of design, it is important to have lightweight files that show critical features, but not details. Speed of design is more important than including all details.

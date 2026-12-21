@@ -1,0 +1,456 @@
+Title: OSE STEAM Camp Lesson Plan
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vQc0Eu6horSTzNzgSmQD9GRDP7ej1Hk0_63oFae2sWKUPlO9r1VGu7vqUKS2OKtyujsgNUjbUvdzxtI/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Andreas_Log; https://wiki.opensourceecology.org/wiki/OSE_Lesson_Repository
+
+## sheet: New Schedule
+Contact	Goal/Theme	Lesson	Time	Module	Topic/Content				Link	Content written down	Lesson wiki	Lesson made	Content recorded	To-Do	-When	-Who	Questions/Issues	To-Do backlog or link
+			First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.
+			Day 1 : First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.
+		1.0	9am,	Welcome & OSE Introduction	OSE & STEAM Camp Introduction	30.0			https://wiki.opensourceecology.org/wiki/OSE_Introduction		trash-canned			Marcin	No pause?
+	Participant introduction & STEAM camp expectations	30.0
+2 D3D Printer Universal and the universal axis Marcin	10-11am	3D Printer (D3D Universal)	Overview D3D Universal, Files, Documentation	30.0		D3D Universal Build Manual
+	Unpacking (what is covered here?)	30.0		110	https://wiki.opensourceecology.org/wiki/D3D_Simple
+	Preparation, check that you have the parts for the base, 2 idler units and the x axis, and tools	15.0	110
+44176.0		Glue the bed, Peel and attach BuildTak to spring steel,	5.0	Universal Axis Build
+	Build 2 idler units for z and x axis	15.0
+Build X-axis	Assemble X Axis Carriege - (once bed-glue is dried)	10.0
+Assemble X axis Idler	10.0
+Assemble X axis motor parts	10.0
+Assemble all X axis parts	10.0
+12am-1pm	Lunch		60.0
+1pm-1.30pm	Build Y Axis	Check that you have the Y-axis parts and prepare the parts, slightly different from x axis, we already have tools	5.0
+Assemble Y Axis Carriege	5.0
+Assemble Y axis Idler	5.0
+Assemble Y axis motor parts	5.0
+Assemble Y axis parts	5.0
+	catch up / break	5.0
+1.30 pm -2 pm	build Z-axis	Check that you have the Z-axis parts and prepare the parts	5.0
+Z Axis motor part	5.0
+Assemble Z axis carriege (assembled on the X axis motor piece	5.0
+Assemble Z axis	5.0
+catch up / break	10.0
+3.0	2-3 pm	Controller	Controller	60.0		1 hour	Universal Controller Build - for printer, plotter, cnc mill, welder, battery charger, temperature logger, and motor controller.
+5.0	3-4pm	Mount on base and calibrate	Mount on base and wire	30.0	60.0		Wiring build
+	Calibrate	30.0
+6.0	4-4.30 pm	Trouble shoot	Catch up & troubleshoot	30.0
+	7.0	4.30-5.30 pm	FreeCAD + print	Learning the basic FreeCAD workflow for design	25.0
+	FreeCAD Basic workflow
+	FreeCAD Tutorial 1
+	FreeCAD Tutorial 2
+	FreeCAD Test
+	FreeCAD Design (& print?) something simple
+	Put in workbench here?
+	FreeCAD Test	5.0
+	Design something small to print	20.0
+	Start print	10.0
+		5.30-7 pm	Socialize / Catch up
+Day 2
+		9-9:30	Open Source Projects: Collaborative literacy, Open Source Project management, our tools	How to Start an Open Source Project to change the world with Collaborative Literacy and Open Source Product Development. Skills, Incentive Challenges, and Extereme Build Events for Extreme Manufacturing. Dev Kit + Meetups + Open Source Everything Store Open source project infrastructure concepts: module-based design, work logs, wikis, project dev template on wiki, Forum, bug tracker, FAQ, Wiki Taxonomy, Infobox, FreeCAD, Comments (to OSE Workshops FB), cloud editable Google Presentations, Gitlab. Roadmap, critical path, repos, versioning, version history, part libraries. Open Source Boot Camp Universal Axis Tools: 3D printer, circuit plotter, cnc mill. OSE Dev Kit - Universal Axis Tools + OSE Linux, FreeCAD, Cura, Arduino IDE, OBS Studio, Kdelive, KiCAD, Blender, FB, Twitter, Forum. Open Source Everything Store - the Open Source Amazon
+	9:30-10	Reflections	Reflections + Background 3D printing of circuit plotter parts
+9.0	10am-11am	Modular Electronics (deleted?)	Controllers test
+Power electronics
+Sensors and displays
+Wiring, conector types, and communications
+pieter	10.0	11am-12am	Designing in KiCad: an Arduino Uno	KiCad 101				https://wiki.opensourceecology.org/wiki/KiCad_101
+Generate toolpath files for plotting
+Import electronics from KiCad into FreeCad
+Using FlatCam, Post-processing, and importing into lulzbot Cura
+11.0	12am-1pm	Build a Circuit Plotter	How to design a modular, quick-connect XY plotter tool head for the Universal Axis				https://wiki.opensourceecology.org/wiki/Circuit_Plotter
+How to etch circuits in an environmentally friendly way
+jessica?	Pen holder build
+Building the quick mount
+Modifying Marlin Software for a plotter application including bath agitation on bed.
+Lunch	1pm-2pm
+12.0	2pm-3pm	Plotting and Etching an Arduino Uno	Making an Arduino Uno-like microcontroller board from scratch using the Circuit Plotter and DIY Arduino
+			https://wiki.opensourceecology.org/wiki/DIY_Arduino
+13.0	3pm-4pm
+14.0	4pm-5pm	Soldering an Arduino together	Soldering components
+15.0	5pm-6pm	Programming the arduino with arduino IDE. Sketch and upload
+Test run with Reprapdiscount full graphic smart controller
+	Day 3
+3.0		*	9am-10am	Reflections and learnings
+3.0	16.0	10am-11am							Plotting and Drill Combined Exercise
+3.0	17+18	11am-12am
+3.0	12am-1pm
+3.0	Lunch	1pm-2pm
+3.0	18.0	2pm-3pm	Motor controller build	only for our own designed motor?
+3.0	19+20	3pm-5pm	Making a CNC mill from an electric motor	Mounting the motor and attach a 2 mm milling bit
+3.0	19+20	3pm-5pm	Making a Quick-attach mount for the Universal Axis
+3.0	19+20	3pm-5pm	Wiring the motor
+3.0	21.0	5pm-6pm	Using Marlin for CNC Milling with auto bed leveling	Mounting a work piece
+3.0	Sample CNC Milling of aluminium
+Day 4 - Build OSE Shredder (or engine to shredder)
+4.0	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	9am-10am	Reflections and learnings
+4.0	22.0	10am-11am
+4.0
+4.0	23+24	11am-12am
+4.0
+4.0
+4.0	12am-1pm
+4.0	Lunch	1pm-2pm
+4.0	25+26
+4.0	25+26
+4.0	27+28	3:30pm-6pm
+4.0	3:30pm-6pm
+4.0	3:30pm-6pm
+4.0	3:30pm-6pm
+4.0	3:30pm-6pm
+Day 5 Project Day. Aerial Drone, Raspberry Pi Tablet & Video production studio, Cordless Drill / Vacuum Robot, Plastic Shredder
+5.0	Project Day. Aerial Drone, Raspberry Pi Tablet & Video production studio, Cordless Drill / Vacuum Robot, Plastic Shredder		9am-10am
+5.0		10am-11am
+5.0		11am-12am
+5.0		12am-1pm
+5.0		1pm-2pm
+5.0		2pm-3pm
+5.0		3pm-4pm
+5.0		4pm-5pm
+5.0		5pm-6pm
+Assorted
+Jeremy Drost?	Plotting & Drill Combined Exercise	What day did they run it, and what time? It's on 2nd day in the march event, but that seems unrealistic
+## sheet: second newest - before march in
+Day	Goal/Theme	Lesson	Time	Module	Topic/Content				Link	Content written down	Lesson wiki	Lesson made	Content recorded	To-Do	-When	-Who	Questions/Issues	To-Do backlog or link
+			Day 1
+1.0	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	1.0	9am,	Welcome & OSE Introduction	OSE & STEAM Camp Introduction	30.0			https://wiki.opensourceecology.org/wiki/OSE_Introduction		trash-canned			Marcin	No pause?
+	Participant introduction & STEAM camp expectations	30.0
+2 D3D Printer Universal and the universal axis	10-11am	3D Printer (D3D Universal)	Overview D3D Universal, Files, Documentation	30.0
+	Unpacking (what is covered here?)	30.0		165	https://wiki.opensourceecology.org/wiki/D3D_Simple
+	Preparation, check that you have the parts for the base, 2 idler units and the x axis, and tools	15.0	165		D3D Universal Build Manual
+	5 minute	Overview Universal Axis v2.0 - simple diagram, parts, how it works	5.0
+44176.0		Glue the bed, Peel and attach BuildTak to spring steel,	5.0	Universal Axis Build
+	Build 2 idler units for z and x axis	15.0
+Build X-axis	Assemble X Axis Carriege - (once bed-glue is dried)	10.0
+Assemble X axis Idler	10.0
+Assemble X axis motor parts	10.0
+Assemble all X axis parts	10.0
+12am-1pm	Lunch		60.0
+1-2pm	Build Y Axis	Check that you have the Y-axis parts and prepare the parts, slightly different from x axis, we already have tools	10.0
+Assemble Y Axis Carriege	10.0
+Assemble Y axis Idler	10.0
+Assemble Y axis motor parts	10.0
+Assemble Y axis parts	10.0
+	catch up / break	10.0
+2-3 pm	build Z-axis	Check that you have the Z-axis parts and prepare the parts	10.0
+Z axis idler	5.0
+Z Axis motor part	10.0
+Assemble Z axis carriege (assembled on the X axis motor piece	10.0
+Assemble Z axis	10.0
+3.0	3-4pm	Controller	Controller	60.0		1 hour	Universal Controller Build - for printer, plotter, cnc mill, welder, battery charger, temperature logger, and motor controller.
+4.0	4-5pm (how low can we go?)	Extruder	Extruder	60.0		2 hours	Simple Extruder Build - build of a simple extruder that anyone can build from 3d printed parts, and off-shelf stock parts by cutting and drilling
+5.0	5-6pm	Mount on base and calibrate	Mount on base and wire	30.0	60.0		Wiring build
+	Calibrate	30.0
+6.0	6-6:30 / 7pm	3D Print	Catch up & print something small (FreeCAD -> print)	30-60
+		(getting rid of the clamps
+	Freecad - The Lost Lecture	FreeCAD Basic workflow
+	FreeCAD Tutorial 1
+	FreeCAD Tutorial 2
+	FreeCAD Test
+	FreeCAD Design (& print?) something simple
+	Put in workbench here?
+		D3D printer - Marcin
+Day 2
+		9-9:30	Open Source Projects: Collaborative literacy, Open Source Project management, our tools	How to Start an Open Source Project to change the world with Collaborative Literacy and Open Source Product Development. Skills, Incentive Challenges, and Extereme Build Events for Extreme Manufacturing. Dev Kit + Meetups + Open Source Everything Store Open source project infrastructure concepts: module-based design, work logs, wikis, project dev template on wiki, Forum, bug tracker, FAQ, Wiki Taxonomy, Infobox, FreeCAD, Comments (to OSE Workshops FB), cloud editable Google Presentations, Gitlab. Roadmap, critical path, repos, versioning, version history, part libraries. Open Source Boot Camp Universal Axis Tools: 3D printer, circuit plotter, cnc mill. OSE Dev Kit - Universal Axis Tools + OSE Linux, FreeCAD, Cura, Arduino IDE, OBS Studio, Kdelive, KiCAD, Blender, FB, Twitter, Forum. Open Source Everything Store - the Open Source Amazon
+		9:30-10	Reflections	Reflections + Background 3D printing of circuit plotter parts
+9.0	10am-11am	Modular Electronics	Controllers
+Power electronics
+Sensors and displays
+Wiring, conector types, and communications
+peter	10.0	11am-12am	Designing in KiCad: an Arduino Uno	KiCad 101				https://wiki.opensourceecology.org/wiki/KiCad_101
+Generate toolpath files for plotting
+Import electronics from KiCad into FreeCad
+Using FlatCam, Post-processing, and importing into lulzbot Cura
+11.0	12am-1pm	Build a Circuit Plotter	How to design a modular, quick-connect XY plotter tool head for the Universal Axis				https://wiki.opensourceecology.org/wiki/Circuit_Plotter
+How to etch circuits in an environmentally friendly way? Muriatic acid and hydrogen peroxiode toxic off gas
+jessica?
+Printing the quick mount
+Modifying Marlin Software for a plotter application including bath agitation on bed.?
+Lunch	1pm-2pm
+12.0	2pm-3pm	Plotting and Etching an Arduino Uno	Making an Arduino Uno-like microcontroller board from scratch using the Circuit Plotter and DIY Arduino				https://wiki.opensourceecology.org/wiki/Circuit_Plotter
+			https://wiki.opensourceecology.org/wiki/DIY_Arduino
+13.0	3pm-4pm
+14.0	4pm-5pm	Soldering an Arduino together	Soldering components
+15.0	5pm-6pm	Programming the arduino with arduino IDE. Sketch and upload
+Test run with Reprapdiscount full graphic smart controller
+Day 3
+3.0	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	9am-10am	Reflections and learnings
+3.0	16.0	10am-11am	Designing Brushless Electric Motors	Axial flux vs radial flux motors
+Design of a simple coreless Radial Flux motor. FreeCAD Motor Designer.
+Design of a brushless motor controller
+3.0	17+18	11am-12am	Electric motor build - Building a 50W stackable axial flux pancake motor	Coil winding using a winding jig
+magnet attachment to CNC cut disk
+Motor assembly with 3D printed parts
+3.0	12am-1pm
+3.0	Lunch	1pm-2pm
+3.0	18.0	2pm-3pm	Motor controller build
+3.0	19+20	3pm-5pm	Making a CNC mill from the electric motor	Mounting the motor and attach a 2 mm milling bit
+3.0	19+20	3pm-5pm	Making a Quick-attach mount for the Universal Axis
+3.0	19+20	3pm-5pm	Wiring the motor
+3.0	21.0	5pm-6pm	Using Marlin for CNC Milling with auto bed leveling	Mounting a work piece
+3.0	Sample CNC Milling of aluminium
+4.0	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	9am-10am	Reflections and learnings
+4.0	22.0	10am-11am	Battery apacsk for just about everything	How to design battery packs. Scalable, parametric battery holder in FreeCAD with interconnects.
+4.0	How to design a RAMPS battery charger for 18650 cells
+4.0	23+24	11am-12am	Building a 24V battery pack - from a prepared and 3D printed kit	Building Battery Holder
+4.0	Interconnecting batteries
+4.0	Adding a state of charge indicator light
+4.0	12am-1pm
+4.0	Lunch	1pm-2pm
+4.0	25+26	2pm-3pm	Arduino-controlled Battery Charger	Hardware build (1 lesson each?)
+4.0	25+26	3pm-3:30pm	Software and its logic (1 lesson each?)
+4.0	27+28	3:30pm-6pm	An Arduino-Controlled Cordless Welder	Circuit Build of power stage - understanding how to switch large amounts of current with an Arduino brain
+4.0	3:30pm-6pm	Connection to Universal Controller - to provide current control, selectable through the LCD screen
+4.0	3:30pm-6pm	Programming the Arduino controller - controller logic
+4.0	3:30pm-6pm	How to program the Reprapdiscount Smart Controller LCD screen
+4.0	3:30pm-6pm	How to weld + Doing a sample weld
+5.0	Project Day. Aerial Drone, Raspberry Pi Tablet & Video production studio, Cordless Drill / Vacuum Robot, Plastic Shredder		9am-10am
+5.0		10am-11am
+5.0		11am-12am
+5.0		12am-1pm
+5.0		1pm-2pm
+5.0		2pm-3pm
+5.0		3pm-4pm
+5.0		4pm-5pm
+5.0		5pm-6pm
+## sheet: not as new
+Day	Time	Goal/Theme	Lesson	Module	Topic/Content				Link	Lesson wiki	Content written down	Lesson made	Content recorded	To-Do	-When	-Who	Questions/Issues	To-Do backlog or link
+1.0	9am,	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	1.0	Welcome & OSE Introduction	Collaborative Design for a Transparent and Inclusive Economy of Abundance				https://wiki.opensourceecology.org/wiki/OSE_Introduction	trash-canned				Marcin	No pause?
+1.0	10am-11am	2.0	Open Source Projects: Collaborative literacy, Open Source Project management, our tools	How to Start an Open Source Project to change the world with Collaborative Literacy and Open Source Product Development. Skills, Incentive Challenges, and Extereme Build Events for Extreme Manufacturing. Dev Kit + Meetups + Open Source Everything Store Open source project infrastructure concepts: module-based design, work logs, wikis, project dev template on wiki, Forum, bug tracker, FAQ, Wiki Taxonomy, Infobox, FreeCAD, Comments (to OSE Workshops FB), cloud editable Google Presentations, Gitlab. Roadmap, critical path, repos, versioning, version history, part libraries. Open Source Boot Camp Universal Axis Tools: 3D printer, circuit plotter, cnc mill. OSE Dev Kit - Universal Axis Tools + OSE Linux, FreeCAD, Cura, Arduino IDE, OBS Studio, Kdelive, KiCAD, Blender, FB, Twitter, Forum. Open Source Everything Store - the Open Source Amazon
+1.0	11am-11:45am	3.0	Freecad	Learning the basic FreeCAD workflow for design				same as Freecad 101?
+1.0	11.45am-12am	FreeCAD Test
+1.0	12am-1pm	4.0	3D printer design with universal axis	3D Printer design workbench in freecad - Universal Axis, Universal Controller, and Marlin CNC Control				no one for 3D printer design workbench Freecad - Universal axis https://wiki.opensourceecology.org/wiki/Universal_Axis ; Universal controller https://wiki.opensourceecology.org/wiki/Universal_Controller Marlin CNC Control https://wiki.opensourceecology.org/wiki/Marlin_CNC_Control
+-Designing a 3D printer with workbbench in Freecad (20 min?)		20?
+-Universal axis		15?
+-Universal controller		10?
+-Marlin control CNC		10?
+-5 min pause		5.0
+1.0	43862.0	Lunch
+1.0	2-6pm	5,6,7,8	3D Printer (D3D Universal)	Overview D3D Universal, Files	15.0	15.0	180	https://wiki.opensourceecology.org/wiki/D3D_Simple
+			Preparation, check that you have the parts for the base, 2 idler units and the x axis, and tools	15.0	165
+1.0	2-6pm		Glue the bed, Peel and attach BuildTak to spring steel,	5.0	Universal Axis Build
+1.0	2-6pm		Build 2 idler units for z and x axis	15.0
+1.0	2-6pm	Build X-axis	Assemble X Axis Carriege - (once bed-glue is dried)	10.0
+			Assemble X axis Idler	10.0
+			Assemble X axis motor parts	10.0
+			Axemble all X axis parts	10.0
+			Check that you have the Y-axis parts and prepare the parts, slightly different from x axis, we already have tools	10.0
+			Assemble Y Axis Carriege	10.0
+			Assemble Y axis Idler	10.0
+			Assemble Y axis motor parts	10.0
+			Assemble Y axis parts	10.0
+		build Z-axis	Check that you have the Z-axis parts and prepare the parts	10.0
+			Z Axis motor part	10.0
+			Assemble Z axis carriege (assembled on the X axis motor piece	10.0
+			Assemble Z axis	10.0
+		Break and catc-up 15 min
+		1 hour	Controller			1 hour	Universal Controller Build - for printer, plotter, cnc mill, welder, battery charger, temperature logger, and motor controller.
+1.0	2-6pm	2 hours	Extruder			2 hours
+1.0	2-6pm	Extruder			Simple Extruder Build - build of a simple extruder that anyone can build from 3d printed parts, and off-shelf stock parts by cutting and drilling
+1.0	2-6pm	Mount on base and calibrate	Mount on base and wire	30.0		1 hour	Wiring build
+									First Run - and 3D Printed Hacksaw or Mini Drill
+									Scalability Fun - using a longer version of 3D printer by combining 4 printers into 1
+2.0	9am-10am	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	Reflections + Background 3D printing of circuit plotter parts
+10am-11am	9.0	Modular Electronics	Controllers
+Power electronics
+Sensors and displays
+Wiring, conector types, and communications
+11am-12am	10.0	Designing in KiCad: an Arduino Uno	KiCad 101				https://wiki.opensourceecology.org/wiki/KiCad_101
+Generate toolpath files for plotting
+Import electronics from KiCad into FreeCad
+Using FlatCam, Post-processing, and importing into lulzbot Cura
+12am-1pm	11.0	Build a Circuit Plotter	How to design a modular, quick-connect XY plotter tool head for the Universal Axis				https://wiki.opensourceecology.org/wiki/Circuit_Plotter
+How to etch circuits in an environmentally friendly way
+Pen holder build
+Building the quick mount
+Modifying Marlin Software for a plotter application including bath agitation on bed.
+1pm-2pm	Lunch
+2pm-3pm	12.0	Plotting and Etching an Arduino Uno	Making an Arduino Uno-like microcontroller board from scratch using the Circuit Plotter and DIY Arduino				https://wiki.opensourceecology.org/wiki/Circuit_Plotter
+			https://wiki.opensourceecology.org/wiki/DIY_Arduino
+3pm-4pm	13.0
+4pm-5pm	14.0	Soldering an Arduino together	Soldering components
+5pm-6pm	15.0	Programming the arduino with arduino IDE. Sketch and upload
+Test run with Reprapdiscount full graphic smart controller
+3.0	9am-10am	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	Reflections and learnings
+3.0	10am-11am	16.0	Designing Brushless Electric Motors	Axial flux vs radial flux motors
+Design of a simple coreless Radial Flux motor. FreeCAD Motor Designer.
+Design of a brushless motor controller
+3.0	11am-12am	17+18	Electric motor build - Building a 50W stackable axial flux pancake motor	Coil winding using a winding jig
+magnet attachment to CNC cut disk
+Motor assembly with 3D printed parts
+3.0	12am-1pm
+3.0	1pm-2pm	Lunch
+3.0	2pm-3pm	18.0	Motor controller build
+3.0	3pm-5pm	19+20	Making a CNC mill from the electric motor	Mounting the motor and attach a 2 mm milling bit
+3.0	3pm-5pm	19+20	Making a Quick-attach mount for the Universal Axis
+3.0	3pm-5pm	19+20	Wiring the motor
+3.0	5pm-6pm	21.0	Using Marlin for CNC Milling with auto bed leveling	Mounting a work piece
+3.0	Sample CNC Milling of aluminium
+4.0	9am-10am	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	Reflections and learnings
+4.0	10am-11am	22.0	Battery apacsk for just about everything	How to design battery packs. Scalable, parametric battery holder in FreeCAD with interconnects.
+4.0	How to design a RAMPS battery charger for 18650 cells
+4.0	11am-12am	23+24	Building a 24V battery pack - from a prepared and 3D printed kit	Building Battery Holder
+4.0	Interconnecting batteries
+4.0	Adding a state of charge indicator light
+4.0	12am-1pm
+4.0	1pm-2pm	Lunch
+4.0	2pm-3pm	25+26	Arduino-controlled Battery Charger	Hardware build (1 lesson each?)
+4.0	3pm-3:30pm	25+26	Software and its logic (1 lesson each?)
+4.0	3:30pm-6pm	27+28	An Arduino-Controlled Cordless Welder	Circuit Build of power stage - understanding how to switch large amounts of current with an Arduino brain
+4.0	3:30pm-6pm	Connection to Universal Controller - to provide current control, selectable through the LCD screen
+4.0	3:30pm-6pm	Programming the Arduino controller - controller logic
+4.0	3:30pm-6pm	How to program the Reprapdiscount Smart Controller LCD screen
+4.0	3:30pm-6pm	How to weld + Doing a sample weld
+5.0	9am-10am	Project Day. Aerial Drone, Raspberry Pi Tablet & Video production studio, Cordless Drill / Vacuum Robot, Plastic Shredder
+5.0	10am-11am
+5.0	11am-12am
+5.0	12am-1pm
+5.0	1pm-2pm
+5.0	2pm-3pm
+5.0	3pm-4pm
+5.0	4pm-5pm
+5.0	5pm-6pm
+6.0	9am-10am	Project Day
+6.0	10am-11am
+6.0	11am-12am
+6.0	12am-1pm
+6.0	1pm-2pm
+6.0	2pm-3pm
+6.0	3pm-4pm
+6.0	4pm-5pm
+6.0	5pm-6pm
+7.0	9am-10am	Startup Camp
+7.0	10am-11am
+7.0	11am-12am
+7.0	12am-1pm
+7.0	1pm-2pm
+7.0	2pm-3pm
+7.0	3pm-4pm
+7.0	4pm-5pm
+7.0	5pm-6pm
+8.0	9am-10am	Startup Camp
+8.0	10am-11am
+8.0	11am-12am
+8.0	12am-1pm
+8.0	1pm-2pm
+8.0	2pm-3pm
+8.0	3pm-4pm
+8.0	4pm-5pm
+8.0	5pm-6pm
+9.0	9am-10am	Startup Camp
+9.0	10am-11am
+9.0	11am-12am
+9.0	12am-1pm
+9.0	1pm-2pm
+9.0	2pm-3pm
+9.0	3pm-4pm
+9.0	4pm-5pm
+9.0	5pm-6pm
+## sheet: Copy of Course Schedule
+Day	Time	Goal/Theme	Lesson	Module	Topic/Content	Link	Lesson wiki	Content written down	Lesson made	Content recorded	To-Do	-When	-Who	Questions/Issues	To-Do backlog or link
+1.0	9am,	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	1.0	Welcome & OSE Introduction	Collaborative Design for a Transparent and Inclusive Economy of Abundance	https://wiki.opensourceecology.org/wiki/OSE_Introduction	trash-canned				Marcin	No pause?
+1.0	10am-11am	2.0	Open Source Projects: Collaborative literacy, Open Source Project management, our tools	How to Start an Open Source Project to change the world with Collaborative Literacy and Open Source Product Development. Skills, Incentive Challenges, and Extereme Build Events for Extreme Manufacturing. Dev Kit + Meetups + Open Source Everything Store Open source project infrastructure concepts: module-based design, work logs, wikis, project dev template on wiki, Forum, bug tracker, FAQ, Wiki Taxonomy, Infobox, FreeCAD, Comments (to OSE Workshops FB), cloud editable Google Presentations, Gitlab. Roadmap, critical path, repos, versioning, version history, part libraries. Open Source Boot Camp Universal Axis Tools: 3D printer, circuit plotter, cnc mill. OSE Dev Kit - Universal Axis Tools + OSE Linux, FreeCAD, Cura, Arduino IDE, OBS Studio, Kdelive, KiCAD, Blender, FB, Twitter, Forum. Open Source Everything Store - the Open Source Amazon
+1.0	11am-11:45am	3.0	Freecad	Learning the basic FreeCAD workflow for design	same as Freecad 101?
+1.0	11.45am-12am	FreeCAD Test
+1.0	12am-1pm	4.0	3D printer design with universal axis	3D Printer design workbench in freecad - Universal Axis, Universal Controller, and Marlin CNC Control	no one for 3D printer design workbench Freecad - Universal axis https://wiki.opensourceecology.org/wiki/Universal_Axis ; Universal controller https://wiki.opensourceecology.org/wiki/Universal_Controller Marlin CNC Control https://wiki.opensourceecology.org/wiki/Marlin_CNC_Control
+1.0	43862.0	Lunch
+1.0	2-6pm	5,6,7,8	3D Printer (is it not D3D Universal?)	Build Overview of D3D Simple	https://wiki.opensourceecology.org/wiki/D3D_Simple
+1.0	2-6pm		Universal Axis Build
+1.0	2-6pm		Universal Controller Build - for printer, plotter, cnc mill, welder, battery charger, temperature logger, and motor controller.
+1.0	2-6pm		Simple Extruder Build - build of a simple extruder that anyone can build from 3d printed parts, and off-shelf stock parts by cutting and drilling
+1.0	2-6pm		Wiring build
+1.0	2-6pm		First Run - and 3D Printed Hacksaw or Mini Drill
+1.0	2-6pm			Scalability Fun - using a longer version of 3D printer by combining 4 printers into 1
+2.0	9am-10am	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	Reflections + Background 3D printing of circuit plotter parts
+10am-11am	9.0	Modular Electronics	Controllers
+Power electronics
+Sensors and displays
+Wiring, conector types, and communications
+11am-12am	10.0	Designing in KiCad: an Arduino Uno	KiCad 101	https://wiki.opensourceecology.org/wiki/KiCad_101
+Generate toolpath files for plotting
+Import electronics from KiCad into FreeCad
+Using FlatCam, Post-processing, and importing into lulzbot Cura
+12am-1pm	11.0	Build a Circuit Plotter	How to design a modular, quick-connect XY plotter tool head for the Universal Axis	https://wiki.opensourceecology.org/wiki/Circuit_Plotter
+How to etch circuits in an environmentally friendly way
+Pen holder build
+Building the quick mount
+Modifying Marlin Software for a plotter application including bath agitation on bed.
+1pm-2pm	Lunch
+2pm-3pm	12.0	Plotting and Etching an Arduino Uno	Making an Arduino Uno-like microcontroller board from scratch using the Circuit Plotter and DIY Arduino	https://wiki.opensourceecology.org/wiki/Circuit_Plotter
+https://wiki.opensourceecology.org/wiki/DIY_Arduino
+3pm-4pm	13.0
+4pm-5pm	14.0	Soldering an Arduino together	Soldering components
+5pm-6pm	15.0	Programming the arduino with arduino IDE. Sketch and upload
+Test run with Reprapdiscount full graphic smart controller
+3.0	9am-10am	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	Reflections and learnings
+3.0	10am-11am	16.0	Designing Brushless Electric Motors	Axial flux vs radial flux motors
+Design of a simple coreless Radial Flux motor. FreeCAD Motor Designer.
+Design of a brushless motor controller
+3.0	11am-12am	17+18	Electric motor build - Building a 50W stackable axial flux pancake motor	Coil winding using a winding jig
+magnet attachment to CNC cut disk
+Motor assembly with 3D printed parts
+3.0	12am-1pm
+3.0	1pm-2pm	Lunch
+3.0	2pm-3pm	18.0	Motor controller build
+3.0	3pm-5pm	19+20	Making a CNC mill from the electric motor	Mounting the motor and attach a 2 mm milling bit
+3.0	3pm-5pm	19+20	Making a Quick-attach mount for the Universal Axis
+3.0	3pm-5pm	19+20	Wiring the motor
+3.0	5pm-6pm	21.0	Using Marlin for CNC Milling with auto bed leveling	Mounting a work piece
+3.0	Sample CNC Milling of aluminium
+4.0	9am-10am	First 4 days: Every participant builds and takes home a 3-in-1 CNC machine with quick-exchange toolheads. We also build a cordless welder.	*	Reflections and learnings
+4.0	10am-11am	22.0	Battery apacsk for just about everything	How to design battery packs. Scalable, parametric battery holder in FreeCAD with interconnects.
+4.0	How to design a RAMPS battery charger for 18650 cells
+4.0	11am-12am	23+24	Building a 24V battery pack - from a prepared and 3D printed kit	Building Battery Holder
+4.0	Interconnecting batteries
+4.0	Adding a state of charge indicator light
+4.0	12am-1pm
+4.0	1pm-2pm	Lunch
+4.0	2pm-3pm	25+26	Arduino-controlled Battery Charger	Hardware build (1 lesson each?)
+4.0	3pm-3:30pm	25+26	Software and its logic (1 lesson each?)
+4.0	3:30pm-6pm	27+28	An Arduino-Controlled Cordless Welder	Circuit Build of power stage - understanding how to switch large amounts of current with an Arduino brain
+4.0	3:30pm-6pm	Connection to Universal Controller - to provide current control, selectable through the LCD screen
+4.0	3:30pm-6pm	Programming the Arduino controller - controller logic
+4.0	3:30pm-6pm	How to program the Reprapdiscount Smart Controller LCD screen
+4.0	3:30pm-6pm	How to weld + Doing a sample weld
+5.0	9am-10am	Project Day. Aerial Drone, Raspberry Pi Tablet & Video production studio, Cordless Drill / Vacuum Robot, Plastic Shredder
+5.0	10am-11am
+5.0	11am-12am
+5.0	12am-1pm
+5.0	1pm-2pm
+5.0	2pm-3pm
+5.0	3pm-4pm
+5.0	4pm-5pm
+5.0	5pm-6pm
+6.0	9am-10am	Project Day
+6.0	10am-11am
+6.0	11am-12am
+6.0	12am-1pm
+6.0	1pm-2pm
+6.0	2pm-3pm
+6.0	3pm-4pm
+6.0	4pm-5pm
+6.0	5pm-6pm
+7.0	9am-10am	Startup Camp
+7.0	10am-11am
+7.0	11am-12am
+7.0	12am-1pm
+7.0	1pm-2pm
+7.0	2pm-3pm
+7.0	3pm-4pm
+7.0	4pm-5pm
+7.0	5pm-6pm
+8.0	9am-10am	Startup Camp
+8.0	10am-11am
+8.0	11am-12am
+8.0	12am-1pm
+8.0	1pm-2pm
+8.0	2pm-3pm
+8.0	3pm-4pm
+8.0	4pm-5pm
+8.0	5pm-6pm
+9.0	9am-10am	Startup Camp
+9.0	10am-11am
+9.0	11am-12am
+9.0	12am-1pm
+9.0	1pm-2pm
+9.0	2pm-3pm
+9.0	3pm-4pm
+9.0	4pm-5pm
+9.0	5pm-6pm

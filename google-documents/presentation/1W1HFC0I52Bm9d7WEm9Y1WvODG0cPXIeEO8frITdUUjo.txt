@@ -1,0 +1,42 @@
+Title: 3/26/26 Iconic CAD Progress Update
+Source: https://docs.google.com/presentation/d/1W1HFC0I52Bm9d7WEm9Y1WvODG0cPXIeEO8frITdUUjo
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_3-26-26
+
+3/26/26 Iconic CAD Progress Update
+TLDR: Today was about turning the web UI from a working proof-of-concept into a real tool. Interior walls were added with automatic blocking detection - the system figures out whether continuous (vertical stud) or transverse (ladder) blocking is needed at each connection and writes it into the exported JSON. A full UI/UX overhaul also landed: zoom/pan, undo/redo, hotkeys, save/load, a live Three.js 3D preview, and a BOM + cost estimator that updates in real time as modules are placed.
+GitLab Repo
+
+What we started with today
+Web UI was in functioning but crude state. User spawns a localhost web UI. User places wall modules in a grid with snap logic. Web UI exports to a json file taking simple x,y and rotation values from each placed wall module. JSON Compiler simply has FreeCAD fall in line with those x,y positions for each wall module. That’s it. JSON File contains module type, position, rotation - and FreeCAD just reads it. 
+
+Today’s goals
+Add a variety of enhancements as far as UI/UX goes. The web UI in this crude of a state will have a hard time expressing further complex additions such as various build modes, large builds, etc.
+Session #1
+Add interior walls. This involves adding them to the yaml schemas and generating them into the CAD library. Then, creating a complex ‘blocking’ system so that interior walls can be attached to existing wall modules. Allow for use of transverse (horizontal studs, ‘ladder’) blocking OR continuous (vertical studs) blocking.
+Session #2
+
+UI/UX Enhancements: Various QOL improvements
+UI Layout overhaul
+Zoom & Pan
+Undo / Redo / Erase tools
+Hotkeys
+Load / Save File
+
+All of these were trivial to implement with the assistance of claude code.
+
+UI/UX Enhancements: 3D Preview
+Using the three.js package with OrbitalControls are used to render a crude 3D preview in a small viewport. Each module is rebuilt as a box geometry mesh positioned using the same x,y data that the JSON compiler uses.
+User can move around the camera to view any part of the build.
+
+UI/UX Enhancements: BOM + Cost Estimator
+BOM + Cost Estimator reads material specs/costs from pricing.json in the repo then tallies lumber/hardware usage from placed modules. It renders a live cost breakdown table under the 3D preview updated on every call of draw() (when user places a module).
+Prices are estimates - you can always edit your pricing.json for precise estimates.
+
+Interior Walls Addition
+Interior walls snap perpendicular to exterior walls and automatically detect what blocking is needed at the connection. Continuous mode (by pressing C) adds vertical studs - one stud if near an existing wall module stud or two if out in the open. Transverse mode (T) snaps to the midpoint between studs and places horizontal ladder blocking instead. (Snapping can be removed later for more flexible placement). The blocking type, position, and stud count are stored in the exported JSON file and compiled into exact 3D geometry in the FreeCAD output. In the WUI, a pin is dropped to mark the blocking.
+
+Next steps
+Adding doors + windows
+OSB Notching
+Additional corner stud for drywall nailing ?
+Must test stage/phase swapping. Is a WUI rewrite/refactor necessary for the added complexity? Upon maturity of phase swapping, any other trade can be added

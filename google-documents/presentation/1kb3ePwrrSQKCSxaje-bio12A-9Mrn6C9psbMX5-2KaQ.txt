@@ -1,0 +1,511 @@
+Title: Track Platform
+Source: https://docs.google.com/presentation/d/1kb3ePwrrSQKCSxaje-bio12A-9Mrn6C9psbMX5-2KaQ
+Linked from: https://wiki.opensourceecology.org/wiki/MicroTrac_2015; https://wiki.opensourceecology.org/wiki/MicroTrac_2015_Concept; https://wiki.opensourceecology.org/wiki/Track_Platform
+
+Table of Contents
+
+Module Requirements
+Track Design
+Stackig and Scaling of Drive
+Microtractor Machine Height
+Extensive Scaling of Bulldozers
+Basic Track Dimensions for MicroTrac
+Tracks Design Rationale
+Basic geometry of links and rollers
+Sprocket Generator
+Mid-Course Correction - Design Phase 3
+Idler Wheels
+Drive Sprockets
+Design Evaluation for Machine Height
+Loader Arms
+Build Procedure
+
+
+Requirements - General
+Builds upon Concepts:
+OSE Specifications
+Global Village Construction Set
+LifeTrac Construction Set
+Universal Rotor Construction Set
+Construction Set concept
+
+Builds Upon Proofs of Concept:
+Structural Power Cube - a Power Cube with a structural frame that allows the Power Cube to be used as a self-contained module
+Modular Wheel Units, which are an instance of the Universal Rotor
+See 3 types of Wheel Mounts
+Structural Modular Tubing - 4”x4” square tubing for structures, either ½” or ¼” wall - and its scalability by using multiples
+Power Cube Scalability. To date, we have used up to three 27 hp Power Cubes, or as little as a single 1 hp Micro Power Cube to drive a 5000 lb tractor
+Scalable Pivot Joints and stock plates (bonding + pivot plates)
+Notes
+
+Build Procedure
+Frame
+Power Cube
+Universal Rotor
+Idler Module
+Track Section
+Sprocket Module
+Track Tightener
+T
+Power
+Cube
+
+Pins, Rollers, Cutting & Punching Done
+Need: 3 idlers
+
+Build Frame
+Mount Rotors
+
+Mount idlers
+
+Mount tracks
+Mount Power Cube
+Steps
+
+Loader Arms
+pivot
+
+Machine Height
+Track Platform Height under the Power Cube using existing 8-tooth sprocket geometry and using 8” schedule 40 pipe (.32” wall, 8.63”OD) for idlers: 
+
+
+
+
+
+
+
+
+
+
+
+Height comes out to 55”
+Actual height turned out to be 58”
+
+
+Idler Wheels
+12” diameter
+24” wide space
+
+Idler Wheel on 1-⅞” shaft (legacy from 2” Sch 80 pipe collars)
+
+Designed around 1-⅞” bearing - 4.70” bolt pattern, throught-length 2.15”, 5.63” length
+Shaft is stiff (not rotating)
+Track tightening mechanism occurs around stiff idler shaft at front of track
+Idler geometry determined by bearing
+Front
+idler
+front view
+Diameter of idler determined by Bend Radius of track chain. Goal = 8”. Test it as scale model.
+Double Split Shaft Collar
+Bearing
+1-⅞” shaft
+2” lip bent out 30° from vertical (or enough so it doesn’t hit the pin of the track chain) using 4’ pipe wrench from a welded disk
+disk thickness: ½”
+3”
+12”
+8”
+2-⅜”
+
+Idler Wheels 2: From Sprocket Geometry
+
+Download Sprocket Geometry
+                    shaft   fadsf      shaft
+idler
+11
+7
+12
+
+Drive Sprockets
+non driven
+driven
+idler
+12” diameter
+12” diameter
+24” wide space
+
+Drive Sprocket
+Designed with minimum number of teeth allowing for a 3” shaft coupler connecting to 3” shaft of Universal Rotor
+7 Tooth Sprocket (see Sprocket Generator) used in scale model
+Coupler needs to fit
+
+Back of Drive Sprocket and Idler must be on this line (in so far as the front and back idlers have identical contact with ground up to 90 degrees of idler. Back of sprocket can’t be to the right of line, but it can be to the left of it)
+4” OD Coupler
+½” wall
+What is the problem that this solves?
+
+Use 8 Tooth Sprocket
+front view
+Side View
+Make the keyway 3” long. Use ¾” key.
+Use 1 hole clamp
+Plate is ¾” thick
+½” collar wall
+Collar is cut at 3” (midpoint) and top piece is removed for milling. See Clamp Coupler Concept
+Sprocket, not disk, in the drive sprocket case
+3” shaft
+See wiki page with source file and concept of coupler
+Front View
+
+Power Cube 
+(size is 9x9x8 holes = LxWxH)
+Mid Course Correction
+non driven
+driven
+idler
+12” diameter
+12” diameter
+24” wide space
+
+Drive Sprocket
+Issue: 2-point contact of sprocket (as previously in last iteration) onto chain is problematic; could result in tracks jamming in certain conditions. Solution: single point-contact of drive sprocket, as in industry standard Cat D7. Thus, just use 1 sprocket and 2 idlers in first prototype. In this geometry, drive is even, and motors are above the track, so no need to protect motors from track colliding onto motor.
+
+Width is 44” with Power Cube on top
+Height is 52” - 20” base, 32” power cube
+Compare to 46” for Toro Dingo
+
+Rollers are used to facilitate friction
+Pins are used through rollers to facilitate roller mounting
+Drive cog does not provide lateral stability (tracks twisting) - it only provides drive
+Lateral stability is provided by rollers
+Roller dimension is ~⅓ overall track width for torquing stability
+Link height determines height of lip on rollers
+2 types of track links exist - drive links, and linking links
+Linking links provide the necessary width for rollers to stabilize track twisting
+Roller diameter (d) determines link uniformity tolerance: d>>tolerence
+Track Design Rationale
+
+Rapid Prototyping Plan
+Scale model - Geometric kinematics verification - 3D Printing:
+Link connection geometry
+Link interference upon wrapping around sprocket
+Match of rollers to sprocket
+Match of rollers to pins
+Match of pins to links
+Limits: Does not verify explicit hole sizes for pins and rollers
+Does not test drive of sprocket with motor
+Does not test for twisting of track pads under weight
+Does not test explicit thickness of sprocket and fit into links
+Next steps:
+Test real fit of pins in holes
+Real fit of drive sprocket
+
+
+links
+pin
+roller
+sprocket
+
+Basic Dimensions for MicroTrac
+Download MicroTrac 3D
+16”+32”=48” high - within industry standards
+Toro Dingo height is 46”
+This means drive wheel has to be 15”
+height from floor needs to be 16”
+32” tall power cube
+3” Chain link
+
+Basic Geometry of Links and Tracks
+Pitch ~ 2.85”
+Roller ~ 1.9”
+Pads = ½”x3” steel
+Sprocket generator - 7 tooth sprocket - sprocket(7,7.92,12.70,3,0.2);
+Use 0.235 scale factor from mm to inches
+14 tooth - Pitch is 2.99” with 1.9” rollers
+Tolerance is .2 and .3
+5.73 is inner radius, 7.84 is outer - so tooth height is 2.11
+25.7 degree of teeth
+Weight - if using ½” steel - 42 track sections per track - 2.5” x10” = 145 lb cleats, 145 lb side pieces
+2.7 lb per foot of shaft - 3.5” * 42 pieces = 33 lb of shaft
+6.4 lb for xxh pipe, 1.5” - 42” or 3.5’ * 6.4 = 22 lb tube
+-> 345 lb total weight of ½” track
+Prototype can use ¼” for cleats - 275 lb per track
+Case for rapid prototyping with a scale cnc cut model
+Scaling of resulting Sprocket14.stl - in mm generated from sprocket generator to 3D Prints - 
+1.5 of STL sprocket
+2.5 mm on height for sprocket
+.25 size of roller and track and pni
+
+Rapid Prototyping3
+Pitch ~ 2.85”
+Roller ~ 1.9”
+Pads = ½”x3” steel
+Sprocket generator - 15 tooth sprocket - sprocket(15,7.92,12.70,3,0.2);
+Original has 4.05 roller diameter - ours is .95 - so 0.235 fat
+Too large - a little over 16
+14 tooth - Pitch is 2.99” with 1.9” rollers
+Tolerance is .2 and .3
+5.73 is inner radius, 7.84 is outer - so tooth height is 2.11
+25.7 degree of teeth
+Weight - if using ½” steel - 42 track sections per track - 2.5” x10” = 145 lb cleats, 145 lb side pieces
+2.7 lb per foot of shaft - 3.5” * 42 pieces = 33 lb of shaft
+6.4 lb for xxh pipe, 1.5” - 42” or 3.5’ * 6.4 = 22 lb tube
+-> 345 lb total weight of ½” track
+Prototype can use ¼” for cleats - 275 lb per track
+
+Platform + Drive Detail 2
+top view
+non driven
+driven
+idler
+56” wide
+1
+20” 
+20” drive
+12” idler
+5” track hanger
+idlers fixed to frame, bearings at idler wheel
+44” 
+44x2+2x18=88+36=124” - 42 track sections long
+This space is not added.
+
+Side View of Track
+non driven
+driven
+idler
+20” diameter
+12” diameter
+12” diameter
+5”
+56” wide
+(summing diameters of the wheels and adding 2” space between them.
+small idler - note that the small idler may be necessary to prevent tracks from falling down on the back of motor and its hoses
+back of motor
+idler
+hose fittings
+
+Tracks vs Obstacles
+Need Spring/Hydraulic Tensioner
+20” diameter
+12” diameter
+12” diameter
+5”
+20” diameter
+12” diameter
+12” diameter
+5”
+With spring tensioner the track has “give”, idlers are all still touching ground. Less bouncy ride.
+No tensioner - track is stiff - no give. One of idlers is in the air. Also, the track is now suspending the entire half of tractor.
+A lot of weight on this one point.
+Also, chain would probably seize around idlers/tensioner.
+Tractor still on all idlers.
+Needs protection? Maybe overkill, if you drove over something that big you’ll probably tip over before motor is damaged.
+
+Tracks vs Obstacles: Part 2
+Need Spring/Hydraulic Tensioner
+20” diameter
+12” diameter
+12” diameter
+5”
+A spring tensioner would allow the sprocket to drive over smaller debris if necessary. Without spring tensioner something might break or jam and require a lot of strength to get it apart.
+Another issue has to do with putting the tracks on. If you’ve ever worked with a chainsaw you know that sometimes, especially with new chains, you constantly have to adjust the chain tension because it loosens as it gets worn in. A spring based tension mechanism solves this issue and keep the tracks taut all the time. 
+
+Sprocket/Track Contact Issues
+20” diameter
+12” diameter
+12” diameter
+5”
+If the sprocket has contact with the track on the top and on the bottom you could easily have situations where the tracks are tight on one side and loose on the other. You might end up needing a tensioner on both sides of the sprocket.
+Tight, this side has tensioner.
+Loose, no tensioner on this side.
+
+Alternate Design Proposal
+PowerCube
+Concept Based on:http://www.firefightrobot.com
+Weight: 1,600lbs Power: 25hp
+Front
+PowerCube
+Front
+PowerCube
+Optional mini-idlers for extra traction.
+Idler + tensioner.
+Benefits compared to previous design:
+Shorter height because Universal Rotor is above platform.
+Sprocket is in ideal position to avoid debris. Smaller sprocket is also easier to make.
+Only needs one tensioner on each side.
+Heavy PowerCube is towards the back to balance whatever is being lifted. Room above rotors for attachments harness/system.
+A larger accessory sprocket could be slid over the main sprocket and make the idler drivable.
+Main
+Sprocket
+Idler becomes drivable.
+Accessory
+Sprocket
+Top
+View
+Front
+This idler has to be positioned to compensate for more slack in track due to position of rotor.
+
+Alternate
+Design
+Proposal
+Very nice!
+Power Cube base is 36”
+12” more per track brings width to 60” = unacceptable for Microtrac, but excellent for other applications
+For 44” width - industry standard - see this
+by Lex
+
+Notes on Width Reduction
+Make track pads go over the Frame!
+Minimum size here is 48” wide with 4” wide tracks - but that is rather narrow for tracks
+In pure soft sand, would probably not have traction
+Need 12” wide tracks - so width to the left is 56” with 36” Power Cube base.  
+by Marcin. See also MicroTrac Design Log. 
+
+MicroTrac - Heavy Duty
+by Lex Berezhny - Download SketchUp
+
+MicroTrac - Light
+by Lex Berezhny - Download or View CAD File in SketchUp
+
+Track Platform
+weld tube to end for stability of platform. Do same on both ends.
+use elbow
+fittings
+cut platform 8” here and 4” on other end
+3” shaft on drive, all idlers are 2”
+
+Just fix stiff shaft 
+above the platform using a u-clamp throuth platform holes. Eliminates plates. Allows more space for motor. Allows for motor to have fittings point 180 degrees different
+(see next page)
+exports as DAE into FreeCAD- slow + not workable
+
+Track Platform 2
+download Sketchup file
+weld tube to end for stability of platform. Do same on both ends.
+make tensioning happen on the front axle so it’s accessible when Power Cube is in place. This will simplify design from two single  tensioner idlers to one double tensioner idler
+
+shorten space between drive units by 4” - rotate hydraulic motor 180 degrees.
+shorten long tube by 1 hole on each side and put a 12” tube between outer 2 tubes
+final length of outer tubes should be 14 holes, and inner is 12 holes long
+
+remove flange mount, just use 1-3 double split lock collars to hold shaft in axial position against plates. Collars might have to be outside plates.
+elongated large slot is good
+don’t need small holes to be elongated (see next page)
+
+Track Tensioning 
+nutty tensioner - pulls on the shaft 
+Front View
+Side view of tensioner mechanism
+double split
+lock collar
+threaded rod welded to plate
+plate with hole that pulls on shaft
+shaft hole
+holder that holds to the wheel plates, just loosely until nut tightens
+wheel plate with elongated shaft hole
+tubing
+holder slips around wheel plate
+
+Track Tensioning Concept 
+Simplify. Just use a U-bolt
+1” u-bolt
+Front View
+no welding anywhere
+1”x2” flat bar across front for U-bolt to hold for tensioning
+½”x3”x6” plate
+nylon lock nut
+double split lock collars
+
+
+Track Tensioning CAD 
+1”x2” flat bar
+1” U-bolt
+1/2”x3”x6” plate
+
+Machine Height
+height from floor is
+20” to the platform
+32” tall power cube
+tracks have 2” high treads, so Power Cube needs to be 8” above platform if idler is so high
+20+8+32=60” tall
+Toro Dingo height is 46” - or 14” shorter.
+Need to reduce height for tipping hazard.
+Can reduce PC heightby 4” if shorten tanks
+         by 4” to cut the low part of the cube off
+ 
+move this idler 4” down -> power cube sits 4” above platform, and machine height goes down to 56” 
+How? Maybe u-bolt it from below.
+
+1
+Platform Details - Industry Standards
+Minimum track diameter based on size of track cleats: 6 cleats span curved surface
+The chain links are often broad, and made of manganese alloy steel for high strength, hardness, and abrasion resistance
+Roller Chain exists from ¼” to 3” pitch
+Structuree fo chian
+
+12” diameter
+bulldozer chain structure: 
+
+Track Design Rationale
+lateral balance provided by idlers
+drive sprocket drives tracks, does not provide lateral track balance
+1
+Standard continuous track
+2
+DIY continuous track
+Where is the drive?
+3
+Track where track pads are driven directly, not via track chain? Cat D7e
+
+Tracks 101
+Cat D8. 8” pitch.
+NorTrac Bulldozer
+Drive also occurs via pins, not tracks. 
+
+Track Concept
+Drive 12” Diameter, 2” teeth
+pi*D/2=3.14*12”/2=18.8”
+6 curved sections for a dodecagon
+Each dodecagon segment is 3.14” long for a 1’ wheel diameter
+Side View - drive cog
+Front View of drive cog
+drive cog, 2” wide
+flat part, 2” wide
+6” wide
+track pad - ½”x2”x3” angle
+12” wide
+
+Track Pin Detail
+6” wide
+10” wide
+Track Pin
+1.5” XXH pipe
+
+Track Detail
+track section front view
+From this - 2”x3” angle exists in ¼” and ⅜”
+Use ¼” for prototyping
+Sprockets need to be matched to Pitch of Tracks
+We use 3” pitch 
+
+Track Section Side View
+Sprocket is (12 teeth, 5 roller diameter, 7.5 pitch)
+Verified dimensions in LibreCAD
+Sprocket needs to be scaled to desired wheel size 
+projection(cut=false) import("sample.stl"); 
+
+
+For 2” pitch - sprocket(18,5.5,8.25,5.5,.2) works for 1.9” roller and 3” pitch
+
+
+Track Drive Calculations 2
+Single track drive, no geardown:
+15,000 in-lb torque hydraulic motors
+2,000 lb of force at 15” drive wheel diameter
+Must be designed for 6000 lb of push on one cog tooth if drive cog is not at end of track
+
+Max of 6 track drive with no geardown: 12k lb of push
+Max of 6 track drive with 3x geardown: 36k lb of push
+green = tracks
+grey = Power Cubes
+
+Rollers
+Drive Cog
+Drive Cog
+1” pin would work -
+ID=1.10” for XXH pipe
+ID=0.90” for 1-¼” XXH pipe
+ID=1.503” for 2” XXH pipe, ID=1.69 for XH (160) pipe
+
+Bulldozer - Extensive Scaling Industry Standards
+Training
+ Sidewise

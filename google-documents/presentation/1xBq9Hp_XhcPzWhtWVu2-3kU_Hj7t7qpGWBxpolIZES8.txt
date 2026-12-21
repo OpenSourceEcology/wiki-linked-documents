@@ -1,0 +1,297 @@
+Title: Iconic CAD Protocol
+Source: https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8
+Linked from: https://wiki.opensourceecology.org/wiki/4_Framing; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Protocol; https://wiki.opensourceecology.org/wiki/Wall_Framing
+
+g
+Windows 
+Darken whichever side the wall corresponds to E, W, N, S.
+2x6
+9’
+Type of lumber: 2x4, 2x6 typical 
+Module Height
+Module width  = 48” standard
+48”
+X
+36”
+Size of Window, here 36”x48”
+
+
+
+24”
+Height to top of Window sill 
+(24” min)
+
+
+
+Window framing design.
+
+
+
+
+Checklist:
+Use 4’ wide modules, with height of 8, 9, 10’
+Use precut studs, but, actual height is ⅜” lower 
+If full length studs are used, height is full and not ⅜” lower
+Window has a header directly above rough opening
+Cripples are above header.
+Use double top plate - 
+ignore advanced framing because this requires more explaining to code officials.  
+Minimum height of window sill is 2’ (so babies don’t fall out)
+Use Header Span Table for the header size (single or double)
+For example, a single 2x6 header in a 24’ wide single story building can span 2’7” (good for a 30” window)
+Use a horizontal header nailer - as it provides a required surface for fastening, and functions as a ‘2x7’
+You may need one or 2 jack studs (NJ in Header Span Table)
+Blocking every 2’ starting from subheader
+Header (can be single or double
+Jack stud (single or double)
+
+
+
+Cripples
+
+
+
+header nailer
+Sill
+Top plate
+
+
+
+Sill plate
+
+
+
+2x6 Blocking
+
+g
+Doors 
+Darken whichever side the wall corresponds to E, W, N, S.
+2x6
+9’
+Type of lumber: 2x4, 2x6 typical 
+Module Height
+Module width  = 48” standard. 96” for double doors.
+80”
+X
+36”
+Size of Door
+Ex. 36”x80”
+
+
+
+Checklist:
+Standard design is actually ⅜” under nominal module height
+
+g
+Wall Icon Specification
+Darken whichever side the wall corresponds to E, W, N, S.
+chat
+1
+O
+C
+16”
+2x6
+9’
+48”
+Periodic Table of the Walls
+2
+Type of lumber: 2x2, 2x3, 2x4, 2x6, 2x8, 2x10, 2x12
+On Center Spacing - 16”, 24”
+3
+4
+Module Height
+Module width - 48” standard
+5
+Simplified visual of the wall type.
+6
+Wall            16” OC Wall          Window               Door                      Double Door                   Sliding Door
+7
+Wall Types:
+Wall
+
+g
+Wiki Organization of Iconic CAD
+Site Design
+Chat - 250 modules
+GVCS
+50 Machines
+Tools
+Visual Workshop
+House Design
+Energy + Utility Systems
+Agriculture
+Training and Education
+Key tools used in civilization
+Production and power tool sets from small manual to heavy machines.
+Workshop Infrastructure with tool sets optimized for the economy of replication
+Skill set, mental model, and mindset upgrades for participants
+Structural
+Governance
+Governance as baked int the infrastructure. A list of protocols for operating within each of the other infrastructure, and how it leads to solving pressing world issues.
+Manufacturing
+Infrastructure design to feed the onsite biological life, while providing some energy
+Productive infrastructure for housing, machines, materials, Open Source Everything Store, etc.
+Productive infrastructure for housing, machines, materials, Open Source Everything Store, etc.
+Infrastructure of land based facilities from acres to thousands of acres.
+Robust power for site use including industry  and transportation.
+
+g
+10 Iconic CAD Areas for Microcivilization Nodes
+Site Design
+GVCS
+50 Machines
+Tools
+Visual Workshop
+House Design
+Energy + Utility Systems
+Agriculture
+Training and Education
+Key tools used in civilization
+Production and power tool sets from small manual to heavy machines.
+Workshop Infrastructure with tool sets optimized for the economy of replication
+Skill set, mental model, and mindset upgrades for participants
+Structural
+Governance
+Governance as baked int the infrastructure. A list of protocols for operating within each of the other infrastructure, and how it leads to solving pressing world issues.
+Manufacturing
+Infrastructure design to feed the onsite biological life, while providing some energy
+Productive infrastructure for housing, machines, materials, Open Source Everything Store, etc.
+Productive infrastructure for housing, machines, materials, Open Source Everything Store, etc.
+Infrastructure of land based facilities from acres to thousands of acres.
+Robust power for site use including industry  and transportation.
+
+g
+Site Design Software
+Site Design
+For site design, I would like to create an Iconic CAD Designer. This designer would take a site, overlay google terrain, and show contours relevant for agriculture, waterworks, and earthworks. Site plan should include energy infrastructure (biodigester, windmill, pv, gravity pond, solar hydrogen production and storage, biogas production and storage, generator), utilities (water delivery, water purification, water collection, power, pipes, lines, sewer, internet), agriculture capacity (orchard, polyculture, field, animals), built environment including structures such as windmills, storage, materials storage, workshops, housing, community square, recreation center, medical center), logistics (roads, fences, gates, access, parking, recycling, shipping and receiving, mail, monitoring and communications, remote control infrastructure), machines (barn, storage, usage areas), materials (sawmilling, CEB production, wood chipping, solar concrete, solar steel, 3D printing, quarry), manufacturing infrastructure (workshop, hangar), learning infrastructure (Rapid Learning Facility, signage, QR codes on natural artifacts with LAN, gym, structural governance (QR code for learning with self-directed learning and credentialing, monitoring, communication). The designer starts with drag and drop icons selected from each category. So the first step is to itemize all the icons to correspond to the real infastructure of a site. The actual instances are developed as buildings, machines, and other infrastructures are designed in CAD. Therefore, for this designer, give me a list of around 250 or so icons corresponding to all the key elements that have to be designed into a site that should go into a planning document. For each of these icons, generate them in inkscape, then export as 
+
+
+g
+Iconic CAD Protocol for Housing
+YAML Schema
+CAD
+Icon
+Schema specification
+Icon Specification
+FreeCAD format
+SVG Library
+CAD Library
+Wiki library of individual parts
+Drag and Drop
+House Design
+Compiler
+Compiler
+Represents real, parametric CAD
+
+g
+Wall Icon Specification
+Boundary:
+Icon is 64 pixels large. Thick border around icon, 4 point wide border - but border is an outline only.
+Next - darken the west side of the icon border so it is black, and the black stops right after the curve. So it looks kinda like a left bracket but rounded. 
+Icon is in SVG
+
+
+
+
+First is a boundary made of 2 lines. Second is the same as firstt, but filled in black all around. Draw me the same as the second, but only the west side of the boundary filled black.
+chat
+
+g
+Wall Schema
+Verify that schema can produce all these parts.
+Schema includes ports - definition of  how the next wall attaches.
+In iconic design, ordinal number states which wall is next - to simplify assembly logic
+There are 5 main wall types: wall, window, door, double door, sliding door. Each of these can be a N, S, E, W well - where the direction corresponds to the direction of the exterior OSB. There is a total of 20 main walls. 
+Itemizing the walls and adding ports. See chat.
+
+g
+Sheathing Detail for Convex + Concave Exterior Corners
+Homes must account for thickness of the wall to keep dimensions to stock materials (multiples of 4 and 8 feet)
+N + S Walls are full length (generally 48”)
+E+W corner walls are inset, and therefore 5.5” shorter than N+S walls - or 42.5”
+Exterior side gets OSB, interior side gets drywall
+S Wall
+N Wall
+N Wall
+W Wall
+In
+Out
+W Wall
+In
+Out
+E Wall
+Out
+In
+E Wall
+Out
+In
+S Wall
+OSB must be notched out on S wall
+OSB must be notched out on  N wall
+OSB must overlap S Wall
+W wall is 42.5” wide
+S wall is 48” wide
+OSB must overlap N Wall
+N Wall 
+48” wide
+OSB flush with edge
+W Wall
+42.5” wide framing
+OSB is 48” wide
+OSB overlaps N Wall 
+Exterior
+Exterior
+Interior
+Interior
+Convex Exterior Corner
+Concave 
+Exterior
+Corner
+Interior
+Concave Exterior
+Corner
+S Wall 
+48” wide
+OSB notched out 6”
+E Wall
+42.5” wide framing
+OSB is 42.5” wide
+OSB flush with edges
+
+g
+Wall Detailing for 1 + 2 Story Homes
+Schema:
+Use 3 stud corner to provide continuous screwing surface for drywall (3rd stud via post-processing)
+Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat)
+This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)
+Start OC measurement at South and  West side at all times (so drywall stud location is predictable everywhere as opposite walls are spaced as a mirror image of each other), and verified by QC traveler
+Ladder blocking is industry standard but it does not provide a continuous surface for screwing in OSB - therefore use continuous 2x4s instead (next page)
+
+g
+Continuous Blocking for Transverse Walls
+(top view)
+2 continuous vertical 2x4s as blocking for a transverse wall allows for a continuous screwing surface for drywall on both sides of interior wall
+Exterior wall (2x6)
+Inerior wall (2x4)
+Inerior wall (2x4)
+If interior wall ends us near stud, one 2x4 blocking may suffice
+
+g
+Post-Processing Specification - Corners + Transverse Blocking
+Add this stud at corner (2x6 for 2x6 wall, 2x4 for 2x4 wall)
+Third stud allows for drywall screwing 
+Transverse Blocking Example
+Would require 5 drywall clips
+Use 1  vertical instead:
+Add this stud at corner (2x6 for 2x6 wall, 2x4 for 2x4 wall) 
+
+g
+Automated Fab Drawings
+Chat source
+FreeCAD file
+
+Notes:
+There is full promise of automation, just need to formalize process and train Chat to do it
+Tech draw is fragile, but chat can export right to SVG as above
+We can definitely write a schema to define the views and dimensions, and show hidden lines.
+Jackson did a FreeCAD Web Viewer for SH7 (not working right now)

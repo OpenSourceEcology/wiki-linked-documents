@@ -1,0 +1,246 @@
+Title: Dev team - May 1, 2017
+Source: https://docs.google.com/presentation/d/1B9WOtaXvf76OIFe5AHqFHqE6XepHO_DZNk0eZsVqjus
+Linked from: https://wiki.opensourceecology.org/wiki/Jose_Urra_Log; https://wiki.opensourceecology.org/wiki/May_2017; https://wiki.opensourceecology.org/wiki/Mon_May_1,_2017
+
+D3D Team Meeting Agenda
+Monday, May 1 , 2017
+11 AM - Noon CST USA Time
+Link to Video Scripts 
+Link to Logs
+Checklist
+
+
+5 min - Review of First D3D Workshop. Numbers from Time Sheet
+5 min - Product Release Schedule - for Perspective
+2 min - Review of Last Week
+5 min - Celebration + Protocol Review Case Studies
+10 min - Team Member Progress Updates - Scrum Standup
+20 min - Team Work Assignments
+5 min - Questions Page - List any questions to be covered during meeting
+5 min - Suggestions Page - what could be improved? Is this working for you?
+
+Notes
+
+
+Laszlo - Python + OSE
+
+Work Allocation 
+
+
+NEW
+Prusa i3 Original Extruder - Cedric
+Lyman Filament Extruder  - Full CAD -   ---  Jose but don’t know
+Drive Motor - up to the screw
+Heater element - barrel with heaters
+Hopper + Auger mechanism or screw - 
+Filament Winder - Abe
+Electronics - run motor speed + heat
+CNC Torch - Ohydrogen - 15 edu session Walt Pyle - Hydrogen generation system
+Scalable CNC Controller - external power elements on RAMPS
+Ultrasound height control 
+Double + Quadruple Print Head Machine
+ 6’ D3D - CAD
+Finishing - D3D Videos
+Laszlo LG
+Language Agnostic Instructionals
+Fabrication Drawings
+Documentation
+Workshop Manual - PDF + QR code to videos
+OSE FreeCAD Manual - start a Google Presentation
+D3D Manual - Workshop Build Manual + Language Agnostic Instruction 
+Print Cluster  - Software/Hardware for running 12 Printers
+
+6’ Tall D3D
+Print Cluster
+
+Product Releases
+
+
+Machines- 
+April 29 - D3D
+July - CNC Torch
+October - Eco-Tractor
+Release is:
+Product
+Workshop model
+Construction Set Book/eBook + FreeCAD Design Workbench
+Enterprise website
+6’ Tall D3D
+Filament Extruder
+Print Cluster
+
+Exploded Part Animations Index
+
+Use D3D Part Library + D3D 2 Week BOM + D3D Integration for parts
+Or simply - take Overall Assembly and strip parts out from there
+Axis Sub-Assemblies:
+Axis Motor Side 
+Part 1 (see next slide) - Chas
+Part 2  - Chas
+Carriage Side - Jean Baptiste
+Idler Side - Roberto
+Axis Assemblies:
+X Axis 
+Part 1 - Abe
+Part 2 - Abe (+ Gregory)?
+Y + Z Axis
+Part 1 - Laszlo
+Part 2 - Michael
+Other Parts
+Heated Bed -  Roberto
+Frame - Jose/ Frank
+Extruder - Cedric?
+Cable chain 
+Spool Holder
+
+Other work:
+Jose - D3D 12”
+
+Initial Script Written
+Explosions done in FreeCAD
+Video done
+Kdenlive file, FreeCAD, video source+voice source to YouTube
+MORE:
+Magnet attachment
+Tool Mount
+Motor, Carriage, Idler
+Power Supply, Controller, Cable Chain
+Endstops
+Electronics Wiring
+Cable chain threading
+Power supply
+Controller connections
+Final assembly - Script
+Belt tightening
+Y Axes to Frame
+X Axis
+Z Axis
+Electronics Mounting
+Cable Chains
+Wiring
+Filament Holder and loading  the extruder
+
+Scrum Standup:  Marcin
+
+
+Learnings - 
+Want to learn - how to build a Filament Extruder
+Product - 
+
+Scrum Standup :  Jose Carlos
+
+
+Working on improving voice and editing of D3D Frame
+
+Updated EPA view of D3D 16 inches frame
+Z Axis text to voice file *.wav
+Component Mounting Audio Text to voice file *.wav
+XY Axis text to file *.wav  
+Created list wikipage list of current videos check which is missing
+Final Assembly video XY Axis
+Youtube playlist for the workshop
+
+Learnings: Text to voice free software  works good;
+EPA not robust with many parts, slow animations, slow performance of FreeCad; transition slides saves a lot of time in editing;
+Working with Muxi is important when adding new modules in integration assembly;  
+
+Personal goal: Managed to start the Tronxy printer finally!
+
+Scrum Standup:  Laszlo LG
+
+
+D3D assembly video: in progress 	Y1+z axis script1: last week’s status
+
+Y1+z axis script2:FreeCAD File with exploded animations of Y-axis assembly 2nd part of script: put stepper motor’s block to rods and tighten the bolts:
+https://drive.google.com/file/d/0B47RGW5s3N8icTZROXB0c2d1VGs/view?usp=sharing 
+
+Plans for upcoming weeks: 
+complete this video
+Spend time with freecad’s python, attempt to debug issue of exploded part animation
+Update OSE linux live pendrive image: installed softwares should remain 
+
+Scrum Standup:  Chas
+
+
+Hammered out the animations and video. 
+Still had trouble performing animations without crashes but pushed through.
+Uploaded files and video below
+File:AxisMotorSideFinal.kdenlive 
+File:EPA universal axis motor side part1Animation.fcstd 
+File:EPA universal axis motor side part2Animation.fcstd 
+File:AxisMotorSideFinalVideo.mp4
+https://youtu.be/5OILth4OweI
+
+Scrum Standup:  Abe
+
+http://opensourceecology.org/wiki/AbeAnd_Log
+
+
+
+Scrum Standup:  Roberto
+
+Finished Heated bed
+http://opensourceecology.org/wiki/Roberto_Log
+
+
+
+
+FAQ Questions
+Thinking of doing a kickstarter to replicate the microhouse from OBI and add in documention to the project. Do you have any advice on the process of building a seed-eco home and running a successful kickstarter?  -Chas 
+Updated sensor on MK8, working on MK2.
+Buggy EPA module? .16 - not working on 16.04 [Laszlo 0.16][Abe 0.16 a few problems saving helps prevent crashes it seems I think part complexity and tree size are issues so I break work in to smaller files. Windows may have been less buggy?] -I had problems with the EPA module .16 on 16.04 ubuntu as well with crashes. -Chas
+Jonathan: When is the next workshops? June 17-18, 2017- D3D + Extruder + (CNC Torch?)
+What are the goals for the 3D Printer in terms of performance and adoption? What class are we competing? 
+Industrial performance (Enclosed & reliable) + something that an elementary school kid can do like a Lego Set
+3DP Cluster
+6 sigma MTBF=?
+First $1B hardware - 3 years
+Responsibility to the world
+What upgrades are available or recommended: Classes: Intro level printer, production level...etc.
+Small size - Was the Mini practical vs 12”?
+Production Level - 9 headed printer
+8” upgradeable to 12” print bed for D3D
+D3D vertical stack = 6-8’ for dimensional lumbers
+What goals are for the documentation? What percentage are we at? And how far do we need to go?
+30% - eBook + Language Agnostic
+Jose:
+What about documentation on replicating the event? 
+D3D - Distributive Enterprise
+Didn’t have a clu on how to join remotely. How do we do this
+More staff for the event
+Kits
+Abe: Video of workshop? D3D advertising? Are there short term plans to sell kits of the prototype?
+Timelapse
+Promo  video needed next time
+Kits ????
+
+Process Improvement, Assignments + Other Suggestions
+Perspective view in FreeCAD for video creation (view / P)
+
+Jose: need to discuss tasks around a development model for instance V model (Validation/Verification) Status of Design Requirements (Validated/Verified) Design & Development methodology should be incorporated in our workflow. This is critical to scale up/decentralized and having common standards, so that any engineer, designer, developer can understand what other field of expertise is doing and vice versa (enable interdisciplinary understanding)
+
+Jose: Need for Design Specification Documentation: Marcin is providing a lot of development specifications and project goals in the meeting, this should be documented, so that also the team can reflect and ask questions around the bigger development challenges. 
+REQUIREMENT DOCUMENT - need to do better
+Label tasks
+
+Example: Print cluster specifications; Extruder specifications; process…
+
+Jose:for some complex tasks working in pairs can work; for me works in other work experience
+Jose: Ask what people want to learn in the process; what is interesting for different people
+Abe: The rough scripts were mostly accurate, but early on lack of familiarity made it hard to know what to change so people tended not to edit them enough. Not from lack of clear instruction, but out of caution.
+
+
+
+
+Followup (Process Improvement) 
+Process Improvement:
+
+If you haven’t filled Timesheet, do so. 
+Ongoing discussion at http://opensourceecology.org/wiki/OSE_Development_Network 
+Use Scrum Standup Presentation that is found on the D3D Log page instead of your own work Log. Log only links to work product - including specific slides of Scrum Presentation. So this means that you are not dismissing your log - just using it to link to things - which is actually its initial intent. Of course you are welcome to log other learnings in there as well.
+
+So we need to establish a perfect workflow between FreeCAD, Google Docs, Development Network, and Scrum Standup Presentation
+
+Work Assignments:
+This week is game week!
+All out on Instructional Videos. If anyone is done, go to Overall Assembly Script.

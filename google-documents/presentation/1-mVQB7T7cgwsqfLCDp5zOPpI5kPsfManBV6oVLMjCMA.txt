@@ -1,0 +1,260 @@
+Title: Open Source Golf Cart
+Source: https://docs.google.com/presentation/d/1-mVQB7T7cgwsqfLCDp5zOPpI5kPsfManBV6oVLMjCMA
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Golf_Cart
+
+Open Source Golf Cart: Sesstion 3, March 22, 2019
+
+Oustanding Items:
+Wheel Hubs - 1” tapered
+Motor mount plates
+Seat -Abe - 80% done?
+Wheels - car doughnuts
+3D printable - in a few months
+Hydraulics - controls + hoses + fittings - Marcin
+Location of valves is important
+Hydraulic Cube
+
+FreeCAD tutorial
+Marcin
+Anthony
+Abe
+
+Open Source Golf Cart: Hydraulic Controls
+
+Hydraulics
+Inlet + outlet for hydraulic fluid
+Quick connector on output is male
+Input - quick connect female
+FreeCAD tutorial
+Power Cube
+
+
+
+Solar Panel 
+on Roof
+Parallel
+Each spool controls each side
+Blue is parallel for each side - low speed 
+Red is now series - 2x the speed
+
+
+Open Source Golf Cart
+
+Golf Cart Body
+Power Cube
+
+8’
+
+5’
+
+Standard Dimensions: 4’x8’
+
+OSE skid steering golfcart: 5’x6’
+
+JD Gator - 5’x8’10” (model comparison). Pictures.
+
+Specs:
+Max speed 20 mph for 
+14 or 15 typical industry standard
+Walking is 3 mph
+Requirements:
+¼” x 4” angle frame, made from 1/4x4” flats welded
+Frame from 6 flat sides
+16 hp power cube
+4 wheel drive, skid steering for super easy build
+Separate tank power cube and separate engine cube
+FreeCAD tutorial
+
+Side View Options
+
+Power Cube
+20x20x30
+Option 1
+
+Power Cube
+20x20x30
+Option 2
+
+5’7”
+
+
+Part Libraries
+
+Part libraries are modular:
+Example of Part Library
+Gallery function in Wiki - click edit in wiki Part Library to see HTML
+You can copy the entry from an existing part library
+If looking for files from different 
+
+Reverse Engineering Parts
+
+To reverse engineer, paste in a tech drawing
+Find out its scale
+Scale it GIMP to correct scale
+Reinsert into FreeCAD
+Reverse engineer from it - like below. Scale below is off - 3.6” vs. 4.85” for the actual
+https://wdpr.co/content/Hydraulic%20Motors/wg_catalog.pdf
+
+
+Frame
+
+
+Made assumptions about frame assembly based on rough measurements. Corners don’t line up yet. Also realized the sides are drawn as single pieces when overlapping the strip stock might be preferable for strength with multiple weld points; Which way they overlap will determine many part lengths.
+
+Parts + Part Libraries
+
+Requirements:
+¼” x 4” angle frame, made from 1/4x4” flats welded
+Frame from 6 flat sides
+16 hp power cube - hydraulic drive
+4 wheel drive, skid steering for super easy build
+Separate tank power cube and separate engine cube
+Cab for cold weather + heat
+Heat can be the hydraulic cooler part
+Ball or pin Hitch on the back
+Seat
+4 Motors
+Motor Mount Plate
+Cab Winter Cover
+Motor Hub bolts
+Solar Panel
+2 Cylinder
+Valves
+Tires
+Hubs
+Controls
+Engine 
+ Cube 
+Engine Unit
+Bed
+Starter Switch
+Power Cube 2 Hydraulic Cooling Unit
+Hitch
+Valve Mounts
+Bolts for Valve Mounts
+Cab Frame
+Battery
+Hoses
+Hydraulic Fittings for Motors
+Marcin
+Abe
+Catarina
+Jen
+Nathan
+Katie
+Pressure Relief Valve
+Lights
+Summer Fan
+Alfonso
+
+Wheel System
+
+Motor Mount Plate
+⅜” steel plate
+4-bolt patteren from CAD
+Wheel Attachment
+5 hole standard bolt pattern
+Tapered hub for the shaft
+Ideally find correct hub for a car 
+4 Motors
+Motor Mount Plate
+Motor Hub
+Tires
+Hydraulic Fittings for Motors
+Cab Frame
+Katie
+Marcin
+Anthony
+Alfonso
+PV Panel
+
+Wheel System
+
+Motor Mount Plate
+⅜” steel plate
+4-bolt patteren from CAD
+Wheel Attachment
+5 hole standard bolt pattern
+Tapered hub for the shaft
+Ideally find correct hub for a car 
+Talked with Steve at HydraulicSupply (distributer for White Drive factory) and he says our motor fits a dixie chopper wheel hub, part 901059 (for reference)
+
+Hubs
+shaft
+Hub
+
+Castille Nut
+Threads on the shaft of motor
+
+Bolt Lugs on Hub
+
+Make that fit a regular car wheel
+5x4-3/4-inch
+
+Try Grainger or Motion Industries
+
+Hydraulic Motors
+
+
+Speed and Torque Calculations
+
+Use a 16 hp engine.
+2000 PSI Motor - 12 gpm cont, 5.4 cu in, 231 cu in per gallon
+Hydraulic Calculations -  design for 2000 PSI
+Drive HP = PSI*GPM/1714
+                 = PSI*12/1714 = 14 hp
+                 =PSI*14/1714 = 16.3 hp
+We have 14 GPM available
+14 GPM in  parallel v series mode
+Speed baseline - 14 gpm * 231 cu in/gal = 3234 cu in /min
+3234 /5.4 = 600 rpm
+Use a 16” truck tire, diameter of 30” - speed at 300 RPM is pi*9000 IPM or 27 mph. Good.
+ 
+WHITE 276090W3114AAAEG 
+HYDRAULIC MOTOR 
+See power cube genealogy for Engine CAD 
+https://wdpr.co/content/Hydraulic%20Motors/wg_catalog.pdf [page 10]
+
+Hydraulic Motor Stock Part
+WHITE 276090W3114AAAEG 
+HYDRAULIC MOTOR 
+https://wdpr.co/content/Hydraulic%20Motors/wg_catalog.pdf [page 10]
+
+Hydraulic Motor Stock Part
+WHITE 276090W3114AAAEG 
+HYDRAULIC MOTOR 
+https://wdpr.co/content/Hydraulic%20Motors/wg_catalog.pdf [page 10]
+
+Seat, Tire 
+
+
+Off road wheel
+Truck tire? Too big for a golf cart.
+
+Open Source Golf Cart- Introduction
+
+5’
+
+Requirements:
+¼” x 4” angle frame, made from 1/4x4” flats welded
+Frame from 6 flat sides
+16 hp power cube
+4 wheel drive, skid steering for super easy build
+Separate tank power cube and separate engine cube
+
+
+
+
+
+
+
+Dimensions
+
+
+Exploded View
+
+
+Skid Steer Drive
+
+Power Cube
+20x20x30

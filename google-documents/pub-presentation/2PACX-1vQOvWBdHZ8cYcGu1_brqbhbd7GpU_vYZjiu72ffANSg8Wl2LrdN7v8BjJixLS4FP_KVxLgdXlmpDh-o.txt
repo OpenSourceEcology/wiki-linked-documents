@@ -1,0 +1,85 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQOvWBdHZ8cYcGu1_brqbhbd7GpU_vYZjiu72ffANSg8Wl2LrdN7v8BjJixLS4FP_KVxLgdXlmpDh-o/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal
+
+## slide 1
+Extruder Final Optimization for 1.2 mm Printing Nozzle
+
+1. Lower Extruder Nozzle by 2 mm
+2. Widen space for motor by 2 mm
+3. Integrate 4 pieces for final fit:
+a. Main, Sensor, Tensioner, Blower
+
+## slide 2
+Extruder Final Fan Screw - 18 - 20 mm m3 works
+
+1. Fan is 15 mm wide
+2. There is another 6 mm available after that
+
+## slide 3
+Design and Drive Gears
+
+1. Use 4x12 bed (4”x11” is minimum to address bootstrap to D3D Pro)
+a. But back to 6x6 which is sufficient, and allowed by new axis orientation
+2. Use painter’s tape  Use Buildtak.
+3. Bed motor underneath printed piece to allow center mounting of 12” bed
+4. Heat break - 3mm E3D + Volcano + half nut underneath + rolleskate + 3mm MK7 drive gear
+a. MK7 drive gear for 1.75 mm filament - 5mm bore; 0.48” diameter used - VERIFIED AS WORKING. Overnight print with retraction - - 8 motor pieces , no clogs.
+b. MK8 drive gear - for 1.75 mm filament - more narrow diameter - NOT VERIFIED
+c. See link for picture here -
+5. Quick connect toolhead, uses snap + 1 screw
+
+
+
+Needs:
+1. Clean up cables
+
+## slide 4
+
+
+## slide 5
+Heat Sink Fabrication
+
+1. Sink is ½”x1” stock aluminum 6061. 1.6” long (for 4040 fan), which allows 7.5 pieces per foot of stock
+2. Holes for fan heat sink are oversized to 5 mm to allow adjustment on extruder
+a. Left hole is 5 mm from left, 4 mm down
+b. Right hole is 31 mm separation
+3. Hole for 6 mm  (= M6) heat break
+a. 12 mm away from face
+b. 15 mm to the right
+4. Tap for 6 mm hole - 5.2 mm, closest inch may be 13/64”
+
+## slide 6
+D3D Universal - Z Mounting
+
+Flexible Mounting to a surface: allows for low cost substrate of user’s choice
+Allows for more flexibility in providing kits
+
+Z axis
+
+Motor piece integrated flange appears to be the easiest mounting, with easy access for drilling into base.
+
+base
+
+Z axis
+
+Z axis
+
+## slide 7
+D3D Universal - Bed Mounting (Y Axis)
+
+Use a modified motor piece and idler with flange for easiest mounting
+Lower part count than using a separate part
+Easier to build than using a separate mounting part
+
+Motor Piece
+
+Motor piece integrated flange
+
+base
+
+Idler Piece
+
+Carriage
+
+Idler piece integrated flange

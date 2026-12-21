@@ -1,0 +1,448 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSQNC5DcESAjaZiMeOSQ6UViEnpZ9uDadgHlQa0nMCO_QfF3aXDdz0OeyjMbUzv4AeK28oniVl9dl4P/pub
+Linked from: https://wiki.opensourceecology.org/wiki/September_2017
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue Sep 19 , 2017
+1 PM CST USA time
+
+1. Intro
+2. Main Meeting
+a. MicroTractor
+b. OSE HR
+3. Product Demos
+4. Timeline
+5. Work Allocation
+
+## slide 2
+Notes:
+ Dka
+Djaf
+
+Main field of endeavor tractor
+
+Geometry working,
+Tractor construction set Master Cad File
+
+The file is getting heavy,
+What I try to do according to the workflow, if it gets to heavy takes  the files out
+
+1st day tooling training, 26 to the thirty, build plan
+Larger, widen two power cube version of this tractor
+
+Specifications:
+Geometry quick attach, Bobcat attch can….
+Fabrication, to flats closed to a pice of metal (pad of one of the arm)
+Discussion of the attachment of cylinder
+Task: Hold shaft similar to the rear attachment of the arm.
+
+Specifications microtractor:
+70 degrees height
+Reference of the person,
+Possibility of a second power cube
+Power cube running the hydraulic reservoir and the cooler,
+Engine has only two amps of power for the back powercube,
+There is an issue with this engines,
+
+Problem with coolers, the plan is to use the solar panel for the cooler and the CEB controller.. Solar panel on to of the front power cube
+
+15% percentage pay more for a lot of power
+
+Industry standards a lot of small idlers…..
+
+Sprocket geometry influences the push force instead of having 7 thousand pounds, it has 4 thousands because of the sprocket geometry…In both cases is a lot….
+
+Discussion on the loader design: move the pivot so that the angle changes, change the shape of the arm, prioritize center of gravity, safety and usable. Unlike 2015, whcih was very dangerous.
+
+Tasks regarding geometry specifications:
+Target specification for lift:
+see test slides, make design decisions based on some criteria of acceptability:
+20000 pounds, leverage reduces possible leverage….
+
+Space for changes: pivot point.
+
+
+
+Estimation of price vs selling points: The whole thing including 43 000 dollars, 32 horse power,
+Prices of industry standards???
+
+Motor mount plates still have to be corrected, fittings on top, pointing backwards the motors, clamps on the main shafts…
+
+Add a third idler
+Arms thicker at the middle or thicker at the end… loader arms are thicker where they attach….
+
+CAE Analysis Finite element analysis
+
+Next  steps:
+1. 2 power cube wide version tractor (not microtractor).
+2. Finish details of micro tractor
+3. Cabin of the big tractor
+4.  Big tractor is longer..
+
+4th day we are going to build some implements
+Dedicate the first day not only for tool training but also cad (physical and cad tools)
+
+Developer of the past workbench, GCODE cutting file, what information pathworkbench, has to be downloaded…it has to be added to the OSE Linux
+
+Great simplification in 2011 external application was used, to generate toolpath files, but now is done with freeCad.
+Task add this to the OSE Linux distribution. See the simple steps of Brad.
+
+FreeCad workbench programming: Steven 3d printer design workbench, how do you do it. Steven the first resource is the video: It covers everything is a summary of everything
+
+Connie: Guerrilla Marketing
+TED fellow program: network coaching on building HR team.
+Challenge recruit high performers,
+4000 developers Linux every year, OSE vision 10 vision to same level of performance.
+How to facilitate invitation process:
+
+Online Recruiting, Instagram, Twitter and LinkedIn,
+
+Find collaborators share bring the open source ethic collaborative development and accessibility..
+Online marketing, online recruiting..
+ engagement process,
+Group effort all hands on that…
+Measure outcomes, what kind of traction, how to make changes.
+Form of branding, talk about how to get our messages out there…
+2015 62 million contributing…. Only in the United States, 94 hours????
+
+Why people want to contribute
+Maslow > wisdom, personal development
+
+Connie shows a message, that some people care, but others not necessarily…
+Understanding peoples potential, how they could contribute in the project,
+Personal much more targeted approaches…
+Conversation - personal approach:
+30 second elevator pitch- who, what, why how…..
+
+Power of association how you project your moment and your experiences,
+Instagram is also a good channel, instantiations sharing of information
+
+Trends in terms of working with millennial
+Millennials are constantly connected….Faces buried in their telephones.
+#hashtags are important,
+
+Engineers speak the same language, prepare simple messages on recruitment
+
+--------------------------Finished lesson from Connie----------------------------
+
+FreeCad programing: Understand the process how to develop freeCad.
+
+Abe: Saturday: separate times separate meetings..
+Wevolver: platform for hardware development another social media opporunity
+
+Rewards, current nutshell start posting challenges:
+Crowd design, crowd challenges, prizes people compete for them, etc.
+Kickstarter is static, you get the money and that is it
+
+
+Question Jose? Is XML influencing size in FreeCad??
+Question Jose? Why not focus recruitment on specific topics and projects?
+
+[notes]
+Notes:
+
+
+OSE Linux testing: issues
+
+Discussion about specifications of the minitractor design, while showing the CAD File.
+
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+
+20 inches height of the power cube…
+
+Shaft goes the whole way to hold loaders
+
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+
+34 tracks; put 40 , sprocket is sticking too much..
+
+Bobcat standard
+
+
+Next Steps:
+
+
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+
+
+New workflow to generate full exploded views…
+
+
+Roberto: This procedure is easier
+
+Problem quality of the image,
+It should be possible to improve the image quality
+
+Workflow for importing assemblies
+
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+
+
+
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+
+Discussion about the OSE linux:
+
+
+
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+
+
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+## slide 3
+Notes:
+ Dka
+Djaf
+
+[notes]
+Notes:
+
+
+OSE Linux testing: issues
+
+Discussion about specifications of the minitractor design, while showing the CAD File.
+
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+
+20 inches height of the power cube…
+
+Shaft goes the whole way to hold loaders
+
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+
+34 tracks; put 40 , sprocket is sticking too much..
+
+Bobcat standard
+
+
+Next Steps:
+
+
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+
+
+New workflow to generate full exploded views…
+
+
+Roberto: This procedure is easier
+
+Problem quality of the image,
+It should be possible to improve the image quality
+
+Workflow for importing assemblies
+
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+
+
+
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+
+Discussion about the OSE linux:
+
+
+
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+
+
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+## slide 4
+Move part library from OSE Part Library to TCS 2017 page
+Bobcat standard - Marcin
+We want the tracks to be 9" instead of 10" wide, and then align idlers - Abe
+Add the loader arms - Josh
+Add quick attach plate - JOSE
+Add details -
+Bolting of Power Cube to Frame - add bolt holes and bolts and washers - abe
+Bushings through the metal, not on side
+Add shaft - abe
+Align idlers - abe
+Add bolt holes+ bolts to motor plate + motor
+Add clamps for idler shafts, next to the mouning plate (shaft does not spin)
+Finish the clamp (add bolts and bolt holes)
+Add suction hose to Power Cube
+Add power out quick connect coupler to the pump (see next slide)
+Add 2 set screws to idlers
+Add 4 bolts to idlers
+Add bolts to idler plates
+
+Trackless MicroTrac
+
+## slide 5
+Next Steps: Bulk Design, then change details
+1. Finish Details on MT
+a. Bucket
+b. Brushhog or mower
+c. Tiller - counter rotating
+d. Backhoe -
+e. Change atta
+2. 2-power cube wide version Tractor
+3. Cab on big tractor - 32”x48”x36” - Cab on big tractor
+4. Big tractor is longer - 60” long - 60” for width - Josh
+5. Tracks - 50” - abe
+6. Bigger loader arms -
+7. Considerations for not only 2 but 4 power cubes
+
+Trackless MicroTrac
+
+## slide 6
+Path Workbench - Generating CNC Torch Toolpaths from files
+
+From Brad Collette, Path Developer -  in Missouri -
+
+If you're running a daily build of FreeCAD, it's pretty easy:
+
+1) Switch to the Path workbench.  Select your part and click the button to create a Path Job. Don't worry about template or anything.  Just click ok.
+You can click through the options in the job setup or just click ok to accept those too.
+2) The node for 'Default Tool'  is a Tool Controller.  You need at least one of those.  Open it, Rename it if you wish.  On the controller tab set Feed rate and spindle setting (if spindle controls your torch on/off).  On the Tool tab of the Tool Controller set the diameter of your kerf.  Click ok to save all that.
+3) Select the top face of your tool and click the 'Profile based on Face or Faces' button.
+4) Tick the options to process holes and process circles.  Click 'Apply'  You should see green backplot lines.  You can now go to heights and depths and adjust step-downs or other settings until you're happy.  Hit o.k.
+
+Should be good to go.  If you click the 'post process' button you'll be prompted for a file name and will see your gcode generated.
+
+I didn't ask if you were working in G20 or G21 units.  I had a bug report today that G20 might not be working right.
+
+## slide 7
+FreeCAD Workbench Programming
+
+Instructional video (on the right)
+Video URL
+Gives overview of:
+Where/how to find documentation
+Simple python debugging in FreeCAD
+FreeCAD code structure
+Installing a new workbench
+Example of a basic workbench
+Adding icons to a workbench
+Creating a “command” button
+Opening a dialog
+
+## slide 8
+FreeCAD Workbench Programming (cont.)
+
+Links
+D3D printer code repo
+FreeCAD Workbench starter repo (may be more stable than D3D repo)
+FreeCAD scripting basics (super helpful)
+FreeCAD python scripting tutorial
+PySide (i.e., QtGui in FreeCAD) - for dialogs windows, etc.
+Some FreeCAD APIs
+FreeCAD API class reference
+FreeCAD Mod Dev Guide PDF - Good overview of FreeCAD internals
+FreeCAD source code
+FreeCAD Add-ons examples - Good for looking through to see other workbench examples
+Python 2 documentation
+Python Coding Style Guide
+Coin3D documentation
+
+## slide 9
+FreeCAD Workbench Programming (cont.)
+
+Brackets Text Editor notes
+Brackets is primarily targeting web development, so it seems a little limited for python support, though useable through some extensions (pylinter, requires pylint installed on Linux (sudo apt-get install pylint))
+Ability to add a folder to the editor for easy file navigation
+Markdown editor toolbar extension - though you can edit and preview a Markdown file directly in Github
+Decent editor, but we may need a more rich editor for more hardcore programming or other languages (C++). Of note, a lot of FreeCAD’s main source code (not workbenches) is done in C++
+Other possible text editors (add yours :))
+Visual Studio Code - Source code is under open source MIT license. App itself is under a different license but it’s still free to use for commercial use - Looks to have good extensions for python (better than Brackets) and C++
+Netbeans IDE - LGPLv2
+PyCharm - Semi-open source but also easily the industry standard Python IDE. All the Python devs I know either do full text mode (emacs/vim) or if they use an IDE it’s PyCharm. - lex
+Eric - full featured Python editor and IDE, written in Python.
+Atom.io is a great editor I use (josh). Hackable, lots of plugins for tons of different languages, nice UI
+The main thing is that the editor can lint and format the code because python cares about whitespace/indentation
+I also used the default gEdit editor, which is simple but can gets the job done. A lot of Linux people also like Vim, gVim, Emacs. Ubuntu has vi installed, but I think it needs to be upgraded to Vim to behavior more “intuitively”.
+
+## slide 10
+Questions/Comments
+Some of the CAD files uploaded did not really follow the File Simplification protocol. Mostly in that editable versions are needed first. Might need to make that a priority for new devs. See the link to it on the new devs page.-abe
+As we get more international developers a separate jitsi meeting link may be nice for an always open study hall meeting place.
+https://www.wevolver.com/home beta Closed ‘competing’ platform for collaborative closed and open hardware development.
+Note taking quality is relative to communications quality so maybe one main note taker, but everyone with critical info to convey should check the notes and add important missed info. Collaborative note taking will improve team interaction as well. -abe
+Does the bobcat standard necessitate the use of CNC cut metal as designed or can stock tubing be used if that is more efficient? -abe
+Are the physics on the loader such that getting the angle of the cylinders higher is ideal for easier lift? -abe
+More sprints Saturday study hall or a separate Jitsi link for a open study hall so people in different time zones can have discussions at easier times. - abe
+HeroX may be good for engaging other organizations in overlapping software development for platforms useful to OSE. FreeCAD WB’s wiki extensions etc.
+Kaggle - machine learning competition ? https://www.kaggle.com/ - Study how to design a good competition
+
+## slide 11
+OSE ISO
+Testing - Please post details on OSE Linux wiki page
+
+Download ISO - 3.5 GB
+
+#[[Abe Log]] works. Booted, but wired network errors. Standard Intel Ethernet Device failed, but I will retest.
+#[[Alejandro Log]]
+#[[Christian Log]]
+#[[Dixon Log]]
+#[[Jose Urra Log]]
+#[[Josh Log]]
+#[[Marcin Log]] - works. Some software is missing. Wireless doesn’t work.
+#[[Michael Log]]
+#[[Michel Log]] Nice work.  Everything works fine. Haven't tested the wifi.
+#[[Oliver Log]]
+#[[Roberto Log]] It works great, actually faster than my current installation. Only  missing the EPA wb.
+
+## slide 12
+Script to get this

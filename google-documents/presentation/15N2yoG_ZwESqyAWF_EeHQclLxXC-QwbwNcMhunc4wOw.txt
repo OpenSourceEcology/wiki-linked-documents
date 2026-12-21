@@ -1,0 +1,49 @@
+Title: Untitled presentation
+Source: https://docs.google.com/presentation/d/15N2yoG_ZwESqyAWF_EeHQclLxXC-QwbwNcMhunc4wOw
+Linked from: https://wiki.opensourceecology.org/wiki/Dixon_Log
+
+It appears that the Lyman Filament Extruder v6 download from thingiverse includes parts and an assembly manual for two styles of constructing the main housing, one of which seems to be superseded by the other, rather than simply being optional variations.
+The motor and auger housing has several sets of files seemingly intended to allow printing in sections to combat warp.  Need for this on the D3D specifically may be require one or the other?  The main case likewise has mesh files for a completed assembly, and Hugh notes on page 4 that in the images he printed the case in one piece and is attaching the base, however it appears to me that the complete case files do not have mounting holes for the fan bracket, though this may be unnecessary and is easily remedied.  I have not listed these files however because they require a large print bed.
+
+Antiquated build of case is portrayed on pages 15 and 16.  This appears to be much more complicated to print and has no clear advantages to me.  It has tab and slot construction and keyhole mounting points.  It accommodates all of the same controls.
+This version listed below appears to be the version shown in the construction photos, which leads me to believe it is the newest version.  It consists of 21 parts, though if you print the auger case in two parts it is 22 prints. Printing the entire extruder housing (auger+motor housings) in one piece will reduce this to 20 but that may be too big depending on printer capabilities.
+
+Parts to Print (Begins Page 17 in construction manual)
+NOTE:”This (extruder base) is the only part that should be printed with ABS filament for better heat control and the rest of the parts PLA should be sufficient.”
+Auger + Motor: 26_Extruder_Case.stl (can be printed in two or three parts below)
+Auger: 42_Part__20a_case.stl (can be printed in two parts?)
+Auger Bottom Half: 43_Part__20a_HOPPER_bot_half.stl
+Auger Top Half: 45_Part__20a_HOPPER_top_half.stl
+Motor Base: 46_Part__20b_case.stl
+
+
+
+Motor Coupler: 47_Part__21_coupler.stl
+Case top, top left: 49_Part__33_box.stl
+Case top top right: 48_Part__32_box.stl
+Case top bottom left: 51_Part__35_box.stl
+Case top bottom right: 50_Part__34_boc.stl
+Front side panel electronics box: 55_Part__39_box.stl
+3x	side panels electronics box: 54_Part__38_box.stl
+Bottom panel electronics box: 53_Part__37_box.stl
+3x side panels electronics box: 52_Part__36_box.stl
+
+4x bottom panels electronics box: 56_Part__40_box.stl
+Fan bracket (optional?  Hugh says he doesn’t use it, but he lives in the PNW):
+	57_Part__41_box.stl
+Wood block template: 61_Part__50_template.stl
+Flange template #2: 62_Part__51_template.stl
+Knob Variable Voltage reg: 41_Part__8_knob.stl
+
+
+
+Vertical hopper transition: 59_Part__44_hopper.stl
+Horizontal hopper transition: 63_Part_48_H_hopper.stl
+Vertical hopper transition: 60_Part__45_hopper.stl
+Vertical hopper transition: 58_Part__43_hopper.stl
+
+Spooler
+Spooler appears to have a ‘stable build’ and no legacy parts that need to be filtered out.  These parts can be printed in their entirety as well as traced for simplification.
+
+-Any potential advantage to slot and tabe case design?
+-can the extruder case (auger plus motor base) be reliably printed at once?

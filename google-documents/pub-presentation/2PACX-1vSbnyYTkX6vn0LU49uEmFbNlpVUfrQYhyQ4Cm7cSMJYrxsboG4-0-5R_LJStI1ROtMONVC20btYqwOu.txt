@@ -1,0 +1,286 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSbnyYTkX6vn0LU49uEmFbNlpVUfrQYhyQ4Cm7cSMJYrxsboG4-0-5R_LJStI1ROtMONVC20btYqwOu/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Andreas_Log
+
+## slide 1
+KiCAD
+in 1-hour
+
+This presentation is open-source share-alike by attribution, unless otherwise stated
+
+Product created as a collaboration between:
+
+Andreas Sjöstedt
+
+&
+
+## slide 2
+About this Lesson
+
+Part of OSE STEAM Camp
+For updates contact:
+The rest of the course content is found here:
+
+Preparations
+
+Make sure you have KiCad installed or install it
+https://kicad-pcb.org/
+
+## slide 3
+Extreme manufacturing factors and toolpaths
+
+Electronic circuit and PCB designs
+
+EDA using KiCad*
+
+*electronic design automation
+
+## slide 4
+CAD and EDA
+
+EDA
+Electronic design   automation
+
+Design of schematics for electronic circuits
+
+conversion to PCB* designs
+
+image source: wikipedia
+
+*printed circuit board
+
+## slide 5
+CAD and EDA
+
+Design of schematics for electronic circuits
+
+conversion to PCB* designs
+
+image source: wikipedia
+
+*printed circuit board
+
+done in Eeschema
+in KiCad
+
+done in pcbnew
+in KiCad
+
+EDA
+Electronic design   automation
+
+## slide 6
+KiCAD
+project view
+
+Schematic capture editor
+
+Eeschema
+design the schematic
+verify connections
+produce bill of materials (BOM)
+
+PCB Layout design
+
+Pcbnew -(2D + 3D view)*
+draw tracks
+adjust track length
+edit footprints
+
+GerbView
+produce a gerber file used to manufacture the PCB
+
+Bitmap2Components
+
+Image -> PCB
+
+Photoplotter: Gerber file generation/Visualization
+
+EDA Process
+
+*VRML & IDF feautures
+
+Corresponding
+KiCad function
+
+Project management
+
+## slide 7
+File to cutting
+
+1. Create g-code with flatcam
+a. online tool for gerber -> g-code https://reprap.org/wiki/PCB_Milling#rapid-pcb.com
+2. Send it to Marlin for cutting
+
+## slide 8
+What we will use it for
+
+## slide 9
+start a project. You start by editing a diagram, not the physical layout reality. That is called a schematic. the schematic is later converted into a physical layout.
+
+Drag and drop components into the design
+
+You must then connect them, and verify the design for connection errors.
+
+Once you have the schematic, you can add physical reality to it. This consists of moving components around and rotating them in order to make the easiest connections. adding footprints for components and wire thicknesses. The footprints concept is that any component can come in various packages (or size/shape). We must specify exactly which package we are using.
+
+Once we add packages and wires, we save the layout ,
+
+Check out this resource for a good introduction to
+
+## slide 10
+Topic 2
+
+blopp
+
+sublevel 1
+
+sublevel 2
+
+sublevel 3
+
+Check out this resource for a good introduction to
+
+## slide 11
+Topic 2
+
+blopp
+
+sublevel 1
+
+sublevel 2
+
+sublevel 3
+
+Check out this resource for a good introduction to
+
+## slide 12
+Summary
+
+1.
+
+## slide 13
+Learning Exercise
+
+## slide 14
+Exercise introduction
+
+1. start a project. You start by editing a diagram, not the physical layout reality. That is called a schematic. the schematic is later converted into a physical layout.
+
+2. Drag and drop components into the design
+
+3. You must then connect them, and verify the design for connection errors.
+
+4. Once you have the schematic, you can add physical reality to it. This consists of moving components around and rotating them in order to make the easiest connections. adding footprints for components and wire thicknesses. The footprints concept is that any component can come in various packages (or size/shape). We must specify exactly which package we are using.
+
+5. Once we add packages and wires, we save the layout
+
+source, KiCad 101 OSE wiki
+
+## slide 15
+Exercise 1 - Arduino Mini
+
+Arduino mini is made directly on the chip, so no PCB board
+
+Preparation
+
+Video 1
+
+Video 2
+
+Exercise
+
+add components
+
+wire components
+
+add wholes
+
+export as a file for cutting
+
+g-code with flatcam -> Marlin
+
+## slide 16
+Exercise 2 - Arduino on a board
+
+Arduino on a PCB board
+
+Preparation
+
+Video 1
+
+Video 2
+
+Exercise
+
+design schematics
+
+design PCB
+
+g-code through flatcam -> drill
+
+## slide 17
+More resources
+
+## slide 18
+Electronic design automation - EDA
+
+Schematic editor, pcb layout and CAD programs are closely related
+Gerber file is an intermediary file which contains all the information needed for a PCB manufacturer to produce the board
+KiCAD is a program which includes tools to manage the project, the schematics, the PCB layout (VRMK +IDF), and generate a Gerberfile if needed.
+
+## slide 19
+PCB Manufacturing process
+
+By
+
+schematics
+
+board design
+
+print board
+
+mount components
+
+## slide 20
+Resources - Links
+
+External tools
+including KiCadstepupmod which allows collaboration between FreeCAD and KiCAD
+including KiCost which not only generates BOM but also search suppliers for prices and creates a cost estimate for your project
+KiCAD to FreeCAD - OSE resource
+
+## slide 21
+KiCAD for EDA
+
+## slide 22
+A More Detailed Overview
+
+## slide 23
+KiCad Overview
+
+## slide 24
+Internal
+
+External
+
+Maslow’s Hierarchy of needs
+
+Reinforcement Theory
+
+A More Detailed OVerview
+
+## slide 25
+Content
+
+Stuff
+
+## slide 26
+Discussion
+optional
+
+## slide 27
+Discussion points
+
+Read this lesson’s wiki-page, watch the video and choose an aspect of it which interests you and start/join a discussion about it. Also find another resource which supplements your understanding.
+Draw from your own experiences when possible, using concrete examples or imagined scenarios.

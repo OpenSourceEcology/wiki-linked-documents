@@ -1,0 +1,18 @@
+Title: CW 3D printer Calibration
+Source: https://docs.google.com/document/d/1Q52uCKbzOz33gbklG3XjBCjpeZWeUY8V7dTf_xY0RCI
+Linked from: https://wiki.opensourceecology.org/wiki/Christian_Ward_Log
+
+﻿3D printer Calibration  
+
+
+1. Move axis X, Y, Z. to see if there are no crossed wires and the direction of the carriage is right.
+2. Auto Home to align the axis together
+3. Preheat PLA to make sure the head and nozzle heat properly.
+4. Extrude filament by going to move axis, extruder. this is good to make sure it is plugged so the filament is extruding with positive numbers
+5. Nozzle is far from the bed. I had to lower the -1.00 to -3.00, did it through trail and error.
+6. I don't know why it is taking so long to heat-cool the bed to start printing, sometimes it takes up to 10 minutes.
+7. The filament is not sticking to the bed…
+8. LEVEL BED, parts in which the nozzle is touching the bed while others is 1-2 inches above?
+
+
+50mm Belt: design belt clip and peg.

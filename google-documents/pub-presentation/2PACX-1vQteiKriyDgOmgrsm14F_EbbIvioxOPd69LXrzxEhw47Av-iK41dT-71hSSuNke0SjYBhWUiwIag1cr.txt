@@ -1,0 +1,131 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQteiKriyDgOmgrsm14F_EbbIvioxOPd69LXrzxEhw47Av-iK41dT-71hSSuNke0SjYBhWUiwIag1cr/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Construction_Set
+
+## slide 1
+Scalable Printer Concept
+
+Concept:
+
+Modularity is a good value proposition that allows integration of product strategy and popular appeal, using identical base modules
+A version with 3D printed corners (internal for 6 flat sides or socket type for angle) Basic modules can be stacked framewise with ease; printer is reconfigurable within one hour
+Frames attach via holes in the metal, 8 screws
+Z axes must be inside the frame in this case for vertical stacking
+Shifts from 8 mm to 1” axes above 24” bed size.
+High temperature enclosure mounted against the inner rim
+
+Heated Enclosure
+Plexiglass low temperature enclosure, with 3D printed edge joints
+Aluminum + PEI high temperature enclosure with 3D printed joints
+
+3D priner - 8” or 12” bed
+
+Base
+
+Vertical Stacking
+(easy)
+
+Horizontal Stacking
+(harder)
+
+Vertical Scaling
+(easy)
+
+High T enclosure attached to edges
+
+Lid
+
+X axis
+
+## slide 2
+Geometry
+
+Concept:
+
+16”x24” frame allows for 8x8 bed with heat enclosure
+Doable with 8 mm rods
+
+24”
+
+16”
+
+8”x8” bed
+
+4”
+
+4”
+
+## slide 3
+Wiring Strategy
+
+Concept:
+
+Use simple wiring that lasts a lifetime
+Shown here is 8-wire Cat 5, 22 ga
+Use magnetic holders
+
+Extruder
+
+X side
+
+Y side by controller
+
+Y2 Mot
+
+Z Mot
+
+## slide 4
+3D Printer Construction Set
+
+Concept:
+Includes providing a low cost construction set kit that can be 3D printed - $150 in Replication Cost
+That is an entry level package, and it goes up to the PhD level for appropriate  industrial production
+Entry level kit is good for schools, who contribute to Model Construction Sets and real prototyping
+Gets student doing real learning, not playing with consumer toys
+Uses Construction Set Approach for scalability at low cost
+Maximizes use of 3D printed parts
+Precision comes from EMT and Stepper Motors
+Can use PVC - or be 3D printed
+Great science project
+Can create contests around this
+Can be a course for teachers - 3 day professional development. Build in 4 hours, rest is focused on learning more
+Can use Geardowns so that the same small stepper can do more work - application to extruder, plastic shredder.
+Geardown Piece is added to the axis pieces
+
+Unique Value Proposition: Providing the world’s only 3D printer construction set, which allows for the easy build of various configurations and sizes.
+Teaches CAD as students design from a set of 15 or so Library Parts
+FreeCAD contains those library parts via the 3D printer workbench
+Designs are simple, but can be upgraded to high performance
+Incremental, minimum cost design for $150 (depending on access to 3D printer)
+Pulley, bearings, belt, control panel, rod holder, is 3D printed - engineering required
+Goal is to have students engage in Construction Set and Print Quality Contests - teaches scientific method
+Configurations for 3D printer, small mill for wood, small laser cutter
+
+## slide 5
+OSE Robotics Construction Set
+
+Concept:
+Based around the Universal Axis concept - linear, scalable axes
+3D printed pulleys
+3D printed belts
+3D printed Bushings
+3D printed frames or frame connectors
+3D printed electrical control panel
+Geardowns
+Planetary for in-line - applicable to Universal Axis or Plastic Shredder
+Clamp-on-rod for side-to-side
+Structural to 1000 lb for heavy applications - by part scaling, and metal
+Goes up to the Precision Machining Construction Set
+Scaling of parts allows for use of inexpensive parts - scale in 3D print, scale to next existing off-the-shelf building block
+Define motor bolt patterns for Nema 14, 17, 23, 34, 42
+Uses clamps for axes, so axes are infinitely adjustable
+Uses 3D printable corners, like Formufit, but modifiable
+For axis scalability, pulleys, belts, motors, rods, and printed pieces can be enlarged accordingly to accept higher forces
+Metal plates can be added for reinforcement for heavy duty applications
+Scalability is built in, so that basic kit can bootstrap to heavier duty applications
+Different heads
+Laser
+Router
+Circuit Mill
+Includes oxyhydrogen head for clean cutting of steel, aluminum, copper - for full fabrication capacity
+In

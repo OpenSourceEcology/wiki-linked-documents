@@ -1,0 +1,25 @@
+Title: Arduino BOM
+Source: https://docs.google.com/spreadsheets/d/1VTxBo5TuN6D_NAzrrZEqwdiQgn88QyJYoxCb5A7jV6c
+Linked from: https://wiki.opensourceecology.org/wiki/September_2020_STEAM_Camp_Organization
+
+## sheet: Mouser
+Qty	Designator	Part	Mouser/other vendor	mfg	mfg part #	cost each for qty 50	cost per 1 kit
+1.0	B1	3xAA battery holder w/ leads, switch	Jameco: 216144	Jameco	SBH-331-AS-R	1.45	1.45
+1.0	LED1	Red LED, 5mm	941-C5SMFRJFCT0W0BB1	Cree	C5SMF-RJF-CT0W0BB1	0.13	0.13
+1.0	LED2	Green LED, 5mm	941-C5SMFGJFCV0Y0791	Cree	C5SMF-GJF-CV0Y0791	0.181	0.181
+2.0	R2, R3	1K, 1/4W, 5% (please don't get 1% or 2%)	Jameco: 690865	Jameco	CF1/4W102JRC	0.0179	0.0358
+1.0	S1 -- OPTIONAL	SPST tact switch, 4-pin, Black button (Reset) -- OPTIONAL	688-SKHHAK	ALPS	SKHHAKA010	0.202	0.202
+1.0	U1	ATmega328P-PU (DIP version)	556-ATMEGA328P-PU	Atmel	ATMEGA328P-PU	2.79	2.79
+1.0	X1	16.0MHz ceramic resonator	81-CSTLS16M0X55Z-A0	Murata Electronics	CSTLS16M0X55Z-A0	0.312	0.312
+1.0	solderless breadboard	solderless breadboard	Jameco: 20601	Jameco	WBU-301-R	3.95	3.95
+TOTAL:	9.0508
+USB cable (only needed if the Arduino board doesn't come with one)
+15 or more Jumper wires
+1 2N3904 transistor
+1 Infra Red LED
+1 visible LED
+1 10 Ohm resistor
+1 47 Ohm resistor
+1 1K Ohm resistor
+1 10K Ohm resistor
+1 6mm switch

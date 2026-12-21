@@ -1,0 +1,53 @@
+Title: Automatic Bed Leveling
+Source: https://docs.google.com/presentation/d/1tiJbzBxsVWz93e8CzBoNn92cq36Zd46rnFm8W5qIn1s
+Linked from: https://wiki.opensourceecology.org/wiki/Automatic_Bed_Leveling; https://wiki.opensourceecology.org/wiki/Tobbens_Adding_Inductive_Proximity_Sensor_Log
+
+3D Printer Automatic Bed Leveling 
+(and notes at end on running a workshop)
+Connect and mount sensor. Download Auto Bed Level Marlin v16.03.16
+Uncomment Auto Bed Level, line number 352 (line # shown at bottom left of Arduino IDE
+Line 402 - offsets - -35 for x, -12 for y, and -2 for z
+See Instructable in comment
+         For the diode route
+B
+Blue Wire
+Black Wire
+Red or Brown Wire
+
+Step 1: Mount Sensor
+Print out Sensor Mount
+Download
+Use the z-sensor-v1.2.stl file
+Take off fan by removing 2 screws
+Remount fan with the sensor mount under fan
+B
+
+Step 1a: Attach Sensor Holder to Sensor
+Print out Sensor Mount
+Put sensor through hole, with tabs of holder facing up
+B
+
+Step 1b: Remove Fan
+Loosen 2 screws
+B
+
+Step 1c: Attach Sensor
+Below fan
+Above heat sink
+Heat sink is above extruder block
+B
+
+Step 1d: Sensor is Mounted
+B
+
+Step 2: Download Software
+Connect and mount sensor. Download Auto Bed Level Marlin v16.03.16
+Use Arduino Environment - use usb cable to upload the Marlin to the 3D printer controller
+Download Arduino Environment
+https://www.arduino.cc/en/Main/Software 
+Download the Pronterface - to control 3D printer
+http://www.pronterface.com/. See notes for Marcin’s Linux install. 
+
+
+Support:  OSE Workshops FB Group
+B

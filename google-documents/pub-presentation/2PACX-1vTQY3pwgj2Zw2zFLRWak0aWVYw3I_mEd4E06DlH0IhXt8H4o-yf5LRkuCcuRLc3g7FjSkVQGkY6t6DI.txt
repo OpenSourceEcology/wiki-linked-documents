@@ -1,0 +1,226 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTQY3pwgj2Zw2zFLRWak0aWVYw3I_mEd4E06DlH0IhXt8H4o-yf5LRkuCcuRLc3g7FjSkVQGkY6t6DI/pub
+Linked from: https://wiki.opensourceecology.org/wiki/August_2017
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Wed Aug 29 , 2017
+1 PM CST USA time
+
+1. Intro
+2. Product Demos
+a. CEB Press 17.08
+b. CEB Press Controller 17.08
+c. Power Cube 17.08
+3. Tractor Team - Meet tomorrow 1 PM
+4. Timeline
+5. Work Allocation
+
+## slide 2
+From Christina on the OSE Linux ISO Downlaod:
+
+The image can be found here: https://drive.google.com/file/d/0ByUmXv7QXHeQUV9EVlozQUVNTFE/view?usp=sharing
+I will serve some further information on the little flaws that remain on this page
+http://opensourceecology.org/wiki/OSE_Linux, however, it will be save to use and can be created like the previous one.
+The main thing to know would be that on the given page (OSE_Linux) there is a table under software list, presenting all the features I've been requested to implement. Everything that has been integrated is marked as green, meaning that all programs are installed and some additional implementations have been done. Some things are only partially integrated or not at all, those are marked blue and red.
+For the further work a last little note:
+I've left you on the live CD the ini for the d3d printer and the macro for the freecad, however I couldnt integrate them yet to be there by default. Instead, they lie in the /opt folder (go on system, then opt, there are the files).
+For those who want to use marlin, it is integrated too, you can find it when opening arduino when you go to >file>examples>
+Could someone please tell me on setup whether the jit.si plugin is installed by default in the chromium browser?
+Please consider writing some suggestions about the default settings for any program, maybe some design requests into the software list table, you may also contact me via mail, but the more open we discuss about that the better.
+
+OSE ISO
+Testing
+
+Download ISO - 3.9 GB
+
+1. German Log
+2. Salam Log
+3. Michel Log
+4. Ahmed Log
+5. Josh Log
+6. Marcin Log
+7. Oliver Log
+8. Jozef Log
+9. Roberto Log
+10. Abe Log
+
+1. Michael Log
+2. Christian Log
+3. Jose Urra Log
+4. Sarah Log
+5. Alejandro Log
+6. Antonio Log
+7. Dixon Log
+8. Will Log
+9. Israel Log
+10. Emmanouil Log
+
+## slide 3
+Questions/Comments
+From josh: I’m getting a 404 error on the link for the photos of the power cube
+Should work now (it does- Josh)
+CEB Press Controller Code basics: what is the purpose of pressure release steps other than after compression?
+Pressure release should happen only after block is pressed, so the drawer can slide freely. Nowhere else. .5 second should be sufficient
+
+Different times are listed. Is ½ secor 1 sec more effective at resolving the issue? Does it need to be different or can it be the same time for all steps. Subtle differences in each step make them difficult/impossible to encapsulate into repeatable code functions.
+Which code version are you looking at? I looked at 2010 as the simpler reference, but I started simplifying from the 16.09. I then decided to remove all the extra features from last year. Bare minimum should be similar to 2010 code. Who is this? -Abe
+We should restart the code from scratch according to logic outlined at  Working Document of http://opensourceecology.org/wiki/CEB_Press_Controller_v17.08
+Go back to the simplicity in the style of http://opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Controller_Box/Source_Code/v5.15.10 - and without the hopper shaker, and with one pressure switch
+For the CEB Controller Board it also looks like the working docs may be outdated and efforts are needed to reorganize those and answer questions.
+
+## slide 4
+Promo Video
+
+## slide 5
+Link
+
+## slide 6
+Roles on Power Cube
+
+Main Goal: finish CAD + Master Assembly
+
+?
+
+Fan/Cooler Assy
+
+Jose - ?
+
+Ayo - ?
+
+Oliver
+
+Dixon - Promo Video
+
+Jozef - Engine
+
+Will
+
+Roberto - FreeCAD Assembly INstructional
+
+Abe - Pump
+
+Christian - ISO
+
+Antonio
+
+Alejandro - Fan
+
+Israel
+
+Emmanouil - Torch + Filament Maker + Rubber Extruder
+
+Josh - ?
+
+Ahmed - Frame
+
+Sarah
+
+Michael  - server
+
+Michel
+
+Return Line Filter Assy
+
+Suction Line to
+
+Engine Assembly
+
+Fan
+
+Pump 1
+
+Frame
+
+Cooler 1
+
+Coupler 2
+
+Fan Mounting
+
+Pump 2
+
+Pump Assembly
+
+Pump 1 Mount
+
+Pump 2 Mount
+
+Spend the time documenting how to do the WebGL Embeds in the wiki. Is the SH3D workflow acceptable for going from FreeCAD-OBJ-SH3D to WebGL export?
+
+I’m yet to wrap up with the coupler, will do by this weekend
+
+German
+
+Salam
+
+## slide 7
+PARTS
+
+MODULES
+
+MASTER CAD
+
+MASTER CAD 2
+
+Assembly2 import
+
+Merge-random assemble
+
+Assembly2 import
+
+PARTS
+
+Assembly2 import
+
+MASTER CAD 1
+
+Some parts compose modules
+
+Assemble the whole machine
+
+1
+
+2
+
+IMPORTED PARTS
+
+MODULES + PARTS
+
+FINAL ASSEMBLY
+
+Assembly2 Instructional
+
+Quick video to show this
+Video Script - link
+
+## slide 8
+Time Sheet
+osedev.org/graphs
+
+
+Start logging on new platform next week.
+
+https://osedev.org/graphs
+
+## slide 9
+Power Cube - link to pictures +
+ geometry consideration  video
+20x20x31 inches
+
+Cooler/fan assembly being planar to top might require more cleaning
+
+## slide 10
+CEB Press
+
+## slide 11
+CEB Controller
+
+## slide 12
+Filament Maker - Ready for Experimental Build at Sep 30 - Oct 1 Workshop
+
+$3/lb pellets at ebay
+Lyman Filament Extruder
+Extruder - lulzbot extruder
+Endstop integration
+12” heated bed

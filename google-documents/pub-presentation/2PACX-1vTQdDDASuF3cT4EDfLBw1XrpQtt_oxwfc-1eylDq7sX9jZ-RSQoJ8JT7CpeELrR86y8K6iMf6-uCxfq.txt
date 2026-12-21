@@ -1,0 +1,104 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTQdDDASuF3cT4EDfLBw1XrpQtt_oxwfc-1eylDq7sX9jZ-RSQoJ8JT7CpeELrR86y8K6iMf6-uCxfq/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Remote_Control_Tractor
+
+## slide 1
+Remote Control Tractor
+
+g
+
+NodeMCU -
+Arduino compatible with WiFi
+
+Cell  Phone
+Blynk App
+Blynk Joystick App
+
+4 Channel DC Relay
+Takes signal from NodeMCU and turns on solenoids
+
+Solenoid Valve
+Runs tractor or any hydraulic device
+
+What do you think of something like WeMos so we don't have the dangling NodeMCU?
+
+## slide 2
+Steps
+
+Power Up NodeMCU
+Add NodeMCU to supported devices
+Download joystick code
+Set up for wifi
+
+Download Blynk, install Joystick app
+
+Add Power to 4 channel relay
+Configure pins
+Connect power wires to solenoids
+
+Solenoid Valves
+
+Attach quick couplers
+Attach hoses to whatever we want to run.
+
+## slide 3
+Wiring Detail for 2 Solenoids
+(diagram from CEB press, can be used for any solenoids)
+
+12V
+
+GND
+
+Pressure
+
+Up
+
+Down
+
+GND
+
+Pressure
+
+Right
+
+Left
+
+GND
+
+[notes]
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+## slide 4
+https://www.espressif.com/en/products/socs/esp8266
+https://github.com/esp8266/Arduino
+https://en.wikipedia.org/wiki/User_Datagram_Protocol
+Forward joystick controls (can either be virtual or bluetooth connected game controller) from phone to ESP8266
+Problems with Blynk IoT: not open source, low code has same problems as WYSIWYG web app dev (limited functionality and development friction with code interfaces). Pro: good user interface for prototyping->production. The original Blynk Kickstarter project is very different from the modern app, which actually restricts using simple features (so actually functionality has declined over time)
+
+## slide 5
+Control Point
+
+The ESP8266 functions as a mesh network and can create its own WiFi network ie Control Point and/or join an existing network as a Station
+When remote controlling the MicroTrac, the ESP8266 acts as a Station, connecting to a programmable Control Point: the control point could be a hotspot on your phone, a WLAN network connected to a computer control center, or even a satellite network like Starlink.
+
+We send commands to the MicroTrac via a mobile app programmed in Godot that takes forms of input and outputs UDP packets.
+https://gitlab.com/opensourceecology.org/machines/remote-control-point
+
+SSID: microtrac
+
+## slide 6
+Station
+
+The station onboard the MicroTrac listens for UDP packets from the control point and responds by switching relays that control the hydraulic solenoid valves and affect mechanical output.
+
+An example of a packet is
+‘drive:1’ which means ‘move forward at maximum speed’
+
+The code for the station is built from PlatformIO in VSCodium onto the NodeMCU board
+https://gitlab.com/opensourceecology.org/machines/remote-station
+
+## slide 7
+Automation Logistics
+
+It is possible to control the MicroTrac anywhere on the farm from anywhere in the world, but it needs continuous control point access
+https://en.wikipedia.org/wiki/List_of_router_firmware_projects

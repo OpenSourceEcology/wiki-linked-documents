@@ -1,0 +1,102 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR7yY1sJcD5yX4vHIPae-hNDEtgcpITxhK7wUuh7Os3ze14K52iiHkeXXITDWtAK4zV9_-2u8LtfDOs/pub
+Linked from: https://wiki.opensourceecology.org/wiki/January_2018
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue Jan 30, 2018
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. Leaderboard
+b. Digester
+c. Extreme Build. Church in a Day is way faster.
+d. 3D Printer Extruder
+e. Power Cube
+f. D3D Australia
+2. Task Allocation
+a. Note taker
+b. Meeting Maintainer
+i. Embed meeting on Dev Team Log
+ii. Insert current Effort Graph
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 month
+v. Assign Roles and Introduce the meeting
+
+## slide 2
+OSE Devs work doc moved here to allow quicker access.
+Scoreboard.
+Seed EcoHome in 5 days. Logistics.
+Biodigester. IBC (tote). Some issues with the pipes workbench. OSE Linux. Ruslan
+Extreme builds. Aim for one house every four months. Two this year.
+D3D Chile. New extruder. Sourcing parts for CAD file. Not so open source so far. BOM and Marlin integration. Filament and auto levelling sensors. FreeCAD workbench. Importing .stl as solids. Roberto.
+Setting up templates. Try to make it a habit.
+Power cube. Fluid flow, hose diameter. Engine-hydraulic pump interface, bolt pattern. Suction outlets. Power Cube genealogy, v18.01.  Use of photovoltaic energy. PV production facility. Abe.
+D3D Australia. Geometry and print resolution. Germán.
+13’’ D3D. FreeCAD file. Detailing: HBP, extruder, total printing area. Roberto.
+Lex to become Meeting Maintainer. Details about formatting developers wiki page.
+Wiki maintenance. Naming pages and changing names. Keyword search. Deleting pages. No storage issues yet, but considerations should be made for large size files.
+
+Notes
+
+## slide 3
+Leaderboard
+
+## slide 4
+Biodigester Work
+
+## slide 5
+Prusa i3 MK3 extruder - D3D CAD
+
+Link
+Link to the Assembly instruction
+Link to printable parts
+Email them - ask for detailed BOM
+They require an order number to provide this info.
+Bondtech pulley purchase link
+Filament sensor - github link
+
+## slide 6
+Power Cube, Auxiliary (no Hydraulic Tank)
+
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd
+
+http://opensourceecology.org/wiki/Power_Cube_v17.11
+
+Coupler 2.5” thick, 3” long
+
+25GPM filter
+
+## slide 7
+D3D Australia
+
+Geometry X-Axis
+
+Print resolution
+
++- 1’’ Gap
+
+1
+
+2
+
+3
+
+4
+
+Top view of a cone. Parts were shorter on Z. Modified steps per millimeter for Z to 83 in Cura. 82 might be a better approximation.
+
+Will have to clamp extruder cables tight to the motor.
+Extruder nozzle and sensor position?
+
+## slide 8
+Based on http://opensourceecology.org/wiki/Rainwater_Cisterns CAD parts
+
+PVC workbench - https://github.com/rkrenzler/ose-piping-library
+
+Exising pipes workbench - https://github.com/oddtopus/flamingo
+
+Biodigester CAD - Building on Ruslan’s PVC PIpe Library
+
+## slide 9
+Questions/Comments

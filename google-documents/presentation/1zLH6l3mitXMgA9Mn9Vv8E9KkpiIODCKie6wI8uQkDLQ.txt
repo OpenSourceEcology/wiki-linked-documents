@@ -1,0 +1,110 @@
+Title: CNC Torch Table
+Source: https://docs.google.com/presentation/d/1zLH6l3mitXMgA9Mn9Vv8E9KkpiIODCKie6wI8uQkDLQ
+Linked from: https://wiki.opensourceecology.org/wiki/Koruza_CNC_Torch_Table; https://wiki.opensourceecology.org/wiki/Marcin_Log_-_April_2015; https://wiki.opensourceecology.org/wiki/Marcin_Log_-_May_2015
+
+CNC Torch Table
+Single Axis Benchtop Prototype
+
+Gantry Concept
+XY platform
+
+CNC Torch Table
+$300 XY motion cost
+$100 for gantry, $100 controller, $100 motors
+100x100mm tubing, 3 mm wall
+From the Koruza project
+
+Frame Design Rationale
+x frame maximally modular - cut tube length to whatever length you need
+Grinder and drill sufficient to build the gantry
+serious simplicity requirement
+Intended to be a bootstrap machine - upgrade to cutting better parts
+Gantry can be moved onto a sheet for cutting
+No tractor required for moving ½” steel sheets
+
+Accuracy Calculation
+40x40x3mm inner tube dim
+*100x100x3mm outer tube dim
+
+22mm outer 8mm inner bearing 608ZZ
+Force
+Position
+
+Accuracy Calculation - Y Crossbar Axis that Twists once Z Axis is Created 
+inner tube
+Measurement Procedure
+Measure wobble of trolley as a function of movement along rail
+Measure twist of trolley around rail
+Measure Dz = difference in separation across entire run (spring loaded bottom roller) micrometer 
+Modeling
+Dz - micrometer to bottom of inner tube
+Simulate wobble as a function of tube diameter error or mounting gap 
+Simulate tube twist effect for box shape
+Dz =distance between bearing and inner tube width bottom roller fixed 
+angle variation between tubing
+correlated to longitudinal bearing spacing
+Doubling the crossbar beams for greater stability
+Top Bearing
+
+Simulation 
+Goal
+Determining Dx, Dy, Dz for torch head from torsion or position inaccuracy
+Acceptable Limits
+Tilt of cut
+Backlash
+Toolhead to plane distance variation (due to sag)
+
+
+Images of test material
+40x40x2mm + 100x100x2mm							40x40x3mm + 100x100x3mm
+
+Accuracy issues with V0.1
+Over defined construction - not all bearings are resting against the inner tube (too tight tolerances in hole construction required)
+If too many bearings, too much non-right angle
+Problems in construction: Hole positions - bolts are not 100% perpendicular and/or parallel
+Cost: 100x100x3 mm, 40x40x3 mm
+1x1 m machine xy motion - steel - 110 or 150 for nonstainless vs stainless
+Add motors and belts - Nema 23 test motors - $25 at Sparkful. 3 motors needed for x and y
+$100 or so for electronics
+$300 - will have z height control
+Want to use xy system to build parts for z more precisely with x and y
+Solution (V0.2)
+
+Accuracy issues with V0.2
+Fully defined construction: 6 bearings
+Due to lack of accuracy at hole placement the trolley tilts. If fixed to one edge (left picture), the trolley moves smooth
+Solution: Bigger holes for screws that hold bottom left corner bearings. Result: Tilting almost eliminated
+V0.3 ideas:
+4 fixed bearings, 2 adjustable by tightening with 4 screws DIN 444 LB
+
+Compensating loose tolerances
+
+Mechanisms to align construction into place
+Everything is adjustable
+
+Bearing locked in place by tightening 2 screws
+Right angles adjusted by tensioner
+
+Tolerance stack-up
+
+Holes are dimensioned relative to each other and aligned only to one edge of the profile, to ensure tolerance stack-up is kept to a minimum
+Some degrees of freedom compensate for irregularities (parallelism, perpendicularity) Idea: 1 rubberized mount for X axis (Even with cable tie mount the mistake was less than 1mm), the other is fixed (Partially allowed Z axis rotation along screw)
+Use of templates to minimize mistakes
+
+
+Z Axis Challenge
+Spindle for Z axis - more robust than timing belt
+Problem: 1 rail - problem with tilting, standard systemscan not implement a modular Z axis (height)
+
+Cons:
+Big torsion
+Heavy
+Limited height
+
+Z Axis Concept
+Spindle, motor and guides move up and down, bushes are fixed
+Result: Less material, less weight, closer to mount, modular depth - length of guides and spindle
+Mounted directly to existing screws on trolley
+
+Height Controller
+http://proma-elektronika.com/index.php/en/products/thc-torch-height-control/compact-thc-150 - $100 Euro

@@ -1,0 +1,156 @@
+Title: OSE CNC Torch Table Build
+Source: https://docs.google.com/presentation/d/1b_s_WDRHGNEqHsWjooQWB6ZFE-SHVAzq5SU39saZifk
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Controller_Construction_Set; https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_2015
+
+CNC Torch Table Build
+Good Enough CNC Plasma Robot by Koruza
+A basic cartesian robot with open source height controller and closed source controller that can be fabricated with a grinder and a drill press
+See Copyright information.
+Development Template link
+BOM
+Notes 
+Build - STL Prints
+X and Y Trolleys
+Back to Basics on Electronics
+
+3 Trolleys
+Break off into Y Trolley (X axis on Top)
+Same
+
+Open Source CNC Controller Construction Set
+Background: since OSE’s first CNC torch table prototype in 2011- which used Linux CNC and a proprietary stepper driver, no fully open source, robust CNC torch table with control system has yet been implemented. This applies to both plasma cutting and oxyfuel cutting. Due to the sufficient complexity of developing a complete and proper OS toolchain - builders and developers continue the pattern of building a partially open source machine - relegating full OS to ‘future development.’ Thus,  after 4 years of water under the bridge since the first open source CNC torch table was built, no full open source CNC torch table exists. Yet the CNC torch table is one of the most powerful and expensive workshop tools for metal fabrication. Based on this pattern, it appears that the open source CNC torch table may for a long time still elude the realm of full open source. We have attempted completion af the CNC torch table at OSE once per year over the last four years using different approaches, but each time the project stalled due to integration challenges. Other groups typically use convenient shortcuts by using closed source technologies. We call this this phenomenon of important tools not being taken to the finish line the OSE Torch Table Effect. At the same time, observing the OSE Torch Table Effect - we now prioritize full open-sourcing of general control/workflow toolchains, starting with oxyfuel and plasma cutting. Oxyfuel is desirable in that it uses the oxyacetylene tool - a common workshop tool that can be converted to oxy-hydrogen or oxy-woodgas operation. Some of the prior open source art includes:
+
+Recent progress on an open source plasma cutter height controller by Koruza
+Path Module for CNC toolpaths has been released for FreeCAD by Yorik Van Havre
+Open source gas solenoid system (1.3 cfm) from the Lasersaur project
+Linux CNC can now be used with USB via USB-to-Parallel dongle
+OSE’s past  work on a capacitive sensor oxyfuel torch height controller
+Open source stepper drivers - largest? is 4A continuous - works with RAMP
+Cheapo high amp stepper drivers >4A are available from China, yet need to be opensourced
+
+As such, OSE’s next step is to create a full CNC controller construction set. Needs to be scalable, modular, in the Construction Set style. Applicable to electric motors and hydraulic motors - applicable in scale from small 3D printers to dekaton hydraulic milling machines. Encoders for electronics and hydraulics should be used.
+
+CNC Controller Construction Set Q&A
+What next? 
+It's system integration. While the items are out there - it doesn't mean that they are complete, that other pieces are not necessary nor that there is a process for connecting them together for seamless flow. That toolchain streamlining has to happen. In theory, all the pieces are there. In practice, who can document the first full open source toolchain?
+
+
+
+(Blueprints need to follow convention)
+What is the proper convention for which side of 2D corresponds to which side of 3D image?
+Front (stepper side)
+Rear
+Top
+Bottom
+1
+
+Step 1 - Mark Horizontal Location Lines
+Start by marking Keylines: parallel lines on all sides for the bearing shafts at 60 mm separation.
+
+1 is at 21 mm and 2 is at 24 mm from red edge (where stepper motor is mounted).
+
+Do this for 3 tubes.
+1
+2
+1
+2
+2
+1
+Front
+Front
+Keyline 1
+Keyline 2
+Keyface
+
+Step 2 - Mark Vertical Location Lines
+Mark 7 rings (6 bearings, 1 for motor) on all sides (fully around for verification) except for motor ring.
+
+Measure from green edge. All holes are 8mm except for adjustment bearing and stepper motor hole
+
+1 is 20 mm off edge.
+2 is 96 mm off 1 and
+3 is 66 mm from 1
+Stepper center hole is 40 from 1, and 30  
+    down from the top parallel. Transfer
+    the hole pattern by transfer punching
+    while clamping stepper motor down
+4 is 20 mm from 1
+5 is 78 mm from 1 and 
+6 is 54 mm from 1
+1
+2
+3
+4
+6
+5
+Note than rings 3 and 6 address the location of bottom and rear adjustment screws
+all is measured from 1
+all is measured from 1
+1
+14 mm off end
+
+Step 3 - Tapped Holes
+Rear set screws are 2 mm above and 50 mm below the top horizontal. Drill them with 6.7 mm drill. Or weld on a nut.
+
+Bottom set screws are 8 mm above and 47 mm below the horizontal.
+
+Set screw locations are identified by bottom bolt of bolt triangle on adjacent side.
+1
+2
+3
+4
+6
+5
+
+Step 4 - Two Y Axes
+Two of the 3 Trolleys need to be differentiated into y axis trolleys. This turns the trolleys into mirror images, no longer identical. 
+
+
+10 mm inside keyface keyhole, 30 mm down 
+5 mm inside keyface keyhole, 30 mm down 
+
+Step 4 - X Axis Completion and Z Axis
+Transfer punch holes from x axis trolley main body. Drill out 2 pieces tacked together - 5 main 8mm holes.
+
+Then transfer punch linear bearing holes and threaded rod hole from bushings - 15 holes. Add 2 more plates - for the top z aznd bottom z axis plates.
+
+Drill through 4 layers at one time.
+
+
+130 mm
+150 mm
+
+BOM
+Link to spreadsheet
+
+3D Prints
+STL Source files
+
+[6] Limit Switch Screw Mount
+
+[6] Tightener 
+
+[6] Tightener Stick
+
+[1] Flange for M8 Nut
+
+[4] Rod Flange
+
+
+
+CNC Mechanical
+Build X carriage
+Replicate to X2 and 6
+Build Z
+Cut frame
+Cut
+Drill
+Tap
+Tube
+Belt
+Threaded Rod
+Coupler
+Carriage Holes
+Tube Holes
+Adjustment Screw Holes
+Key: Transfer Punch Printed, Real-Scale Drawings

@@ -1,0 +1,73 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSK8bFw3MqitHqhAaepF9C5lkyx0JE5X4WUnqWSkcAiMTROytQS2XGi50sHn8sWO8EmHHGuMoYvXu82/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v19.06; https://wiki.opensourceecology.org/wiki/D3D_v19.06/fr
+
+## slide 1
+D3D v19.06 Production Engineering - Heated Enclosure
+
+It appears that the heated bed chamber patent expires in 2019.
+Patent appears to cover only deformable heat shield
+Flat heat shield appears to be ok
+Fortus 900 has 2x3x2’ print area, and machine size with 9.1x5.5x6.5’ footprint.
+Machine is about 3x as large as the print bed
+Volume ratio of 27:1
+OSE can exceed this ratio with its high temperature heated enclosure to obtain about 9:1 ratio by optimizing vertical space
+
+Heated Enclosure
+
+XY Gantry
+
+## slide 2
+Print Area
+
+Heated Build Chamber Geometry Optimization - Circular
+
+Use circular heat shield
+Questionable benefit
+-> Back to square
+
+Shield
+
+Frame
+
+## slide 3
+Heated Build Chamber Geometry Optimization - Rectangle
+
+Use square heat shield
+Nears 9:1 ratio
+Shield is self-contained within frame
+
+Shield
+
+Frame
+
+Print Area
+
+Shield
+
+Frame
+
+Print Area
+
+Use rectangular heat shield
+Shield will stick out the side
+Nears 3:1 ratio of print volume to frame
+
+## slide 4
+Heated Build Chamber Geometry Optimization - Rectangle 2
+
+Shield
+
+Frame
+
+Print Area
+
+Use rectangular heat shield
+-> No advantage in geometry
+Summary: using a stiff shield already exceeds industry standards for usable volume, so we can go with it
+
+## slide 5
+Printing with Enclosures
+
+Advantages: yes!
+Exactly what? Who knows!

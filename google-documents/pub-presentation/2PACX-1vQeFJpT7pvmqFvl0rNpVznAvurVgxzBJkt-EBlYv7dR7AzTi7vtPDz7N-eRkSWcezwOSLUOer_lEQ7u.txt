@@ -1,0 +1,20 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQeFJpT7pvmqFvl0rNpVznAvurVgxzBJkt-EBlYv7dR7AzTi7vtPDz7N-eRkSWcezwOSLUOer_lEQ7u/pub
+Linked from: https://wiki.opensourceecology.org/wiki/How_to_Wire_Additional_Loads_to_RAMPS
+
+## slide 1
+Additional Loads to RAMPS
+
+Use AUX 1 pins
+There are 4 pins there that are addressable via Marlin: D1, D2, D57, D58
+
+Use D57 in this example. It has an M code associated.
+
+All these other pins can likewise be used - so we can control many loads.
+
+## slide 2
+Auxiliary Power Pins - 24V
+
+Note there is an aux 12V pin - if we feed with 24, that is on at 24V when
+
+12V Aux

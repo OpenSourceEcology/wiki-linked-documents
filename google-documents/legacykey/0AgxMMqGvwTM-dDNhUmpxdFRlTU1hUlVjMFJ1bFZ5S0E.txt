@@ -1,0 +1,296 @@
+Title: OSE BOMs
+Source: https://spreadsheets.google.com/ccc?key=0AgxMMqGvwTM-dDNhUmpxdFRlTU1hUlVjMFJ1bFZ5S0E
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_Prototype_III_Bill_of_Materials; https://wiki.opensourceecology.org/wiki/CEB_Press/Bill_of_Materials; https://wiki.opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Detroit_Fab_Lab_Solenoid_Driver_v2; https://wiki.opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Detroit_Fab_Lab_Solenoid_Driver_v3; https://wiki.opensourceecology.org/wiki/CEB/Gen3/BOM; https://wiki.opensourceecology.org/wiki/Detroit_Fab_Lab_Solenoid_Driver_Standalone
+
+## sheet: Dronetrac
+#	dronetrac	v1.0	opensour.cc	Notes	Orgin	Manufacturer
+4.0	needle valve	# 9-7961-8	https://www.surpluscenter.com/item.asp?item=9-7961-8&catname=hydraulic		#N/A
+relief valve	https://www.surpluscenter.com/item.asp?item=9-6135-50-L&catname=hydraulic		#N/A
+	#N/A
+	#N/A
+	#N/A
+	#N/A
+	#N/A
+	#N/A
+	#N/A
+	#N/A
+	#N/A
+## sheet: usb 12v car charger
+pad
+poker
+height
+out	20mm	13.5	4.5
+extended	25mm	22.0	6.5
+collapsed	22.5mm	width
+6.0	travel
+5.0	4.5
+distance to front	3.5
+20.0	diameter
+26.0	4.6
+4.9
+http://www.newark.com/panasonic/eca1cm100/capacitor-alum-elec-10uf-16v-20/dp/96K9148
+http://www.grainger.com/Grainger/Compression-Spring-1NCL7
+TEXAS INSTRUMENTS - TL780-05KCS	http://www.newark.com/texas-instruments/tl780-05kcs/ic-linear-voltage-regulator-5v/dp/22H1306
+http://en.wikipedia.org/wiki/Cigarette_lighter_receptacle
+http://www.engineeringthecure.org/2012/01/make-really-simple-diy-solar-usb.html
+http://www.thingiverse.com/thing:10541
+power cable
+http://www.grainger.com/Grainger/POWER-FIRST-Household-Extension-Cord-1FD68?Pid=search
+## sheet: microtrac dork
+http://www.surpluscenter.com/item.asp?item=1-1392&catname=powerTrans
+http://www.surpluscenter.com/item.asp?item=9-5623
+2.0	http://www.surpluscenter.com/item.asp?item=9-7907-100
+http://www.surpluscenter.com/item.asp?item=1-1563-E
+http://www.surpluscenter.com/item.asp?item=1-205-16-4
+http://www.grainger.com/Grainger/EARNEST-Carriage-Bolt-21A879
+http://www.fastenal.com/web/products/detail.ex?sku=22543
+http://www.magnaloy.com/products/pump_motor_mounts/sae-metric_mounts.htm
+http://www.grainger.com/Grainger/EATON-Hydraulic-Motor-4TY83
+http://www.surpluscenter.com/item.asp?item=9-7908-160
+http://www.surpluscenter.com/item.asp?item=1-205-16-2&catname=powerTrans
+http://www.grainger.com/Grainger/NTN-Single-Row-Radial-Ball-Bearing-1L005
+http://www.surpluscenter.com/item.asp?item=28-1720&catname=wheels
+3/32	http://www.grainger.com/Grainger/NTN-Taper-Roller-Bearing-Cone-1YTV6
+## sheet: torch table dorkmo
+#	torch table	dorkmo	Notes	Orgin	Manufacturer
+1.0	100ct 3 x 1/4 bolt	http://www.grainger.com/Grainger/Hex-Head-Screw-2BA95	?		?
+	#N/A
+cold		#N/A
+16ga 48 x 144	118.8	http://www.discountsteel.com/items/A1008_Cold_Rolled_Steel_Sheet.cfm?item_id=158&size_no=5&pieceLength=full&sku_no=27&wid_ft=0&wid_in=0&wid_fraction=0&len_ft=0&len_in=0&len_fraction=0&itemComments=&qty=1		#N/A
+16ga 60 x 144	148.5		#N/A
+hot		#N/A
+16gaa 48 x 144	113.4		#N/A
+	#N/A
+	#N/A
+	#N/A
+## sheet: Solenoid
+	first model	Length
+fine thread socket flat head machine screw	3-3/4"	http://www.fastenal.com/web/products/detail.ex?sku=0146826&ucst=t		spring	1-5/8" x 5/16" (13/16" compressed)
+Tee	https://www.grainger.com/Grainger/ANVIL-Tee-12G045?Pid=search	http://www.fastenal.com/web/products/detail.ex?sku=65778&ucst=t	tee	3.59375
+http://www.grainger.com/Grainger/ANVIL-Tee-4WHA2
+magnet holder	copper or aluminum tube 2 3/8" L? (od less than 1-1/2", id more than 1")	http://www.grainger.com/Grainger/Tubing-4NRZ5	nylon spacer	1/2" od 3/8" id 5/8" L	0.625
+sleeve	no. 2001SB	https://docs.google.com/viewer?a=v&pid=explorer&chrome=true&srcid=0BwxMMqGvwTM-NzkyOWRlMmEtNzJjMi00OThmLWI4MTQtZjBiYTA1MTc0OTFi&hl=en	Magnet	1" L 1-3/8" D	1.0
+	Nylon Washer	1-3/8" od 1/2" id 1/8" L
+big bolt for valve plate	http://www.fastenal.com/web/products/detail.ex?sku=0115224&ucst=t		Nylon Spacer	1" L 1/2" od 3/8" id
+	PVC pipe	1-3/8" L 1-5/16" od 1" id	1.375
+jam nut	http://www.fastenal.com/web/products/detail.ex?sku=36256&ucst=t
+	Nylon Spacer	1" od 1/2" id 3/8" L
+	skt machine screw	3/8" D 2-1/2" totalL 1/4" headL	2.5
+	nut	fine thread 3/8" 5/16 L
+	wood board	1/4"	0.25
+	nipple	3-1/16" L 1-9/16" id 1-7/8" od	3.0625
+spring	http://www.grainger.com/Grainger/Compression-Spring-1NCT2
+http://www.grainger.com/Grainger/Compression-Spring-1NCT5
+http://www.grainger.com/Grainger/Compression-Spring-1NCT3		spring	2.0
+## sheet: steam
+#	2c steam engine	v1	notes	Price/ea	S/H	Fees	Taxes	Total	alternative
+1.0	split 1" plain bearing	LinkBelt 21216	http://www.easternia.com/babbit-bearing-expo-21216	68.3	13.74	5.81	87.85
+2.0	1" pillow bearing	Dayton 2X900	http://www.grainger.com/Grainger/DAYTON-Mounted-Ball-Bearing-2X900	16.66		33.32
+2.0	brass sleeve	Advanced Sleeve 2002SA	http://www.advancedsleeve.com/2010_ASC_Catalog.pdf	104mm ID x 4.282in OD x 6.063	79.23		158.46
+2.0	4-1/2" 12gauge x 6-1/16" L tube	http://www.discountsteel.com/items/Electric_Welded_ERW_Round_Steel_Tube.cfm?item_id=201&size_no=150&pieceLength=cut&len_ft=0&len_in=6&len_fraction=.0625&pieceCutType=26%7C1&itemComments=&qty=1	11.66	4.6	32.52
+2.0	4" 12gauge x 1-3/4" L tube	http://www.discountsteel.com/items/Electric_Welded_ERW_Round_Steel_Tube.cfm?item_id=201&size_no=143&pieceLength=cut&len_ft=0&len_in=1&len_fraction=.75&pieceCutType=26%7C2&itemComments=&qty=1	.078" cut for 1/8" ring	3.9	0.92	9.64
+2.0	3-5/8" x 1/4" round bar	http://www.discountsteel.com/items/1018_Cold_Rolled_Steel_Round_Bar.cfm?item_id=161&size_no=57	4.0	0.92	9.84
+8.0	ptfe o-ring 045	9559K142	http://www.mcmaster.com/#9559K225	241.0	6.45	4.93	56.53
+2.0	1" x 1-1/4" bearing	Bunting Bearing CB162006	http://www.grainger.com/Grainger/BUNTING-BEARINGS-Sleeve-Bearing-13T755	cut in half, pack of 3	5.64		11.28
+2.0	1/2" x 5/8" bearing	Bunting Bearing CB081006	http://www.grainger.com/Grainger/BUNTING-BEARINGS-Sleeve-Bearing-13T483	3.73		7.46
+1.0	1" x 3" x 8' Furring Strip Board	http://www.homedepot.com/Lumber-Composites-Boards/h_d1/N-5yc1vZbqmc/R-100088011/h_d2/ProductDisplay?langId=-1&storeId=10051&catalogId=10053
+1.0	1/2" rod	http://www.grainger.com/Grainger/carbon-steel-rod-stock/carbon-steel/raw-materials/ecatalog/N-c0rZ1z0nuowZ1z0nmq3	piston	2.44		2.44
+3.0	1-1/2" x 1-1/2" x 8" sq tube 1/4"	http://www.discountsteel.com/items/Structural_Mechanical_Steel_Square_Tube.cfm?item_id=206&size_no=33	5.7	7.36	39.18
+1.0	1 x 3 wood board	http://www.homedepot.com/Lumber-Composites-Boards/h_d1/N-5yc1vZbqmc/R-202089138/h_d2/ProductDisplay?langId=-1&storeId=10051&catalogId=10053	12.24		12.24
+8.0	1/4" cap screw	http://www.grainger.com/Grainger/NUCOR-Hex-Head-Cap-Screw-1UE40	0.14		1.12
+6.0	5/8-11 x 1' threaded rod	http://www.grainger.com/Grainger/ALL-AMERICAN-Threaded-Rod-10P579	2.14		12.84
+8.0	1/2-13 x 1' threaded rod	http://www.grainger.com/Grainger/ALL-AMERICAN-Threaded-Rod-10P577	1.36		10.88
+6.0	3/8-16 x 1' threaded rod	http://www.grainger.com/Grainger/ALL-AMERICAN-Threaded-Rod-10P575	1.03		6.18
+36.0	5/8-11 nuts	http://www.grainger.com/Grainger/Hex-Nut-2FE79	13.5		13.5
+32.0	1/2-13 nuts	http://www.grainger.com/Grainger/Hex-Nut-4FCC2	9.85		9.85
+48.0	3/8-16 nuts	http://www.grainger.com/Grainger/Hex-Nut-3HEF1	6.28		6.28
+5/8washer	http://www.grainger.com/Grainger/Split-Lock-Washer-1PA13
+1/2 washer	http://www.grainger.com/Grainger/Split-Lock-Washer-1PA11
+3/8washer	http://www.grainger.com/Grainger/Split-Lock-Washer-1NY99
+1.0	2 x 10 wood board	http://www.homedepot.com/Lumber-Composites-Boards/h_d1/N-5yc1vZbqmc/R-202088709/h_d2/ProductDisplay?langId=-1&storeId=10051&catalogId=10053	9.97		9.97
+1.0	1 x 8 wood board	http://www.homedepot.com/Lumber-Composites-Boards/h_d1/N-5yc1vZbqmc/R-202518879/h_d2/ProductDisplay?langId=-1&storeId=10051&catalogId=10053	13.41		13.41
+connecting rod
+2.0	3/8" x 2" bar	http://www.discountsteel.com/items/1018_Cold_Rolled_Steel_Flat_Bar.cfm?item_id=159&size_no=27	4.59	3.47	16.12
+2.0	1-1/2" 11gauge pipe	http://www.discountsteel.com/items/Electric_Welded_ERW_Round_Steel_Tube.cfm?item_id=201&size_no=80	2.69	3.47	12.32
+2.0	3/4" 16 gauge pipe	http://www.discountsteel.com/items/Electric_Welded_ERW_Round_Steel_Tube.cfm?item_id=201&size_no=26&pieceLength=cut&len_ft=0&len_in=0&len_fraction=0&itemComments=&qty=1	2.55	3.47	12.04
+4.0	bolt 3/8 x 7/8	http://www.fastenal.com/web/products/detail.ex?sku=13104
+1.0	sch 40 1/8 pipe	http://www.grainger.com/Grainger/BECK-Pipe-Nipple-11X038	1.15			1/4 x 3/8 x 3/4 seemless spacer	http://www.lowes.com/ProductDisplay?partNumber=137114-37672-880415
+4.0	1/4 x 1-3/4 bolt	http://www.grainger.com/Grainger/Hex-Head-Cap-Screw-3AUJ3
+4.0	nut	http://www.grainger.com/Grainger/Hex-Nut-2WA20
+thin wood
+teak oil
+high heat enamel
+	wood laquer?
+												585.27
+crankshaft
+1.0	3/8" x 2" x 1' bar	http://www.grainger.com/Grainger/Rectangular-Bar-2HHD2
+1.0	3/8" x 2" x 3' bar	http://www.grainger.com/Grainger/Rectangular-Bar-2HHE4	35.35		35.35
+1.0	1" x 3' rod unpolished	http://www.grainger.com/Grainger/Rod-Stock-2HJJ2?Pid=search	36.15		36.15
+	valves
+4.0	1-1/4" Tee		http://www.grainger.com/Grainger/ANVIL-Tee-4WHA2					7.78				31.12
+4.0	3/8-24 jam nut	http://www.grainger.com/Grainger/Hex-Jam-Nut-1WE95
+3/8-24 threaded rod
+spacer tube		http://www.grainger.com/Grainger/MUELLER-INDUSTRIES-Tube-4WTL1
+spring	http://www.grainger.com/Grainger/Compression-Spring-1NCT2
+	tools
+	#7 drill bit
+thread tap	http://www.grainger.com/Grainger/GTD-Hand-Tap-1E661
+welder
+drill
+	oil system
+	pump		http://www.grainger.com/Grainger/HALDEX-BARNES-Birotational-Gear-Pump-4F649	need 24:1 ratio at 50 rpm
+corten sheet steel	http://www.discountsteel.com/items/A606_Weathering_Steel_Sheet.cfm?item_id=228&size_no=7&pieceLength=cut&wid_ft=0&wid_in=7&wid_fraction=0&len_ft=1&len_in=0&len_fraction=.5&pieceCutType=30%7C1&itemComments=&qty=1
+oil pump?	http://www.grainger.com/Grainger/HALDEX-BARNES-Birotational-Gear-Pump-4F649
+1.0	crank weight	http://www.grainger.com/Grainger/Rectangular-Bar-2HHD2
+0.125
+4.09448819
+3.84448819
+0.15551181
+0.077755905	cut into piston
+0.0625
+## sheet: gear pump
+1.0	Plain Steel Oversized Key Stock 1/16" X 1/16", 12" Length	WWG350062006212	http://www.grainger.com/Grainger/GL-HUYETT-Key-Stock-5UY15	http://www.mcmaster.com/#98830A005
+1.0	Rod, Steel, 1018, 1/4 In Dia x 1 Ft L	http://www.grainger.com/Grainger/Rod-Stock-2HJF4?Pid=search
+http://www.coleparmer.com/Product/Miniature_gear_pump_0_67_GPM_2520_mL_min_12_VDC_lab_model/WU-07012-20
+screws	http://www.fastenal.com/web/products/detail.ex?sku=30553&ucst=t
+## sheet: milk
+http://www.grainger.com/Grainger/stainless-steel-tube-fittings/fittings/plumbing/ecatalog/N-by6Z1z0dojb
+## sheet: detroit board 1.0
+#	Detroit Boards	v1.0	http://opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Detroit_Fab_Lab_Solenoid_Driver	Notes	Orgin
+5.0	Power N MOSFET	RFD16N05LSM9ACT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=RFD16N05LSM9ACT-ND	China, People's Republic of	#N/A
+5.0	Green LED	160-1169-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=160-1169-1-ND	Taiwan (Republic of China)	#N/A
+5.0	Diode	641-1331-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=641-1331-1-ND	Taiwan (Republic of China)	#N/A
+5.0	499 Resistor	311-499FRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-499FRCT-ND	China, People's Republic of	#N/A
+5.0	49.9k Resistor	311-49.9KFRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-49.9KFRCT-ND	China, People's Republic of	#N/A
+3.0	10k Resistor	311-10.0KFRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-10.0KFRCT-ND	China, People's Republic of	#N/A
+6.0	2 Pos Terminal	ED1514-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=ED1514-ND	Germany	#N/A
+1.0	reset switch	SW262CT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=SW262CT-ND	Japan	#N/A
+2.0	6 Pos Header	A1913-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=a1913-nd	United States	#N/A
+2.0	8 Pos Header	A1914-ND	http://search.digikey.com/scripts/dksearch/dksus.dll?pname&site=us&lang=en&WT.z_cat_cid=Dxn_US_US2011_Catlink&name=A1914-ND	United States	#N/A
+1.0	PCB	473-1002-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=473-1002-ND	Canada	#N/A
+## sheet: detroit board 2.0
+#	Detroit Boards	v2.0	http://opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Detroit_Fab_Lab_Solenoid_Driver	Notes	Orgin	Manufacturer
+5.0	Power N MOSFET	RFD16N05LSM9ACT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=RFD16N05LSM9ACT-ND	China, People's Republic of	#N/A	Fairchild Semiconductor
+7.0	Green LED	160-1169-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=160-1169-1-ND	Taiwan (Republic of China)	#N/A
+5.0	Diode	641-1331-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=641-1331-1-ND	Taiwan (Republic of China)	#N/A
+5.0	499 Resistor	311-499FRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-499FRCT-ND	China, People's Republic of	#N/A	Yageo
+5.0	49.9k Resistor	311-49.9KFRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-49.9KFRCT-ND	China, People's Republic of	#N/A	Yageo
+2.0	10k Resistor	311-10.0KFRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-10.0KFRCT-ND	China, People's Republic of	#N/A	Yageo
+9.0	2 Pos Terminal	ED1514-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=ED1514-ND	Germany	#N/A
+1.0	reset switch	SW262CT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=SW262CT-ND	Japan	#N/A
+2.0	6 Pos Header	A1913-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=a1913-nd	United States	#N/A
+2.0	8 Pos Header	A1914-ND	http://search.digikey.com/scripts/dksearch/dksus.dll?pname&site=us&lang=en&WT.z_cat_cid=Dxn_US_US2011_Catlink&name=A1914-ND	United States	#N/A
+1.0	PCB	473-1002-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=473-1002-ND	Canada	#N/A
+2.0	100 Resistor	311-100FRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-100FRCT-ND	Yageo
+## sheet: ceb board bridge 1
+6 pos header M	1.0	https://www.sparkfun.com/products/116	http://www.digikey.com/product-detail/en/929647-09-36-I/929647-09-36-ND/16382
+8 pos header M	2.0	https://www.sparkfun.com/products/116	http://www.digikey.com/product-detail/en/929647-09-36-I/929647-09-36-ND/16382
+10 pos header M	1.0	https://www.sparkfun.com/products/116	http://www.digikey.com/product-detail/en/929647-09-36-I/929647-09-36-ND/16382
+10 pos header F	1.0	https://www.sparkfun.com/products/115	http://www.digikey.com/product-detail/en/929974-01-10-RK/929974E-01-10-ND/1094263
+buttons	6.0	https://www.sparkfun.com/products/97	http://www.digikey.com/product-detail/en/FSM4JH/450-1650-ND/1632536
+potentiometer	3.0	http://www.digikey.com/product-detail/en/3386F-1-102TLF/3386F-1-102TLF-ND/2536912
+2 pos terminal	2.0	http://www.digikey.com/product-detail/en/1935161/277-1667-ND/568614
+3 pos terminal	1.0	http://www.digikey.com/product-detail/en/OSTTE030161/ED2636-ND/614585
+12 to 5 7805	1.0	http://www.digikey.com/product-detail/en/L7805CV-DG/497-12404-ND/2832888
+fuse holder	2.0	https://www.sparkfun.com/products/9773	http://www.digikey.com/product-detail/en/BK%2F1A3399-10-R/283-2828-ND/1023735
+## sheet: detroit board test kit
+#	Detroit Boards	v2.0	http://opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Detroit_Fab_Lab_Solenoid_Driver	Notes	Orgin	Manufacturer
+5.0	Power N MOSFET	RFD16N05LSM9ACT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=RFD16N05LSM9ACT-ND	China, People's Republic of	#N/A	Fairchild Semiconductor
+5.0	Green LED	160-1169-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=160-1169-1-ND	Taiwan (Republic of China)	#N/A
+5.0	Diode	641-1331-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=641-1331-1-ND	Taiwan (Republic of China)	#N/A
+5.0	499 Resistor	311-499FRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-499FRCT-ND	China, People's Republic of	#N/A	Yageo
+5.0	49.9k Resistor	311-49.9KFRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-49.9KFRCT-ND	China, People's Republic of	#N/A	Yageo
+6.0	2 Pos Terminal	ED1514-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=ED1514-ND	Germany	#N/A
+1.0	PCB	473-1002-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=473-1002-ND	CHINA, People's Republic of	#N/A
+1.0	5 pos terminal	http://search.digikey.com/us/en/products/OSTTZ050100/OSTTZ050100-ND/2505196
+## sheet: detroit board 3.0 teensy mod
+#	Detroit Boards	v3.0 teensy mod	http://opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Detroit_Fab_Lab_Solenoid_Driver_v3	Notes	Orgin	Manufacturer
+5.0	Power N MOSFET	RFD16N05LSM9ACT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=RFD16N05LSM9ACT-ND	China, People's Republic of	#N/A	Fairchild Semiconductor
+5.0	Green LED	160-1169-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=160-1169-1-ND	Taiwan (Republic of China)	#N/A
+5.0	Diode	641-1331-1-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=641-1331-1-ND	Taiwan (Republic of China)	#N/A
+5.0	499 Resistor	311-499FRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-499FRCT-ND	China, People's Republic of	#N/A	Yageo
+5.0	49.9k Resistor	311-49.9KFRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-49.9KFRCT-ND	China, People's Republic of	#N/A	Yageo
+7.0	10k Resistor	311-10.0KFRCT-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=311-10.0KFRCT-ND	China, People's Republic of	#N/A	Yageo
+1.0	PCB	473-1002-ND	http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=473-1002-ND	Canada	#N/A
+1.0	6 pos terminal	http://search.digikey.com/us/en/products/OSTTC062162/
+1.0	5 pos terminal	http://search.digikey.com/us/en/products/OSTTC052162/ED2612-ND/614561
+1.0	ic dip socket	http://search.digikey.com/us/en/products/4824-6000-CP/3M5467-ND/1133620
+1.0	diode	http://search.digikey.com/us/en/products/DB2X20600L/DB2X20600LCT-ND/2626210
+4.0	button	http://search.digikey.com/us/en/products/EVQ-11U04M/P8082SCT-ND/259567
+1.0	regulator	http://parts.digikey.com/1/parts/610661-ic-regulator-pos-5v-220-l7805cv.html
+1.0	capacitor	http://search.digikey.com/us/en/products/ECA-1CM221/P5139-ND/244998
+1.0	arduino teensy	http://pjrc.com/store/teensy_pins.html
+## sheet: reprap Breakout board 1.4
+#	http://www.reprap.org/wiki/Arduino_Breakout_1_4
+1.0	http://store.makerbot.com/arduino-breakout-v1-4-pcb.html
+Part Number	Description	Unit Price	Distributor
+8.0	277-1251-ND	CONN TERM BLOCK 6POS 5.08MM PCB	2.12	digikey.com
+1.0	ED7150-ND	SIP SOCKET 50 POS STRAIGHT PCB	7.62	digikey.com
+1.0	ED7264-ND	SIP HEADER 64 POS STRAIGHT PCB	8.85	digikey.com
+1.0	P100BACT-ND	RES 100 OHM CARBON FILM 1/4W 5%	0.09	digikey.com
+1.0	160-1702-ND	LED 5MM GREEN TRANSPARENT	0.38	digikey.com
+1.0	7914G-000EDKR-ND*	SWITCH TACT 4MM SQ SMD GULL WING	1.54	digikey.com	* This is a SMD switch, should order a "through hole" switch instead - I didn't see the part on the DigiKey website, though. - Tom
+## sheet: Snap Lock 1.0
+#	MTM SNAP Desktop CNC Machine	http://mtm.cba.mit.edu/machines/mtm_snap-lock/build/	Price Each	Total	658.8	Alternate Source
+mcmaster.com
+4.0	1/4" ID flanged sleeve bearing	7815K13	http://www.mcmaster.com/#7815K13/	3.18	12.72
+4.0	3/8" ID flanged sleeve bearing	7815K23	http://www.mcmaster.com/#7815K23/	4.8	19.2
+4.0	1/2" ID flanged sleeve bearing	7815K32	http://www.mcmaster.com/#7815K32/	4.39	17.56
+2.0	linear motion shaft 1/2" OD length 9"	6061K23	http://www.mcmaster.com/#6061K23/	4.59	9.18
+2.0	linear motion shaft 3/8" OD length 9"	6061K22	http://www.mcmaster.com/#6061K22/	4.36	8.72
+2.0	linear motion shaft 3/8" OD length 8"	6061K102	http://www.mcmaster.com/#6061K102/	4.17	8.34
+2.0	linear motion shaft 1/4" OD length 5"	6061K413	http://www.mcmaster.com/#6061K413/	4.21	8.42
+1.0	Rotary Motion Shaft 1/4" OD length 3"	1257K113	http://www.mcmaster.com/#1257K113/	3.07	3.07
+1.0	leadscrew 1/4"-20 2:1 6' stainless	6350K128	http://www.mcmaster.com/#6350K128/	enough for 3 machines	123.98	123.98
+3.0	leadscrew nut 1/4" - 20 2:1 wear compensating	6350K204	http://www.mcmaster.com/#6350K204/	23.95	71.85
+1.0	bronze bushing 1/2" ID length 1.5"	6381K473	http://www.mcmaster.com/#6381K473/	2.48	2.48
+2.0	Flanged Double Shielded with Extended Inner Ring	57155K337	http://www.mcmaster.com/#57155K337/	7.0	14.0
+1.0	Polyethylene 48” x 24” x 1/2”	8619K475	http://www.mcmaster.com/#8619K475/	60.11	60.11	http://www.grainger.com/Grainger/Sheet-Stock-3HMN8
+6.0	clamp on aluminum lock collar 1/4" ID	6157K12	http://www.mcmaster.com/#6157K12/	2.03	12.18
+1.0	M3 40mm screws 25 pack	91290A136	http://www.mcmaster.com/#91290A136/	3.5	3.5
+1.0	M3 lock nuts (pack of 100)	90576A102	http://www.mcmaster.com/#90576A102/	2.82	2.82
+1.0	shim washer (pack of 10)	3088A229	http://www.mcmaster.com/#3088A229/	3.49	3.49
+1.0	bronze bushing 1/2" ID length 1"	6381K111	http://www.mcmaster.com/#6381K111/	1.99	1.99
+1.0	M2.6 - 8mm screws	90353A113	http://www.mcmaster.com/#90353A113/	5.01	5.01
+6.0	thrust bearings 1/4” ID	6655K13	http://www.mcmaster.com/#6655K13/	2.06	12.36
+1.0	M3 screw 22mm length (pack of 50)	91292A801	http://www.mcmaster.com/#91292A801/	4.48	4.48
+1.0	M3 screw 50mm length (pack of 25)	91290A137	http://www.mcmaster.com/#91290A137/	4.73	4.73
+1.0	M3 screw 30mm length (pack of 50)	91292A022	http://www.mcmaster.com/#91292A022/	3.63	3.63
+1.0	M3 18 mm	91290A121	http://www.mcmaster.com/#91290A121/	5.72	5.72
+jameco.com
+3.0	Nema 17 stepper motor	42BYG023-R	20.95	62.85
+1.0	DC motor	232101.0	3.95	3.95
+aliexpress.com
+3.0	flexible alum clamp coupling 5mm to 6.35mm	50016.0	http://www.aliexpress.com/product-fm/339609535-5mm-to-6-35mm-Flexible-Shaft-Coupler-5-6-35mm-Flex-Clamp-Shaft-Coupling-Connector-Diameter-wholesalers.html	8.42	25.26
+Sdp-si.com
+1.0	Fairlock rigid coupling (.09" to .25")	S51FCZ-090250	31.58	31.58
+1.0	rigid shaft coupling (.25" to .125")	S5147Y-G50-7	10.66	10.66
+web-tronics.com
+1.0	24V, 4.5A 100W POWER SUPPLY	PS1-100W-sf24	http://www.web-tronics.com/1024siouposu.html	32.8	32.8
+digikey.com
+3.0	A3982 stepper motor driver	620-1299-1-ND	5.81	17.43
+10.0	0.1uF CAPACITOR 1206	399-4674-1-ND	0.385	3.85
+10.0	0.25 ohm	311-0.25ANCT-ND	0.18	1.8
+10.0	0.22uF Cap	709-1102-1-ND	1.138	11.38
+1.0	IC 5V 1A LDO VREG SOT223-	LM2940IMP-5.0CT-ND	2.42	2.42
+onsrud.com
+1.0	endmill for soft plastic 1/8 SC SE UP SUPER 'O'	65-013	31.15	31.15	http://www.grainger.com/Grainger/ONSRUD-Routing-End-Mill-4KPG3
+mcmaster.com
+1.0	drill bit 3.1mm diameter	29355A52	http://www.mcmaster.com/#29355A52/	2.71	2.71
+3.0	hex L key for spindle 0.035"	7122A12	http://www.mcmaster.com/#7122A12/	0.22	0.66
+1.0	high torque 2.5mm hex key	57185A22	http://www.mcmaster.com/#57185A22/	0.76	0.76
+## sheet: Prusa
+5.0	http://www.grainger.com/Grainger/AUTONICS-Stepper-Motor-5PFF2
+elderfarrer@gmail.com
+http://www.mouser.com/ProductDetail/ebm-papst/612F/?qs=sGAEpiMZZMvuXzJ9NcThavzCYjsQ%252bSmipy0JPDGC4WE%3d
+http://www.kepcopower.com/rmwbuy.htm
+## sheet: Orgins
+- v - t - e Liberty
+Concepts	- Artistic freedom - Cognitive liberty - Free will - Freedom of conscience - Freedom of expression - *Freedom of Expression (book)* - Algeria - Canada - India - South Africa - Freethought - Moral responsibility - Personification of Liberty - Libertas - Negative liberty - Positive liberty - Real freedom - Rights - Self-ownership - Topfreedom
+By type	- Academic - Civil - Economic - Financial - Intellectual - Internet - Morphological - Political
+By right	- Abortion - Assembly - Association - Asylum - Cannabis - Choice - Civil and political - Clothing - Death - Digital - Education - Fair trial - Family - Freedom from discrimination - Food - Gun - Health - Housing - Identity - Internet access - Information - Life - Morphological - Movement - Patients' - Personality - Press - Privacy - Property - Protest - Religion - Repair - Resist - Security of person - Self-defense - Sexual and reproductive health - Silence - Speech - Thought - To be forgotten - Truth - Water and sanitation - Workers' right to access the toilet
+See also	- Abortion law - "All men are created equal" - Anarchism - Autonomy - Beard and haircut laws by country - Bodily integrity - Censorship by country - Civil libertarianism - Clothing laws by country - Dancing ban - Decriminalization of sex work - Drug liberalization - *Freedom in the World* - Human rights - Index of Freedom in the World - Internet censorship and surveillance by country - Left-libertarianism - Legal status of psilocybin mushrooms - Legal status of psychedelic drugs in Canada - Legal status of psychedelic drugs in the United Kingdom - Legal status of psychedelic drugs in the United States - Legality of cannabis - Legality of fortune-telling - Legality of incest - Legality of recording by civilians - LGBTQ rights - Libertarianism - Liberty, equality, brotherhood - Life, Liberty and the pursuit of Happiness - List of freedom indices - Photography and the law - Photography Is Not a Crime - Pornography laws by region - Prostitution law - Psilocybin decriminalization in the United States - Refusal of work - Right-libertarianism - Right to mobility - Self-determination - *Stanley v. Georgia* - Universal Declaration of Human Rights - World Press Freedom Index
+## sheet: drill
+http://www.grainger.com/Grainger/CLELINE-Keyless-Drill-Chuck-4F701
+http://www.grainger.com/Grainger/DEWALT-Keyless-Drill-Chuck-1GED2
+http://en.wikipedia.org/wiki/Machine_taper

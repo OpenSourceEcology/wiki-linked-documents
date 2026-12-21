@@ -1,0 +1,656 @@
+Title: FAB14 - Fab Chain - Base Doc
+Source: https://docs.google.com/document/d/1yAJT-OPEVm8R7umFMZc45D6eR5pXdGggJfUXXKaKxeo
+Linked from: https://wiki.opensourceecology.org/wiki/Team_Meeting_Fri_Feb_14,_2020_Notes
+
+﻿FAB CHAIN
+Community token ecosystem to enable the transition to a spiral economy 
+
+
+ABSTRACT
+The development of new open source hardware and software tools during the last decades have been fostering new modes of learning, designing, manufacturing and collaborating. Maker communities have been building new technologies, tools[1], and communication channels to increase[2] the impact of these new forms of innovation through the rise of a new creative class[3] in both urban and rural environments. Millions of people connected to the Internet are using  open source software and digital fabrication tools (including 3d printing) to build the largest distributed design and manufacturing ecosystem in the world. However, the various parts of that ecosystem are not closely tied with one another, and currently lack  the tools to exchange value and resources between them, and to connect with complementary communities.  There are not enough incentives for people to contribute to common goals, and to further develop the ecosystem into a more coherent and interconnected whole. Fab Chain provides two additional tools to improve the connectivity of this growing  ecosystem: FabCoin (transactable token) and FabRep (non-transactable token) that will allow fab labs and makerspaces to exchange resources and incentivise the development of the global maker movement. Together, these tools will foster a transition to a more productive and sustainable economy, in both cities and urban areas. With Fab chain, we want to build a modular token economy within the existing Fab Lab Network, acting as a testbase within  the larger Fab City global Initiative[4]. Fab Chain will focus in Fab Labs and Makerspaces as part of its deployment strategy, but it aims to scale to all grassroots / civil society initiatives that are contributing to enable a transition to a spiral economy in cities. 
+  
+
+From PITO to DIDO: Transition to a spiral economy. Image by Fab City Collective
+INTRODUCTION
+Cities are where most of the planet’s population now live, and they offer the best opportunity to effect practical change at scale, and in a context to which people can relate. Cities are at the heart of addressing the social and environmental challenges of the 21st century. There is a pressing need to reimagine cities and how they operate in order to respond to the ecological and social challenges of our time. Cities hold the potential for the reinvention of the current linear economy paradigm to circular economy, and to a spiral economy, where value is not only captured, but it is able to serve to the purpose of individuals, communities and collectives. Cities concentrate more than 90% of the collaborative spaces (Fab Labs, makerspaces, co-workings, etc) in the world, which offers a unique opportunity to use these spaces as the trojan horses to kickstart a new model for productive cities. 
+
+
+A key aim of the Fab City Global Initiative is to change how cities source and use resources materials by shifting from a ‘Products In Trash Out’ (PITO) model to a ‘Data In Data Out’ (DIDO) productive model. This means that more production of energy, food and products takes place in the city in response to local needs, fostering innovation in local SMEs and startups. As a result, the city’s imports and exports mostly occur in the form of data, ranging from knowledge to design and code. The application of this model can potentially reduce the energy that is consumed and the pollution that is generated when cities import goods and materials, which accounts for 70% of global carbon dioxide emissions. However, for this to be effective the city needs to be connected to a larger innovation ecosystem that produces the open source designs, code and knowledge — a digital “commons” — necessary to nurture the productive ecosystem at the local level.
+
+
+During the last decade Fab Labs and Makerspaces have widespread around the world, offering a new type of third space[5] that it is using digital tools to enable new forms of innovation, learning and production mainly in cities, but also in rural areas. The maker movement has been growing exponentially, reaching to mainstream media and political agendas, being inserted into major educational programs in elementary and high schools, and in higher education, as well in the world of industry and corporations. We focus our work in the Fab Lab Network as a key part of the maker movement, which is a curated and consolidated network of digital fabrication laboratories that is implementing projects and programs such as the Fab Academy and Academany (distributed education) or Fab City (new urban model for sustainable cities). Our goal is to support the growth of the maker movement as a community and scale its impact in society, by enabling a blockchain technology layer, the Fab Chain, that would create incentives for contribution between peers, reputation tools for labs, machine and people, certification of skills to build professional profiles and support the economic sustainability of the organisations running Fab Labs around the world.  
+
+
+  
+
+Fab lab locations in 2016 (© data: Fablabs.io, map: OpenStreetMap)
+
+
+Given the distributed nature of the Fab Lab global network, and the emergence of new productive models promoted by it, there is a need to create a new mechanism of value exchange between Fab Labs and businesses, industries and communities around them, using existing platforms such as Fablabs.io (~1,800 Fab Labs, ~15,000 users), projects like Fab City (34 official members: 14 cities, 2 regions, 2 countries) and educational programs offered by the Academany (1200 students graduated in 10 editions so far). Blockchain-enabled smart contracts, distributed ledgers and immutable cryptographic records are poised to enable communities of designers and makers to reduce cities carbon footprint by optimising production costs, drive greater operational efficiencies, and unleash new business opportunities for manufacturers worldwide. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FAB LABS 
+Fab Labs are an emergent network of digital fabrication laboratories started (almost) accidentally by the Center for Bits and Atoms at MIT in 2002. The first Fab Lab was established in 2002 in the South End Community Center in Boston in joint collaboration between NSF and MIT’s Center for Bits and Atoms. The Fab Lab network has been growing exponentially during the last 10 years. Fab Labs are doubling every 24 months, similar to the rate established in the Moore’s law for microprocessors speed and cost[6]. Fab Labs have the potential to impact profoundly how we live, work and play. However,they need better governance, validation and value exchange tools to incentivise the impact within the network and in the places where they are located.
+
+
+  
+
+Source: Designing Reality book by Neil Gershenfeld. 
+
+
+Fab Lab Values and mission: The main Fab Lab community values and mission are simplified in the Fab Charter:  http://fab.cba.mit.edu/about/charter/, which has been updated in October 2012 for the last time. The following values could be attached to the Fab Charter, expanded to better understand the nature of this informal network. 
+* Collaborative community: The Fab Lab Network has been gathering in a different country every year during the last 10 years in the Fab Conferences, and uses different tools for global collaboration: gitlab, github, fablabs.io, whatsapp, slack, etc. The network is organised in regional networks, with the most consolidated examples in Latin America, Asia and Europe. Fab Labs collaborate mainly in educational programs, such the Fab Academy, Bio Academy or Textile Academy. 
+* Open Source philosophy: Thanks to digital fabrication technologies it is possible to move the open source movement from software to hardware, and nowadays there are many examples of its potentials. Labs exchange code, files and instructions to design and produce things anywhere in the world without needing to ship any materials. As it happens in software, open source is lacking of incentive mechanisms, in hardware will be more obvious. All the content of the Fab Lab Network, including the inventory of a Fab Lab, curriculum of the educational programs (Fab Academy, etc) and videos of lessons, designs of projects, and source code of platforms and online tools, are publicly available online.
+* Circular economy and open innovation: The ultimate goals of Fab Labs is to build the vision of the Fab City project. Under this vision, data and not things are shipped globally, while everything is made locally. The true circular economy will not be based in the management of materials, but in the creation of value from waste, and its ability to be reinserted in the supply chain at the local scale. This ambitious goal requires open innovation to be at its core, which is a fundamental value of the Fab Lab Network.
+* Social impact: Digital fabrication has the potential to provide solutions for specific needs anywhere in the world, impacting communities with lack of access to water, energy or communications (i.e. Vigyam Ashram Fab Lab in rural India). Digital empowerment takes another dimension when bits and atoms are connected, and when people and communities are able to satisfy their local needs through the access to new means of production. However, Fab Labs are challenged today to abandon the comfort zone of the empowered and self-satisfied geek, and to put their knowledge to the service of their local community and improve the measurement and documentation of their impact.
+* Access to digital fabrication tools: It is at its core objective of the Fab Lab Network to democratise the access to digital fabrication tools through the development of educational programs and facilities for communities around the world. This access is not limited to people to have the right to use machines, but to acquire the knowledge and the tools to expand the potential of the network around the world. There are a growing number of Fab Labs being promoted by public and private sectors that provide free access to spaces and machines for their use. 
+* Development of educational programs: Individual Fab Labs, regional networks and the global Fab Lab community has been developing and implementing new educational programs around the world, including our own certified programs such as the Fab Academy or Bio Academy, as well as STEAM (Science, Technology, Engineering, Arts and Mathematics) programs implemented in schools. These new educational programs are developing the next generation skill-sets needed for the digital economy, and are now being requested by large companies, startups and innovation organisations when hiring new personnel. Our educational programs stimulate entrepreneurship, by having a large number of Fab Labs being started by alumni as new business, as well as the development and creation of new products.
+* Development of new economic model based on new urban industries: Fab Labs support the construction of the Fab City vision, which aims to transform the urban dynamics and space with the industrialization of cities, based on clean technologies, on demand production, circular economy and citizen innovation. Fab Labs have the potential to become the articulators of a transition towards a new productive model in cities, being able to provide the access to tools, build a new set of skills and deliver a new type of services and products that will challenge the 150 year old industrial model. 
+* Catalyses of a new model for distributed production: Fab Labs won't replace industry, but will accelerate the transition to a new productive model, where multiscalar and complementary manufacturing within cities and regions, supply and provide the services and products needed in cities without compromising the planet resources and without having to rely on social exploitation of workers. We imagine Fab Labs being the places where ideas are turned into reality, prototypes are designed and tested with users and business models are developed, while connected with larger manufacturing ecosystems at the city and region scales. For example, the Make Works approach is complementary with the Fab Lab Network worldwide, since it registers the manufacturers and suppliers at industrial scale in cities and regions. 
+
+
+  
+
+A fab lab in Vestmannaeyjar, Iceland (© Frosti Gíslason/Saethor Vido)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FROM FAB LABS TO FAB CITIES
+
+
+FAB City takes the ideals of the Fab Lab - the connectivity, culture and creativity - and scales it to the City. It is a new urban model of transforming and shaping cities that shifts how they source and use materials from ‘Products In Trash Out’ (PITO) to ‘Data In Data Out’ (DIDO). This means that more production occurs inside the city, along with recycling materials and meeting local needs through local inventiveness. A city’s imports and exports would mostly be found in the form of data (information, knowledge, design, code).
+
+
+  
+
+
+
+The Fab City project will help civic leaders to develop locally productive cities in collaboration with local communities, companies and institutions, revitalising manufacturing infrastructure and incentivising a new economy. Fab Lab and makerspace based innovations could be a source for solutions to connect to real problems in cities, opening opportunities for businesses, research and education through projects. With its inherent zero waste and carbon reduction goals, linked to education, innovation, skills development and the creation of employment opportunities and livelihoods through the relocalisation of manufacturing, the FAB City approach can contribute to achieving a range of city objectives. In this way, the citizens and the city are empowered to be the masters of their own destiny, their resilience is increased and a more ecological system is developed with movements of materials and associated energy consumption and carbon emissions typical of the current economy  drastically reduced. In order for this to be possible, the city must be locally productive and globally connected to knowledge, economic and social networks, making cooperation between cities, citizens and knowledge centers the basis of the scientific knowledge. 
+
+
+To become a FAB City requires having a more precise knowledge of the way that cities work. The evolution of the project will make it possible to create better systems of capturing and analysing data, developing knowledge about a city, and it will also require the implementation of an evaluation system and detailed monitoring. 
+
+
+The Fab City strategy is unique in that it addresses a range of environmental, social and economic objectives (carbon reduction, waste minimisation, relocalisation of manufacturing and work) in a systems approach by harnessing new technology and production approaches. All of this is brought to a practical level, by connecting with the existing Fab Lab Network, a vast source for urban innovations being shared already globally by makers in more than 70 countries and 1200 labs.
+
+
+The Fab City is a global project, comprises an international think tank of civic leaders, makers, urbanists and innovators working on changing the paradigm of the current industrial economy where the city operates on a linear model that relies on importing products and producing waste. 
+
+
+The 18 participating cities in the Fab City Global Initiative see an socioeconomic opportunity, since creates new types of jobs and professions related to the knowledge economy and the development and implementation of new approaches and technological solutions. 
+
+
+Fab Labs and Fab City strategic focus areas: 
+
+
+Area
+	What it does?
+	How is being done?
+	Distributed manufacturing
+	Articulation of ecosystems for local and on-demand production, from domestic 3d printers to large scale smart factories
+	Cryptocurrencies for Distribution of value, certification, enabling open source design economy, transparency, decision making. 
+	Design decision-making
+	Responsive design to adapt to local conditions: materials, infrastructure, tools, climate conditions. In this way, design processes evolve to respond to customisation in opposition to standardisation.
+	Artificial Intelligence for Management of complex databases and information about cities in order to contextualise and implement more informed strategies at different scales.
+	Distributed energy production
+	Enabling local energy markets that allow domestic energy production, commercialisation and exchange in P2P networks.
+	
+
+	Urban permaculture
+	Enabling permaculture principles in the urban context in order to maximize the efficiency of processes while expanding their socioeconomic impact.
+	Synthetic Biology for New materials design and processing (degradation, recycling, upcycling), including food systems which could reduce dramatically the environmental impact of consumption. 
+	Distributed food production
+	Development of new food systems, based on the replacement of animal protein and use of obsolete infrastructure and abandoned urban areas with aeroponics, hydroponics and aquaponics.
+	
+
+	Education and learning
+	On demand, customised and location independent learning programs for all ages mixing online tools with learning experiences in labs. Expand the Fab Academy, Bio Academy and STEAM initiatives. 
+	Fab Academy and Academany. Empowering citizens through education in digital fabrication, creation of innovative products and services and test new products in the real world through prototypes in neighbourhoods.
+	Data commons
+	All data from users, labs, projects, machines, materials, businesses and other sources will be secured and stored in the fab chain, under licenses that protect privacy and ownership of data. Every data transaction will be executed under a smart contract.
+	GDPR compliant data policy. Development of transparent platforms and workflows.
+	Metrics
+	A city’s imports and exports would mostly be data (information, knowledge, design, code). Development of tools to show the relationship between urban spaces and connected networks of designers, production facilities and consumption rates by highlighting their supply chains, resilience and impact. Such a tool can help cities and citizens to make better inform decisions in relation to the use of resources at multiple scales.
+	Fab City Dashboard for cities to understand how their pace of consumption and production affect their performance, and compare with other cities.
+	Policy and Governance / ownership
+	New and fairer licences to share knowledge while recognising creators contributions, as well as mechanisms to better govern data and resources in a distributed fashion
+	Standards and regulations to Work with industry and government sector in order to envision, prototype and deploy the future standards and regulations through a prototype approach in Fab Labs and in the Fab City Prototypes.
+	
+
+
+
+⇒ represent in a graphical manner, illustrating how everything fits within the 10 points
+
+
+
+
+
+
+
+
+
+
+FAB CHAIN 
+Why we need to enable a local economy that works globally?
+
+
+Businesses lack alternatives to the market economy to give use of resources that are hard to value. For instance, a machine in a local makerspace that is sitting idle could be requested and used by a local restaurant in the neighborhood in order to produce furniture they need to renovate. In the existing market economy the local fab lab or makerspace will budget the price of the furniture production based on: 
+* Use of the machine (rates calculated on the investment made to buy the machine)
+* Paying electricity, rent, and other services
+* Personnel
+* Extra benefits or margin
+
+
+When adding all these costs then the restaurant has no possibilities to hire the service from the maker space, since it would be cheaper to buy from a large chain of furniture, instead of making it locally. The large chain of furniture retailer has access to global distribution channels, cheap labour in developing countries, and access to a supply chain of raw materials in countries that facilitate the extraction of resources with little environmental regulation to keep the prices low. The global distribution channel of this company depends on low cost fossil fuels, which are responsible of an important part of the carbon emissions in the world. 
+
+
+Enabling local processes of production to reduce the impact of the current industrial globalisation is crucial, but enabling mechanisms to incentivise, accelerate and scale this process is fundamental and urgent. This is where we propose the use of a local blockchain, that could be articulated between stakeholders in cities that are already contributing to a paradigm shift in terms of recycling, reuse, relocalisation of supply chains, and other practices that reduce the impact of the linear economy. This local approach will be globally synchronized and confederated with other cities that are part of Fab City project, and other follower cities. 
+
+
+Under the Fab Chain model, the makerspace or fab lab could make the machines that are not being used available under specific conditions dictated by a smart contract. The maker space could decide, for instance, to exchange machine use for space use, or to trade the use of its own machines with the use of other machines or services provided by other players within the ecosystem; it could exchange the use of the machines with access to a particular set of expertise, or perhaps simply exchange it for a particular amount of meals in the restaurant. When the two parties agree, they can code the terms in a smart contract to establish a public, anonymous and protected execution of a commercial relationship. The smart contract can establish the conditions of the commercial agreement in the blockchain, to ensure the automatic execution of the terms without the need for any third party enforcement authority. 
+
+
+Apart from the automation and guarantees provided by the blockchain, such a system would remain, however, similar to a traditional barter system: it requires the actors to foresee, in advance, what they need at a particular point in time; plus it creates a system of direct exchange and competition where each party tries to increase the value of its own service over that of the other.
+
+
+  
+
+
+
+By introducing blockchain-based tokens that can be used interchangeably for different products and services within the ecosystem, we create a positive feedback loop, a form of “coopetition” whereby everyone has an incentive to promote and contribute to the ecosystem, because the higher the value of the products or services it provides, the higher the value of these tokens will be. 
+
+
+We want to launch an ICO focused on the impact of distributed production and social engagement, with a view to promote the circular economy in cities. This token will use the maker movement (focused in Fab Labs at first) as the backbone for its implementation. 
+
+
+1. Certification
+2. Supply Chain Transparency
+3. Stimulating Coopetition
+4. Circular economy
+5. Incentives to contribute
+6. Protecting against free-riding
+7. Scalability and long-term sustainability
+8. Distributed Governance
+
+
+1. Certification: 
+The need to validate and certificate skills (people), infrastructure (spaces, machines), supply chains (materials, machines, distribution channels). Maintaining quality standards of spaces and skill sets need tracking and recording how these are acquired by labs and people around the world. We want to be able to offer certification in order to professionalize the work of people in the network, offer specific services in labs (furniture design and making, healthcare products, fashion production, etc) and to maintain a well curated set of tools and infrastructure within the network.
+Possible certificates might apply to:
+* People
+   * Skills (given by someone who is accredited and has the competency to evaluate, e.g. FabAcademy)
+   * Accomplishments (e.g. attendance, diplomas, etc. = given by the relevant institution or platforms)
+   * Status within the network (e.g. “super-contributor”) = given by peers and/or platforms
+* Infrastructures (spaces and machines)
+   * Technical / security standard and certificates (given by the authoritative certification authority)
+   * Quality standards at the community level (approval by a network of FabLabs, e.g. FabLab.io) + Common Inventory of “machines” to qualify as a “full FabLab”
+   * DIY Machines also need certification to be added to the Inventory
+* Supply chain (materials, components, production and distribution processes)
+   * Certification of provenance and authenticity for materials and components
+   * Certification of “locality” for production and manufacture
+   * Certification of processes in terms of “fair trading” or “non-chemicals”, etc.
+   * Transparency over the lifecycle of a particular material
+* Designs and Manufactured products
+   * Certification of compliance with specific requirements (authoritative)
+   * Quality certification (P2P, eg. that a design satisfies a particular quality standard)
+      * Open source
+      * Replicability
+      * Life-cycle (for products)
+
+
+Projects that are already doing this using blockchain:
+* Blockcerts: https://www.blockcerts.org/
+
+
+2. Transparency in the supply chain        : recording all processes 
+Actual supply chain for local consumption relies on fossil fuels (transportation) and extractive models (materials extraction and exploitation). Local production requires to develop local material libraries and options to re-insert materials from waste, in order to complement locally sourced materials. This requires a transparent database stored in a distributed way, where materials could be certified in local labs, and registered to be available for producers. This will encourage the development of materials, and set of tools and processes will need to be in place. By relying on a blockchain infrastructure, it is also possible to keep track not only of the source and provenance of materials, but also of the various steps the materials and products have gone through before they reach the end-users. As a transparent, certified and tamper-resistant database, a blockchain can act as a authentified and non-repudiable audit-trail for all steps incurred during the production and distribution process. 
+
+
+* Provenance and sourcing
+* Authenticity (if relevant)
+* Processing of materials (“non-chemicals”, etc.)
+* Ethics (fair-trading, local manufacturing, etc.)
+* Waste generated (follow the waste)
+* Carbon footprints
+
+
+Projects that are working in this using blockchain:
+* Provenance: https://www.provenance.org/ 
+* Vechain: https://www.vechain.com/#/ ?
+* Materiom 
+
+
+3. Coopetition at the local and global level: stimulating collaboration amongst multiple actors
+
+
+Local:
+Multiple Fab Labs in the same city or ecosystem can collaborate by sharing “infrastructures” or “machines”, but also by stimulating movements of people and materials between themselves.  By providing FabCoins as “credits” for contribution in one Fab Lab, people can spend these credits into another Fab Lab, thereby increasing the value of the tokens for the overall system. 
+
+
+Global:
+Fab Labs and Makerspaces can operate as learning centers, prototyping facilities, but also as hubs or connectors to larger manufacturing ecosystems at a city and regional scale, allowing manufacturers to reactivate industries that are closer to consumers, and which have suffered from the delocalisation of production overseas.
+
+
+Projects doing similar work using blockchain:
+* Make Works (not blockchain): https://make.works/
+* Supply Dynamics: http://info.smartindustry.com/white-paper-2018-blockchain-manufacturing-supply-chain
+* Plethora (no blockchain): https://www.plethora.com/how-it-works
+* Research at New School: http://scnavigator.avnet.com/article/october-2017/fabricating-a-future-for-distributed-manufacturing-with-blockchain/
+* Unum: https://unum.nyc/
+
+
+
+
+
+
+4. Circular economy: Stimulating sustainability by reducing waste and encouraging recycling/upcycling
+Consumers have to pay large amounts of money if they want to get access to sustainable products and adopt circular economy practices. Waste policies in many cities currently lack citizen engagement and real incentives. Waste services in these cities end up mixing or burning waste since it is not valuable when collected. On the other hand, Nordic countries' policies in waste collection implement specific reward systems (such as machines to collect glass and aluminum materials in super markets that give back deposits to customers), which have proven to change the citizen behavior towards waste. A token-based reward system for waste separation, collection and processing would encourage  citizens and small businesses to engage in better recycling or upcycling practices. These tokens could give them access to other local services associated with local production, like workshops or classes that could be taught in the fab lab, or repairing services for electronics, or manufacturing of products, to name a few. Similarly, if FabLabs engage in recycling or upcycling, they would also get tokens that could subsequently be exchanged for materials or other services.
+
+
+Examples using blockchain:
+* Research: https://ercim-news.ercim.eu/en110/special/blockchain-enabled-intelligent-asset-exchange-for-a-circular-economy
+* Tomra (return of trash, no blockchain): https://www.tomra.com/en 
+
+
+5. Incentives to contribute: rewarding contributors (e.g. physical or content, open designs, etc)
+Open source design lacks of incentives for contribution, and is usually associated with altruism from few contributors. As it happens with Wikipedia or Youtube, in the open source code and hardware there is a 1% that creates content, 9% that contributes or participate, and 90% that consumes it. 
+Fab Chain will enable  the distribution of digital designs using a distributed ledger to record authorship and contributions, in order to fairly reward the creator(s) of the project. The goal is to create a system of value distribution for open source designs, enhanced certification (quality, accuracy), compensation, and tracking contributions. FabCoins will be used as a reward for external actors and people to contribute to the Fab Lab ecosystem, e.g. by enabling the distribution of value in the maker movement and fostering the circular economy practices in the general public.
+The system can be used by designers who want to share their designs around the world while generating income by the replication or modification of their work. This enables open source designs (as well as hardware, artistic creations and software applications) to generate a revenue stream for designers, manufacturers and suppliers. Of course, designers will get accreditation (and potential rewards) for their contributions, whenever they are positively evaluated or used by others.
+
+
+Which projects are doing something similar?
+* Steemit (for content): https://steemit.com/
+* Brave (for content): https://brave.com/publishers/
+* Tomra: http://www.tomra.com, for returning physical assets (waste)
+* For attention online: https://basicattentiontoken.org
+
+
+* Fab Market (no blockchain): http://market.fablabs.io/manifesto/
+* Open Desk: http://www.opendesk.cc
+* CreativeChain: https://www.creativechain.org/project/ 
+
+
+6. Protecting against free-riding: Discouraging over-exploitation or under-contribution of resources
+
+
+FabLabs, MakerSpaces and many other third-spaces operate according to a “common-based” approach, which favors sharing and cooperation over scarcity and exclusivity. However, while digital content can be reproduced and shared indefinitely, physical “commons-pool resources” —if shared or used by too many people—incur the risk of congestion or depletion.  For instance, if the resources of a Fab Lab are used by too many people, not everyone can use the machines simultaneously, so the utility of the resource decreases, until it becomes overloaded and consequently loses its utility for everyone. Similarly, if raw materials are provided for everyone to use, people might use more than what is actually sustainable, and thus prevent others from benefiting from these shared resources. To reduce the risks of congestion or depletion, a token-based system could be introduced in order to require people to contribute (financially or otherwise) to the development or maintenance of these shared resources. 
+
+
+Similarly, common-pool resources suffer from the risk of under-contribution or free-riding. There are, indeed, no direct (economic) incentives to release a design under an open license, rather than under a proprietary copyright license. Or people might be incentivized to provide a lot of low-quality designs, focusing on quality instead of quantity. There are also no incentives for people to provide raw materials or other consumables for free to a FabLab if they can sell them on the market at a price, or donating their time and knowledge for free, instead of focusing on a more financially rewarding activity. 
+
+
+Examples:  (there are no live examples, except for Bitcoin/Ethereum)
+* Generally, this relates to the concept of the Token-economy 
+
+
+7. Scalability & long-term economic sustainability: Attracting resources from the market-economy by creating a bridge between market and non-market ecosystems
+Many Fab Labs and makerspaces around the world have problems on funding their activities based in the market economy. The type of services offered by these labs cannot be compared with potential competitors in the market, such as VC based accelerators or co-working spaces. By using a token economy within the Fab Lab movement, and its connected communities and businesses, we are enabling a complementary funding source of activities, which would allow these spaces to have access to services, materials and skills available within the range of use of that token. 
+
+
+8. Distributed governance: encouraging active participation through “Do-ocracy” 
+Fab labs are an open network but lack of tools for decision making, both locally, in regional networks and globally as an international community. There is an informal governance body, which gravitates mainly in Boston and Barcelona. Local FabLabs are represented in a way, however, the thousands of contributors that are actively working to promote and maintain the local spaces do not have a voice at the global community level. By establishing a reputation-based model that rewards contributors to the ecosystem, it is possible to enhance, or complement the existing governance structure, by introducing a global and distributed, meritocratic governance system that will account of the voices of all contributors, in proportion to the value of their contribution to the global network. 
+
+
+Token model:
+FabChain proposes to explore the use of blockchain technology to promote collaboration between multiple fablabs at the local and global level. The goal is to facilitate the transfer of skills and knowledge between multiple centers, and test circular economy models for tangible outcomes and local material flows, and enable better and more transparent supply chains in order to support the transition from PITO (Product in - Trash Out) to DIDO (Data in - Data Out).
+
+
+The Fabchain model will come with two different tokens: 
+* a non-transferable reputation token (FabRep) 
+* and a transferable token (FabCoin). 
+In addition, the system will implement a series of ad-hoc certification tokens, that will be used to describes (a) people’s competences and personal skills, (b) Fab Lab’s certifications, with regard to quality and security, as well as concerning their services as learning centers, (c) designs quality and certifications, which can be issued by specific institutions, as well as (d) machines and other tools or apparatus. The blockchain will also be used to provide proper attribution to the designers and their creations.
+
+
+The FabRep represents the value of an entity’s contribution to a particular ecosystem. There can be as many FabRep’s as there are Fab Labs, Makerspace or other 3rd-spaces. Each will reward their contributors with a particular amount of reputation whenever they provide value to the local ecosystem. Each Fab Lab or Makerspace will itself act as an entity within a larger ecosystem, and will therefore we assigned reputation depending on the contribution the entity provides to that ecosystem. Reputation works transitively, so that if one individual has a lot of reputation within a local FabLab, and this FabLab has a high reputation within the global FabLab community, the individual’s reputation with regard to the global community will also be high. The model can be expanded indefinitely in a fractal fashion to outer circles, e.g. from the individual, to the FabLab, to the Fab City, to the Fab Region, up to the Global Ecosystem.
+The assignment of FabRep is done according to the rules defined within each local community, who is free to establish its own system of rules to determine what constitutes a valuable contribution or not. Reputation within a local community can provide people with more decision-making power, as well as with a series of privileges (e.g. priority for accessing machines, access to specific training programmes, discounts for materials, etc.) which are themselves defined at the local level by the local community.
+
+
+The FabCoin token is designed to be transferable from one entity to another, in order to enable and promote a circular economy within the global ecosystem of 3rd spaces. 
+In order to avoid excessive deflationary dynamics, the supply of FabCoins will not be fixed (as in Bitcoin) but will grow over time at a particular inflation rate (as in Ethereum). An initial amount of tokens (TBD) will be issued at the time of the ICO: the tokens not sold will be distributed to the strategic partners in the ecosystem (e.g. a variety of FabLabs, Makerspaces, etc).  Over time, the smart contract will generate new tokens at a fixed rate over time. These tokens will be made available for purchase at a predefined price (TBD). This price will act as a lower ceiling price that will be such as to excessive speculation on the secondary market (i.e. if market price is higher than the smart contract price, people will purchase directly from the latter).
+The utility of the FabCoin will depend on the number of actors that recognize this tokens as a valuable mechanism of reciprocity. Different actors might provide different products or services in exchange of fiat currency and/or FabCoins. The value of FabCoins will be the aggregate value that can be extracted from the use of these tokens within the local and global ecosystem. For instance, depending on the use-cases, FabCoins might be required in order to:
+* Pay to register a design on the FabChain platform
+* Pay to get a design certified/evaluated by others
+* Pay to promote a design within the FabChain platform (possibly becoming a stakeholder in the design via a mechanism of tokenization/securitization)
+* Pay to use resources (machines, raw materials) from a FabLab or Makerspace
+* Pay to participate to a training or skill-share workshops
+* Pay to manufacture a design in a particular FabLab (with different prices according to the “locality” of the manufacture)
+* Invest in a particular design (and get a share of the payment when the design is being printed/produced in a local shop)
+
+
+At the same time, each entity within the FabChain ecosystem will be able to use these tokens in order to incentivize certain behaviors. Different actors might decide to reward people for different activities and contributions, depending on what they need and/or what they consider to be the most valuable. As a general rule, the tokens represents a mechanism to overcome the problem of under-contribution in the context of common-pool resources, by retributing people for the work they are sharing into the commons. Specifically, within the FabChain ecosystem, FabCoins could be used as a reward to encourage people acting in a way that is supporting the commons (by contributing time, skills, raw materials, machines, tools, venues etc.), to promote localized production (as opposed to globalized one) and to encourage collaboration between different actors in the space, who all have an incentive to promote the value of the overall system.
+For instance, depending on the use-cases, people might “earn” FabCoins:
+* by contributing resources (e.g. machines, tools, infrastructures, materials, etc) to a local fablab/makerspace
+* by creating open designs or contributing to collections of open / remixable designs
+* by contributing a design that later gets “printed”/produced locally in a FabLab
+* by evaluating/certifying the designs of others, according to their quality or integrity
+* by teaching people how to make a design or use machines
+* by “investing” into certain designs that later get produced (and receiving a shares of the profits for everytime they are being manufactured)
+* by engaging in recycling and upcycling
+
+
+While the FabCoin is generally distributed from a third-space to an individual or another third-space, individuals can also make use of FabCoin to encourage sharing and reciprocity on a peer-to-peer basis. E.g., people could engage in skill-sharing workshops, tool-sharing, or even neighbouring micro-payments and value exchange (smart grids) through the trading of FabCoins. In theory, people could even agree to provide their work in exchange of FabCoins, to the extent that they can later rely on these tokens to benefit from the services of the global FabChain community, or - if needed - sell them on the secondary market for fiat currency.
+
+
+* What is the flow of value?
+   * Designers <> consumers <> local services / manufacturers 
+   * Manufacturers <> recycling ecosystems <> consumers
+
+
+
+
+  
+
+
+
+  What Can be Done?
+
+
+Use-case (1)
+Michael wants to learn digital fabrication and maybe start a fab lab. Michael joins the Fab Academy in Lima, at one of the certified Fab Labs in the world. Michael knows that the Fab Lab Lima has a certified instructor, a set of tools and spaces for him to study Fab Academy. Michael goes through the 6 month programme and gets evaluated by a previously certified instructors around the world who look at their online portfolio, which has been validated by Fab Lab Lima (offline certification). Once Michael has his Fab Academy certificate, then he can access any lab of the world, which will know that Michael has the competences on all the digital fabrication technologies. If Michael wants to offer his services in a Fab Lab in Moscow, then he can prove this with his certification. Michael can also apply to get certifications as instructor, which would allow him to teach in any Fab Lab in the world. 
+
+
+Use case (2) 
+A small design firm in Tokyo wants to make sure they can offer their clients certified products (as it happens with the wine, etc), which inform the consumer the amount of resources used to manufacture it, including: emissions, social impact, kilometers traveled of raw materials, machines and tools used, and lifecycle. This design company can access to a database of materials available in the places where they want to open markets, in this case in Los Angeles and Lagos. A person that wants to buy the product from the Tokyo design firm wants to make sure the materials are sourced locally, and his/her ecological footprint is within the goal established from the year. This customer could go online and buy the product from Distributed Design Market and verify the materials used and the infrastructure where the product is going to use in order to be made. 
+
+
+Use case (3a)
+Nomad coffee is a business that produces a lot of coffee waste (grind) every day. This coffee grind could be used to grow mushrooms that Leka Restaurant can sell in his lunch menu. Fab Lab X can make a growing box for Leka in order to automate the process of growing mushrooms using the coffee grinds from Nomad and other coffee shops in the area. The price of coffee grinds will be determined by the demand of Leka and other customers who have acquired the mushroom printer from Fab Lab X. 
+
+
+Use case (3b)
+A client (designer) request for Fab Lab X to produce short batches of furniture for a local store and wants to connect to an industry that could provide the service in a range of 10km in order to comply with the carbon footprint goals of the studio for the year. Designer sends to FabLab X the furniture’s design files. Fab Lab X registers the designs (along with all relevant metadata and authorship information) to a blockchain in order to secure its integrity and attribution. Fab Lab X and the designer establish a smart contract to deal with intellectual property distribution, and to manage the reproduction or alteration of the designs. Once files are uploaded, Fab Lab X opens a public call for the local manufacture of the product by surrounding manufacturing nodes in the global network, and stipulate in a smart contract the parameters of how much it will pay, how much time it could wait, and which materials should be used.  All the suppliers in the 10km area respond to the request, and enter into a auction.  If the requirements are satisfied, the auction is closed and the smart contracts automatically executes a series of transactions to manage the relationships between Fab Lab X and the selected supplier(s), in accordance with the rules specified at the beginning.
+
+
+Use case (4)
+A recycling startup is aiming to create raw materials for 3D printing out of waste coming from coffee shops in Rome. The startup references itself as a material providing node, which is certified by the local peer-validated manufacturing and/or providing nodes. When a manufacturing route that includes this material is created, a smart contract transaction is created between the recycling startup and the purchaser. With the smart-contract order comes the physical address to send the materials to the manufacturing node that needs it for the execution of the selected manufacturing route. The startup is paid when the manufacture has received the material, and, along with the transaction, the blockchain-based system will automatically issue a particular amount of tokens to the recycling startup.
+
+
+Use case (5)
+A customer is interested in buying an open design. He logs into the system and will be presented with the various versions of the design, the possible local manufacturing routes and their prices. He selects manufacturers based on their locality and reputations, he selects the materials, and then the designs are sent to the selected manufacturers. The end user pays as soon as he gets his product, and both the manufacturers and the designers share the revenue according to the established ex-ante.
+
+
+Use case (6)
+John is a designer and wants to use machines at a local FabLab. He does not have money so he cannot purchase the subscription fee. However, John is willing to release his designs under an open source license, and -the more his designs are being used by others- the more tokens John will accumulate. John can then use these tokens to use the machines. Sara is a technical engineer, and whenever a machine breaks, she’s helping repair it. She receives tokens in exchange. Sara can either use these tokens to use the machines and perhaps to pay for some training courses, or she can sell them on the market, to whoever did not contribute to the FabLab ecosystem, but would nonetheless benefit from the services of the local FabLab. 
+
+
+Use case (7)
+Fab Lab X is located in a place where rent is quite high, and needs to pay its operation costs (personnel, electricity, internet, etc). In order to pay these running costs, Fab Lab X needs to run educational activities, search for grants, offer services to third parties and rent its own space for events. By having access to the FabCoin, Fab Lab X could reduce significant costs of personnel (by paying them with token), other external services, while being possible to expand operations and offer services without depending on FIAT money. If Fab Lab X needs a new website to capture clients, then it can pay with Fab tokens to the designer and web developers, these web developers can exchange their tokens for services in the Fab Lab X or in the world, or in other associated businesses locally and globally. Fab Lab X then can make a marketing campaign with a partner company, paying in tokens as well, getting enough funds to pay basic operation costs by charging for their services to customers captured in the marketing campaign and new website. 
+
+
+Use case (8)
+Andrea is a young designer who is very involved in the local FabLab of Chile. He is very well known and respected in the local ecosystem, but he does not like to travel and he does not speak english well, so he not really known in the global community. Yet, Andrea has a high reputation in the local FabLab of Chile. The Chilean FabLab, in turn, is known for having organized the last Fabricating Society conference and has acquired a high reputation in the global community. When a decision needs to be taken by the global FabLab community, the decision is discussed locally, within every FabLab. Due to his local reputation, Andrea has a strong influence in his community, and the local FabLab eventually agrees with his decision. The decision of the Chilean FabLab is then communicated at the global community, which will weight the decision with the reputation of each FabLab. While Andrea did not participate directly into the global decision-making process, he has, by transitivity, expressed his voice via the reputation he has acquired within his local community.  
+
+
+Scalability and Sustainability:
+Fragmented ecosystems that are not connected between each other. We want them to interact in order to enable local production in cities, to reduce the environmental and social impact of industrialisation.
+
+
+Technical Description
+Structure
+Organisation: 
+* Estonia
+* Singapore
+* Gibraltar
+* Luxembourg
+TEAM
+Primavera de Filippi
+Tomas Diez
+Gui Seiz > Graphic Design
+Mariana Quintero > Graphic Design
+Pierre Alexis Civaldini > Technical Development
+Massimo Menichinelli > Open Source Design
+Guillem Camprodon > Platform Ecosystem
+Lucas Lorenzo Pena > Platform Ecosystem
+
+
+To be defined:
+Mara Balestrini
+Isaac Pierre Racine
+James Tooze
+Liz Corbin
+
+
+Potential advisors:
+Indy Johar: http://darkmatterlabs.org/ 
+Jamie Burke: https://outlierventures.io/
+Boyd Cohen: https://www.eada.edu/en/teaching-and-research/departments/strategy-leadership-and-people/boyd-derek-cohen
+Neil Gershenfeld
+Francesca Bria
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+REFERENCES AND GENERAL COMMENTS
+FAB CHAIN / FAB COIN (not sure if it should be the name)
+  -> PA likes Fab Chain
+ - Possible domains: fabcha.in, fabcoin.io (owned by Massimo), fabchain.io (35 eur per year, dont like that), fabchain.net, fabchain.cc (cheap)
+
+
+Similar ideas:
+* Unum: https://unum.nyc/ (just a master thesis, very vague)
+* Makertoken: http://www.makertoken.com/ (we know this is crap)
+* SAMPL (for 3d printing and IP protection): https://sampl.fks.tuhh.de/en/home.html (serious partners behind, big money, no philosophy)
+* 3D Printing: https://3d-token.com/ (typical italian, lets see)
+* Genesis of Things: http://www.genesisofthings.com/ (kind of the same people talking with Jamie Burke)
+* Maekit: (this is the people that Jamie Burke put us in touch with, not convinced but an interesting complementary business approach for us)
+* PTwist: a (just started) Horizon 2020 CAPS project that aims to design, deploy, and validate an open platform which will twist plastic reuse practice with a monetary system of Pcoins and Pwallets maintained by a blockchain based architecture and that aims at Fab Labs: https://capssi.eu/caps-projects/ptwist/ - http://www.ptwist.eu/ 
+* Social Plastic: https://www.plasticbank.org/get-involved/
+* 
+
+Our platforms:
+* MakerNet: ;) 
+* Fablabs.io: http://www.fablabs.io
+* Fab Market: http://market.fablabs.io (evolving to Distributed Design Market)
+* Fab City Dashboard: http://dashboard.fab.city 
+* Fab City: http://www.fab.city 
+
+
+Daostack.io
+
+
+Fab Chain notes after meeting Barcelona Bitcoin Community and People from Fab Lab Network on April 27th 2018:
+* Weakness in connecting with real world
+* Lack of organised processes 
+* Labs are usually managed by third parties, similar to public libraries 
+* Profiling the labs is important 
+* Money inflows and outflows 
+* Review the endogamy of the system 
+* Incentives for external players to be inside
+* Which is the economic incentive
+* How different is FabCoin from the existing cryptocurrencies 
+* How tokens are created after the ICO
+* If we do an ICO then we cannot mine FabCoins? 
+* Take care of the risk of monetization 
+* Adoption from minute one to the community
+* Values associated to the token > how people outside the network buy them?
+* Suggestion is not to make an ICO from Carlos Steinblock
+* Do the 30MM help to make something that is not possible to make before?
+* Give quality to products certified in the blockchain
+* How Fab Coin is going to open the Fab Lab Network to the general public
+* We want a complementary token and not a replacement
+* What is Fab Coin giving access to? How it complements the Euro?
+* Pre-Sale instead of ICO?
+* Revisar Proof-of-Cooperation 
+* Recommended not to use Ethereum Blockchain
+* Programar way out
+* How the token works?
+----------------------------------------------------------------------------- END 
+
+
+Additional notes, and work in progress text
+Abstract
+During the last decade, the maker movement has been growing exponentially due to the accessibility to technology and the ability to create networks by global connections. One of the most consolidated networks in the maker movement is the Fab Lab Network, which now holds 1.170 Fab Labs in more than 100 countries in the world.  
+
+
+The potential of Fab Labs to become a global incubator for hardware and software solutions in order to increase the social inclusion and environmental sustainability is being proved by several projects that have grown out of the Fab Academy program, and that now are spin-offs that have been successfully crowdfunded in the past, these projects are:
+* Smart Citizen environmental sensors
+* Open Source Beehives
+* Aquapioneers 
+* Prosthetics in Amsterdam
+* Ultimaker 3D printer
+
+
+Distributed networks and open source design have been growing during the last two decades, but haven’t reached its full potential due to the lack of tools to exchange value and record contributions from its members and designers. 
+
+
+The Fab Lab network already has open platforms that are operative and from which the Fab Token will operate:
+* Fablabs.io
+* Fab Market
+* Fab Cloud
+* Maker Net
+
+
+
+
+* Value transfer within the Fab Lab Network using the Fab Token, focused on circular economy and sustainability strategies
+Background
+Associated services developed by Fab Labs
+
+
+* Mapping the existing innovation and production ecosystems in cities.
+* Establishing metrics to evaluate impact in each participating city. Developing common standards and sharing best practices in terms of local production. A Fab City data dashboard.
+* Developing products that can be produced locally and shared globally. A global Fab City repository.
+* Deploying interventions. Running a Fab City Blockchain amongst the participating cities as a decentralised autonomous organisation. 
+* Articulating with other groups of interest and networks. 
+* Organising a yearly event at Fab Conferences and complementary events in different cities of the world.  
+
+
+These associated services should lead to a business model for Fab City to exist as an international organisation, which will be established by its founding members (IAAC, MIT’s CBA and Fab Foundation) and by inviting associated members to share rights and duties.
+Workshop and Whitepaper at FAB13
+The FabChain white paper will be developed in a workshop at FAB13 in Chile in August 2017. At the FabChain workshop we will enroll participants in a meaningful co-design and co-creation processes that could use blockchain technologies to address the current needs of the Fab Lab network. The workshop will explore the design of tokens and their relations within the community, and will aim to produce the first white paper on blockchains for Fab Labs. In order to address these objectives,we propose the following tracks:
+
+
+1. Local ecosystem: FabCity Prototypes. We will explore the use of blockchain technology  (including DAOs, tokens, or alternative cryptocurrencies) to promote collaboration between multiple fablabs at the level of the municipality. The goal is to facilitate the transfer of skills and knowledge between multiple centers, and test circular economy models for tangible outcomes and local material flows . The outcome of this track will be used to  to develop the transition from PITO (Product in - Trash Out) to DIDO (Data in - Data Out)
+2. Global ecosystem: FabLab Network. We will explore the use of blockchain technology to record contributions and assess responsibilities in the context of open education. The goal is to create a system of value distribution for open source designs, enhanced certification (quality, accuracy), compensation, and tracking contributions for Academany programs. The focus will be on education resources and design processes within the FabLab network. 
+
+
+The workshop will take two complete afternoons, and will require extensive  brainstorming between the participants. The facilitators will translate the outcomes in a white paper, where all contributions will be acknowledged. 
+
+
+Workshop organisers:
+* Primavera de Filippi
+* Tomas Diez
+Why an ICO for Fab Labs?
+Building the Fab Chain
+“Ethereum as logic, IPFS as disk and BigchainDB as database - a direct parallel to the web stack - is nothing short of genius and really points the way to the future of this industry and, shortly, the web itself.” - Vinay Gupta
+
+
+Tools and references
+* Ethereum: Transactions
+* IPFS: Storage
+* BigchainDB: Data Bases
+* Blockcerts: Certificates. Web: http://www.blockcerts.org/
+* https://www.plethora.com/how-it-works
+* https://make.works/about
+
+
+Hardware
+* Should Fab Labs run their own Blockchain infrastructure?
+* Can we produce the blockchain infrastructure in Fab Labs in the future?
+
+
+ICO
+* Should Fab Labs emit their own ICO?
+
+
+Advisors
+* Indy Johar
+* Vinay Gupta
+* Jessi Baker
+
+
+________________
+[1] Fab Lab Network and MIT. There are over 1000 consolidated fab labs around the world#, which share a common inventory and core values around collaborative and sustainable production, which share in educational programs, events or ongoing projects at a global scale. 
+[2] Make Media - Make Magazine and Maker Faires. Maker Faire is the Greatest Show (and Tell) on Earth—a family-friendly festival of invention, creativity and resourcefulness, and a celebration of the Maker movement. In 2017 more than 190 Maker Faires where organised in the world.
+[3] https://en.wikipedia.org/wiki/Creative_class
+[4] https://www.fab.city
+[5] In community building, the third place is the social surroundings separate from the two usual social environments of home ("first place") and the workplace ("second place"). Examples of third places would be environments such as cafes, clubs, public libraries, or parks (Wikipedia)
+[6] http://designingreality.org/

@@ -1,0 +1,76 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQYfkJ0_sfiAZLa859_muw_cZlUk8xCr_es9tGiCrCPwBbRsNohQDUG6lWjlgESblUf69kC9_qmzynQ/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_6-7-26
+
+## slide 1
+Iconic CAD Progress Update 6/7/26
+
+GitLab Repo GitHub Repo Iconic CAD Site
+
+TLDR: Iconic CAD’s biggest day yet. Went from single framing screen to a guided, multi-trade flow. Five headline features were added: a homepage, a write once project setup modal, a true trade flow UI, full second story support, and a foundation trade (slab + grade beam + frost skirt). All exports to FreeCAD. Roughly 4,600 insertions across 31 files.
+
+## slide 2
+Where we started off today
+
+The last few days were about correctness: canonicalized the framing model and polished FreeCAD export & some feature adds like fab drawings + UI enhancements.
+Iconic CAD also recently got its own website: iconiccad.com
+Today was about building outward from this spine. Primarily looking to wrap this reliable engine in a real product - to paint the picture of why Iconic CAD is so useful.
+
+## slide 3
+Homepage
+
+A homepage has been added to Iconic CAD. A nice title, usage buttons on the bottom, and tertiary information buttons in the top right. Users can choose how they wish to use Iconic CAD. In the future this could expand to many machines or other items.
+Button Icons + Hero video have been omitted. Still deliberating on the style.
+
+Commit: 1b60d68, 7c2393a, 88e4392
+
+## slide 4
+Setup Page
+
+Starting a new project now opens a setup page - that allows users to input critical details about their home. For now, story options (see story slide) + climate details have been added.
+Why? The goal of Iconic CAD is to make each of the trades as automateable as possible. We would like for a true novice to be able to use Iconic CAD. By inputting details, the tool can fill in a lot by itself.
+In the future this could include things like work crew size, electrical details, etc. Or even template houses.
+
+Commit: 2ee37eb, ee0a05a
+
+## slide 5
+Second story
+
+Iconic CAD now supports a true second story. The buildable Level-2 surface is derived from the Level-1 footprint (a flood-filled region, so it’s correct on L-shaped plans, not a bounding box) with a floor switcher overlay and Level-1 ghosted underneath while you work upstairs.
+The stacking is real at the entity level - walls, blocking, and the platform deck all sit at the correct Z - and it carries through into FreeCAD. Both exporters raise Level-2 members to the right story height, organized into folders.
+
+EZ Story Switcher
+
+Commit: 594aa1f, 9fe8073, df98a03
+
+## slide 6
+Foundations
+
+Foundation is the first trade that isn’t framing and it proves the multi-trade architecture. From the Level-1 silhouette the tool derives a Frost-Protected Shallow Foundation. A monolithic slab, a per run grade beam, and an EPS frost skirt wrapping the perimeter are generated and exported in FreeCAD - again nicely organized.
+It’s the first time that the BOM had to handle non-count units. Cubic yards of concrete, linear feet of beam, etc. It exports to FreeCAD through a shared derivation module (with a parallel Python port held to golden parity tests on rectangular and L-shaped fixtures).
+
+I used claude’s wiki scraping to learn as much about OSE’s foundation implementations before adding this. See AI Behaviors
+
+Auto generation page
+
+Commit: 1ac03b7 → 7efb7a7
+
+## slide 7
+Total UI / UX Overhaul
+
+The biggest conceptual shift: trades now flow. The left rail becomes a stepper for trades. Each trade is gated behind the last. A green “NEXT TRADE” button advances only when the current trade is actually done and “done” is derived from the model itself.
+Finished trades turn blue and stay viewable. Trades ahead in the track are locked and flash a hint if you jump the gun. The module library moved into the footer dock and received its own cleanup.
+When entering a new trade: a setup modal appears helping the user auto-generate as much as possible.
+
+Commit: 0840dc2 → dd3c991
+
+## slide 8
+What’s next
+
+A big day leaves loose ends. Immediately queued for tomorrow is an AI deep audit looking for bugs, technical soundness, etc. See: AI Behaviors. What I can already tell needs changing:
+Interior wall revamps
+Per story / per module wall height selections / stories with multiple heights
+Further refinement of fab drawings
+Further refinement of auto-generating trades
+Homepage assets / design language choices
+Five headline features in a single day. The shell is real now but the next step is making each piece bulletproof.

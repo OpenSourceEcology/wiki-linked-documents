@@ -1,0 +1,68 @@
+Title: Extruder Master Part Index
+Source: https://docs.google.com/spreadsheets/d/1vulgD585CFuVdSojXhBdnb3FNU0C-Aaj3lI7I6qTQvg
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_June; https://wiki.opensourceecology.org/wiki/Adexmont_log; https://wiki.opensourceecology.org/wiki/Lyman_Filament_Extruder
+
+## sheet: Lyman Extruder
+Lyman Filament Extruder Part Library - Open Source Ecology									mo
+ITEM NUMBER	ITEM DESCRIPTION	Specifications	Supplier	Units	Qty	Supplier Part # / SKU	Notes	Purchasing Link		CAD File Link	Size (k)	Simplification Notes	Simplified CAD File Link	Size (k)	File Build Documentation Video
+Extruder Electronics
+1.0	PID Controller				1.0		https://en.wikipedia.org/wiki/PID_controller	https://smile.amazon.com/gp/product/B00ADHNSGI/ref=ox_sc_act_title_1?smid=A197YPAPAP8V04&psc=1		https://wiki.opensourceecology.org/images/9/95/LFX_PID.fcstd
+2.0	Voltage Regulator (VRM)	24V			1.0			http://www.mpja.com/Voltage-Regulator-Module-Adj-AC_DC-Input/productinfo/32048+PS		https://wiki.opensourceecology.org/images/d/df/Voltage_regulator_module.FCStd
+3.0	Solid State Relay (SSR)	120V+ 25A			1.0			http://www.ebay.com/sch/i.html?_odkw=MYPIN+TA4&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.TRS0&_nkw=FOTEK+SSR%E2%80%9025&_sacat=0		https://wiki.opensourceecology.org/images/8/80/LFX_Solid_State_Relay.fcstd
+4.0	24V Power Supply (PSU)	24V			1.0			https://smile.amazon.com/96V-240V-Converter-Adapter-S-360W-24-Lighting/dp/B01HTDUMQM/ref=sr_1_fkmr0_2?ie=UTF8&qid=1494712220&sr=8-2-fkmr0&keywords=Switching+Power+Supply+model+LIHUA+360W+12V+30A		https://wiki.opensourceecology.org/images/e/e5/LFX_24V_Power_Supply.fcstd
+5.0	Fan 12 or 24V	40mm			1.0			http://www.ebay.com/sch/i.html?_odkw=40mm+fan+12V+delta&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR2.TRC1.A0.H0.X40mm+fan+12V.TRS0&_nkw=40mm+fan+12V&_sacat=0		https://wiki.opensourceecology.org/images/9/95/LFX_Fan_12_or_24V_simple.fcstd
+6.0	Power Cord	3 Prong			1.0			http://www.ebay.com/sch/i.html?_odkw=40mm+fan+12V&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR12.TRC2.A0.H0.Xpower+cord.TRS0&_nkw=power+cord&_sacat=0		https://wiki.opensourceecology.org/images/5/58/Power_cord_us.fcstd
+7.0	Wire							https://smile.amazon.com/s/ref=sr_nr_n_0?fst=p90x%3A1%2Cas%3Aoff&rh=n%3A228013%2Cn%3A495266%2Cn%3A495310%2Ck%3Aelectrical+wire+22+ga&keywords=electrical+wire+22+ga&ie=UTF8&qid=1494962477&rnid=468240
+8.0	Wire Connectors							https://smile.amazon.com/s/ref=nb_sb_noss?url=node%3D495310&field-keywords=wire+connectors+female+spade&rh=n%3A228013%2Cn%3A495266%2Cn%3A495310%2Ck%3Awire+connectors+female+spade		https://wiki.opensourceecology.org/images/9/97/LFX_wire_connectors.fcstd			https://wiki.opensourceecology.org/images/c/cc/LFX_wire_connectors_simple.fcstd
+9.0	Electrican Tape							https://smile.amazon.com/Industrial-Grade-Electrical-Tape-60/dp/B01M2VL78G/ref=sr_1_9?s=industrial&ie=UTF8&qid=1494893304&sr=1-9&keywords=electrical%2Btape&th=1
+11.0	Knob for V.V.				1.0					https://wiki.opensourceecology.org/images/1/1e/41_Part_8_knob.fcstd
+12.0	Fan Bracket				1.0					https://wiki.opensourceecology.org/images/a/ab/57_Part_41_box.fcstd
+13.0	Switches	1/2" 120V	Electric Goldmine	3.0	G20531B	https://smile.amazon.com/gp/product/B00ADHNSGI/ref=oh_aui_detailpage_o05_s01?ie=UTF8&psc=1		https://wiki.opensourceecology.org/images/6/67/LFX_Switches.fcstd
+Extruder barrel assembly
+14.0	Brass Plug	1/2" NPT			1.0			https://smile.amazon.com/Anderson-Metals-56121-Brass-Fitting/dp/B000BOCA5S/ref=sr_1_4?s=industrial&ie=UTF8&qid=1537323112&sr=1-4&keywords=1%2F2%22+brass+plug		https://wiki.opensourceecology.org/images/2/2d/LFX_Brass_Plug.fcstd
+15.0	Coupler black iron	1/2"			1.0			https://www.mcmaster.com/#4513k63/=17ihm2l		https://wiki.opensourceecology.org/images/7/7c/LFX_coupler_black_iron.fcstd
+16.0	Nipple Black Iron	4 1/2"			1.0			https://www.mcmaster.com/#44615k144/=17ihtmj		https://wiki.opensourceecology.org/images/b/b8/LFX_Nipple_Black_Iron.fcstd
+17.0	Washers 1/2"	1/2"			5.0		For Auger bit	https://www.mcmaster.com/#90107A033		https://wiki.opensourceecology.org/images/c/cd/LFX_Washers_half_inch.fcstd
+18.0	Thrust Bearing 1/2"	1/2"			1.0		For Auger bit	https://www.mcmaster.com/#2796t13/=17l0kh4		https://wiki.opensourceecology.org/images/0/0e/LFX_Thrust_Bearing_half_inch.fcstd
+20.0	Phenolic Washers M4	1/8"			4.0		DIY from sheet material	https://www.mcmaster.com/#91225a112/=17j3xik		https://wiki.opensourceecology.org/images/c/cc/LFX_Phenolic_Washers_M4.fcstd
+	Phenolic Insulator Block	2x2x3/8"			1.0		cut into phenolic washers	https://www.mcmaster.com/#phenolic-sheets/=17lpogj
+21.0	5/8" ID Bronze Bushing				1.0			https://www.mcmaster.com/#2868t15/=17lqaky		https://wiki.opensourceecology.org/images/4/4c/5-8_in_bronze_bushing.fcstd
+22.0	Auger Bit	5/8x17"			1.0			https://smile.amazon.com/gp/product/B002WJN98W/ref=oh_aui_search_detailpage?ie=UTF8&psc=1		https://wiki.opensourceecology.org/images/a/a1/LFX_M4_Nut.fcstd
+23.0	M4 Nuts				4.0		Used in the Flange	https://www.mcmaster.com/90591a255		https://wiki.opensourceecology.org/images/a/a1/LFX_M4_Nut.fcstd
+24.0	Gear Motor 15 rpm				1.0		https://www.phidgets.com/?view=articles&article=DcMotorsPidControl	http://www.phidgets.com/products.php?product_id=3274_1		https://wiki.opensourceecology.org/images/e/ef/LFX_Gear_Motor_15_rpm.fcstd
+25.0	Flange Black Iron	1/2"			1.0			https://smile.amazon.com/gp/product/B07G3YDS28/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1	https://www.zoro.com/value-brand-floor-flange-12-in-fnpt-5p599/i/G1596061/?gclid=Cj0KEQjwi7vIBRDpo9W8y7Ct6ZcBEiQA1CwV2IfbLX-pQan7Nfj88HaRnjpJwL2SbNfKUnR7TAjb9lAaAveW8P8HAQ	https://wiki.opensourceecology.org/images/b/be/LFX_Flange_Black_Iron.fcstd
+26.0	M4 Washers				8.0		Used in the Flange	https://www.fastenal.com/products/details/40353?term=M4+washers&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~		https://wiki.opensourceecology.org/images/3/3c/LFX_M4_Washer.fcstd
+27.0	M4 SHCS	40mm			4.0		Used in the Flange	https://www.mcmaster.com/91292a132		https://wiki.opensourceecology.org/images/e/ee/LFX_M4x40mm_SHCS.fcstd
+28.0	Coupler motor to auger				1.0					https://wiki.opensourceecology.org/images/8/87/47_Part_21_coupler.fcstd			http://opensourceecology.org/wiki/File:47_Part_21_coupler.fcstd
+29.0	Extruder Case				1.0					https://wiki.opensourceecology.org/images/0/02/26_Extruder_Case.fcstd			http://opensourceecology.org/wiki/File:26_Extruder_Case.fcstd
+30.0	Template for Wood Block				1.0					https://wiki.opensourceecology.org/images/3/3b/61_Part_50_template.fcstd
+31.0	M5 Bolts	16mm			4.0		Used in the Motor	https://www.mcmaster.com/95263a374		https://wiki.opensourceecology.org/images/8/82/LFX_Bolt_M5_x_16mm.fcstd
+32.0	M5 Washers				4.0		Used in the Motor	https://www.fastenal.com/products/details/40219?term=M5+Washers&sortby=wholesaleprice&sortdir=ascending&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~		https://wiki.opensourceecology.org/images/d/df/LFX_M5_Washer.fcstd
+Box Enclosure & Hopper
+33.0	Shipping tube	3" ID x12"			1.0			https://www.amazon.com/EcoBox-Kraft-Mailing-Tubes-Caps/dp/B00MEV08WS/ref=sr_1_7		http://opensourceecology.org/wiki/File:LFX_Shipping_tube.fcstd
+34.0	Screws	#2 X 3/4"			6.0		Used In the Hopper	https://www.fastenal.com/products/fasteners/screws/thread-rolling-screws?r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600051%20Screws%22%7C~%20~%7Ccategoryl3:%22600068%20Thread%20Rolling%20Screws%22%7C~%20~%7Csattr05:%5E%229pound2%20-%2028%22$%7C~%20~%7Csattr10:%5E3/4%22$%7C~		http://opensourceecology.org/wiki/File:LFX_2x19.05mm_Screw.fcstd
+35.0	ABS Solvent Cement							http://www.ebay.com/sch/i.html?_odkw=Thermocouple+Type+K&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XABS+Solvent+Cement+2354+.TRS0&_nkw=ABS+Solvent+Cement+2354+SCIGRIP&_sacat=0
+36.0	Screws	#2 x 1/2"			6.0		(2)SSR+(4)PSU	https://www.fastenal.com/products/details/0142836?r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600051%20Screws%22%7C~%20~%7Ccategoryl3:%22600068%20Thread%20Rolling%20Screws%22%7C~%20~%7Csattr05:%5E%229pound2%20-%2028%22$%7C~%20~%7Csattr10:%5E1/2%22$%7C~		http://opensourceecology.org/wiki/File:LFX_Screws_2x0.5in.fcstd
+37.0	M4x12mm Bolts	12mm SHCS			8.0		(4)Extruder Case+(4)Fan Bracket	https://www.fastenal.com/products/details/1139525		http://opensourceecology.org/wiki/File:LFX_M4x12mm_Bolt.fcstd
+38.0	M4 Washers				6.0		(4)Extruder Case+(2)Fan Bracket	https://www.fastenal.com/products/details/40353		http://opensourceecology.org/wiki/File:LFX_M4_Washer.fcstd
+40.0	Brass Plastic Heat Inserts	3mm			4.0			https://www.mcmaster.com/#94180A351		http://opensourceecology.org/wiki/File:LFX_Brass_Plastic_Heat_Inserts.fcstd
+41.0	Case top right top				1.0					http://opensourceecology.org/wiki/File:48_Part_32_box.stl
+42.0	Case top left top				1.0					http://opensourceecology.org/wiki/File:49_Part_33_box.stl
+43.0	Case Top Right Bottom				1.0					http://opensourceecology.org/wiki/File:50_Part_34_boc.stl
+44.0	Case Top Left Bottom				1.0					http://opensourceecology.org/wiki/File:51_Part_35_box.stl
+45.0	case side small				3.0					http://opensourceecology.org/wiki/File:52_Part_36_box.stl
+46.0	case side with hole small				1.0					http://opensourceecology.org/wiki/File:53_Part_37_box.stl
+47.0	case side large				3.0					http://opensourceecology.org/wiki/File:54_Part_38_box.stl
+48.0	case side with brkt hole				1.0					http://opensourceecology.org/wiki/File:55_Part_39_box.stl
+49.0	Case Bottoms				4.0					http://opensourceecology.org/wiki/File:56_Part_40_box.stl
+50.0	Vertical hopper A				1.0					http://opensourceecology.org/wiki/File:58_Part_43_hopper.stl
+51.0	Vertical hopper B				1.0					http://opensourceecology.org/wiki/File:39_HOPPER_TRANSISTION_RD_1.stl
+52.0	Vertical hopper C				1.0					http://opensourceecology.org/wiki/File:60_Part_45_hopper.stl
+53.0	Horizontal hopper transition						try to port this to .fcstd with loft in freecad, able to made internal surface and stuck there, there must be another way :D			http://opensourceecology.org/wiki/File:63_Part_48_H_hopper.stl			https://wiki.opensourceecology.org/images/b/be/63_Part_48_H_hopper.fcstd
+54.0	Hopper Funnel				1.0					http://opensourceecology.org/wiki/File:64_Part_49_funnel.stl			https://wiki.opensourceecology.org/images/9/96/64_Part_49_funnel.fcstd
+Thermal Components
+55.0	Kapton Tape							https://smile.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=kapton+tape+1%2F2%22&sprefix=kapton%2Caps%2C187&crid=3MJSSALWP6L43&rh=i%3Aaps%2Ck%3Akapton+tape+1%2F2%22
+56.0	Heat Band	1" 150W			1.0			https://smile.amazon.com/Heater-Plastic-Injection-Molding-Machine/dp/B07FT4LMR5/ref=sr_1_1?ie=UTF8&qid=1537328461&sr=8-1&keywords=25+mm+heater+band		http://opensourceecology.org/wiki/File:LFX_Heat_Band.fcstd
+57.0	Welding Blanket							http://www.ebay.com/itm/The-Carbon-Fiber-Welding-Blanket-Torch-Shield-Plumbing-Heat-Sink-Fire-3mm-2017-/162413825460		http://opensourceecology.org/wiki/File:LFX_Welding_Blanket.fcstd
+58.0	Thermocouple	Type K						https://smile.amazon.com/Mini-Connector-Thermocouple-Temperature-Measure-50-700%C2%B0C/dp/B00OLNZ6XI/ref=sr_1_fkmr1_1?s=industrial&ie=UTF8&qid=1536932170&sr=1-1-fkmr1&keywords=5pcs+3M+K+Type+Mini-Connector+Thermocouple+Temperature+Probe+Sensor+Measure+Range+-50~700%C2%B0C		https://wiki.opensourceecology.org/images/2/2c/LFX_Thermocoupler.fcstd
+59.0	TTT (this,that, the other) ??	Duct Tape?

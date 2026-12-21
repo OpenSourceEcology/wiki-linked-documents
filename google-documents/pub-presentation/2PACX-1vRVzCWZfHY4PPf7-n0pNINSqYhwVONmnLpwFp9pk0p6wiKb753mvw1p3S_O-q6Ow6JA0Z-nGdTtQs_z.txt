@@ -1,0 +1,375 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRVzCWZfHY4PPf7-n0pNINSqYhwVONmnLpwFp9pk0p6wiKb753mvw1p3S_O-q6Ow6JA0Z-nGdTtQs_z/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Controller
+
+## slide 1
+Position 1, 4, 5 from right.
+Signal wire on top
+
+D3D Universal - RAMPS Wiring
+
+z
+
+x
+
+E
+
+5
+
+4
+
+1
+
+Z probe
+
+y
+
+x
+
++
+
+-
+
+Motor
+
+End Stops
+
+Extruder Thermistor
+
+Extruder Blower
+
+Extruder
+
+y
+
+Power from Supply + Extruder Fan. Top 2 connections.
+
+Polarity
+matters!
+
+Motor
+
+Motor
+
+Motor
+
+Polarity matters.
+
+For Z motor: either of 2 connectors works
+
+For endstops: Signal wire is the wire located under the location where lever connects to the body of limit switch
+
+LCD Screen Connector
+
+## slide 2
+D3D Universal 1 - Controller Wiring
+
+RAMPS
+
+Screen
+
+USB 5V Supply
+
+Power Plug
+
+24V Power Supply
+
+Fan
+
+Blower
+
+Heater
+
+## slide 3
+D3D Universal - Mounting on Base
+
+Control Panel
+
+Z axis
+
+Y Axis                .
+
+X axis
+
+Idler of Y axis mounted at upper left corner even with edge
+
+Control panel even with edge
+
+Endstop location
+
+Motor of Y axis mounted at lower left corner even with edge
+
+1
+
+2
+
+Mount X axis to Z axis first. Move extruder to endstop.
+Z axis should be located such that the lower right corner of print bed is right under extruder  nozzle tip.
+
+Print Bed
+
+## slide 4
+D3D Universal Stepper Wiring
+
+PHR-6 connector (white) connects to the stepper motor, and Dupont Connnector (black) connects on the board
+Order of wires must be the same on controller and on the stepper motor
+Re-pin if you have to at the black end of the wire which plugs into the board, not at the PHR-6 side. To do this, lift the latch that holds the metal crimp using a needle, and pull out the wire. Push the latch back in to insert.
+
+X
+
+Z
+
+Y
+
+E
+
+Extruder Heater
+
+Endstops
+(next page)
+
+Thermistor
+
+## slide 5
+D3D Endstop + Thermistor Wiring
+
+Extruder Thermistor
+
+Y
+
+X
+
+Z probe
+
+Power
+
+Signal
+
+Ground
+
+## slide 6
+Height Probe - 2017 Build
+
+Take the 5V heigth sensor, and connect it to an endstop wire
+
+1. Use heat shrink to wrap the wire
+2. Connect the black wire of the height sensor to the green wire of the endstop plug
+3. Connect the blue wire of the height sensor to the black wire of the endstop plug
+4. Connect the brown wire of the height probe to the red wire of the endstop plug
+
+Height Probe
+
+Endstop Plug
+
+Power
+
+Ground
+
+Signal
+
+## slide 7
+Old Version
+
+## slide 8
+D3D Final Assembly - Orientation
+See Workshop Announcement.
+
+Y1 motor is at Left Back Side, Y2 motor is at
+Right Back side
+
+Front
+
+Back
+
+Right
+
+Left
+
+Y2
+
+Y1
+
+Z Motor is at the top (not bottom as shown)
+
+Defined by location of Z axis
+
+Belt peg on top on Y
+Peg on bottom on X
+Peg on right on Z
+
+X motor is on left  side facing the Y1 motor
+
+## slide 9
+D3D Wiring
+
+z
+
+y1
+
+x
+
+E
+
+1
+
+2
+
+3
+
+5
+
+4
+
+1
+
+Z probe
+
+y
+
+x
+
+4
+
+Bottom 2
+
+5
+
+Top 2:  + and -
+
++
+
+-
+
+Motors
+
+End Stops
+
+Extruder Thermistor
+
+Heat Bed
+
+Extruder
+
+Position from right
+
+position
+1, 4, 5
+
+y2
+
+Bed  Thermistor
+
+1b
+
+Extruder Motor
+
+## slide 10
+D3D Stepper Wiring
+
+Follow this wiring convention exactly as shown for X,Y1,Y2,Z: Green-Blue-Black-Red wire order from left. Start with the PHR-6 connector on the stepper motor, and match the Dupont Connnector order (control board side of wire) to that.
+Extruder connector has Green-Black-Blue-Red wire order (different)
+PHR-6 connector is on the stepper motor side is Green-Blue-Black-Red (just like on all other steppers)
+Change pins if you have to at the black end of the wire which plugs into the board, not at the PHR-6 side. To do this, lift the latch that holds the metal crimp using a needle, and pull out the wire. Push the latch back in to insert another metal crimp.
+More c on Facebook
+
+X
+
+Y1
+
+Z
+
+Y2
+
+E
+
+Extruder Heater
+
+Endstops
+(next page)
+
+Heated Bed
+
+Thermistor
+
+Note that in D3D v18.01 - the wiring shown will make the y motion go in the opposite direction.
+
+## slide 11
+D3D Endstop + Thermistor Wiring
+
+Extruder Thermistor
+
+Y
+
+X
+
+Z probe
+
+Heated Bed Thermistor
+
+Power
+
+Signal
+
+Ground
+
+## slide 12
+Height Probe - 2017 Build
+
+Take the 5V heigth sensor, and connect it to an endstop wire
+
+1. Use heat shrink to wrap the wire
+2. Connect the black wire of the height sensor to the green wire of the endstop plug
+3. Connect the blue wire of the height sensor to the black wire of the endstop plug
+4. Connect the brown wire of the height probe to the red wire of the endstop plug
+
+Height Probe
+
+Endstop Plug
+
+Power
+
+Ground
+
+Signal
+
+## slide 13
+Max current in devices connected to ramps 1.4
+
+Component
+
+Max current
+
+Comments
+
+Stepper Motor
+
+1.5A
+
+Per winding link
+So the 2Z axis motors max amps is 3 A
+
+End stops
+
+
+
+Directly connected to µC
+How many end stops? Link
+The wiring diagram doesn’t correspont to the figure above
+
+Thermistors
+
+I=U/R=5/4.7k= 1.06mA
+
+Considering thermistors part of link
+
+HBP Heather
+
+15A
+
+link
+
+Extruder Heaters
+
+1A
+
+This will help to decide, how many component ends will be used to go into one CAT 5 wire, so that, we will not have more than 2A (max supported) current in a CAT 5 wire

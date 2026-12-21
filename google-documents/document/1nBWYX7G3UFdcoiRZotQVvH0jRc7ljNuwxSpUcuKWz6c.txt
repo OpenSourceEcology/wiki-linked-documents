@@ -1,0 +1,177 @@
+Title: Everywhere Tech
+Source: https://docs.google.com/document/d/1nBWYX7G3UFdcoiRZotQVvH0jRc7ljNuwxSpUcuKWz6c
+Linked from: https://wiki.opensourceecology.org/wiki/Brick_Press_Viral_Replication; https://wiki.opensourceecology.org/wiki/Documentation_Standards; https://wiki.opensourceecology.org/wiki/Everywhere_Tech; https://wiki.opensourceecology.org/wiki/Part_Library_Protocol
+
+﻿Everywhere Tech
+Open Source Hardware Association & Open Materials
+
+
+The Everywhere Tech project focuses on connecting universal open source hardware tools/solutions with local specifications to help create resilient communities, starting with the ones with the most pressing needs.
+Rationale
+One of the greatest promises of open source hardware (OSHW) is in allowing local production of goods when and where they are needed. While OSHW is already having an impact in several areas of manufacturing and encouraging local and distributed production, it hasn’t yet been effectively applied to assist communities with the most pressing needs, namely:
+
+
+* Underprivileged communities and developing countries, which often struggle with poverty while having a wealth of natural resources at their disposal.
+* Disaster areas where goods and services that are normally taken for granted are no longer available and become of vital importance: power generators, connectivity, emergency medical devices, transportation, water testing/filtering devices, etc.
+
+
+There are currently a few efforts in place that seek to apply open source hardware towards humanitarian aid, disaster relief and socio-economic challenges, such as:
+* Ground Lab (recently deactivated)
+* Akiba’s work with Safecast (open source geiger counter) and an open source weather monitor for Africa (under UNESCO)
+* Open Source Ecology’s Global Village Construction Set
+* RepRap, open source 3D printer
+* Jerry, the DIY Server
+* Fairtrade Electronics
+* Protei, open source oil-spill cleaning boats
+* SolarFlower, open source solar energy collector
+* The Open Source Washing Machine Project 
+* Some efforts to create open source medical devices
+* Literacy Bridge’s Talking Book
+
+
+However, a few obstacles stand between these endeavors and the communities who need them the most: they don't know that these solutions exist, they may not understand the language the plans are described in, they may not have the appropriate hardware/software to download and read the plans, they may not have the tools and materials nor the skills to build the devices.
+
+
+The Everywhere Tech project, created under the umbrella of Open Materials (oM) and the Open Source Hardware Association (OSHWA), seeks to address some of these challenges and respond to local needs with local resources by shipping plans and knowledge instead of fully assembled devices/goods. If the knowledge and skills needed to build devices reside within the communities that use them this will ensure: replicability of the devices, longer lasting devices which can be locally repaired, solutions better adapted to available materials and uses.
+
+
+We seek to do this by:
+
+
+* Connecting open source hardware projects with the communities that need them the most.
+* Connecting open source hardware projects with each other to arrive at hybrid solutions.
+* Translating files and instructions into appropriate formats and languages. The goal is to eventually arrive at a graphic-based (IKEA-like) format that can be universally accessed and interpreted.
+* Identifying appropriate platforms for delivering the plans taking into account that CAD software and computers are often not available. Two existing options for this are HowDo and Alchematter.
+* In cases where the required materials are locally available, assist communities in building the first prototype, making sure they can replicate it on their own.
+* In situations where the materials or tools are not locally available, collaborate in redesigning the devices so they're better adapted to local uses and materials. The goal is to make OSHW designs as materials-agnostic as possible. In the process, we also seek to learn about alternative and more sustainable materials and manufacturing processes.
+* Where possible, use hackerspaces as hubs for distribution of knowledge and plans, as well as building sites.
+Challenges
+* Creating and implementing a sustainable business model. The project will kick off with grants, donations from OSHW companies, and crowdfunding, but should become self-sustained as soon as possible. So far, the most common OSHW business model has been that of traditional manufacturing: manufacture goods and sell them. This is one possible way to finance the project. However, different approaches should be explored.
+
+
+* Making local production possible, efficient and affordable enough. Many humanitarian aid projects found it to be cheaper and more efficient to manufacture goods elsewhere and then ship them to the areas where they are needed. One project in particular opted for having the designs created in the US, manufactured in small shops in China (thus supporting small manufacturers in this country) and shipped to Africa. However, this approach comes short in that it not only creates relationships of external dependence, as opposed to independence and resilience, but also does not ensure that the knowledge and tools needed to repair and adapt the devices are locally available.
+
+
+* Addressing situations in which there isn’t an appropriate open source hardware project. Possible approaches: 1) Establish partnerships so other OSHW organizations and producers take on the design; 2) Design it in-house.
+First Steps
+Organizational:
+* Define the organizational model
+* Define the financing/business model
+* Establish partnerships
+* Establish supply chains
+
+
+The initial survey of the field will consist of discussions with several stakeholders and experts around the world, such as: Moushira Elamrawy (open source advocate w/ profound knowledge of the desert regions of Egypt, attempted to start a mobile hackerspace), Akiba (developer of OSHW for humanitarian aid, working with UNESCO, based in Japan), Bunnie Huang (works with Safecast, based in Singapore), Emeka (organizer of Maker Faire Africa), Bilal Ghalib (founder of several hackerspaces across the Middle East), Qarly Canant (founder of GEMSI), Despina Papadopoulos (founder of Principled Design), Benedetta Piantella (founder of Ground Lab), Jacob Winiecki (founder of Sun Transfer, specialist in “bottom-of-the-pyramid consumers in sub-Saharan Africa and Asia” and in sustainable tech transfer).
+
+
+First Project:
+* Identify one pilot community.
+* Identify one single problem and match it to one or more open source hardware projects.
+* Identify locally available materials, tools and manufacturing processes.
+* Begin co-designing and/or adapting OSHW solutions based on the information collected.
+
+
+The goal of the first project is to help solve one simple problem and in the process learn what the real challenges are and how to address them. This will likely entail mid-course adjustments at all levels: organizational, financial, etc.
+Possible Partners
+* Open Source Ecology
+* Principled Design
+* Fairtrade Electronics
+* Arduino
+* RepRap
+* SparkFun
+* FabLab Network
+* Green FabLab Barcelona
+* P2P Foundation
+* SolarFlower
+* Sun Transfer
+* iFixit
+* U.S. Agency for International Development
+* D Lab @ MIT (Jose @ littleDevices)
+Shuttleworth Foundation Flash Grant
+The Shuttleworth Foundation Grant will be applied towards:
+1. Mapping out existing resources by identifying relevant open source hardware projects, possible target communities, and collaborators. 
+2. Once the first target community has been identified, proceed with research of needs, materials and manufacturing processes. Based on the information collected, assess practical means to organize, administer and implement the project.
+
+
+Dec 15 Brainstorm w/ Marcin
+1. Take Brick Press and create best documentation possible - consistent with our goal of 1000 Brick Presses by 2014 (one in a Million Campaign)
+
+
+2. Ppl to talk to:
+   1. Housing humanitarian organizations - Habitat for Humanity, many others
+   2. Peter Haas - on East Coast + Haiti
+   3.  Jose Gomez-Marquez - Honduras + D Lab
+   4. Natural and Innovative Builders in the USA - ex. www.newframeworks.com
+   5. Madhavan TED Fellow - http://chirag.org/ , http://blog.ted.com/2011/02/25/fellows-friday-with-vk-madhavan/
+   6. Tono Aguilar - Guatemala
+   7. Haiti - Peter Haas and Carlos Miranda Levy and Patrick, and Adrian.
+   8. http://partneringforinnovation.org/
+   9. Bilal Ghalib- http://www.gemsi.org/  - middle east. Start in the Americas first.
+   10. Aaron - Nicholas Sparks
+   11. Moushira Elamray - architect, was trying to set up a mobile hackerspace in the desert regions of Egypt
+   12. Despina Papadopoulos: http://en.wikipedia.org/wiki/Despina_Papadopoulos + http://www.principleddesign.org
+   13. Benedetta Piantella: http://t4d.cc 
+   14. http://www.kickstart.org/
+
+
+
+
+3. Extract general documentation standards and best practices to be applied to all OSHW projects.
+
+
+4. Define Replicability Standards - our dreamlist of components for virality - all info available + not rely on things we take for granted (software and hardware)
+ 
+5. Migrate to http://www.raspberrypi.org/ - a programmer’s computer. Create a GUI for accessing documentation. 3 Months of Programming Time = $15k. Identify Raspberry Pie Hackers and recruit them=Catarina. Also http://youandjerrycan.tumblr.com/haveyoumetjerry?
+
+
+6. Manufacturing: gauge availability of tools + materials . Both manual vs CNC production. Provide access to turnkey CNC Torch Table - including OS Stepper Driver - StepperNug - OS equivalent of Gecko G540. OS Welder.  OS Microfactory Microecology. Gather the team. Talk to Zach.
+
+
+7. Skillset (skills necessary to build the machine)
+
+
+
+
+Links  - https://docs.google.com/drawings/d/1CjBTQ3oMKDoBenUj50XYpAE8WK-A1OCWC_N_-nDAr90/edit
+
+
+Strategy
+
+
+1. Emily - Charette on Defining the Value Proposition and Generating Clear Branding Around That Including Some Hands On Assistance on generating Media Assets. Cover travel for the New Duo.
+2. Stick to Americas first
+3. Go through Personal Contacts first
+4. Our names on paper are the new currency - means secure collaboration among several High Profile Players - Create an Alliance where Alliance members benefit mutually. For this to happen, start with Mutual Benefit Analysis before going further. How to phrase things in their language? Proposed path: 
+   1. Advice on how to do this from Beni and Jose and others who have a clue - on collaboration potential, territoriality, conflict of interest, modus operandi, general lowdown, etc.
+   2. 3rd party reference - trusted friend or someone trusted by a trusted person
+   3. Direct offer as in ‘I think you would benefit from...’
+
+
+Next Steps
+Prioritize Documentation, specifically Process Documentation. Execute. Kick Ass.
+
+
+Documentation Covers:
+1. Everything needed to build a machine. BoM. CAM. Electronics Design (fritzing breadboard interface?). IKEA Drawings. Instructions. Video instructionals.
+2. Proposal Package to Housing-Related humanitarian orgs (or generalist foundations) - for funding Pilots at $10-20k/pop. First test through personal contacts, then disseminate Proposal Package.
+3. Icon Set - or David in KC - of fabrication step icons - language-agnostic instructions. 
+4. GUI design for Raspberrypi? - Frog Design?
+5. Animation models for functionality -
+6. User Manual - include repair
+7. Economic and Ergonomic Analysis for Distributive Enterprise
+8. 1 Minute Explainer Video - 
+9. Materials sourcing, fabrication outsourcing (digital fabricators), http://makersrow.com/
+10. Import Substitution and Development Strategy. Strategic path to further evolution towards parts and ultimately materials. Future Pacing towards the open source economy.
+11. Documentation of Development Process - a tight process where we convert info to open source - such as WikiSpeed or Aluminum.
+
+
+Very Specifics
+
+
+Dec 24-31 - Nail Down Baseline Documentation/Development Process Standards; initial Everywhere Tech conversations; integrated with initial recruiting - Project and Ops Mgr, Documentation Director, Community Managers, Production Director. Initial conversations -> emergent tasks that are test case for hiring. 
+Jan 1-19 - Conversations Continue - we document and get peer reviewed a process for opensourcing high level projects such as Aluminum.  Michael Weinberg, Wendy on legal - brief for process of opensourcing a technology. Ex. Jose discussion - Best practices, peer review - of the opensourcing process. Ex. how to os something with closed components. 
+Jan 17 - Emily - LA Charette - Branding, Media Strategy - Recruiting Campaign for Everywhere Tech.
+Jan 20 - Feb 4 - Portugal Trip.
+April 30 - Shuttleworth Flash Grant report due - publish publicly what it was used for. 2 Hour. Use the Welder and Torch table as critical development of toolchain.
+Feb 5 - May 31 - 4 days diss / 3 days Everything Tech - 
+June - July : Bunker Theory

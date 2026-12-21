@@ -1,0 +1,294 @@
+Title: Seed Eco-Home Hydronics 2017
+Source: https://docs.google.com/presentation/d/1VNuxWwGPB49-4rfP_VE72YqKSKqULDLkBHD8KKHjL90
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Hydronic_Stove
+
+Seed Eco-Home Hydronic Panel
+Oct 31, 2017
+Building upon Hydronic Stove 2015 
+Table of Contents
+Requirements
+Design
+BOM
+
+
+
+Hydronics  Part Library
+¾-¾-½ CPVC tee 78c
+1” CPVC tee $2.84
+1” CPVC pipe 
+10’, $8
+1” cap
+87c
+½” Valve - $8
+4-manifold
+$21
+½” Ball Valve 10pc - $4
+10-manifold
+$47
+4-manifold w/valve
+$21
+
+System Integration Plan: Initial Concept
+Design Rationale:
+Allowance for TEG
+Heat Exchanger Outlet directly connected to TEG  as first step prior to hydronic panel
+Integration with Hillbilly Heater
+Injection after heat exchanger to run in-ground heating during day even when stove is not turned on
+Hillbilly heater also feeds house hot water
+Integration with on-demand water heater
+Selection between Hillbilly/Hydronics and regular cold water at the on-demand water heater
+Integration with hot water tank
+After TEG circuit
+Stores water like a normal tank water heater
+Consists of a 40 gallon reservoir
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Hot Water Heater - passive heating from stove + active pumping after TEG
+Heat Exchanger
+TEG
+[12] 1” pipe, 4’ long
+[13] 1” black elbows
+[13] 1” street elbows
+Pressure Tank or City Water
+Convection to  TEG from Stovetop heat
+Hydronic Control Panel
+Water to 
+house
+On-Demand Water Heater
+House Heating System
+Front Face of Heat Exchanger
+Bio-digester heating
++pond cooling
+Hillbilly Heater
+
+System Integration: Evolution
+Design Rationale:
+Stove or Hillbilly feed hydronic panel via circulator or high P pump
+
+Hillbilly Heater
+Stove
+Control Panel
+Biodigester heating
+Hot Water Tank
+House Hot Water
+On Demand Heater
+In Ground Heat
+High Pressure Pump from Hillbilly
+Fish Ponds
+
+System Integration Plan
+Stove
+(Side  View)
+Hillbilly
+Hillbilly Heater 35 PSI Pump (upstream of Hillbilly (140F max)
+Heat Exchanger
+Pressure Tank
+
+TEG
+Biodigester
+makeup
+House Hot Water
+Makeup Water
+Washer
+Hot Water
+In-Ground Heat
+Pond
+Summer Hot Water
+Hot Water Heater
+To Floor Heating
+Air fitting as blowout drain
+Use one connection as Heat Exchanger Drain
+Use one connection as Drain + Priming
+Use one connection as Air Vent
+
+Simple Prototype System
+Stove
+(Side  View)
+Heat Exchanger
+Filler Port
+In-Ground Heat
+We should be able to prime through the circulator pump
+Priming Port
+Requirements
+Filler
+Priming vent
+Pressure relief to drain
+Circulator pump
+Pressure gauges
+One way motion upon priming to avoid trapping air
+Air vent (later)
+Procedure
+Fill one line at a time to make sure all air is taken out of the system
+Ai vent on very top of system to purge trapped air, which should float to the surface. 
+
+Requirements
+Includes a descaling system
+Initial filling and priming is easy
+Pump is located upstream of heater (both stove and hillbilly)
+Hot water circuit to house can be used to purge air from system.
+Allows new circuits to be added easily, from 50,000 BTU to 500,000 BTU 
+Stove or hillbilly heater feed control panel
+New circuits can be activated via small pumps with 10 watts of pumping power
+Base circuit involves:
+4 circuits of hydronic in-ground heating (300 foot runs)
+2 aquaponic pond heaters
+Biodigester heating
+Hillbilly heater in greenhouse
+Allowance is made for biogas digester heating
+Allowance is made for future house expansion.
+Pressure relief is included
+TEG integrates with stove via in-line operation of TEG as the first step in the hydronic heating circuit
+Household hot water is augemented via stove-top-heated water pressure tank. Tank is fed by cold water at bottom tank inlet, hot water leaves from top bung.
+Stove or hillbilly heater feeds aquaponic heating
+Hillbilly Heater feeds household hot water needs, pond heating, and in-ground heat
+Hillbilly heater can preheat stove heat exchanger wate or feed the control panel directly
+Forced air heat exchanger - hillbilly heater from greenhouse
+Solar heating during the summer for hot water heating
+Direct PV DC operation, with automatic switch to stored power at night
+85F winter pond temperature when average temperature is 32F
+70F Household temperature achievable in coldest times (-20F minimum outdoor temperature)
+
+System Integration Co ncept
+Assumptions:
+See Heat Exchanger Calculations
+Need to allocate 2 tubes to this, with expandability to 4 tubes for higher power
+Need 11 square feet of heat exchanger to get 100k BTU, or 33 feet of 1” steel pipe
+48’ of black pipe heat exchange length is used - over 100k BTU of heat exchange area
+Sections are 4’ long, so 6” of pipe is sticking out on each side of the 3’ long stove
+TEG must not be pressurized (2”x6” tubing will expand with pressure)
+Use 2 dedicated, unpressurized heat exchange pipes from Heat Exchanger
+Hot water tank can be pressurized - use a pressure tank
+PEX rating is 80 PSI at 200F
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Hot Water Heater - passive heating from stove
+Heat Exchanger
+TEG
+[12] 1” pipe, 4’ long
+[13] 1” black elbows
+[13] 1” street elbows
+Pressure Tank
+Convection to  TEG from Stovetop heat
+Hydronic Control Panel
+Water to 
+house
+On-Demand Water Heater
+House Heating System
+Front Face of Heat Exchanger
+Bio-digester heating
+Washer
+House expansion
++pond cooling
+
+¾”
+
+galvanized pipe elbow - $2
+PEX adapter, ¾” - $2
+Minimum Hydronic Control Panel - 2016 Version
+Drain both for pressure and winter drain. Assumes ¾” outlet
+¾” NPT - ½” PEX to house hot water
+¾” NPT - ¾” PEX relief to daylight
+¾”
+½”
+Return
+Forward
+Winterizing Port (antifreeze) or T Probe 
+Filler
+Priming Port or T probe port 
+Sink Extension, via ¾”NPT-½” PEX elbow 
+Stove
+½”
+½”
+¾”
+¾-¾”
+¾”
+¾”
+¾”
+½”
+Unused.
+¾-½”
+¾-½”
+¾-½”
+¾-½”
+
+Actual
+Need an elbow to fit panel behind stove
+2x2 stove area used (outside of chimney) for hot water storage. Propane tank could be good.
+Retrofittable to tank of hot water (diy tank or commercial hot water heater) on top of stove from cold water supply
+Retrofittable to TEG
+Assumes cold water in
+Provides hot water to the hot water heater so hot water heater uses less energy
+Seed Eco-Home has 4 circuits, so 8 lines are required for floor heat. One more line for hot water to house means 9 lines total.
+Thermostat for controlling pump + air vent for priming
+Second system can be added in parallel with tee before the pressure relief
+
+Hydronic Stove Return Line
+Valves on each return line allow for easy priming
+Consider gravity, so prime is kept by filling entire tube
+Drain needs to be at topmost part of the return line
+Filler
+Priming Port
+
+Other
+[13] Fire bricks, 4.5x9x1.25 - Stove + Door 
+Aluminum screen - tree guards
+Aluminum foil tape - 25’, greenhouse
+[4] 2x4, 8’
+[2] 1x8, 8’
+[10] 1x2 furring strips, 8’
+[2] power strip 2 pack $4
+[2] packs of 4, 3x ¾” corner braces
+5/32" x 50' Black Nylon Diamond-Braid Paracord
+Master BOM
+BOM:
+Heat Exchanger
+[2] 1”x2’ black pipe - $6
+[6] 1”x18” galvanized - $6
+[8] 1”x12” black - $4
+[8] 1”x6” black - $2
+[8] 1” couplings - $2
+[15] black elbows - $2
+[15] black street elbows - $2
+Hydronic Panel (does not include PEX tube)
+[3] ¾” brass cross - amazon
+[1] ¾” brass tee
+Taco 007 pump - amazon, $30 cheaper
+[2] 1” pipe union, galvanized - $6
+[1] 1”-¾” galv reducer bushing - $2
+[6] ¾”x1.5” brass nips- $4
+[1] ¾”x3” brass nip - $6 
+[2] ½” brass nips - $4
+[1] P+T relief valve - $12
+[2] Pressure/Temperature gauge
+[2] ¾” PEX-¾” NPT barbs
+[1] ¾” copper NPT to ¾” PEX manifold
+[1] 4-fold, ¾” manifold for ½” PEX
+[1] ¾” copper cap 
+[7] ½” PEX crimp rings
+[3] ¾” PEX crimp rings 
+[1] ¾” NPT brass plug 
+[4] ¾” - ½” reducers - $3.5
+[2] ¾” flanges
+[1] 3-port return PEX manifold
+[1] ½” plastic PEX plug
+[1] ½” PEX-½” NPT barb
+[1] ¾” brass check valve
+[2] ½” ball valve - $7
+[1] ¾” ball valve
+¾”
+¾”-½”
+¾-¾”
+¾-¾”
+¾”
+½”
+¾”

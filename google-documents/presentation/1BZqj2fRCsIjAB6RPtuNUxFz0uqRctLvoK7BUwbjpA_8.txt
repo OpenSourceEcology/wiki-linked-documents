@@ -1,0 +1,35 @@
+Title: 3D Printed Terminal Block
+Source: https://docs.google.com/presentation/d/1BZqj2fRCsIjAB6RPtuNUxFz0uqRctLvoK7BUwbjpA_8
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printed_Terminal_Block
+
+Universal Controller Light Dimmer + Welder Power Supply 1
+
+Requirements
+Uses Universal Controller for the controller part
+Uses an external power stage
+Power stage contains a 120V full bridge rectifier + transistor to handle up to 2.4 kW of power
+Specify components such that 120V AC or 240V AC can be used as the input.
+First use case implemented is a 120V AC light dimmer for incandescent lights.
+Transistor uses a heat sink
+Power stage is on a 3D Printed board with all mounting holes 3D printed for convenience, and with 3D printed terminal blocks
+This includes input power + output power for a 100A welder
+Control board is 3D printed for hanging all components. Terminal blocks as integrated into the 3D printed board, so that part cound is minimized.
+Design of Circuit Board 3D print is in FreeCAD. See more here.
+Input to power stage is is a 120V power cord from the GFCI of the Universal Controller.
+3D Printed Terminal Block design features 6 mm bolts with self-tapping hole through the plastic
+Used for power and signal wires
+Signal wires are the 22 Ga Cat 6 stranded 
+Design is such that the single Universal Controller can run 2 or more power stages as above
+Either via the same pin
+Or by using multiple pins
+Scalability can be demonstrated up to any number of power stages, for example for a 400A welder power supply (10kW)
+Arduino Mega code is required as part of this project for the 120AC light dimmer and welder power supply
+Control is done via the knob of the LCD screen. LCD shows the duty cycle and voltage calculated from the duty cycle.
+Power circuit has no feedback at this point.
+The welder power supply is an AC-input, DC welder power supply controllable for 100A from each power stage, stackable to any amperage.
+Use a DIY welding electrode holder - and produce a replicable BOM for it.
+Both design and a tested system are required.
+3D Printed terminal block with 6 mm self-tapping bolt
+Topology sample (except work here should be on a 3D printed panel)
+
+50A 1000V rectifier $2 ea

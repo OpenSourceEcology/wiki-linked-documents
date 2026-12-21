@@ -1,0 +1,451 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQbNF2sYxMO3pKsG_pGW6cananwGit2krQRTaGosvcnKQFVafShROPAIan4Q1unqYZLn2FUzxAsvu-R/pub
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_v19.10
+
+## slide 1
+Axis Orientation
+
+Design Rationale
+Orientation follows that of the 3D printer:
+
+5’
+
+4’
+
+4’6”
+
+Limit of shaft size is 5’ for 0 material waste on shafts
+
+4’8”
+
+Front
+
+3D Printer
+
+Back
+
+Y1
+
+X
+
+Cartesian Origin
+
+Control Panel
+
+Y Max Endstop
+
+X Min Endstop
+
+Y2
+
+Z1
+
+Z2
+
+X
+
+“H” determines the orientation. “H” bottom left is the Cartesian Origin.
+
+Y1
+
+Y2
+
+## slide 2
+Frame Size Considerations
+
+Design Rationale
+1. Table can handle 4’x8’ sheets of steel, which is the smallest stock sheet size that allows for industrial productivity on a small scale
+2. Make the frame the minimum size that allows for handling 4x8 sheets
+3. Considering stock 20’ long 4”x4” tubing and 1” shaft - means you get 4 pieces of 5’ long
+4. Limit of shaft length should be 5’ to use entire piece of shaft with 0 waste
+
+5’
+
+Pond Limit
+
+2” extension
+
+4’
+
+4’6”
+
+6” extension allowed on motor piece
+
+Limit of shaft size is 5’ for 0 material waste on shafts
+
+4’8”
+
+## slide 3
+Test Driven Design - Test Designs - 1
+
+Strong Points
+1. The concept of doing a 5x5 foot section is sound, and no issues are expected in mechanical design execution
+Tests - Kit Productization
+1. Problem Statement - provide products that are accessible, powerful, and can reach a wide audience
+2. Solution Statement - provide Parts Kits (requiring fabrication) and Complete Kits (just requires assembly), with industrial effectiveness for 5’x10’ and larger machines - scalable to all practical industrial needs
+3. Execution -
+3.1. When prototyping, focus on a build as would exist in an actual kit for sale
+3.2. Provide scalable kits
+3.3. Desing a minimum kit, and a finished kit
+4. Test Design - could do analysis of potential profits from kits vs finished machines to determine which fits better with goals of revenue and uptake. Possibly arrive at a different product strategy - YES! Use this for large format 3D Printer as a derivative Kit.
+Simple mount of Y axis to frame
+1. Problem Statement - mounting of carriages typically involves precise bolt patterns, which must be fabricated into the frame. Axis mounting is problematic when it relies on an exacting interface design. If using through-bolts for the Universal Axis, these must be planned prior to building the axis.
+2. Solution Statement - it is useful to use a system which allows for:
+2.1. Mounting adjustment wihle allowing uniformity of builds
+2.2. Not relying on bolts through the Universal Axis Motor or Idler pieces
+2.3. Stiffness
+2.4. Ease of disassembly, ease of packing
+2.5. Ths system should also consider packaging for shipping, such that the machine frame also becomes the machine protective case in shipping (ie, no external attachments that break easily)
+3. Suggested Execution -
+3.1. Use an external metal piece - Mounting Interface
+3.2. Use set screws or boltsto hold the axis in place, but without going through the motor or idler
+3.3. Use bolts to attach Mounting Interface to frame. Assume using ¼”x 4”x4” tubing without holes for easy replication elsewhere, such that basic kits can ship for local stock metal sourcing.
+3.4. Assume no fabrication on frame is required from the point of a Basic Kit.
+
+## slide 4
+Test Driven Design - Test Designs - 2
+
+Test - Simple mount of Y Carriage to X axis.
+1. Problem Statement: using interface pieces to attach axes adds extra elements, which should be avoided
+Tests - Gas Flow Design
+1. Test - which tube of 3- tube torch has the cutting oxygen? Is it visible on torch head?
+2. Cut in a gas solenoid on that tube
+3. Test driven design - design the Gas Flow first, prior to design of Z axis
+Tests - Height Control
+1. Spring on Z axis
+2. Build in a retractable probe
+3. Probe an entire bed using Marlin, after structure is built
+Tests - Spatter Guard
+1. Use a torch mounted guard to protect Universal Axis from spatter. This is possible on an overslung system, whereas it’s not so practical on other systems
+Tests - Large stepper drivers - YYXZ
+1. Benchtop test - use single larger driver with 2 large motors, connected with one signal split into 2
+2. Use a different
+Tests - Motor Piece -
+1. Fit of belt and motor
+Idler Piece
+1. Fit of belt, proper idler bearings
+2. Design 3D printer part around bearings to preven - inner hub and flanges
+
+6 mm bolt
+
+## slide 5
+Torch Handle
+
+Test - Si
+
+## slide 6
+Torch Handle
+
+Looks like the bottom of 3 tubes is the cutting oxygen, and top 2 tubes are oxygen and fuel gas, not mixed until the cutting head. Fat part appears to be mixing chamber
+
+Looks like 2 top tubes are oxygen and fuel. Bottom is oxygen, as the cutting handle valve leads to bottom tube
+
+Fat Part
+
+Inlet has valve only on fuel side
+
+## slide 7
+Torch Handle
+
+Link to manual.
+Link to product.
+
+## slide 8
+Positive Pressure vs Venturi Design Handle
+
+Link
+
+3 tube positive pressure torch
+
+## slide 9
+Gas Solenoid
+
+Carriage
+
+Protective Tube
+
+1” Idler
+
+Igni-tor
+
+3”
+
+3”
+
+Cutting Solenoid
+
+Oxygen Solenoid
+
+Acetylene Solenoid
+
+## slide 10
+Gas delivery parts
+
+## slide 11
+8
+
+Electronics
+
+Cunning Plan8
+
+Minebea - http://www.eminebea.com/en/product/rotary/steppingmotor/hybrid/standard/data/17pm-k.pdf
+
+## slide 12
+Scalable Torch Table Using ¼”x4”x4” Tubing - 5’x5’
+
+Concept
+1. Use 4x4 tubing - with underslung axis (underslung is required for scalability) - as simplest-to-weld option
+a. 5’4” of weld as opposed to 52’ of weld for long sides (10x less welding)
+2. Add the Universal Axes to it
+3. Use a water table that has water on top, so 2 sections can we welded together as needed
+a. Structural part of water table is below the water, to allow interconnection with flat area on top
+4. Thus the analogy to the preceding work is that the water table is simply on top, not bottom of the frame.
+5. Advantage: fully scalable, build-as-you-go design for moving up in size from 5’x5’ to 5’x10’ and larger as needed.
+
+4”x4”
+Tubing
+
+5’x5’ section of torch table
+
+Torch hung on bottom for scalability
+
+## slide 13
+Scaling Considerations
+
+Concept
+1. To extend gantry: simply weld the frame member of the second gantry section to the first one to connect the 2 gantries together. The frame is structural tubing, so this works.
+a. Replace 6’ shafts with 12’ shafts. Could weld 2 shorter shafts together, with an internal pin aligning them.
+b. Replace belt with longer belt. Could glue 2 pieces of belt together, since they come in 5 m
+2. To extend water table: simply weld the frame member of the second water table section to the first  to connect the 2 gantries together
+
+5’x5’ gantry section
+
+Removable Spacer. Could be an 8”x16” hole plate
+
+5’x5’ water table section
+
+Weld
+
+Spacer Removed so X gantry does not hit spacer
+
+5’x5’ Table
+
+5’x10’ Table
+
+## slide 14
+Scalable Torch Table Using ¼”x4”x4” Tubing - 4’x4’
+
+Concept
+1. Use 4x4 tubing - with underslung axis (underslung is required for scalability) - as simplest-to-weld option
+a. 5’4” of weld as opposed to 46’ of weld for long sides (10x less welding)
+2. Add axis to it
+3. Use a water table that has layer on top, so 2 sections can we welded together as needed
+4. Thus the analogy to the preceding work is that the water table is simply on top, not bottom of the frame.
+5. Advantage: fully scalable, build-as-you-go design for moving up in size
+
+Tubing
+
+4x4 section of torch table
+
+## slide 15
+Monolithic Structure
+
+Requirements
+1. Axes are hung on outside of frame so they are hidden behind frame and away from flame and spatter
+2. Frame is ¼”x6” ‘angle’ made from ¼”x6” flats welded into 6 faces
+3. For shipping, there are no protrusions from frame so frame acts as protection.
+
+Water bed 4” deep.
+
+6”
+
+6”
+
+6”
+
+6”
+
+5’
+
+X rides on top, horizontally
+
+Slight overhang to allow 4’ travel
+
+1” cold rolled shaft
+
+Water bed Base is ⅛” plate, 4’x4’
+
+Bolt-on, Quick- mounting axis system
+
+1/4”x2” angle reinforcement
+
+1” notch to fit 4’ wide sheets
+
+Bottom is 3”x1/8” removable angle every 9”, which is repairable by welding.
+
+1/8”x3” workpiece support angle
+
+## slide 16
+Structure Scalability - doubling or more
+
+Requirements
+1. Put 2 modules next to each other to handle 4’x8’ steel
+2. Unfortunately, mid section is in the way so this wouldn’t work as is.
+a. Would need to start with a larger frame
+b. Could use a support under this universal axis (v-groove) to allow for a simple system
+
+5’
+
+5’
+
+## slide 17
+Scalable Table
+
+Concept
+1. To have true scalability, must separate bed from gantry, and invert gantry
+2. Gantry can be lightweight, such as ¼”x3” angle for the frame
+3. Axis is on outside and bottom of the frame so it can move over entire area
+4. Unresolved: how do you connect both water beds
+
+5’
+
+5’
+
+Torch faces down
+
+5’
+
+## slide 18
+Scalable Torch Table Using ¼”x4”x4” Tubing - 4’x4’
+
+Concept
+1. Use 4x4 tubing - with underslung axis (underslung is required for scalability) - as simplest-to-weld option
+a. 5’4” of weld as opposed to 46’ of weld for long sides (10x less welding)
+2. Add axis to it
+3. Use a water table that has layer on top, so 2 sections can we welded together as needed
+4. Thus the analogy to the preceding work is that the water table is simply on top, not bottom of the frame.
+5. Advantage: fully scalable, build-as-you-go design for moving up in size
+
+Tubing
+
+4x4 section of torch table
+
+## slide 19
+Overslung X to Y Mounting
+
+Requirements
+1. Put 2 modules next to each other to handle 4’x8’ steel
+2. Issue to resolve: Universal Axis has no means to connect axes in overslung position (horizontal motor piece on top of vertical carriage piece - the situation for single X axis connection to two parallel Y axes
+
+Y carriage
+
+X motor piece
+
+Connecting plate (can be 3D printed)
+
+Y Carriage
+
+Elongated bolt holes so X axis lies on top of Y axis
+
+120 mm
+
+152 mm
+
+Extend Connecting Piece All the way to the edge of the metal plate
+
+## slide 20
+Overslung X to Y Mounting
+
+Requirements
+1. Reuses existing axis
+
+Y Carriage
+
+120 mm
+
+Use one Y axis carriage
+
+Reuse motor piece, but use Nema 23 motors instead
+
+Need to print idler pieces
+
+## slide 21
+CNC Torch Table v19.10
+
+Requirements
+1. 4x4’ working material size
+2. Includes water bed
+a. Phase 2 includes circulation pump for cutting
+b. Logic turns on pump once cut starts to prevent excessive cooling upon piercing
+3.
+4. Oxyfuel design
+5. 6” thick steel plate capacity
+6. Auto ignition
+7. Auto leveling and realtime height correction using controller
+8. Uses inductive senor for leveling; sensor retracts via 8 mm Universal Axis.
+9. Marlin controller
+10. Nema 23 425 oz in motors with 15mm belt
+11. Shipped as a finished product - design for easy assembly
+12. Runs on oxyacetylene as base model
+13. Additional version for oxyhydrogen generation
+14. Rollers are placed outside torch table to slide material onto table
+
+## slide 22
+3x3” angle for holding material
+
+Detail
+1. Little offset exists between support angle and workpiece so that there is a gap in most places between work piece and the support angle, thus allowing the support angles to last a long time.
+
+Water bed.
+
+Work piece
+
+⅛”x3” support angle
+
+offset
+
+## slide 23
+Torch Holder
+
+Detail
+1. Torch has a spatter guard to prevent spatter from hitting the X axis
+2. Y axis is already protected behind the
+
+X axis carriage
+
+Holder
+
+Torch handle
+
+## slide 24
+HF Torch Kit
+
+Detail
+1. Torch is 2-pipe at cutting tip
+2. 3-pipe makes it easier for automation when hacking.
+
+Torch Kit
+
+Torch Only
+
+Third hose here allows for easy access to cutting oxygen
+
+## slide 25
+Victor 180 Degree Torch
+
+Detail
+1. Longer going down, but that means less stable from vibration
+2. Make it closer to carriage in OSE version by using a 180 degree torch.
+
+## slide 26
+Guide on Cutting Quality
+
+Flame Cutting Handbook
+
+## slide 27
+Piercing Procedure - Very Important!
+
+Flame Cutting Handbook
+
+Means custom coding in Marlin and a g-code post-processor is needed to add the required pierce procedure.
+In 2011, I used circular motion around hole for preheat, with manual turn-on.

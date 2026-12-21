@@ -1,0 +1,257 @@
+Title: OSE FreeCAD Assembly Instructional Video Script
+Source: https://docs.google.com/presentation/d/1-7Yytun3jFrmYgG7-lhZhPifjb_ipddd2eLwQfICS64
+Linked from: https://wiki.opensourceecology.org/wiki/Roberto_Log
+
+Assembly Workflow Level 1 (slides 1-7): 
+PARTS
+MODULES
+Merge + Positional Assembly*
+MASTER CAD
+*Positional Assembly: All that matters is the position of the assembled parts or modules. We can initially use constraints but they should be deleted once they are not needed.
+Example file:
+Lyman Filament Winder Master CAD
+
+Script
+Video
+To understand the current assembly workflow we need to clarify some concepts:
+Master CAD: Is the file where all the parts and modules are merged and assembled together.
+Object: every single element shown in the tree view. There are different object types, created in different Workbenches, like part objects, drawings, meshes, annotations, EPAs. Keep in mind that part objects can be combined in infinite ways and they often have a particular hierarchy and dependency relations.
+Part: the smaller useful unit that will be imported to the Master CAD. It is usually composed of visible and hidden objects. It is often identified because it represents a component that can be purchased or fabricated.
+Module: a combination of parts that compose a subsystem and can be assembled separately. The single parts that compose a module remain separable, unless we don't want it. For example, when assembling the Power Cube in other machines like the Tractor, it will be merged as a single object, not as a separable module.
+Editable CAD File:It means that we can open the file and change its features, like length, width, height, placement, holes (size and position), etc. Features can be changed in the Properties window, and also by editing underlying sketches.
+Positional Assembly: All that matters is the position of the assembled parts or modules. We can initially use constraints but they should be deleted once they are not needed.
+Placement button: It is a feature available in the property panel that activates when movable objects are selected. It allows to move one or more objects by using coordinates and rotation angles. It is important since we are doing a positional assembly, and by using the Placement button we can easily move parts and modules to the wanted position in the assembly.
+Show examples
+
+Script
+Video
+Q1. How to move parts or modules using the Placement button in the property panel?
+Download and open a file like the Lyman Filament Winder Master CAD
+Select the part to move. If you want to move a module, select each part of the module, do not select folders.
+Go to property panel-> click on the Placement button (the one with 3 dots). Sometimes the placement button is not available, this can be solved by deleting the underlying objects, and/or converting the shape to solid in Part WB. In very rare cases the part should be redone.
+Mark the option: “Apply incremental changes to object placement”. It allows to click on Apply and save the new placement, returning the changed values to zero, so you can add more changes.
+Change the Translation and Rotation values to move and rotate the selected objects. Use the Center values to change the rotation axis.
+Click on the Apply button and add more changes if needed.
+Once you get the wanted placement, Click on Apply, and OK.
+Show examples
+
+Script
+Video
+Q2. How to assemble single parts to compose a module?
+Download one or more parts from the Parts Library.
+Open FreeCAD and create a new empty document.
+Merge one part and delete all the hidden objects needed to build the part, like sketches, constraints, pockets, cuts, etc. If you still have more than one visible object for the part go to Part WB, select the part objects and make compound, then expand the compound object and delete the hidden objects. The goal here is to bring the merged part to its minimum expression, leaving one single object in the tree view.
+Make sure the Placement button in the property panel is available for the merged part. If it is not, this can be solved by deleting the underlying objects, and/or converting the shape to solid in Part WB. In very rare cases the part should be redone.
+Repeat 3-4 to merge more parts.
+Go to Assembly2 WB and start assembling parts using the needed constraints. (See FreeCAD 101 Tutorial 2). Remember you can always use the Placement button to move the parts to the proper assembly position.
+Keep working this way until the module is completely assembled. If the module has many parts and you start getting constraint conflicts, you can delete some constraints to be able to assemble more parts.
+Once the module is completely assembled, delete all the constraints.
+Save and upload the module to the Wiki.
+Show examples
+
+Script
+Video
+To assemble more parts after deleting all the constraints, download the module, and the parts to assemble from the Parts Library.
+Open the module and verify that it satisfies these 3 conditions: one object per part, no constraints, the whole module can be moved by using the Placement button in the property panel. If something’s wrong, see steps 3-4 and try to fix it.
+Go to Part WB, select all the assembled parts and Make compound. To select faster, pick the first element and press the Shift key while selecting the last one, you can add or remove single elements from the selection by pressing the Ctrl key while selecting them. Do not select folders.
+Merge more parts. See steps 3-5.
+Save the file, so you can go back to this point if something’s wrong later.
+Assemble merged parts. See steps 6-7.
+Important: Make sure the compound assembly does not move while constraining or assembling new parts. To do this, when constraining, select firstly the plane or circular edge of the compound assembly and secondly the part’s face or edge. Do not move the compound assembly with the Placement button either. If it is moved during the assembly process, the single parts will return to their original position once the compound object is deleted.
+Delete the compound assembly, so the single parts are visible again.
+Verify the assembly is OK. If it is not, open the file saved at step 14 and repeat steps 15-17.
+Save and upload the file to the Wiki.
+Show examples
+
+Script
+Video
+To start a Master CAD for the current project, download one or more modules or parts from the Parts Library.
+Open any module. If there are only parts, follow steps 2-9 and start the Master CAD as if it were a module.
+Verify it satisfies these 3 conditions: one object per part, no constraints, the whole module can be moved by using the Placement button in the property panel. If something’s wrong, see steps 3-4 and try to fix it.
+Create a new folder, rename it to the module name, drag and drop the module parts into it.
+Merge more modules if needed and repeat steps 22-23.
+Merge more parts if needed. (see steps 3-5)
+Save the file, so you can go back to this point if something’s wrong later.
+Assemble parts by following steps 6-7, and assemble modules by using Placement button, see Q1.
+Save and upload the Master CAD to the Wiki.
+To edit a single part, Download the editable CAD file for the part you want to edit from the Parts Library.
+Open the file and modify it. Remember to keep it editable.
+Save the file and upload a new version of the part to the wiki. Remember to use the link: “upload a new version of this file” available in the original file wiki page, and also to put comments about the changes that you did.
+Follow steps 10-19 to update the modules and the Master CAD if needed.
+Show examples
+
+Script
+Video
+Q3. How to edit a single part?
+Download the editable CAD file for the part you want to edit from the Parts Library.
+Open the file and modify it. Remember to keep it editable.
+Save the file and upload a new version of the part to the wiki. Remember to use the link: “upload a new version of this file” available in the original file wiki page, and to put comments about the changes that you did.
+Follow Q3 to update the modules and the Master CAD if needed.
+
+Assembly Workflow Level 2*: 
+MASTER CAD
+PARTS
+Assembly2 import
+Some parts compose modules
+Assemble the whole machine
+Quick video to show this
+Video Script
+Example File
+IMPORTED PARTS
+MODULES + PARTS
+FINAL ASSEMBLY
+*This workflow should be developed when we are able to import constrained Modules into the Master CAD. At this moment, It is still useful for one person working at a time.
+
+Step by step (last update 08/24/2017) Test File
+Import all the needed Parts using the Assembly2 WB Import tool.
+Verify there are no parts with the “Fixed Position” property set to true.
+Verify there are Zero DOF.
+Add a single constraint between one Unassembled Part (not fully constrained) and one Assembled Part (fully constrained).
+Lock rotation (only circular constraint) and adjust Offset property if needed.
+Select the Assembled Part and set “Fixed Position” property to True, and then to False again.
+Repeat 4->6 until the Unassembled Part becomes fully constrained.
+Repeat all, until all the parts are assembled.
+
+Script
+Video
+To understand the current assembly workflow we need to clarify some concepts:
+Master CAD: Is the file where all the parts and modules are imported and assembled.
+Object: every single element showed in the tree view. There are different object types, created in different Workbenches, like part objects, drawings, meshes, annotations, EPAs. Keep in mind that part objects can be combined in infinite ways and they often have a particular hierarchy and dependency relations.
+Part: the smaller useful unit that will be imported to the Master CAD. It is usually composed by visible and hidden objects. It is often identified because it represents a component that can be purchased or fabricated.
+Module: a combination of parts that compose a subsystem and can be assembled separately. A module could be a single object in 2 cases: when it represents another machine been imported, like the Power Cube in the Tractor, and when it represents a repeated module, like the arms in the CEB Press.
+Editable CAD File:It means that we can open the file and change its features, like length, width, height, placement, holes (size and position), etc. Features can be changed in the Properties window, and also by editing underlying sketches.
+Show examples
+
+Script
+Video
+Degrees of Freedom (DOF): Here it refers to the unconstrained parts movements along the three-dimensional space and rotation axis. For example, a cube with 2 plane constraints for the x and y axis, will have 1 DOF, because it still can be freely moved along the z axis. In the case of circular constraints, like those used to assemble bolts and nuts, they have one extra DOF: the rotation axis. Hence to fully constrain a washer, besides the circular constraint we have to lock its rotation with the Lock Rotation option in the property panel of the circular constraint object.
+Offset: Sometimes we need to consider a fixed distance between the planes or circular edges that we are constraining. In these cases we use the Offset option available in the property panel of each plane or circular constraint.
+Show examples
+
+Script
+Video
+How to start a Master CAD for the current project?
+Download one or more parts from the Parts Library.
+Open FreeCAD and create a new empty document.
+Go to Assembly2 WB.
+Import the parts using the proper tool. If any part has more than one visible object, the part CAD file will open automatically and you should fix it. To do this, hide everything that it’s not needed, go to Part WB and fuse or make compound the remaining objects. Save and import the part again.
+Save and upload the Master CAD to the Wiki.
+How to add more parts to the Master CAD?
+Download the latest version of the Master CAD.
+Download one or more parts from the Parts Library.
+Open the Master CAD and go to Assembly2 WB.
+Import the parts using the proper tool.
+Save and upload the new version of the Master CAD to the Wiki.
+
+Script
+Video
+How to edit a part in the Master CAD?
+Download the latest version of the Master CAD.
+Download the editable CAD file of the part to edit.
+Open the Master CAD and go to Assembly2 WB.
+Select the part to edit.
+Change the source File path to the downloaded CAD file in the property panel.
+Right click on the part -> Assembly2 -> edit. It should open the part CAD file.
+Edit the part and save.
+In the Master CAD, use the indicated tool to update imported parts.
+Save and upload new versions for both, the Master CAD and the edited part.
+How to update a part in the Master CAD? (the part is already edited)
+Download the latest version of the Master CAD.
+Download the CAD file of the updated part.
+Open the Master CAD and go to Assembly2 WB.
+Select the part to update.
+Change the source File path to the downloaded CAD file in the property panel.
+In the Master CAD, use the indicated tool to update imported parts.
+Save and upload the new version of the Master CAD to the Wiki.
+
+Script
+Video
+How to start assembling parts within the Master CAD?
+Download the latest version of the Master CAD.
+Open the File and go to Assembly2 WB.
+Verify there are no parts with the “Fixed Position” property set to true.
+Verify there are Zero DOF.
+Add a single constraint between one Unassembled Part (not fully constrained) and one Assembled Part (fully constrained).
+Lock rotation (only circular constraint) and adjust Offset property if needed.
+Select the Assembled Part and set “Fixed Position” property to True, and then to False again.
+Repeat 4->6 until the Unassembled Part becomes fully constrained.
+Repeat all, until all the parts are assembled.
+
+
+Script
+Video
+How to assemble more parts within the Master CAD?
+Download the latest version of the Master CAD.
+Verify that all the parts have the “Fixed Position” property set to false. To do this select each part in the tree view and check out its Fixed Position property in the property panel.
+Verify there are Zero DOF using the indicated tool. 
+If there are more than Zero DOF, you will have to constrain them before assembling more parts. To do this, follow the next steps for those under constrained parts. You can animate DOF by clicking on the indicated buttons.
+Add a single constraint between one Unassembled Part (not fully constrained) and one Assembled Part (fully constrained).
+Lock rotation (only circular constraint) and adjust Offset property if needed.
+Select the Assembled Part and set “Fixed Position” property to True, and then to False again.
+Repeat 4->6 until the Unassembled Part becomes fully constrained.
+Repeat all, until all the parts are assembled.
+
+
+Supposed scenario (developer point of view): 
+It is our turn to edit the Master CAD.
+We already have the Assembly2 WB installed in FreeCAD.
+We have these 2 files in our computer: 
+Editable Parts (CAD files) ready to be imported to the Master CAD
+Master CAD. 
+We know how to assemble each Part, its position and orientation with respect the other parts.
+Ready CAD-file criteria:
+Ideally the file is fully editable.
+There is only one visible object (if there are 2 or more visible objects, hide everything that it’s not needed, and fuse or compound the remaining objects in Part WB). Plz leave any other parts (like sketches) that were used to create the design but make them INVISIBLE
+The file represents only one part of the machine (not a module). Unless we are working on a higher level of assembly. For example: the Power Cube in the Tractor. In this case, when we are assembling the Tractor, the Power Cube is imported as a MuxedAssembly object, in other words, as a module.
+Initial considerations: 
+
+Glossary
+Object: Every single element showed in the tree view. There are different object types, created in different Workbenches, like parts objects, drawings, meshes, annotations, EPAs. Commonly used examples: Cubes, Cylinders, Cones (aka primitives), Sketches, Drawings, Pads, Pockets, Cuts, Compounds, Fusions, constraints, MuxedAssemblies, etc. See this link for more details about Part objects. Keep in mind that part objects can be combined in infinite ways and they often have a particular hierarchy and dependency relations.
+Editable CAD File: It means that we can open the file and change its features, like length, width, height, placement, holes (size and position), etc. Features can be changed in the Properties window, and also by editing underlying sketches. Constraints can be modified.
+
+
+
+
+Go to the Wiki and download the needed files to proceed with the assemble: CAD file for the parts to add and Master CAD.
+Open the Master CAD 
+Go to Assembly2 WB
+Import the CAD file of the Part that has to be imported. (Do not use the File/Import) 
+All the imported Parts have to have the “Fixed Position” property to False, except the unique main structural Part. In the case of the Power Cube, this should be the frame. 
+Apply the constraints against the frame. If the frame is not present, or you are not sure of how to apply contraints plz leave the file unconstrained next to the rest assembly so someone else can do it for you.
+Press the “Play” button (Animate degrees of Freedom), and “Animate all”. If the list is empty then the Part is fully constrained. If not, the animations will help you figure out where to contraint more.
+Press the      (check assembly for part overlap) to ensure that there is not unwanted interference between the Parts
+Save the file.
+Upload the new version of the Master CAD to the Wiki.
+Use the project mailing list to communicate the team that the Master CAD was updated.
+Steps (only assembly process)
+
+Apendix or maybe another video?
+How to edit a part in the Masted CAD.
+How to arrange modules using the muxed assembly tool. I put this because it seems to me that Marcin was interested in both posibilities, a Master CAD with single parts and with modules-roberto
+In general, show the available features in Assembly2 WB.
+Explain in this video how a part is inserted into Master CAD. What if the file is so changed that Assembly2 is no longer able to replace an old part properly? Does this ever happen? Yes. If the file is changed by a lot -like the faces that were used in a constraint do not exist anymore-, just remove all the contraints that apply to this item, and reconstrain it. Please explain this case. For example, what if you put a completely different file into a part - what happens then? I am not clear about what the limits of part updating are. In order to delete any assemblies that apply to a part, while the Assembly2 WB is active right click on the object, then “delete all contraints”. 
+Explain the directory structure best practice. Is it that we have a single Zip folder with all the files, and then FreeCAD Master File can find the supporting files? How do you address the case when you just have one file that you changed, and it’s not in the Master Zip folder. Discuss how to set the proper directory so the part can be imported properly. The best way that I have find is to put all the parts in the same folder as the Master Cad. Or even better if there are a lot of parts, organized in subfolders, but still under the folder where the Master Cad file is. The WB searches on its one for any subfolders and prompts you to replace the path if it cannot find it.I do not like the Zip file approach even though I used it. The negative is that whenever each change is happening someone has to update the whole zip file and upload it to the wiki. Wasteful and time consuming process. There must be a better way, where someone can just download all the files in that directory, but still able to upload one file only. In general I would like to see how the git works but maybe we are not ready for that. Since each one developer will edit only a few parts, maybe a better way is to just use the wiki the way the I use it now. Look here  and here. Each one part is uploaded, with at least one picture
+Discuss difference between Merge, Import, Assembly 2 Import, Assembly 2 Mux, etc. There is a bunch of related functions - and Merge and Import are not usefull to a assembly. I do not know what you see in Assembly 2 Mux. I think this is there just to make all the objects one,  so you can import it to a drawing. I have not find any other use for that function. IT has to be clear that in an assembly ony the Assemby 2 WB/Import function is used.
+The proper way to assemble items is a big chapter. We have to make some standards. 
+To contraint mostly to major parts which are unlikely to change -like the frame of the Power Cube-.
+Contraint 3 faces for plane contraints. (Very rare occasions need contraints of face to vertex).
+Where there are holes its a lot easier to use circular contraint , as only one contraint is used. Make sure they press the “setlock rotation” after each one. 
+The “setlock rotation” and the “flip the direction of the last contraint added” apply ONLY to the last contraint they set. If they want to change these attributes of a previous contraint they have to select that contraint at the property window, and change the value below there
+Beginners should press the “animation” button after each part they contraint so to double check they have no Degrees of Freedom.
+The “check assembly for part overlap” should be used, to make sure nothing overlaps! (thats one reason why we CAD!)
+If they have no clear view in order to select the elements for a contraint they can move the item using the “move part”
+If they want to move out of the way something that it is already contrained they can move it with the same tool. Pressing the “rubik’s cube” icon (“solve the assemblycontraints”) will restore its position.
+Do not try to use multiple contraints. It will pop error message. In that case select “Yes, to delete” the last contraint that didnot work.
+They can review some contraints by right click on the item. When the Assembly 2WB is active, there is an extra menu on the right click. It has very useful commands.
+There is one bug. If they try to “flip the rotation” of an contraint that has unset that field, it will crash when you try to add another contraint. SAVE your work! :)
+One all contraint types but more useful on circular contraints: There is a “offset” value at the “property window” it is very useful and used very often (like to offset the pulley location on the motor shaft)
+If there is a circular contraint, prefer that than the plane contraint. It is a lot faster.
+Do not try to put 2 circular contraints on a part. Most often it will not work
+I never use the “axial” contraint. I have not found it useful yet, but I see that other people use it. Maybe there is something else that I do not know. I always find easier to use the circular.
+
+
+Hierarchy
+
+Parts are the smaller useful units that will be imported to the design. By useful I mean, that this part can serve as a placeholder or is needed to be machine cut or bought individually. What is not a part: Things that play none- or insignificant role. Like the bolt inside the pulley on the D3D stepper motor. This bolt comes with the pulley. There is no need to make a separate part file for the bolt unless we need to make a animation of how this bolt is screwed, or unless we buy that separate. Any 3D printed object that have designed with multiple parts fused or compounded still is one individual part. Parts are the only place where design happens. 
+Modules are a combination of parts. They are useful when some parts are combined together repeatedly. For example the Rod holders modules of the CEB press are used 4 times in that design. Each module consists of 4 bolts, 2 metal plates, 2 printed parts. Without the module approach, the designer should have to assemble all these parts 4 times.Another example of a module can be the Power Cube/Tractor. In the Tractor “Master CAD”, the “Master CAD” file of the Power Cube will be imported as a module, instead of reassemble every part from the begining.The modules have to be made only from imported Parts.
+Master CAD is the Final file that has all the details, and all the parts. One file. All its contents are imported by the Assembly2 WB/Import

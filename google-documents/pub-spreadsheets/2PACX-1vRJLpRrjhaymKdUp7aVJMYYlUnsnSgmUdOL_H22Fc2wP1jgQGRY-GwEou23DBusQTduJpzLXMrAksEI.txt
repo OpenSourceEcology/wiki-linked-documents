@@ -1,0 +1,64 @@
+Title: Recyclebot BOM
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vRJLpRrjhaymKdUp7aVJMYYlUnsnSgmUdOL_H22Fc2wP1jgQGRY-GwEou23DBusQTduJpzLXMrAksEI/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Recyclebot
+
+## sheet: Sheet1
+QUANTITY NEEDED	ITEM DESCRIPTION	ORDERING LINK 1	2.0	3.0	4.0	5.0	PRICE EA 1	2.0	3.0	4.0	5.0	SUPPLIER SHIPPING	2.0	3.0	4.0	5.0	MOQ SUPPLIER	SUPPLIER PRICE	USAGE PRICE	LEAD TIMES	PREFERRED VENDORS	PREFERRED PART #	WEIGHT EACH (lb)	WEIGHT TOTAL	NOTES
+1.0	Nema 23 15:1 Geared Down Motor	https://www.omc-stepperonline.com/geared-stepper-motor/nema-23-stepper-motor-bipolar-l56mm-w-gear-raio-151-planetary-gearbox-23hs22-2804s-pg15.html	https://www.ebay.com/itm/US-Ship-15-1-Planetary-Gearbox-Nema-23-Stepper-Motor-DIY-CNC-Mill-Lathe-Router/331600666079?epid=1744306641&hash=item4d34f09ddf%3Ag%3Ax94AAOSwzpFa79ya&_sacat=0&_nkw=15%3A1+Planetary+Gearbox+Nema+23+Stepper+Motor+&_from=R40&rt=nc&_trksid=m570.l1313				68.76					11.12
+Part	Description	Qty	Unit Cost	Total Cost	Notes	Link or Example
+Wood (Frame)	2"X8"X4'	1.0	5.0	5.0	Any 8" wide board	http://www.homedepot.com/p/2-in-x-8-in-x-8-ft-2-Prime-Pressure-Treated-Pine-Board-2411253/100017136
+Extrusion Screw	5/8" OD X 17" Ship Auger (Dewalt brand)	1.0	18.56	18.56		https://www.amazon.com/DEWALT-DW1681-8-Inch-17-Inch-Auger/dp/B00004RGZC
+Barrel	1/2 NPT Nipple (6" Length) (Seamless) Threaded both ends	1.0	19.29	19.29		https://fastfittings.com/products/1-2-npt-sch-80-seamless-stainless-steel-304-nipple?variant=24344697222	https://www.mcmaster.com/#4830k178/=1dvx7gy	https://www.amazon.com/Stainless-Fitting-Nipple-Schedule-Welded/dp/B003JQJQM0/ref=sr_1_6?s=industrial&ie=UTF8&qid=1532646145&sr=1-6&keywords=1%2F2%22%2Bnipple%2Bstainless&th=1	https://www.jmesales.com/smith-cooper-schedule-40-welded-316l-stainless-steel-pipe-nipples/?gclid=EAIaIQobChMI3bDYovC93AIVAi5pCh2MbwCREAQYAyABEgIKR_D_BwE	https://www.amazon.com/Stainless-Fitting-Nipple-Schedule-Welded/dp/B003JQJQNE/ref=pd_sbs_328_14?_encoding=UTF8&pd_rd_i=B003JQJQM0&pd_rd_r=18e48975-9128-11e8-bdf3-a194229cc61a&pd_rd_w=7P5wA&pd_rd_wg=uvMk7&pf_rd_i=desktop-dp-sims&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=8702255303818932494&pf_rd_r=K3ZW30FS1BQG862FTBAG&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&refRID=K3ZW30FS1BQG862FTBAG&th=1
+Motor Mount/Barrel Mount	3339_0 - Stepper Mounting Bracket (NEMA 23)	2.0	4.0	8.0		http://www.phidgets.com/products.php?product_id=3339
+Nozzle	1/2 NPT Cap High Pressure	1.0	2.55	2.55		https://www.mcmaster.com/#50785k164/=wjug3t
+Heat Sink/Barrel Mount	1/2 in. Galvanized Malleable Iron Floor Flange	1.0	2.74	2.74	Need a ~66.5mm Diameter Bolt pattern	http://www.essentialhardware.com/world-wide-sourcing-27-12g-galvanized-malleable-floor-flange-12-207587.html?utm_campaign=google&utm_source=google&utm_medium=cpc&gclid=CJqfp7ntxdICFQoKaQod4d8BzA
+Barrel Insulation	1" Thick, 7/8" Insulation ID, 3' Length High Temp Insulation	1.0	6.4	6.4		https://www.mcmaster.com/#5556k31/=ww86uo
+Kapton Tape	36 yds Length x 1/2" Width Polyimide Tape	1.0	7.42	7.42		https://www.amazon.com/Heat-Temperature-Resistant-Adhesive-Electric/dp/B00W3FAFP0/ref=sr_1_8_a_it?ie=UTF8&qid=1532366139&sr=8-8&keywords=kapton+tape+1%2F2%22
+Aluminum Cooling Trough	1"X1", 90 deg, .125" thick, 1 ft length	1.0	2.59	2.59		https://www.mcmaster.com/#8982k4/=18c4kdv
+Caster Bearings 10 pack	3/8" ID X 7/8" X 9/32" OD Caster Bearings	1.0	17.15	17.15		https://www.amazon.com/Sealed-Bearing-Miniature-Bearings-VXB/dp/B002BBGTM4/ref=sr_1_1?s=industrial&ie=UTF8&qid=1488664955&sr=1-1&refinements=p_item_diameter_string-bin%3A7%2F8+inches%2Cp_bore_diameter_derived-vebin%3A0.375+inches
+35A Urethane Drive Rollers	35A Abrasion-Resistant Drive Rollers for shaft dia 3/8"	2.0	22.78	45.56		https://www.fixtureworks.net/store/pc/Solid-Roller-3-8-in-Shaft-Drive-35-Dur-Urethane-1-50-in-Dia-X-1-25-in-Wide-p112651.htm	https://www.amazon.com/Speedball-Deluxe-Soft-Rubber-Brayer/dp/B001KWAXUO/ref=asc_df_B001KWAXUO/?tag=hyprod-20&linkCode=df0&hvadid=167127050878&hvpos=1o5&hvnetw=g&hvrand=8144742864883069933&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9023315&hvtargid=pla-313451831213&psc=1	https://www.mcmaster.com/#1241n21/=1dvxry4
+Compression Spring	1" Long, fits M5 bolt, Spring Box of 12	1.0	7.26	7.26		https://www.mcmaster.com/#9657k39/=177984b
+Threaded Rod	3/8"-16 X 3' OD (Yellow)	1.0	3.15	3.15		https://www.mcmaster.com/#98957a635/=16nlt9j
+Smooth Rod	3/8" OD X 36" (Yellow)	1.0	1.38	1.38		https://www.mcmaster.com/#97015k75/=16nlwxu
+3/8"-16 Regular Hex Nut	Box of 100	1.0	4.58	4.58		https://www.mcmaster.com/#90490a031/=16mn96e
+M3 Hex Nut	Box of 100	1.0	0.88	0.88		https://www.mcmaster.com/#90592a085/=16mnrjv
+M4 Hex Nut	Box of 100	1.0	1.32	1.32		https://www.mcmaster.com/#90592a090/=16mnsgf
+M5 Hex Nut Regular	Box of 100	1.0	1.76	1.76		https://www.mcmaster.com/#90592a095/=16mnutw
+M5 Washer	Box of 100	1.0	2.19	2.19		https://www.mcmaster.com/#91166a240/=173o830
+M2 Nuts	Box of 100	1.0	1.08	1.08		https://www.mcmaster.com/#90592a004/=1bq9yq7
+M3 Heat Inserts	Box of 100	1.0	12.3	12.3		https://www.mcmaster.com/#94180a331/=16mo6cn
+M2 X 10 Screw	Box of 100	1.0	11.0	11.0		https://www.mcmaster.com/#91290a017/=18c4yrm
+M3 X 10 Screw	Box of 100	1.0	5.43	5.43		https://www.mcmaster.com/#91290a115/=18c50f2
+M3 X 16 Screw	Box of 100	1.0	8.44	8.44		https://www.mcmaster.com/#91290a120/=18c5181
+M4 X 25 Screw	Box of 25	1.0	2.83	2.83		https://www.mcmaster.com/#91274a122/=16mjmn4
+M5 X12 Screw	Box of 25	1.0	4.33	4.33		https://www.mcmaster.com/#91274a127/=16mjoa8
+M5 X 25 Screw	Box of 25	1.0	5.9	5.9		https://www.mcmaster.com/#91274a133/=18c4oth
+M5 X 65 Screw	Box of 25	1.0	7.96	7.96		https://www.mcmaster.com/#91280a249/=16mj9sj
+#6X1" Screw	Box of 100	1.0	5.6	5.6	Pan head	https://www.mcmaster.com/#90190a153/=16noywh
+Rubber Bands	Bag of Misc Sizes	1.0	4.24	4.24		https://www.amazon.com/gp/product/B000783OPI/ref=s9_acsd_top_hd_bw_b4UBM_c_x_1_w?pf_rd_m=ATVPDKIKX0DER&pf_rd_s=merchandised-search-3&pf_rd_r=1BP69ARY507CK3RY9XMQ&pf_rd_t=101&pf_rd_p=9c868288-144d-561a-80a6-472f39665505&pf_rd_i=1069336
+Recycled 2 Liter Bottle (Hopper)	Bottom Cut off	1.0	0.0	0.0
+PLA Filament	1kg Spool PLA	2.0	22.99	45.98		https://www.amazon.com/HATCHBOX-3D-Filament-Dimensional-Accuracy/dp/B00J0ECR5I
+Total				276.91
+Part	Description	Qty	Unit Cost	Total Cost	Link or Example
+Power Supply	12VDC 12.5A Power Supply	1.0	18.96	18.96	https://www.amazon.com/eTopxizu-Universal-Regulated-Switching-Computer/dp/B00D7CWSCG/ref=pd_bxgy_328_3?_encoding=UTF8&pd_rd_i=B00D7CWSCG&pd_rd_r=C78XDARCCVW05V2YYBCM&pd_rd_w=8PDyS&pd_rd_wg=XXgdq&psc=1&refRID=C78XDARCCVW05V2YYBCM
+Arduino Mega 2560		1.0	13.99	13.99	https://www.amazon.com/OSOYOO-MEGA2560-Control-ATMEGA2560-16AU-Compatible/dp/B00PD92EJ8/ref=pd_sbs_147_2?_encoding=UTF8&pd_rd_i=B00PD92EJ8&pd_rd_r=DKHZ7KA1X3KETF0N4W8W&pd_rd_w=XSRnK&pd_rd_wg=QwNiE&psc=1&refRID=DKHZ7KA1X3KETF0N4W8W
+Ramps 1.4 - pre-soldered		1.0	7.68	7.68	https://www.amazon.com/HiLetgo-Control-Printer-Support-Arduino/dp/B06XZ46PDJ/ref=sr_1_1_sspa?s=industrial&ie=UTF8&qid=1532366549&sr=1-1-spons&keywords=ramps+1.4&psc=1
+LCD Screen	LCD 20x4 + extras - white on blue	1.0	14.99	14.99	https://vetco.net/products/20x4-character-lcd-display?gclid=CNCrpdjyxdICFY-BaQodHecB0w
+Clickable Rotary Encoder	Flatted shaft push switch Rotary Encoder	1.0	2.0	2.0	http://www.mouser.com/ProductDetail/Bourns/PEC11L-4220F-S0015/?qs=sGAEpiMZZMvy8cVzszrmRy%2faZiz8mNlh4pjyeYbKNUw%3d
+50mm CPU Fan		4.0	6.99	27.96	https://www.newegg.com/Product/Product.aspx?Item=N82E16835119100&ignorebbr=1&cm_re=50mm_Case_Fan-_-35-119-100-_-Product
+Auger Motor	NEMA 23 stepper motor with 15:1 gearbox	1.0	55.65	55.65	http://www.omc-stepperonline.com/gear-ratio-151-planetary-gearbox-nema-23-geared-stepper-motor-23hs222804spg15-p-146.html
+12V DC Motor	50 RPM Output at Gearbox	3.0	14.99	44.97	https://www.amazon.com/dp/B01KTYOXFY/ref=twister_B07DK496WY?th=1
+Speed Controller	PWM Adjustable and Reversible	3.0	8.87	26.61	https://www.amazon.com/uniquegoods-Controller-Adjustable-Reversible-1203BB/dp/B00RYRXFW2/ref=pd_rhf_dp_s_cp_0_4?_encoding=UTF8&pd_rd_i=B00RYRXFW2&pd_rd_r=5159Q8EWQM40D6CWP3YE&pd_rd_w=QpxOf&pd_rd_wg=k40Qy&psc=1&refRID=5159Q8EWQM40D6CWP3YE
+20' Heater Coil	Nichrome 60 Wire (5') 8 Ohm/ft NOTE: Specify that you need continuous length	4.0	3.5	14.0	https://ultimachine.com/collections/electronics/products/31-awg-nichrome-wire	https://www.amazon.com/gp/product/B07D5KMV12/ref=ox_sc_act_title_1?smid=A2OD5P2AJBKEEO&psc=1
+Heat Controller	Comes with Thermocouple and Relay Needed	1.0	31.99	31.99	https://www.amazon.com/dp/B00RMDZVNO?psc=1
+Female-Female Jumper Wires	40 X 6"	1.0	3.95	3.95	https://www.adafruit.com/product/266	https://www.amazon.com/HiLetgo-Breadboard-Prototype-Assortment-Raspberry/dp/B077X7MKHN/ref=sr_1_17?ie=UTF8&qid=1532369010&sr=8-17&keywords=female-female+jumper+wires
+Filament Diameter Sensor	Mulier Light Sensor	1.0	57.0	57.0	http://objectswithintelligence.weebly.com/store.html
+AC Power Cable	6' 3 prong extension cord	1.0	6.0	6.0	https://www.walmart.com/ip/Micro-Connectors-6-3-Prong-Laptop-AC-Power-Cord-Polarized/27335846
+Emergency Stop Switch	Press to cut power	1.0	10.69	10.69	https://www.amazon.com/Baomain-Emergency-Button-Weatherproof-Pushbutton/dp/B00NTT91Y0/ref=sr_1_4?ie=UTF8&qid=1519064443&sr=8-4&keywords=emergency+stop+button
+Switch	SPDT 3P Rocker Switch	2.0	6.26	12.52	https://www.amazon.com/dp/B0718X3XG5/ref=twister_B0713T84DG?_encoding=UTF8&th=1
+Wire Split-Loom Tubing	20 ft Coil	1.0	5.95	5.95	https://www.amazon.com/Support-Split-Flexible-Tubing-Conduit/dp/B00U8L9ZPW/ref=pd_lpo_263_lp_t_3?_encoding=UTF8&psc=1&refRID=FR97P9DSTKMCATB3N29S	https://www.amazon.com/gp/product/B00N024GCI/ref=ox_sc_act_title_1?smid=A3JV2WX8IXDD3A&psc=1
+Cable Ties	150 Piece Black 8" Cable Tie Pack	1.0	6.49	6.59	https://www.amazon.com/Ties-Premium-Strong-Strength-Resistant/dp/B00VGYZRWK/ref=pd_lpo_vtph_60_tr_t_3?_encoding=UTF8&psc=1&refRID=42WFE4KDD7GMXXA7DZW2	https://www.amazon.com/Cambridge-Zipits-Cable-Standard-Black/dp/B0747YF53Q/ref=sr_1_1_sspa?s=hi&ie=UTF8&qid=1532369532&sr=1-1-spons&keywords=8%22+cable+ties&psc=1
+Heat Shrink Tubing	Misc Pack	1.0	7.99	7.99	https://www.amazon.com/gp/product/B008WWC6FU/ref=s9_acsd_top_hd_bw_blQPPf_c_x_1_w?pf_rd_m=ATVPDKIKX0DER&pf_rd_s=merchandised-search-3&pf_rd_r=N2MMVKYS7RQS3RM56RHT&pf_rd_t=101&pf_rd_p=27946f43-963c-5f78-8d5b-3c8005a0e4bc&pf_rd_i=700782011
+Wire	Hookup wire box	1.0	17.09	17.09	https://www.amazon.com/dp/B01LH1FQJ0/ref=pd_sim_328_6?_encoding=UTF8&psc=1&refRID=10T8FGHMR2R970FXE8R8	https://www.amazon.com/gp/product/B000HACYOS/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
+Traverse Switch	DPDT Slider Switch (R13-602B)	1.0	2.74	2.74	https://www.mouser.com/ProductDetail/Shin-Chin/R13-602B-05?qs=sGAEpiMZZMtUpMOmSPzkH6JnchkQ1e2S
+		Total		394.12

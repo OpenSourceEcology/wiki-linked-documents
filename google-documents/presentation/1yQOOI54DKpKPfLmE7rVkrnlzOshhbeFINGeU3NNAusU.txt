@@ -1,0 +1,195 @@
+Title: D3D LAI Design Sprint
+Source: https://docs.google.com/presentation/d/1yQOOI54DKpKPfLmE7rVkrnlzOshhbeFINGeU3NNAusU
+Linked from: https://wiki.opensourceecology.org/wiki/August_2017; https://wiki.opensourceecology.org/wiki/Language_Agnostic_Instructionals_Design_Sprint
+
+Language Agnostic Instructionals (LAIs) 
+
+Approach:
+See LAI instructional
+Assumes parts are available and cut to size
+Use Google Presentation for editability
+Don’t worry if your artistic capacity is not good - this can be edited later
+Critical part is to extract the nice visuals from FreeCAD
+See Video Playlist for reference
+Isometri view doeses not have perspective view, but only orthographic view, but that is ok.
+Files - modules, final assembly, Emmanouil
+
+Work Breakdown 
+
+Axis - a la Laszlo 
+Belt Tension
+Axis Fitting To Frame - x,y,y, z, frame, heated bed - has the end stops attached
+Final Assembly Order - extruder, cable chain, controller, power supply
+Extruder + Wiring
+Heat Bed + Support
+Cable Chain
+Power Supply - up to green connector
+Controller
+Controller Wiring - needs CAD for RAMPS with connectors
+Josh
+Abe
+Jose
+Roberto
+Israel
+
+D3D Final Assembly - Orientation
+See Workshop Announcement.
+
+Y1 motor is at Left Back Side, Y2 motor is at
+Right Back side
+Front
+Back
+Right
+Left
+Y2
+Y1
+Z Motor is at the bottom
+Z Motor is at the bottom
+Defined by location of Z axis
+Belt peg on top on Y
+Peg on bottom on X
+Peg on right on Z
+
+1 .Axis QC Checkpoints
+
+
+Take Carriage piece
+Take Idlier piece
+Take Motor piece
+First - Carriage piece + rods inserted. Orientation as in Y Assembly video
+Y axis - Belt hole away from you.
+X axis - Belt hole to you
+Z axis - Belt hole to you.
+Rod Length Details - (use 2-sided arrow)
+x axis - [2] 13-1/4" 
+y axis - [4] 15.5"
+z axis - [2] 15.5"
+Bed - [2] 6" rods 
+Callout - Rods right to end of holes, not sticking out
+Tightnen down on YY, Z
+Tighten down LOOSELY on X axis - it will be fit later
+Thread the belt in 
+Attach the end stops magnetically
+
+2. Tension Belt
+
+
+Tension belt (see procedure video)
+Stick belt in through peg
+Put other belt end into hole, under peg
+Pull on belt that is through the hole
+Insert peg on other side
+
+	
+File:
+Working FreeCAD File: (from D3D integration)
+Y axis left - no pegs
+X-axis simple - no pegs :(
+Y Mini - no pegs
+Right Y Axis & Right Y Axis Simple- no pegs
+Working SVG file
+
+3. Axis + Bed Fitting to Frame
+video
+
+
+Mount axes in frame according to geometry orientation
+Y1 motor at back, towards right
+Y2 motor at back, towards left
+X motor on left, towards back
+Z motor at bottom, toward the front
+Extruder motor dowards back
+Mount X axis in between Y1 and Y2
+Fit to exact length by extending or contracting axis as needed
+Mount Z axis
+Mount Heat Bed
+Working Files:
+FreeCAD
+SVG
+
+
+
+Isometric PNGs for Axis+Bed Fit to Frame
+Need views for:
+Y-Axis Right
+Y-Axis Left
+Frame
+X-axis
+Z-Axis
+Bed Module
+
+
+
+4. Final Assembly Order
+Mount Axes to frame
+Mount Y axes
+Mount X in between Y
+Mount Z
+Mount Heat Bed to Z axis
+Note bolt length m6x30
+Mount Extruder
+Mount Cable Chain and thread it through all the way to the back
+Mount Controller on top left of frame
+Connect all wires to controller
+Mount Power Supply, connect power supply plug to controller
+Placeholders:
+Working CAD file
+SVG files
+LAI Doc
+Width: 10
+Width: 3
+How to change width video
+How to put color in the Bubbles
+
+Cut off fan wires, extend by soldering an extension
+Connect the extruder motor wire
+Tin the ends of the heater and fan wires
+Take off fan to expose heat sink, mount the sensor holder on the right side above heat sink (acccording to orientation)
+Fan is attached by 2 screws
+Cut the heat sink with side-cutters to make room for sensor holder
+Just enough for thickness of holder
+Mount the sensor in the sensor holder
+Glue 2 magnets to each hole on base of extruder holder
+Insert the motor assembly into the extruder holder 3D printed piece
+
+Working Files:
+FreeCAD 
+Motor Mount
+
+SVG - 
+LAI Doc
+5. Extruder - ends with a ‘double layer‘of magnets
+
+
+This is 13” mount, we need 16”
+Notch the heat sink out here
+(To much notch seen here and long legs)
+
+5b. Extruder - magnets detail
+
+
+Lay 10 pairs of magnets (20 total)  on a steel surface, south side down, matching the hole pattern of the extruder holder. You can use any ferromagnetic surface for this, such as a steel plate or table. This is necessary because if you try to put the magnets into the extruder holder directly, they would jump out and stick to each other.
+Once the magnets and hole pattern match, put a drop of crazy glue on top of each magnet. 
+Place the extruder holder - with the extruder in it as a weight - on top of the magnets to glue the holder to the magnets
+Wait 15 minutes for the crazy glue to dry, then slide the holder off the metal surface
+Do not lift holder straight up off the metal, as that may break off some magnets
+Add more glue to the sides of the magnets to strengthen the glue action by filling in gaps.
+Working Files:
+FreeCAD extruder holder
+Carriage matches the magnet pattern
+Extruder holder
+
+5. Heat Bed
+
+
+Glue PEI surface to the aluminum side
+Strip and solder wires to heat bed
+Tin the end of the wires
+Tape the thermistor and wires in a loop
+Make the plastic idler piece with 2 rods
+Use nut catchers in the 3D printed piece
+Epoxy rods to bottom of Heat Bed
+
+Files:
+Link to SVG files
+Link to FreeCAD file that was used to generate the SVG

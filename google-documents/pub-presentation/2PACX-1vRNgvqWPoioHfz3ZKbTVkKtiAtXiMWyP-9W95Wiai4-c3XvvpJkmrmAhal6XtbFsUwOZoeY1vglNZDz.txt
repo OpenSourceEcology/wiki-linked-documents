@@ -1,0 +1,221 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRNgvqWPoioHfz3ZKbTVkKtiAtXiMWyP-9W95Wiai4-c3XvvpJkmrmAhal6XtbFsUwOZoeY1vglNZDz/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Summer_X_Work_Plan_-_Month_1
+
+## slide 1
+Summer X Month 1
+
+Frames
+Pro frame - ⅛”x1.5” steel angle
+Good for up to definitely 16” (40 cm) print beds, and 24” (61 cm) print bed with 1.2 mm nozzle
+Data on limits of high quality printing
+2x Pro Frame - 200% print of the existing corner pieces
+¼”x3” angle steel frames - no welding - uses ½” set screws in corner pieces
+Gets us to 4’x4’x8’ (1.22x1.22x2.44 m) printer
+Use Supervolcano nozzle for 20lb/day deposition rate
+Use 1” universal axis - latest iteration on 1” axis is CNC Torch v19.10 with solid shaft
+Welded Frame
+4x4x8 and 8x8x8 frames
+8x8x8 welded costs $700 in materials - can’t beat angle steel
+We’ll quit at 4x4x8 printers, move on to 8x8x8 modular house frames
+½”x4” angle frame is available
+Usable for 2” Universal Axis
+Print heads and Torch Head. Bonus: mill and drill heads if there is sufficient participation
+Volcano and Supervolcano and Dual Heads
+MIG welder gun - full metal WAAM
+Clay? - Clay printer - try inviting people from Hong Kong or Penn State People
+Torch head - MVP is a semi-automated without auto gas
+Cuts our shredder blades
+
+## slide 2
+Summer X Month 1
+
+Universal Axes
+8 mm - solid (D3D Universal?)
+25mm - solid
+Irregular tubing - hollow - ¾” schdule 40 pipe - 1.05” + custom printed linear bushing
+When you go to 1” (2.54 cm) solid rod - can’t do more than 6’ (183 cm) before they bend from their own weight
+Heated Build Chamber
+See design concept
+Important for expanding the usable materials in 3D printing (eg, bushings)
+Filament Making
+Shredder - prior art, but moving to ½” thick blades
+Filament Maker - simplified Lyman - taking Lyman extruder but simplifying the design
+Other Infrastructure
+Linear bearing (fully printed vs. metal bearings)
+Linear bushing
+3D printed Slew bearings
+Geardowns - planetary, split ring planetary, and regular herringbone
+3D Printed Belts - going from 3D printer belts to high force belts - TPU + Nylon
+Large plastic bearings with metal balls - 3” bearing
+Rubber wheels and tracks
+
+## slide 3
+Summer X Month 1
+
+8” Bed, 12” Bed:
+⅛”x1.5” 3D Printed Corners
+Single 8” bed heater coil, insulated bed
+500W 8” coil, 8” plate
+1000W 8” coil, 12” plate
+8 mm Universal Axis on all axes
+Universal Gearless Extruder with Volcano Nozzle
+Cubic shape
+High T Chamber addition
+
+16” Print Volume
+⅛”x1.5” 3D Printed Corners
+Single 12” bed heater coil, insulated bed
+8 mm Universal Axis on XY axes
+1” Universal Axis on Z axis with Nema 23
+Universal Gearless Extruder with Volcano Nozzle
+24” Bed, 24” tall.
+Uses ⅛”x1.5” 3D printed corners
+24” Bed, 48” tall.
+Uses ¼”x3” 3D printed corners
+Uses 1” Universal Axis on Z
+Universal Gearless Extruder with Supervolcano Nozzle fdas
+High T Chamber Addition
+
+4’x4’ Bed, 8’ tall printer, 3D Printed Corners:
+¼”x3” 3D Printed Corners
+Insulated bed, 2x 2kW
+8 mm Universal Axis on all axes
+Universal Gearless Extruder with Volcano Nozzle
+High T Chamber if use Counterbalanced print bed with 4 Nema 23 motors (50 lb lift each)
+
+4’x4’ Bed, 8’ tall printer, Welded Corners:
+¼”x3” angle, welded corners
+Insulated bed, 2x 2kW
+8 mm Universal Axis on all axes
+Universal Gearless Extruder with Volcano Nozzle
+
+Plywood weight: 45 lb for ½”
+
+Counterweight Module
+
+Frame
+
+Heated Bed
+
+Extruder
+
+Universal Controller
+
+Universal Axis
+
+## slide 4
+Summer X Month 1
+
+3D Printer
+Plastic
+Metal
+Mud
+
+Shredder
+Uses 500W drill as power source
+Uses 3D Printed geardown
+Uses ½” steel blades cut with CNC Torch Table
+
+Filament Maker
+Makes 3 mm or 5 mm filament
+Builds upon Precious Plastic and Lyman extruders
+Produces 3D Printing filament from waste
+
+CNC Torch Table
+Cuts steel up to 7” thick
+Uses oxyfuel for cutting
+Uses Universal Controller and Universal Axis
+
+High Temperature Print Chamber
+Up to 178C continuous
+
+Welder Head
+Uses MIG welder for full metal printing
+
+3D Printed and Metal Composites:
+Geardowns
+Bearings
+Bushings
+Pulleys, belts
+
+## slide 5
+Summer X Month 1
+
+Summer X Month 3
+
+Summer X Month 2
+
+## slide 6
+Simple Narrative
+
+June  2020                                                                                                                                     July                                                                                                                                                             Aug
+
+CNC Torch
+
+Filament Maker
+
+XM: MicroHouse + Aquaponic Greenhouse
+6 Day
+
+Frames
+
+Universal Controller
+
+Frames
+
+Axes
+
+Universal Rotors
+
+Heads
+
+Universal Rotor
+
+Electric Motor
+
+Bearings, Couplers, Geardowns, Belts
+
+Backhoe
+
+3D Printed Lumber
+
+Lumber
+
+Printed Construction Panels
+
+Printed Water Containers
+
+Tractors
+
+CEBs
+
+Trencher, Tree Saw, Auger, Hammermill, Grinder
+
+Reinventing the Wheel
+
+3D Printers
+
+Power Cubes
+
+Universal Axis
+
+Tool Heads
+
+Universal Controllers
+
+CNC Multimachine
+
+CNC Sawmill
+
+CEB Press
+
+Heavy Machines
+
+Construction
+
+Parts
+
+Tools
+
+Modules

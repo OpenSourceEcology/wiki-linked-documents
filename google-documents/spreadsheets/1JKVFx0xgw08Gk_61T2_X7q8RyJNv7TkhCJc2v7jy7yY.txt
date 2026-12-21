@@ -1,0 +1,65 @@
+Title: MES_SQL Schema
+Source: https://docs.google.com/spreadsheets/d/1JKVFx0xgw08Gk_61T2_X7q8RyJNv7TkhCJc2v7jy7yY
+Linked from: https://wiki.opensourceecology.org/wiki/MES_Core_Dispatch
+
+## sheet: Tables
+INDEX	Table Name	Description
+1.0	Part
+2.0	Customer	Holds customer name, address (for location table), number of orders, amount spent, average order fufilment time and other key data about factory customers
+3.0	Order	Holds the customer, order ID, time ordered, and what they want. one line item per product ordered, with each refering to the order.
+4.0	Location	This table holds a location. A location is a place in the world, defined as a x,y offset from a lattitude longitude. +x is east. -Y is south. z+ is up in altitude z- is down in altitude. The latitude longitudes i think will be commonly derived from google maps interpretation of an address in most cases.
+5.0	Production Machine	Machines used to produce goods.
+6.0	Assembly	contains the directory for assembly operation files
+7.0	Assembly operation types
+8.0	Shipped goods
+9.0	Recieved goods
+10.0	Factory	Identificaion information for a factory that can produce goods. might be a view.
+11.0	CAD files
+12.0	Tools
+13.0	Inventory and Localization	where and qty of parts and tools. Includes stuff that is inbound to the factory, in the factory, and goods shipped to a customer.
+14.0	Finished Products	A part is offically called a Finished product when it is in the final form of the orgin order that caused it to be made or picked from stock.
+15.0	Unfinished products	Keeps track of products that are not finished yet. there is a row for each item in an order. children are all the parts on their way to make the final product
+16.0	Unfinished product parts	Child table of unfinished products. these are all the parts that will go into the final product. at inception of an order, these are generated in the DB as new data or are existing stock in inventory and localization that are picked
+## sheet: Views
+View Name	Column Name	Data Type
+machine view
+machine view
+machine view
+machine view
+machine view
+machine view
+machine view
+machine view
+machine view
+machine view
+machine view
+## sheet: Locations
+Overview	This table holds a location. A location is a place in the world, defined as a x,y offset from a lattitude longitude. +x is east. -Y is south. z+ is up in altitude z- is down in altitude. The latitude longitudes i think will be commonly derived from google maps interpretation of an address in most cases.
+Column name	Data Type	Description or notes
+## sheet: ProductionMachineTable
+Overview	This table describes a part. A part is a product, and a product is a part - this is because a finished good such as a universal axis can be integrated into somthing else.
+Column name	Data Type	Description or notes
+key	KEY	UUID of this machine
+Part	FK	Machines can be produced by the factory. this is the actual part that represents this built machine.
+Installed Tools	FK	What tool(s) this machine has installed and is ready to use. CSV list of keys
+Avaiable Tools	FK	list of Names of tools this machine has avaiable for quick change OR in it's storage for a person to change
+Useable Tools	FK	What tools this machine can make use of.
+Location	FK	FK to the location table - this is where it is in the facility
+## sheet: Part Table
+Overview	This table describes a part. A part is a product, and a product is a part - this is because a finished good such as a universal axis can be integrated into somthing else.
+Column name	Data Type	Description or notes
+ID	key
+creation date
+last modified
+assembly instuctions	FK to asssembly instuctions
+Name	English name for this
+Product Type	FK to product types	Componet, mechatronics, food, electronic, mechanical ECT, basically what kind of thing is this?
+Dimensions Length	Int	contain the object within a box of this spec l,w,h in meters
+Dimensions Width	Int
+Dimensional Height	Int
+Mass	Int	mass in grams.
+CAD file	FK to CADFile table	Table of Opencad files. This table just stores where the cad file is at.
+Order	FK	What order caused this to be made?
+## sheet: Tools Table
+Tools table
+defines tools - holds machines the tools can be loaded on

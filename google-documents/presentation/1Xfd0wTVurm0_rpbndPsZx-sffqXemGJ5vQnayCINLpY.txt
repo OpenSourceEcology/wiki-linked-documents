@@ -1,0 +1,201 @@
+Title: Arduino Power Electronics Tutorial
+Source: https://docs.google.com/presentation/d/1Xfd0wTVurm0_rpbndPsZx-sffqXemGJ5vQnayCINLpY
+Linked from: https://wiki.opensourceecology.org/wiki/Arduino_Power_Electronics_Tutorial; https://wiki.opensourceecology.org/wiki/Jeremy_Log
+
+Editors:
+Tom Griffing
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck 
+
+
+
+
+Version:
+Date:
+Arduino PWM Power Control
+v0.01; manual v 0.01
+First Edition - 1, 25, 2020
+Open Source Ecology Design Guide Series
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+This work builds upon these great open source projects:
+Table of contents
+Prelude: Notes on Using this Guide
+
+Introduction
+Course Goals 
+Circuit Theory
+Calculating Power
+Pulse Width Modulation
+Arduino PWM
+Use Case 1: Light Dimmer
+Use Case 2: Battery Charger
+Use Case 3: Cordless Welder
+Summary
+
+
+Appendix
+
+
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Chapter 5
+Chapter 6
+Chapter 7
+Chapter 8
+Chapter 9
+Chapter 10
+
+Notes On Using this Guide
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org 
+
+Front
+Back
+
+Introduction 
+Course goals
+
+This course provides an introduction to the basics of electric power and how to control power delivery with Pulse Width Modulation (PWM). 
+First, we will cover some basic circuit theory, then explore how to use PWM to control power delivery.
+Next, introduce each of three use cases for controlling electrical power delivery:
+Light dimmer
+Battery charger
+Welder
+In each case, the circuit principles will be explained and participants will build and test the circuit.
+
+2. Circuit Theory
+A resistive circuit is described as follows:
+volts = amps * ohms
+
+
+
+
+
+Let’s simulate a car radio with a 12 volt battery, delivering 2 amps to the radio:
+12 v = 2 a * ohms
+
+Divide both sides by amps and solve for resistance (ohms):
+12 v / 2 a = 6 ohms
+
+
+
+
+
+
+
+
+
+
+
+3. Calculating Power
+Electric power is measured in watts and is the product of voltage and amps:
+voltage * amps = watts
+Car radio example: 12 v * 2 a = 24 w
+
+DC power delivery is limited by the resistance (ohms) of the load:
+volts / amps = ohms
+P = A2 * R
+
+Solving for the resistance in our example above:
+P / A2 = R
+24 w / 4 A = 6 ohms
+
+This is the same resistance we found before.
+
+5. Pulse Width Modulation (PWM)
+Power delivery can be controlled by switching power ON and OFF for regular intervals to create pulses, then adjust the pulse width to control the average amount of power delivered.
+First, set the frequency and period for the pulses:
+
+
+
+
+Next, switch the voltage ON and OFF to create pulses:
+
+
+Pulse Width Modulation (PWM)
+Finally, “modulate” the width of the pulses to adjust the power:
+
+
+6. Arduino PWM
+Use the Arduino to generate an adjustable PWM output.
+Connect the Arduino and 10k potentiometer as shown: 
+
+
+Arduino PWM (continued)
+Load the following code into the Arduino:
+int led_pin = 6;
+int pot_pin = A0;
+int output;
+int led_value;
+
+void setup() {
+  pinMode(led_pin, OUTPUT);
+}
+
+void loop() {
+  // Reading from potentiometer
+  output = analogRead(pot_pin);
+
+  // Map pot value to 0 - 255 scale
+  led_value = map(output, 0, 1023, 0, 255);
+
+  // Use analogWrite function to switch on/off LED
+  analogWrite(led_pin, led_value);
+
+  delay(1);
+}
+Use an oscilloscope to view the PWM output on pin 6. Adjust the pot to see the change in PWM output, similar to the graph below:
+
+7. Use Case 1: Light Dimmer
+Use an Arduino to generate a PWM signal to control power delivered to a load that includes a light source - in this case, an LED.
+
+
+The IGBT requires a 15V input for switching, but the Arduino only outputs +5V max, so use a transistor to generate a suitable signal for driving the IGBT. Note: This transistor inverts the PWM signal.
+Connect Arduino pin 6 to the transistor circuit as shown and use an oscilloscope to verify the PWM output to the load.
+
+
+ Use Case 1: Light Dimmer (cont)
+Now “scale up” and replace the Load with a 120V incandescent light bulb and 120VAC.
+Calculate the peak DC voltage our circuit will encounter:
+Vpeak = (2)½ * Vrms
+Or
+Vpeak = 1.4142135 * 240V = 339.411V
+So, we should select components capable of at least 400V, such as a bridge rectifier:
+
+
+8. Use Case 2: Battery Charger
+Use an Arduino to generate a PWM output suitable for charging a pack of 18650 batteries. We will need a source of DC power with voltage greater than the batteries.
+
+9. Use Case 3: Welder

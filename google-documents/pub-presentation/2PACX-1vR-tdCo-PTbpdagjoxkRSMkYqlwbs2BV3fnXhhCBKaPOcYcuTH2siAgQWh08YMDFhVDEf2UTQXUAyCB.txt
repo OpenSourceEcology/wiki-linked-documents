@@ -1,0 +1,41 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR-tdCo-PTbpdagjoxkRSMkYqlwbs2BV3fnXhhCBKaPOcYcuTH2siAgQWh08YMDFhVDEf2UTQXUAyCB/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_6-3-26
+
+## slide 1
+Iconic CAD Progress Update 6/3/26
+
+GitLab Repo GitHub Repo
+
+TLDR: Today was about making the existing engine ‘reliable and reachable’. The web UI has been made public with a live URl over github pages, all design decisions have been logged, heavily polished the browser export feature and how it can be added to, and scoped out some serious features for next day’s work.
+
+## slide 2
+Where we started off today
+
+Yesterday’s update included lots of reliability and documentation work. Relevant here: a documentation system was laid out,  automated tests were added to GitHub, and the browser export was polished.
+Today will be about expanding each of these systems.
+
+## slide 3
+Making Iconic Cad Public
+
+Yesterday I added CI to GitHub. CI is an automated system that runs small tests on commits into the repository to confirm it works on other machines.
+Today I added CI to GitLab + setup a simple GitLab “page” to host the web UI to a live URL. iconic-cad-b88fdd.gitlab.io
+Don’t mistake this as a simple or single faceted addition. Not only can users bypass the localhost terminal step but new contributor’s code is automatically checked before being accepted into the repo.
+
+## slide 4
+Expanding the documentation ecosystem
+
+Yesterday’s update included documentation adds like docs/adding_modules.md that leaves guidelines for adding new modules or docs/layout_schema.md going over the JSON format.
+Today docs/design_decisions.md was added - going over the critical conceptual decisions related to the end use case of iconic cad. This is the fabric of any further additions. Now, any AI agent can reference these choices locally in the repo. I documented these for human consumption in a slide here.
+Also: documented two AI behaviors on the AI slide here. Claude’s new ability to take screenshots + claude’s omnipotent wiki scraping.
+
+## slide 5
+Refining the browser .FCstd export feature
+
+Adding a module used to silently break the browser export because the geometry assets had no regenerator. build_lib has been added to fix this issue. Now one command rebuilds the whole library from YAML source. Why? This was standing in between the repo and new contributors who wished to add modules without breaking the export.
+
+## slide 6
+What’s next
+
+Three significant items were completed today. True expansion of the documentation, iconic cad was made public, plus needed refinement of the headline feature (browser export).
+Beyond the traditional to-do list for iconic-cad, which is still packed, I have some exciting features to add next. Fab drawings are very feasible after dimensions are canonicalized into one file. They can be generated through SVG format. This would “close the loop” of the tool. House concept -> framing laid out -> export .FCstd + fab drawings/todo lists/etc. Everything cascades from this.

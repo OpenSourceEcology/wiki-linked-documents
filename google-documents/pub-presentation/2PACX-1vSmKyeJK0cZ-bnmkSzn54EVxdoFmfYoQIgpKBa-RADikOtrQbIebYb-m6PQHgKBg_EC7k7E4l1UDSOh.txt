@@ -1,0 +1,52 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSmKyeJK0cZ-bnmkSzn54EVxdoFmfYoQIgpKBa-RADikOtrQbIebYb-m6PQHgKBg_EC7k7E4l1UDSOh/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Extruder
+
+## slide 1
+V19.02 Design Geometry
+
+Design Procedure:
+1. Move fan left by 12.7 mm (see next page)
+
+## slide 2
+V19.02 Design Geometry - Fan Placement
+
+Design Procedure:
+1. Move fan left by 12.7 mm (see next page)
+
+## slide 3
+V18.12 Design Geometry - Titan Aero Print Cooling Fan
+Measure time from beginning to end of entire procedure.
+
+Design Procedure:
+1. Work with 3D Printer Extruder part library
+2. Take Carriage
+3. Add the existing sensor holder
+4. Start with [[Nema 17 Faceplate]]
+
+Cooling Fan
+
+Z Probe
+
+Mount
+
+Mount integrated with carriage piece. This becomes a modified carriage piece
+
+Carriage
+
+## slide 4
+Version Possibilities for the Robotics Construction Set 3D Printer
+
+Underslung Horizontal Carriage
+Allows room for sensor and fan
+Potentially loses some vertical space
+Good center of mass
+
+Vertical Carriage
+Allows room for sensor and fan
+Center of mass not great
+
+Top Riding Horizontal Carriage
+Allows room for sensor and fan
+Good center of mass
+Issues with extruder tip reaching below the carriage, unless longer Volcano heater block is used.

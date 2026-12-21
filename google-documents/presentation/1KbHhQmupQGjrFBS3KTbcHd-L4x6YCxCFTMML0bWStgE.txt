@@ -1,0 +1,119 @@
+Title: Dev Team - Aug 23, 2017
+Source: https://docs.google.com/presentation/d/1KbHhQmupQGjrFBS3KTbcHd-L4x6YCxCFTMML0bWStgE
+Linked from: https://wiki.opensourceecology.org/wiki/August_2017
+
+OSE Dev Team Meeting Agenda
+Wed Aug 23 , 2017
+1 PM CST USA time
+
+
+Intro
+Product Demos
+Power Cube full CAD
+CNC Torch Table
+Timeline
+Work Allocation 
+
+Link
+
+
+
+Roles on Power Cube
+
+
+Main Goal: finish CAD + Master Assembly
+?
+Fan/Cooler Assy
+Jose - ?
+Ayo - ?
+Oliver 
+Dixon - Promo Video
+Jozef - Engine 
+Will
+Roberto - FreeCAD Assembly INstructional
+Abe - Pump
+Christian - ISO
+Antonio
+Alejandro - Fan
+Israel
+Emmanouil - Torch + Filament Maker + Rubber Extruder
+Josh - ?
+Ahmed - Frame
+Sarah
+Michael  - server
+Michel
+Return Line Filter Assy
+Suction Line to 
+Engine Assembly 
+Fan
+Pump 1
+Frame
+Cooler 1
+Coupler 2
+Fan Mounting
+Pump 2
+Pump Assembly
+Pump 1 Mount
+Pump 2 Mount
+Spend the time documenting how to do the WebGL Embeds in the wiki. Is the SH3D workflow acceptable for going from FreeCAD-OBJ-SH3D to WebGL export?
+I’m yet to wrap up with the coupler, will do by this weekend
+German
+Salam
+
+Questions/Comments
+Jose: Marcin mentions a lot of relevant learnings, and discussions about modifications and versioning of previous designs(of D3D, PowerCube, CNC). How is this documented? How is this knowledge and discussion passed on?
+Roberto: What about using pictures of hand drawings to show ideas about design and initial assembly instructions? Like Ahmed did at the last Tractor meeting.
+
+CEB Press Code: Feedback on function of previous code? Long term design goals considering CEB Press is near completion? Is code limiting functionality (block size or consistency) or speed? What are critical features for code to adapt to hydraulic flow variation & calibration?
+Function of previous code - code never tested beause it turns out that the logic can be much simplified based on prior results with one pressure sensor + timing. 
+Long term design goals: migrate to non-teensy but Arduino Mega + Relays. Good for 1 million cycles, no need for specialized ciruit.
+Immediate: robust code, auto re-calibration every cycle, faults addressed by power cycling, and machine goes right back to pressing after cycling. Before, we would have to manually eject block and move the machine manually back into the correct position. Now it’s just power cycling and it fixes itself. 
+Code is not limiting speed. Only sequential operation of cylinders is possible because of complexities of series valves. Parallel valve operation is not possible at high flow. I don’t think we can do bettere with Open Center valves, see v16.10 discusssion. We would have to switch to more expensive hardware (hundreds of dollars more in pump cost for closed center pumps)  - not worth it for a few percent improvement - at the cost of code complexity. May be worth revisiting in the future.
+Code does not limit consistency of block. Soil quality limits consistency.
+Critical element of code is calibrating passively every cycle. It costs nothing and adjust to flow on an immediate basis. Done and success. To be tested.
+Current code can be upgraded to allow one of the up/down/left/right to be selector for half-block, ¾ block, full block. This is a current development point not yet resolved. Machine presses only full block, and any size block in manual mode. Using existing knobs can get us 4-8 sizes - I would rather not add any more knobs such as a thickness knob, to keep maximal simplicity -  just use existing manual buttons. This would require some rewiring.
+*in the latest wiring configuration none of the buttons are connected to the arduino pins. Right. Would could connect them - but we would need a resistor? Or can Arduino handle a 12v input?
+*might be able to use a 3 position switch to select between ½, ¾, 1/1. ~  dorkmo
+*Ok. Doable. But simpler if we rewire the buttons. Is rewiring possible though without blowin shit up? Please check. There may be internal resistors that we can tap on Arduino. But I don’t know about Teensy. 
+**ill check on the max voltage on a line. Maybe could use a diode or something.
+*https://www.pjrc.com/teensy/teensy31.html
+*Looking like 3.3 or 5v is max to a pin.
+**ill play around with the wiring and see. Could probably put Zener Diodes from button to arduino.
+
+Power Cube Orientation Diagram
+
+
+1.5” PVC 24” frame for 3D Printer
+
+
+Link
+
+
+CEB Controller + CAT5 Connections
+
+
+Power Cube
+Fit Test
+
+
+PC 2017 Doc
+
+Hydraulic Pump CAD
+
+
+Cooler CAD
+
+
+
+
+
+
+
+
+
+
+
+Frame CAD - 24” cube
+Oil Filter CAD
+Coupler CAD
+Fan CAD

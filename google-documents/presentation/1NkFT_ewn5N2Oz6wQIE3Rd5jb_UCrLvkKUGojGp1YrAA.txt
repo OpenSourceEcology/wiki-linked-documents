@@ -1,0 +1,197 @@
+Title: 100W Thermoelectric Generator (TEG)
+Source: https://docs.google.com/presentation/d/1NkFT_ewn5N2Oz6wQIE3Rd5jb_UCrLvkKUGojGp1YrAA
+Linked from: https://wiki.opensourceecology.org/wiki/Mark_Huntsberry_Log; https://wiki.opensourceecology.org/wiki/Open_Source_TEG
+
+100W Thermoelectric Generator (TEG)
+Mark Huntsberry
+Background Work
+
+Design Requirements
+100W output
+$250 max cost of materials
+Water is heat exchange medium
+No welding required
+60 degrees C max expected temperature gradient
+Linear structure to enable future scalability
+Max 20% parasitic pumping loss
+
+
+
+Design Notes
+“But I look at your configiration again and I would add thermal insulation AROUND the  overall setup to avoid thermal leakage in the environment. Also the thinner the pipes the better for heat transfer.” - Cesar
+
+“our heat sinks will be our aquaponic ponds” - Marcin
+
+“If you study the emails I sent - I think we can do it. I think our strategy should be to up the delta C. I think 100C is doable - glycol/sugar water at 130, and cold side at 30 (aquaponics).
+Yes, there's that pesky 1/2 factor for the real T differenece, which is noted in the Swedish paper at 55-75% for the real temperature drop compared to the fluid temperatures.
+But with 100C fluid difference, it appears we will get .9W per cell from the data sheets of SP1848.
+So we should try it, and thus our next details should be how to do this to fit 100 of the TEGs. Yes, we'd need 50% coverage as Zhixi tells us.
+We can do 2 rows of 2x6" tubes. From the metal supply - tubes are readily accessible.
+I would do welding, then plug up ends with high temperature epoxy (for leaks after MIG welding).
+So it's a matter of putting on fittings on the ends of the tubes, using some thermal paste, and designing the specific geometry of the system, at 50%, and aiming for 130C in the hot fluid.
+I think if we do what we can now, iteration 2 would be about making sure we have the 100C difference guaranteed to attain 100W - probably by involving some automation of the temperature control.
+Or maybe forget about this and go to compressed air in the future:)
+Can you start on some of the tech details for the strategy above? The math, relatively verified, says we get 90W fro 100C fluid difference - so this should be a decent first try.” - Marcin
+
+
+
+
+
+Design Notes
+“dissolving sugar in the water system, such as about 25 grams per liter - would that elevate the boiling point of the water” - Marcin
+
+We don’t want thermal conductivity between the hot and cold tubes other than on the TEG modules themselves so we should fill in the spaces unoccupied by TEGs with insulative paste of some kind.
+
+"The pellet burner fires a stove which can also run on regular wood. The flame heats up a heat exchanger which produces the hot water or water mix for the teg. The hydronic heating Loop will be a separate heat exchanger inside the same stove which then feeds the water to the floor. The teg is independent of the hydronic water heating at first. However the teg has a cold water line running from the aquaponic ponds to provide the cooling water. That water is pumped while the hot water from the stove Rises through the TEG by convection." -Marcin
+
+
+
+Design Notes
+US Source - $2
+Taobao - $1
+Layout - 96 Cell Design
+Top View
+2”x6” steel
+    tubes
+TEG module
+Side View
+Bus Bar
+4 tubes, 24 cells per tube
+50% coverage
+96 cells total
+Wiring (12” tails)
+This slide taken from Marcin’s presentation
+
+Design Notes
+Layout: Stove arrangement
+Pellet burner
+Hot working fluid goes up by convection, no pumping needed
+TEG Heat exchanger inside stove
+Stove
+TEG stands vertically on top of stove
+Issue: Can TEG produce sufficient power to run the stove at night? Blower + pumps
+Solution: run only convection-based hydronic heating at night, thus need energy only for blower + cooling fluid (20W) for TEG. Possibly use air lift pump for TEG cooling 
+This slide taken from Marcin’s presentation
+
+Parts
+TEG Modules: SP1848. 40x40x3.4mm = 1.5748x1.5748x0.133858in with about 12in leads. Marcin already ordered? Yes.
+http://www.elecfreaks.com/store/thermoelectric-power-generation-tablets-sp184827145-p-719.html 
+Metal Tubes: Thin steel, 2x6x25.1968inches (length is 40mm x 16 modules worth of length down each tube, round up to 26 to 30 inches? Need to order?
+High Temp Epoxy: Blue Magic Epoxy? Cannot be shipped from autozone http://www.autozone.com/sealants-glues-adhesives-and-tape/epoxy-compound/blue-magic-qs-high-temperature-metal-repair-trilingual/515553_0_0/
+
+
+
+
+OUT OF DATE
+See Bill of Materials
+
+Parts
+Thermally conductive silicon glue for adhereing the modules to the pipes: http://www.ebay.com/itm/370872305451?rmvSB=true
+Thermally insulating putty for filling space between neighboring modules:
+https://www.amazon.com/Thermeez-Ceramic-Putty-3200%C2%B0F-Caulking/dp/B013GPL0Y0
+
+OUT OF DATE
+See Bill of Materials
+
+
+
+Quick messy sketch of the wiring of all TEG modules in series, with connections across each pair of terminals in the buses. Bottom most negative lead will connect to topmost positive lead of another block of 24 modules to continue connecting all 96 modules in series across all four blocks.
+Draw the connection of all four modules together next slide
+
+
+
+24v at DT=20C
+         48v at DT=40C
+-
+-
+CHARGE CONTROLLER
+
+0 to 50V charge controller input
+24 volt output
+
+460V input too expensive, keep it low
+
+Put final BOM in google spreadsheet, get final line by line with price on bottom so we can buy
+25 COLD
+Close to 80 OR 100 HOT
+Expecting 30 to 40 Watts
+
+
+OUT OF DATE
+See FreeCAD file. Calculations below should still be accurate though.
+
+Pattern continues 762mm (30in) length of pipe
+
+40mm
+152.4mm
+40mm
+7.625mm
+16.2mm
+OUT OF DATE
+See FreeCAD file
+
+
+
+
+
+Build Instructions
+Cut holes in the eight pipe fittings total that will go onto the ends of the four cold pipes to accommodate the hose connection. Weld (or epoxy) the hose connection to these fittings. Weld these fittings onto the cold pipes to seal them.
+Cut holes in the two pipe fittings total that will go onto one end each of both hot pipes. Weld the hose connection to these fittings. Weld these fittings onto one side of each hot pipe and weld an unaltered fitting onto the other end.
+
+Build Instructions Continued
+Use thermally conductive glue to attach SP1848 modules to steel pipe as measured in FreeCAD. Use paintbrush to apply thin layer of glue and place each one such that all wires exit the same side. Be sure to place them right side up. Do this for all four cold water pipes.
+Fill in all open surface area left on the pipe face with thermally insulative putty. Be careful that no putty gets on the top surface of the SP1848 modules. Place putty all around the length of the wires that will be sandwiched as well.
+Paint the exposed tops of the SP1848 modules with more thermally conductive glue and lay the future hot pipe on top. Attach another cold pipe with modules to the other side using the same procedure.  Repeat all steps to get two hot pipes sandwiched by 24 modules and a cold pipe on each side.
+
+X24 +glue and insulation
+X24 +glue and insulation
+To aquaponics
+To aquaponics
+To aquaponics
+To aquaponics
+To stove heat exchanger
+COLD PIPE
+COLD PIPE
+HOT PIPE
+Metal Plate bolted to opposite plate to sandwich everything together
+Metal Plate bolted to opposite plate to sandwich everything together
+NOTE: there is another set of cold/hot pipes just like this for a total of 24x4 = 96 TEG modules.
+Pressure Relief
+
+Build Instructions Continued
+Connect all 96 of the SP1848 modules in series by soldering (or securing into terminal blocks) the leads together in series. 
+
+
+Bill of Materials
+Mechanical / Structural Steel Rectangular Tube 6” x 2” x ⅛”, 30” long, 6 count: $143.88 http://www.discountsteel.com/items/Mechanical_Structural_Steel_Rectangular_Tube.cfm
+Thermoelectric Power Generation Tablets SP1848-27145, 100 count http://www.elecfreaks.com/store/thermoelectric-power-generation-tablets-sp184827145-p-719.html
+30g tube of Thermal Glue, ? count: $9.85 each http://www.ebay.com/itm/30g-X-Large-Thermal-Conductive-Silicone-Plaster-Glue-Adhesive-LED-GPU-Heatsink-/371384720080?pt=LH_DefaultDomain_0&hash=item5678411ad0
+Amazon option 
+BILL OF MATERIALS GOOGLE SHEETS: https://docs.google.com/spreadsheets/d/11pQpi5mwnDAgyS1EWNWjtcWksAiQFCGRM11gsAuMC9k/edit#gid=0
+
+
+Bill of Materials Continued
+4.	J-B Weld 8297 HighHeat 500 Degree Epoxy Putty - 2 oz, ? count: $6.75 each https://www.amazon.com/J-B-Weld-8297-HighHeat-Degree/dp/B007PP26RI
+High temp epoxy
+Larger - 24 oz
+5.	Thermeez 7020 Ceramic Putty, ? count: $54.51 each https://www.amazon.com/Thermeez-Ceramic-Putty-3200%C2%B0F-Caulking/dp/B013GPL0Y0
+Ceramic fiber insulation
+Fiberglass insulation
+Fiberglass mat find close to 3.4mm, 
+6.	5 Pcs 600V 15A 12 Positions 12P Dual Rows Covered Barrier Screw Terminal Block, 2 count, $7.18 each https://www.amazon.com/Positions-Covered-Barrier-Screw-Terminal/dp/B00G9IEMJM/ref=sr_1_cc_9?s=aps&ie=UTF8&qid=1476932030&sr=1-9-catcorr&keywords=barrier+terminal+block
+
+
+Bill of Materials Continued
+7.	20W - Delavan 2200-201 PowerFLO Electric Diaphragm Pump, 1 count, $28.70 http://www.sprayerdepot.com/Shop-by-Category/Delavan-2200-Series-PowerFLO-Electric-Diaphragm-Pumps/Delavan-2200-201-PowerFLO-Electric-Diaphragm-Pump?gclid=CNb4i8Gotc8CFYWGaQodvxcILw
+13W - 12V submersible - $17 - 16’ head
+8W - 10’ head - $25
+8W - submersible 12V - 10’ head - $22 - hot water pump
+13W $13
+
+	
+8.	Halnziye 100g White High Performance Thermal Grease Compound Silicone for CPU VGA Heat Sink, 1 count, $11.99 https://www.amazon.com/Halnziye-Performance-Thermal-Compound-Silicone/dp/B00XSXQN5W/ref=sr_1_4?ie=UTF8&qid=1477382262&sr=8-4&keywords=thermal+grease
+
+
+
+
+Brass Air Safety Valve with Soft Seat Valve Type, 1 count, $8.58 https://www.grainger.com/product/CONTROL-DEVICES-Brass-Air-Safety-Valve-with-5A708?s_pp=false&picUrl=//static.grainger.com/rp/s/is/image/Grainger/5A707_AS01?$smthumb$

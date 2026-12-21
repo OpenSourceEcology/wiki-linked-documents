@@ -1,0 +1,75 @@
+Title: Scalable Heater Block
+Source: https://docs.google.com/presentation/d/18bZNmX7-nHsbHAOeOVgUJRdJaIS0kiM-6LUMt2NDVMk
+Linked from: https://wiki.opensourceecology.org/wiki/Scalable_Heater_Block
+
+Concept 4/21
+Issue
+Steel
+Drill 3 mm hole
+Drill 6 mm on both ends and tap for 6-1 mm thread
+Thread in a standard nozzle
+Thread in a standard heat break
+Drill 2-3 holes for standard heater cartridges
+
+Scalable Heater Block
+Single 40W Heater Block
+Double 80W Heater Block
+Triple 120W Heater Block
+160W
+More?
+Use multiple E3D Volcano heater blocks.
+
+Design Detail
+Issue
+Double 80W Heater Block
+Standard Parts
+5 mm to work with
+6x30 mm bolt
+$6 each, or drill your own with 3.5 mm drill Or brass threaded rod, 6 mm, <$1
+Heat break
+M6 threaded brass
+Contact fixes top heater block
+Loose continuation
+Volcano Nozzle;
+Fixes bottom 
+block
+
+Issue: 2” long hollow tube
+Solution 1: use standard SuperVolcano nozzle, but this limits scalability to 2 blocks
+Standard Parts
+Heat break
+SuperVolcano nozzle
+Contact fixes 2 heater blocks
+Blocks butt up
+Next: what about 3+ heater blocks?
+
+
+Any Number of Heater Blocks
+
+Heat break
+SuperVolcano nozzle
+Contact fixes 2 heater blocks
+Tight fit
+Female threaded short nozzle
+Ultimate solution would be using a female thread on a small nozzle. 
+This can apply to 2 or 3 blocks, to remove dependence on SuperVolcano and Volcano nozzles.
+Allows any number of heater blocks to be used with this strategy:
+Nonstandard Female short nozzle
+Standard heat breaks
+Brass threaded rod cut to size as needed
+Disadvantages:
+Extra machining - Rod ends need to be faced
+Tightening the threaded rods requires holding rods by threads
+Custom female short nozzle
+
+Simple Experiment for 2 Blocks
+
+Heat break
+SuperVolcano nozzle
+Contact fixes 2 heater blocks
+Tighten down first nozzle
+Tighten down second block aligned with first block
+Tighten down heat break. Screw into extruder and observe angle.
+Fix angle by putting small spacer under nozzle and redoing. Mark necessary angle on nozzle.
+Use a SuperVolcano nozzle to span 2 blocks?
+If distance is right, then tightening procedure can be done. 45 mm Supervolcano appears to be just right for 20 mm blocks

@@ -1,0 +1,295 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSUNkc_1A29197dz9hsHC3henU9DFmWmnM0rEt1_quMVmeXaPzPbMc4EryYXghxZ9r1oBcvmMxFQK6j/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v18.09
+
+## slide 1
+Table of contents
+
+1. Cut List
+2. Part List Controller Module
+3. Functional Knowledge
+4. Instructional
+1. Attach jumpers
+2. Attach stepper drivers
+3. Tin wires
+4. Solder main power wire to RAMPS
+5. Drill holes in plexiglass
+6. Mount Power Supply, MOSFET, Screen, and Arduino on plexiglass
+5. Heat Bed Troubleshooting
+6. Heat Bed Completion Checklist
+7. Heat Bed Design Considerations
+
+00
+00
+00
+00
+
+00
+00
+00
+00
+00
+00 00
+
+00
+00
+00
+00
+
+00
+00
+00
+00
+00
+
+00 - 00
+
+## slide 2
+The control panel is the brain of the 3d printer. It controls the movement of the axes and the printing of material.
+
+I.Introduction
+Controller Module
+
+## slide 3
+Copy this presentation to create a new 6-layer collaborative space for documentation.
+[20] 4” zip ties
+[1] MOSFET with signal wire
+[1] Power supply
+[1] microcontroller (Arduino Mega clone)
+[1] power cord
+[1] Screen connector
+[1] pair of screen connector cables
+[1] Control Screen
+[1] RAMPS board
+[5] POLOLU Driver
+[5] Heat sinks
+[1] 7” 14 gauge double wire
+[1] 8” 14 gauge double wire
+[1] 9” 14 gauge double wire
+[1] 6”x12” Pexiglass Panel
+Cut List:
+Cut the 3 14 gauge power wires to length
+
+I. Part List
+Controller Module
+
+## slide 4
+I. Part List
+Controller Module
+
+## slide 5
+Tools - Heated Bed and Control Panel
+
+Control Panel
+Razor
+Wire strippers
+Soldering station
+Solder
+Side cutter
+Wood backing for drilling
+2 Clamps for breaking plexiglass
+Usb cable
+Computer with Arduino IDE
+Current Marlin Firmware on computer or USB
+⅛” drill bit
+Drill
+Calipers for layout?
+Zipties
+Needle nose
+Scrap parts for shimming the screen
+multimeter
+
+## slide 6
+The control panel connects to various parts of the 3d printer to control how it works.
+The power supply provides power to the 3d printer. The microcontroller (arduino) sends signals to the moving pieces of the printer to control where it goes.
+The RAMPS board connects the various other components of the 3D printer to the arduino. The RAMPS board connects the microcontroller to the stepper motors, the heated bed thermister, the extruder thermister, and the control screen This lets the arduino know what is happening with them so then the arduino can send them signals about what to do.
+The Control Screen lets you change the settings of the 3d printer. It connects to the microcontroller (arduino).
+The MOSFET handles how hot the heated bed is.
+(It is separate from the RAMPS board because the heated bed is not a standard 3d printer element, whereas the RAMPS board was created for use in many 3d printers).
+Together, these components of the control panel interact with information they get from the 3d printer to print precisely.
+
+II. Functional Knowledge
+Controller Module
+
+[notes]
+houses the drivers to drive the stepper motors. It’s also a connection point for end stops, thermisters, It is preconfigured set of hardware that lets you do the things easily by putting onto the arduino. (Breakout board.)
+
+Motor Extruder nozzle bed heading, receives info from z stops and end prove to oritent the exturder.
+It also interfaces with the SD card (memory card) and the computer.
+Can plug it into rasperry pi 0… goes wireless to computer.
+
+## slide 7
+III. Instructional
+Controller Module
+
+Step 1.1: Prepare Pololu Drivers, Arduino, and RAMPS board
+Remove all packaging material from the Pololu drivers, Arduino Microcontroller, and RAMPS board. Inspect the straightness of connectors and components and correct any issues (See Troubleshooting).
+
+Step 1.2: Apply Heatsinks to Pololu Drivers
+Remove the cover from the adhesive backing on the heatsinks.
+Place heatsinks centered on the large black chip on each of the five Pololu drivers, oriented vertically as shown.  This will allow vertical airflow to more efficiently cool the drivers.  Make sure the heatsink is not touching the pins on either side nor the screw underneath once they’re pasted on.
+Do this for all five of the drivers.
+
+## slide 8
+III. Instructional
+Controller Module
+
+Step 1.3: Attach Jumpers If Needed
+If needed, attach jumpers as shown. In this specific case, the color of the jumpers is not important.
+
+There are five sets of three jumpers each. Here's the board with all jumpers in place.
+
+Jumpers are components that bridge two connector pins. They set the microstepping of the motors to give you greater control over printing. They are a physical way of configuring hardware settings.
+
+## slide 9
+III. Instructional
+Controller Module
+
+Step 1.4: Place Pololu Drivers on RAMPS board
+Plug the five Pololu drivers into the board by aligning their pins with the plugs and pushing firmly to fully connect each driver to the board. The voltage adjustment screw should be facing away from the vertical yellow rectangles..
+
+Make sure the drivers line up evenly with one another and that each is fully connected to the board such that no portion of their  silver pins remain visible.
+
+## slide 10
+III. Instructional
+Controller Module
+
+Step 2.1: Prep wires for wire-stripper
+Take your set of 3 wires.
+
+Split the wires apart using a box cutter.
+
+Cut away from your hands and body as shown for safety.
+
+Pull the wires apart, about 1 inch of separation. This does not have to be precise.
+
+## slide 11
+III. Instructional
+Controller Module
+
+Step 2.2: Strip the ends of the wires
+Use a wire stripper to expose the frayed ends of the wires about a quarter of an inch.
+
+These ends will later be soldered and placed into the RAMPS board, so it needs to be long enough to plug in -- but if it’s too long, an exposed wire can cause a short circuit.
+
+## slide 12
+III. Instructional
+Controller Module
+
+Step 2.2: Strip the ends of the wires (continued)
+Repeat the previous steps for all the wires, splitting the ends with a box cutter and stripping the casing to reveal the wire ends.
+
+Set these aside for now, we will solder them in the next step.
+
+## slide 13
+Step 3.1: Cut the Power Cord & Expose Wire Ends
+
+III. Instructional
+Controller Module
+
+Use scissors -- or any similar cutting tool -- to cut the powercord’s female end.
+
+
+
+
+
+
+Use a box cutter to carefully slice open the plastic casing around the wires.
+
+You want to cut through just the top layer of plastic so that you don’t damage the wires inside.
+
+
+
+Pull apart the casing to expose the three wires inside. You’ll find a string alongside the three wires. Cut it down so it is out of the way.
+
+## slide 14
+Step 3.2: Strip the 3 inner wires
+Use a wire stripper to expose about ¼ inch of each copper braids.
+
+
+
+
+
+
+
+
+Step 3.3: Twist together frayed ends
+Twist the exposed copper braids so there are no loose ends.
+
+III. Instructional
+Controller Module
+
+This is an extreme example, but watch out for any frayed ends.
+
+Tidy them up by twisting all the individual strands neatly together with your fingers.
+
+## slide 15
+III. Instructional
+Controller Module
+
+(find previous copy and paste instructions for soldering here, or have a glossary item about how to do it)
+
+(There is tin in solder -- explain this somewhere appropriate for this phraseology.)
+
+Step 3.3: Tin the Wire
+
+## slide 16
+III. Instructional
+Controller Module
+
+Solder all the other wire ends
+
+## slide 17
+Step 6: Tin the cables attached to the MOSFET
+Tin them so that the cables don’t fray and cause an electrical short circuit that stops the 3D printer from working.
+Step 7:
+
+III. Instructional
+Controller Module
+
+## slide 18
+You should have now completed soldering all the wires pictured below. Double check your work by looking carefully for any loose, frayed ends. You can always solder a wire again if needed.
+
+III. Instructional
+Controller Module
+
+## slide 19
+III. Instructional
+Controller Module
+
+## slide 20
+Step 6.1: Trim the RAMPS board
+
+Use a side cutter to trim any long connector pins on the back of the RAMPS board.
+
+Hold the board at an angle to identify any pins that need cut down. This step ensures the RAMPS board will plug tightly into the Arduino.
+
+III. Instructional
+Controller Module
+
+## slide 21
+Step 6.2: Solder the RAMPS board
+On the back of the RAMPS board, solder the 9-inch wire to the pins under the power supply connector on the top right.
+
+Separate the black and wire completely from each other so the cables can move more freely.
+
+Solder the black wire to the outermost pin. Solder the red wire next to it. Apply solder to the pins before soldering these wires.
+
+Aim to solder thoroughly but also keep the surface as flat as possible -- you don't want the solder to prevent the RAMPS board from connecting with the microcontroller (arduino).
+
+See next page for more pictures and continued instructions.
+
+III. Instructional
+Controller Module
+
+Apply extra solder to the pins.
+
+Solder the black wire down.
+
+## slide 22
+III. Instructional
+Controller Module
+
+Solder the red wire down.
+
+Solder thoroughly but smoothly.

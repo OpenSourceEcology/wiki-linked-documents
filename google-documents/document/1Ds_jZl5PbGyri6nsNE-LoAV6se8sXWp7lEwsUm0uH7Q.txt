@@ -1,0 +1,78 @@
+Title: IRC Powerlolu chats
+Source: https://docs.google.com/document/d/1Ds_jZl5PbGyri6nsNE-LoAV6se8sXWp7lEwsUm0uH7Q
+Linked from: https://wiki.opensourceecology.org/wiki/Audrey_Log/June_2013; https://wiki.opensourceecology.org/wiki/Powerlolu_Inquiry_on_IRC
+
+﻿10  June 2013
+
+
+[16:49] <marcin_> jebba: We are trying to adapt RAMPS from Pololu to Powerlolu. Did anyone do that here?http://opensourceecology.org/wiki/Powerlolu
+<jebba> marcin_: Kliment is the person to talk to, but it is late for him now (EU).
+[16:52] == MCamou1 [~Adium@87.219.45.0] has quit [Quit: Leaving.]
+[16:52] <jebba> marcin_: likely others have as well, but i dont know offhand. If no one here bites, try the reprap forums ( http://forums.reprap.org if you havent been there yet)
+[16:53] <jebba> marcin_: the powerlolu is non-free license (NC), so lulzbot cant work on it.
+[16:53] <jebba> marcin_: but kliment's stuff is always free/open
+
+
+Reprap forum:
+, (I'm French and I use Google translation ......) I know a 3D printer with my students in a French high school. [www.flickr.com ] [ www.prof-mpk.fr ] [ www. youtube.com ] I use RAMPS V1.4 from the German GmbH and catre RepRap Arduino MEGA bought. firmware I use for "Sprinter" and Bolt-host for the control. motors X, Y, Z and the extruder.powerplant X, Y , Z:. 3 stepper motors identical locking torque = 21 kg.cm (type 57BYGH405A, REF 6157-14) . extruder motor, stepper motor, torque = 9 kg.cm (type 57BYGH201, REF 6157-3) I started driving with Pololu, but my engines were too powerful (3A per motor), so I bought 4 tickets POWERLOLU Visible HERE Cards support my good motors do not overheat cards. Wiring the map on the ramps is very simple, the instructions are clear. Soon Graphics Cards POWERLOLU on my YouTube channel "prfmpk" Congratulations to German RepRap Ltd for the new card POWERLOLU to control of large motor Footsteps. Edited 2 time (s). Last edit at 03/08/2013 02:44 AM by Patrick 47 
+
+
+7 June 2013@1505
+Powerlolu IRC Chat
+
+
+[14:50] <Audrey_> Was wondering if anyone has experience with Powerlolu?
+[14:51] <Audrey_> A little intro may have been nicer--I'm Audrey from Open Source Ecology--
+[14:52] <fragalot> Hi Audrey_. no sorry, never used the powerlolu (or even heard of it)
+[14:52] <tjb1> Audrey_: did you read the comments on thingiverse?
+[14:52] <BubbleRep> Audrey_: what's the powerlolu?
+[14:53] <Audrey_> Bubblerep: here is a link...I'm learning about it myself http://opensourceecology.org/wiki/Powerlolu
+[14:54] <Audrey_> tjb1 - will check out thingiverse. I was asked to find out if we can we buy it reliably and just use with existing RAMPS (RepRap electronics)?
+[14:55] <tjb1> Audrey_: No clue, never heard of it until you mentioned it
+[14:57] <malcom2073> Audrey_: I'm planning on using a Ramps + probotix stepper motor drives to drive my 2.5A steppers
+[14:58] <BubbleRep> i'm just realizing that you probably could power them seperate, since you just need 4 pins of ramps to the driver which are just signals and not power related
+[14:59] <Audrey_> malcom2073: really? when do you plan to do that?
+[15:00] <malcom2073> Audrey_: In a week or so. I already have the stepper drivers and steppers, just have to buy a Ramps. You can get ramps kits without stepper drivers, it outputs step and direction
+[15:03] <BubbleRep> Audrey_: if you power those drivers seperate and just use enable, step, dir, gnd from ramps and the supply seperate it should be totaly fine
+[15:04] <Audrey_> malcolm2073: would love to hear how it turns out. Do you mind emailing me with details?  audrey@opensourceecology.org
+
+
+Asked him to email me details when he does this...never heard back...
+
+
+Probotix does not appear to be open source, so we can’t build upon it.
+
+
+May 22, 2013
+Our immediate need is 2.5A and up for serious stepper motors for CNC Torch Table Prototype II (prototype I was shown in the TED talk)
+
+
+http://opensourceecology.org/wiki/File:Table_Frame.JPG
+
+
+
+I would like this to be 1-off producible via CNC circuit mill, such as the open source Shapeoko (I'd like to know if you know of any better off-shelf open source variants of a CNC circuit mill? Jeff?). That is our preferred route for rapid prototyping, until the point where we stabilize a design. In any case, our goal is to make something designed for an off-shelf CNC circuit mill to enable full control of the technology by the user.
+
+
+Interestingly, I looked up the driver chip and found this immediately - i appears to be open source -http://www.thingiverse.com/thing:40540
+With fully-assembled board available:
+https://shop.germanreprap.com/en/Powerlolu-Stepper-Motor-Driverup-to-10A
+and #kliment from #reprap IRC pulling code from the Powerlolu github repository - so he appears to be involved.
+Can you help us design a prototype driver equivalent of the above that we can mill with a CNC circuit mill? It appears that the component cost would be about $20 per channel in single units?
+
+
+Thanks,
+Marcin
+Sadly, if you're using a CNC mill, the A4989 is likely very hard to make a footprint for. It's in a TSSOP38 package with pads that are 0.3mm wide, separated by gaps of 0.2mm. Even if you can get a 0.2mm bit between them, the copper will likely tear up and off due to the small size regardless. I could be wrong - I don't have a CNC PCB mill myself - but that's definitely in a region I've never heard of. Most CNC milled PCBs that I've heard of stop at 0.5mm pads with 0.5mm spacing, if I recall correctly. 
+
+
+All of ON Semi's parts (AMS-3042x) are the same pad sizing. All of TI's parts have a maximum current limit below what you need, though technically, if I had the time (I don't, sadly) it /is/ possible to use TI's DC motor drivers and a microcontroller to fake a stepper controller that would work, but that's a lot of dev time. Maxim doesn't have anything, and neither does Linear semi. 
+
+
+ST's L297 could do it, but has only half stepping - no fine microstepping, and again requires a bit of dev work (though not insurmountable).
+
+
+After a quick read-through of parts, then, I'm left with a more difficult situation. Nearly every 'good' (and by good, I mean quick and/or easy) solution requires some fairly fine pads, which I'm not sure you can CNC mill within reason. All of the alternatives are much more involved in terms of design, and would require quite a bit more design work, as we'd essentially be redesigning the insides of one of the existing modules.
+
+
+Thus, the philosophical question - would you rather have boards commercially made for the Powerlolu (which would meet your needs nicely otherwise), or are you wedded to the idea of a design that's CNC millable? It's really all a question of what you consider a 'vitamin' - if you're already buying off-the-shelf IC's, is buying a PCB that much worse?  Alternately, do you know of anyone that has successfully done 0.3mm pads on a 0.5mm pitch on a CNC mill? If so, then the A4989 is back on the table, and that's a good thing.

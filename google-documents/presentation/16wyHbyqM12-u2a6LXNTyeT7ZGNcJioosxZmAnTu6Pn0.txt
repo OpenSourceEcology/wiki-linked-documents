@@ -1,0 +1,146 @@
+Title: Farmy Earth Freeze Dried Energy Efficiency
+Source: https://docs.google.com/presentation/d/16wyHbyqM12-u2a6LXNTyeT7ZGNcJioosxZmAnTu6Pn0
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Freeze_Dryer_Calculations; https://wiki.opensourceecology.org/wiki/Open_Source_Freeze_Dryer_Unique_Value_Proposition
+
+Ingredient  Platform: Zero Waste, Double Yield.
+
+
+
+
+
+
+II. The Problem & Solution
+The Issue: Food waste (fruits and vegetables) vs. the opportunity to turn fresh produce into stable industry ingredients.
+The Barrier: The solution (freeze-drying) has not scaled because the finished product is too expensive (avg. $25 USD/kg). Energy costs represent 50% of the total process cost.
+10c/kWhr - for up to 
+The Fix: The solution lies in how energy is conserved—specifically using water-based batteries.
+
+IV. Technical Concept: Freeze-Drying (Lyophilization)Definition: A method to preserve food/medicine by removing water without reducing quality (color, flavor, nutrition).The 3 Steps:
+Freezing: Product is frozen to very low temps (e.g., -40°C).
+Sublimation (The Magic): In a vacuum chamber, ice turns directly into gas without melting. This removes water without wetting or heating the product.
+Final Drying: Removes any remaining "trapped" moisture.
+Outcome: Shelf life is minimum 3 years (unopened) or 12 months once opened                Freeze dryer Machinery                                                                                                                                                                         Video Reference: Freeze dried grapefruit form
+ 
+
+
+
+
+
+
+
+
+Phase
+Description
+Duration (Avg)
+Power Draw (Avg)
+Energy Used (kWh)
+Cost (Solar $0.01)
+Cost (Ag Grid $0.036)
+Cost (Ind. Grid $0.35)
+INPUT
+10 kg Fresh Sliced Grapefruit
+--
+--
+--
+--
+--
+--
+Step 1: Deep Freeze
+Lowering temp from 30°C to -40°C. Compressor runs hard.
+4 Hours
+High
+4.5 kWh
+$0.05
+$0.16
+$1.58
+Step 2: Vacuum Pull
+Evacuating chamber to <100 mTorr. Pump spike.
+1 Hour
+Medium
+1.5 kWh
+$0.02
+$0.05
+$0.53
+Step 3: Sublimation
+The long drying cycle. Heaters cycle on, Cold Trap runs continuously.
+20 Hours
+Constant
+17.5 kWh
+$0.18
+$0.63
+$6.13
+TOTALS
+Production of 1 KG Powder
+~25 Hours
+--
+23.5 kWh
+$0.24 USD
+$0.85 USD
+$8.23 
+USD
+Energy cost calculation with Open Source PV
+600kw (one acre, $120k in PV, $30k inverter or 60x10 at same price) gives us 4800kwhr/day - or up to 240 kg dry powder (2400kg wet - ⅛ of the needed 20000 kg)
+
+Parameter
+Value
+Unit
+Formula / Logic
+A. Solar Investment Cost
+$200.00
+USD per kW
+Based on your quote ($600 USD / 3 kW).
+B. Energy Needed per 1 kg Powder
+23.5
+kWh
+Physics of freeze-drying (Water removal in Obregón).
+C. Solar Hours (Obregón)
+5.5
+Hours/Day
+Average peak sun hours in Sonora.
+D. Solar Yield per 1 kW
+5.5
+kWh/Day
+(1 kW Panel × 5.5 Hours).
+CALCULATION 1: UPFRONT CAPEX
+Investment required to build 1 kg/day capacity.
+E. kW Capacity Needed
+4.27
+kW
+(B ÷ D) You need 4.27 kW of panels to generate 23.5 kWh/day.
+F. Total Investment Required
+$854.55
+USD
+(E × A) The cash you must spend today.
+
+Sun information source
+
+Obregon, Sonora
+
+
+Tariff Type
+Scenario / Tier Name
+Consumption Bracket (Unit Range)
+Cost per Unit (MXN/kWh)
+Cost per Unit (USD/kWh)
+How it Works (Logic)
+Agricultural (9CU)
+Flat Rate (Subsidized)
+0 to ∞ kWh
+$0.72
+$0.04
+Fixed Low Rate: Deeply subsidized for food production. No price spikes regardless of volume.
+Industrial (GDMTO)
+Low Volume (Inefficient)
+< 500 kWh used
+$7.14
+$0.36
+Fixed Cost Trap: High fixed monthly fees ($547 MXN) make low usage extremely expensive per unit.
+Industrial (GDMTO)
+High Volume (Efficient)
+> 2,000 kWh used
+$3.07
+$0.15
+Volume Discount: Fixed fees are diluted. Price stabilizes near market rate. (Based on May historical data).
+
+The freeze dried business
+Current applications in America: Fruit,vegetables,Proteins.Pet treatsFreeze dried powder ingredients: Food and drinks, supplements, cosmetics.Medical applications

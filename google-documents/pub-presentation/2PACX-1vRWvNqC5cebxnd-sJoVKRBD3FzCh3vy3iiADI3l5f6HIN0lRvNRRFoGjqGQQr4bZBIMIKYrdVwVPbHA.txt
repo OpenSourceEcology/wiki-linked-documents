@@ -1,0 +1,160 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRWvNqC5cebxnd-sJoVKRBD3FzCh3vy3iiADI3l5f6HIN0lRvNRRFoGjqGQQr4bZBIMIKYrdVwVPbHA/pub
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Torch_2019
+
+## slide 1
+XYZ gantry
+12-18” width
+
+D3D Linear CNC Torch Table Concept
+
+Torch Table for linear stock, where cost for structure is reduced drastically
+Bar stock materials handling is easier than sheet material handling
+Z motion with springs + geardown
+12-18” working width
+Decent as most parts do not need to be larger than 12” for many industrial parts, and there is an advantage of using the edge to reduce cutting requirements for linear objects
+Test bed for:
+Auto ignition
+fuel-saving gas turnoff  on travel steps
+DIY 3-hose torches, which are otherwise expensive
+Planetary gear-downs
+Coolant pipe
+
+Bar Steel up to 20’ long
+
+Rollers
+
+YYXZ
+Gantry
+Config
+
+Stepper with
+Planetary
+Geardown
+
+Springs on Rods
+
+1” Universal Axis
+XYZ - 3 axes only
+
+Torch
+
+Igniter
+
+Quenching and smoke
+control Water Bath
+
+Water cooling spigot
+
+Wiper
+
+Steel bracket holds X to Y
+
+## slide 2
+D3D Linear CNC Torch Table Concept 2
+
+Design Rationale - General
+Marlin controls height using babystepping
+Because of small workpiece size, and workpiece movability, the active area is small
+Long workpieces are moved on a roller
+Roller is 3D printed as Planetary Gear Bearing Rollers (v1) (or inserts of same for metal pipe (v2))
+Perfect use case for printing vertically
+XYZ axis configuration - with 1” shafts and holding bracket for X-Y connection, only 3 axes are sufficient
+Cooling - water bath for quenching parts, hardens edges with oxyacetylene
+Springs on rods prevent head from falling all the way down when motors are disengaged
+Positioning
+Homing allows for cut recovery upon failure
+Speed control allows for fine tuning of pierce timing
+Babystepping allows for height adjustment manually
+Endstop for torch tip triggers as closed circuit between torch tip and workpiece metal
+Z offset is set in Marlin, and fine tuned with babystepping
+Cooling
+Coolant pipe with water cools metal if needed to mitigate warping of thin materials. Just a small elevation is needed, such as a small aquarium pump
+Water wipers prevent water from spilling outside bath
+Ignition and Gas Control
+Auto ignition and gas turnoff is standard procedure to save gas and eliminate extra heating
+Dwell on pierce uses small circling motion as in 2011
+3 hose torch system uses 3 gas solenoids and gas regulators, such that torch geometry is reduced to a nozzle with mixing chamber
+Safety flashback arrestors are used after main regulator on gas tanks
+Auto spark ignitor is used by the torch head
+Flame detector is used to detect ignition
+
+## slide 3
+Gas System: Concept
+
+O2
+Tank
+
+Regulator
+
+Acetylene
+Tank
+
+Regulator
+
+Flashback Arrestor
+
+Flashback Arrestor
+
+Torch
+
+ElectricGas Valve
+
+ElectricPreheat  Valve
+
+Ignition Sequence:
+a. Gas on
+b. Spark
+c. Oxygen on
+d. Preheat time
+e. Lance oxygen
+f. BUT - can also consider lighting Gas + Oxygen at the same time to simplify logic execution
+
+Fuel
+
+Cutting O
+
+Oxygen
+
+ElectricLance
+Valve
+
+Gas flow control is separated from torch body to simplify torch head
+Fuel is controlled at tank regulator
+Cutting Oxygen pressure controlled at tank
+Preheat oxygen controlled manually after gas valve
+2 gases mix in mixing chamber of nozzle
+
+Relay
+
+RAMPS
+
+## slide 4
+Gas System Components
+
+A cutting torch consists of two hose connections: one for oxygen and one for acetylene, and either one or two shutoff valves. Some torches omit the oxygen shutoff valve at the hose connection, as the oxygen flow is also controlled by a mixing valve in a cutting torch. The torch provides passages for the oxygen and acetylene to flow into a mixing chamber and then out to the cutting tip. Acetylene flows directly through this circuit from the cutoff valve. Oxygen flows through two circuits in the torch. One oxygen circuit flows through the aforementioned oxygen mixing valve and then into the torch's mixing chamber, from which it will leave through the torch tip mixed with the acetylene gas. The other oxygen circuit flows through a valve controlled by the lever on the outside of the torch body and, when the lever is depressed and the valve is opened, directly to the cutting tip without being mixed with acetylene
+
+## slide 5
+CAD
+
+Not to scale; dimension labels are correct
+
+Minebea-Matsushita 17PM-K402-p4v
+
+## slide 6
+BOM
+
+Torch Table for linear stock, where cost for structure is reduced drastically
+
+## slide 7
+Calculations
+
+Motion Speed Based on Nema 17 Motors (4 total) (Minebea 17PM-K402-p4v)
+According to datasheet for 17PM-K402V - 50 in oz holding torque:
+
+
+
+
+
+
+DRV8825 are rated for 1.5A without and 2.2A with cooling

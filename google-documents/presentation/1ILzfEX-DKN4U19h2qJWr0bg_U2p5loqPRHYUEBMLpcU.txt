@@ -1,0 +1,63 @@
+Title: March 11 Design Sprint
+Source: https://docs.google.com/presentation/d/1ILzfEX-DKN4U19h2qJWr0bg_U2p5loqPRHYUEBMLpcU
+Linked from: https://wiki.opensourceecology.org/wiki/Design_Sprint_March_11,_2016_Working_Doc; https://wiki.opensourceecology.org/wiki/March_11,_2016_-_Product_Ecologies_from_the_3D_Printer,_Filament_Maker,_to_CNC_Torch_Table,_and_CNC_Precision_Machining_Construction_Set
+
+March 11 Design Sprint
+Table of Contents:
+3D Printer - Filament Extruder
+Scalable Filament 
+Solar Robotic Weeder
+Micro Power Cubes
+Same for making the autonomous tractor
+MVP - basic tracked GPS tractor
+FreeCAD - Creating Construction Sets - by Library Parts
+Infobox
+
+
+Infobox
+Specification - here
+
+3D Printer - Filament Extruder
+Making 3D Print filament from waste plastic
+
+[[Filament Extruder Analysis of Industry Standards]]
+Open Source Filament extruders
+Closed source
+-> List them
+Strategy
+Go to the open source people, and involve them
+Can we invite OS Filament makers - SME - 
+
+
+Let’s start a new wiki page whenever there are double brackets
+
+Robotic Weeder
+Objectives:
+Robotic platform to navigate rows of crops and dispatch weeds
+Use the electrically powered Micro Power Cube (ie: “Micro Cute”) to power the tracks and weed manipulator
+Solar panel converts sunlight into electricity to power the Micro Power Cube
+Video camera identifies weeds, and actuator grinds them
+Crowd Sourcing:
+Most important: finding a good DC motor
+Source the tracks
+Later 3D print them:) from thermoplastic elastomer
+FreeCAD - import the parts from Sketchup into FreeCAD + cad files
+
+FreeCAD
+Live Linux FreeCAD OSE
+Library Parts for the 3D Printer - collect all of them
+Put all parts into FreeCAD
+Work Product - 5 minute video explainer to teach people how to build a 3d printer from parts
+This will be a blueprint for how to do other videos
+
+Working tasks:
+List of all [[Online CAD Part Repositories]]?
+Collect all 3D Printer Parts in a useful repository, such as Github
+Insert those parts into FreeCAD
+Basic Design Guidelines - Technical Writing
+Ex. Tractor Design Guide, 3D printer design
+
+Filament Maker Team
+Paolo from Turin, IT
+FreeCAD Team
+Patrick O’Connor

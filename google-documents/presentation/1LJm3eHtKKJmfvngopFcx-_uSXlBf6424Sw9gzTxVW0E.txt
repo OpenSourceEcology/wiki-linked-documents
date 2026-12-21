@@ -1,0 +1,81 @@
+Title: Dev Team Meeting Nov 20
+Source: https://docs.google.com/presentation/d/1LJm3eHtKKJmfvngopFcx-_uSXlBf6424Sw9gzTxVW0E
+Linked from: https://wiki.opensourceecology.org/wiki/November_2018
+
+OSE Dev Team Meeting Agenda
+Tue  Nov 20,  2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - Professional Development. Kit builds.
+Abe- D3D Mini
+Ruslan - 
+Miles - DC to DC converter
+
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+OSE Clubs
+
+
+Ecology
+Dev Team
+Clubs 
+Design weekly
+Every quarter 
+Cordless drill
+HeroX
+Crowd design
+Return to the Book
+Collaboration Ecology
+Part libraries
+Design Guides
+FreeCAD
+Kdenlive
+Google Docs
+Work Logs
+
+Build 1 
+Build 2
+https://wiki.opensourceecology.org/wiki/3D_Printer_Extruder 
+
+Cluster Back Up
+
+
+Abe
+D3D part Library
+update organization
+Universal Axis Part Library?
+What are the limiting factors for print bed size other than frame & heater?
+Level of frame & axis accuracy correlation with print quality?
+Latest versions of D3D software?
+Updates for 3d printer software in OSE Linux?
+
+Continuing work on D3D Mini PVC assembly
+Reviewed plastic pipe clamp designs
+Simplified option for snap clamp since it is a functional prerequisite to a snap+bolt
+Measurements & frame/axis assembly scaling.
+For minimum part changes using axis clamshell bolt holes with the longer clamp mount bolts appears ideal. Except the motor covers the other side.
+Exploring freecad python macro functionality
+Looking through freecad auto python modules, but finding insufficient documentation details.
+
+https://wiki.opensourceecology.org/wiki/D3D_Mini_PVC 
+
+DC/DC Converter
+~$45 for parts shown here
+7V - 60V input. FETs and Diodes determine this.
+5V - 60V output (can change input by factor of 5)
+30A max current
+82% - 98% efficiency (can be improved by replacing diodes with FETs)
+Next steps:
+Switching between buck and boost modes or finding a different PWM controller
+Arduino code for controlling potentiometer
+Replacing diodes with FETs to increase efficiency
+~$3
+
+Simplified Lyman Filament Maker

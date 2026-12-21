@@ -1,0 +1,564 @@
+Title: Learning log
+Source: https://docs.google.com/document/d/1KSOKHifnxL8HYjVnWN-zjTvHY49tvT8tqT42sB25f4g
+Linked from: https://wiki.opensourceecology.org/wiki/Daniel_Learning_Log; https://wiki.opensourceecology.org/wiki/Daniel_Log; https://wiki.opensourceecology.org/wiki/Daniel_learning_log
+
+﻿Thurs Feb 2020
+an·thro·po·mor·phize
+/ˌanTHrəpəˈmôrˌfīz/
+verb
+gerund or present participle: anthropomorphizing
+attribute human characteristics or behavior to (a god, animal, or object).
+"people's tendency to anthropomorphize their dogs"
+
+
+In learning to design using CAD software, and coming up with ideas for things to make, I realize the value of imbuing your projects with meaning.
+
+
+Because you imbue it with meaning whether you are conscious of it or not.
+
+
+A plant called Daniel - my inner child blossoming
+A bottle of Jamu called lion - giving you the power to face your day
+The calming smell of incense, indicate end of the day. Sleep.
+The motherly lamp, gently guiding you and looking over you with warm colours.
+
+
+
+
+Jamu
+The strength tonic. Gives you strength. Strengthens your immune system turn on. . Invigorates the soldiers to turn on. It’s war. YIA YIA. Shoots up the spine. The Jamu is the Indonesian seargant that orders the ranks to get out of their slumber from the tents and order up to get ready for the war. It’s on. The warrior.
+
+
+
+
+
+
+
+
+Mon Feb 18 2020
+Modules and lessons I have gone through today in the Programming Electronics Academy:
+* Using Arrays
+   * Introduction to Arrays
+   * Array Basics Part 1
+   * Array Basics Part 2
+   * Arrays and For Loops
+   * Arrays and For Loops Continued
+
+
+It’s funny - when the code works the first time around I feel like the master of my universe xD
+Sun Feb 17 2020
+Modules and lessons I have gone through today in the Programming Electronics Academy:
+
+* Using Arduino Code Libraries
+   * Introduction to Arduino Libraries
+   * Installing Code Libraries
+   * Things to Think About When Choosing a Library
+   * First: write out what you need/want the library to do
+
+
+   * Does it have good documentation (KEY)
+   * Does the library come with examples (verify them to see if they work)
+   * Will it work with my specific hardware?
+   * Is it current?
+   * Is it updated on a regular basis?
+   * Are other people using it?
+      * Check Github (watching, stars, forks) and search for it on the arduino forums to see if a lot of people are discussing it.
+   * Details on Using a Library
+   * Walk Through Using a Library: Part 1
+   * Walk Through Using a Library: Part 2
+Thur Feb 14 2020
+Modules and lessons I have gone through today in the Programming Electronics Academy:
+
+
+* Familiarization of the Arduino Hardware and Software
+   * Map of the Familiarization Module
+   * Arduino Integrated Development Environment Version
+   * PC – Download and Install the Arduino IDE
+   * Mac – Download and Install the Arduino IDE
+   * Everything you need to know about the Arduino IDE (for now)
+   * Arduino Board Hardware overview for people like me
+   * The Arduino Development Toolchain – How it all gets done…
+
+   * Learn the Fundamentals
+   * Progress vs Perfection: Chicken Analogy
+   * Syntax; the spelling and grammar of programming
+   * Understanding Variables
+   * Data Types: One size does not fit all
+   * Functions: Let’s make programming as easy as possible
+   * Understanding the uber functions loop() and setup()
+
+
+   * The Bread and Butter of Microcontrollers: Using Input and Output (IO)
+   * Logic levels: Fundamental concepts of Digital Electronics
+   * 3 Useful functions for setting up and using Arduino pins
+   * Challenge: Deep thoughts on changing the length of delay()
+   * Now with Variables
+   * Challenge: Change up the Circuit
+   * Blinking multiple LEDs
+   * Pulse Width Modulation (PWM) with analogWrite()
+   * A simple example of using PWM with Arduino
+   * Using (and Understanding) Serial Communication 
+   * Serial is a library of functions that have to do with communication with a computer. Values communicated from the arduino are shown in the Serial Monitor.
+   * Serial monitor can be used for debugging, because you can see the inflow of information.
+   * Functions
+   * Serial.begin(speed) - begins communication with the computer and the rate at which it communicate, measured in bits per second (known as baud rate) - ex. Serial.begin(9600).
+   * Serial.print() - prints the values in the same line on the SM (serial Monitor)
+   * Serial.println() - prints the values and then starts a new line on the SM.
+
+      * Control Structures
+      * General Form and Function of the “If Statement”
+      * If (//conditon
+      * Comparison operators
+      * > greater than
+      * > Less than
+      * >= equal to or greater than
+      * <=equal to or less than
+      * == Equal to
+      * != Not equal to
+      * Boolean operatos
+      * || Or
+      * && And
+      * ! Not
+
+
+      * Values that mean false or true
+      * False: 0, FALSE, LOW
+      * True: Any other number than zero, HIGH, true
+      * If Statement Application: Trigger an Action with a Button Press
+      * If Statement Application: Trigger Different Actions with Analog Input
+      * Introduction to the For Loop.
+      * For Loop Application: Sequencing Through Multiple LEDs
+      * Switch Case Statement
+      * Using the map() function
+      * Switch Case Application
+      * More Serial Library Functions
+      * Serial Library and Control Function Application
+      * Using the While Loop
+
+
+
+
+
+
+Wed Feb 12 2020[a]
+A formalized approach to outlining.
+From the Programming Electronics Academy.
+I found this module super helpful. I’ve previously wasted lot of time on projects because I didn’t have a process like this help me build a working prototype fast, cheaply and easily. I always tried to do too much at once and ended up overwhelmed with no actual product. This led to burnout, hurt my self-belief in being able to execute projects and led me to avoid doing any projects for the longest time. No more! Here’s to feeling a sense of mastery, accomplishment and to making projects happen! 
+
+
+      1. Outlining
+A rough, low-resolution outline.
+         1. Draw sketch of how it works. A brain dump. 
+         2. List the components you need.
+         3. Write the required specifications for each components (make a distinction between need to have and nice to have specifications to reduce cost)
+
+
+         2. Pruning
+You want a minimum viable solution so that you can manifest a working prototype as quickly as possible.
+This gives you momentum and motivation - Instead of working on it for years and never getting anywhere, you actually have a product.
+It also gives you valuable learning for later iterations.
+
+            1. Filter your outline list using these tools
+            1. Identify core functionality - what do you really NEED for a working prototype? Need to have vs nice to have.
+            2. COST SPEED QUALITY - triangle. You can only choose two for any project. During prototyping you want to maximize high speed and low cost. 
+            2. Decide on a task order
+            1. Pick the lowest hanging fruit first. The easiest, the quickest task first. It gives your project momentum and helps on your motivation.
+            2. Identify dependencies. What do you need first in order to do the other things?
+            1. Figure if you can still start the lowest hanging fruit anyway by simulating the other components. F.ex - simulating water coming in to set up the moisture sensor first.
+
+               1. Incremental Design
+Instead of jumping in and writing code, it helps to take follow this incremental design process. It gives you a structure on which you can flesh out the details. Without it, you might start writing code that ultimately turns out to be misguided or even not necessary.
+
+Get the high level view first and it will save you a lot of time in the long run.
+                  1. Write an Algorithm.
+Write an algorithm for how you want the build to operate.
+Can have few steps or be broken down to several more detailed chunks.
+
+                  2. Research 
+Figure out how to do it by researching the hardware and the software
+                     1. Hardware, Start by getting a layman’s understanding of how the hardware components work mechanically/electrically. 
+                     2. Software. Study what is needed to control the components. Can you use an Ardunio? How does the code work?
+                     1. Find Ardunio-compatible libraries for the components you will use. Libraries have ready-made functions that are ready to use.
+It also comes with examples you can study that demonstrates how to use the code
+                        3. Go back and iterate the algorithm based on what you learn.
+
+                           3. Pseudo Code
+Write in plain English what the code should do to implement the algorithm.
+It uses coding elements but doesn’t use all the syntax to make a code thta actually works. This bridges the gap between algorithm and the actual code you will write.
+
+                           4. Write actual code - one baby-step step at the time
+                              1. Get that one small part of the circuit set up and one small part of the code finished.
+                              2. Then, pick your next lowest hanging fruit to add on. 
+It gives you a sense of momentum, accomplishment and makes the coding process more manageable.
+
+
+
+
+
+
+Tue Feb 11 2020
+Joined the Program Electronics Academy - a 29$ a month membership site to learn Arduino programming.
+
+
+
+
+Goals Worksheet 
+My electronics goals over the next 12 months: 
+
+
+I want to build: 
+                                 * A meditation lamp
+                                 * A simple consequences/accountability system for waking up and taking naps
+                                 * A universal controller?[b]
+                                 * To be able to build everything from tractors to 3D printers to brick presses
+                                 * A campervan using arduino for
+                                 * Light system
+                                 * Carbon monoxide detector
+                                 * Other things? (for sure)
+
+
+I want to learn: 
+                                 * To be able to have an idea and be able to move forward and make it a reality.
+                                 * Confidence in understanding and setting up electronics
+                                 * Confidence in programming
+
+
+
+
+In order to achieve these goals I will spend ___60______minute(s) ____5_____ day(s) per ____week____ during which time giving my full attention and focus. It is best to be realistic with yourself. [c]
+
+
+I understand that true learning can only be achieved with experience, therefore I will apply what I learn by diligently doing the challenges presented in this course and letting my curiosity be a guide as well. I also understand that my secret weapon to learning is through teaching, therefore, I will seek out opportunities to explain what I learn in this curriculum to others. 
+  
+
+
+
+
+
+
+
+
+
+_______________________ Student Signature
+
+
+	
+
+Mon Feb 10 2020
+“Arduino for Absolute Beginners” Youtube course 
+Did module 1 - 10 again without assistance time. Went we[d]ll
+
+
+5. Lesson 11: If statement
+
+
+
+
+int knob = A0;
+int led = 13;
+int lowThreshold = 300;
+int highThreshold = 800;
+
+
+void setup() {
+  pinMode(knob, INPUT);
+  pinMode(led, OUTPUT);
+
+
+}
+[e]
+
+
+void loop() {
+  int sensorValue = analogRead(knob);
+  if(sensorValue > highThreshold){
+    digitalWrite(led, HIGH);
+  }
+  if(sensorValue < lowThreshold){
+    digitalWrite(led, HIGH);
+  }
+  else {
+    digitalWrite (led, LOW);
+  }
+  Serial.println(sensorValue);
+  delay(1);
+}
+	
+
+
+
+
+
+
+
+The LED is only shining brightly when the condition of the first IF-statement is met.
+For the second IF-statement the led shines dimly, and the led on the arduino for pin 13 does not shine at all.
+Seems like it’s something about ELSE IF
+Yes! First IF-statement is IF, next IF-statement needs to be called ELSE IF.
+
+
+6. For Loop. Having a problem with pin 7. Seems like it is not working. Will check later.
+I had checked every part of the connection except for the cable going from after the LED to the positive side to the pinboard!! Switched it out and everything works as a charm <3 <3 Now I can rest.
+
+
+7. Arrays. 
+
+
+I did it! I have gone through the whole course. 
+
+
+Goodnight!
+
+
+EDIT: First applied learning build (ALB)! I was going to bed, but when all the lights are out it gets very dark.  You can have red lights on to illuminate a little bit without waking you up. If I only had a red light That’s when I realized; I do have a red light! Several! The LED for the arduino! They wer already installed. Now I just had to write a code to light just those lights. So I used the Array function which I just learnt (see above) in this code:
+
+
+
+
+int ledPins[] = {
+  7, 6, 5, 3
+};
+int pinCount = 4;
+
+
+void setup() {
+  for (int thisPin = 0; thisPin < pinCount; thisPin++){
+    pinMode(ledPins[thisPin], OUTPUT);
+  }
+}
+
+
+void loop() {
+    for (int thisPin = 0; thisPin < pinCount; thisPin++){
+    digitalWrite(ledPins[thisPin], HIGH);
+    }
+}
+	
+
+
+
+
+
+Works like a charm <3 Now I can go to the toilet at night without stumbling over. Nice :-)
+Sun Feb 9 2020
+Inspiration
+Reasons to be able to make anything
+When I understand the different aspects of building something, I can 
+                                 * Have better ideas. I know what would and what wouldn’t. 
+                                 * I can effectively hire people for a job, communicate with them and manage the project.
+        
+Collaboration
+In order to be able to build anything, the most important skill to master is collaboration. If you know how to effectively collaborate there isn’t a project that is too big or too difficult that can’t be built. When you master the skill of collaboration, build time can go from weeks or months to days[f]. Imagine building your dream house in 5 days, or going from a dirty working van to a full- fledge campervan in a weekend! With the skill of collaboration under your toolbelt, your build goals have never been closer.
+
+
+But it gets better. In time immemorial, hardware collaboration has been limited to the people that are in the same room as you. With global open source collaboration, people all over the world can be collaborating on the same project at the same time. Imagine what wicked problems can be solved when you have the collective experience, skill and processing power of thousands of people over the internet. The implications are staggering.
+
+
+The absolute first step is to start your own work log. A work log iss key when collaborating with people that are in different places on the globe. Why? Because it enables everyone to get up to speed with everyone else in a matter of minutes instead of hours. That saves hours on having to contact everyone individually and asking them, or having lengthy meetings.
+
+
+A work log is also super handy when you need to access your own work.
+
+
+Tasks:
+                                 1. Read more about work logs.
+                                 2. Have a look at other people’s to get an idea of how it’s done.
+                                 3. It’s time to start your own work log!
+                                 4. Write your very first entry - what are you doing right now? (Clue: your reading about work logs ;-) ) 
+
+
+Great, keep updating your worklog on everything that you do related to OSE.
+Remember, work log should be short and sweet so that it’s a fast and easy thing to do.
+
+
+
+
+Sat Feb 8 2020
+Wikipedia organization
+I found it a little bit intimidating to begin with, but have accepted that I can make some mistakes as long as it’s easily fixable.
+
+
+I want to be able to convert the learning log to wiki page, but don’t know how to do so.
+Arduino
+Going through Arduino for absolute beginners.
+A week ago I went through it without an arduino or an IDE. Now I have an arduino to play with, so it will be much more fun!
+
+
+                                 1. Blink went easy well; it on my own. Once I know what the syntax means, I can use logic instead of rot memory to write the code for this one. This tutorial series takes the time to explain how everything works. Moving on.
+                                 2. Is button on or off. Tried doing it myself, but didn’t remember how it was done. Followed video.
+                                 3. analogRead.Tried to do everything myself. Some mistakes. Experimented instead of consulting the tutorial. I learnt more because IRL you don’t have a manual to consult. I’m learning to do experiments. The instant feedback from the arduino helps find out what works and what doesn’t. 
+                                 4. Read voltage with analogRead. My values for the serial monitor fluctuates a little, and I spent a lot of time trying to figure out why.
+
+
+At this point I am tired, but I can’t stop - t’s too much fun!
+
+
+                                 5. Fade a LED. I quickly look through the code to understand it, then wrote the code by myself. Didn’t work. I thought I had misunderstood the code. I looked at the tutorial and discovered I hadn’t. I had just interchanged analogWrite with analogRead!
+
+If I had more energy I could have thought through everything to try to figure it out.
+
+
+I tried having two LED’s fade in the same rat, but at different starting points, but for some reason it doesn’t work. [g]
+
+
+
+
+
+
+
+
+A vision
+Ultimate creating power. I am able to create anything in the physical world.
+
+
+To have fun in the process.
+
+
+What do you want to create?
+                                    * A cozy cottage by the seaside or by a quiet lake.
+                                    * Housing for me and my family (siblings, nieces and nephews)
+                                    * A system that creates food and water for me and my family.
+                                    * A campervan that I can use for travel in work and leisure.
+                                    * Furniture that I need for my apartment - to my specifications.
+                                    * A cupboard for my foodstuff.
+                                    * A mobile workbench that doubles as a standing laptop, a kitchen
+
+
+What OCE says:
+We are here to support you on your individual goal and your purpose here at summer X.
+
+
+To help you discover that you have the power to create anything you want. To widen your horizons of what you thought was possible to create...
+
+
+...From the small:
+You can make your own laptop stand! That’s cool! And nifty, to you own specifications. And cool and good looking. And the satisfaction to know that *you* made it. You know how it works, so you can modify it and repair it. Like the things your grandfather might have made, it is quality stuff that can last a lifetime.
+        And, as a next step, which is integral to making anything physical - we document
+        it so that others may reproduce it later.
+
+
+…to the bigger...
+You can make that standing desk you’ve always wanted to have. Not only that, how about being able to make it to the exact specifications that you want?
+
+
+…to the even bigger…
+Remember that expansion to the house that you wanted to make, but the construction firm gave you a $200 000 quote? Now you can build it yourself for a tenth of the cost!
+
+
+...to the biggest of projects…
+That you never in a million years thought you could do!
+
+
+
+
+We give you the tools, the skillset, the guidance, the infrastructure to be able to make it happen.
+The skillset
+Rapid prototyping. 
+So you have an idea and you want to make it a reality. Learn the secrets of Toyota used to become an industry leader to increase your build speed by 10X. 
+You’ll be able to build way more complex things than you thought possible, save thousands of dollars in building materials  process. The end-product will be better than you could ever imagine! You will surprise yourself with the solutions you discover on the way that might make it better than anything that ever exist on the market.
+
+
+The ultimate creative power - the ability to create your own tools.
+This gives you ultimate creative power. 
+
+
+If you don’t know how to build your own tools, building can be prohibitively expensive. Only for the few rich. All the tools that I need to even get started! The startup cost
+                                    * They are expensive. Really, really expensive. Heck, they are even expensive to rent!
+                                    * They are not built to last - often they are built specifically not to last. So you have to buy a new one every X years, doubling or even tripling the cost over time.
+                                    * Repair and mantenence is super expensive.  
+They are hard to fix because they are all closed, proprietary designs which means they all have their own small particularities that you have to spend a lot of time getting acquainted with.
+A lot of the times the machines are designed to be impossible to fix. Sometimes the manufacturer even goes so far as to make it illegal to fix yourself. And so you have to pay for a dedicated repair person.
+                                    * A lot of tools are single function, which means they only do one job. So you have to buy a seperate tool for each individual job. In actuality, a lot of the times, a lot of the components are identical, save for one or a few parts. So you are basically paying for the same machine twice where you actually only needed those specific parts.
+                                    * They are hard or even impossible to modify for the kind of job and function you need it to make.
+
+
+
+
+
+
+However, with the power to make your own tools
+                                       * It’s much much cheaper
+                                       * Bootstrapping your own toolset from scratch
+                                       * To make what you want, exactly the way you want it, you want to be able to know your machine in and out. To know all the configurations, how it responds to this and that, and to be able to modify
+                                       * Because you are building it, you can make it muuuch, much more affordably. Save thousands of dollars. 
+                                       * You can make it so it is easy and cheap to maintain and fix if anything.
+
+
+
+
+Because you design it and build it can make it just the way you want for your project.
+You can make it so that it’s super easy and cheap to fix.
+You can make it in a way that it can be modified in a thousand ways.
+
+
+And because you know your machine in and out, you can fix it yourself!
+
+
+
+
+If you know how to make your own tools however, you can build absolutely anything.
+
+
+If you can make your own tools, you can create anything, aaaaanything.
+Even things that
+
+
+
+
+
+
+
+
+The power of modules.
+
+
+The power of collaboration. If you want to build something in your life you want to open up for collaboration with others. And you want to know how to collaborate with those people so that it goes smoothly.
+
+
+
+
+Sharing design - making it a business - a livelihood
+Learning all these powerful skills - it might very well be that you create something that is so valuable, so innovative, that it’s better than anything else on the market. Believe it or not, it is very possible.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[a]This is awesome. You already made the doc here open editable. It takes most people many tries before they do that.
+[b]No problem. We'll build one on Day 1, and you'll get a feel for a lot of how it can be expanded to other functions.
+[c]Impressive commitment clarity.
+[d]Awesome that you are learning code. To focus this for you - what do you think of teaching a small lesson during Summer X? If you can do it at a basic level, you can teach others more about it, and that will help you get fluent. I am just thinking - you definitely should be able to become a STEAM Camp instructor in no time - if you like.
+[e]What you are doing here is convenient. Instead of uploading to wiki, you are embedding screenshots in this doc - which is faster.
+[f]Come with examples here
+[g]Upload the file and a video later maybe.

@@ -1,0 +1,25 @@
+Title: Arduino Uno Requirement
+Source: https://docs.google.com/presentation/d/13KMS6npyhjHF923TkzzUzbC7KBu0nhTErZLDVA7pakk
+Linked from: https://wiki.opensourceecology.org/wiki/Arduino_Uno_Requirement; https://wiki.opensourceecology.org/wiki/Emmanuel_Odunlade
+
+Arduino Uno Design Requirements
+
+Requirements
+Start with Atmel 328 chip
+Etched via DIY, using the  circuit plotter to draw a mask using a marker
+Use USB to serial converter for practical programming
+5V power enters via USB or 5V header
+If using 5V header - 5V is tapped from  Universal Controller  via Dupont or MTA-100 connectors. MTA-100 preferred for flexibility
+Make it look like an Arduino Uno - interchangeable with Arduino Uno.
+This means that we have Dupont headers laid out just like on Arduino Uno, so we can use different arduino uno shields
+Etch OSE logo 
+Use dupont pin headers, such that Arduino Uno shields fit on this board.
+Include green LED power indicator light
+Use entire 70cm board to avoid necessity of cutting the board
+Produce replicable sourcing of the Arduino to make a kit
+Source file must be in KiCad, intermediate in FlatCAM, and CAM file in gcode for use wite D3D Universal Plotter
+USB to serial converter  $1
+MTA-100 2 connection
+Atmel 328
+USB A to A female
+Dupont Headers

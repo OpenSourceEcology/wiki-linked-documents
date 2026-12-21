@@ -1,0 +1,172 @@
+Title: John Blakley Printer Build
+Source: https://docs.google.com/presentation/d/193BQdY5sHd7cZ8Wk6sRUxOmwL-t4pkVoI_Xb0K461Dc
+Linked from: https://wiki.opensourceecology.org/wiki/John_Blakley_3D_Printer_Build; https://wiki.opensourceecology.org/wiki/John_Blakley_Log
+
+Current Issues
+
+All of a sudden the printer said card inserted but when when choosing what file to print, it says no card available
+Bought a new card 32 gb san disk (hc) it did the same thing as above said card was in but didn’t recognize any files
+I put the old little card in the new adapter card shell, formatted using fat (mac disk utility) and it started working again
+
+
+
+SD Card error
+
+used the anglecorner.ini and used the brims and then this started happening...
+-I noticed the extruder was 'catching' at certain points like a mini half second seizure or something, I went back and tightened each belt and the same thing started happening. Have you seen that before?
+
+-The filament is now pouring out the side of the nozzle as well as the center, it balled up and made a mess on the bed and print?
+
+https://drive.google.com/drive/folders/1eM_ey2tz2-rWmu00qG8WY9KDvFrLXI89?usp=sharing
+Extruder jitters
+
+Temperature of extruder and bed when heating either does not heat and needs to be reset and then works and the numbers jump 4-3 numbers up and down when heating very erradic
+Extruder goes up and stays 8 to 10 degrees hotter than 60 c
+Still takes 9-11 minutes to heat up and ready for print
+
+
+
+Heat of bed and extruder 
+
+Troubleshooting 
+Messy, bubbly and stringy prints
+
+If you’re printing smaller parts, turn temperature down to 200. This was printed at 230 below, notice the quality.
+
+To check fan temperature, Get a volt meter and measure voltage. You should get 24V at the fan all times, and 24V on blower only when you turn the blower on through the screen, but you may need to run a sample print file for the blower menu to appear.
+
+To check fan temperature, Get a volt meter and measure voltage. You should get 24V at the fan all times, and 24V on blower only when you turn the blower on through the screen, but you may need to run a sample print file for the blower menu to appear.
+
+**A volt meter is the first tool to go to: is there power where it's supposed to be? Or lack of power when things are off? There is a number of points that can be measured, maybe a diagram of all these would be good. Essentially - all the connections identified with what voltage they should have, and when, such as, 'only after print starts' etc.
+
+
+Troubleshooting Log 
+(slides above are final outcomes, this is just for informational purposes) 
+
+Stringy and messy prints first-seven attempts of belt clip
+Issues
+Nozzle appears to push through previous layers deforming print, making random chunks and the stringiness is very pronounced
+Prints are stringy and very messy, the bottom is difficult to remove and needs to be shaved manually (especially for the belt clip) 
+Troubleshooting attempts
+Tried ‘retraction distance’ to 4: print was worse then before when it was at 3
+Tried enabling z hop
+Layer height increased from .4 to .6 and initial layer height the same -fail
+Changed print speed from 25 to 15 mm/s -fail
+Tried heat gun to burn stringiness away but deformed print- fail
+Changed Infill overlap percentage to 50% instead of 0 -fail
+Infill overlap percentage to -20% from 0 -success
+Saw this, it could be the issue moist filament? 
+Bought different kind of filament to see if different outcome
+
+
+
+
+Stringy and messy prints eighth attempt of belt pinch
+Issues
+Still stringy and inconsistant in certain places (maybe due to moisture content of filament)
+
+Troubleshooting attempts
+Applied previous success of : Infill overlap percentage to -20% from 0 
+Nozzle isn’t moving into other layers as much
+changed build plate adhesion type from brim to none, much better and clean 
+
+Details
+Time duration: 14 min
+
+
+
+
+70% flow
+Retraction 3
+Stringy and messy prints ninth attempt of belt pinch
+
+80% flow
+Retraction 4
+
+If still bad try lower temp and slower speed?
+Stringy and messy prints 10th attempt of belt pinch
+
+100% flow
+Retraction 3
+Temp 215 (orig 230)
+Still messy as before
+
+
+Stringy and messy prints 10th attempt of belt pinch
+100% flow
+Retraction 4
+Temp 200
+
+
+Stringy and messy prints 11th attempt of belt pinch
+
+
+Where I put it before but it took 10 minutes to warm up
+I took the wool and covered it so only the tip was popping up towards the middle
+Side profile of depth of fiberglass in bed
+
+
+Taped the ends to make it easier to thread
+
+Pinched wire for easy threading to prevent poke through of fiberglass
+
+Taped the white thermostat to the black wires so it wouldn’t come out when bed moves, is that ok or should it be loose, should it be in a different location?
+
+OK.
+
+Flattened wool, fixed low spots
+Pinched fiberglass/nichrome to prevent them from touching each other
+Final placement of everything, does this look alright, I tried to keep it from touching the metal sides, is it ok if it touches a little or should it be not at all? 
+Is the height ok with everything or should the fiberglass be touching the top plate?
+
+QC: Should work.
+
+Heat Bed burned out. First instance of nichrome heater wire burning through the 1000F rated fiberglass sleeve.
+
+Issues: 
+>1000F temperature because 26 ga nichrome was less than 14’ long
+Insulation was placed on top of the heater element, trapping heat and burning through the insulation.
+
+
+Is it ok that it’s loose, does it need to be soldered?
+
+QC: solder it for extra security to eliminate possibility of wire disconnecting during heater element installation.
+
+Packed all the wool 
+
+QC: the low spots should be filled in by leveling out over the entire heat bed
+
+4’ of nylon  high temperature fiberglass sleeve and wrapped it with nichrome
+
+Is this good spacing, does spacing matter?
+
+QC. Perfect. Wires are not touching is the critical part.
+
+Towards the end, the nichrome overlapped a bunch, is that kosher?
+
+QC: no problem, as long as length of overlap is around 1” but not more
+
+Is it ok that the electrical tape is in the bed?
+
+QC: The tape will melt out at 105C , so as long as bed is under 105C, this tape will remain in place.  If the tape melts out, that is fine as long as no bare wire is exposed (sleeve is over the black wire, which is rated for 200C. This joint should be towards the edge of the bed, which is cooler and less likely to burn out.
+
+Had some frays, is that ok?
+
+QC: This has live wires exposed, so if this touches the top plate, it will electrify the top plate. This is not ok. To fix this, cut another piece of fiberglass as a second sleeve over this fray:
+Fiberglass sleeve before cutting
+Flare out the sleeve
+Put electrical tape around flares
+Finished sleeve with flared, fray-free  ends. Stick end of a sharpie inside sleeve to make a round hole so it is easy to feed this sleeve over other wire.
+
+Final placement in bed, is it ok for nylon fiberglass sleeve to touch the metal, can the nylon fiberglass sleeve be touching itself?
+
+QC: Keep fiberglass away from each other and from metal box. This minimizes the possibility of a short circuit occuring and burning out the bed. A short circuit can occur if a gap opens up in the insulated sleeve, or a nichrome strang pokes out of the insulation. 
+Should I put tape here to keep them together or does it matter?
+
+QC: Good question. If you tape the wires around where they exit the box, the lid will press down on them and hold the wires tight so they can’t pull out of the heat bed in case of a wire tangle when bed is moving.
+
+When I turned it on, the screen was on, but blank and the top light was flashing? I went through the connections one by one based on this video and everything was correct, still same result. 
+I thought the firmware should be on already. Looks like no firmware. Download the software.You may need to install u8glib. Upload using Arduino Environment.
+
+I downloaded 3D-Printer-OSE-Marlin-master and opened the ino file that opened with arduino, clicked the check to verify but couldn’t load it was saying this below, also downloaded the  u8glib beforehand
+This is where I have the u8 glib, is there anything else I have to do with it?

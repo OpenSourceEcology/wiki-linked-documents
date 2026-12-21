@@ -1,0 +1,88 @@
+Title: HydraFabber Diode Laser BOM
+Source: https://spreadsheets.google.com/ccc?key=0AkSuVVFQDiQndEIwcTFJdV9BRlpEUHhIVWQzZFVtV0E
+Linked from: https://wiki.opensourceecology.org/wiki/HydraFabber_Diode_Laser_BOM; https://wiki.opensourceecology.org/wiki/Tim_Log
+
+## sheet: Sheet5
+HydraFabber Diode Laser BOM
+Vendor	Part #	QTY	Description	Unit Cost	Total Cost	Notes
+Dilas	1.0	980nm 10W/200um 0.22NA diode module with integrated red pilot beam, power sensor, temperature sensor,	650.0	650.0	(fiber not included)	https://dl.dropboxusercontent.com/u/103131020/files%20for%20Paul.zip
+1.0	PHFSO processing head	1100.0	1100.0
+			TOTAL	1750	1750
+## sheet: FINAL
+Final HydraFabber CNC Mill Spindle BOM
+Vendor	Part #	QTY	Description	Unit Cost	Total Cost	Notes
+DigiKey	ATMEGA88-20AU-ND	1.0	ATMega88	3.76	3.76
+	296-6857-5-ND	1.0	DIFF. BUS TRANSCEIVER	0.75	0.75
+	LM2940IMP-5.0CT-ND	1.0	5V 1A VOLTAGE REGULATOR	1.83	1.83
+	SW262CT-ND	1.0	TACTILE SWITCH	0.64	0.64
+	160-1169-1-ND	7.0	LED, GREEN	0.06	0.42	step, dir, and power indicators.
+	160-1167-1-ND	1.0	LED, RED	0.064	0.07
+	PCE3517CT-ND	1.0	68uF CAPACITOR	0.325	0.33
+	399-1248-1-ND	1.0	100nF CAPACITOR	0.061	0.06
+	399-3498-1-ND	1.0	470nF CAPACITOR	0.394	0.79
+	311-0.0ERCT-ND	1.0	0 OHM RESISTOR	0.034	0.04
+	P120FCT-ND	1.0	120 OHM RESISTOR	0.099	0.1	optional RS-485 termination
+	P560ECT-ND	8.0	560 OHM RESISTOR	0.08	0.64
+	P20.0KFCT-ND	2.0	20K OHM RESISTOR	0.099	0.2
+McMaster	2867T57	1.0	Bronze Bushing, 0.625"ODx0.5"IDx1.5"L	4.48	4.48	spindle housing
+	57155K337	2.0	Ball Bearing, 0.5"ODx0.25"ID Flanged	7.0	14.0
+	6408K61	1.0	Flexible Spider	1.16	1.16
+	6408K913	2.0	Flexible Coupler, 0.25" ID	2.54	5.04
+	91124A010	1.0	Shim Washer, 0.255"ID x 0.005"T	13.73	13.73	1 pack = 50 spindles
+	94639A195	1.0	Nylon Spacer, 0.25"ODx2.3mmID	8.43	8.43	1 pack = 100 spindles
+Mouser	538-15-91-0060	1.0	2x3 PIN HEADER	0.65	0.65	programming header
+	538-15-91-2080	4.0	2x4 PIN HEADER	0.91	3.64
+	815-ABLS-16-B2	1.0	16 MHZ CRYSTAL, 20PF LOAD	0.45	0.45
+	581-12065A6R8CAT2A	2.0	6.8pF CAPACITOR	0.35	0.7	crystal load
+	649-71600-008LF	4.0	2x4 PIN RECEPTACLE	0.6	2.4
+SDP-SI	A 5X 9M0404	1.0	RIGID COUPLING WITH BoreS OF 4 / 4MM ON OPPOSITE SIDES	5.58	5.58
+	S51CAYM050050	1.0	RIGID COUPLING WITH BoreS OF 5(H7) / 5(H7)MM ON OPPOSITE SIDES	2.63	2.63
+Jameco	232047.0	1.0	MOTOR,DC,6-12V,19850RPM,2.1A 79.7G-CM,16.2W,SHFT 02.3X13mm Manufacturer JAMECO RELIAPRO Manufacturer no. MD5-2445	2.55	0.0	Spindle DC motor alternative
+	232101.0	1.0	MOTOR,DC,12-24V,22600RPM,1.4A 88.5G-CM,20.6W,SHFT 02.3X13mm Manufacturer JAMECO RELIAPRO Manufacturer no. MD5-1980AS-AA	3.95	3.95	Spindle DC motor alternative
+			TOTAL	63.206	76.47
+## sheet: Ordered HydraFabber CNC Mill Sp
+Ordered HydraFabber CNC Mill Spindle Mechanical BOM
+Vendor	Part #	QTY	Description	Unit Cost	Total Cost	Notes
+McMaster	2867T57	1.0	Bronze Bushing, 0.625"ODx0.5"IDx1.5"L	4.48	4.48	spindle housing
+57155K337	2.0	Ball Bearing, 0.5"ODx0.25"ID Flanged	7.0	14.0
+	6408K61	1.0	Flexible Spider	1.16	1.16
+	6408K913	2.0	Flexible Coupler, 0.25" ID	2.54	5.04
+SDP-SI	A 5X 9M0404	1.0	RIGID COUPLING WITH BoreS OF 4 / 4MM ON OPPOSITE SIDES	5.58	5.58
+	S51CAYM050050	1.0	RIGID COUPLING WITH BoreS OF 5(H7) / 5(H7)MM ON OPPOSITE SIDES	2.63	2.63
+Jameco	232101.0	1.0	MOTOR,DC,12-24V,22600RPM,1.4A 88.5G-CM,20.6W,SHFT 02.3X13mm Manufacturer JAMECO RELIAPRO Manufacturer no. MD5-1980AS-AA	3.95	3.95	Spindle DC motor alternative
+			TOTAL	27.34	36.84
+## sheet: HydraFabber CNC Mill Spindle El
+HydraFabber CNC Mill Spindle Electronics BOM
+Vendor	Part #	QTY	Description	Unit Cost	Total Cost	Notes
+DigiKey	ATMEGA88-20AU-ND	1.0	ATMega88	3.76	3.76
+	296-6857-5-ND	1.0	DIFF. BUS TRANSCEIVER	0.75	0.75
+	LM2940IMP-5.0CT-ND	1.0	5V 1A VOLTAGE REGULATOR	1.83	1.83
+	SW262CT-ND	1.0	TACTILE SWITCH	0.64	0.64
+	160-1169-1-ND	7.0	LED, GREEN	0.06	0.42	step, dir, and power indicators.
+	160-1167-1-ND	1.0	LED, RED	0.064	0.07
+	PCE3517CT-ND	1.0	68uF CAPACITOR	0.325	0.33
+	399-1248-1-ND	1.0	100nF CAPACITOR	0.061	0.06
+	399-3498-1-ND	1.0	470nF CAPACITOR	0.394	0.79
+	311-0.0ERCT-ND	1.0	0 OHM RESISTOR	0.034	0.04
+	P120FCT-ND	1.0	120 OHM RESISTOR	0.099	0.1	optional RS-485 termination
+	P560ECT-ND	8.0	560 OHM RESISTOR	0.08	0.64
+	P20.0KFCT-ND	2.0	20K OHM RESISTOR	0.099	0.2
+Mouser	538-15-91-0060	1.0	2x3 PIN HEADER	0.65	0.65	programming header
+	538-15-91-2080	4.0	2x4 PIN HEADER	0.91	3.64
+	815-ABLS-16-B2	1.0	16 MHZ CRYSTAL, 20PF LOAD	0.45	0.45
+	581-12065A6R8CAT2A	2.0	6.8pF CAPACITOR	0.35	0.7	crystal load
+	649-71600-008LF	4.0	2x4 PIN RECEPTACLE	0.6	2.4
+			TOTAL	11.156	17.47
+## sheet:   HydraFabber CNC Mill Spindle 
+HydraFabber CNC Mill Spindle Mechanical BOM
+Vendor	Part #	QTY	Description	Unit Cost	Total Cost	Notes
+McMaster	2867T57	1.0	Bronze Bushing, 0.625"ODx0.5"IDx1.5"L	4.48	4.48	spindle housing
+57155K337	2.0	Ball Bearing, 0.5"ODx0.25"ID Flanged	7.0	14.0
+	6408K61	1.0	Flexible Spider	1.16	1.16
+	6408K913	2.0	Flexible Coupler, 0.25" ID	2.54	5.04
+	91124A010	1.0	Shim Washer, 0.255"ID x 0.005"T	13.73	13.73	1 pack = 50 spindles
+	94639A195	1.0	Nylon Spacer, 0.25"ODx2.3mmID	8.43	8.43	1 pack = 100 spindles
+SDP-SI	A 5X 9M0404	1.0	RIGID COUPLING WITH BoreS OF 4 / 4MM ON OPPOSITE SIDES	5.58	5.58
+	S51CAYM050050	1.0	RIGID COUPLING WITH BoreS OF 5(H7) / 5(H7)MM ON OPPOSITE SIDES	2.63	2.63
+Jameco	232101.0	1.0	MOTOR,DC,12-24V,22600RPM,1.4A 88.5G-CM,20.6W,SHFT 02.3X13mm Manufacturer JAMECO RELIAPRO Manufacturer no. MD5-1980AS-AA	3.95	3.95	Spindle DC motor alternative
+			TOTAL	49.5	59

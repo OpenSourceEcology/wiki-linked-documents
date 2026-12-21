@@ -1,0 +1,212 @@
+Title: Bulldozer Calculations
+Source: https://docs.google.com/presentation/d/1tB8kfA3sChpUEL0dQzfg9cUKoH3c-ooXWjsufW0bcDE
+Linked from: https://wiki.opensourceecology.org/wiki/Bulldozer; https://wiki.opensourceecology.org/wiki/Idlers_Library; https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_3D_CAD; https://wiki.opensourceecology.org/wiki/Modular_Track_Unit_v18.01; https://wiki.opensourceecology.org/wiki/Tractor_Construction_Set_2017; https://wiki.opensourceecology.org/wiki/Tractor_v17.10_Calculations
+
+Bulldozer Calculations 
+Table of Contents
+
+
+Calculations
+Holding Power of Set Screws vs. Shaft Collars
+Bearings and Shafts
+Radial weight bearing capacity
+Axial holding power
+3” Bearing Capacity
+Ground Pressure
+Torque
+Track Weight
+Height Considerations
+Speed
+Weight and Traction Considerations
+
+
+Holding Power of Set Screws and Collars
+At 15 degree incline (going along the side of a hill) the static axial load is 25% of the weight 
+This is 2000 lb for one of the three 8000 lb Bulldozer units
+Each unit has 16 set screws, so each set screw needs to hold about 125 lb 
+Note that 2 set screws do not double holding power over one set screw [source, p22]
+A ¼-20 set screw, grade 8, has almost 3000 lb of clamp strength!
+Torsional holding power of a ¼”-20 and 5/16” is 1000 and 1500 lb, respectively [source, p.23]
+Note that clamping collar has about about 2.5x more holding power than a single set screw [ex., ¼” - source]
+This source shows that the Axial Holding Power (clamp collars) is equal to Torsional Holding Power (set screws)
+Ex, Clamp collar, ½” holding bolt - is 1500 lb, vs. clamp load of ½” bolt is 6000 lb
+3” ID clamp collar data 
+7200 lb axial load - ⅜” set screw
+¾-10 G8 bolt has 30,000 lb of clamping force
+
+power cube
+power cube
+Torque Calculations - Scenarios
+MicroTrac CAD
+tracks driven by 2 motors
+Single track drive, no geardown:
+15,750 in-lb torque hydraulic motors mean that at 4” radius - torque is 3900 lb per drive motor (2500 PSI) and 4625 lb intermittent (3000 PSI)
+Correction: 4” is track pins; tracks are at 5” - see this - thus 3150 lb of drive torque continuous, and 3700 lb intermittent
+1-6 drive motors may be used
+2 Power Cubes produce the rated flow for the hydraulic motors
+green = tracks
+grey = Power Cubes
+power cube
+power cube
+power cube
+tracks
+tracks
+power cube
+tracks
+
+power cube
+power cube
+tracks driven by 2 motors
+.6 kg/cm2 for CAT D6
+OSE tracks have 42” x 10” of ground contact
+OSE - 420 x 2 sq in for 2000 lb = 2.4 lb/sq in = .17 kg/cm2
+This is for a 2000 lb minimalist MicroTrac
+for 8000 lb and 2 tracks like this - we have .68 kg/cm2 - 13% over industry standards
+CONCLUSION - current track system is large enough to exhibit ground pressure comparable to industry standards
+The question of idler strength is addressed in subsequent pages
+power cube
+power cube
+power cube
+tracks
+tracks
+power cube
+tracks
+Ground Pressure Calculations
+
+Scalability Questions
+Build relies on simple scaling of the base prototype of MicroTrac 1’s Power Cube - Universal Rotor - Track Unit:
+Does Power Cube scale indefinitely in number?
+Yes
+Track pads were ⅜”x3”x10” on Microtrac
+Is there any reason why ½”x3”x10” would not hold additional weight - increased from 1000 lb to 4000 lb per track?
+Note: it would be favorable if shaft were 3” thick for the idlers. Need to increase idler size if want to go to 3” shaft
+Idlers are  8”, and overall track surface has 12” diameter
+Hi-Trac configuration is the only one possible, as the drive sprocket is small and universal rotors would have zero ground clearance
+Current clarance at shaft  is about 6” from the ground, and 9” overall
+Clearance would increase to 8” at shaft and 11” overall if 10” idler were used
+Clearance is addressed with 6” height for 2’ track separation
+Weight that a 1-⅞” shaft would have to support = 4000 lb at 4” leverage of shaft
+12” diameter
+
+1-6 Power Cubes can be used
+Control configuration allows use of 1-6 Power Cubes at any time
+Power cubes can feed from 2 to 6 motors
+Control configuration allows use of 3 speeds based on decreasing torque by using a fraction of the available motors
+2 Power Cubes can drive a single motor for a top rotation speed of 140 rpm on the drive sprocket with 10.5” drive diameter (surface of tracks) = 4.4 mph = 385 feet per minute
+1.5 Power Cubes per motor gives 3.3 mph speed
+Torque for each drive motor is 3000 lb at the 5.25” radius of tracks driven by an 8” sprocket
+What is the torque of a CAT D5 or D6?
+4.4 mph - compared to 2.3 minimum forward speed of CAT D6 and 7 mph maximum - is decent
+Compare to average 3.1 mph walking speed of people
+6 Power Cubes driving 6 hydraulic motors yields a 2.2 mph ground speed
+About 100% of the minimum (highest torque) CAT D6 speed
+SUMMARY: 100% of industry standard speed is obtainable at high torque. Torque is about the same as the CAT D5.
+Speed Calculations
+
+The coefficient of friction ranges 0-1
+he coefficient of traction can be higher than 1.
+This means that a bulldozer with aggressive tracks can pull more than its own weight.
+For example, a 60k lb bulldozer can pull 110k lb - a coefficient of traction of 1.8 
+Thus, if we have aggressive tracks on MicroTrac with a coefficient of traction of 1.5 - and a torque limit of 18,000 lb - we do not need more than about 12,000 tractor weight to elicit 18,000 lb of torque.
+This also means that 18,000 lb of torque is not much for a serious earthworks machine (CAT D6 scale is preferred)
+Still, this is 4.5x heavier traction than all of our past tractors (4000 lb torque)
+For heavier duty applications, we could use a geardown of 2x to get to the 24,000 lb machine and 36,000 lb torque
+This is valuable in that we can max out the scale of OSE bulldozers at that level, and for any more power scaling, we can do trained versions.
+In terms of phasing, the D5 scale is a good idea
+But - why can a dozer move only (by blade capacity) ½ or less its own weight, or only ⅓ or ¼  afforded by its coefficient of traction?
+D6K
+D6T
+Weight and Traction Considerations
+
+Bearings + Shafts - Radial Load
+A bearing has 2 ratings: static and dynamic. The static load rating is the load that the bearing can take when a shaft is not spinning. The dynamic rating occurs when the shaft is spinning. The dynamic rating is typically larger than the static. [source] 
+UC210 (1-⅞” bearing) can hold 4600 lb in the static case and 7500 lb dynamic
+Axial rating is 0.5 of the radial load rating [Source, p. 29]
+
+1-⅞” Bearing - Idler Wheel Capacity
+
+Bearing #UC210-30
+3800 lb radial load at 140 rpm or 4500 lb at 70 rpm (case of bulldozer with 6 Power Cubes and 6 Universal Rotor units)
+This is dynamic, so static rating is lower
+The static rating is probably insignificant because dynamic peak loads of 10x the dynamic rating must be considered
+2 of these at 70 rpm are  9000 radial load per bearing, with 2 idlers per side - so 18,000 lb load rating per MicroTrac
+Requirement is 40,000 for dynamic loads. 
+Thus, we have aboout 5x dynamic load rating, not the desired 10x dynamic load
+This may be ok because tracks roll smoothly on the ground
+This calculator shows that 10x dynamic force is obtained from a drop of 18” from the ground (.5m) (assuming coming to a stop over 2”)
+Housing #F210
+How much does a 1-⅞” shaft bend under 40000 lb? Ie, 10x the module weight for dynamic loads?
+Answer: .4” if force is 8” (.2 m) away from shaft (see Beam Deflection Calculator)
+However, each Power Cube has 2 shafts, so load on each is 2000 lb, or 20,000 lb for dynamic loads - or 0.2” deflection
+Thus, 2” shaft may work
+Question: Think of 3 units of 8000 lb if we use a complete MicroTrac (‘drive section’ with 2 Power Cubes and 2 universal rotors) as a basic scaling unit. Thus, each Universal Rotor is asociated with a single track. Thus, each track section holds 4000 lb. There are 2 idlers in each track section. 2 idlers have 4 bearing. Design criterion: allow 10x dynamic load ratings compared to the weight of the machine. So 40,000 lb rating is required to handle dynamic loads robustly. This means no breakage outside of extreme events such as a free-fall event or instant dead stop.
+
+Detail of Shaft Bending
+Area moment of inertia of circle (cross section of rod)  = pi/4 r4
+
+Deflection of unsupported rod -           = (100,000x0.23)Nm3/((157x109x10-6)Nm4) = 800/(157x103) = .005m =.5 cm
+
+W= load (N) = 10,000 kg*10m/s2 dynamic loading
+L= lenght (m) = 0.2 m
+E = modulus of elasticity (N/m2), Pa = N/m2; 200 GPa for cold rolled = 200x109 N/m2
+ I = pi/4 x (.024 m)4=pi/4 x 3.3x10-7 m4
+
+0.5 cm = 0.2” - so same as last page, verified
+
+3” Bearing Capacity
+
+Bearing #UC215-48
+7500 lb radial load at 140 rpm
+9000 lb radial load at 70 rpm
+Housing #F215
+Using 8 of these bearings, we get 72,000 lb rating per MicroTrac
+This is about 9x the 8,000 lb weight goal per one of the 3 sections of the bulldozer 
+If axial load rating is ½ the radial load, then axial loading is 36,000 lb - or about 4x safety factor
+
+Idler Axial Load Calculation
+3” and 1-⅞”
+3” Bearings (6.26” bolt pattern) with 7/16”-20 set screw
+Set screw has 3600 lb of holding power on 3” shaft
+Each 8000lb  MicroTrac Module has 8 bearings and 16 set screws, or 8*1.75*3600 = 50k lb holding power, or 6x safety factor
+Stop collar also assists in dynamic axial load dissipation
+Compare this to 1-⅞” bearings, and ⅜”-24 set screw of 2000 lb holding power, so approximately 3x safety factor for dynamic loads
+Safety factor of 4-8 recommended for dynamic applications
+Compare to axial = ½ radial load capacity of bearing, which should be higher (bearing breaking)
+OD
+wall
+3” bearing bolt pattern
+(6.26”)
+LibreCAD source file
+Idler Pipe
+Idler Module
+
+Track Weight
+Pitch ~ 2.85”
+Roller ~ 1.9”
+Pads = ½”x3” steel
+Weight - if using ½” steel - 42 track sections per track - 2.5” x10” = 145 lb cleats, 145 lb side pieces
+2.7 lb per foot of shaft - 3.5” * 42 pieces = 33 lb of shaft
+6.4 lb for xxh pipe, 1.5” - 42” or 3.5’ * 6.4 = 22 lb tube
+-> 345 lb total weight of ½” track. Pushing the limit of 1 person rolling the track on the ground
+
+
+Machine Height = 58” for existing MicroTrac
+Track Platform Height under the Power Cube using existing 8-tooth sprocket geometry and considering 8” schedule 40 pipe (.32” wall, 8.63”OD) for idlers: 
+
+
+
+
+
+
+
+
+
+
+
+Actual height is 58”
+
+Wheel
+Motors
+
+Quality Control Checklist	
+Tightening of bearing-to-shaft set screws - see torque table

@@ -1,0 +1,73 @@
+Title: Module - Torch Height Controller
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdHdfY1dScVZtQ3ZJOWlkdHBkT3R4Rmc
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Torch-Router_Table_Development; https://wiki.opensourceecology.org/wiki/Module_-_CNC_Torch_Height_Control; https://wiki.opensourceecology.org/wiki/Module_-_Torch_Height_Controller
+
+## sheet: Sheet1
+Phase 0 - Background + Process	Protocol	Link to Work Product	Collaborators	Verified	Comments
+Machine Description, Specifications, Analysis of Industry Standards and OSE speciifcations Check	http://opensourceecology.org/wiki/OSE_Specifications_for_Product_Design
+Machine Infographic	http://opensourceecology.dozuki.com/c/Infographic
+Module Infographic
+Product Ecology	http://opensourceecology.org/wiki/Product_Ecologies	http://opensourceecology.org/wiki/File:9b-Customfabecology.png
+Modules (Module Breakdown)	http://opensourceecology.dozuki.com/c/CNC_Circuit_Mill_Modules
+Interfaces
+General Development Method - link to the Mother
+Development Approach and Path	http://opensourceecology.org/wiki/Development_Approach	http://opensourceecology.org/wiki/CoolRAMPS
+Documentation Standards
+Communications Channels	http://opensourceecology.org/wiki/Torch_Height_Controller_Discussions
+Phase 1 - Concept
+Product Dashboard + Specifications
+Physics of How it Works
+Design Rationale	http://opensourceecology.org/wiki/Design_Rationale
+Initial Component Choices
+Module Concept Diagram		http://opensourceecology.org/wiki/Paul_Log#Mon_Jul_15.2C_2013	needs concept drawing
+OSE Specifiations Review	http://opensourceecology.org/wiki/OSE_Specifications_for_Product_Design
+Interface Concept
+Module Infographic
+Concept Video	http://opensourceecology.org/wiki/Concept_Video
+Concept Animation
+Phase 3 - Basic Design
+basic calculations	http://opensourceecology.org/wiki/Basic_Calculations
+Basic Structure
+Motion Analysis	Upload sketch up drawing
+Fasterners/Bolt Pattern
+Functional Diagram
+Logic Diagram
+Phase 3 - QA Basic Design
+OSE Spec Review - % Score
+design for disassembly review
+modularity review
+design for fabrication review
+product ecology review
+minimize parts and optimize size/fit
+minimize cost by part substitution	http://opensourceecology.org/wiki/Minimize_Cost
+Phase 4 - Complex Build Design
+Controls
+Electronics	http://opensourceecology.org/wiki/Paul_Log#Tue_Jul_30.2C_2013	paul n
+KiCAD schematic	http://opensourceecology.org/wiki/CNC_Torch_Height_Control_Schematic	paul n
+electronics - library files in KiCAD
+Software
+Firmware
+Complex Build Design
+Phase 5 - QA Complex Build Design
+review parts fit including after motion
+review sizing calculations
+Phase 6 - Rapid Prototyping - Iterative with Phase 4
+test-driven design - basic experiment	http://opensourceecology.org/wiki/PSoC_Torch_Height_Sensing#24_July_2013	chuck h
+Phase 7 - Build Preparations
+Exploded Part Diagram
+Bill of Materials	http://opensourceecology.org/wiki/How_to_Make_a_BOM
+Phoenix Assembly Method	http://opensourceecology.org/wiki/Phoenix_Assembly_Method
+IKEA-Style Fabrication Diagrams
+Step by Step Workflow and Role Division
+Workshop Diagram
+Tools & Consumables Preparation
+Phase 8 - Build
+Personnel Task Allocation and Workflow
+Test/Collect Data
+Prototype Assessment
+Correct Fabrication Instructions
+Accept Design
+Phase 9 - Testing and Data Collection
+Testing Protocol	http://opensourceecology.org/wiki/Testing_Protocol
+Prototype Assessment	http://opensourceecology.org/wiki/Prototype_Assessment
+Improvement Suggestions

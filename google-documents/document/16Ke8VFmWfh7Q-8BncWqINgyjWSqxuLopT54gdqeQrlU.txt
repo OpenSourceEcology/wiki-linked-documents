@@ -1,0 +1,276 @@
+Title: OSHW documentation standards
+Source: https://docs.google.com/document/d/16Ke8VFmWfh7Q-8BncWqINgyjWSqxuLopT54gdqeQrlU
+Linked from: https://wiki.opensourceecology.org/wiki/Documentation_Standards
+
+﻿OSHW Documentation Standards
+
+
+-
+REFERENCES
+Industry Standards
+Other
+Development Standards
+GENERAL GUIDELINES
+Guidelines
+Platform Specifications
+Collaboration Tools
+DEVICE INFO
+Additional Info
+BUILD INSTRUCTIONS
+Dashboard
+Mechanical Component
+Electronics & Power Electronics Component
+Hydraulics & Pneumatics Component
+Optics Component
+Chemistry Component
+Software Component
+Device Assembly
+-DISTRIBUTIVE ENTERPRISE
+
+
+________________
+
+
+NOTES
+Version 1 of the documentation standards assumes availability of computers, internet access, as well as open source and freeware software. Version 2 should focus on cheaper hardware and simpler software for delivery (eg. raspberry pi and cell phones)
+________________
+STEPS
+* First draft of standards
+* Apply to OSE CEB press to test practical implementation
+* Revise standards according to lessons learned from practical implementation
+* Flesh out standards and format for delivery of V1
+* Stakeholder reviews
+* Revise standards according to reviews
+* Assess existing technical solution
+* Protocol for fulfilling and delivering documentation (includes recommended tools and platforms for collection and delivery of information)
+* Define protocol for online OSHW search engine (crawls the web and pulls in documentation)
+* Create V2 of documentation standards (low tech, raspberry pi)
+________________
+
+
+Goals
+* Value proposition - an inclusive protocol, not platform, aimed at long-term development of open source hardware
+* Document existing open source industry standards for file formats 
+   * ex. Open Inventor format -  http://oss.sgi.com/projects/inventor/
+   * Work product - white paper on open standards for all types of media, intended for generating awareness on long-term direction of open source economic development
+* Use existing platforms and identify best options until open source substitution is possible
+   * Ex. Sketchfab for STL viewing has free account for 10 uploads, paid for more - https://sketchfab.com/show/64bgWqfqhSnN7fA9VpLWBiQkz2c - 
+* Review this document by strong stakeholders
+   * Identify leading stakeholders and institutions, such as Lasersaur, Open H20, OSHWA, OHANDA, Hexayurt, GrabCAD, and others
+* * Industry Standards
+* Open Source Hardware Association: definition 
+
+
+* GitHub: collaboration tools; wikis; issue tracking; code review (pull requests - “Pull Requests are discussions about changes you've pushed to a repository on GitHub”; commit comments; branching and merging (visualization tool); code hosting (file history, blame annotate, edit online); community tools (activity streams, developer profiles)
+* Upverter (electronics): design tools (allows for real time collaboration, embeddable schematics, forking) -> generates BoM -> order or parts and have boards manufactured directly from the platform
+* iFixit Repair Manuals / Dozuki: step by step instructions for repairing hardware (list of tools and parts, needed, difficulty level, lots of pics, simple instructions, several formats - pdf, xml, embed); simple form to generate manuals; revisions history. Downside: proprietary and cloud-based.
+* Open Structures
+* Sparkfun: schematics, eagle files, components’ datasheets, tutorials (external links)
+* Lady Ada’s OSHW Layers
+* Thingiverse: nice user interface
+* Instructables: step by step instructions w/ pics + text, option to download instructions as PDF
+* Make: Projects: uses iFixit’s manuals interface
+* RepRap
+
+
+Manifestos
+* Maker’s Bill of Rights (relevant for design standards)
+* Self-Repair Manifesto
+* The Cult of Done Manifesto
+Other
+* IKEA furniture documentation - oven panel example
+* Frog Collective Action Toolkit
+* HowDo
+* Army Manuals - Exhaustive Documentation example
+Development Standards
+* Open Structures Design Guidelines
+
+
+________________
+
+
+GENERAL GUIDELINES
+Guidelines
+* Parts lists should include item description, quantity, price, source, notes, parts numbers, links to datasheets - as well as manufacturers/distributors and cost info whenever possible. Parts lists should be distributed as attached text files if the list is more than a dozen parts. Nathan: “A spreadsheet of parts used in the device. This may include or link to other OSHW projects (Russian dolls). Example formats: CSV, XLS, Google doc. If your CAD package has integrated or add-on BoM management tools, those are also a good option. Examples include the built-in tools in SolidWorks and bom-ex for Eagle. Sometimes this is simply a human-readable text file with one line per tool, material, reagent, etc. Including part numbers, suppliers, and vendor information is encouraged!”
+* Provide all files in more than one format (eg. DXF but also PDF, google sketchup but also STL)
+* Provide information on alternative materials whenever possible
+* Provide vector or hi-res raster images to allow zooming in on details
+
+
+Platform Specifications
+* Platform functionality should allow edit, history and printout/embed
+* Documentation components should be modular and embeddable
+* Use breadcrumbs
+* Embraces RDF for Semantic Web
+Collaboration Tools
+* Comments
+* Issue tracking
+* Branching and merging
+* Commits, review, upvoting, editing content
+* Version tracking
+
+
+Modules
+* Structure
+* Mechanics
+* Electronics
+* Hydraulics/Pneumatics
+* Materials
+* Optics
+* Others
+* Full Assembly
+________________
+
+
+DEVICE INFO - focus on metainfo that brings this into context of greater Open Hardware Community (Mappr semantic mapping)
+  
+
+About the Device (core). 
+* License - clarity up front on open source viral clause 
+* Hi-res images of device (preferably vector drawing + clear photo)
+* Textual description w/ link to translate. Ie., what is this and why it’s important.
+* Version number and date
+* Tree of derivatives w/ version/release numbers and dates (image - version map). OS 
+   * Version history - past work organized as entries to 
+* Change Log, Commits, Upvotes 
+* Status (working, prototype, in development, enterprise status (product shipping, Open Business Model + Distributive Enterprise)
+   * Key development points - for perspective and heads-up to potential user
+* Authors / contributors / credits / organization - recognized Logos on Contributor Page
+* License and contributor agreement for content contributions
+* Tags (RDF for semantic web + mashup & remix)
+* Label (square with icons where you readily see level of completion of opensourceness) - clickable verifiable label; self-violations reporting
+* Development Link (if one is interested in commits, push, pull, fork)
+* OS Tech Pattern Language Component Primitives (a la pattern language)
+* Status Brief - status of project and documentation
+* Design Standards - values of this hardware in development; iconized (DfD, DfL, DfM, DfA, Modularity, Scalability, Ecological Design, Natural Materials, etc.)
+
+
+Dashboard (core):
+* License
+* Difficulty level
+* Time required
+* Overview of steps
+* BOM 
+* Required tools (software + hardware)
+* Required space
+* Required skills
+
+
+Highly recommended:
+* 3D rendering of device
+* 3D Functional Animation of Device for complete production context (ex. CEB press from dirt digging to bricks in a house)
+* Exploded Part Diagrams
+* Systems Engineering Breakdown Diagram
+* Compatibility w/ other devices
+* Dependency - what is required to use this
+* Semantic map markup - via Mappr
+* Scaling Calculations
+
+
+Additional Info:
+* Value proposition - not
+* Study of industry standards
+* Product Ecology Brief
+* Field testing data
+* Wikipedia reference
+* History of a particular device for context
+
+
+________________
+
+
+BUILD INSTRUCTIONS
+Sample Navigation Box
+Dashboard
+For each component:
+* License at component level
+* Difficulty level
+* Time required
+* Overview of steps
+* BOM 
+* Required tools (software + hardware)
+* Required space
+* Required skills - a tutorial and badge for each skill - as in DIY.org badges
+
+
+
+
+Highly recommended:
+* Full ergonomics
+* Total cost (link to itemized budget)
+* OSHA safety and health information
+* Related resources (links to platforms, tutorials, specifications, etc.)
+* PDF, XML and embed code for assembly instructions
+* Design rationale (The rationale includes functional mechanisms, layout, geometry - and may include any other information that is critical for specifying how the machine will be converted from concept to real product)
+* Conceptual design
+* Scaling calculations
+* Theory (how and why it works, may be just links to relevant external pages, such as wikipedia)
+Fabrication Component
+Mechanical components, enclosures, etc.
+
+
+Core:
+* Textual description of component w/ link to translate
+* Fabrication diagrams: 2D and 3D CAD drawings 
+   * http://sketchfab.com/faq#embed
+* CAM source, preferably in one or more standard formats - PDF + DXF for subtractive manufacturing, STL + Google SketchUp + SCAD for additive manufacturing.
+* Preview of 2D (PDF, BMP, PNG, GIF, JPG) and 3D CAD files (STL, Google Sketchup, etc.) 
+* Fabrication Drawings
+* IKEA-style  fabrication diagram
+* Assembly instructions:
+Exploded view drawing
+Step by step instructions IKEA-style (w/ drawings and//or photos)
+Instructional videos
+HowDos
+
+
+Highly recommended:
+* 3D model of assembly
+* Fabrication procedure
+* Machine settings for fabrication and for CNC (eg. power/speed setting for laser cutter)
+* CAM device-specific file
+Electronics & Power Electronics Component
+In addition to the dashboard:
+* Textual description of component w/ link to translate
+* Schematics (symbolic representation of the circuit, showing how to connect the components), preferably in hi-res PDF, BMP, PNG, GIF, JPG. Use Fritzing? Other formats: Eagle, Altium, KiCad, gEDA, BRL-CAD
+* PCB layout (concrete representation of the circuit, used to fabricate PCBs), in vector artwork format preferably as Gerber/Excellon and PDF.
+Hydraulics & Pneumatics Component
+In addition to the dashboard:
+Optics Component
+In addition to the dashboard:
+Chemistry Component
+In addition to the dashboard:
+Software Component
+In addition to the dashboard:
+* Source Code (annotated)
+* Firmware
+* Example formats: text file, repository, zip
+* Instructions for installing, compiling, etc.
+* Any libraries or links to libraries that are needed
+* An honest assessment of the state of the code: Beta, “a barely working hack”, etc.
+* Adequate documentation of things that are done verses things to do, as well as any authors/sources referenced (this is not specific to code).
+* Use version control.
+Device Assembly
+* Step by step instructions IKEA-style. See also Dozuki.
+
+
+________________
+
+
+USER MANUAL
+* Overview
+* Safety Procedures and Considerations
+* Operation Procedure
+* Maintenance
+* Breakdowns and Repair
+* Assembly
+* Disassembly
+________________
+DISTRIBUTIVE ENTERPRISE
+Core:
+* License
+* Ergonomic Analysis - explanation of types of steps for optimized production
+   * Spreadsheet of steps and time required
+* Workshop Layout for Collaborative Production Scenario
+* Supply chain development - map of suppliers of parts, CNC cutting, off-shelf parts and fabricated components
+* Analysis of industry standards - includes proprietary and open source variants

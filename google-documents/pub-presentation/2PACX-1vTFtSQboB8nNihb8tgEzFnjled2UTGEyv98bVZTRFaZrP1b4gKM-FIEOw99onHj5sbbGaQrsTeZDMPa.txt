@@ -1,0 +1,228 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTFtSQboB8nNihb8tgEzFnjled2UTGEyv98bVZTRFaZrP1b4gKM-FIEOw99onHj5sbbGaQrsTeZDMPa/pub
+Linked from: https://wiki.opensourceecology.org/wiki/STEAM_Camp_Module_Specifications
+
+## slide 1
+Motor ESC - After Power Supply, this controls speed.
+We can already use voltage control, and possibly get good results - but phase control via ESC can be used to time the power to the coils to get more efficient operation at as high a voltage as possible. Power=IV=I2R. The higher the voltage, the smaller the fraction of resistive loss?
+
+Building the ESC: how it works - from AmazingDIYProjects
+How it works on the high power side:
+The high power side turns the batteries DC into AC in crude and simple mechanically-
+electronic manner. Start out with a HexFet power transistor named: IRFP3703 (12-18V) or
+ IRFP3710/IR (up to 48V).
+The IR-diodes sends out a light beam which can only reach the photodiodes when the ignition
+hole on the rotor is in the right position. Once the IR-light reaches the photodiode the first half
+of the high power circuit is activated. When the IR-light reaches the photodiode a small
+current passes trough the photodiode, which triggers the transistor.
+
+As soon as the IR-light is turned off by the rotation motion of the rotor, the transistor is turned
+off. The residual electricity in the Gate-connection is drained away trough the 1k Ohm resistor.
+
+The cycle repeats when the rotor hole lets the IR-light through to the next photo diode which
+activates the other half of the high power circuit. The only difference is that the outgoing
+cables from the power circuits are “swapped”; negative out circuit1 connects to positive out
+circuit2 and positive out circuit 1 is connected to negative circuit2. .The result of the rotors
+ignition hole passing the two photo diodes result in an alternating current, AC.
+When the power is on, all the 20 electromagnets get activated and attracts/repels all 40
+permanent rotor magnets at once. The next part of the cycle is started when the ignition hole
+in the rotor lets the light beam from the second IR-diode pass trough to meet the second
+photodiode. The whole cycle repeats with one important difference. The current runs the other
+way trough the electromagnets causing them to repel the magnets that were attracted and vice
+versa.
+This is effective but has two major flaws:
+
+1. It does not self-start at times
+2. You can not throttle the motor, there is only on and off. And this brutal way of starting the
+motor often burns the power transistors at voltages over18 volts.
+There is again an effective solution. By building a pulse width modulator, PWM, you can
+easily adjust the power level. Notice that it is not the main power source we pulse directly.
+Instead it is the IR-diodes that are pulsed! Since all the electronics of the high power side of
+the motor is so fast, switching this setup works great without any lagging or other
+complications up to at least 10kHz.
+
+Picture shows the components necessary to complete the electrical system of the motor.
+
+## slide 2
+J
+
+J
+
+Commutation Logic Requirement
+
+Functioning Mechanism:
+
+1. Coil power turns on for a short time (⅛ duty cycle) when magnet is over edge of coil, top view:
+
+
+
+
+
+
+
+
+
+
+2. The magnet at that time is closest to J for highest force F=JxB, side view:
+
+
+
+
+
+
+
+
+
+
+
+
+3. The -J commutates to +J once it goes to the maget because second LED activates opposite current
+
+LED is on only for a short time when LED is over the hole (⅛ duty cycle?)
+
+coil
+
+coil
+
+magnet
+
+Opposite coil
+
+magnet
+
+B
+
+J
+
+-J -J
+
+J xB
+
+## slide 3
+magnet
+
+Back of Envelope Efficiency Calculations
+
+Functioning Mechanism:
+
+1. Using magnets and coils with minimum separation, where coil has magnets on both sides:
+
+
+
+
+
+
+
+
+
+
+2. It appears the efficiency is affected negligibly by the coil resistance (PJxB>>Pcoil resistance), but will be affected by the geometrical overlap.
+3. Assume 1% loss for bearing efficiency
+
+coil
+
+coil
+
+magnet
+
+magnet
+
+magnet
+
+coil
+
+Only vertical component of this current contributes to JxB
+
+Vertical
+
+## slide 4
+magnet
+
+Back of Envelope Efficiency Calculations
+
+Functioning Mechanism:
+
+1. Using magnets and coils with minimum separation, where coil has magnets on both sides:
+
+
+
+
+
+
+
+
+
+
+2. It appears the efficiency is affected negligibly by the coil resistance (PJxB>>Pcoil resistance), but will be affected by the geometrical overlap.
+3. Assume 1% loss for bearing efficiency
+
+coil
+
+coil
+
+magnet
+
+magnet
+
+magnet
+
+coil
+
+Only vertical component of this current section contributes to JxB.
+Yellow part does not  waste much energy because it doesn’t interact with much magnetic field. Thus for practical purposes: efficiency is defined as the fraction of black vector that is vertical compared to overall black vector?
+
+Vertical
+
+## slide 5
+Back of the Envelope Efficiency
+
+Requirements
+
+1. fdga
+
+A=r Sin 60 = 0.87 r
+
+B = 2 pi r / 6
+= R pi/3
+
+Efficiency =A/B
+=83% upper magnetic efficiency limit
+
+B
+
+A
+
+r
+
+## slide 6
+Summary of Commutation
+
+Requirements
+
+1. 2 LEDs are lit inside stator pointing outwards
+2. Holes in rotor turn on transistors when magnet is over the edge of the magnetic coil (see next page)
+3. There are 2 LEDs that reverse polarity, and therefore only half as many (10) light holes as magnets (20)
+
+Coils Alternate in polarity:
+
+Control Photodiodes are outside on bearing mount
+
+Control LEDs are inside stator pointing out
+
+Front Bearing Mount Plate
+
+Stator
+
+Rotor 1
+
+Rotor 2
+(underside)
+
+## slide 7
+Ingition Holes
+
+Ignition holes about 2-3 mm diameter. Distance between them is  about 14 mm. Each hole is lit twice (about 5 mm of light out fo 14 mm so about ⅓ duty cycle). Note that the shorter the duty cycle, the more efficient the motor (to an extent).
+
+Stator
+
+Rotor

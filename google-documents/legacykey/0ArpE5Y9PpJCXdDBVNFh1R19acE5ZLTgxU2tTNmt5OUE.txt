@@ -1,0 +1,68 @@
+Title: Development Contributors
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdDBVNFh1R19acE5ZLTgxU2tTNmt5OUE
+Linked from: https://wiki.opensourceecology.org/wiki/Dashboard_Backup_May_13; https://wiki.opensourceecology.org/wiki/GVCS_Modules; https://wiki.opensourceecology.org/wiki/OSE-OSHW-Dev-Backhoe; https://wiki.opensourceecology.org/wiki/OSE-OSHW-Dev-Backhoe-Backup; https://wiki.opensourceecology.org/wiki/OSHW-OSE-Dev-6_In_60; https://wiki.opensourceecology.org/wiki/OSHW-OSE-Dev-Backhoe
+
+## sheet: Modules
+	Global Village Construction Set Modules	Contributor	Link 1	Link 2	Review	Quality Control Checklist	Status Code	DXF	Ready for Parts Sourcing?
+0.0	CRITICAL 1-DAY MODULES		https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArpE5Y9PpJCXdGlfdm80X3JFUWtzR3hCRzRleUR6dFE#gid=1		http://opensourceecology.org/wiki/Tractor_Construction_Set_Critical_Modules	http://opensourceecology.org/wiki/Quality_Control_Checklist_Template
+	BULLDOZER
+	bulldozer geardown	James Wise - http://opensourceecology.org/wiki/Dorkmo_Log	http://opensourceecology.org/wiki/James_Log	http://opensourceecology.org/wiki/Dorkmo_Log	needs DXF for large sprocket - to be CNC cut
+	Bulldozer 40" steel wheels - 3" shaft		http://opensourceecology.org/wiki/Monica_Log		needs plywood cutout for form -+ need design + DXF
+	bulldozer wheel treads
+2.0	3" wheel hub		http://opensourceecology.org/wiki/3_Inch_Wheel_Hub		need design + DXF. Neededd for Truck and Dozer
+	Wheel Base Module				Need design finished
+	Ignition Switch Module.		http://opensourceecology.org/wiki/Ignition_Switch_Module		Not done. Ask Wayne.
+	Control Cab		http://opensourceecology.org/wiki/Control_Cab_Module		2 People on Cab. Foot pedals need finishing + rats nest needs fixing
+	bulldozer blade	Leandra	http://opensourceecology.org/wiki/Leandra_Log#June_11.2C_2013		Complete.				DXFs ready for cutting.
+	bulldozer arm module				Add the Bobcat Standard Female on the overall Blade Assembly. finalize that with correct cylinders
+	bulldozer Pivot	Jordan, Chris	http://opensourceecology.org/wiki/Jordan_Log#Wednesday.2C_June_12.2C_2013		Fit the truck pivot on Bulldozer - fix the mounting of truck pivot - use a symmetric mount for possibility of 2 cylinders
+	Bulldozer Groundhugging Pivot		need specific adaptation for bulldozer		Needs to be drawn out building on Jordan Log June 18 pivot
+1.0	Bulldozer Integration				1 person builds front, one person builds back
+	Bulldozer weight module
+	MICROTRAC				http://opensourceecology.org/wiki/MicroTrac_Review
+	MictroTrac track module	Mike Jordan, Chris DeAngelis	http://opensourceecology.org/wiki/Chris_DeAngelis_Log	http://opensourceecology.org/wiki/Cory_Log#June_17.2C_2013	June 17 Cory Log - ready for review
+	microtrac control module		June 17 Cory Log has the hydraulics sourced	http://opensourceecology.org/wiki/Lucas_Log#Mon_Jun_17.2C_2013	generate DXFs to cut out valve mounts. Each should have 3 holes for valve mount + 2 holes of 1" size for mounting to tubing				parts sourced. Just need valve mount DXFs.
+	microtrac wheel hub		done	http://opensourceecology.org/wiki/Lucas%27s_Log#Wheel_Hub	Why is hole in middle 2.75"?				ready for CNC Cut from DXF
+	Microtrac Handlebar and Seat module				Track Guards needed to fit feet on - need something to hold
+	microtrac frame module				Need the plain finalized file.
+	TRUCK		http://opensourceecology.org/wiki/File:Chris524.PNG
+	High Speed Modular Wheel Units	Cory	http://opensourceecology.org/wiki/Cory_Log#June_12.2C_2013:_Quick_Attach_Wheel_Mount		ready for DXF on fast motor adapter - see 6 11.skp.				Need a coupler to 3" shaft
+7.0	truck suspension module	Chris	http://opensourceecology.org/wiki/Truck_Suspension_Module	http://opensourceecology.org/wiki/Chris_Log	9/16" eyes for leaf spring. Ready for DXF on fast motor adapter - http://opensourceecology.org/wiki/Cory_Log#June_12.2C_2013:_Quick_Attach_Wheel_Mount . Need a coupler to 3" shaft.				get sleeves to adapt from 9/16" to 1"
+	BACKHOE		http://opensourceecology.dozuki.com/c/Backhoe
+6.0	backhoe completion
+	backhoe QA bucket module	Brian Peters started buckets, can't find the file	http://opensourceecology.org/wiki/Brian_Log#Fri.2C_June_14.2C_2013	http://opensourceecology.org/wiki/Cory_Log#June_18.2C_2013:_Backhoe_Bucket_Action	in progress by Brian and Cory;
+3.0	backhoe side-to-side pivot module	Sam	http://opensourceecology.org/wiki/Samthetechie_log		need hydraulics on side to side pivot
+4.0	backhoe stick and boom	Brian Peters, Sam Carlisle	http://opensourceecology.org/wiki/Brian_Log	http://opensourceecology.org/wiki/Backhoe_Stick_and_Boom_Concept_Specification	needs boom hydraulics, others appear done
+	Backhoe Seat and Controls				import from truck/dozer
+5.0	Backhoe Legs and Feet	Stefano, Cory	http://opensourceecology.org/wiki/Stefano_Log	http://opensourceecology.org/wiki/Cory_Log#June_18.2C_2013:_Backhoe_.28Stabilizer_Arms.29	4x4 with a smaller inch pin on simple Cory design; Stefano's is high class for larger applications.
+	Backhoe QA mounting to tractor				Import from Dozer: hook up to bulldozer blade Bobcat QA, need female bobcat qa part
+	CAR		http://opensourceecology.org/wiki/File:Blob.png
+	Aluminum 50 hp Power Cube	Wayne Tollefson, Tom Griffing	http://opensourceecology.org/wiki/50hp_Power_Cube		need a TIG welder person from Wayne. Get VW guy near KC to get engine ready for start: muffler rework and shaft coupling engine mounting. Need to source Pump. Need a design to provide to the TIG welden.
+	car suspension, brake, steering, frame, interior module	Joe Justice, Danny Brown		http://opensourceecology.org/wiki/Wikispeed_Sketchup
+	car drivewheel module	Yann	http://opensourceecology.org/w/index.php?title=Yann_Log
+	IRONWORKER
+	workshop hydraulic power source	needs to be set up	http://www.ebay.com/itm/10-HP-215T-ELECTRIC-MOTOR-FOR-COMPRESSOR-1740-RPM-1-PHASE-FREE-SHIPPING-NEW-/270959081146?pt=LH_DefaultDomain_0&hash=item3f166b76ba
+	Ironworker frame module	Gary D.	http://opensourceecology.org/wiki/Scalable_Iron_Worker		http://opensourceecology.org/wiki/Lucas%27s_Log#Wed_Jun_5.2C_2013				2 hyd cylinders, Sweiger
+9.0	Ironworker Cylinder Detail	Gary	http://opensourceecology.org/wiki/Scalable_Iron_Worker	http://opensourceecology.org/wiki/Lucas_Log#Wed_Jun_5.2C_2013	fit the 5x8
+8.0	Ironworker Blade Mount DXF		http://opensourceecology.org/wiki/Ironworker_Shear_Blade		needs full DXF for mounting to frame of Ironworker - Sketchup is already done. Check measurements.
+	Ironworker Hole Puncher Module		http://opensourceecology.org/wiki/Caleb_log		need to be changed to stiff mount instead of linkage
+	ironworker shear module	Gary D.			need to source 1/8" shims as needed
+	HYDRAFABBER
+	3D print head module	Leo
+	interchangeable bed				between heat bed and laser bed
+	cartesian robot module	use Lulzbot
+	laser diode module		http://opensourceecology.org/wiki/Tim_Log		needs followup with Tim
+10.0	router module		http://opensourceecology.org/wiki/CNC_Circuit_Mill_Spindle	http://opensourceecology.org/wiki/Nate_Log	assess for how to mount to our 3D Printer - source parts - build it. Need 3D Design of mount				Have James on 3D design of spindle considering the exact BOM provided.
+	stepper motor controller module		http://opensourceecology.org/wiki/OS_Stepper_Motor_Controller_-_Tree_of_Technology_Choices_and_Cost	http://opensourceecology.org/wiki/CoolRAMPS	Marcin working on Integration part of CoolRAMPS wiki page
+	control module	RAMPS	http://opensourceecology.org/wiki/RAMPS		Need control code for the combined Laser Cutter, 3D Printer, and Router.
+	CEB PRESS
+	CEB press controller	Zach Dwiel
+	hydraulic pressure switch module
+	DOCUMENTATION
+	conceptual dev wireframe	Luke	http://opensourceecology.org/wiki/Conceptual_Development_Wireframe
+	TRACTOR		https://docs.google.com/a/opensourceecology.org/drawings/d/1T-J5ySFjlQCjTbAy4IxTBbsZ5SubxpcC8EDeyvwqBhY/edit
+	LifeTrac 1 Redesign		http://opensourceecology.org/wiki/LifeTrac_Development_Brief		Need redesign to an articulated version.
+	LifeTrac loader attachment module		http://opensourceecology.org/wiki/Leandra_Log#June_13.2C_2013		need to build from Leandra's bulldozer arm module
+	quick attach wheel module - 1-7/8"	Justin Burnett, Cory	http://opensourceecology.org/wiki/Quick_Attach_Wheel_Module						dxfs already sent out
+	Bobcat standard quick attachfor LifeTrac	Justin Downs	http://opensourceecology.org/wiki/Bobcat_Standard_Quick_Attach_for_LifeTrac	http://opensourceecology.org/wiki/Leandra_Log#June_13.2C_2013	Leandra did it
+	LifeTrac hose routing		http://opensourceecology.org/wiki/Chris_DeAngelis_Log#June_17.2C_2013		import from bulldozer/truck Cab

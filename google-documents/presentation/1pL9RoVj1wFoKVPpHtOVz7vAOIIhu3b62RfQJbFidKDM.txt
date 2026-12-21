@@ -1,0 +1,80 @@
+Title: Dev Team - Sep 5, 2017
+Source: https://docs.google.com/presentation/d/1pL9RoVj1wFoKVPpHtOVz7vAOIIhu3b62RfQJbFidKDM
+Linked from: https://wiki.opensourceecology.org/wiki/September_2017
+
+OSE Dev Team Meeting Agenda
+Tue Sep 5 , 2017
+1 PM CST USA time
+
+
+Intro
+Welcome new developer - Stephen + Workbench
+OSE Linux Testing
+
+Product Demos
+MicroTrac
+Gasifier
+Computer Vision Tractor
+WebGL
+CNC Torch
+
+Timeline
+Work Allocation 
+
+OSE ISO
+Testing - Please post details on OSE Linux wiki page
+
+Download ISO - 3.3 GB
+
+#[[Abe Log]] works. Booted, but wired network errors. Standard Intel Ethernet Device failed, but I will retest.
+#[[Ahmed Log]]
+#[[Alejandro Log]]
+#[[Antonio Log]]
+#[[Christian Log]]
+#[[Dixon Log]]
+#[[Emmanouil Log]]
+#[[German Log]]
+#[[Israel Log]] 
+#[[Jose Urra Log]] 
+#[[Josh Log]]
+#[[Jozef Log]]
+#[[Marcin Log]] - works. Some software is missing. Wireless doesn’t work. 
+#[[Michael Log]]
+#[[Michel Log]]
+#[[Oliver Log]]
+#[[Roberto Log]]
+#[[Salam Log]]
+#[[Sarah Log]]
+#[[Will Log]]
+
+
+
+Questions/Comments
+Jose: it makes sense to take notes from the meeting, as a summary. Videos are very long, and doesn’t provide a summary. I do this with other team it works. We rotate and different people moderate and takes notes. It also helps the rest o the team being on top of what is going on…
+Solved with Notetaker
+Abe: On the new Logs and time. So how will the logs be handled? They are in a separate db and currently not editable? what about searchable? Also direct wiki links don’t work. Can that be added? Also much like time is aggregated it might be useful to create a page with recent log updates of all users. Kind of like a real-time scrumy log board. https://osedev.org/activity I see.
+We were doing a status of log on wiki. What if there was a similar function at top of web interface and that could be displayed in aggregate.
+Real-time scrumy. Because scrumy currently requires manual updating separate from logs.
+Ah, you’re asking about adding something like scrumy to osedev? I can do that, but not for a few weeks (also first version obviously won’t be as fancy).
+Not necessarily suggesting a OSE web interface just like scrumy. Basic requirements should be figured out. Relative to other platforms.
+Yes git is interesting for file version and management. I’m not sure how task management works on there yet myself.
+GitHub issues are excellent if the issues are code related, but maybe not as versatile for something general like OSE efforts. Anyways, this is on my todo list, just need to finish the user login/password reset stuff, that’s what i’m working on this weekend, the weekend after that I can look into adding custom task tracking…
+Even if git isn’t ideal now for open hardware work it may be the best thing to adapt.
+Jose: Scrummy is not the only thing that we have dropped, we should have some control change, to avoid dropping good practices and procedures, specially because new people are coming in (some process control flow is good)
+Solution: other people take notes`	
+Summary Notes - Jose - note taker for next week
+Is this usable for parts management for us? http://www.openplm.org/docs/2.0/en/ - stephen 
+
+Tractor
+
+Power Cube Master CAD
+
+Gasifier
+
+CNC Torch
+
+Exploded Part Animations WebGL Export Tutorial  - Michel
+
+Saudi Arabia Workshop
+
+Link

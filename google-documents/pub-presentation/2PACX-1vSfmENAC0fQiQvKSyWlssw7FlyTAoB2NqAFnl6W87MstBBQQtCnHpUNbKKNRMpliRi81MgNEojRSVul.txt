@@ -1,0 +1,115 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSfmENAC0fQiQvKSyWlssw7FlyTAoB2NqAFnl6W87MstBBQQtCnHpUNbKKNRMpliRi81MgNEojRSVul/pub
+Linked from: https://wiki.opensourceecology.org/wiki/April_2018
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue Apr 3, 2018
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. 15 Min - OSE Devs,  Personal Microfactory + Long Curve
+b. FIRST Robotics Oklahoma
+c. Jon - D3D Ohio ABSENT, at work
+d. Ruslan -  Piping Workbench
+e. Michael - aws glacier
+f. Abe - Power Cube
+g. Josh- getting back to MicroTrac v17.10
+2. Task Allocation
+a. Note taker
+b. Meeting Maintainer
+i. Embed meeting on Dev Team Log
+ii. Insert current Effort Graph
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 month
+v. Assign Roles and Introduce the meeting
+
+## slide 2
+Notes
+
+Work on planning Personal Microfactory
+Printing Clay for Ceramics and other materials
+Plastic Grinder Design on going (see Lex email thread)
+Filament maker considerations comparing existing machine trade-offs
+Long Nose of innovation on exponential S-curve requires more iteration
+First Robotics Meeting and speeches
+Large Educational organization for teaching robotics with good sponsorship and tech centers. (Dean Kamen, Universities, Corporate backers etc.)
+Potential for engaging students with more real world use projects and teaching about OSE. Finding more developers etc.
+D3D see Takacs Log for updates on assembly and CAD
+Starting build soon
+Thinking about functional logistics and use automation
+Power Cube more plumbing parts in tank
+Looking at OSE pipe workbench for easier generation of hydraulic fittings
+OSE pipe work bench improvements
+See Ruslan Log for video on moving parts with flamingo
+Part numbering and feature creep
+Microtrac CAD updates loader arms, tensioner, idler mounting
+See Josh Log also interested in D3D
+
+## slide 3
+
+
+## slide 4
+Personal Microfactory
+
+Initial Small machines of Multipurpose, practical, scalable platform.
+
+Arduino
+Controller
+
+Laser Head
+
+3D Printer
+
+Raspberry Pi Wireless Control
+
+Open Source Power Supply
+
+3D Print HEad
+
+Clay Extruder
+
+CNC Circuit Mill Head
+
+Requires rearrangement of axes
+
+Filament Maker
+
+Plastic Grinder
+
+## slide 5
+
+
+## slide 6
+D3D OHIO - Takacs Log
+
+WORK STATUS:
+
+Built a single D3D axis and QC’ed parts received from steven - 20” is a fine rod length for the short idler.
+Still working though changes from last week to CAD model, hoping to work on those tonight.
+On target to start building this week! Hopefully model is mostly built for next Tues. Will let team know of CAD finished so we can QC before the main build.
+
+Thoughts:
+General thoughts on automation - as a customer of a Personal Factory:
+I expect to be able to remotely see the status of, and manage my factory
+Manage - start / stop production of different reagents. Define “batches” on how wet work is acted upon by automation modules and moves between pieces of conveyance. Basically, I want to be able to remotely define what it makes.
+Status - How much materials? Rate of material consumption? Production Efficiency? Quality of goods produced (dimensional accuracy, ect)?
+Continuous bed printing - I expect my only interaction with the printer to be Preventive maintenance - the machine should be able to eject and make a new part and reload reagents. This is required functionality for all production machines if possible.
+Essentially, I expect to load my factory with materials and have products “pop out the other end”
+Open source arduino based “PLC” programmable logic controller - that someone can program with ladder logic or block diagram?
+
+## slide 7
+Power Cube - Abe Log
+
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd
+
+http://opensourceecology.org/wiki/Power_Cube_v17.11
+
+## slide 8
+OSE-piping workbench
+
+Adjusted OSE-pping to Flamingo: Parameter changes from POD (pipe outer diameter) + PID (pipe inner diamter) to POD + PThk (Pipe wall thickness). Added part number (correct translations?) to flamingo pipe. Freecadweb.com, https://github.com/rkrenzler/ose-piping-workbench
+Oddtopus from Flamingo implemented moving pipes and fittings. And added instruction to the forum. I made a video instruction
+
+OSE wiki support for source code and formulas? http://opensourceecology.org/wiki/Wiki_instructions#Inserting_Source_Code
+Is part number always a number?

@@ -1,0 +1,52 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vT9yZeWUpszGTt7N0yVBqS59UKVqRmy6bxCaP2JaGXKYQ6JiUAdwdEMDONNXfPDVcdemvafHEJRN_FU/pub
+Linked from: https://wiki.opensourceecology.org/wiki/MIG_Casting
+
+## slide 1
+MIG Casting Automation
+
+This solves a common issue in 3D metal printing - printing in full metal at low cost with sub-mm precision
+Process revolves around a hybrid of  3D printing investment casting (3D printing of molds) and evaporative pattern casting and lost shell casting.
+Process applicable to geometries with top access that fills a mold
+Simple geometries such as gears are possible. One excellent use case is 6-spline PTO shafts, spline couplers, and tapered couplers.
+
+3D Print a simple 3D shape or shell
+
+Plaster mold. Leave a hole at the bottom to insert electrode for MIG ground
+
+MIG weld into form.
+
+No need to remove shell - it will burn out by itself. Or, heat the form for preheating purposes. Simple metal casting at your fingertips.
+
+Metal casting in 5 minutes - quicker than by any other process using 3DP automation!
+
+Plaster mold. Leave a hole at the bottom to insert electrode for MIG ground
+
+If Filling of mold can be automated after 3D printing, we can go straight to weld steps.
+
+Include a 3D print of container to hold the casting material
+
+## slide 2
+Machine
+
+Firmware upgrade required: mixing firmware to measure a correct amount of cement/plaster powder.
+Powder dosing module
+Liquid dosing module
+Self-cleaning of mixing module
+
+3D printer
+
+Plaster of Paris
+Module
+
+Complete 3D printing mold with funnel on top
+
+Nozzle fills mold automatically with precalculated volume of plaster of paris.
+
+Powder Dosing
+
+Liquid Dosing
+
+Mixing module
+
+Self-cleaning  module

@@ -1,0 +1,326 @@
+Title: Collaborative Design Guide
+Source: https://docs.google.com/presentation/d/1ObSwoujE1nu9ZxIDkLG-m3EXKqxROXORSD-4rGb16S8
+Linked from: https://wiki.opensourceecology.org/wiki/Collaborative_Design; https://wiki.opensourceecology.org/wiki/Core_Dev_Process; https://wiki.opensourceecology.org/wiki/FreeCAD_FEA; https://wiki.opensourceecology.org/wiki/Steve_2019-2021
+
+Marcin Jakubowski + Add Your Name
+v20.10.17
+
+
+Collaborative Design
+How to design seed homes to solve housing
+
+Table of contents
+Solving Pressing World Issues
+The Possibility
+Collaboration
+Need for collaboration - end game. Assumption of Self-Determination and presumption of materialism vs idealism.
+Advantages of collaboration and swarming to various sectors of society
+Setting up for large scale collaboration - why and how
+This is just manifestation of time binding, taken to the next level, and inevitable in evolution, though the definition of evolution is incomplete
+Protocols
+Pressing World Issues Identified
+How to Connect Hardware - to Pressing World Issues
+Thinking patterns  - for solving pressing world issues through the creation of physical infrastructures
+“Structural Governance” - build a reality, and the reality has certain affordances
+Rules for efficient, low-cost design, that is good, fast, cheap, and quality.
+Method for solving a physical reality problem - ie, a physical design - if you know nothing about it. 
+Ab-initio reasoning
+Admissible parts
+Digitization for collaboration - CAD and shit
+Design principles - calculations, engineering, based on literacy and numeracy
+Open Hardware
+Design Pattern Language - Modules
+General considerations
+Major infrastructures of human endeavor.
+50 machines
+500 modules
+Build Techniques
+Materials
+Economic Analysis
+Public Productization
+Enterprise Operation
+
+
+Collaboration Protocols
+Collaborative, online, realtime, scalable collaboration
+Requirements
+Elements of an open source project
+Elements of product development
+Elements of enterprise development
+Tools
+Nuts and Bolts
+How to select a problem
+How to start a working doc
+How to find public assets
+Icons
+Sweetener
+Music and soundtracks
+Video clips
+CAD
+Wiki Templates
+Coordination tools - forum, wiki, scrumy, website, FB, twitter, etc. 
+
+Collaboration Protocols - Tactical Table of Contents
+Rapid results potential in Extreme Manufacturing, Collaborative Design, and Training of Builders
+The absolute key - Digitize, and Digitize Completely! The BOM-CAD-Build Triumvirate
+CAD to Build Instructions
+Rapid Build Theory and Practice - Examples
+Correlation Real Build, Virtual Design, and Build Instructions
+
+Key + Limits to Collaborative, Rapid Builds
+Digitize Completely!
+What does it mean to digitize completely? It means CAD that allows for complete correlation to a working BOM, and correlation to complete build procedures. For a high level of practicality with large teams, each person must understand basic protocols for file management and visual history to make the process completely transparent. Abstraction means that depending on the scale and stage of the physical build, an appropriate level of detail is included in a file and the rest is eliminated - allow for fast file transfers and fast working with the files. Ex.: you don’t want a full model with complete screw detail, as 1000 screws involved would take 1 GB by themselves - which is an unmanageable file size.
+
+In short: Complete Digital Model (CAD), with proper levels of abstraction,  allows for large-scale collaboration on Open Source Product Design, creating collaborative genius: 
+Completing the design, based on open source design guides
+Creating new models based on design rules - such as new models of the house
+Deducing build instructionals simply by Tetris-like build order
+Producing training materials for rapid learning
+Publishing results in a finished format.
+
+One framework to organize around is engaging in well-formatted build instructions. This does the following:
+ engages people with the CAD, either by generating CAD files or using existing ones to produce part explosions or build order videos., while producing CAD, BOM, instructionals along the way
+Need to add Icons -  a graphical representation of BOM and Process
+Icons
+Add Icons and obtain the CAD-BOM-Build-Icon Tetrumvirate
+
+Scalable Instructionals Production 1
+From a digital model:
+
+Even if a person has no idea about building, there are several aspects that allow large-scale collaboration when a digital model of the artifact (CAD) is available:
+Tetris-like build order can be deduced simply by visual inspection. For example, you can’t put on the sheathing of a house if you don’t have a skeleton (framing)
+Design guides provide explanations on how things go together, what the basic building blocks are.
+Prototyping towards build instructionals - anyone with a 3D printer can print out the individual parts, and assemble a scale model to produce a build video. This leverages the existence of thousands of 3D printers worldwide.
+Protocols - basic Build Instructionals protocols can be defined that allow people to produce good instructionals. This is basically a one to 2 page summary of main points for making instructionals - or the Instructionals Guidelines. Basic Format Templates can be created to help anyone make professional-looking instructionals using common, cloud collaborative publishing tools such as Google Slides.
+Online Instructionals -  while there may be no explicit procedure for what we are doing - there are likely build instructions online for similar products. Or, general instructionals for installation, such as the heat pump - are available from the manufacturer. The process of adapting the available instructionals towards the Seed Eco-Home Manual - the collaborative opus dei - means stripping out any unnecessary information, and modifying instructions so they are specific to how the Seed Eco-Home is built.
+Exploded Part Animations and Build Animations - The easiest toolchain to animated instructionals can involve 2 excellent, existing tools - SweetHome3D - for rendered 3D animated walkthroughs, and FreeCAD - for basic exploded part animations. In FreeCAD - screen captures of the animation can include rotation, zooming, and panning while the part explosion plays out. Both of these animation procedures only take minutes to learn in FreeCAD and SweetHome3D - while an hour or more is needed to learn animation workflows in Blender. After animations are captured with video screen capture software, further editing can result in high quality instructionals. Especially compelling are those that mix CAD and build video footage, so that the build procedure can be understood in both the abstract and real case.
+
+Scalable Instructionals Production 2
+
+Tetris-like build order can be in both the abstract and real case.
+
+Example of Swarming: Build an Outdoor Kitchen in 1 Day
+2x12x16 lumber - modular temporary structure for rapid buildout
+11 pieces of lumber- 2x12  -> 15 minutes to build a platform with 22 people, using templates
+11 pieces of lumber - 2x6 for roof -> 15 minutes to build platform with 22 people including roofing sheets
+8 sheets of plywood
+19 cordless drills
+-> 5 minutes to build a roof
+Procedure applies for any complex build that is made of simple building blocks.	
+For example, a 3D printed dome with 3D printed panels
+Along the same lines, imagine building a house made of blocks, where the blocks are all 3d printed. This is the perfect case for a build swarm.
+	
+
+
+Notes On Using this Guide
+ABOUT: This guide teaches you how to design anything - collaboratively - to solve Pressing World Issues. Design can include products, organizations, and enterprises. This can be applied to any of the  50 Global Village Construction Set machines or products in general, or infrastructures of civilization in general. The key is - doing so collaboratively! Here we cover basic principles that guarantee efficient coordination of thousands of people, starting with a focus on open hardware, such as the Seed Eco-Home 2, as an example. However, the techniques here are intended for solving pressing world issues by collaboration, and the intended audience is people who want to participate in that directly by hands-on involvement on addressing pressing world issues. This is not a spectator sport.
+
+
+
+
+
+
+
+
+
+
+COLLABORATION: This is a collaborative effort - we’d be fooling ourselves if we didn’t allow for collaboration on this guide. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE wiki. You can email us at info@opensourceecology.org 
+
+TED Talk Link
+
+The Possibility
+The world of possibility.
+
+All pressing world issues are solvable. That’s not an opinion, or intended to be provocative, it’s our belief… our truth. We believe, without question - the 17 SDGs – will be solved through a new economic system that works for everyone everywhere. An economic system built upon and dependent on open collaborative design. We know that this new economic system will yield, as it comes to life, a historic transfer of wealth from the few to the many, the end of the incentives in our current economic systems that regularly result in war, poverty, corruption - and human frailty, institutionalized evil. Most people are still at the basic survival level and governed by scarcity thinking. The belief that ‘In order for me to win, someone has to lose.’ Even in the West, most people are not finding fulfillment in their jobs and are either in a constant state of looking for another job or resigned acceptance of what they have, which is not satisfaction or fulfillment.
+
+The promise of an economic system rooted in collaborative design is prosperity, starting with material prosperity. If we simply reinvent the entire infrastructure of civilization towards the common good, we will get rid of all the structural decay that continuously results in broken institutions - we know what the problems are - but we don’t have the tools to solve it, but we do know how to invent them.
+
+We simply redesign everything. From products to institutions. Not for today, but for always.
+
+Yeah, right, how do we shift the 100T economy overnight? By collaboration purposefully. A new pattern that works can replicate virtually today. It does take a certain amount of effort to invent something new. If that invention is livelihood without structural decay or ingrained power consolidation, it will work. Meaning, instead of a system that disproportionately benefits the few, we will have a system benefitting the majority by design. It will only take $10M or so per invention.
+
+There are only so many fundamental hardware products. Like 50-500. So, 500*10M is $5B in total open-sourcing cost. Then there are all the institutions. That’s another $5B. We can redesign society for $10B and change scarcity to prosperity. 
+
+The insight is that the effort required is finite, the return on investment extraordinary and it needs to be done immediately. Like a regenerative house, a regenerative farm, regenerative energy, regenerative production all at scale, all distributed… and all of these are products. As such, they can be designed or even redesigned. Since we still live in a world of physical reality (we are not yet ethereal beings) - we must address the physical infrastructure. Then we can change the world.
+
+The possibility is inclusive, purposeful, open collaboration. Join it.
+
+
+
+Introduction to Design
+Product design of complex devices is not a magical process. It follows design rules, first principles, and a design process. Thus design can be taught. It is our goal here to demystify design, so average individuals can design anything - from a house to a rocket ship.
+
+Design rules can be based on proven concepts of what is generally accepted as ‘good design.’ This is not to say that what is considered ‘good design’ is actually good design - but ‘good design’ is a good starting point. t may be said that good design is simple. According to Einstein - “Everything should be made as simple as possible, but no simpler.” If good design is simple, it must follow that essential principles of good design can be distilled and summarized briefly. This is what a good Design Guide should do. That is exactly what we attempt in the OSE Design Guides - distilled principles of how to design and build just about anything - in the simplest way possible.
+
+As such, we propose here one specific paradigm for building, using modularity and a construction set approach - so the design paradigm becomes generative. This means that using a small number of robust, fundamental modules - we can build just about anything - and also build any variation of anything.
+
+There are many ways in which something can be built. We focus on simple and robust methods that lead to lifetime design - design in which parts can be replaced or interchanged - for as long as one likes. We focus on the simplest possible design that gets the job done. Bells and whistles may be added, but here we teach the basics as a foundation sufficient to run a modern civilization.
+
+
+Introduction 2
+How do we know if ‘good design’ is really good? We can assess the design through first principles thinking by doing things such as calculations or other assessments. In OSE’s world, we strive for integrated design thinking - optimizing from an ecological perspective. That means optimizing from point performance, ecological performance, social factors, economic factors - all at once. 
+
+OSE Specifications attempt to capture all the principles and aspects of what we think is good design.  While OSE Specifications, or any other principles - can be documented simply - the hard part is translating each principle to implementation. First principle calculations and thinking help in this translation. The OSE Specifications are biased for appropriate, open source technology that can deliver self-determination to a much wider audience than today.
+
+Optimal OSE design must consider a whole range of design principles by virtue of its integrated nature. Ecological design, in the sense of OSE - means not only design that is good for the environment - but for an ecology that includes natural and societal elements. We follow a broad range of design principles because our goal is to create benign technology - technology that makes everyone’s life better. To date, civilization has not succeeded in producing appropriate technology - much of our technosphere is quite destructive. We want to change this.
+
+
+
+Introduction 3
+Our Design Guides focus on allowing average individuals to design basic products that serve practical needs. The surprising part for many builders is - that they can build solid products without relying on factories or large companies - if design blueprints are available - and the products are designed so they are also easy to build.
+
+We strip away the mysticism of design by exposing underlying working principles, and producing simple but engineered modules to achieve diverse functions using minimum complexity nd the least number of parts.
+
+We found that this can be achieved by open source knowhow. We found that technology is powerful. After frustrations about how inaccessible technology is - we decided to that making powerful technology more transparent is critical. We think that transparent and accessible technology is so important - that it is simply a pre-requisite for a democractic society. 
+
+To this end, we develop and validate modular building blocks of technology - essential items such as engine units, structures, precision elements, shafts, rotors, electronics, hydraulics, and controls. We engineer these units - but once engineered - anyone can use these like Lego blocks to make advanced devices with predictable and high performance. 
+
+Introduction 4
+We have discovered, that industrial productivity can be achieved on a small scale. We are taking this learning to enable anyone who wants to do so - to build their own machines - without taking months or years to do so. We discovered that non-expert individuals can replicate our machines. We have even shown in OSE’s workshops that a group of non-expert people can build a tractor or other heavy machine - in as little as one day.
+
+The intended audience is for those who cannot afford expensive industrial machines, who want to be able to fix their own machines, or for those who want to build and sell them as a living.
+
+The key to our value lies in robust design: high performance machines that are easy to build at the same time. We are breaking the Iron Triangle - where with open source design - we create inexpensive, high quality machines in rapid time. Inexpensive - at least 10x if we consider their lifetime design potential. High quality - as we know from Linux - that ‘with enough eyeballs, all bugs are shallow’. And rapid - we can build a tractor in one day or a house in 5 days.
+
+But there is a catch. This all is not working - yet - in terms of viral replication. With 10x cheaper, faster, stronger - why isn’t this taking over the world? To date, we know of only dozens, possibly hundreds, of replications worldwide - not the viral uptake that was predicted in 2011.
+
+
+First ever replication of OSE’s heavy machine - the CEB Press - in 2011 by James Slade in Texas, USA.
+
+Introduction 5
+This design guide aims to address at least a part of this - by exposing knowhow for producing design guides on any topic.  We explore what content a good Design Guide should have in order for it to communicate deep design knowhow and how it is applied in a collaborative process, that results in products and viable revenue models towards distributed market substitution.
+
+
+
+
+Design Pattern Language
+Process
+Ideation - concept
+CAD
+Modular Breakdown
+Industry Standards
+Calculations
+Quality Control
+Crowd Collaboration
+Training
+Build Procedure
+Iterative Development
+
+Documentation
+
+Test-Driven Development
+
+Social Enterprise
+
+Video, Animations
+Infographics
+How Society Works (explanation at a deeper level)
+How Machine Works
+Admissible Parts List
+
+
+
+
+
+
+Engineered House Modules
+How Open Source House Design Works 
+Open source collaborators design develop, calculate, and test engineered modules. This process requires a lot of work, but has to be done only once. 
+Once the modules are engineered, average people - non-engineers - can use them to create engineered design if they follow basic design rules. This puts the power of engineered design into peoples’ hands.
+Structural 
+Engineering
+Design
+Architecture
+Carpentry
+Data Collection
+CAD
+Prototyping 
+Concept
+Instructionals
+Videos
+Industry Standards
+Diagrams
+Calculations
+
+
+
+
+
+
+Product
+OSE Collaborative Design
+A large team can collaborate on many assets at the same time
+Structural 
+Engineering
+Design Guides
+Sweet Home 3D Interior Design
+Prototyping
+Data Collection
+CAD
+Test-Driven Development
+Concept
+Instructionals
+Collaborative Videos
+Industry Standards
+Diagrams
+Calculations
+CAM
+FEA
+BOM and Admissible Parts
+Icons
+Part Libraries
+Patents
+Open Hardware Repos
+3D Prints
+CNC Torching
+WAAM
+Large 3D Prints
+Renderings
+Gamification
+Exploded Part Animations
+Revenue Models
+Marketing Assets
+Graphics Assets
+FreeCAD Workbenches Platform
+Book Publishing
+Rapid Prototyping
+Language Agnostic Instructionals
+Sweet Home 3D Walkthroughs
+Fabrication Diagrams
+Incentive Challenge Design
+Filament Production
+Realtime Remote Documentation
+Open Source Everything Store
+Collaborative Development
+
+insulated wall
+glazed wall
+patio door
+insulated roof
+window
+ Modular Design allows many people to collaborate
+Parts
+
+Library of Parts
+
+Module
+
+Library of Modules
+
+
+Public Productization of OSE Machines
+The tractor, CEB press, 3D printer, CNC circuit mill, backhoe, soil pulverizer, soil mixer, shredder, power cube, CNC torch table, hammermill, sawmill, microtractor, electric motor, and other machines are at the productization stage. This means that ethical entrepreneurs are in a good position to start enterprises around these projects to turn them into products. Towards productization, Design Guides should also include cost analysis such as materials costs, ergonomics of build (build cost), and productivity levels of machines - which determines feasibility of various revenue models.
+
+The suggested route to startup as an OSE-allied effort is:
+
+
+
+OSE Mentorship
+Technology transfer
+Product Selection
+Enterprise Creation
+Business Plan
+$
+Funding
+Chapter Creation
+OSE Apprenticeship

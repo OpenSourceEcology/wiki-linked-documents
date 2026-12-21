@@ -1,0 +1,12 @@
+Title: Initial Welder Design
+Source: https://docs.google.com/presentation/d/1GoTLn8hJshWwvKa5vzxQ5rbOeKhTnvcSytF6w1g60Ww
+Linked from: https://wiki.opensourceecology.org/wiki/Tom_Log
+
+Initial Welder Design
+
+Portable welder:
+Powered by battery pack - test with lead acid, deploy with 18650s
+Switched by one or two IGBTs in parallel, use FGA180N33ATD for testing
+Thin initial welding rod
+Arduino control
+PWM output drives welder power output

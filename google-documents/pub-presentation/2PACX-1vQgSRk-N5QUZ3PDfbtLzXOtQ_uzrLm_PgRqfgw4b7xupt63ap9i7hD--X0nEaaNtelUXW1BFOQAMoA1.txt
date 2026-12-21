@@ -1,0 +1,670 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQgSRk-N5QUZ3PDfbtLzXOtQ_uzrLm_PgRqfgw4b7xupt63ap9i7hD--X0nEaaNtelUXW1BFOQAMoA1/pub
+Linked from: https://wiki.opensourceecology.org/wiki/SH2_Plan_Review_-_Electrical_and_Plumbing
+
+## slide 1
+Index
+
+1. Hybrid PV Diagram
+2. Main Plumbing Questions
+3. Electrical Review
+4. PV 3 Line Diagram
+5. Elevation, Foundation, and Floor Plan
+
+[notes]
+laun
+
+## slide 2
+FreeCAD - download
+
+Junction Box
+
+Transfer Switch
+
+4-string Fused PV Shutoff with DC Breakers, Lightning Protection
+
+Sungold Bluepower TP 6048 6 kW Hybrid Inverter
+
+Ground
+Rod
+
+Leviton 150A Fast Prewire PoN CSED
+
+100A Breaker
+
+25A Breaker
+(required for AC Inverter input)
+
+4.6 kW PV Panels
+Wanxiang WXS230P6-US
+7A OC, 37V SC
+
+## slide 3
+Hybrid Inverter Transfer Switch System - Update
+
+Fused PV combiner  500V max + DC breakers + lightning protection
+
+Wanxiang 230W panels 4.6 kW
+7 tons C02 or 800 gallons gas equiv. saved!
+
+Sungold 6kW Inverter + Manual. Has islanding protection.
+
+30A AC Breaker
+
+360 VDC
+
+Standard Home Runs from House
+
+100A Transfer Switch
+unfused.
+
+Leviton PoN Quick Wire CSED.
+Unbonded. Bonded only at Exterior Junction Box
+
+Ground Rod
+
+System Design Requirement:
+Hybrid Mode - for daytime use - Allows for up to 5kW of off-grid solar power, even when utility grid is down. And at any time - allows for  power - up to 6 kW of the inverter rating - being supplied by a combination of solar power and grid power, with solar priority.
+Grid Only  Mode - allows for 100A of grid power, any time the grid is available - to run higher power loads
+
+Exterior Junction Box
+
+Grid
+
+8A SC, 37V OC, Vmpp 31 VDC
+10 pieces series, 2 strings parallel
+1640x992x38 mm size each
+64.6”x39”x1.5”
+
+Hybrid or
+Grid Mode
+Selector
+
+100A AC Breaker
+
+## slide 4
+Hybrid Inverter Transfer Switch System
+
+Fused PV combiner with DC breakers
+
+Wanxiang 230W panels  5 kW
+
+Sungold 6kW Inverter
+Manual
+
+30A AC Breaker
+
+360 VDC
+
+Standard Home Runs from House
+
+100A Transfer Switch
+
+Leviton PoN Quick Wire CSED
+
+Ground Rod
+
+System Design Requirement:
+Hybrid Mode - for daytime use - Allows for up to 5kW of off-grid solar power, even when utility grid is down. And at any time - allows for  power - up to 6 kW of the inverter rating - being supplied by a combination of solar power and grid power, with solar priority. Assumes super-efficient house design for energy.
+Grid Mode - allows for 100A of grid power, any time the grid is available - to run higher power loads than on solar power only
+Allows for automatic operation in Hybrid Mode (no human intervention required)
+User selects between Hybrid Mode and Grid Mode
+Must be safe and code-compliant anywhere in the USA
+
+Exterior Junction Box
+
+Grid
+
+8A SC, 37V OC, Vmpp 31 VDC
+10 pieces series, 2 strings parallel
+1640x992x38 mm size each
+64.6”x39”x1.5”
+
+Hybrid or
+Grid Mode
+Selector
+
+100A AC Breaker
+
+## slide 5
+Can we install this panel at rough-in?
+
+Electrical is visible from inside.
+Outside closure helps with wire routing. Otherwise, can’t close off panel from outside because wire is in the way?
+
+[notes]
+laun
+
+## slide 6
+Question 1: Would system pass inspection everywhere if 3 AAVs are used? Do I need all the 3 AAVs?
+Philadelphia system is not discussed. Mark would accept this. But each jurisdiction will be different. All jurisdictions may not accept this bc it’s not in the code. If someone is new to industry,
+
+3” Single Stack Vent
+
+Ends up 6” above roof
+
+2” sink drain
+
+2” Air Admittance Valve Serves Lavatory
+
+2” Washer Standpipe
+30” tall
+
+3”
+
+4” house drain with double wye cleanout
+
+2” Air Admittance Valve for Tub-Shower.
+Access through access panel in kitchen.
+
+2” Tub-Shower Drain
+
+3” double wye
+
+Straight no offset
+(ignore red parts)
+
+Air Admittance Valve for Kitchen and Bathroom SInk
+
+Kitchen sink
+
+WC
+
+WC
+
+Tub-Shower
+
+Tub-Shower
+
+Is this AAV needed?
+
+51” horizontal
+
+Is this AAV needed?
+
+18” horizontal
+
+2nd floor bath sink
+
+Bath
+sink
+
+Mini-tank heater
+
+Condensing washer/dryer is used (ventless)
+
+(Philadelphia system)
+
+4” drain
+
+3”
+
+2”
+
+Wye to sink is 2”
+
+1.5”
+
+Floor level
+
+2” washer drain to 3”
+
+Finish grade
+
+Is this AAV needed?
+
+## slide 7
+Question 2: Does this qualify as single stack vent system for bath tub? And thus no AAV needed for bath tub venting .
+
+1.5” tub drain + overflow + trap
+
+Sanitary tee to 2” AAV vent
+
+AAV vent on top of this 2” pipe
+
+This serves as bathtub vent
+
+Yes, could be ok. But, need to ask city.
+Top air admittance of 2” riser - take a 45 on that and slide over to
+
+## slide 8
+Question 3: Is this latch door acceptable access to main water shutoff (and AAV breathing if AAV is used)?
+
+1.5” tub drain + overflow + trap
+
+Sanitary tee to 2” AAV vent
+
+AAV vent on top of this 2” pipe
+
+There’s enough air in the cavity.
+
+## slide 9
+Question 4: A. For sink drain, is 45 degree down ok, 2”? Does this meet Single Stack Vent System (SSVS) requirement?
+
+B. Could the 2” 45 degree bend be 1.5” and meet  SSVS requirement?
+
+2”
+
+2” 45 degree bend
+
+3”
+
+2”
+
+Kitchen sink drain
+
+Kitchen sink drain
+
+Needs to ask AHJ because SSVS is not in the IPC, but Mark thinks this would work.
+
+## slide 10
+Question 5: Does this 45 degree bend in main stack qualify as ‘no offset’ rule of SSVS? Thus, is this still a SSVS system?
+
+45 degree bend
+
+4”main drain
+
+Fine. No offset really.
+
+## slide 11
+Question 6: Would the washer drain and sink drain be vented properly if the AAV were not present?
+
+AAV?
+
+3” pipe 5’ long to main stack
+
+2” pipe 18”  long
+
+Washer drain
+
+Mark thinks it works wo aav. Needs to ask AHJ.
+
+## slide 12
+Question 7: Is this 8 gallon minitank water heater an acceptable water heater? Is the water heat drain pan, adapted, and  drain acceptable?
+
+main stack vent
+
+1” CPVC pipe
+
+1” PVC drain pipe adapter
+
+Glued connection to washer drain
+
+Drain pan
+
+Mark can check on it. Code doesn’t discuss recovery time. So need potable only in code, and ability to take a bath and
+
+## slide 13
+Question 8: Is the second floor sink vening acceptable? Can we omit the AAV in this design and pass as a Single Stack Vent System?
+                                         Is the toilet properly vented in both cases?
+
+AAV
+
+2”
+
+2” pipe 52” long
+
+3” pipe 27” long
+
+1.5”
+
+2”
+
+1.5”
+
+Goes above roof
+
+3”
+
+toilet
+
+You can get plans examined, and they will say no. But if it were a plumber-skilled inspector - thay can say yes.
+
+One inspector can say no, next inspector can say no to other things.
+KC guy doubles design fee as struggle through kc inspection are common.
+
+Sometimes an inspector will not pass something that plan check proved.
+Code compliant is not a defined term! Human factors everywhere. There is an appeal process.
+Process to to appeal ICC takes a month. But local jurisdiction has final say.
+
+## slide 14
+Question 9: Is the 2nd story bath tub properly vented here?
+
+1.5”
+
+1.5”
+
+1.5” trap
+
+5.1”
+
+3” main stack
+
+Tub Shower
+
+Toilet
+
+## slide 15
+Question 10: Any other comments or suggestions for producing the simplest 2k/2b plumbing system?
+
+3” Single Stack Vent
+
+Ends up 6” above roof
+
+2” sink drain
+
+2” Air Admittance Valve Serves Lavatory
+
+2” Washer Standpipe
+30” tall
+
+3”
+
+4” house drain with double wye cleanout
+
+2” Air Admittance Valve for Tub-Shower.
+Access through access panel in kitchen.
+
+2” Tub-Shower Drain
+
+3” double wye
+
+Straight no offset
+(ignore red parts)
+
+Air Admittance Valve for Kitchen and Bathroom SInk
+
+Kitchen sink
+
+WC
+
+WC
+
+Tub-Shower
+
+Tub-Shower
+
+Is this AAV needed?
+
+51” horizontal
+
+18” horizontal
+
+2nd floor bath sink
+
+Bath
+sink
+
+Mini-tank heater
+
+Condensing washer/dryer is used (ventless)
+
+(Philadelphia system)
+
+4” drain
+
+3”
+
+2”
+
+Wye to sink is 2”
+
+1.5”
+
+Floor level
+
+2” washer drain to 3”
+
+Finish grade
+
+Is this AAV needed?
+
+## slide 16
+Question 11: Can I replace factory lugs with 4/0 tandem lugs to obtain feed-through using this box? Can I use 2 single lugs?
+
+https://www.leviton.com/en/products/lp315-mc
+
+No
+
+## slide 17
+Question 12: Can I connect all house wires (except 4/0 feed) at rough-in, keeping breakers off? (PoN Pre-Wire) Can I put the breakers on?
+
+Home runs landed ok.
+
+Breakers on as well? Probably ok. Wires landed on panel are visible.
+
+## slide 18
+Question 12: Can I feed 4/0 directly inside into to 100A transfer switch inside? Is there a way to do this without using a junction box outside?
+
+## slide 19
+Question 13: Can I use this junction box outside to feed transfer switch? 2 options: lugs or terminal block
+
+12x12 inch box
+
+2” Out the back
+
+Without stripping 4/0
+
+Feed through Lugs
+
+125A terminal
+
+Options:
+
+## slide 20
+Question 14: Is this PV system to code? 100A Manual Transfer Switch
+Not your standard grid intertie + off-grid
+
+PV Control System
+
+Wires going from outside in
+
+100 Transfer Switch inside: feed in from PV and from utility
+
+2” PVC adapter to the back
+
+Charge controllers
+
+Inverter
+
+Battery Buffer
+
+4/0 Terminal Block - outside
+
+No. Placards on outside needed. Power company will have to.
+
+## slide 21
+PV System Concept
+
+6 kW of PV panels on roof
+PV Power Center on 2nd floor includes 10 kW inverter, charge controllers, and battery buffer (6 motorcycle batteries)
+Tiny buffer, just so that the inverter can put out 10kW for short periods, and so it can put out 6 kW continuously during the day (batteries are pass-through from charge controller)
+Manual transfer switch is on first floor inside the house.
+It is fed from inverter, and from grid
+Terminal block is outside - goes from 4/0 supply to ga 3 wire (100A)
+Ga 3 wire goes to transfer switch
+User switches to grid whenever solar power is not available.
+System provides uptime whenever grid goes down during the day
+Goal: to be able to enjoy solar power when the grid goes out during the day, while not requiring a significant battery bank, and doing so at low cost (electronics cost around $2k outside of PV). All critical loads are safe (fridge and freezer are designed to last 24 hours without electricity).
+
+## slide 22
+Utility Channel - Wire Raceway
+
+Wiring goes through utility channel raceway
+Holes are not needed through studs because wires never cross studs
+Wires run in front of studs in the Utility Channel, attached with wire staples
+Protection (metal plates) is not needed as there are no fasteners on top of the utility channel - only on the trim above and below
+
+Wall
+Module
+
+Receptacle / Junction Box
+
+Switch
+
+Light or other Device
+
+Utility Channel
+
+Downstream outlets
+
+Protection Plate not Needed because wire is deeper than 1-¼”
+
+Screws
+
+wires from main breakers
+
+Utility Channel is on the bottom of wall panels
+
+3D View of Inside of Wall Module
+
+3D View
+
+Wires attached with wire staples
+
+Upper Lath
+(1x2)
+
+Lower Lath
+(1x4 lumber)
+
+Beadboard
+Cover
+
+Wire runs
+
+## slide 23
+Global Village Construction Set TED Talk
+
+## slide 24
+Seed Eco-Home - Concept
+
+## slide 25
+Frost Protected Shallow Foundation
+
+6 mil polyethylene vapor barrier
+
+4” of gravel
+
+4” concrete slab
+
+12”
+
+12”
+
+6”
+
+6”
+
+housewrap
+
+foam sill gasket
+
+PT sill plate
+
+2” EPS
+
+2x6 wall
+
+Post-installed concrete anchors
+
+vinyl flashing
+
+vinyl clapboard siding
+
+finished grade
+
+QUESTION FOR ENGINEER
+
+Can a 2x6 sill plate (supporting 2x6 walls) overhang the rigid foam insulation 2”?
+
+More info here
+
+## slide 26
+Factor e Farm : Rosebud
+
+Seed: Level 1
+
+⅛” = 6” / ¼” = 1’
+
+1 : Power Meter
+2 : PV Center
+3 : Vent Stack
+4 : Range Hood Vent
+5A : A/C Outdoor Unit
+5B : A/C Indoor Unit
+6 : Gas Meter
+
+up
+
+Living/Dining
+
+Bath
+
+1
+
+2
+
+4
+
+5A
+
+5B
+
+6
+
+3
+
+Expansion doorways are pre-framed (concealed) in the seed home walls to facilitate connection to future additions
+
+Kitchen
+
+Ref
+
+DW
+
+W/D
+
+3
+
+X
+
+## slide 27
+⅛” = 6” / ¼” = 1’
+
+1 : Power Meter
+2 : PV Center
+3 : Vent Stack
+4 : Range Hood Vent
+5A : A/C Outdoor Unit
+5B : A/C Indoor Unit
+6 : Gas Meter
+
+Factor e Farm : Rosebud
+
+Seed: Level 2
+
+down
+
+Bedroom 1
+
+Bedroom 2
+
+1
+
+2
+
+3
+
+5A
+
+5B
+
+6
+
+4
+
+Expansion doorways are pre-framed (concealed) in the seed home walls to facilitate connection to future additions
+
+## slide 28
+Wall Structure

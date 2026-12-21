@@ -1,0 +1,12 @@
+Title: Podcast Presenting with Beck and Adam
+Source: https://docs.google.com/presentation/d/1p7Enp5BCMA9L-6pv2HaPMfZtnM9gngkOzumK8f9bZX4
+Linked from: https://wiki.opensourceecology.org/wiki/Beck
+
+Podcast Studio - with Greenscreened Background
+
+Use OBS studio for Live (real-time) Editing and recording
+Use greenscreen to get background, in OBS add a ChromaKey filter
+Ubuntu 20.04 or higher - does virtual cam - for any device to see it as a video stream. It’s a plugin for OBS. https://gitlab.com/-/snippets/1984182
+V4l2 sync in OBS - loopback - exists in 18.04 but need 
+Usually Mint follows Ubuntu, so Mint should have it.
+In OBS, use the OSE logo background, stack the ChromaKey Webcam on top of the BG

@@ -1,0 +1,41 @@
+Title: MicroTrac Drive Module Rubric
+Source: https://spreadsheets.google.com/ccc?key=0Akre6PDjx-eFdEVadHN2NG5haTNVbFNnWWRuZW9ZV2c
+Linked from: https://wiki.opensourceecology.org/wiki/Graham_Microtrac
+
+## sheet: Andys Use Case
+The purpose of this document is to describe the features that are desired, or required of the MicroTrac drive module. This Rubric describes requirements for a sub-urban use case. This usecase is based on the imagined living situation and requirements of Andrew Spina.
+User Key:	Ben
+	Feature	Importance of Feature	Detailed Explanation	Variables and Constraints	Acceptance Criterion
+Safety
+Limited Pinch Points
+Low risk of tipping	This is an integration requirement for the tool as a whole.	Low down weight?	I have used one of these and there is a danger of getting the bucket stuck and flinging the whole chassis up, catapulting the operator over the front to the bucket area. More of a hazard then sideways tipping, which shouldn't be a problem.
+Breaking must be reliable
+Part failures shouldn't be dangerous	If a part breaks (like a wheel going flat) the operator or other nearby people should be safe.
+Movement
+Top Speed	Find a good motor max rpm to drive wheel diameter ratio	A fast walking speed?	4-5 mph?
+Turning Radius	Skid steer = good turning radius.	Can spin on a point in thoery. A track drive would rip up the ground when doing this however.
+Multi-Terrain	MicroTrac must drive acceptably on the following surfaces: Grass, Dirt, asphalt, concrete, shallow mud.
+Gentle Traversal	Driving across and turning on a surface must not harm the surface beyond the specified amount.
+Water resistance	It may be worth sealing the bottom half from working in mud or water.	This could be incorperated in the chassis
+Fabrication
+Few highly skilled operations
+Component based design	High modularity allows simple maintanence and improvement of constituent modules without complete redesign.
+Favor inexepensive materials
+Integration
+Quick attach to MicroTrac	The drive module must attach to MicroTrack (I'm not sure which part) within the specified time.	A rear tow hitch with a rear standing platform could be a conflict and a safety issue.
+Modular drive	A modular switch between tracks and four rubber pneumatic wheels	Ground level drive wheel would be needed for this to be an easy switch. 2wd?	I think this should be a option when fabricating, not a switchable feature. To begin with at least.	A FWD skid steer loader would not be to bad for front end bucket work. Good weight distribution and should be tested IMO.
+Customisable front attachments	High	Need to be able to make dozer, screening, bucket attachments and anything else the owner wants to fabricate for himself	A standard connecting system. Additional ram mount points on arms?	I would say stay pretty closely to the dingo/kanga latching system
+Dimensions
+Weight	Prefer lighter weight. This effects when MicroTrac will mark surfaces.	The lighter it is the less it can counterweight for bucket weight, the less it can grip = the less it can tow/pull/doze	I don't suggest skimping on the structure weight, and see how it performs in prototyping. I was actually thinking of a removable rear counterweight to make excavation more effective.
+Width	Must fit through the average residential gate (apprix 3 foot wide)	Power cube is 26 inches wide. This leaves 5-6 inches for each track width and side walls. Doable.
+Height	The operator should have a clear view over MicroTrac.
+Depth
+Maintanence
+Frequency	Long lasting (and few) disposable parts are preferable.
+Complexity	Simple maintanence is preferred
+Ubiquity	All non-permanent parts must be replaceable.
+Cage
+Must contain a Power Cube	Power Cube is 26x26x26 inches
+Pedestool controls
+Standing platform	For an operator to stand on the rear and be able to see the front attachment clearly.	Flatform size to fit a large mans foot. Grippy surface.	15x26 inch platform, checkerplate overlay?
+## sheet: OSE Use Case

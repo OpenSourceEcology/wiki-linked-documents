@@ -1,0 +1,1658 @@
+Title: Axes - D3D Universal v0.5
+Source: https://docs.google.com/presentation/d/1xNtNjXyJlT94ke5VhhwMkwrBu-kOUIIhOA5mpv6SDR8
+Linked from: https://wiki.opensourceecology.org/wiki/Universal_Axis_Build_Instructions; https://wiki.opensourceecology.org/wiki/Vasco_Log
+
+Page 1 - Universal Axis
+4-1
+
+Axes Cut List
+
+Axes + Bed Holder + Spool Holder:
+[6] Rods - 12‘’/305 mm long 
+[3] Belt - 26,5‘’/675mm
+II.  Introduction
+
+The axis assemblies act as rails that move the extruder and print bed in three-dimensional space to allow the printing of 3D objects. The axis assemblies are mounted on the base. The Y and Z axis mount directly to the base of the printer, and the X axis mounts on the  Y axis.
+Note that this manual repeats a lot of the content between  the  axes. This is intentional - so that builders can look at the complete instructions without having to skip back between pages. This is useful especially when multiple teams are working on multiple axes at the same time. Do not deviate from the procedures shown thinking that you know better  - as there are slight variations between axis. You may have to take the axes apart if you don’t follow the directions exactly. 
+
+The Axis Assemblies include a motor system that moves the print head with great precision. It is run by a stepper motor, which is a type of motor that can rotate in very small “steps” to control exactly how much distance the print-head travels.
+This motor system is connected to a “belt drive”, where a belt is wrapped around the shaft of the motor, so that when the motor turns, performing a circular motion, the belt moves linearly and therefore moves the print-head linearly.
+There are three Axis Assemblies in total: the x-axis, the y-axis, and the z-axis. The x-axis’ function is to move the print head left and right. The y-axis’ function is to move the print bed forward and backward. The z-axes’ function is to move the print head up and down. 
+An advantage of the design you will build today is that it is modular. The three axes are very similar. So to construct the three-piece axis system, you only have to learn how to build three unique parts - and of the 3 unique parts - they are all almost identical.
+III. Functional Knowledge
+
+4-2
+
+Let’s start by building the X axis. This is the axis that will be responsible for the left-right movement of the 3d printer and will carry the print-head.
+
+The following figure depicts the X Axis parts. Check if you have all of them at hand and ready to be used.
+IV. Instructional
+Axes assembly
+X Axis - Parts
+ 
+
+Stepper 
+Motor
+Endstop holder
+Idler half pieces
+Motor half pieces
+Carriage half pieces 
+Linear Bearings
+Idler Bearings
+Belt
+M3 X 25 Screws
+M6 X 18 Screws
+Nuts
+Belt Pegs
+Rods
+4-3
+Endstop
+Pulley
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+IV. Instructional
+X Axis - Preparation
+ 
+
+Tools & Supplies.
+Power Drill
+Box Cutter or Razor Blade
+Allen Key - Metric 5
+Allen Key - Metric 2 - for pulleys
+Needle nose Pliers
+Piece of Sandpaper (220/fine grit) or smooth round file
+Phillips Screwdriver 
+Spray of oil
+Electrical tape
+Scissors for electrical tape
+3 mm + 6 mm drill bits to clean up the plastic prints if there are imperfections
+Measuring tape
+
+We recommend 2 people to build an axis. Have an extra power drill and screwdriver for each additional person building.
+4-4
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 1.1: Setup X Axis 
+Get the correct pieces ready to be used.
+Step 1.2: Inspect and clean up carriage half-pieces, idler half pieces, and motor holder half pieces
+The figures of the next two pages will guide you through this step
+Use a box cutter or razor blade to clean out the larger curves of the parts so that there’s no extra plastic covering the holes.
+You can also use a cordless power drill with a drill bit to poke through holes and ream the sides of the holes. This means you put the drill bit through a hole, turn on the power drill, and applying pressure to the sides of the hole so that the twisting of the drill whittles  away the sides of the hole.
+Use a drill bit to clean out holes. Holes should be smooth.
+This ensures that rods can be inserted and held in the plastic pieces, and that belts do not rub against the plastic pieces .
+
+IV. Instructional
+X Axis - Preparation
+ 
+
+4-5
+
+Carriage half piece with excess plastic threading
+Motor holder half piece with excess           Motor holder half piece cleanedplastic                                                                     
+Clean this up
+IV. Instructional
+X Axis - Preparation
+ 
+
+4-6
+
+Step 1.3: Plastic Parts Quality Control
+Carriage piece has 4 clean semi-circles
+Carriage piece has 4 clear holes (mid one is not used)
+Motor holder piece has 6 clean semi-circles
+Motor piece has 4 clear holes for the 6 mm bolts
+Motor piece has 4 clear holes for the 3 mm screws
+Idler piece has 8 clean semi-circles
+Idler piece has 3 clear holes
+1
+2
+4
+3
+
+5
+6
+7
+8
+IV. Instructional
+X Axis - Preparation
+4-7
+
+The first part to be assembled will be the Carriage of the Axis.
+Step 2.1: Parts
+Get 2 carriage half parts, 4 bearings, 4 M6x18 bolts, and 4 M6 nuts.
+
+
+
+
+
+
+IV. Instructional
+X Axis Carriage
+ 
+
+4-8
+
+Step 2.2: Bearing placement & test
+Place the four bearings in one side of the axis carriage. 
+Add another side of carriage on top and hold them together.
+Check if the holes are aligned correctly. There is a smaller and a bigger rectangular hole.
+It needs to be tight enough for a good print, but loose enough for the carriage to slide. Test the bearings placement following the method described on the next page.
+
+
+
+
+
+
+IV. Instructional
+X Axis Carriage
+ 
+
+4-9
+
+Test Method: Carriage Shake
+This test ensures that the bearing is tight enough.
+Close the carriage with your hand and compress the carriage piece tightly. Shake it. 
+If the bearings shake inside the carriage, you will need to adjust the bearing size with electrical tape so that it is a snug fit inside the carriage and doesn’t shake.
+IV. Instructional
+X Axis Carriage
+ 
+
+4-10
+
+Motors will be pulling a belt attached to this carriage with 20 pounds of force. So the rod  shouldn’t just slip through the carriage super fast; instead, there should be a little resistance. 
+It’s even OK if you have to shake the carriage for the rod to slide through.
+It is possible that the rod won’t be adjusted exactly right. See next step to use tape to adjust the tightness.
+
+Test Method 2: Rod Slide 
+This test ensures that the bearing is not too tight.
+Put the rod through the carriage. Turn the carriage so that the rod is vertical. Rod should slide or drop through as you hold the carriage.
+IV. Instructional
+X Axis Carriage
+ 
+
+4-11
+
+Step 2.3: Adjust bearings if needed
+Wrap each bearing in one wrapping of electrical tape. Tape so that it just barely overlaps with itself. We recommend electrical tape because it’s on hand in this build, but any tape will work.
+Repeat as necessary.
+Why the need for tape?If the rod slips through really quickly, then adding tape to the bearings will give it more resistance, even though the rod is always slipping through the same place. 
+Note: Careful not to place too much tape. It will compress the bearing and keep it from sliding.
+IV. Instructional
+X Axis Carriage
+ 
+
+4-12
+Drive pulley, drive toothed pulley . Our drive pulley is toothed.
+Idler pulley
+
+
+Step 2.4: Carriage assembly  
+Place the 4 M6x18 in the M6 slots as shown in the Figure and close the carriage piece. Careful with the asymmetric hole alignment!
+IV. Instructional
+X Axis Carriage
+4-13
+
+Step 2.5: Carriage assembly 
+Check if the carriage was properly assembled. The middle holes should fit together as shown in picture.
+
+Correct alignment of holes
+M6 X 18 bolts
+M6 X 18 bolts
+Note there are 2 different belt holes. One is small and ribbed. The other is larger and smooth.
+Careful! Incorrect alignment of holes mismatches the small and large holes!
+IV. Instructional
+X Axis Carriage
+4-14
+
+Step 2.6: Tighten carriage bolts
+Using one nut for each bolt, tighten the bolts with an electric drill on the lowest setting. 
+
+
+
+
+
+
+
+
+
+
+You've completed an axis carriage.
+Optional: Repeat the Carriage Assembly one more times so you have a total of two built for both X and Y Axis Assemblies.
+
+IV. Instructional
+X Axis Carriage
+ 
+
+4-15
+
+IV. Instructional
+X Axis Idler
+ 
+
+Step 3.1: Parts
+Get 2 idler half parts, 3 M6x18 screws, 2 half-bearings, and 3 nuts to assemble the idler.
+
+
+Step 3.2: Insert M6x18 bolt
+Begin assembling the idler piece by placing a bolt through one side, as shown on the right hand side figure.
+
+
+Step 3.3: Put bearings together
+Put the bearings onto the bolt with the flanges facing out.
+half-bearings
+4-16
+
+Step 3.4: Close up the idler
+Close up the idler piece and tighten the bolts down with nuts and an electric drill on the lowest setting.
+Keep the tightened bolts very loose. We will need to attach the rods to the idler later on.
+Make sure the idler half parts are aligned correctly, as pictured. 
+Your idler is ready to go. Put to the side and continue on to assembling the motor. 
+Optional: Repeat the idler assembly one more time so that you have 2 idlers, one for the X axis, another for the Z axis.
+
+
+
+
+4-17
+IV. Instructional
+X Axis Idler
+ 
+
+Put in 3 m6x18 screws facing up throught
+
+Step 4.1: Parts
+Get the 2 Motor half pieces, 1 belt, 1 Motor, 1 pulley, 4 M3x25 bolts, 4 M6x18 bolts, and 6 nuts, as shown in the figure. You also need the two small pegs (not pictured).
+4-18
+IV. Instructional
+X Axis Motor part
+ 
+
+Looks good.
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 4.1: Put pulley on motor
+Place the pulley on the motor using a thin spacer (provided) that the pulley rests upon. 
+Tighten the first set screw with an Allen wrench.
+The space prevents the pulley from rubbing on the motor housing, and assists in aligning the pulley gear to the belt channel.
+
+
+With the first set screw tightened, you can remove the spacer. 
+Tighten the second set screw.
+Step 4.2: Tighten pulley set screw onto motor shaft
+4-19
+IV. Instructional
+X Axis Motor part
+ 
+
+fine
+
+Step 4.3: Quality Control Check.
+Flip the Allen wrench and tighten down the set screw as far as you can, pressing down on the wrench near its midpoint for greatest pressure. When you hear the set screw "pop", you can be sure you've set it as tightly as possible.
+The pop sound occurs when the small screw head slips along the motor shaft. It doesn’t get any tighter than that. This tight fit ensures the belt will be pulled effectively by the motor shaft. 
+Note: It’s also OK if you don’t hear a pop sound. As long as you’ve tightened the screw as hard as you can, then it should be fine.
+
+
+4-20
+IV. Instructional
+X Axis Motor part
+ 
+
+fine
+
+
+Step 4.4: Insert the nuts
+Turn the bigger half piece upside down and insert four nuts as shown
+
+
+
+
+Step 4.5: Insert the motor
+Place the motor as shown. 
+Note the orientation of the cable plugmotor. 
+
+
+4-21
+IV. Instructional
+X Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+
+Step 4.6: Insert the belt
+Place the motor upwards as shown.
+Place the belt in the round channel on the bigger half-piece. Make sure the toothed side of the belt is facing inwards. 
+Note the orientation of the motor -- with cable plug pointing away from  the belt to the right - this is important. 
+
+
+
+
+
+
+4-22
+IV. Instructional
+X Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 4.7: Close the motor part
+Close the motor half-pieces so they are properly aligned as shown. 
+
+
+
+
+Step 4.8: Testing the pulley 
+
+Hold the motor piece tight with your hand as shown
+Make sure the belt is moving along the motor pulley by giving it a gentle pull.
+Don’t forget to extend your pinky for extra quality control
+
+
+
+
+
+
+
+4-23
+IV. Instructional
+X Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 4.9: Insert motor screws
+Insert and loosely tighten the four M3x25 screws through the plastic pieces into the motor. 
+
+
+4-24
+IV. Instructional
+X Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 4.10: Insert motor bolts
+Insert and loosely tighten the four M6x18 bolts as shown.
+
+
+
+
+
+
+
+
+
+
+
+
+
+The motor part is complete.
+
+4-25
+IV. Instructional
+X Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 5.1: Assemble Idler piece
+Now we’ll put it all together. 
+Get two rods and Insert them into the completed idler piece. Make sure the rods are flush against the bottom. 
+Check if the central hole of the idler if facing towards the rods.
+Tighten the bolts fully, observing the overall symmetry of the two idler half parts.
+If it is difficult to fit the rods on, just loosen the bolts until the rods slide in. Then re-tighten.
+
+4-26
+IV. Instructional
+X Axis Assembly
+ 
+
+
+Step 5.2: Put carriage assembly onto rods
+Slide the carriage onto the rods. 
+Check the correct orientation of the carriage: the heads of the bolts of the carriage and the idler should face the same direction.
+Step 5.3: Put motor piece onto rods
+Push the motor piece onto the rods as shown. Note the motor’s orientation - this is important. 
+Fully tighten all bolts of the motor piece.
+If it is difficult to fit the rods on, just loosen the bolts until the rods slide in. Then re-tighten.
+Step 5.4: Quality Control Check 
+
+4-27
+IV. Instructional
+X Axis Assembly
+ 
+
+Check the idler and motor piece that the rods are still flush. (see image on previous page)
+
+Step 6.1: Thread belt into carriage
+You are going to tighten the belt through the motor piece, carriage, and idler. Before moving on, take a close look at the carriage piece. Notice it has two belt holes, one of which is larger than the other. 
+Insert one end of the belt through the larger belt hole on the carriage piece.
+
+4-28
+IV. Instructional
+X Axis Assembly
+ 
+
+
+Step 6.2: Thread belt around idler bearing
+Insert the belt inside the idler’s hole. Make it thread around the bearing inside of the idler. This may need several attempts.
+Tip: Give a slight curve in the right direction to your belt before sliding it inside the idler. It will tend to get around the bearing more easily. 
+
+4-29
+IV. Instructional
+X Axis Assembly
+ 
+
+
+Step 6.2: Thread belt around idler bearing (continued)
+When successfully around the bearing, pull the belt through.
+Thread the belt through the remaining smaller hole of the carriage piece.
+4-30
+IV. Instructional
+X Axis Assembly
+ 
+
+
+Step 6.3: Thread belt through one peg  
+Thread the belt end through one of the pegs. The “foot” of the peg should be turned away from the toothed side of the belt. 
+Quick check. The foot should face away from the center of the axis assembly. The belt should be passing through the carriage before it gets put through the foot.
+
+
+4-31
+IV. Instructional
+X Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 6.4: Tighten first peg into carriage 
+Insert the belt end into the belt hole, approximately ¾”/2 cm, then simultaneously insert the peg into the belt hole.
+Then push the peg in tightly. 
+
+
+4-32
+IV. Instructional
+X Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 6.5: Tighten second peg into carriage 
+Insert a second peg into the other side, directly across from the first peg, with its ‘foot’ away from the center of the carriage. 
+Insert it loosely, then tighten the belt by hand by pulling it farther through the first peg just as much as can be done easily. 
+Leave this second peg loose, it will be tightened after mounting the Axis Assembly to the base of the printer.
+Test your build by ensuring the carriage can move smoothly along the rods. 
+
+
+4-33
+IV. Instructional
+X Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+It is now time to build the end stop part and assemble it to the axis.
+Step 7.1: Parts  
+Gather an end stop holder piece and an end stop.
+
+Step 7.2 End stop assembly
+Slide the end stop until it finds the edge-crevices inside of the end stop holder piece as shown. 
+ 
+
+4-34
+IV. Instructional
+X Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 7.3: End stop placement  
+Fit the socket of the end stop in the 8mm rod as shown and push it until it finds the motor part.
+Test the end stop against the carriage. You should hear a click sound.
+ 
+
+4-35
+IV. Instructional
+X Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 7.4: Label the completed X-Axis
+Use some tape or a post-it to label the X axis.
+The X axis is complete. 
+Step 7.5: Quality Control 
+Carriage moves smoothly along axis rods 
+Rods are flush with the idler and the motor bottom 
+The idler and carriage bolt heads are on the same side 
+Toothed side of belt is facing inwards 
+Belt pegs are in the correct belt through-hole
+Belt peg holes line up
+
+4-36
+IV. Instructional
+X Axis Assembly
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Stepper Motor
+Pulley
+Short Idler Side 
+Carriage Side
+Motor Side of Axis
+Linear Bearing
+Idler Bearing
+Belt
+M3 X 25 Screws
+M6 X 18 Screws
+Nuts
+Belt Peg
+Rod
+Now we continue with the Y axis assembly. This is the axis that will be responsible for the front-back movement of the printer bed. 
+
+The Y axis will be similar to the X axis, except that the motor part and the idler part will have flanges to secure the axis to the base of the printer. 
+
+The following figure depicts the Y axis parts. Check if you have all of them at hand and ready to be used.
+IV. Instructional
+Y Axis - Parts
+ 
+
+4-37
+Endstop
+Endstop
+holder
+
+4-38
+Tools & Supplies.
+Power Drill
+Box Cutter or Razor Blade
+Allen Key - Metric 5
+Allen Key - Metric 2 - for pulleys
+Needle nose Pliers
+Piece of Sandpaper (220/fine grit) or smooth round file
+Phillips Screwdriver 
+Spray of oil
+Electrical tape
+Scissors for electrical tape
+3 mm + 6 mm drill bits to clean up the plastic prints if there are imperfections
+Measuring tape
+
+We recommend 2 people to build an axis. Have an extra power drill and screwdriver for each additional person building.
+IV. Instructional
+Y Axis - Preparation
+ 
+
+
+Step 8.1: Setup Y Axis 
+Get the correct pieces ready to be used.
+Step 8.2: Inspect and clean up carriage half-pieces, idler half pieces, and motor holder half pieces
+The figures of the next two pages will guide you through this step
+Use a box cutter or razor blade to clean out the larger curves of the parts so that there’s no extra plastic covering the holes.
+You can also use a cordless power drill with a drill bit to poke through holes and ream the sides of the holes. This means you put the drill bit through a hole, turn on the power drill, and applying pressure to the sides of the hole so that the twisting of the drill whittles  away the sides of the hole.
+Use a drill bit to clean out holes. Holes should be smooth.
+This ensures that rods can be inserted and held in the plastic pieces, and that belts do not rub against the plastic pieces .
+
+IV. Instructional
+Y Axis - Preparation
+ 
+
+4-39
+
+Carriage half piece with excess plastic threading
+Motor Holder Half Piece with excess           Motor Holder Half Piece cleanedplastic                                                                     
+Clean this up
+IV. Instructional
+Y Axis - Preparation
+ 
+
+4-40
+
+Step 8.3: Plastic Parts Quality Control
+Carriage piece has 4 clean semi-circles
+Carriage piece has 4 clear holes (mid one is not used)
+Motor holder piece has 6 clean semi-circles
+Motor piece has 4 clear holes for the 6 mm bolts
+Motor piece has 4 clear holes for the 3 mm screws
+Idler piece has 8 clean semi-circles
+Idler piece has 3 clear holes
+1
+2
+4
+3
+
+5
+6
+7
+8
+IV. Instructional
+Y Axis - Preparation
+ 
+
+4-41
+
+The first part to be assembled will be the Carriage of the Axis.
+Step 9.1: Parts
+Get 2 carriage half parts, 4 bearings, 4 M6x18 bolts, and 4 M6 nuts.
+
+
+
+
+
+4-42
+IV. Instructional
+Y Axis Carriage
+ 
+
+
+Step 9.2: Test bearings fit
+Place the four bearings in one side of the axis carriage. 
+Add another side of carriage on top and hold them together.
+Check if the holes are aligned correctly. There is a smaller and a bigger rectangular hole.
+It needs to be tight enough for a good print, but loose enough for the carriage to slide. Test the bearings placement following the two methods described on the next two pages.
+
+
+
+
+
+
+
+4-43
+IV. Instructional
+Y Axis Carriage
+ 
+
+
+
+
+Test Method 1: Carriage Shake
+This test ensures that the bearing is tight enough.
+Close the carriage with your hand and compress the carriage piece tightly. Shake it. 
+If the bearings shake inside the carriage, you will need to adjust the bearing size with electrical tape so that it is a snug fit inside the carriage and doesn’t shake.
+4-44
+IV. Instructional
+Y Axis Carriage
+
+4-45
+Motors will be pulling a belt attached to this carriage with 20 pounds of force. So the rod  shouldn’t just slip through the carriage super fast; instead, there should be a little resistance. 
+It’s even OK if you have to shake the carriage for the rod to slide through.
+It is possible that the rod won’t be adjusted exactly right. See next step to use tape to adjust the tightness.
+
+Test Method 2: Rod Slide 
+This test ensures that the bearing is not too tight.
+Put the rod through the carriage. Turn the carriage so that the rod is vertical. Rod should slide or drop through as you hold the carriage.
+IV. Instructional
+Y Axis Carriage
+ 
+
+
+4-46
+Step 9.3: Adjust bearings if needed
+Wrap each bearing in one wrapping of electrical tape. Tape so that it just barely overlaps with itself. We recommend electrical tape because it’s on hand in this build, but any tape will work.
+Repeat as necessary.
+Why the need for tape?If the rod slips through really quickly, then adding tape to the bearings will give it more resistance, even though the rod is always slipping through the same place. 
+Note: Careful not to place too much tape. It will compress the bearing and keep it from sliding.
+IV. Instructional
+Y Axis Carriage
+ 
+
+Drive pulley, drive toothed pulley . Our drive pulley is toothed.
+Idler pulley
+
+Step 9.4: Carriage assembly 
+Place the 4 M6x18 in the M6 slots as shown in the Figure and close the carriage piece. Careful with the asymmetric hole alignment!
+4-47
+IV. Instructional
+Y Axis Carriage
+ 
+
+
+Step 9.5: Carriage assembly 
+Check if the carriage was properly assembled. The middle holes should fit together as shown in picture.
+
+Correct alignment of holes
+M6 X 18 bolts
+M6 X 18 bolts
+Note there are 2 different belt holes. One is small and ribbed. The other is larger and smooth.
+Careful! Incorrect alignment of holes mismatches the small and large holes!
+4-48
+IV. Instructional
+Y Axis Carriage
+ 
+
+
+4-49
+Step 9.6: Tighten carriage bolts
+Using one nut for each bolt, tighten the bolts with an electric drill on the lowest setting. 
+
+
+
+
+
+
+
+
+
+
+You've completed an axis carriage.
+
+IV. Instructional
+Y Axis Carriage
+ 
+
+
+4-50
+IV. Instructional
+Y Axis Idler
+ 
+
+Step 10.1: Parts
+Get the 2 idler half parts, 3 M6x18 screws, 2 half-bearings, and 3 nuts to assemble the idler.
+
+
+Step 10.2: Insert M6x18 bolt
+Begin assembling the idler piece by placing a bolt through one side, as shown on the right hand side figure.
+
+
+Step 10.3: Put bearings together
+Put the bearings onto the bolt with the flanges facing out.
+
+4-51
+Step 10.4: Add 2 M6x18 bolts
+Add the 2 bolts through the idler half-piece as shown.
+Step 10.5: Add 3 nuts to the flanged idler half piece
+Add 3 bolts through the idler half-piece as shown.
+Step 10.6: Close up the idler
+Close up the idler piece and tighten the bolts down with an electric drill on the lowest setting.
+Keep the tightened bolts very loose. We will need to attach the rods to the idler later on.
+Make sure the idler half parts are aligned correctly, as pictured. 
+Your idler is ready to go. Put to the side and continue on to assembling the motor.
+
+
+
+IV. Instructional
+Y Axis Idler
+ 
+
+
+
+
+4-52
+Step 11.1: Parts
+Get the 2 Motor half pieces, 1 belt, 1 Motor, 1 pulley, 4 M3x25 bolts, 4 M6x18 bolts, and 4 nuts, as shown in the figure. You also need the two small pegs (not pictured).
+IV. Instructional
+Y Axis Motor part
+ 
+
+
+4-53
+Step 11.2: Insert the belt
+Place the belt in the round channel on the half-piece. Make sure the toothed side of the belt is facing inwards. 
+
+
+Step 11.3: Close up the motor part
+Close the motor half-pieces so they are properly aligned as shown. 
+Insert four nuts. No bolts yet.
+ 
+
+
+IV. Instructional
+Y Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+4-54
+Step 11.5: Tighten pulley set screw onto motor shaft
+Step 11.4: Put pulley on motor
+Place the pulley on the motor using a thin spacer (provided) that the pulley rests upon. 
+Tighten the first set screw with an Allen wrench.
+The space prevents the pulley from rubbing on the motor housing, and assists in aligning the pulley gear to the belt channel.
+
+
+With the first set screw tightened, you can remove the spacer. 
+Tighten the second set screw.
+IV. Instructional
+Y Axis Motor part
+ 
+
+Typically, small things are called screws, even though they’re not screws.
+
+Step 11.6: Quality Control Check.
+Flip the Allen wrench and tighten down the set screw as far as you can, pressing down on the wrench near its midpoint for greatest pressure. When you hear the set screw "pop", you can be sure you've set it as tightly as possible.
+The pop sound occurs when the small screw head slips along the motor shaft. It doesn’t get any tighter than that. This tight fit ensures the belt will be pulled effectively by the motor shaft. 
+Note: It’s also OK if you don’t hear a pop sound. As long as you’ve tightened the screw as hard as you can, then it should be fine.
+
+
+4-55
+IV. Instructional
+Y Axis Motor part
+ 
+
+fine
+
+Step 11.7: Insert the motor
+Place the motor on the top of the part as shown. 
+Note the orientation of the motor -- with cable plug pointing away from the belt, to the left - this is important. 
+
+
+
+
+
+
+4-56
+IV. Instructional
+Y Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 11.8: Test out the pulley
+Hold the motor piece tight with your hand for now.
+
+Make sure the belt is moving along the motor pulley by giving it a gentle pull.
+
+
+
+
+
+
+
+4-57
+IV. Instructional
+Y Axis Motor part
+ 
+
+
+Step 11.9: Attach the step motor
+Insert and loosely tighten the four M3x25 screws through the plastic pieces into the motor. 
+
+
+
+
+
+
+
+
+4-58
+IV. Instructional
+Y Axis Motor part
+ 
+
+
+Step 11.10: Insert the motor bolts
+Insert and loosely tighten the four M6x18 bolts as shown.
+
+
+
+
+
+
+
+
+
+
+
+
+
+The motor part is complete.
+
+
+
+
+
+
+
+
+
+4-59
+IV. Instructional
+Y Axis Motor part
+ 
+
+
+Step 11.11: Test the motor assembly 
+Now you want to make sure everything is secured properly. Perform the dangle test - complete with extended pinky for extra class. 
+
+
+
+
+
+
+
+
+
+4-60
+IV. Instructional
+Y Axis Motor part
+ 
+
+
+Step 12.1 : Place the idler on the rods
+Now we’ll put it all together. 
+Get two rods and Insert them into the completed idler piece. Make sure the rods are flush against the bottom. 
+Check if the central hole of the idler if facing towards the rods.
+Tighten the bolts fully, observing the overall symmetry of the two idler half parts.
+If it is difficult to fit the rods on, just loosen the bolts until the rods slide in. Then re-tighten.
+
+4-61
+IV. Instructional
+Y Axis Assembly
+ 
+
+
+Step 12.2: Put carriage assembly onto rods
+Slide the carriage onto the rods. 
+Check the correct orientation of the carriage: the heads of the bolts of the carriage and the idler should face the same direction.
+
+
+
+
+
+
+
+
+4-62
+IV. Instructional
+Y Axis Assembly
+ 
+
+
+Step 12.3: Put motor piece onto rods
+Push the motor piece onto the rods as shown. Note the motor’s orientation - this is important. 
+Fully tighten all bolts of the motor piece.
+If it is difficult to fit the rods on, just loosen the bolts until the rods slide in. Then re-tighten.
+Step 12.4: Quality Control Check 
+Check the idler and motor piece that the rods are still flush.
+
+
+4-63
+IV. Instructional
+Y Axis Assembly
+ 
+
+
+Step 12.5: Thread belt into carriage
+You are going to tighten the belt through the motor piece, carriage, and idler. Before moving on, take a close look at the carriage piece. Notice it has two belt holes, one of which is larger than the other. 
+Insert one end of the belt through the larger belt hole on the carriage piece.
+
+4-64
+IV. Instructional
+Y Axis Assembly
+ 
+
+
+Step 12.6: Thread belt around idler bearing
+Insert the belt inside the idler’s hole. Make it thread around the bearing inside of the idler. This may need several attempts.
+Tip. Give a slight curve in the right direction to your belt before sliding it inside the idler. It will tend to get around the bearing more easily.
+
+4-65
+IV. Instructional
+Y Axis Assembly
+ 
+
+
+Step 12.6: Thread belt around idler bearing (continued)
+When successfully around the bearing, pull the belt through.
+Thread the belt through the remaining smaller hole of the carriage piece.
+
+4-66
+IV. Instructional
+Y Axis Assembly
+ 
+
+
+Step 12.7: Thread belt through one peg  
+Thread the belt end through one of the pegs. The “foot” of the peg should be turned away from the toothed side of the belt. 
+Quick check: The foot should face away from the center of the axis assembly. The thread should be passing through the carriage before it gets put through the foot.
+
+
+
+4-67
+IV. Instructional
+Y Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 12.8: Tighten first peg into carriage 
+Insert the belt end into the belt hole, approximately ¾”/2 cm, then simultaneously insert the peg into the belt hole.
+Then push the peg in tightly. 
+
+
+4-68
+IV. Instructional
+Y Axis Assembly
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 12.9: Tighten second peg into carriage 
+Insert a second peg into the other side, directly across from the first peg, with its ‘foot’ away from the center of the carriage. 
+Insert it loosely, then tighten the belt by hand by pulling it farther through the first peg just as much as can be done easily. 
+Leave this second peg loose, it will be tightened after mounting the Axis Assembly to the base of the printer.
+
+
+4-69
+IV. Instructional
+Y Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+It is now time to build the end stop part and assemble it to the axis.
+Step 12.10: Parts  
+Gather an end stop holder piece and an end stop.
+
+Step 12.11 End stop assembly
+Slide the end stop until it finds the edge-crevices inside of the end stop holder piece as shown. 
+ 
+
+4-70
+IV. Instructional
+Y Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 12.12: End stop placement  
+Fit the socket of the end stop in the 8mm rod as shown and push it until it finds the motor part.
+Test the end stop against the carriage. You should hear a click sound.
+ 
+
+4-71
+IV. Instructional
+Y Axis Assembly
+ 
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+
+Step 12.13: Label Y-left Axis
+Your completed Axis Assembly is ready.
+Use masking tape and a marker (or other labeling system) to label the Axis Assembly and put it aside for later use.
+
+
+
+
+
+
+
+
+
+
+4-72
+IV. Instructional
+Y Axis Assembly
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 12.14: Quality Control 
+Carriage moves smoothly along axis rods 
+Rods are flush with the idler and the motor bottom 
+The idler and carriage bolt heads are on the same side 
+Toothed side of belt is facing inwards 
+Belt pegs are in the correct belt through-hole
+Belt peg holes line up
+
+
+IV. Instructional
+Y Axis Assembly
+4-73
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+
+Finally, we finish with the Z axis assembly. This is the axis that will be responsible for the up-down movement of the printer bed. 
+
+The Z axis will be similar to the X and Y axes. The motor part will have flanges to secure the axis to the base of the printer, and the carriage half-part will be assembled directly onto the motor part of the X axis, where it is located. 
+
+The following figure depicts the Z axis parts. Check if you have all of them at hand and ready to be used.
+IV. Instructional
+Z Axis Parts
+ 
+
+Stepper Motor
+Pulley
+Short Idler Side 
+Carriage half piece
+Motor Side of Axis
+Linear Bearings
+Idler Bearings
+Belt
+M3 X 25 Screws
+M6 X 18 Screws
+Nuts
+Belt Pegs
+Rod
+4-74
+Endstop
+Endstop
+holder
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Tools & Supplies.
+Power Drill
+Box Cutter or Razor Blade
+Allen Key - Metric 5
+Allen Key - Metric 2 - for pulleys
+Needle nose Pliers
+Piece of Sandpaper (220/fine grit) or smooth round file
+Phillips Screwdriver 
+Spray of oil
+Electrical tape
+Scissors for electrical tape
+3 mm + 6 mm drill bits to clean up the plastic prints if there are imperfections
+Measuring tape
+
+We recommend 2 people to build an axis. Have an extra power drill and screwdriver for each additional person building.
+IV. Instructional
+Z Axis Preparation
+ 
+
+4-75
+
+Step 13.1: Setup Y Axis 
+Get the correct pieces ready to be used.
+Step 13.2: Inspect and clean up carriage half-pieces, idler half pieces, and motor holder half pieces
+The figures of the next two pages will guide you through this step
+Use a box cutter or razor blade to clean out the larger curves of the parts so that there’s no extra plastic covering the holes.
+You can also use a cordless power drill with a drill bit to poke through holes and ream the sides of the holes. This means you put the drill bit through a hole, turn on the power drill, and applying pressure to the sides of the hole so that the twisting of the drill whittles  away the sides of the hole.
+Use a drill bit to clean out holes. Holes should be smooth.
+This ensures that rods can be inserted and held in the plastic pieces, and that belts do not rub against the plastic pieces .
+
+
+
+
+IV. Instructional
+Z Axis Preparation
+ 
+
+4-76
+
+Carriage half piece with excess plastic threading
+Motor Holder Half Piece with excess           Motor Holder Half Piece cleanedplastic                                                                     
+Clean this up
+IV. Instructional
+Z Axis Preparation
+4-77
+
+Step 13.3: Plastic Parts Quality Control
+Carriage piece has 4 clean semi-circles
+Carriage piece has 4 clear holes (mid one is not used)
+Motor holder piece has 6 clean semi-circles
+Motor piece has 4 clear holes for the 6 mm bolts
+Motor piece has 4 clear holes for the 3 mm screws
+Idler piece has 8 clean semi-circles
+Idler piece has 3 clear holes
+1
+2
+4
+3
+
+5
+6
+7
+8
+4-78
+IV. Instructional
+Z Axis Preparation
+
+We will begin by assembling the Z axis Idler.
+Step 14.1: Parts
+Get 2 idler half parts, 3 M6x18 screws, 2 half-bearings, and 5 nuts to assemble the idler.
+
+
+Step 14.2: Insert M6x18 bolt
+Begin assembling the idler piece by placing a bolt through one side, as shown on the right hand side figure.
+
+Step 14.3: Put bearings together
+Put the bearings onto the bolt with the flanges facing out.
+half-bearings
+4-79
+IV. Instructional
+Z Axis Idler
+
+Step 14.4: Add 2 M6x18 bolts
+Add the 2 bolts through the idler half-piece as shown.
+Step 14.5: Close up the idler
+Close up the idler piece and tighten the bolts down with nuts and an electric drill on the lowest setting.
+Keep the tightened bolts very loose. We will need to attach the rods to the idler later on.
+Make sure the idler half parts are aligned correctly, as pictured. 
+Your idler is ready to go. Put it to the side and continue on to assembling the motor.
+
+
+
+IV. Instructional
+Z Axis Idler
+4-80
+
+Step 15.1: Parts
+Get the 2 Motor half pieces, 1 belt, 1 Motor, 1 pulley, 4 M3x25 bolts, 4 M6x18 bolts, and 4 nuts, as shown in the figure. You also need the two small pegs (not pictured).
+4-81
+IV. Instructional
+Z Axis Motor part
+ 
+
+Looks good.
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 15.2: Put pulley on motor
+Place the pulley on the motor using a thin spacer (provided) that the pulley rests upon. 
+Tighten the first set screw with an Allen wrench.
+The space prevents the pulley from rubbing on the motor housing, and assists in aligning the pulley gear to the belt channel.
+
+
+With the first set screw tightened, you can remove the spacer. 
+Tighten the second set screw.
+Step 15.3: Tighten pulley set screw onto motor shaft
+4-82
+IV. Instructional
+Z Axis Motor part
+ 
+
+fine
+
+Step 15.4: Quality Control Check.
+Flip the Allen wrench and tighten down the set screw as far as you can, pressing down on the wrench near its midpoint for greatest pressure. When you hear the set screw "pop", you can be sure you've set it as tightly as possible.
+The pop sound occurs when the small screw head slips along the motor shaft. It doesn’t get any tighter than that. This tight fit ensures the belt will be pulled effectively by the motor shaft. 
+Note: It’s also OK if you don’t hear a pop sound. As long as you’ve tightened the screw as hard as you can, then it should be fine.
+
+
+4-83
+IV. Instructional
+Z Axis Motor part
+ 
+
+fine
+
+
+Step 15.5: Insert the nuts
+Insert four nuts into the motor half-piece slots as shown.
+
+
+
+
+Step 15.6: Insert the motor
+Place the motor as shown. 
+Note the orientation of the cable plug motor. 
+
+
+4-84
+IV. Instructional
+Z Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+
+Step 15.7: Insert the belt
+Place the motor upwards as shown.
+Place the belt in the round channel on the bigger half-piece. Make sure the toothed side of the belt is facing inwards. 
+Note the orientation of the motor -- with cable plug pointing towards the belt to the right - this is important. 
+
+
+
+
+
+
+4-85
+IV. Instructional
+Z Axis Motor part
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 15.8: Close the motor part
+Close the motor half-pieces so they are properly aligned as shown. 
+
+
+
+
+
+
+
+
+
+
+
+4-86
+IV. Instructional
+Z Axis Motor part
+ 
+
+Step 15.9: Testing the pulley 
+Hold the motor piece tight with your hand as shown
+Make sure the belt is moving along the motor pulley by giving it a gentle pull.
+Don’t forget to extend your pinky for extra quality control
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 15.9: Insert motor screws
+Insert and loosely tighten the four M3x25 screws through the plastic pieces into the motor. 
+
+
+4-87
+IV. Instructional
+Z Axis Motor part
+ 
+
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+Step 15.10: Insert motor bolts
+Insert and loosely tighten the four M6x18 bolts as shown.
+
+
+
+
+
+
+
+
+
+
+
+
+
+The motor part is complete.
+
+4-88
+IV. Instructional
+Z Axis Motor part
+Place 1 M6-30 bolt into the carriage as depicted, and 3 M6-18 bolts.  Place nuts on all four bolts.
+Take motor with connector facing bottom right, which will allow you to route the cables to the electronics more easily. This is not critical but nice to have.Put on motor half-piece so that it’s resting on the motor.
+
+The Carriage of the Z Axis needs to be assembled onto the motor piece of the X axis which has the needed half piece fused into it. 
+Step 16.1: Parts
+Get 1 carriage half part, 4 bearings, 2 M6x18 bolts, 2 M6 nuts, and the completed X axis.
+
+
+
+
+
+4-89
+IV. Instructional
+Z Axis Carriage
+
+Step 16.2: Carriage assembly
+Take the completed X axis and place it as shown in the picture, with the motor part with the fused carriage half piece facing you.
+Place the four bearings inside the half carriage as shown. 
+Add another side of carriage on top and hold them together.
+It needs to be tight enough for a good print, but loose enough for the carriage to slide. Test the bearings placement following the method described on the next page.
+
+
+
+IV. Instructional
+Z Axis Carriage
+4-90
+
+Test Method: Carriage Shake
+This test ensures that the bearing is tight enough.
+Close the carriage with your hand and compress the carriage piece tightly. Shake it. 
+If the bearings shake inside the carriage, you will need to adjust the bearing size with electrical tape so that it is a snug fit inside the carriage and doesn’t shake.
+4-91
+IV. Instructional
+Z Axis Carriage
+
+4-92
+Step 16.3: Adjust bearings if needed
+Wrap each bearing in one wrapping of electrical tape. Tape so that it just barely overlaps with itself. We recommend electrical tape because it’s on hand in this build, but any tape will work.
+Repeat as necessary.
+Why the need for tape?If the rod slips through really quickly, then adding tape to the bearings will give it more resistance, even though the rod is always slipping through the same place. 
+Note: Careful not to place too much tape. It will compress the bearing and keep it from sliding.
+IV. Instructional
+Z Axis Carriage
+Drive pulley, drive toothed pulley . Our drive pulley is toothed.
+Idler pulley
+
+Step 16.4: Carriage assembly
+Place two bolts in the upper slots of the carriage as well as two nuts on the other side. Tighten them.
+Check if the holes are aligned correctly. There is a smaller and a bigger rectangular hole.
+
+
+
+
+4-93
+IV. Instructional
+Z Axis Carriage
+Correct alignment of holes
+You've completed the axis carriage.
+
+4-94
+Motors will be pulling a belt attached to this carriage with 20 pounds of force. So the rod  shouldn’t just slip through the carriage super fast; instead, there should be a little resistance. 
+It’s even OK if you have to shake the carriage for the rod to slide through.
+It is possible that the rod won’t be adjusted exactly right. See next step to use tape to adjust the tightness.
+
+Test Method 2: Rod Slide 
+This test ensures that the bearing is not too tight.
+Put the rod through the carriage. Turn the carriage so that the rod is vertical. Rod should slide or drop through as you hold the carriage.
+IV. Instructional
+Z Axis Carriage
+
+Step 17.1: Assemble Idler piece
+Now we’ll put it all together. 
+Get two rods and Insert them into the completed idler piece. Make sure the rods are flush against the bottom. 
+Check if the central hole of the idler if facing towards the rods.
+Tighten the bolts fully, observing the overall symmetry of the two idler half parts.
+If it is difficult to fit the rods on, just loosen the bolts until the rods slide in. Then re-tighten.
+
+4-95
+IV. Instructional
+Z Axis Assembly
+
+Step 17.2: Put carriage assembly onto rods
+Slide the carriage onto the rods. 
+Check the correct orientation of the carriage: the heads of the bolts of the carriage and the idler should face the same direction.
+Step 17.3: Put motor piece onto rods
+Push motor piece onto the rods as shown. Note the motor’s orientation - this is important. 
+Fully tighten all bolts of the motor piece.
+If it is difficult to fit the rods on, just loosen the bolts until the rods slide in. Then re-tighten.
+Step 17.4: Quality Control Check 
+
+4-96
+Check the idler and motor piece that the rods are still flush. (see image on previous page)
+IV. Instructional
+Z Axis Assembly
+
+Step 17.5: Thread belt into carriage
+You are going to tighten the belt through the motor piece, carriage, and idler. Before moving on, take a close look at the carriage piece. Notice it has two belt holes, one of which is larger than the other. 
+Insert one end of the belt through the larger belt hole on the carriage piece.
+
+4-97
+IV. Instructional
+Z Axis Assembly
+
+Step 17.6: Thread belt around idler bearing
+Insert the belt inside the idler’s hole. Make it thread around the bearing inside of the idler. This may need several attempts.
+Tip: Give a slight curve in the right direction to your belt before sliding it inside the idler. It will tend to get around the bearing more easily. 
+
+4-98
+IV. Instructional
+Z Axis Assembly
+
+Step 17.7: Thread belt around idler bearing (continued)
+When successfully around the bearing, pull the belt through.
+Thread the belt through the remaining smaller hole of the carriage piece.
+4-99
+IV. Instructional
+Z Axis Assembly
+
+Step 17.8: Thread belt through one peg  
+Thread the belt end through one of the pegs. The “foot” of the peg should be turned away from the toothed side of the belt. 
+Quick check. The foot should face away from the center of the axis assembly. The belt should be passing through the carriage before it gets put through the foot.
+
+
+4-100
+IV. Instructional
+Z Axis Assembly
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 17.9: Tighten first peg into carriage 
+Insert the belt end into the belt hole, approximately ¾”/2 cm, then simultaneously insert the peg into the belt hole.
+Then push the peg in tightly. 
+
+
+IV. Instructional
+Z Axis Assembly
+4-101
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 17.10: Tighten second peg into carriage 
+Insert a second peg into the other side, directly across from the first peg, with its ‘foot’ away from the center of the carriage. 
+Insert it loosely, then tighten the belt by hand by pulling it farther through the first peg just as much as can be done easily. 
+Leave this second peg loose, it will be tightened after mounting the Axis Assembly to the base of the printer.
+Test your build by ensuring the carriage can move smoothly along the rods. 
+
+
+IV. Instructional
+Z Axis Assembly
+4-102
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+It is now time to build the end stop part and assemble it to the axis.
+Step 17.11: Parts  
+Gather an end stop holder piece and an end stop.
+
+Step 17.12 End stop assembly
+Slide the end stop until it finds the edge-crevices inside of the end stop holder piece as shown. 
+ 
+
+IV. Instructional
+Z Axis Assembly
+4-103
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Step 17.13: End stop placement  
+Fit the socket of the end stop in the 8mm rod as shown and push it until it finds the motor part.
+Test the end stop against the carriage. You should hear a click sound.
+ 
+
+IV. Instructional
+Z Axis Assembly
+4-104
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+IV. Instructional
+Z Axis Assembly
+4-105
+Step 17.14: Quality Control 
+Carriage moves smoothly along axis rods 
+Rods are flush with the idler and the motor bottom 
+The idler and carriage bolt heads are on the same side 
+Toothed side of belt is facing inwards 
+Belt pegs are in the correct belt through-hole
+Belt peg holes line up
+
+
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+I. Introduction
+Bed Holder
+
+The heated print bed will rest on the bed holder.
+The bed holder is attached to the Z-front and Z-back axis by the carriages. 
+You’ll be building two idlers just as in the Axis Assembly instructional  except without any bearings.
+
+4 - 4
+106
+
+Step 20.1 Gather Parts for Bed Holder
+See parts image on previous page.
+Step 20.2 Put nuts on rods
+Put two nuts on each bed rod.
+These nuts will provide a flat surface for the bed to rest on during assembly, so the 3D printed objects can be printed well. 
+They are large nuts so that the wiring that goes beneath the heating bed can pass freely to the control panel.  This will also minimize heat transfer from the bed to the plastic carriages of the axis that is holding the bed.
+
+I. Parts
+Bed Holder
+
+4 - 4
+107
+
+Step 21.1 Prep Rod holders
+Place three M6x18 bolts into the holes of the idler half piece.
+
+
+
+
+Step 21.2 Place nuts inside catchers
+Place nuts into gaps of idler as shown below.
+Check that the nut catcher holes are free of loose plastic so a bolt can go in freely. If it’s not clean, clean it with a razor. 
+
+
+I. Parts
+Bed Holder
+
+Nuts in nut catcher
+4 - 4
+108
+
+Step 21.3 Fasten idler pieces together
+Put the idler half pieces together and place three nuts on top.
+Turn the idler around so you can fasten it together with the nuts using an electric drill. Tighten them enough to keep the idler together but leave them slightly loose. 
+
+
+
+
+
+
+Step 22: Make another idler
+Repeat steps 21.1 - 21.3 to make another idler exactly the same. 
+
+I. Parts
+Bed Holder
+
+4 - 4
+109
+
+III. Instructional
+Bed Holder
+
+Step 22: Insert rods in the idler piece.
+Slide the idler piece onto the rods so the rod ends are flush with the edge of the idler piece. 
+If needed, tighten the bolts with an electric drill but still leave them slightly loose. They'll be tightened down fully when this piece is assembled onto the frame. 
+A completed bed holder
+4 - 4
+110
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Rod ends are flush with the ends of the idler pieces
+Two nuts are present on each rod 
+Bolts are tightened onto the rods
+Bolts are not over-tightened to the point of deforming the plastic
+Nuts inside nut catchers accept screws without cross-threading or spinning
+IV. Completion Checklist
+Bed Holder
+
+4 - 4
+Screw not catching nut in idler
+
+Imperfections in Idler piece:
+Extra plastic may get printed by mistake. It shouldn’t be there. You can use a box cutter to scrape it off the component. 
+
+Production Engineering:
+When you print, wherever there is overhang, there will be roughness, so you want to print such that the curved part of idler piece does not have overhang.
+V. Troubleshooting
+Bed holder
+
+Incorrect
+Correct
+111
+
+
+Axis DesignThe axes were designed so that a team of 5 or more people could build the axes all at the same time.
+Further - the design is inherently scalable by lenghtening, stacking, or paralleling multiple axes. Two motor printed pieces can also be used on one axis to double the torque.  The axis parts themselves can be enlarged to 1” or even 3” rods for heavy duty machining. See Universal Axis on the wiki. 
+The end stops can be eliminated if special current-sensing drivers are used instead of the Pololu stepper drivers. Marlin - the 3D printer firmware - already has the capacity to handle the current-sensing drivers. These drivers plug into the same socket as the Pololu drivers.
+
+VI. Design Considerations
+Axis
+
+4 - 4
+Photo Repository
+https://drive.google.com/drive/u/1/folders/1uq-7aFNsjc0YFsg0ohCoaWsK-Pru94QI
+
+112

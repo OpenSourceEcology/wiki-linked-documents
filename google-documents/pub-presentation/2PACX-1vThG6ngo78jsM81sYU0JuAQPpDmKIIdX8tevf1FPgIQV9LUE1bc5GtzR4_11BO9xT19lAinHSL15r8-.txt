@@ -1,0 +1,506 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vThG6ngo78jsM81sYU0JuAQPpDmKIIdX8tevf1FPgIQV9LUE1bc5GtzR4_11BO9xT19lAinHSL15r8-/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Jon_Somerscales_Log
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+D3D Pro - Build Manual
+v1.0
+February 11, 2020
+
+Open Source Ecology Production Manual Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Table of contents
+
+Prelude: Notes on Using this Guide
+
+1. Introduction + Basic Procedure
+2. Build Instructions
+3. Bill of Materials
+4. Tools
+5. Cut + Prepare List
+6. Weld List
+7. Finish Checklist
+8. First Run
+9. Troubleshooting and Repair
+
+
+Appendix
+
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Chapter 5
+Chapter 6
+Chapter 7
+
+## slide 3
+Notes On Using this Guide
+
+ABOUT: This guide - the D3D Pro  Build Guide- is part of a production manual series for the  50 Global Village Construction Set machines. The intended audience is people interested in producing kits, running immersion build workshops based on this kit, and anyone else interested in collaborative, open source production.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org
+
+TED Talk Link
+
+## slide 4
+The D3D Pro is a production printer with an 8” insulated, heated bed.
+This manual walks a builder through the build process. This builds on the Manual from 2018.
+Building the kit involves:
+1. Assembling the Frame
+a. Steel Anglle - 1.5”x1/8”
+b. 3D Printed Corners
+i. Plain
+ii. Top ones - mount axes to them
+1. Top corners are mirror images - 2 left, 2 right
+c. Assemble frame by sticking metal angle into the 3D printed pieces
+d. Draw a line 1.5” away from end of angle
+e. Use a rubber mallet or wood block and a hammer to
+f. General procedure:
+i. Make bottom
+1. Make 2 opposite sides
+2. Then connect them
+ii. Make top
+iii. Insert vericals after top and bottom
+2. Assembling Axes
+3. Assembling heater element and putting it inside heat bed
+4. Connecting all wiring - extruder, bed, endstops, axes
+5. Run!
+
+Link to Product Page
+
+Picture
+
+Front
+
+Back
+
+Y1
+
+Y2
+
+Z1
+
+Z2
+
+2. Introduction
+How to build a D3D Pro from Kit. See wiki page for CAD files.
+
+X
+
+## slide 5
+
+
+## slide 6
+Link to Product Page
+
+3. Step 1: Build Frame
+How to build a D3D Pro from Kit. See wiki page for CAD files.
+
+To build frame:
+1. Make bottom 4 sides by inserting metal into corners.
+2. Make top 4 sides. These are the corners with the tabs for mouting the axes. See next page for orientation of tabs.
+3. Connect the 4 verticals.
+
+## slide 7
+1. Assembly of Frame and  Frame orientation.
+
+B. Assemble  Upper Frame
+
+A. Assemble Lower Frame  components in this order
+
+Tip: Use small file, saw or dremel tool to grind off small amount of material if angle iron won't fit into the printed corner. You can also use small amounts of silicone lubricant to make the sliding of the angle into the printed corners easier.
+
+Upper printed corner tabs face opposite directions as indicated.FRONT
+
+Label the front of the printer as a point of reference.
+
+FRONT Z1
+
+FRONT
+
+Left upper corner tabs mirror each other as indicated.FRONT
+
+Z1
+
+Y1
+
+Y2
+
+Z2
+
+X
+
+1
+
+2
+
+3
+
+4
+
+Frame has to be decently square to prevent Axis Carriage Jams and a level
+Bed, but this is not critical because there are adjustments in software and in the design
+
+## slide 8
+Centering  the Z Axis
+
+Centering the Z Axis should be done so that the print area is correct. You can do a final adjustment  side to side once your printer is running. You just need to make sure the Z axes are vertical and not skewed.
+The bed must be level to achieve good adhesion of initial printing  layers and also to prevent part disfiguration while printing. However, there is bed leveling correction in software, so you can be off by a few millimeters and perfect leveling will still occur. .
+You can use a combination square on 4 upper and 4 lower points. Ensure that the combination square distance matches equally from point to point. Remember that your frame pieces must be properly attached in order to get accurate readings. You can use a rubber mallet to punch the corners all the way  into the steel angle.  However, in general the 3D printed corners are already square - so the frame should be square automatically.
+
+Steel must be inserted all the way
+Into the printed Corners. If needed
+Use rubber mallet  on corners to get
+Proper fit
+
+Keep adjusting this distance until it matches on it’s corresponding opposite side. Final adjustment can be done once you observe the actual motion range of the extruder.
+
+## slide 9
+1. Frame assembly photos
+
+Partial bottom of the frame. Remember to mark the steel angles 1.5” away from the edges and assemble each side first for ease of alignment.
+
+Assembled bottom:
+
+Start with opposite sides, than insert the middle pieces:
+
+## slide 10
+Partial top. Note the mirror image corner pieces:
+
+Assembled top:
+
+## slide 11
+Fully assembled frame:
+
+Question: How precise do I need to be with how square and parallel I make the frame?
+
+## slide 12
+Use M6x30 bolts to connect Y axes to corners.
+
+2. Step 2: Build Axes and Attach to Frame
+How to build a D3D Pro from Kit. See wiki page for CAD files.
+
+Y1 Axis
+
+Y2 Axis
+
+X Axis
+
+Z1 Axis
+
+Z2 Axis
+
+## slide 13
+Take belt, m6 set screw, and 3D printed belt cylinder
+
+2. To make the idler piece:
+
+Screw the set screw inside the belt using a 3 mm Allen wrench.
+
+Slip belt inside the belt cylinder with belt ridges towards each other.
+
+## slide 14
+1. Base
+2. Bed
+3. Z axis
+4. X axis
+5. Controller
+6. Extruder
+7. Wiring
+
+See playlist from old version
+
+See LAIs
+
+Study idler assembly
+
+Study assembly of carriage
+
+Study assembly of motor piece
+
+Study assembly of idler to rods. Nuts are needed inside for the Z axis, but not for the Extruder Axis.
+
+Study final assembly of one axis.
+
+1. Build - Axes
+How to build D3D Pro axes.
+See Universal Axis.
+
+Should there be teeth on this part?
+
+## slide 15
+2. Gantry Orientation
+Main motion system
+
+The gantry is the main motion system of the 3D printer, which moves the 3D print head in the X and Y direction. The print bed moves slowly up and down. See CAD of Gantry
+To build... pay to orientation:
+1. Looking from the front:
+a. Y1 is on the left
+b. Y2 is on the right
+c. Z1 is facing you
+d. Z2 is on the back facing away
+e. X spans between Y1 and Y2
+
+X is on left
+
+Y1 Motor
+
+Extruder Motor
+
+Back
+
+17.5” rods are X rods
+
+Rods:
+[4] 13" verticals
+[6] 17.5" X and Y
+[3] 14" for spool holder
+
+17.5” rods - Y
+
+Auto Parallel Piece
+
+Idler
+
+idler
+
+Carriage
+
+## slide 16
+2. Gantry Detail 1 - X Axis to Y1 Connection
+Main motion system
+
+X Motor Piece to Y1 Axis connection
+
+a.
+
+Y1 Axis
+
+X Axis
+
+X Axis
+
+X Motor
+
+X Motor
+
+## slide 17
+2. Gantry Detail 2 - X Axis to Y2 Connection
+Main motion system
+
+Motor Piece to Y2 Axis connection
+
+Idler Piece
+
+Half-carriage Piece (allows rods to slip in and out for auto-paralleling of Y1 and Y2) (Auto Parallel Piece)
+
+Y2 Carriage
+Half
+
+Y2 Axis
+
+## slide 18
+2. Gantry Detail 1 - X Axis to Y1 Connection
+Main motion system
+
+X Motor Piece to Y1 Axis connection
+
+a.
+
+Y1 Axis
+
+X Axis
+
+X Axis
+
+X Motor
+
+## slide 19
+2. Wire routing detail from X and Y to control panel
+Main motion system
+
+Motor Piece to Y2 Axis connection
+
+X Motor
+
+Y1 Motor
+
+Y1 Carriage
+
+Y1 Idler
+
+Extruder Wires
+
+X Axis Wires
+
+## slide 20
+2. Motor, Bed Holder, Z Rod Detail
+Main motion system
+
+Y1 Motor
+
+X Motor
+
+Z2 Motor
+
+X Motor
+
+ExtruderMotor
+
+Bed Holder
+(Link)
+
+Z Carriage
+
+Y1 Motor
+
+Z2
+Motor
+
+Y2
+Motor
+
+Note small break in rod:  the Z2 Rod goes in half way into Z2 motor piece, the top part is a separate spool holder rod
+
+## slide 21
+2. Connection to Frame
+Main motion system
+
+....
+1. Y axis connection to frame: The corner pieces have holes
+a. Use the 30mm bolts to connect these
+b. Note that most bolts are 18 mm long - they make the actual axis parts
+2. Z axis connection to frame: uses snap-on connection:
+
+Back
+
+Slip spool holder in there
+
+Z connection to bed
+
+## slide 22
+2. X axis to Y axis connection
+Main motion system
+
+....
+1. Y axis connection to frame: The corner pieces have holes
+a. Use the 30mm bolts to connect these
+b. Note that most bolts are 18 mm long - they make the actual axis parts
+2. Z axis connection to frame: uses snap-on connection:
+
+Back
+
+Auto Parallel Piece
+
+## slide 23
+2. William’s Build Guide
+DIY Collaboration
+
+Take picture
+
+2. Irvin’s Build Guide
+Endstops
+
+Y1
+
+Y2
+
+X
+
+## slide 24
+Wiring
+Diagram
+
+See wiring manual
+
+## slide 25
+Core - (under sleeve) consists of 4’ fiberglass sleeve core. Nichrome wraps around core, and then a second layer of fiberglass sleeve is used to insulate the heater element. The outer jacket should be longer (5’) so that it covers the entire core and solid wires.
+
+1. Wrap nichrome around 4’ piece of fiberglass
+2. Make connections to the fence wire
+
+Heater Build - Understand the Anatomy of the Heater Element
+Make 1 heater element. See builds on the wiki.
+
+## slide 26
+D3D Pro Startup Procedure
+
+1. Plug in all the wires
+a. Plug in 6 stepper motors
+b. Plug is 3 endstops
+c. Plug in thermistor for bed and heater
+d. Connect 5V to RAMPS
+e. Connect 5V to bed heater signal
+f. Connect bed heater signal to Solid State Relay (SSR)
+g. Connect heat bed through SSR
+h. Connect 120V to power supply
+i. Connect 24V to RAMPS
+j. Connect blower, fan, and heater
+k. Connect LCD
+l. Connect power to GFCI
+2. Reset the GFCI - and this powers the system on
+a. Check that LCD turns on and thermistors are reading room temperature for bed and heater
+b. Check whether the fan turns on. Blower should remain off.
+c. Check whether Z probe light turns on when a metal object is placed by the probe
+i. With all this done - you have verified that Z probe, fan, and thermistors are functioning
+3. Go into Menu and Control and turn on the extruder heater
+a. Observe if temperature of extruder rises. Set temp to 230C.
+b. Observe if Move Axis -> Extruder is working, such that extruder extrudes (not retracts) when positive extrusion is selected.
+4. Go into menu, and do Prepare-> Home Axes. This tests motion and endstops
+a. Keep hand on reset button, and observer for correct motion. Correct motion means motion towards endstops
+b. If motion is reversed, click reset and reverse Dupont connector. Try again. Shake down the X, Y, and Z in this manner
+c. After motion is correct, you are ready for the first print.
+5. Upload a file to the SD card, and do a test print
+a. Upon first print, go to Menu->Tune->Babystepping Correction
+b. Correct the first layer height. Touch the print, and observe whether it is more or less flat with the surface. You can do a tactile test or visual inspection for layer height
+c. Go into Control->Motion->Z-Offset  - adjust Z offset by value of babystepping
+d. Go into Control->Motion->Save Settings
+6. You’re done! Finish print and observe result - such as flatness of first layer (no lines visible, it’s smooth against the print bed)>
+
++
+
+-
+
+[notes]
+->

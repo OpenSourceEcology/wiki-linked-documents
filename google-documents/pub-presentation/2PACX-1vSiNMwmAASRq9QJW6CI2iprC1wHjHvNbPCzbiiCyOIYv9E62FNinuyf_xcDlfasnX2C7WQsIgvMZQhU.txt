@@ -1,0 +1,166 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSiNMwmAASRq9QJW6CI2iprC1wHjHvNbPCzbiiCyOIYv9E62FNinuyf_xcDlfasnX2C7WQsIgvMZQhU/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Seed_Home_v2_Build_Instructions
+
+## slide 1
+Second Story Wall Modules and Wall Height
+
+g
+
+Base height is 96” + top plate - or 97.5”
+Note that ceiling gets blocked by interior walls, so that fasteners must go through the top of interior wall modules, or vertical panels on walls pinch ceiling up, or wedges on top of wall panels
+Preferred route would be pinching the side panels up to the ceiling because door headers are problematic and it can be easy to miss roof joists
+However, it is easier yet to wedge between the top of wall panels and ceiling
+Floor height increases to the back of the house and should be -
+96” - to allow a single 2x lumber to fill in the rest.
+97 - allows a 2x to wedge in
+Screw wall modules into the subfloor
+
+97.5”
+
+98.5”
+
+99.5”
+
+100.5”
+
+Ceiling Joist Heights (prior to ceiling)  - 101.5”
+
+101-⅛”
+
+Ceiling height (after installing ceiling)
+
+100-⅛”
+
+99-⅛”
+
+98-⅛”
+
+97-⅛”
+
+Ideal wall module height - 96”
+
+Rise per module - 1”
+
+Per code - install the angled 2x4 as trim - it’s not structural. If anchoring is required, we can screw these in, and add ceiling as usual later.
+
+96”  wall modules
+
+Wedges
+
+## slide 2
+First Floor Bathroom Door
+
+g
+
+32” door frame
+Is the door about 32.5” between the adjustable jambs? Should be.
+
+4.5”
+
+11.5”
+
+Need to correct this in FreeCAD
+
+## slide 3
+First Floor Bath
+
+g
+
+Bathroom is 9’ long on first floor
+Height of module to ceiling according to wall height analysis should be 110
+
+## slide 4
+Second Story Door
+
+g
+
+32” door frame - 30x80 nominal door
+Uneven as 4.5” and 11.5” of the first floor
+36x80 Door height should be 82.5”
+Check actual door
+This is a door.
+
+Actual is about 31”x 80-¼” slab - about 81” to bottom of jamb, and 81.5” to top of frame inside the 2” jamb. See pictures. Rough opening makes sense as 1” larger than door frame
+
+60
+
+61
+
+62
+
+63
+
+65
+
+64
+
+69
+
+68
+
+67
+
+66
+
+module height - 96”
+
+Only ½” larger than measured door width
+
+## slide 5
+First Floor Bath and Wall Heights
+
+g
+
+4’ wall section captures up to toilet
+108 is wall module height
+111 to top of top plate from concrete pad (there is a sill plate and top plate)
+However, since precut studs are ⅜” smaller, it is 110.625 from concrete pad. Sill gasket adds up to about 111.
+Thus, first floor walls should be 110 in height so there is 1” of play
+Add 11.25 for the 2nd story floor - gets us to 122.25”
+(NOTE 123” height of the 1st floor bathroom door module is too high - sticks into plywood
+121.5 (10’ + 1.5”) should be the right first floor module height.
+
+## slide 6
+Venting 2 Stories
+
+g
+
+Is there an alternative way to vent using wet vent for 2 story toilet?
+It seems wet venting from toilet above is simply not allowed
+
+Toilet needs air vent here
+
+This cannot be used as a wet vent (ie, bottom fixtures need other venting) if a toilet is above. Can only be a waste stack.
+
+Is this ok for venting toilet too? See p. 4
+
+## slide 7
+Venting 2 Stories - Determines Wall Detail on 2nd Floor
+
+g
+
+Module 60 - must be converted to a door
+Fit bath tub to locate correct size.
+Does bath tub fit in doorway? Have 32”
+Moved Module 60 by ½” away from wall
+Use a ½” spacer strip to save space for wall, or use the existing batten.
+
+Right Edge sits on mid-joist, and can be nailed in or screwed. Right edge of 61 is in front of wall stud.
+
+## slide 8
+Interior Walls Design Rationale
+
+g
+
+Workflow must include a well-organized build strategy, including:
+Design-for-Swarming - workflow is organized so that the largest number of people can work on the build, without getting in the way of each other, and while addressing inspection schedule. This translates to a Build Time Compression Factor of 24/4=6, where 24 is the crew size standard for OSE.  This translates to a correspondingly higher amount of home value generated per given time - about 6, compared to the industry standard time of 7 months.
+Design-for-Tolerancing - all design involves ways where positional and dimensional accuracy of parts is maximized. Registration from know features is used whenever possible.
+Digital Design - based on LOD 500 design this means that everything can be pre-cut. This allows for significant time savings, and the ability to produce turnkey house kits. This also allows for digital fabrication, such as 3D printed components. For example, vinyl siding materials cost $4000, and weigh about 1000lb, we can 3D print equivalent vinyl siding for about $1000.
+Specific details:
+Interior walls are offset from interior side of exterior walls - so that siding can be installed without cutting siding wherever it butts up against a wall. As much as possible, we use 4’ wide panels and whole pieces of beadboard.
+Electrical wire is routed through the Utility Channel, and is designed to to avoid going over doors to
+5x8 bathroom design is industry standard for compact design - and a common wall with the kitchen allows all plumbing to be located in a single Utility Wall between the kitchen and bath. 2nd floor bathroom is directly above the first floor to simplify plumbing.
+By using air admittance valves on the first floor kitchen and bath, we can simplify the venting. Wet venting is utilized on the second floor.
+Roof penetrations are avoided by sending stack vent out the side near the top of the house behind the decorative trellis.
+Interior sheathing is located by the channel trim - to set a level line at the bottom of the sheathing

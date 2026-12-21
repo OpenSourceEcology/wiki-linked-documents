@@ -1,0 +1,457 @@
+Title: Greenhouse Systems Index 2015
+Source: https://docs.google.com/presentation/d/1eylvUnfdcUgGWrdKg4HHL2i9KCrYHQTlcEEUiPe8Sdc
+Linked from: https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_Index_2015; https://wiki.opensourceecology.org/wiki/Aquaponics_IoT; https://wiki.opensourceecology.org/wiki/Greenhouse_Systems; https://wiki.opensourceecology.org/wiki/Water_Control_System
+
+Greenhouse Systems
+Ponds
+Worm Towers
+Pond Plumbing
+Pump Control Panel
+Fish and Fish Breeding Tank
+Black Soldier Fly Composting
+Integrated Pest Management
+Video Monitoring
+IoT Monitoring
+Compost Tea Brewer
+Chicken Module
+Automatic Chicken Door
+Rabbit System
+Spirulina Bioreactor
+Strawberry Troughs
+Duckweed + Azolla Gutters
+V-Towers
+Minnesota OS Project
+Paul (Serval)
+Aquaponics Lab - Paulo
+Elaine’s Team
+V Pocket Toweers
+Sand Bed
+Organoponic Bed
+Popped Clay Bed
+Hydronic Heat
+Tim Gravlin
+Aquatic Blackworms
+BSF Breeding
+UFG
+Vermipost Module
+Vermipost Tower
+Ron Whitehurst
+Mushroom Towers
+Peter McCoy
+Tim Gravlin
+Option Identified
+Key:
+instructional + BOM complete
+Design Complete
+Joel Huebner
+Concept
+Dr. thimmaiah
+Paul Oliivier
+Golden Berry
+Will
+See also 
+concept modules
+G-Towers
+YouTube
+Foundation
+William Clark
+SSL
+Larry Athey
+Smart Grow Technology
+SSL
+Blue Tilapia
+Will 
+
+IPM Documents
+from Ron Whitehurst, Rincon-Vitova Insectaries
+IPM for Aquaponics
+Crops and links to biocontrol 
+bean plants
+biocontrol review
+greenhouse biological control primer
+
+Blue Tilapia - Breeding Tank
+55 gallon drum
+50 fish
+3 adults - 1 male, 2 females
+Air pump is one option.
+Another option is splash aeration from water inlet
+More energy efficient?
+air stone
+air line
+Water in from Heated Ponds
+Water Level
+Water Back 
+to Ponds
+power cord
+air pump
+2000 gallon ponds x 2 
+heated with hydronics, 500 feet of ½” tubing per tank
+Intake 10” below water surface
+air pump
+Splash Aeration
+Splash Aeration
+water pump
+
+Compost Tea Brewer
+Pump - suggested choice
+Container - 55 gallon drum (needs pressure washing) or conical tank. To make a conical tank from a 55 gallon drum, place over a rounded metal shape (such as an old water pressure tank) and heat with a heat gun to allow a concave surface to form
+
+air stone
+air line
+Spigot
+Stand
+air pump
+sack of compost
+
+Actual Compost Tea Brewer
+
+Actual build:
+
+air stone
+air line
+Spigot
+Stand
+air pump
+sack of compost
+
+A 5 gallon bucket of compost tea can cover one acre at 3’ keyline spacing when diluted 10x for keyline injection
+This will cover 20 acrs at 60’ keyline spacing
+
+Oyster Mushrooms
+Propagating Liquid Culture Instructions
+Liquid Culture Preparation Steps:
+Drill 2 holes
+
+
+
+
+
+
+
+
+
+Silicone 5/16” hole  with RTV silicone (see BOM):
+5/16” 
+hole
+wide mason jar lid
+3/16” 
+hole
+3.   Plug up smaller hole with Polyfil (see BOM).
+BOM:
+Jar
+Lid
+RTV silicone
+Polyfil
+Pressure cooker
+Dextrose + Malt Ext. or honey
+Inocculant syringe
+Cotton swab
+Alcohol
+Spray bottle
+4.   Mix Dextrose + Malt or honey solution with water.
+5. Pressure cook for 20 minutes at 20 PSI
+
+
+
+BSF Breeding
+System 1
+Tight temperature +-0.5C, between 34C and 42C
+Different phases of growth have different parts of the system
+10 stages - 10 stages, every 3 days
+3 globes for growing, 2 globes for rearing
+Breeding only in 55 gal drum with 2 globes, 10k larvae every 3 days
+One fly can do 1000 eggs. Just 10 flies need to put eggs - 10k eggs every 3 days. SSL has 100 flies, 5% lay eggs. Humidity and other 
+55% is the optimal breeding rate for flies
+Supplier from China, has a square LED light. No serial number.  Secret single supplier in China. Need controller and heat sink, 100W heat emitted.
+One of the lights would be $250 for
+SSL scientist is not allowed to disclose the LED specs
+We can get a light from them.
+Works with sunlight, but rate of mating is much lower
+It is difficult to get 34 degrees and sunlight. So with lower mating, still could be good.
+System 2
+6500 gallon grain silo
+Million BSF eggs per day instead of 10,000 per day
+AC unit, $2500, has both evaporator and condenser - separate condenser and evaporator
+There is food in globes: coffee grounds, protein, bee pollen (when they are small)
+Egg traps have food at the bottom; 3 day old 
+3D printed egg trap - get file
+egg trap is inside the cylinder. 3D printed rings with crevices, and at bottom they fall into a food pot
+$700 for 1000 gal water tank, $300 ship
+
+Sourcing Issues
+Arduino IoT Module
+T Sensor
+Underwater T Sensor
+Underwater N Sensor
+DO Sensor
+Light Sensor
+Camera
+Pond Liner
+Azolla
+Duckweed
+Lettuce 
+Water Pump
+Washing Machine Solenoids
+Arduino AC Relay
+Basil
+Bok Choi
+Napa Cabbage
+Cilantro
+Arugula 
+Kale
+Green Onions
+Garlic
+Potato
+Sweet Potato
+Spinach
+Chard
+Mint
+Strawberry
+Beneficial Insects 
+Banker Plants
+Compost Tea
+Lacewig
+Beneficial Plants
+Water Line
+Hydronic Valves
+Blackworms
+BSF
+Lights
+
+Pump Control Panel - Concept
+Arduino -  Crash Course by Erik Lee
+AC Relay - howto
+Washing machine solenoids (closed center)
+$8 Maytag, $8 Eaton
+$2, nonstandard thread, long shipping time
+Arduino
+Compatible
+$10
+AC Relay - $2.50
+AC Water
+Solenoid
+(f. washing machine)
+4 Channel 5V Relay Module Board Shield For Arduino: $3
+Socket + box + 
+plate: $2 ea
+Design - see separate working doc
+
+IoT System Components
+Use Arduino MEGA or compatible - 54 digital IO (54 devices)
+Remote Control Camera - Foscam 
+pH - soil and water
+Spirulina
+Tank 1 & 2
+dissolved oxygen in water
+soil temperature
+nitrogen
+carbon dioxide
+oxygen level
+WeatherPiArduino station - $47
+wind velocity + direction + rain gauge
+Controller Board - $25
+soil texture (electrical conductivity)
+Water Elf BOM - pH, humidity, temp, water temp, light meter
+Pond 2 Temperature
+Air Temperature
+Pond 1 pH
+Pond 2 pH
+Spirulina pH
+Greenhouse Sunlight
+Rainfall, Wind Speed + Dir 
+Pond 1 Dissolved Oxygen
+Pond 1 Temperature
+Pond 2 Dissolved Oxygen
+Soil Temperature
+Nitrate
+See wiki page + consolidate materials.
+
+IoT and Controls: Basic System
+IoT 101 for Anyone to Get Started
+Take an absolute minimum system: 
+Measuring temperature of the heater, house,  greenhouse air + ponds, outside.
+Accessing data on the internet
+User interface: Viewing that information in an attractive display
+Logging that information so that an hourly and yearly view can be seen
+Advanced feature: using wireless sensors
+Off-shelf, reconfigurable, DIY parts. building on Aquaponics Lab IoT system
+Software
+Internet
+HardwareModule
+Internet
+Sensor
+Hardware Modules
+Dashboard
+WiFi Microcontroller
+(ESP 8266)
+Your
+Computer
+Control Dashboard
+
+IoT BOM - Water Elf
+BOM Spreadsheet - Waterelf BOM.ods
+
+How to operate:
+Power and program  via USB
+FTDI programmer connection -
+After programming, wifi controller is independent from a computer; interact with it over wifi
+Sensors connect to the ESP via wires
+Interface online connecs to multiple ESPs
+Big boyz are interested in reliability, on the scale of $100k
+Problem addressed: open interface
+Powerful issue: ESP controls sockets
+Actual build:
+
+Arduino 
+Compatible
+Waterproof Temperature Sensor
+Humidity Sensor
+WiFi Microcontroller
+(ESP 8266)
+Lux
+Sensor
+pH Interface
+Transmitter/
+Receiver
+Programmer cable 
+Power Socket
+by Aquaponics Lab
+
+IoT Install
+Prototype
+Diagram
+
+
+Foundation 1
+Floor Detail and Workflow
+14+12+14 = MH 4
+wall, 5.5” frame
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+26
+27
+28
+23 
+24
+25
+Weight:
+Weight - 12 lb polycarbonate
+[ 3] 2x6s - 48 lb
+[2.75] 1x2s -  7.5 lb
+[1.5] 2x2s - 10 lb
+[1.5] 1x3s - 6 lb
+Total: 84 lb  per panel. Thus, 4 panels (entire short wall) can be shuffled with 4 people easily.
+
+1
+Build Order:
+Team prepares bottom plate with seal
+String of 10 panels should be 5 minutes per panel with 2 people screwing and 2 people holding, pending clarity of interface design
+Thus - onto interface design
+1
+Bottom plate aligns panels for fit to corner
+1
+1
+Note the gap
+
+Interface Design
+For Workflow
+Types of Side-to-Side Interfaces:
+Wall-House
+Wall-Door
+Wall-Wall
+Wall Corner-Wall Corner
+Wall-Clear Wall
+Clear Wall-Door
+Wall-Interior Wall Corner-Wall
+Interior Wall-Interior Wall
+Interior Wall-Door
+Interior Wall-Solid Wall
+Solid Wall-Solid Wall
+Solid Wall-Wall Corner
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+
+Foundation 2
+Establish ledge location, make ledge 3” wide, straightness of +/- 0.5” over 50 feet
+Extend ledge 12’ over the 
+Drop plumb from ledge edge to mark 
+
+
+
+
+
+
+
+
+
+Mark stake at ledge plumb +15’9” off wall. This marks outer edge of foundation.
+Place stake at corner of house, on both ends of ledge,  
+Roof should end on outer edge of foundation 
+Stakes can’t stick out above level of 
+-3”
+15’9”
+[2] 2x12s
+14+12+14
+
+Foundation 3
+15’9”
+Plumb location
+Drop to ground
+Stake Location
+Stake Location
+Run a string line on ridge to make sure ledge is straight +/- ¼” over 52.5’
+Mount the ledge
+Check straightness of ledge by running a sting line on ledge
+Drop a plumb from ledge on both ends (top view shown)
+Put stakes under plumb lines
+Connect stakes with string to measure a rough right angle to go out 15’9”
+Measure out to 15’9”
+Put a stake at 15’9”, do this for both ends
+Connect stakes with string
+Measure cross length to make foundation perfectly square to +/- ¼”
+Adjust stake location to make diagonals of rectange equal to +/- ¼”
+
+
+1
+1
+2
+2
+3
+3
+4
+4
+5
+5
+6
+6

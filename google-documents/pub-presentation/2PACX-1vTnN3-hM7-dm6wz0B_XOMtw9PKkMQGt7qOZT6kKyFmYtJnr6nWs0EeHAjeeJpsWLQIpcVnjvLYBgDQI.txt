@@ -1,0 +1,85 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTnN3-hM7-dm6wz0B_XOMtw9PKkMQGt7qOZT6kKyFmYtJnr6nWs0EeHAjeeJpsWLQIpcVnjvLYBgDQI/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v19.04
+
+## slide 1
+D3D v19.04
+
+Modified Y connection to frame based on v19.02 - 2 interference points for the Y carriages are shown with red arrows
+As Y carriage moves back, corner of Y carriage hits the corner of the Y mounting bracket
+
+Corner of Y carriage
+
+Corner of Y mounting bracket
+
+## slide 2
+Control Panel
+
+10” edge to edge distance in straight panel:
+Looks ok in bent version.
+Why does it seem too wide in real life?
+Real life measurement is ____________
+
+## slide 3
+Carriage Clearance Gap
+
+Note that for Y Carriage to move by frame, there needs to be a small gap between Y Carriage and frame.
+Solution: 3D printed shim under the Motor Side and Short Idler Side.
+Want to leave all Universal Axis pieces identical width so axes can stack piggyback- wise
+
+Y Carriage
+
+Frame
+
+Small gap between carriage and frame is needed
+
+## slide 4
+Carriage Clearance Gap Solution
+
+Immediate solution - place a washer under the motor and idler pieces as shown
+
+## slide 5
+Cable Chain Holder Interference
+
+Issue - Y cable chain hits frame when hung on left bolt
+Only solution to get an extra inch is to hang cable chain mount on other side of Y1 carriage to gain ¾” of bed
+Still need to extend Y1 axis rear holder to allow for added motion
+
+## slide 6
+Carriage Clearance Gap
+
+Carriage is 24 mm wide
+
+Y Carriage
+
+## slide 7
+Short Idler
+
+Carriage is 24 mm tall
+Idler is 24 mm tall.
+Needs shim under motor and idler sides to allow unobstructed carriage movement
+
+Short Idler
+
+## slide 8
+Heated Bed
+
+Use 3mm aluminum - 214x214 mm
+To get exactly 8” of print area - use ¼” extra
+Asume ½” open of 1.25” binder clips
+
+8.5” Metal plate
+
+8” PEI
+
+nichrome Heater
+
+Rock wool insulation
+
+Thermistor
+
+56 mm
+
+1.5” deep
+
+Heatbed Snapbuckle

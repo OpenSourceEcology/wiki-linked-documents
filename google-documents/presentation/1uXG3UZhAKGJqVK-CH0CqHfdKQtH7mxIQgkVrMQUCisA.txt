@@ -1,0 +1,521 @@
+Title: Nut Plantout Equipment
+Source: https://docs.google.com/presentation/d/1uXG3UZhAKGJqVK-CH0CqHfdKQtH7mxIQgkVrMQUCisA
+Linked from: https://wiki.opensourceecology.org/wiki/Flail_Mower; https://wiki.opensourceecology.org/wiki/Nut_Plantout_Machines; https://wiki.opensourceecology.org/wiki/Perennial_Polyculture_Breeding_Log
+
+Nut Planting Equipment
+TOC:
+Scope + Priorities 
+Schedule  
+Earth Equipment Survey
+Initial Design Proposition
+Flail Mower
+Calculations
+Box Blade type hiller
+Design Evolution
+MJ Critical Path
+Libary Parts
+CAD Files
+Useful Links
+Problem Statement: we are starting with a clay site with little topsoil cover - from 0” to 4” in most places. We have 10,000 breeding grade hazelnuts to plant, and want to compress 10 years of fertility generation into 1 month. To Do this, we will incorporate 1 large bale per 100 feet into the ground (100 large bales, shredded to 1” pieces), inject compost tea into keyline plow furrows, and scrape existing biomass from 16’ into a 3’ wide row. Cover crop will be planted into the resulting hillocks at the end. \
+
+Hiller Industry Standards
+Examples:
+See box-blade-like ‘hiller’ - but tiny hill - YouTube  
+Angle blade on lawnmower
+Angle blade - no double examples
+Strawberry hiller - perhaps closest 
+Pivot track filler
+Ditch closer - close.
+Wooden hiller behind tiller 
+2-row tiller - only $15k
+
+Compost Tea Watering
+Implementation: One Step Flail - Hiller - Keyline - Planter - Compost Tea Injection
+
+Design Rationale
+2” till depth
+Assumes there are 2” of biomass on top of the soil - so that soil+biomas yield doubles the soil height to 4”, compressed 3x - to 12” high
+Flail tiller goes first, clears land
+Second is hiller, so 3’ wide soil mound is created, 1’ high
+Keyline plow follows, so biomass falls into rip 
+Keyline plow has planting attachment (flare on top)
+Planter follows, easy planting
+Compost tea is poured on top, for watering plants after planting
+
+Flail Tiller Section (8’)
+Primary Deflector Hiller - 4’ wide compression on each side
+Tree Planter
+Secondary Deflector
+Articulations must be negotiated carefully to maker sure ground-hugging occurs
+Flail Tiller Section (8’)
+Keyline Plow 
+Secondary Deflector Hiller, compression to 3’ 
+Soil is 10’ wide here
+Just a deflector, assuming soil is flying all over the place
+3’ wide hillock
+1’ tall
+Keyline rip
+Soil is 3’ wide 
+
+
+
+
+
+
+
+
+6” long
+
+
+
+
+
+
+
+
+4”x1/2” tube
+4’-8’-16’ coverage
+0-4” depth max
+2” shaft
+
+
+
+
+2.5” long
+
+
+
+
+
+
+
+¼”x2” steel
+
+
+
+
+
+6” long
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6” long
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4”x1/2” tube
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Side View
+7” full, 6” after tines bent
+Centered within a space of  1.5”
+(8 per 12”)
+
+
+
+
+
+
+
+
+
+
+6”
+Flail Mower Mechanism
+Flail Mower/Tiller Design Rationale: Mechanism
+Flail tiller  tills down 2” of soil, and 6” max
+Over 16’ @2”, that is 2.7 cu ft per foot - perfect
+Rotor is based on a 1/2”x4” tube
+Tine is slit 1” at and and flared out to 2 sides
+Tine is 6” long, made from 7” long
+Tine pivot pieces are 2.5” long
+All tine material is ¼”x2” steel
+Total number of tines in 8’ is 64
+18” rotor diameter
+½”x4” tube sections are 4’ long sections
+Shaft is 8’ long
+Bearing is dismountable so tine assembly can be taken off
+Tines are interchangeable, and are bolted on. 
+800 rpm motor @17 GPM @1700 in lb
+
+
+Substitute motor download, can’t find the 4.95 cu in online
+
+4’ (1’?) long Flail Rotor - Donald
+Shaft, bearings- Uploaded. For some reason the shaft is locked in place and won’t move. Anyone know why that happens? Alec 
+Motor, Motor Mounting, Coupler
+Frame - Marcin
+Shields
+Red - under active development.
+Blue - not in development
+Protocol - upload file to your log and link to it below.
+FreeCAD Files
+
+Flail Mower Structure
+Flail Mower/Tiller Design Rationale 2: Structure
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+¼”x4” tubing, 4’
+
+
+
+
+
+
+Flail Rotor (tines not shown)
+
+
+
+
+Motor
+Coupler
+
+
+
+
+
+
+
+
+Bearing
+Top View
+Perforated Tubing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2x4 frame
+
+Flail Revision 1
+This rotor is much easier to build: chains welded to an angle base
+The flail mower is a clamp-on - don’t need to take off shaft to interchage rotor types
+Rotor sections are 2 feet long, with 2 ¾” bolts and lock nuts
+Chain sections are 8” so that flail diameter is 20” total
+Or 10” long so flail diameter is 24”
+If space between flails is 3” - then 8’ shaft has 24 flails - but with 4 flail per turn - that is 96 flails - 
+¼”x2”x2” angle
+¼” chain
+½” rebar welded to 
+end of chain
+¾” Bolts clamp flail to shaft
+1-⅞” cold rolled shaft
+¼”x2” flat
+
+tractor
+Plow frame
+Plow frame
+tractor
+Option 1
+Option 2
+
+
+Rear View
+Side View
+
+4x4x1/2” tube with holes
+Pivot via 1” shaft; lets height be
+adjusted , too
+Shank welded to back of green tube 
+Cylinder., Can be adjusted by attaching to different holes
+Frame with wheels identical to the flail mower frame
+Link to Bedder by Doherty
+Bed Former - YouTube
+
+Plan
+Decapitation - Tue, Wed. 7-14 days. 
+Keyline Plow Design  - by Thursday
+Thu-Sun - Builds
+Tractor - 2 days - test
+1 day - flail 
+1 day box blade
+1 day keyline plow
+Monday - Wed lay out stakes, 20’
+Sight level
+If equipment gives trouble 
+Phil - 15-17
+Time Req:
+1 day keyline plow
+2-3 day decap
+7 day of build
+1 day marking
+
+
+Basic Lengths Calculations
+Access road on the ridge, allows access to each planting alley. Alleys organized by plant genetics
+100’ bale spread
+Sends water East into forest
+Send water to ridges
+Exit to county road on NW corner
+
+Build
+Site
+
+
+
+
+
+
+
+
+
+
+
+
+Equipment Pool
+Strategy: build a complete construction set of plow attachment:
+Keyline plow shank
+Hiller shank
+Water Tank
+Liquid injector
+
+Seed injector
+Potato hiller - 18” WIDE
+Chisel Plow
+Subsoiler
+Power Tiller Hiller
+Contour Plowing
+1 Bed Power Tiller
+Powered Disk Tiller
+Soil Pulverizer Hiller
+Disk Hiller on Front, Rear is Tiller
+Disk Hiller
+Potato Planter + Hiller
+
+5”
+1 Pass Concept 1
+Strategy: build a complete construction set of plow attachment:
+1 Keyline plow shank
+Compost Tea Injection
+Before this must be a 2”-dig flail mower/tiller
+Go slow enough so that flail strips the soil properly
+Otherwise - Mulcher throws soil enough so if it is angled, it can make a mound - https://youtu.be/ZQHn3jOrsGk - but it’s a heavier duty machine.
+2000 rpm
+9000 feet per minute tip speed
+800 rpm motor means 2400 feet per minute for 1’ rotor, 4800 fpm for 2’ rotor
+Keyline plow
+Lift Arms
+Stiff Arm or Flexible connection
+250 gal tote
+[3] 6’ wide sections
+Flail mower - like our soil pulverizer but with swinging blades
+Flail mower design rationale
+5”
+
+1 Pass Concept 2
+Strategy: build a complete construction set of plow attachment:
+1 Keyline plow shank
+Compost Tea Injection
+Keyline plow
+Lift Arms
+[3] 5’x5’ wide sections
+250 gal tote
+
+Flail Mower Concept + Calculations
+
+Idea
+3 sections, 5’ wide, each section receives 27 hp for a total of 81 hp engine power (diluted by hydraulics loss of about 15% and 15%, so 72% overall efficiency)
+Allows for test-driven design: build one 5’ wide section first
+Maximize width for one drive unit: what is the practical width for 19 hp available from each flail of mower?
+
+Calculations:
+Weight:
+Torque:
+Power requirement per blade:
+Time Requirements
+Design goal: 1 day to mark site contours - about 20 lines of 1000 feet, plant spacing every 2’ for hazel, 4’ for chestnut
+Can we interplant in some way?
+
+Ground speed goal: 30 feet per minute = 0.3 mph - ie, very slow. Walking is 3 mph. 
+1800 ft/hr
+Space for 900 plants per hour 
+Entire plantout then takes 1 day for 10,000 plants
+11 hours of soil prep
+Weight + Torque + Force
+
+Weight of 4” Deep Flail Tiller
+Shaft - 7’ - 75 lb
+Sleeve - 6 - ¼x2.5” tube - 45 lb
+Tines force  - ¼” x 2” x 12” approximate radial length
+4 per rotation
+Every 6”
+64 flails - 853 hits per second with 20 hp =>
+13 rev/sec
+Each  hit is 1/50 hp
+Assume recovery of each tooth every ¼ revolution, then energy of each hit is 1/70 kW in 1/50 sec = 0.3 J per hit
+F*d=Energy=0.3 J = N over 2 meter - so .6N force hitting.
+This is about 0.06 kg acted upon by gravity -or 60 grams being scraped off soil assuming no friction with rest of soil. That would be 50kg scraped every second in an ideal situation. Conclusion: 20 hp rotor is significant in scraping power.
+Tine weight - 1.6 lb for 12”  * 64 = 100 lb tines
+Rotor weight: 220 lb - Great weight, no problem.
+
+
+
+Compost Tea Injection
+Implementation: One Step Keyline Plow, Compost Tea Injection, Flail Tiller
+
+
+Flail Tiller Section (6’)
+Lift Arm Stiff Drawbar
+Keyline Plow Single Shank
+Disk Hiller Section(6’)
+Hiller is Angled Toward the tractor, about 4 disks on each side
+Tree Planter
+Large 
+Bale
+Mulcher for water retentionu
+c
+Articulations must be negotiated carefully to maker sure ground-hugging occurs
+
+Priorities
+
+Until Planting:
+Tractor
+Universal Drawbar 
+Sprung Keyline Plow for Drawbar
+Side-selectable Double Tiller Hiller
+Universal Grinder
+Planter
+After Planting:
+Backhoe
+Pipe layer attachment for Keyline Plow
+Further Work
+Sickle bar mower + Baler
+
+Workflow
+Rationale: injection of massive amounts of biomass into the ground
+Keyline Plowing
+Bale Spreading
+Double Tilling Hiller
+Planting
+Compost Tea Injection
+Req: Drawbar
+3 tine plow at 1’ space
+Req: 
+Sprung release
+Universal drawbar
+
+Tractor
+Build + Test
+Univ Drawbar
+Single Keyline Plowing
+Single test, sprung
+
+Test-Driven Design
+Risk Management: hand plantout into soft soil in worst case scenario. Soil Prep is critical.
+4’ Angled Tiller Scraper
+27hp
+4’ Angled Tiller Scraper
+54hp
+Bale Spreader
+Tractor
+
+Soil Softening Critical Steps
+Rationale: injection of massive amounts of biomass into the ground
+Single Keyline Plowing
+Bale 
+Spreader (on front loader)
+4’ Angled Tiller On Back
+75 hp Requirement
+Double Tiller
+100 hp Requirement for simultaneous bale spreader
+Ripper can be 
+attached anywhere
+
+Schedule
+Week 1 - Design Implements
+Library Parts
+Machines
+Week 2 - material sourcing
+Week 3 - Build Tractor + Drawbar
+Week 4 - Build Keyline Plow + Compost Tea Injector
+Week 5 - Build DoubleTiller + Grinder
+Week 6 - Keyline Plow 
+Week 7 - Plant
+
+Library Parts
+Tubing - simple model - 101.6 mm
+
+Useful Links
+
+Compiled list of many type so of field equipment

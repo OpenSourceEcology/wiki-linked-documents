@@ -1,0 +1,276 @@
+Title: William's Draft - D3D Pro Build
+Source: https://docs.google.com/presentation/d/1ajlub8S2j1uelJstHHHcZs6BzN-APijdxpc7OiBHitE
+Linked from: https://wiki.opensourceecology.org/wiki/William_Davis_Log
+
+Fully assembled frame:
+Question: How precise do I need to be with how square and parallel I make the frame?
+
+Editors:
+Willaim Davis
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck 
+
+
+
+
+Version:
+Date:
+D3D Pro - Build Manual
+v1.0
+February 11, 2020
+Open Source Ecology Production Manual Series
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Table of contents
+Prelude: Notes on Using this Guide
+
+Introduction + Basic Procedure
+Build Instructions
+Bill of Materials
+Tools
+Cut + Prepare List
+Weld List
+Finish Checklist
+First Run
+Troubleshooting and Repair
+
+
+Appendix
+
+
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Chapter 5
+Chapter 6
+Chapter 7
+
+
+Notes On Using this Guide
+ABOUT: This guide - the D3D Pro  Build Guide- is part of a production manual series for the  50 Global Village Construction Set machines. The intended audience is people interested in producing kits, running immersion build workshops based on this kit, and anyone else interested in collaborative, open source production.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org 
+
+TED Talk Link
+
+The D3D Pro is a production printer with an 8” insulated, heated bed.
+This manual walks a builder through the build process. This builds on the Manual from 2018.
+Building the kit involves:
+Assembling the Frame
+Steel Anglle - 1.5”x1/8”
+3D Printed Corners
+Plain
+Top ones - mount axes to them
+Top corners are mirror images - 2 left, 2 right
+Assemble frame by sticking metal angle into the 3D printed pieces
+Draw a line 1.5” away from end of angle
+Use a rubber mallet or wood block and a hammer to 
+General procedure:
+Make bottom
+Make 2 opposite sides
+Then connect them
+Make top
+Insert vericals after top and bottom
+Assembling Axes - 
+Cutting PEI to size
+Painting the frame
+Cutting insulation material
+Preparing all wiring - extruder, bed, endstops
+Testing the controller with endstops, motors, heatbed SSR
+Introduction 
+How to build a D3D Pro from Kit. See wiki page for CAD files.
+
+Link to Product Page
+Picture
+Front
+Back
+Y1
+Y2
+Z1
+Z2
+
+Frame assembly photos
+Partial bottom of the frame. Remember to mark the steel angles 1.5” away from the edges and assemble each side first for ease of alignment.
+Assembled bottom:
+
+Partial top. Note the mirror image corner pieces:
+Assembled top:
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+See playlist from old version
+
+See LAIs 
+Study idler assembly
+Study assembly of carriage
+Study assembly of motor piece
+Study assembly of idler to rods. Nuts are needed inside for the Z axis, but not for the Extruder Axis.
+Study final assembly of one axis.
+Build - Axes 
+How to build D3D Pro axes.
+See Universal Axis.
+
+
+2. Gantry Orientation
+Main motion system
+
+The gantry is the main motion system of the 3D printer, which moves the 3D print head in the X and Y direction. The print bed moves slowly up and down.
+To build... pay to orientation:
+Looking from the front:
+Y1 is on the left
+Y2 is on the right
+Z1 is facing you
+Z2 is on the back facing away
+X spans between Y1 and Y2
+X is on left 
+Y1 Motor
+Extruder Motor
+Back
+17.5” rods are X rods
+Rods:
+[4] 13" verticals
+[6] 17.5" X and Y
+[3] 14" for spool holder
+17.5” rods - Y
+Auto Parallel Piece
+Idler
+idler
+Carriage
+
+2. Connection to Frame
+Main motion system
+
+....
+Y axis connection to frame: The corner pieces have holes
+Use the 30mm bolts to connect these
+Note that most bolts are 18 mm long - they make the actual axis parts
+Z axis connection to frame: uses snap-on connection: 
+Back
+Slip spool holder in there
+Z connection to bed
+
+2. X axis to Y axis connection
+Main motion system
+
+....
+Y axis connection to frame: The corner pieces have holes
+Use the 30mm bolts to connect these
+Note that most bolts are 18 mm long - they make the actual axis parts
+Z axis connection to frame: uses snap-on connection: 
+Back
+Auto Parallel Piece
+
+Bill of Materials 
+Diagram
+
+Full detail
+BOM Link
+
+Tools 
+Tools used to produce kit
+
+Minimal tools are required. These are also found in the Bill of Materials.
+
+
+
+Print Cluster
+MIG welder
+Scissors
+Wire Strippers
+Ferrule crimper
+MTA-100 tool
+Philips #2 driver bit
+Scissors
+Heavy scissors (cutting PEI)
+Side cutters
+Soldering iron
+Razor blade
+
+
+4. Cut List + Solder + Crimp
+Diagram
+
+Cut
+Rods 
+[4] 13" verticals
+[6] 17.5" X and Y
+[3] 14" for spool holder
+[2] ??” for under heated bed
+Frame - [12] 1.8”x1.5”x10” angle
+PEI 
+Wires 
+Power cord
+22 ga:
+Power to power supply
+Power Supply to RAMPS
+RAMPS to SSR
+Blower Extension
+Belts
+Heat Shrink
+Wire Loom
+Paint - Frame members
+
+
+Solder
+Tin:
+Power cord ends
+Ga 22 wires to Power Supply
+Blower extension wires
+SSR wires (2 sides)
+Solder:
+Plug connection - two wire ends
+Blower extension
+Endstops
+Z probe
+Ferrule Crimps
+2 wires - Ferrules on PS to RAMPS wire, 2 sides
+2 wires - MTA-100 on 5V power to D8
+2 wires - RAMPS to SSR
+2 wires - hybrid MTA 100 to crimp for 5V feed to SSR
+Blower extension ends - grey ferrule
+Fan ends
+
+
+1
+1
+2
+3
+4
+Blower
+Fan
+Cut and Paint - 55 minutes for 2 frames

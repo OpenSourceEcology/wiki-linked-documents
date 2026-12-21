@@ -1,0 +1,133 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vT92WyQPivr25ZVRqDTOmp4P5L9HE4W_ol9iT8fQmFp8bycXG7sI7eHTgnYC0VgHhWWFglPJyChs0O6/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Motors
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Motors
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Motors  - Table of Contents 1
+
+Summary    – How stepper, electric, hydraulic, and pneumatic  motors work. Different sizes and forces, their limits, and how to increase torque via a geardown. Speed and range of applications. Design of motors. Application – you will understand how to select and size a correct motor for the task, and you will be able to determine to within calculable limits prior to testing whether the selected motor will do its job. You will also understand basic design so you can begin building your own motors
+
+1. About Motors
+a. What is a motor - diagram and main parts. Motor vs Engine.
+b. How motors work
+c. Why motors work
+d. Applications
+e. Types of motors: stepper, electric (brushed, brushless, AC), hydraulic, water pneumatic, turbine, soft motors
+f. Reversible motors - using or producing energy
+g. Conservation of energy and theoretical efficiency limits
+h. Selection of motors for different applications
+2. Design considerations
+a. Calculations and power density
+b. Heat dissipation and thermal design
+c. Wiring and plumbing
+d. Best practice for selecting a motor - direct drive, no gearing
+e. Couplers and set screws. Shaft shape. Tapered shaft. 3D Printed couplers - basic coupler  calculations
+f. Selecting the type of motor by application: torque and speed
+g. Control with the OSE Universal Controller and relays - hydraulic, DC, stepper, but not brushless
+h. Design of an electronic speed controller for a brushless motor
+i. Control logic of stepper motors and other brushless motors
+j. Geardown - give me a lever long enough and I will move the world - calculations
+k. System integration
+l. Scalability considerations - pancake, size increase, forces
+
+## slide 3
+Motors  - Table of Contents 2
+
+3. Designing your own motor
+a. Designing a useful, scalable brushless motor
+i. FreeCAD Brushless  Motor Designer
+b. Designing a useful, scalabile hydraulic motor and pump
+c. Designing an open source, 3D printed stepper motor
+d. Visual Bill of Materials
+e. FreeCAD Part Libraries
+f. Shaft and bearing design
+g. Geardowns
+h. Design checklist
+4. Building your own motor
+a. 3D printed stepper motor
+b. Pancake brushless DC - motor - to be 3D printed - for metal cutoff saws
+c. Halbach array motor. Laimer website.
+d. 3D Printed Water Motor
+e. 500 PSI 3D Printed Hydraulic Motor
+f. 3000 PSI Hydraulic Motor
+g. 3D Printed Turbine - a rotary tool
+h. 3D Printed Hydraulic Robot - video
+i. Tools and materials
+j. Build techniques
+i. 3D printing
+ii. Copper coiling
+iii. Working with neodymium magnets
+iv. Shaft  and bearing alignment
+v. Building for structural stability and calculations
+vi. Stacking pancake sections
+vii. Hall Effect sensor feedback
+k. Overall cost
+l. Build checklist and quality control
+m. Testing and data collection
+
+## slide 4
+Motors  - Table of Contents 3
+
+5. System Integration
+a. Mounting motors
+b. Adding a machining spindle to a motor
+i. Electric
+ii. Hydraulic
+c. Making and installing couplers
+d. Running motors and stacking motors in series or parallel
+e. Measuring torque, speed, and power
+
+## slide 5
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org

@@ -1,0 +1,99 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRRTmVVey1Ovl3d2CiWD_Rzpl8KRFEwy4RhQRLhI889GUMXkcucHZERfEtSNSAsayf3dsCd72wKKh49/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Universal_Tool_Head_Requirements
+
+## slide 1
+Toolhead Quick Attach Mount Geometry
+
+Carriage
+
+Carriage CAD full clamshell Rough Detail.
+
+Full Detail CAD of Carriage half clamshell. See source.
+It has 5 holes.
+
+Requirements:
+1. Pay attention to tip of working tool reaching under the carriage
+2. Must attach quickly
+a. At most 2 plugs for electrical
+b. One screw-down bolt with thumb screw, without using any tools
+3. Must attach strongly
+4. May attach below or above a horizontal carriage
+5. Each toolhead type has an integrated mount
+6. Mounts may be different for different tool heads
+7. Bare carriage without magnets  is the default attachment interface
+8. Can use any of the 5 holes, which are 6 mm
+9. May use magnetic mount, as long as EMF doesn’t interfere with fans or other components
+10. When tool is disconnected, no nuts fall out; any nuts are captive
+11. Carriage must have integrated height sensor, which is required by all the toolheads.
+12. See ideas on next page
+
+Universal Axis Exploded 3D
+(may need to wait a little to load)
+
+Horizontal Orient.
+
+## slide 2
+Toolhead Quick Attach Mount Concepts
+
+Ideas
+1. Clamped design - most secure
+2. Non-clamped - simpler
+3. Purely magnetic - inadequate for contact machining
+4. Bolted - require unscrewing, not as quick as a quick-attach level
+5. Lever with eccentric lock
+
+Carriage Side View
+
+Eccentric Lever Design
+
+Eccentric Lever
+
+No bolts are used to hold to  Carriage
+
+Carriage Side View
+
+Bolt with wings
+
+Nut Catcher
+
+Bolted Clamp
+
+Note that bolt is not through middle of carriage because toolhead is there (not shown).
+
+Carriage Side View
+
+Nut Catcher
+
+## slide 3
+Looking for possibilities to use generic off the shelf parts for kinematic coupling.
+An interesting option might be if the existing bolt holes could be used.
+Round head bolts might have some consistent precision, but I don’t see a good V groove solution in slot bolts.
+Facing together an oversized 10mm slotted bolt and a 3mm round head just doesn’t make sense.
+I’m slightly surprised I can not find kinematic mount parts on mcmaster carr.
+https://www.mcmaster.com/tool-mounts
+https://www.amazon.com/Treal-Steering-Ball-Head-Screws-10pcs-Pack/dp/B07L3D6X9X/ref=sr_1_3?keywords=ball+head+screw&qid=1570310103&sr=8-3
+Part Sourcing is probably why the cylinder groove is used.
+https://reprap.org/forum/search.php?2,search=kinematic,author=,page=1,match_type=ALL,match_dates=365,match_forum=ALL,match_threads=0
+https://3ddistributed.com/e3d-tool-changer-cad-files/ There are some reverse engineering designs of the e3d printer. However, this one is licensed NC.
+https://hackaday.com/2019/07/04/e3ds-love-letter-to-toolchanging-3d-printers/
+https://github.com/e3donline/ToolChanger
+https://www.thingiverse.com/thing:3365456 This is open, but uses an extra motor for
+latching, which I think is unnecessary. That isn’t important immediately though. It uses
+Balls from another machine, but surely round screw heads would be good enough,
+considering it is 3d printed plastic and not precision milled Al.
+https://www.mcmaster.com/catalog/125/3190 The shoulder bolts could be
+more generic too?
+Downside it all adds metal mass and complexity. Although, round head bolts could be added into the carriage, but they need to not be recessed. Add washers?
+
+To test a 3D printed kinematic mount the bolt through the middle clamp might be adaptable to something like this:  https://hackaday.com/2018/11/19/a-3d-printed-kinematic-camera-mount/
+
+It could also be printed as a single piece without kinematic mount points, but then it would rotate slightly about the single clamp bolt making it less precise. PLA would be less accurate than metal, but probably add some precision relative to the current simple printers.
+Nope, the clamp is not kinematic to the carriage so when the single bolt is undone it can move.
+
+Conclusion: for the immediate simple versions CAD the clamp with the end bolt and merge it with an existing motor angle bracket.
+
+https://docs.google.com/presentation/d/1xuGsPGhbtTUaespbW9WlWgM1uy4IAv6TmEuJy8VVH-c/edit#slide=id.g62e9827f2c_0_27
+
+NEMA Motor Mounts
+In single piece angle bracket with V grooves

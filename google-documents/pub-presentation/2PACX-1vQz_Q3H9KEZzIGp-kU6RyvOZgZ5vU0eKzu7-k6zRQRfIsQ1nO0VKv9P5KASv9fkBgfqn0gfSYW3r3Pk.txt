@@ -1,0 +1,480 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQz_Q3H9KEZzIGp-kU6RyvOZgZ5vU0eKzu7-k6zRQRfIsQ1nO0VKv9P5KASv9fkBgfqn0gfSYW3r3Pk/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v19.06; https://wiki.opensourceecology.org/wiki/D3D_v19.06/fr; https://wiki.opensourceecology.org/wiki/Wire; https://wiki.opensourceecology.org/wiki/Wire_Connectors
+
+## slide 1
+Simplification
+
+1. Power plug - use off the shelf plug and use power supply as additional 120  terminals. Saves effort of making plug.
+a. Use a standard power supply with terminals for 120V connection with ferrules
+2. USB to Arduino via wallwort - universally accessible component for replacement
+3. Trigger relay with 5V, from endstop pins. Note that D8 just switches whatever power is give to it. If we use 5V, that is the voltage that is switched on - to the SSR.
+
++
+-
++
+-
++
+-
+
++
+-
++
+-
+
+12
+
+24
+
+ps:24V aliexpress
+24v banggood $9
+Ebay $11
+$15black amazon
+$10 AMAZON
+
+## slide 2
+Control Panel Wiring
+
+1. Power Supply and terminals via ferrule
+2. Ideally, control panel disconnects from printer.
+a. Requires lever nut to heatbed
+b. This allows panel to be fully modular and replaceable for service
+c. Use 2 ferrules in a single Phoenix connector
+
++
+-
++
+-
++
+-
+
++
+-
++
+-
+
+12
+
+24
+
+Poke hole to back for wiring?
+
+12V connection
+
+## slide 3
+Considerations for Different Sizes - 8” Bed Printer
+
+8” classic version
+For 12” and 14” frames
+12” is Shippable with the D3D Mini 6” bed or D3D Simple versions
+14” frame is not flat rate box
+3D Printed corners - fits in Flat Rate Shipping Box
+Use 3/16” steel - heavier frame makes more robust prints
+Corners for bonding frame together - print at 50%
+Advantage on shipping - 3/16” weighs 50% more for the steel
+Ok for 6” & 8” bed flat rate shipping
+Shipping
+Flat rate box for 12” - $20
+Custom $67 for 25 lb, 14”x14”x4” (12” tall is still same price)
+Production Level of Finishing
+Kit requires soldering and hand tools
+We send basic tools
+Other tools like soldering iron, wire strippers, etc - provide your own
+We provide a list of tools
+
+Production Heated Chamber
+
+20” Bed
+
+Dual Material
+
+ProductionWiring
+
+Production Frames
+
+8” Bed
+
+6” Bed
+
+12” Bed
+
+D3D Simple
+
+Option 1
+
+Option 2
+12-15 machines
+
+6 frames / sheet + 3 12” bed + 3 at 6” bed
+
+Make 8” Version Floor Model
+
+5v regulator
+Ferrules
+Splice wiring (1 ferrule per terminal)
+
+Photo Shoot
+
+Website Update + Buy Button on Eventzilla
+
+Upsell to STEAM Camps
+
+Downsell  to D3D Simple
+
+## slide 4
+8” Printer UVP
+
+8” classic version
+1. Fastest heat bed - 450W heat bed heats up faster than extruder
+2. Insulated heated bed Eco version - uses 30-40% less energy to run the heated bed due to insulation
+3. Fast 3D printer - Titan Aero extruder with Volcano Nozzle for 3x print deposition rate
+4. Lowest Unique Part Count in the world
+5. Open Source Construction Set for 3D printers - most modular 3D printer in the world featuring the Universal Axis in X, Y, and Z directions
+a. You can print parts for different versions and sell them!
+6. The only Distributive Enterprise 3D printer open source franchise - we can teach you how to build 3D printers and sell them so you can gain financial freedom
+7. Interchangeable tool head - 2 plugs and 2 bolts, and you can change the toolhead
+8. You can buy part kits, complete kits, and enterprise training to start your own 3D printer business
+
+## slide 5
+Ship Cost
+
+8” classic - 25 lb weight.  $52 for a 14x14” box, up to 20” high. Even 6x6x6 costs the same for 25 lb weight.  35 lb 16x16x8 is $69. 3 lb is $14.36.
+
+UPS - by weight more than size
+
+USPS
+
+8” classic - 25lb - 14”x14” - $67. 3 lb is $14.32 to Seattle, $8.50 to Oklahoma City.
+
+## slide 6
+Considerations for Different Sizes - 12”
+
+General
+Would be good - reducing cost of shipping
+Collaborative Design for a Transparent and Inclusive Economy of Abundance
+Comes with Supervolcano in the supersized edition
+To be determined in practice. We can
+Production
+Test whether just the corners would work
+May have to add threaded-in
+Likely to work with 3/16” steel
+Part Count
+Additional 36 parts for mid-frame binding (24 screws, 12 printed pieces)
+
+Level of Finishing
+Finished Product + $500 or so
+Finished version is welded for optimized production
+Kit
+Additionally - may require a 6 mm tap for 6 mm holes
+4 mm holes are there already, reamed with 5 mm bit, then tapped
+12 holes tapped for 6 mm bolts
+
+Production Heated Chamberju
+
+20” Bed
+
+Dual Material
+
+ProductionWiring
+
+Production Frames
+
+12” Bed
+
+6” Bed
+
+8” Bed
+
+## slide 7
+D3D v19.06 Production Engineering - Frames
+
+Use 4’x8’ metal sheet stock
+If we are using nested frames, we can reduce material waste to zero.
+One option: 24, 20, 16, 14, 12, 10, 8” frames
+20, 16, 12, 8, 8, 6, 4” heat beds
+[1.3] sets of each size for a total of 9.1 frame sets of 7 sizes
+7 frame sets, with huge build envelope
+Inner cutouts are heatbeds
+Zero waste is involved here
+Second option: 16, 14, 12, 10, 8” frames
+12, 8, 8, 6, 4” heat beds
+[3] sets of each size for a total of 15 sets of 5 sizes
+Or 12 frames going down to 6” D3D Mini
+Current thinking - use 3/16” steel for frames, which allows more stiffness for higher maximum print rate
+Reducing materials waste to zero is consistent with Abundance and Inclusive parts of OSE Vision
+To get the possibility of 7 frame sizes, we need to use parametric design
+Maintaining a non-parametric design like this would be a nightmare
+Implications: we do not change the components between different versions, except for rare exceptions as necessary
+Simplify wiring to make it modular - to fit all 6 or 7 sizes
+
+Option 1
+6-7 machines
+
+Option 1
+
+Option 2
+12-15 machines
+
+## slide 8
+Production Run Strategy
+
+Frames
+First run - do 6”, 8”, and 12” versions using Option 2
+Could weld frames from scratch for larger options
+Ga 10 or 9 can be done, but 3/16 shoudl be more stiff for faster printing
+3/16 is likely to allow
+Allows for 12 frames down to 10” frame and 6” D3D Mini
+What is Unique Value Proposition in
+
+Option 1
+
+Option 1
+
+Option 2
+
+## slide 9
+Product Strategy
+
+Kits come in unassembled form
+Soldering + heat shrink
+12 hour build time from perfect instructionals
+Minimum assembly; extruder unassembled
+Can leave final cutting to length of parts, including rods, to people
+Kits for workshops are Easy Kits
+Some build steps are already completed
+Extruder assembled with wiring
+Allows for faster build time
+Finished machines are turnkey
+Sell only the larger ones - 12”, 16”, and 20”
+
+## slide 10
+Managing Complexity:
+Differences Between Versions
+
+Identical
+1. Screws - all ok including extruder screws
+2. Stepper motors
+3. Linear bearings
+4. Pulleys
+5. Flanged bearings
+6. Titan Aero same
+7. Volcano heater block, nozzle, and sock
+8. Blower
+9. Height Sensor
+10. Volcano nozzle
+11. Wire crimps for nichrome wire connection
+12. 200C wire
+13. Thermistor
+14. Extensions for all wires
+15. Elongated nut for bed plate
+16. Controller
+Changes
+1. Rod lengths
+2. Belt lengths
+3. 8” frame control panel is too large. Other mounting is necessary.
+4. Frame - different frame sizes
+5. Nichrome wire length
+6. Fiberglass sleeve length
+7. Heated Bed Metal
+8. PEI Surface size
+9. 2 sided tape
+10. Rock Wool
+
+## slide 11
+Managing Complexity:
+Differences Between Versions
+
+Identical
+1. Frame Corners
+2. Carriages
+3. Short Carriage
+4. Extruder Mount
+5. Idler pieces
+6. Motor pieces
+7. XY bracket with hole
+8. Y axis bracket
+9. Spacers
+10. Control pan
+11. Extruder bracket
+12. Sensor holder
+13. Endstops
+14. Offset cable start
+15. Cable chain end
+16. Electrical plug, 2 parts
+17. Control panel wire cover
+18. Second cable chain mount
+Changes
+1. Control Panel - for smallest printer?
+2. Number cable chain links
+3.
+
+## slide 12
+3D Printing Strategy
+
+Approach Notes
+1. Can print multiples of same part on entire bed, or try to fit as many different parts as possible
+2. 1 large bed with all parts appears to be ideal. Printers must be sufficiently reliable to do this.
+3. We can also print with 3D Stacking and small connectors
+4. We can include a printed shipping box
+5. We can 3D print a shipping label (2 color print) and a self-containing package
+6.
+
+Same as Key West
+
+Same as Seattle
+
+## slide 13
+D3D v19.06 Production Engineering
+
+M6x18 screws
+
+M6x30 screws
+
+## slide 14
+Simplifying Print Head Wiring
+
+M6x18 screws
+
+Currently, 6 wire sets go from extruder to control panel.
+Extruder wiring - 15 wires
+X axis motor - adds 6 wires (4 stepper + 2 endstop)
+Quick connectors for the entire extruder would help to modularize this
+
+Stepper Wire
+Stepper Wire
+Stepper Wire
+Stepper Wire
+
+Height Sensor
+Height Sensor
+Height Sensor
+
+
+Print Cooling Fan
+Print Cooling Fan
+
+Extruder Fan
+Extruder Fan
+
+Thermistor
+Thermistor
+
+
+
+Heater
+Heater
+
+## slide 15
+Wiring Strategy: Options from Extruder Head to RAMPS
+
+60 x 40 x 20mm size
+
+1
+
+2
+
+3
+
+MTA-100 connects to all 0.1” headers on RAMPS
+
+4
+
+Must use 22 awg ribbon cable
+
+[2] 22 AWG Cat 5 PoE
+
+Looks most trasparent, extensible + economical.
+
+Quick nsulation displacement connection (IDC) directly to all existing wires.
+
+Receptacle + Cat 5 with quick IDC for the long cable. Extensible to any length. MTC-100 appears to be the quickest way to make custom RAMPS cables using off-the-shelf parts.
+
+15 wires from Extruder Head , 6 more from X motor
+
+## slide 16
+Connectors
+
+Scotchlok
+Only $3 each
+
+Max insulation OD (mm)
+
+Gauge
+
+10 cents each, wire-piercing
+Internal teeth break through insulation
+Do these come in-line?
+
+UY looks smaller than UG. Up to 1.5 mm wire Diameter
+UY2 Scotchlok - 8A in the UK
+
+No strip wire connectors
+
+Ebay
+
+22-26 awg UB type inline connector . In line half tap.
+
+UG Connector 19-26 awg
+
+UR2 is bigger than UR
+
+15 contact
+12 position
+6 contact
+
+MTA-100
+
+10 receptacle - not
+8 receptacle - in stock
+
+## slide 17
+Connectors
+
+Self-stripping butt connector
+43c per connection
+
+Solid only?
+
+Lever nuts - not self-piercing. But good quick-connect.
+
+18-22 ga connector. Size?
+
+2-way circuit
+
+## slide 18
+DB Connectors
+
+## slide 19
+UB Connector
+
+Does it work based on size?
+
+## slide 20
+15 Connections - Extruder + 6 Added at X Motor
+
+18 ga $280 for 250’
+
+22 ga $2/ft
+
+## slide 21
+Crimp Connectors
+
+Molex 20-24 ga
+
+
+
+
+
+
+Dupont 0.1”
+
+## slide 22
+Control Panel
+
+M6x30 screws
+
+Extruder wiring
+Control Panel
+
+## slide 23
+Control Panel Wiring

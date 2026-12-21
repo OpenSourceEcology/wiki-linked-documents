@@ -1,0 +1,101 @@
+Title: Aquaponic Greenhouse FreeCAD
+Source: https://docs.google.com/presentation/d/1fRVWR5ENh9GZz0JEFXnsEMj29HOxlWn7Rktim_RxnSQ
+Linked from: https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_Requirements; https://wiki.opensourceecology.org/wiki/Modular_Greenhouse_Requirements
+
+Requirement
+Side View
+[2] 1m x 1m long ponds
+Soil
+Soil
+F
+hot
+Hanging plants from ceiling is desired
+Uses modular panels
+Uses double-wall polycarbonate panels
+Metal lath pond - with side earth
+Calculations equivalent to code requirements
+Mesh-reinforced cement in-ground pond (with 1-side forms and other side earth)
+Need to allow for cooling/heating
+Practical Greenhouse Add-on - Mainstreamable
+Panels are closeable into a sandwich so that insulation can be placed inside the panel.
+Panels are flat - polycarbonate or flat panel of other material
+
+Thermal Requirement
+Side View
+1m
+1m
+Soil
+Soil
+F
+hot
+cold
+hot
+greenhouse is used to heat the main house
+greenhouse has a cold and hot side
+
+Modularity Concept Requirements
+Start is a Lean-to Greenhouse to an existing house 
+Design so that this can be extended to a standalone structure
+Water Insulation
+Wall Insulation
+Maximizes ability to build in parallel
+Wind resistance to stormy weather
+
+Greenhouse Modules
+Estimated Design Time and Approach - Steps
+Develop Modules, then create a Masterfile
+List of Modules
+Modules Include
+Annotations in FreeCAD
+List of Modules:
+Priority 1
+Glazed Roof Module (¼” polycarbonate)
+Plain flat metal face module (26 gauge)
+Glazed Wall Module
+Side Door
+Front Door
+Triangle Modules (4)
+Foundation+Stem Wall
+Pond module - includes consideration of PEX 
+Side Window Module - Front
+Ventillation Fan Module
+Priority 2
+non-glazed modules
+Insulated Roof Module
+Noninsulated Nonglazed Roof Module
+Side Door Module
+Side Window Module - Front
+Foundation
+front panels
+front panels
+roof glazed panels
+Priority Interfaces
+Between Roof Panels
+Between roof panels and ridge
+Roof-Front Wall
+Front Wall-Foundation
+Foundation to Earth
+Pond to Earch
+Between Front Wall Panels
+Roof-Front Door
+Front-Door to Front Wall
+Corner of Front Panels
+Door to Foundation
+Side Walls
+‘Side Panels’  and House
+Triangle Panels to House
+‘Side Panels’ to Triangle Panels
+Triangle to Roof Panels
+Triangle to Door (even of door is different, interface is the same)
+front panels
+
+Aquaponic Greenhouse
+Work Rate of $27.27 + PayPal of 7%
+Process: design components
+Ex - glazed roof module
+Have all pieces separated, and then put them together
+Do for all modules
+Annotations of parts in Exploded Part Diagram
+BOM - Do a table of parts for the module in FreeCAD at Module level
+One copy of pieces on the ground and one as exploded part diagram
+Take list of parts - estimate the big picture

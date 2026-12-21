@@ -1,0 +1,133 @@
+Title: CEB Press - Controller Module - Requirements
+Source: https://docs.google.com/document/d/11deHuTHwnXVGwOAiGU-PDnJxmzbjP9ZpLYPTA-D4dCo
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Controller_Module_-_Requirements; https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v19.01
+
+﻿INITIAL DESIGN -  APRIL 7, 2014
+
+
+CEB Press - Controller Module - Requirements
+
+
+METADESIGN
+* Design done in Fritzing
+* Uses off-shelf, commonly available and low-cost parts.
+
+
+CONTROLLER BRAIN
+* Arduino as a start
+
+
+MOUNTING AND MOUNTING BOARD 
+* Arduino and power stage attach with screws and standoffs (plastic lugs)
+* Arduino will have a shield with connectors, cables leading from it, the arduino might plug right in.
+* Provisions to mount the 2 potentiometers  for the timing delay of some kind and the pressure switch threshold.
+* Put the 5V regulator on the shield
+ -
+  
+
+
+
+CONNECTIONS BETWEEN BRAIN AND POWER STAGE
+MANUAL SWITCHES
+* Pushbutton for shaker
+* Left and right for drawer cylinder
+* Up and down for pressing cylinder
+
+
+CASE
+* Custom made laser cut plastic (how to make it weather resistant if it is custom made?  The door needs a seal)
+* Customizable for future applications (to what degree?)
+* Weatherproof
+* Scratch resistant for appearances?
+* connectors on the wall of the box to interface for : 12v input power from a car battery (no power adapter here), outputs to the solenoids, and input from the pressure sensor.  Master power switch on the side.  
+* Power on indicator/warning lamp.
+
+
+POWER HANDLING STAGE
+* Relays with optocouplers - http://www.ebay.com/itm/like/221277970584?lpid=82
+* connect relays with 18 gauge wire, 16 pin molex (connect to shield) on one side to the 5 x 3 pin headers on the other side.  18 gauge ok for the current within-box.  
+* 12 gauge.
+
+
+
+
+OUTSIDE CONNECTORS
+* Weatherproof, 6 pin molex for solenoids and 2 pin molex for analog sensor
+
+
+
+
+SWITCHES
+* Attempt to have switches with suitable connectors, probably into the shield.
+
+
+
+
+BOARD DESIGN
+* Mounting board, 
+
+
+unsorted (yet):
+This document is evolving fast.  Integrate into the above: 
+
+
+APRIL 18 DESIGN - KLIMENT YANEV
+
+
+1. Circuit - brd file + gerber file + images
+2. BOM - specify vendor, source, 
+3. 7 days - design work -
+4. Laser cutter - acrylic - 
+5. Extra channels - 
+
+
+Assembly - reflow in a single step - hotplate is ok. 
+
+
+Cut mask from a transparency sheet. PET. 
+
+
+Microcontroller - surface mount - one option -  http://www.digikey.de/product-detail/de/AT90USB1286-AUR/AT90USB1286-AURCT-ND/2477088
+
+
+
+TEensy - easier - 
+http://www.pjrc.com/teensy/features.gif
+Acrylic - does not laser cut well.
+https://www.sparkfun.com/products/9178
+Availability over next week is good, what is the state and scope of the project?
+[08:53:26] Marcin Jakubowski, Ph.D.: http://opensourceecology.org/wiki/Dorkmo_Log
+[09:02:25] Marcin Jakubowski, Ph.D.: http://opensourceecology.org/wiki/James_Slade_Log
+[09:11:45] Marcin Jakubowski, Ph.D.: https://opensourceecology.trovebox.com/p/36k?sortBy=dateUploaded,desc
+[09:30:56] Call to Kliment Yanev, duration 41:59.
+[12:37:42] Kliment Yanev: http://www.digikey.de/product-detail/de/AT90USB1286-AUR/AT90USB1286-AURCT-ND/2477088
+[12:39:30] Kliment Yanev: http://arduino.cc/en/uploads/Main/ArduinoUnoSmd.jpg
+[12:46:01] Kliment Yanev: http://www.pjrc.com/teensy/features.gif
+[12:48:53] Kliment Yanev: http://www.pjrc.com/store/teensypp_pins.html
+[12:49:31] Kliment Yanev: http://www.pjrc.com/store/teensypp.html
+[12:55:53] Kliment Yanev: https://www.sparkfun.com/products/9336
+[12:57:08] Kliment Yanev: https://www.sparkfun.com/products/9178
+
+
+
+Pluggable terminal block:
+
+
+https://www.phoenixcontact.com/online/portal/us?uri=pxc-oc-itemdetail:pid=5441171&library=usen&pdfmode=direct&pdflanguage=en
+
+
+
+http://de.mouser.com/ProductDetail/Phoenix-Contact/5441197/?qs=sGAEpiMZZMsDddcp1dBDJF7vzyrSBJU6Gzihv%2fxe0cX6g%2fWQLWC6yg%3d%3d
+
+
+
+Use same existing version of relay board
+
+
+7 solder points , 8 for relay - ground, return, power, solenoid power, control pin
+
+
+Indicator lights: on, off, 
+
+
+Power Switch, up, down, left, right, shaker, auto vs manual

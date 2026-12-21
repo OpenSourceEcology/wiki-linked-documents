@@ -1,0 +1,199 @@
+Title: July 3, 2018
+Source: https://docs.google.com/presentation/d/1U8gLSnvcrzw-OQejP5XP8s_x3v7_7Lx89tYIea0vjo8
+Linked from: https://wiki.opensourceecology.org/wiki/July_2018
+
+OSE Dev Team Meeting Agenda
+Tue July 3, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - 15 min Intro. 
+Michel - 20min
+Spencer - 15 min
+Ruslan - 15min
+Eric - 10 -KiCAD to FreeCAD
+Task Allocation
+Note taker - 
+Meeting Maintainer
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+
+
+
+
+
+
+
+Notes
+Marcin
+Workshops are important
+Deadline for application 1st August for immersion Program
+https://www.opensourceecology.org/cnc-circuit-mill-workshop/
+Iterative builds to improve parts and assembly procedure (D3D)
+15 min per axis (5 axis) = 75 minutes for skilled person to build and mount axis.
+(Remote controlled?) Tractor for Tunesien project 2019 supported by Hamburg Helmut Schmidt University.
+
+Scalability in 200 KW scale (?) by 1 KW Step
+
+Michel from Hamburg, cos(h), OSE-Germany
+Support by Hamburg Open Online University 
+cos(h) collective open source hardware
+With Martin Jäger and OSE-Germany they built SolarBox
+How to reproduce
+Lead acid Batteries at MMPP
+BMS Batteries Li-Iron-Phosphate (Li-Fe-PO4)
+Join Many Boxes in a Network for scalability
+Open Energy Monitor - Open Source Software
+Made Electromagnetic compatibility (EMC)
+Education. To learn to create PCB for students.
+Martin Jäger found of Libre Solar Project
+Michel found cos(h)
+Try to rebuild.
+Build a system.
+Simplify? 
+Marcin suggest put more into software.
+There a is simpler version in development
+Telegram for communication https://telegram.org/
+Build a nano-grid
+
+Notes
+Spencer:
+Induction furnace research and design
+Scalable vs efficiency
+1 kW to prove then modular design
+Design: textbooks, subject matter experts - contact universities or companies, industry standards
+Eric
+KiCAD + FreeCAD
+Models of individual parts (next step)
+3D-Model of CNC Circuit mill
+Options for mounting arduinos
+How to start project
+
+Ruslan
+
+
+
+Michel:
+Nano-grid for scaling the only way to scale
+Can you print
+Buy in large numbers (partners)
+One for Marcin
+Redesign for circuit mill
+
+Marcin:
+Open source business
+
+Spencer from Chicago
+EE, Embedded System
+Create OSE-Group
+Power Electronics. Tesla Coil, induction furnace
+Hack Night https://chihacknight.org/
+Yosoo 1000W ZVS Low Voltage Induction Heating Board
+
+Notes
+https://collaborating.tuhh.de/cos_h/organization/university_coop/issues
+https://wiki.opensourceecology.org/wiki/Power_Electronics_Architecture
+
+
+Ruslan
+Prusa extruder
+Where to upload large files (Git, OSE Germany)
+How to deal with complex FreeCAD assemblies
+https://wiki.opensourceecology.org/wiki/File_Simplification
+D3D printer v18.06.12 - 30 cm (11.8 in) cubic printer area
+Which documentation to follow, latest on facebook
+Assembly procedure 
+Naming: use official machine name, for version use periods
+Split documentation if it gets too big, use template spreadsheet to keep track of link locations
+
+
+Questions
+Questions and Answers
+How to calculate components? (need to find it out)
+PCBs in SolabrBox use Throughholes (VIAs https://en.wikipedia.org/wiki/Via_(electronics). ) That is why we cannot use the circuit mill to make the PCB directly.
+Flamingo for wiring? Some professionals do not do it, Marcin objects: we make instructions for non-professionals.
+
+Michel - Collective Open Source Hardware
+Hamburg Open Online University -
+https://collectiveopensourcehardware.github.io/
+
+OER with universities -> assembly guideline
+https://collectiveopensourcehardware.github.io/education/guide_intro/
+
+https://github.com/LibreSolar/ThingSet
+
+LibreSolar (Martin’s project) -
+
+open energy monitor -> Open Source HW -> Measurements Components and gateway + SW server, visualization
+https://openenergymonitor.org/
+
+PCB replication - disclaimer
+OER with universities
+By now PCB assembly
+
+Maximize microcontroller functionality (software), simplify hardware
+Attempting CE
+
+Direct communication on https://telegram.org/ -  
+Developing -> github
+
+https://collaborating.tuhh.de/cos_h/organization/university_coop/issues 
+
+
+Starting New Projects
+https://www.youtube.com/watch?v=yXPpK2lu32k
+
+Continuing D3D
+
+Dev Narrative
+
+Ruslan
+Started 3D Printer
+https://wiki.opensourceecology.org/wiki/D3D_v18.06.12
+Questions:
+How strict are the naming rules? “D3D” or “3D Printer” “v18.06.12” or “v180612”?
+Flat or hierarchical documentation.
+Limit 2MB(?), cannot upload FreeCAD files. Use Git repo
+
+Hint: Do not draw cables in FreeCAD files
+
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+Multiple changes to PCv17.11 need to be manually added to PCv18.01 including engine dimension corrections requiring a larger frame.
+
+16HP Engine CAD on GitHub
+Engine Re-assembly ~99% done
+Next steps update CAD modules
+More Plumbing
+Implementation on LT
+Parts Layout for CNC cutting
+3D Image Processing
+
+Eric
+https://wiki.opensourceecology.org/wiki/KiCAD_to_FreeCAD
+
+Found KiCAD to FreeCAD workbench
+Import .pcb for 3D model (can select layers to include)
+
+Working on getting parts library installed
+
+Getting parts included on board
+
+How to mount arduino+RAMPS on D3D frame
+
+
+Spencer
+Embedded systems engineer at ShopperTrak
+Does power electronics on the side (and interested in induction heating!)
+Starting a Chicago based OSE working group at Chi Hack Night
+https://chihacknight.org/
+https://github.com/chihacknight/breakout-groups/issues/163
+Group will be started in August 
+If you’re interested, email me at spencer.neilan@gmail.com

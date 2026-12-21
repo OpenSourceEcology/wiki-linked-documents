@@ -1,0 +1,37 @@
+Title: Open Source Dream Team - Velocar 1200 mpg 80% Car
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdDN6UG1WUVFaemcwWm10czBBcDMwckE
+Linked from: https://wiki.opensourceecology.org/wiki/Universal_Mobility_Construction_Set
+
+## sheet: Sheet1
+RANK	SKILL SET	CANDIDATE	SOURCE	links	link	link	EFFORT REQUIRED	STEPS REQIURED
+MECHATRONICS
+motorization - electrical motors + mechanics
+aerodynamics engineers
+MECHANICAL ENGINEERING
+front module
+2.0	rear module	MEKHALIAN DAVID ROBERT	http://perso.nordnet.fr/david.mekhalian/newcv/cv_qu/	http://gizmodo.com/5100127/michelin-develops-revolutionary-active-wheel-for-electric-cars
+wheel hubs - aluminum
+power split
+BRUSHLESS DC MOTORS
+1.0	motor	Martin Emde / John in CR ?	https://plus.google.com/117201781394728070630/posts	http://endless-sphere.com/forums/viewtopic.php?p=755916#p755916	http://endless-sphere.com/forums/viewtopic.php?f=31&t=40859
+define fabrication requirements
+enslavement - feedback to get it at a specific speed; optimization of acceleration; Arduino Gen 1 or 2 will do
+FABRICATION OPTIMIZATION
+cnc cutting
+POWER ELECTRONICS
+1.0	DC motor
+?	power split
+1.0	DC Motor Controls	reverse engineer an existing version
+4.0	redundant control - pi watches arduino	https://www.realtimeatwork.com/	Jean-Luc
+CONTINUOUS VARIABLE TRANSMISSION			http://prius.ecrostech.com/original/Understanding/PowerSplitDevice.htm	http://prius.ecrostech.com/original/Understanding/ContinuouslyVariableTransmission.htm
+cvt - fabricability with 3 axis CNC - bars of aluminum.	https://www.youtube.com/watch?v=L-LV2H1fews	http://www.bitraptor.com/en_edyson_CVT.html	http://www.nuvinci.com/09_lev_kit.asp
+AUTOMOTIVE ENGINEERS
+CARBON FIBER + EPOXY COMPOSITES
+aeroshell
+SMARTPHONE INTEGRATION (SPEED, BATTERY MONITORING, )
+Node.js (realtime web app) on raspberry pi / embedded web server + wifi
+Arduino + bluetooth + Iphone/Android app
+battery
+1/6l = 2kwhr = 100 km - 600km/l = 1400 mpg
+	LEGAL
+Homolgation process

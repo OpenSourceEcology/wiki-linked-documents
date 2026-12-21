@@ -1,0 +1,75 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTkDk2rUst8Elorx-W3VVhL5O9Rl0XfyaYQ1l8bIwqUPpUvm8Pcsp8wSL5bcFI6k1LNrvunbV5NC-bF/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Sam_Smith_Working_Doc
+
+## slide 1
+Sam Smith Extruder
+
+On HDPE printing:
+
+g
+
+Quite possibly, but also, not necessarily.
+
+That was basically the only print I ever did with HDPE, and I was working off the temp settings I had for PP, so it's almost certainly true that the temp settings could be tweaked for better performance.
+
+But also, my (admittedly limited) experience with HDPE as a material is that it has a much higher melt viscosity than PP, and is much less "melty" than PP is, even at extrusion temps.
+
+The melt seems to behave more like a thick putty rather than a runny hot glue, like PP does, no matter how hot I run it. And for that reason, it seems to require at least a bit more extrusion pressure than PP does, and one of the main limitations of the current design is the power of the NEMA 23 stepper motor.
+
+For printing HDPE reliably, you'd probably want to get a more powerful motor on there, either BLDC or Nema34 stepper, but that would also be a lot easier to achieve with a larger, heavier CNC gantry. I was initially trying to keep the weight down so as to not overload the MPCNC, which is why I went with NEMA23.
+
+I've also been wanting to try an extrusion screw, and I've recently found an appropriately-sized one on AliExpress, but I've not gotten a chance to try it yet.
+
+TLDR; if you're set on using HDPE, it's almost certainly feasible to do that with this design, but more prototyping will be needed before it's production-ready.
+
+If you're willing/able to use PP, then I would say this design is probably up to the task of printing simple large/strong wall panels, mostly as-is.
+
+## slide 2
+Sam Smith Extruder
+
+g
+
+The trash printer extruder I was working on last time we spoke is still going strong, and I would love to see if we could get it paired up with the OSE universal axis CNC system, since the extruder itself works well and is easy to build, but the MPCNC I've been using as a gantry isn't truly open-source. I've also been working on my own laser-cuttable gantry design, but that's still pretty experimental. The most-recent documentation I have for that project is here. Still a work in progress but hopefully you get the idea.
+
+Since we last spoke, I've also made some great progress on the biomass energy system I was working on, and I have built an open source biochar reactor/condenser system that reduces biomass to char and condenser the gas to the point where it's clean enough to power a small generator and charge a solar battery bank. The documentation and BOM for that is here. The reactor is designed around a whiskey still and tri-clamp fittings, which makes it highly configurable and it requires no custom metal fabrication and goes together in a matter of hours. You can read more about the details of what I've been working on on my Patreon Page (all the content is free, not paywalled) if you're interested in diving deeper.
+
+## slide 3
+Sam Smith Extruder
+
+g
+
+Finally, about a year ago I started working at a small solar power company that specializes in off-grid power systems for tiny homes and vans, and so I've learned a ton about off grid solar and storage, and I would love to help design or consult on the design to power the new micro house build, if that is needed at all.
+
+
+I'm considering signing up to be an in-person participant in at least one of the builds, but I haven't decide for sure yet, and I'd also be interested in being a remote SME and integrating some of these designs I've been working on into any of the relevant OSE builds, if you feel there is a place for them. I guess my ideal situation would be to come out and participate in either the Micro House or 3D printer build, and get some discount for participating as a design lead/coordinator/educator in some way, but I'm open to whatever opportunities and ideas you think might work well.
+
+If any of this stuff sparks your interest, please get in touch!
+
+## slide 4
+Sam Smith Extruder
+
+g
+
+It's nozzle is about 4mm, and the actual printed wall thickness varies from about 2.5-4.5mm depending on speed/extrusion/layer height ratio. It prints much better and faster with simpler spiral vase designs with minimal start/stop.
+
+The most complex object I've ever printed is this mushroom lamp, but that took 16 hours all told and a lot of babysitting.
+
+I've printed parts up to about 24" x 24". The limitation to the size is primarily a bed leveling issue - I haven't set up a z probe with active bed mesh correction, and I've been printing on a plastic folding table, so the level variation across areas larger than 24" is too great for consistent first layer adhesion. That problem could almost certainly be solved by a larger, more stable gantry, and properly-calibrated z-probe/software leveling.
+
+Adhesion is great, strength is great. I've printed primarily with PP #5, but I've also printed with HDPE #2.
+
+## slide 5
+Sam Smith Extruder
+
+g
+
+HDPE is very messy and slow, but incredibly strong. I printed this little cylinder/wheel and was able to stand on it with my full weight and jump, and it simply deformed a bit.
+
+But PP is much faster and also very strong, it's just a bit more brittle than HDPE.
+
+I've never actually tried to calculate the exact extrusion rate, but I know that I printed this turbine in an hour, and it's net weight is 208g. I wasn't going for speed, but as a benchmark, that's just under 1/2lb/hr, or around 10lb/day.
+
+So, slower than the Supervolcano rate of 20lb/day, but of course if it saves you the entire step of having to extrude the filament in the first place, then it may still be a net time/energy benefit. The whole printer, including the gantry, takes about 150-200W running.
+
+Hope that helps you get a sense of what it's currently capable of! Of course there are a million improvements I'd like to try, but this is what it's currently definitely able to do.

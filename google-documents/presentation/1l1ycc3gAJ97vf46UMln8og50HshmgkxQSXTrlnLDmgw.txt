@@ -1,0 +1,5665 @@
+Title: SEH 4 Electrical Build
+Source: https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw
+Linked from: https://wiki.opensourceecology.org/wiki/3-Way_Light_Switch_+_Motion_Sensor_Lights; https://wiki.opensourceecology.org/wiki/Beadboard; https://wiki.opensourceecology.org/wiki/Electric_Rough-In_Quality_Control; https://wiki.opensourceecology.org/wiki/Marcin_Log_-_2022; https://wiki.opensourceecology.org/wiki/OSE_Certification; https://wiki.opensourceecology.org/wiki/Overall_Electrical_Design; https://wiki.opensourceecology.org/wiki/Plumbing_Rough-In_Testing; https://wiki.opensourceecology.org/wiki/SEH_4_Electrical
+
+SEH 4 Electrical
+
+Universal Power Company Connection Strategy
+PV
+Power Company
+Heat Pump
+Overall Installation Procedure
+Circuit Testing:  Quality Control prior to closing walls
+Electrical QC Cheat-sheets
+Build Order
+Light Circuit Design + Optimization
+Grounding Rod
+Build Instructions - Electrical
+Mounting blocking Install
+Outlet Box Locations for Installaion
+CSED Install
+Wire Runs
+Wire Run Details
+Circuit 3D Overview
+Boxes vBOM
+Wall Module Map
+Double GFCI Exterior Box
+Landing Electrical Detail
+Smoke Alarms
+3 Way Switch
+Utility Channel Corner Detail
+Electrical Build - 4
+Heat Pump and GFCI - 4
+Range Hood - 5
+Induction Cooktop
+12V DC Vent
+Motion Sensor Light
+Box Fill Calculations
+Laundry Outlets  - 8
+
+Plumbing Inspection - 3
+Water Build - 13
+Plumbing Build - 26
+Water Lines Build -13
+Vertical Fit of Wall Panels - 14
+PV Mounting Hardware - 149
+Carport Build - 27
+Utility Channel Final - 31
+Numbering of Interior Walls
+Build Procedure - 29
+Cheatsheets - 
+Bathroom Walls Build - 
+9 Circuits 
+Bedroom
+Living Room
+Circuit Breakers Source -  
+Leviton All-in-one CSED PoN Prewire -   
+Bath Vent Fan  Installation
+Outlets on Short Walls -  
+Circuits - Legend -  
+Schneider Electric CSED -  
+Breaker Box -  
+Utility Channel Height - 13.125”
+Flat and wired Utility Trim
+Floor area for flooring
+Fastening Beadboard -   
+Dishwasher Install -  
+Cabinets and Wiring -  
+Utility Channel -  
+Laundry Closet  -  
+Master Interface Design -  
+9’ Modules, Details, and Trim -  
+CAD Validation and Buildability -  
+Main Coordinate System + 13” - The Magic Number -  
+Slanted Roof Design -  
+Full Beadboard Sheet Use Strategy -  
+Interior Framing and Paneling Strategy -  
+Wall Panel Fastening
+Slide 87: Build Instructions 1 - Mount CSED BOM
+laun
+
+Generalized Connection - $860 without Inverter
+
+Main lug center 20 breaker
+$141
+If can’t be on finished house, can it be on base right in front of finished house, and reused on final location without disconnecting? (Ie, avoid mounting twice, just minor work for second time we are mounting)
+Must protect inverter - as inverter can’t handle more than 6kW. 6kW/240V=25A. We should derate - as it could be a good idea to keep below the inverter rating.
+Specs say 27A max current draw.
+Option 1, 2, 3. Outdoor 1. ? replaceable bkr 2. 3. 4. $40 HD BR 
+25A circuit breaker.
+$91
+$370
+$199
+
+Roof Ballast 
+
+100 feet, 1.5” deep, 16’ wide (about 3 500 sf roofs) - needs about 12 tons
+Dead load is about 20 psf for gravel, 1.5” specified
+Calculation: 1.5” is about 4 tons over entire roof.
+This is ½ cu ft bag. At 1” min, we have 6sf per bag, or 4 psf added weight. 85 bags per roof means 4250 lb.
+
+Link to Maysville Electrical
+Meter Base +
+Ameren requirement:
+“A supplemental grounding electrode is required ONLY is customer is using metal ug water pipe as an electrode.    NEC 250.53 (D) (2). If the customer is taking the Ufer ground to the meter base, then no additional rod is required.   If the customer is taking the Ufer ground to the main distribution panel located inside the house, then they also have to drive an external ground rod to then be extended to the meter base located outside the house.  Refer to ASM section 500.03”
+
+
+Power Company Connection
+
+Permit doc for electrical planning
+
+To glue, glue on the male part only, not female. Explanation.
+
+Permit doc for electrical planning
+
+g
+110’
+125’
+Buried Cable for Power
+AmerenPower Pole
+50 ft
+16 ft
+64 ft
+4” Sewer Line
+(~115’)
+1” Water Line
+(~100’)
+60 ft
+8’
+29’
+House
+Garage
+Pad Mount
+1003 Sycamore
+1005 Sycamore?
+Ameren Connection
+
+
+Power Company Connection
+
+Permit doc for electrical planning
+
+I talked to my co-worker and a new transformer pole at the NW corner of Lot 10 will be your source.
+
+The meter base should be located near the NW corner of the house - up to 1/2 way down each wall.
+
+I will need the NE and NW property corners of Lot 10 staked/marked prior to the new transformer pole being installed.
+
+There is a 20' wide easement on the west side of Lot 10.  That easement will be used to get service to Lot 17.  The same new transformer pole will be used to serve both lots.
+
+Ameren specs calls for 2-1/2" conduit.  Ameren will pull in 3/0-1/0-3/0 UG Service cable.
+ 
+I do not believe that Ameren needs to approve the outside disconnect.
+
+
+Heat Pump Installation
+
+Mounting Blocks are installed at Module Level for exterior and interior unit. This is after continuity is tested throughout.
+Heat Pump mount is mounted outside.
+Re-pack insulation, and install beadboard. - 	
+cut out the light box for landing
+Cut out double outlet box
+Mount heat pump indoor unit mounting plate - exit on right hand side as shown in picture
+Drill out the wire/piping feed-through for heat pump.
+Mount indoor unit on interior wall, feeding pipes through the back.
+ Mount bar should be on low spot in siding to not deform siding, and use washers. 
+Mount outdoor unit on outside base.
+Adjust the level screws on the back of mount
+Cut and flare pipes. Practice flaring on a spare piece of tubing.
+Connect the piping, evacuate and release gas.
+Connect electrical to disconnect + other wiring
+Simpush for power side from disconnect
+Straight in with adapter for signal (line to indoor unit)
+Use 3” gutter for shroud - see this vid
+1
+2
+3
+4
+5
+6
+9
+8
+7
+
+Indoor Unit
+
+2x8 blocking, should be 13.75 in edge bays. (mid bay is 14.5”)
+Second 2x8 blocking handles up to 24k BTU indoor unit (15” height))
+15”
+1” space
+Notch out 5” long by 4” tall to accommodate 12k BTU hole
+Measure blocking from joists -  start blocking 8” below floor joists
+Summary: 8” below ceiling, edges are about at studs. Notch upper right of bottom right blocking for piping. Drill hole - 2.5” - some kind of flange? at a downward angle.
+Make sure hole does not go over a joist.
+Mount plate ends at 8” over from double stud
+Green dots show critical items for build
+Mount Procedure:
+Attach cardboard template on wall
+Metal mount location: top is 8” from ceiling, mount oscentered on double stud between Module 5 and 6
+Attach metal mount
+Drill hole for piping with 2.5” bit through first wall layer
+Extend bit, pilot hole through outside wall
+Drill exterior wall hole from outside
+Use 2” pvc or some other flange for hole, caulk and fill insulation before insertion
+Mount indoor unit, send piping out the back, snap unit into place.
+
+Heights and Adjustment: 12kBTU unit
+
+Instructions say to leave at least 6” space above indoor unit
+Left-right location of hole matters - to align pipes with exterior unit. Exterior unit has left-right adjustability of up to 5” each way (exterior unit has 20” bolt center, mount is 30” long)
+Conclusions:
+Attach 2x8 blocking for heat pump mount at 36” above house floor (42” from ground level outside)
+Leave a 1” space
+Use second blocking. Total span of blocking is 15.5”. Which accommodates the 15” heat pump mount verticals. Download file:
+Note - heat pump starts at edge of house (framing). About same width as mount.
+Bottom of mount - 36” from floor.
+Verticals of mount  have 20” separation based on bottom mounts of heat pump.
+Only critical mounting: cross bar of heat pump mount. If it goes over trim on LHS, need spacers under screws
+49.5” from floor to mid of mount bar
+Mount
+Bar
+
+Heat Pump Mounting
+
+
+12000 BTU, install manual
+24000 BTU
+15”
+Length 30.5”
+13 ⅛” to mid of notch
+A is mid-mid distance between mountain tabs.
+B is approximate. No such height on template for 12k BTU unit.
+[2] 2x8 Ext Unit Mounting Blocks 
+Are Spaced 1” Apart
+
+
+36” from floor
+Top of blocking - 51.5” from floor
+Bottom of heat pump mount is even with heat pump base, and about 36” above house floor (6.5” 
+1” space between blocking
+Heat Pump Mount Verticals
+12000 BTU : 700 sf 
+18000: 1000 sf
+24000: 1400 sf
+36000: 2200 sf
+
+Senville Aura 36000
+
+2x 18k BTU indoor units
+
+Does Manual 12kBTU Reconcile with Template? No.
+
+Hole does not match. 
+Mark and drill hole first - do not attempt to mount first.
+Does Template Reconcile with Reality? Should.
+
+
+Heat Pump - Full Installation Instructions
+Video - up to the downspout shroud
+Vacuum pump
+Notes on pressure test: why? If we suck the vacuum, that is our pressure test for system holding pressure.
+CPS 4 CFM Vacuum Pump - https://amzn.to/2DxgPwY
+Valve core removal tool
+Flexible Electrical Conduit + push-fit fittings
+Torque Wrench
+Flaring Tool
+Nylog
+Volt Temp Meter
+Ridgid Tubing Cutter
+Tube Reamer or deburring tool
+Ridgid PVC Cutter- https://amzn.to/2YK735a. PEX cutter.
+Ridgid Ratcheting PVC Cutter- https://amzn.to/3lsK6gC
+Step Bit 
+2 3/8" hole saw- https://amzn.to/2G0aLku
+Finishing:
+Downspout - 3x4 vinyl
+Cut with 90 deg snips
+Hole cutout in back of downspout
+Downspout holder
+laun
+
+Superheat and Subcooling
+Superheat means temperature above boiling point of liquid. Means with enough superheat - you have guarantee that refrigerant is coming into compressor as a gas,  not a liquid. Liquid will damage the compressor.
+How to Measure.. Notes
+When off, heat pump was 125 psi
+Temperature Probe
+Check pressure. Just read the gauge. And put it up to 11-120 PSI.
+Senville says 100 PSI cooling, 400 PSI heating. It is somewhere at 100 or above, as 100 is a cutoff for error codes
+110-140 PSI
+Senville has TXV. That means you use subcooling method, because superheat is automatically kept steady with TXV and is not an accurate reflection of the amount of superheat? For fixed orefice system, you measure superheat. Measure subcooling on the high pressussure side.
+laun
+
+Cutting and Flaring
+Howto. More vids from Tom 
+Cutting tool - Ridgid 40617 model 101
+Flaring tool. Has a clutch, where 3 extra spins at end smooth it out, without further compression. Tom sent another flare tool link.
+Cut
+Flare
+Measure Heat Pump Pressure
+Advanced
+Working pressure is around 400 PSI.
+Just use a gauge. Measure subcooling and superheat. No superheat means you are low on refrigerant. Not enough superheat - liquid refrigerant goes back into compressor
+Digital scale measures weight of refrigerant added.
+Digital thermometer
+Charge refrigerant - good edu resources.
+Fill from a canister if low. Purge lines - observe when you spit out refrigerant.
+What is superheat?
+Heat pump should be kicking out air 20F lower than set - ex 60 if set for 80.
+Measure Heat Pump Pressure
+Recycling
+Bottle
+
+Not cheap. Here, $50/lb, and $17/lb
+laun
+
+Senville Aura 12HF-Q - Hoses
+
+Hose set comes at 16 ft
+Indoor unit must be higher than outdoor unit.
+To modify hose: cut, deburr, flare.
+
+Connection:
+Mount indoor and outdoor unit
+Connect to indoor unit first
+Run hose through wall, easiest is on RHS straight back, not a turn and turn.
+Connect low pressure pipe first, high pressure second.
+
+Theory: Let’s derive Precharged Heat Pump Connection:
+
+Outdoor Unit: Heat pump
+Reservoir
+Indoor Unit
+Compressor 
+Pumping port
+Concept of precharged Heat Pump:
+Pump out the indoor unit completely (Main body (outdoor unit) is precharged)
+Note difference between caps and valves. Caps are just protective. Valves actually are gas tight, and turn gas on/off
+Compressor will have high and low side. But as soon as you open one of the purple valves - gas can leak from compressor, even from low side. We know some leaked when we opened low side.
+Now:
+Start again. Evacuate indoor unit side. If it has air (likely) - pump it out, and if it doesn’t work, disconnect and pump out. Make sure precharged side is all closed
+Pump, let out a little from the high side, see if pressure keeps. If keeps, disconnect pump at this time (prior to system being filled and thus more leaking out upon schrader disconnection
+Open valve and there it is.
+Now, see if unit works well. But, to check pressure - don’t disconnect pressure gauge manifold. Look at a chart, and see if you have the right pressure. If not, charge some.  If too much, liberate.
+Good Diagram of Reversing Mechanism
+Click on this
+Oil traps - help oil condense - so not a lot of oil escapes  compressor
+Hi Side
+More: how heat pump and reversing valve work: 
+laun
+
+12000 BTU Heat Pump Mount
+
+Mount Indoor unit on landing wall module, back of house 
+Left position is limited by stairway wall - airflow restriction
+Height is 91” from floor.
+Height is 91” from floor.
+laun
+
+Heat Pump Disconnect
+
+Heat pump disconnect
+Wago 221 20A
+Wago 221 30A
+Wago 30A Menards
+Water tight whip
+
+Flex conduit
+
+
+fitting
+
+
+Push LFNC ¾”
+(Liquid-tight Flexible Nonmetalic Conduit)
+
+
+Push LFNC Elbow ¾”
+(Liquid-tight Flexible Nonmetalic Conduit)
+
+
+Push-in nonmetallic connector to house
+
+
+https://www.youtube.com/watch?v=plPzdu99rp4
+Used with deviceless junction boxes.
+
+
+Used in double light switch to 2 separate lights.
+
+
+laun
+
+Heat Pump Disconnect Location with Respect to Mounting Block 
+
+Heat pump disconnect
+$13. Brochure.
+Mount block spans 3 mount holes of disconnect, but remains above the rear knockout so we don’t need to drill through mount block. Drill through knockout on the outside, and mount block above the hole on the inside. Start with ¼” pilot hole.
+
+
+48” from edge of wall. Make sure right edge of disconnect is about 2” inside so knockout doesn’t end up above stud.
+Bottom of disconnect is 50” above floor.
+50” above floor
+laun
+
+Utility Channel to Heat Pump
+
+2 wires run to heat pump disconnect
+Heat pump disconnect
+$13. Brochure.
+Outdoor Electrical Box
+Vertical or Horizontal
+Outdoor Electrical Box Cover
+Instructions:
+Recessed box
+Surface mount box
+Arlington knockout connectors
+Wago 221? Wago vs wire nuts. 
+Test!	 Advantage: Wago for time savings.
+Review - don’t use them.
+ This one says 13% of pros use them.
+Yes for multiple connection things, no for house wiring.
+OK on Mike Holt forum.
+France does not allow wire nuts. Cool!
+Use screw-clamp type receptacles
+Installation guide
+Thread-in push-in  version exists, but is nowhere to be found
+
+Duct Sealing Compound
+NM Cable Conneetor - push-in connector would be better.
+Solar Disconnect
+laun
+
+FreeCAD - download
+Junction Box
+Transfer Switch
+4-string Fused PV Shutoff with DC Breakers, Lightning Protection
+Sungold Bluepower TP 6048 6 kW Hybrid Inverter
+Ground
+Rod
+Leviton 150A Fast Prewire PoN CSED
+100A Breaker
+25A Breaker
+(required for AC Inverter input)
+4.6 kW PV Panels
+Wanxiang WXS230P6-US
+7A OC, 37V SC
+
+
+Hybrid Inverter Transfer Switch System - Update
+Fused PV combiner  500V max + DC breakers + lightning protection
+Wanxiang 230W panels 4.6 kW
+7 tons C02 or 800 gallons gas equiv. saved!  
+Sungold 6kW Inverter + Manual. Has islanding protection.
+30A AC Breaker
+360 VDC
+Standard Home Runs from House
+100A Transfer Switch
+unfused.
+Leviton PoN Quick Wire CSED. 
+Unbonded. Bonded only at Exterior Junction Box
+Ground Rod
+System Design Requirement:
+Hybrid Mode - for daytime use - Allows for up to 5kW of off-grid solar power, even when utility grid is down. And at any time - allows for  power - up to 6 kW of the inverter rating - being supplied by a combination of solar power and grid power, with solar priority. 
+Grid Only  Mode - allows for 100A of grid power, any time the grid is available - to run higher power loads
+
+Exterior Junction Box
+Grid
+8A SC, 37V OC, Vmpp 31 VDC
+10 pieces series, 2 strings parallel
+1640x992x38 mm size each
+64.6”x39”x1.5”
+Hybrid or 
+Grid Mode
+Selector
+100A AC Breaker
+
+Hybrid Inverter Transfer Switch System
+Fused PV combiner with DC breakers
+Wanxiang 230W panels  - WXS230P6-US 5 kW
+Sungold 6kW Inverter 
+Manual
+30A AC Breaker
+360 VDC
+Standard Home Runs from House
+100A Transfer Switch
+Leviton PoN Quick Wire CSED
+Ground Rod
+System Design Requirement:
+Hybrid Mode - for daytime use - Allows for up to 5kW of off-grid solar power, even when utility grid is down. And at any time - allows for  power - up to 6 kW of the inverter rating - being supplied by a combination of solar power and grid power, with solar priority. Assumes super-efficient house design for energy.
+Grid Mode - allows for 100A of grid power, any time the grid is available - to run higher power loads than on solar power only
+Allows for automatic operation in Hybrid Mode (no human intervention required)
+User selects between Hybrid Mode and Grid Mode
+Must be safe and code-compliant anywhere in the USA
+
+Exterior Junction Box
+Grid
+8A SC, 37V OC, Vmpp 31 VDC
+10 pieces series, 2 strings parallel
+1640x992x38 mm size each
+64.6”x39”x1.5”
+Hybrid or 
+Grid Mode
+Selector
+100A AC Breaker
+
+Rough-In Wiring Quality Control 2
+Test corresponding circuits on house side. This is a safe procedure with a volage that does not shock you, and power supply is current limite. This procedure can be done by anyone.
+Neutral (connected to Neutral Bar) on CSED side
+Attach Jumpers to hot side of circuit you want to test
+These are alternating poles
+Gold connects to hot on circuit side
+Silver connects to neutral on house side 
+Test everything with a shatter-proof 12V light bulb on house side. Note that CSED is bonded so light will light up with neutral or ground wire. Test all light outlets and wall outlets
+This test does not address possible faults between ground and neutral, as these 2 are connected at all times. Removing bonding jumper does not separate ground from neutral. 
+Jumper connects CSED neutral to house side neutral
+laun
+
+Rough-In Wiring Quality Control
+
+
+
+Note that multiwire circuits must have a double breaker, with handle ties, or if that circuit also provides 240 - it can only be a single 2-pole breaker. While it seems that a handle tie would suffice, it appears the internals leak and the handle ties don’t suffice. In our case, we use 2-pole breakers, as Leviton PON breakers do not appear to come in the handle-tie version.
+Label all wires - label for which circuit. Label details such as switch1, lights, etc.
+Fridge, Ind, SA, Washer, Living, Heat Pump, Water Heater, Bed, Bath
+Test power to everything! Before walls are installed - makes sure you have no surprises at the end.
+Strip wires and make sure a power goes everywhere - such as with a 12v light bulb so there is no issue about shocks
+If we get this to 3 sigma quality control level, then we will stop doing the test - otherwise it is useful to do it
+Use umper on the breaker side to connect both legs so testing can occur on both legs at the same time.
+
+
+
+Protocol:
+ 7   Living 12/2
+  5       Bathrooms 20A
+  8  Heat Pump 30A 10/2  
+2 Induction 10/3 
+9 Bedrooms 20A    
+  4   Dishwasher 20A 
+ 3      SA 12/3          
+            SA 2 
+Washer 20A
+1    Freezer 14/3
+      Refrigerator 
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+GFCI
+GFCI
+AFCI
+         Kitch. Lights 15A
+  6         Heater 20A
+Leviton does not appear to make tie-handle breakers, just 2-pole 240 - so the multiwire circuits are really single 240 breakers. Note 70A water heater breaker is in exterior box.
+ 7   Living 12/2
+  5       Bathrooms 20A
+  8  Heat Pump 30A 10/2  
+2 Induction 10/3 
+9 Bedrooms 20A    
+  4   Dishwasher 20A
+Washer 20A
+ 
+ 3      SA 12/3
+           SA 2          
+1    Freezer 14/3
+Refrigerator
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+GFCI
+GFCI
+AFCI
+  6         Heater 20A
+         Kitch. Lights 15A
+12V power supply connected to 120V power
+Connect -12V to neutral, and +12V to both hots after power meter
+Remove all breakers - they do not turn on with 12V. This test does not test the breakers.
+Add 60A 240V for water heaterWhat happened didn’t i do this already?
+Yes, it’s in the outside box.
+
+
+
+Use 2 light bulbs so that 2 sides of a multiwire circuit can be tested at a time on the house side, with an addition jumper on the breaker side to connect both legs at the same time. ?
+laun
+
+Rough-In Wiring Quality Control 3
+Note that 240 circuits (10/3) have 3 instead of 4 wires at the corresponding breaker. Do we need to jumper to the second neutral?
+Second neutral
+Hot 1     N         Hot 2
+Powering Hot 1 + Hot 2 at the same time does not test for faults  between the Hot wires. It could be that one hot is leaking into the other. If we power one of the hots, then the bulb should not light on the other hot. Thus, the correct procedure with a single 12V source must be to  test each leg independently, while testing for non-lighting on the other leg.
+
+It would be faster to test with real 240V power so we test breakers at the same time. However this may be dangerous during a swarm build, so we work with 12V.
+Rationale for testing one leg at a time:
+laun
+
+Rough-In Wiring Quality Control 4
+ 7   Living 12/2
+  5       Bathrooms 20A
+  8  Heat Pump 30A               
+                      10/2  
+1 Induction 10/3 
+9 Bedrooms 20A    
+ 
+ 4   Dishwasher 20A
+Washer 20A
+ 
+ 3      SA 12/3
+           SA 2          
+2    Fridge 14/3
+Freezer
+AFCI
+AFCI
+AFCI
+GFCI
+  6         Heater 20A
+         Kitch. Lights 15A
+QC1 - Start of QC here. One outlet, 2 legs.
+Typical Wire QC procedure: 
+There is always a ground wire. All outlets are grounded.
+Multiwire circuits share a neutral. 2 pole breaker uses 2 wires at breaker and neutral wire goes to the neutral bar
+Connect all circuits downstream, test at last box
+Understand concept of running multiwire circuits - which start as 3 wire to carry two circuits, which transition to 2 wires to carry 1 circuit.
+ We use multiwire circuits to simplify wire runs. If wiring shifts from 2 to 1 circuit, test at last location before transition. Continue connecting single circuit, and test at last location of single circuit.
+Test consists of touching a 12V bulb (polarity doesn’t matter) to 2 wires being tested (120V in reality, except for Heat pump which is 2 wire 240.
+Test both legs  at the same time by jumpering at the main breaker box, and using a 12v source for safety.
+
+QC2 - 2 test locations. Fridge is first, then we continue…and last outlet is now a small appliance outlet with GFCI, at 15A (correct this later).
+QC3 - 2 test locations. First has 2 legs, second has 1.
+QC4 - 2 test locations. First has 2 legs, second has 1.
+QC5 - Test 1 leg at 32
+QC6 - Test 2 legs at (34), and 1 leg at (4), test 2 legs back at (34),  test last leg to (35).
+
+QC7- Test 1 leg at 6 termini 
+QC8 - Single leg at exterior disconnect.
+QC9 - Test 1 leg at 7 termini 
+Deprecated:
+Whenever testing multiple circuits or 240 3-wire circuits, test that one circuit works - AND test the other circuit doesn’t - for each leg, so the result for each such circuit is:
+Test Leg 1 - Yes (bulb lights up), Leg 2 - No (bulb doesn’t light)
+Test Leg 2 - Yes, Leg 1 - No.
+
+ 
+ 10  15A 240V - oven
+Washer 20A
+ 
+laun
+
+QC - Circuit 9
+W/D
+DW
+Ref
+9
+Bedroom 1
+Bedroom 2
+39
+40
+14/2
+41
+42
+43
+45
+44
+46
+47
+48
+49
+50
+51
+52
+56
+53
+12/2
+14/2
+54
+55
+57
+58
+59
+12/2
+14/2
+60
+61
+62
+63
+64
+65
+66
+67
+14/2
+68
+69
+70
+71
+72
+60
+Power supply + fan in grate
+Power supply + fan in grate
+Bath 2 lights
+14/2
+14/2
+
+Circuit 9 - Bedroom - Test one leg at (42), (46), (50). Then move on to (55) on south side, to bathroom area (62), vanity (66), and light (67) and finally bath fan 2.
+Go on to first floor outlet  (69), vanity (71), light  (72), and bath fan 1.
+First Floor Light Switch
+laun
+
+Bedroom
+W/D
+DW
+Ref
+9: Run Bedroom 12/2
+Run line to 2nd floor splitter (39). Run 14/2 to back of house, and 12/2 to front of house. 
+Start with GFCI  (40) to dimmer (41) and light (42) 
+Continue above door to (43) - (50) at the back
+Go to front with12/2 to (51) + (52)
+Continue to double splitter box (56) in Bedroom 1, which feeds (with 14/2) both Bedroom 1 outlet (53) and Bedroom 2 dimmer (54) and light (55).
+Continue 12/2 to (57), (58), and (59), then switch to 14/2 and go to (60). (60) is a splitter to 1st floor and continuation of 2nd floor:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Go down to double switch (Light+Fan) (68), outlet (69), vanity (70)+(71), Light (72). Finally the 2 bath fans at 84.5” and 82.5” for 1st & 2nd fl.
+9
+Bedroom 1
+Bedroom 2
+39
+40
+14/2
+41
+42
+43
+45
+44
+46
+47
+48
+49
+50
+51
+52
+56
+53
+12/2
+14/2
+54
+55
+57
+58
+59
+12/2
+14/2
+60
+61
+62
+63
+64
+65
+66
+67
+14/2
+68
+69
+70
+71
+72
+60
+Power supply + fan in grate
+Power supply + fan in grate
+Bath 2 lights
+14/2
+14/2
+laun
+
+QC - Circuits 5-8 
+
+W/D
+DW
+Ref
+W/D
+DW
+Ref
+5-6
+7-8
+To fire alarms with 14/2
+12/2
+31
+32
+33
+34
+4
+35
+18
+19
+17
+20
+22
+23
+26
+27
+28
+29
+24
+25
+21
+GFCI
+14/2
+12/2
+
+Circuit 5 - Bathroom - Test one leg at (32)
+Circuit 6 - Heater + Lights - Test 2 legs at (34), and 1 leg at (4).
+From (4), test 2 legs back at (34)
+From (34), test last leg to (35).
+Circuit 7 - Living Room - Test single leg at 19, 25, and 29, and 9, 12, 13. And 16.
+   Bath GFCI     Heater Multi
+   Living Room    Heat Pump
+8
+14
+9
+10
+11
+12
+13
+15
+16
+laun
+
+5-8: Bath, Heater, Living Room, Heat Pump
+
+W/D
+DW
+Ref
+5-6: Run Bathrooms 12/2 and Heater/Lights Multiwire 12/3 circuits together
+Bathrooms circuit goes from 1st floor (31) straight up face of joist + drill to 2nd floor (32).
+Run 2nd outlet as a regular outlet feeding through (31) 
+Hood vent (33) 12/3 continues downstream to Heater GFCI (34) and continues 14/2 to 2 light switches in previously-installed triple box (4). 
+Heater GFCI feeds through to second outlet
+From (4), run 14/3 to lights - one to LED outlet at (34), and continue 14/2 to main kitchen light (35).
+Right side of triple box (4) should have main light, mid box should have LED circuit.
+LED circuit is on a switched outlet
+Main light is hardwired
+W/D
+DW
+Ref
+7-8: Run Living Room 12/2 + Heat Pump 10/2 circuits 
+Run Heat Pump line around garage door to  (21).
+Run Living Room line around garage door to (17), (18). Feed single line to (19) (motion sensor light)
+Continue to feed (20), (22).
+Continue to (24) + (25), and (22) + (23)
+Run 14/2 for the remaining smoke alarms (26), (27), (28) + (29).
+
+5-6
+7-8
+See detail
+To fire alarms with 14/2
+See detail 
+12/2
+31
+32
+33
+34
+4
+35
+18
+19
+17
+20
+22
+23
+26
+27
+28
+29
+24
+25
+21
+GFCI
+14/2
+12/2
+laun
+
+QC - Circuits 1-4 
+W/D
+DW
+Ref
+
+Circuit 1 - Induction 240 4 wire - Test induction (32) one leg at a time. Ignore ground.
+Circuit 2 - Fridge - Connect (38+37) with Wagos, test each leg at (37)
+Test last leg (36)
+Circuit 3 - Kitchen SA - Test 2 legs at (2), 1 leg at (5).
+Circuit 4 - Washers - Test 2 legs  at (6), test 1 leg at (7).
+W/D
+DW
+Fridge
+
+1-2
+3-4
+14/3
+  Induction          Fridge
+32
+36
+37
+38
+1
+2
+3
+4
+5
+6
+7
+14/2
+10/3
+ Kitchen SA        Washers
+laun
+
+1-4: Induction, Fridge, SA, Washers.
+Start of Living Room.
+W/D
+DW
+Ref
+1-2: Run Induction 10/3. Run Fridge Multiwire 14/3 circuit. Start of Living Room Circuit 12/2
+Run Induction (32) + single staple
+Run Fridge (36-38 3 boxes). Double staple Fridge later with Living Room until door, single thereafter.
+First line of freezer (38-37) stops at second box.
+Fridge circuit is the last 1 box (36)
+Work part of  Living Room (8-16) next - and staple with Fridge Circuit
+Run lights on 14/2 wire
+Outlet boxes are all junction boxes except for the last box
+Ok to use device feed-though
+W/D
+DW
+Ref
+3-4: Run SA Multiwire 12/3 and Washers Multiwire 12/3 circuits together
+Boxes (1-5). First line of SA ends at (2), so (3-5) continues as 12/2. (4) is triple box for SA + 2 light switches.
+Dishwasher is first line going to (6) - 12/2 from there to Washer (7).
+1-2
+3-4
+Induction single-stapled
+Fridge single-stapled after door
+ 7   Living 12/2
+  5       Bathrooms 20A
+  8  Heat Pump 30A 10/2  
+2 Induction 10/3 
+9 Bedrooms 20A 12/2     
+ 4   Dishwasher 20A 12/3  
+ 3      SA 12/3          
+            SA 2 
+Washer 20A
+1    Freezer 14/3
+      Refrigerator 
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+GFCI
+GFCI
+AFCI
+         Kitch. Lights 15A
+  6         Heater 20A 12/3
+Double staple to here with Living Room
+32
+36
+37
+38
+8
+14
+9
+10
+11
+12
+13
+1
+15
+16
+2
+3
+4
+5
+6
+7
+laun
+
+Landing + Stairs
+
+
+
+Landing must be slightly smaller to fit.
+How to plug up space? See this.
+laun
+
+Electrical Build Order
+
+
+Install Blocking for Boxes - this will be done at wall module build phase (integrate Electrical with main Modules files). Also blocking around doors for utility channel. Any remaining blocking is installed after structure is complete:
+Bottom blocking for CSED after CSED is installedLiving room ceiling
+Carport Light
+Kitchen light
+Bath 1 ceiling light
+Bath 2 ceiling light
+Install CSED and Breakers
+Mount Box Labels and Boxes (2 steps in one)
+Run wires, starting with connection to breaker.
+Leave 8” of wire hanging  from clamp location
+laun
+
+Living Room Circuit Notes
+
+
+Shift box to right so it’s closer to CSED
+Needs a 5- Wago or quad- Wago with circuit continuing through the outlet
+14
+Completion of Living Room through second floor
+Accepts drop, feeds downstream, fork, andreceptacle by door.
+Continue all 20A circuits. 
+Continue 4 smoke alarms at with 14/2.
+laun
+
+Boxes Workflow - Bedrooms
+
+15A from 40
+39
+40
+41
+dimmer
+42
+deck light
+43
+44
+45
+46
+47
+48
+49
+dimmer
+50
+51
+52
+53
+54
+55
+56
+57
+15A from 53
+20A Continues
+15A From 59
+58
+59
+60
+Feed to lower bath, hallways, and upper bath
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+splitter
+laun
+
+Run to 2nd floor then down
+Wire Run Rework
+14/2 to switch
+14/3 from switch
+5 Bath GFCI 12/2
+6 Heater/Lights 12/3
+Run to 2nd floor then down
+It is easier to avoid going around double doors to save routing time. Just go up to thesecond floor for Bath GFCI, Water Heater/Kitchen Lights and use the dual-wall cavity to run these, because utility wall cavity is an easy place to go between floors (penetrate just the subfloor). Also - SA and Washers circuits could easily be dropped through the double wall to avoid going around double door.
+
+Fridge and induction should drop right after the double door for the easiest routing. 
+Move this over 1 cavity to run via double wall
+laun
+
+Boxes Workflow
+
+Heater + Lights  
+Cooktop
+Bathroom GFCI
+Living Room
+Washers
+Kitchen Small Appliance
+Fridge
+Bedroom
+Heat Pump
+First Line
+stops at second box
+1-2
+3-4
+3-4
+5-6
+5-6
+3-4
+1
+2
+3
+4
+5
+6
+7
+14
+13
+12
+11
+15
+9
+10
+8
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+4 fire alarms
+30
+31
+32
+33
+34
+35
+36
+37
+38
+heat pump
+Drop from second floor next time
+laun
+
+Wire Run Details - Rework for Next time
+(coming from cavity via 2nd floor)
+Tuck behind cabinets - staple wires as shown
+1  Induction
+3  Small Appliance last box
+Drill through studs at corner, 1.5” in so no plates are needed.
+Heater multiwire ends in box, Lights line continues as single line  to switch + returns to this box after light switch.
+Heater/Lights Multiwire 12/3
+14/2 to light switch
+14/3 from switch = Switched outlet line for LED + main light (14/2)
+
+
+14/2 to light
+12/2 from 2nd Bath
+Lights line is 14/3. Feeds LEDs outlet, and 14/2 continues to kitchen light.
+6  Heater/Lights
+3  Small Appliance
++ 4 Washers
+Go up and through at corner module 16
+Heater
+LEDs
+laun
+
+Wire Run Details
+Tuck behind cabinets - staple wires as shown
+1  Induction
+3  Small Appliance last box
+Drill through studs at corner, 1.5” in so no plates are needed.
+6  Heater/Lights
+Follow Induction Line to run Light Circuit to Hood Vent box. Continue with Heater Circuit.
+Double staple with itself
+Double staple Heater/Lights Multiwire with Baths Line
+6  Heater/Lights
+Baths Single Wire is together with Lights Single Wire from switch
+Heater/Lights Multiwire goes to box. Heater line ends in box, Lights line continues to switch as a single line + returns to this box after light switch.
+Bathrooms line
+Heater/Lights Multiwire 12/3
+14/2 to switch
+14/3 from switch
+14/2 to light
+12/2 to 2nd Bath
+Lights line is 14/3. Feeds LEDs outlet, and 14/2 continues to kitchen light.
+6  Heater/Lights
+Switched outlet line for LED
+Multiwire continues single from here
+3  Small Appliance
++ 4 Washers
+Double staple with itself
+Go up and through at corner module 16
+laun
+
+Multiwire Feed Wiring to Single Output is Straightforward
+6  Heater/Lights Option 1
+6  Heater/Lights Option 2
+Multiwire (Heater/Lights) to here, Lights only from here
+Multiwire (Light 1/Light 2) to here, one Main Light after here
+LED Light Strip Receptacle
+
+Water Heater Receptacle
+
+Multiwire 2 Circuits from light switch
+Main Kitchen light
+Multiwire from light switch
+To Double Kitchen Light Switch
+From wago connector we transition to 3-wire instead of multiwire
+Double Box:
+12wires
+6 ground
+2 devices
+41.6 ci. Typical Old Work Box would not fit, would need triple old work.
+laun
+
+Using Device as Feed-Through? OK, but Not for Multiwire Circuits
+We can make connections at the receptacle and use less Wago connectors and wires - NOT! Pigtail is required on the neutral for multiwire circuits. For the hot, it’s ok.
+LED Light Strip Receptacle
+
+Water Heater Receptacle
+
+Multiwire 2 Circuits from light switch
+Main Kitchen light
+Multiwire from light switch
+To Double Kitchen Light Switch
+From wago connector we transition to 3-wire instead of multiwire
+Wire nuts are very easy to use here
+laun
+
+How about Multiple Wires for Light Circuits?
+LED Light Strip Receptacle
+
+Water Heater Receptacle
+
+Single circuit from light switch
+Multiwire from light switch
+To Double Kitchen Light Switch
+6  Heater/Lights Option 1
+laun
+
+Circuits
+
+Heater + Lights  
+Cooktop
+Bathroom GFCI
+Living Room
+Washers
+Kitchen Small Appliance
+Fridge
+Bedroom
+Heat Pump
+First Line
+stops at second box
+1-2
+3-4
+3-4
+5-6
+5-6
+3-4
+laun
+
+Leviton PoN CSED Install
+
+
+Take off covers 1-4: meter cover, wiring compartment, door (just lift up and it comes off hinges), and deadfront. This will make it lighter for mounting. To do this, loosen 3 screws 
+Remove 6 mounting knockouts (5-10), and bottom rear 1.5” knockout on the breaker side.  
+Mount 1.5” NM cable adapter in bottom right corner (looking from front  it’s the breaker chamber)
+Mark the wall at 5’10” (max allowable location of breaker handle - 2”) - such that breaker handle is 6’4” outside (below 6’6” allowable max outside). Measure down to location of bottom knockout = 22.5”. In reality: knockout is 48” from interior floor, 3rd bay of Module 2.
+Mark the knockout location inside the house - so it just clears the stud. Drill a pilot hole, verify location outside so breaker handle ends up below 6’6” max.
+Hole saw the hole with a 2” hole saw (or just large enough to accommodate the 1.5” NM cable clamp.
+Face the clamp to the inside so that screws are accessible?
+Mount the bottom CSED mount blocks so it clears the clamp.
+Mount the CSED by sticking on the cable clamp through the hole in the wall - to locate the CSED and to hold it up while it is screwed in. Use a level for vertical.
+Adjust or fix rest of 4 mounting blocks for CSED
+Mount breakers
+Start wiring.
+Deadfront Screw under cover
+Looking from the back
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+22.5”
+48”
+laun
+
+Build Instructions 1 - Mount CSED
+BOM
+Mount CSED. Code says highest breaker handle (main) can be no more than 6’7”.
+For our case, this means 38” from foundation (44” from ground). Mount blocking to hang box - with bottom blocking above the knockout used
+Install 13 breakers 
+Install 2 ground rods, #6 ground wire, clamps. Grease.
+There should be a small knockout for ground wire
+Ground rod exposed for inspection
+12” backfilled once done.
+Check locally if need rod conduit
+Connect power cable and meter last.
+Must anchor home runs within 12” of box
+CSED
+⅜” Allen
+Ground clamp + ½” socket
+knockout used + sealed
+Fish wire thru tiny hole
+Attach ground wire.
+CSED has neutrals and ground connected when serving as CSED.
+Do we need to use a jumper to connect these?
+
+Bottom blocking  is above knockout
+laun
+
+Mounting Block Installations: Mount Blocks are 2x
+
+
+5-Living room ceiling - mid way or 69” down - last bay over double door. All 2x4 blocks.
+3-GFCI exterior Carport - 44” to mid of block - left bay next to door for double exterior box.
+15-Carport Light -  Height in bay will be determined by penetration point through house wall. 
+2-Front Door GFCI - 18” - right of door looking from front. Block can be vertical (bc it’s against the exterior wall)
+1-GFCI exterior back of house - 18” high. Vertical 
+8-Heat Pump Disconnect   -  52” to bottom of block - only block htat  is 2x8.
+4-Landing Light - 84” high
+9-Kitchen Light - mid & 50” from front wall                                        3rd bay in kitchen. Lengthwise. 
+6-Carport Deck Light - against sheathing as it is a surface mount box. 72” high. Needs hole through it for wire.
+10-Bath 1 light -
+                 at height that 
+	covers toilet drain
+CSED -CSED 
+knockout in 3rd bay
+of Module 2 , 6’6” 
+to handle from out-
+side ground. 78”
+	for blocking.
+ 
+                
+
+View from outside
+Measured at mid point unless noted. 2.25” screws if going into subfloor.
+
+Bedroom
+7-Upper Stair Light - 27.5” high
+16+17.  2 bedroom door lights - 12” high 
+12+14. Top Floor Vanity Light - 90” high 
+11+13. 1st Floor Vanity Light - 60” high 
+35”
+laun
+
+Leviton LP315-MC - only box that allows wiring at rough-in (without breakers)
+
+Breakers - all are available
+Meter Main - 8 space only. Can’t do without subpanel.
+Options
+150A 8-space Meter Main - have feed-through
+All-in-ines - more than 8 spaces, no feed through?
+We need 15 spaces
+12 space meter main
+LP315-MC - Leviton; Specs - install instructions - ring type bypass
+LP315-MC - Ebay
+88 lb
+
+laun
+
+Other Options for Junction Box
+
+
+Terminal blocks are expensive
+3D prints + aluminum are a good route at 1/100 the cost
+100 grams of terminal block at $30 when aluminum is $1/lb
+Use a standard NEMA 3R box, with terminal blocks inside.
+Not less expensive than turnkey junction box unless components are open source hardware.
+Low-hanging fruit for standardization of open hardware - a paradigm shift:
+It would be few to 10 thousand for UL. See Reddit thread.
+A single junction box is $170. We could save $100 a pop easily, so certification pays for itself with 100 houses sold.
+We get experience on simple junction box, and take it from there
+If they piss us off, we just start a new open standards certification agency for certified product, and go full force forward regardless for cases that are tested and approved by OSE, but not ‘listed’.
+NEMA 3R $170 - 100A  3 terminal splitter - Hoffman TB3R101. UL listed.
+Hammond CSB103 - interior 125A junction box $77. 
+$60 box
+NEMA 3R is indoor/outdoor compatible.
+ NEMA 3R box
+100A 3R splitter is ridiculous - $500 
+Hack: Lug on a ground bar inside exterior box
+
+
+
+
+
+
+4 Ground bars can be added to a load center. Get load center and just make connections via ground bars. Siemens & Murray load centers.
+25A breaker box
+25A breaker
+$33 for 100A
+$27.70
+specs
+laun
+
+Junction Box
+With PV system
+
+
+Bonded to ground rod
+Option of top bolt-on hub. Must be easy to source.
+specs
+Use a quick-couple version - not at Menards
+laun
+
+37 single
+(use old nail too)
+14 double
+1 triple
+13
+1
+3
+1
+1
+Box Usage
+
+#1 - Wall 15
+Right Stud @44” 
+20A GFCI Outlet
+Multiwire
+6 wire - 2 ground
+20.25 CI no clamps, 22.5 clamps
+#2 - Wall I1
+Mid Bay Left  @44” 
+20A GFCI Outlet
+Multiwire
+5 wire - 2 ground
+18 CI no clamps, 20.25 clamps
+6 wire
+5 wire from outlet 2
+68 ci
+32 ci
+20 ci
+55 ci
+laun
+
+#55 - i32
+
+Mid Bay Mid 12” above door
+
+15A light box
+
+
+#56 - i31
+
+Mid Bay LHS @18” 
+
+
+Both 20A regular outlets
+
+
+#57 - w43
+ 
+Right Bay RHS @18” 
+
+20A regular outlet
+
+
+#58 - w40
+
+Left Bay LHS @18” 
+
+20A regular outlet
+
+
+#59 - w38
+ 
+Mid Bay RHS @18” 
+
+20A regular outlet - 15A line from here on
+
+
+#60 - i15  
+
+ Right Bay RHS @18” 
+
+15A regular outlet
+#61 - i33
+ 
+Right bay LHS @18” 
+
+15A regular outlet
+
+
+#62 - i33 
+
+Right bay LHS @44”
+(looking from bedroom 1 side)
+
+15A switch - for fan
+
+
+
+#63 - i33 
+
+Right Bay RHS @18” 
+(looking from hallway side)
+
+15A regular outlet
+
+
+#64 - i34 
+
+Right Bay RHS @44”
+(looking from bathroom side)
+
+1-dimmer switch (vanity lights)
+2-light switch (fan + overhead light)
+
+
+
+#65 - i10 
+
+Mid Bay RHS @90”
+(1.5” from stud)
+
+Light box for vanity light 
+
+#66 - i9
+
+Left Bay LHS @90”
+(1” from stud)
+
+Light box for vanity light
+Don’t have
+laun
+
+#43 - w27
+
+Mid Bay RHS @18”
+
+15A regular outlet 
+
+
+#44 - w28
+
+Left Bay RHS @18” 
+
+15A regular outlet 
+
+
+#45 -i25
+ 
+Mid Bay LHS @18” 
+
+15A regular outlet
+
+
+#46 - i25
+
+Mid Bay LHS @28” outside (looking from bedroom 2)
+ 
+Light box - hallway light with motion sensor in mid of wall
+
+
+#47 - i26
+ 
+Left Bay RHS @44” 
+
+15A fan switch + 12V converter for fan
+
+
+#48 - i27  
+
+ Left Bay LHS @18” 
+
+15A regular outlet
+
+
+#49 - i28
+ 
+Left bay RHS @44” 
+
+15A dimmer for light
+
+
+#50 - i29 
+
+Mid bay Mid 12” above door (mid way up above door)
+
+15A light fixture
+
+
+
+#51 - w47 
+
+Right Bay RHS @18” 
+
+20A regular outlet
+
+
+#52 - w44 
+
+Left Bay LHS @18”
+
+20A regular outlet
+
+
+
+#53 - i31 
+
+Right Bay RHS @18”
+(from Bedroom 2)
+
+15A regular outlet 
+
+#54 - i30
+
+Left Bay LHS @44” (from bedroom 1)
+
+15A dimmer light switch for bedroom 1
+Don’t have
+laun
+
+#31 - i10
+
+Right Bay RHS @44”
+(looking from inside 2nd story bathroom) 
+
+
+20A regular outlet (GFCI feeds it)
+
+
+#32 - w16
+
+Right Bay RHS @18” 
+(looking from inside)
+COOKTOP CIRCUIT
+30A NEMA 14-30P plug for cooktop 
+
+
+#33 -w15 
+
+Left Bay LHS @75” 
+HOOD VENT
+15A double outlet  for stove exhaust fan. Need double for fill.
+(not a single outlet)
+
+
+#34 - i2
+
+36 ci
+HEATER GFCI
+Left Bay RHS @69” 
+1- 20A GFCI for water heater
+2- 20A reg outlet for LEDs
+3- 20A outlet
+
+
+#35 - ceil. 
+3rd ceiling bay (mid bay of kitchen) @48” from front wall (half way)
+
+15A Light fixture
+
+
+#36 - w16  
+
+ Left Bay RHS @18” 
+
+REFRIGERATOR CIRCUIT
+15A regular outlet for fridge
+
+
+#37 - w17
+ 
+First bay LHS @18” 
+
+15A regular outlet for fridge
+
+
+#38 - w20 
+
+
+Right bay RHS @18”
+
+15A regular outlet for freezer
+
+
+#39 - w24 
+
+Left Bay LHS @18” 
+BEDROOM CIRCUIT
+Both 20A regular outlets. Start of bedrooms circuit. Need double box as 12ga.
+
+
+#40 - w25 
+
+Left Bay RHS @18”
+(looking from inside)
+
+20A exterior GFCI for carport deck. 15A line from here.
+
+
+
+#41 - w25 
+
+Left Bay LHS @44”
+
+
+15A dimmer switch 
+
+#42 - w25
+
+Right Bay RHS @72”
+
+15A light fixture in pancake box
+Don’t have
+Note tight fit in SH4cabinet - rotate this 90 egrees
+laun
+
+#19 - w5
+
+Mid Bay Middle @84” 
+
+
+
+Landing light fixture
+
+
+#20 - w5
+
+Left Bay LHS @18” 
+(looking from inside)
+
+20A GFCI exterior outlet
+
+
+#21 -w5 
+
+Left Bay LHS @50” to bottom of disconnect 
+
+
+Heat pump disconnect
+
+
+#22 - i22
+
+Right Bay LHS@18” 
+
+
+15A outlet
+
+
+#23 - i20  
+
+Left small bay RHS @18” 
+
+15A outlet
+
+
+#24 - w6  
+
+ Left Bay RHS @18” 
+
+15A outlet inside closet
+
+
+#25 - w9
+ 
+Right bay LHS @18” 
+
+15A outlet 
+
+
+#26 - i20 
+
+Left small bay RHS @102”
+
+15A regular outlet for smoke detector
+
+
+#27 - i28 
+
+Left Bay RHS @100”. 8” from ceiling
+
+15A regular outlet for smoke detector - 2nd bedroom 
+
+
+#28 - i28 
+
+First Bay LHS @100”. On other side.
+
+15A regular outlet for smoke detector - stairway
+
+
+#29 - i30 
+
+Left Bay RHS @100”
+(from inside bedroom 1)
+
+15A regular outlet for smoke detector - 1st bedroom
+
+
+#30 - i2
+
+Mid Bay Right @44”
+(looking from inside bathroom)
+BATHROOM GFCI CIRCUIT
+20A GFCI outlet (feeds upper bath)
+
+
+Needs 37 CI
+Don’t have
+laun
+
+#6 - i2
+
+Mid Bay left @18” 
+
+WASHERS CIRCUIT
+1-20A GFCI outlet
+2-blank (double cover plate w/1 outlet) 
+
+
+#7 - i5
+(looking from inside laundry closet)
+
+Mid Bay right @44” 
+
+
+1-20A GFCI outlet
+
+
+#8 - w23 
+
+Third Bay left @18” 
+
+LIVING ROOM CIRCUIT
+1-20A regular outlet
+
+
+#9 - w23 
+
+Third Bay right @18” 
+(looking from inside)
+
+1-20A GFCI - Exterior outlet
+
+
+#10 - w21  
+(r. of door)
+Left Stud @18” 
+
+Both-20A regular outlets
+
+
+#11 
+(12 is canopy, installed earlier)
+
+Left Stud @44” 
+
+1-Dimmer switch
+2-Rocker Switch
+
+
+#13 - 
+Ceiling  
+Midway @69” down 6th ceiling bay (last bay over double door)
+Light fixture
+
+
+#14 - w2 
+
+Bay 1 RHS @18”
+
+Both -20A outlet
+
+
+#15 - w2 
+
+Left Stud @44” outside (drill mid hole from inside, but mount outside)
+1-20A GFCI receptacle
+2-15A toggle light switch
+
+
+
+#16 - Car
+Ceiling 
+Mid carport cavity bet. w2 & w3
+Light  fixture
+
+
+#17 - w4 
+
+Right stud @18”
+
+20A outlet
+
+
+#18 - w5
+
+Mid Bay Left
+
+Both - 20A outlet
+
+
+Needs 37 CI
+Don’t have
+32 cu in double
+laun
+
+#1 - w15
+
+(looking from kitchen side)
+Right Stud @44” 
+KITCHEN SA CIRCUIT
+1 - 20A GFCI-protects 1 downstream
+2 - 20A regular outlet 
+#2 -i1 for
+i11 (bath wall 1)
+Mid Bay Left  Side @44” 
+(temp on inner wall, move later)
+Both 20A Regular Outlets - already protected 
+#3 - i2 for 
+i12 (bath wall 2)
+3rd Bay Left Side  @44” 
+(temp on inner wall, move later)
+20A GFCI-protects 2 downstream 
+
+
+#4-i5
+(laundry-kitchen wall)
+
+Right Bay RHS  @44” 
+1-20A regular Outlet (GFCI prot.)
+2-15A dimmer switch LED
+2-15A dimmer switch kitchen
+
+#5 - i17 
+Laundry Front Wall
+
+Left Bay Left- offset 1.5”- @18” 
+20A Regular Outlet (GFCI prot.)
+
+
+#67 - Ceil
+
+3rd ceiling bay from tub side (54” from tub wall)
+- mid (2.5’) 
+
+15A light box - overhead light
+
+
+#68 - i4
+
+Right Bay RHS @44”
+(from inside bathroom 1) 
+
+1-dimmer switch (vanity lights)
+2-light switch (fan + overhead light)
+
+
+#69 - i18
+
+Right Bay RHS @18” looking from hallway
+
+15A regular outlet
+
+
+#70 - i3
+
+1st Bay RHS - center of box 2.5” from stud edge @60” high
+15A light box for vanity
+
+
+#71 - i2
+
+Mid Bay RHS - center of box 3.5” from stud edge @60” high 
+15A light box for vanity
+
+
+
+#72 - Cei.  
+
+3rd bay from tub side - mid bay (30” from wall)
+
+15A light box for ceiling light
+
+laun
+
+9 Home Runs, 13 Circuits
+Source
+GFCI at outlets.
+Kitchen Lights 15A
+Living Room 20A
+Bathroom 1 & 2 20A
+Heat Pump 30A 10/2 240
+
+Induction Cooktop 30A 10/3 240
+Bedroom 1 & 2 20A    
+GFCI for cartop deck.
+GFCI outdoor outlets (front, side, back).
+Dishwasher 20A Dedi
+GFCI @outlet
+
+ Kitchen Small Appliance 1 20A          
+GFCI at outlets 
+Kitchen Small Appliance 2 20A
+Water Heater 20A
+GFCI at outlet  
+Washer/Dryer 20A Dedi
+GFCI at outlet 
+Chest Freezer 15A
+Refrigerator 15A
+All circuits on RHS are dedicated
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+Normal breaker
+AFCI
+AFCI
+AFCI
+GFCI
+GFCI
+AFCI
+AFCI
+GFCI at outlets 
+General Wire Strategy:
+Run x-3 multiwire to furthest point, and terminate x-3 run.
+Continue from there with x-2 wire.
+Just watch wire fill, and use double box with single cover as needed.
+
+Note even if it’s 12A (specs p. 7), it requires 20A circuit according to install manual Section 3.6 p9. If we run 20A wire, we can keep lights circuit at 15A. Make the multiwire at 20A, and after heater go to 15A single line.
+
+50’
+
+50’
+
+Heater wire size: note that a 1440W heater is 12A - but 1500 with 125% rule is just a little above the 15A breaker size. Thus need a 20A breaker. Ok. But by 80% rule (or 125% depending on how you look at at) 15A is fine for a 1440W heater. For our heater, manufacturer says 20A even though it’s 1440W.
+
+More notes: kitchen outlet by laundry can be served by SA circuit.  Range hood can be on a lighting circuit.
+
+AFCI not required for water heater (GFCI is required) but since we run kitchen lights from this same multiwire, and outlets in kitchens require AFCI - the water heater will be on the same AFCI circuit.
+We should ask someone in the know 
+why 20A breaker is required for a 12A device. Doesn’t make sense.
+
+Double arrow means multiwire
+laun
+
+SH 2 Wiring Layout
+
+
+W/D
+DW
+Ref
+SA: Multi to 1st 2 outlets, second line to 3-5 
+Bedroom 1
+Bedroom 2
+Living Room
+3 pairs + 1 single wire. Single must be 10/3 (no stacking)
+Keep staple order consistent at door, start at top and work down as 4 pairs, with induction being the sole single line.:
+Fridge (M)
+Induction
+Living
+Washers (M)
+SA (M)
+Bathrooms 
+Heater/Lights
+Bedroom and Heat Pump do not go over the front door.
+
+Spacing: from 1” to 3.5” from framing edge for ute chan around door (4” from frame to channel interior.
+ 7   Living 12/2
+  5       Bathrooms 20A
+  8  Heat Pump 30A 10/2  
+2 Induction 10/3 
+9 Bedrooms 20A 12/2     
+ 4   Dishwasher 20A 12/3  
+ 3      SA 12/3          
+            SA 2 
+Washer
+1    Freezer 14/3
+      Refrigerator 
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+GFCI
+GFCI
+AFCI
+         Kitch. Lights 15A
+  6         Heater 20A 12/3
+laun
+
+More Box Fill Examples: Double Light + 2 Devices Downstream
+Box fill - 2 light switches to different lights, 15A
+Conductors: 8 units
+Devices: 2 devices so 4 units
+Clamps: 1
+Grounds: 5*0.25=1.25
+Total: 14.25.
+Multiply by 2 = 28.5 cu in
+32 cu in double box will do.
+4th wire set to connect devices
+Concept only - practice looks much different. See Video
+Box fill - 2 Devices Downstream, 20A
+Conductors: 6 units
+Devices: 1 device so 2 units
+Clamps: 1
+Grounds: 3*0.25=0.75
+Total: 9.75.
+Multiply by 2.25 = 22.0 cu in
+25 cu in double box will do.
+
+Device such as a receptacle
+laun
+
+Box Fill Issues For Lights + Light Channel
+Issue:
+Whenever a box has a device and serves 2 devices downstream at 20 amps - box fill =22 cu in, does not allow usage of a 20 cu in old work box. 
+Solution:
+Use a double box. Or use a separate run for each device.
+Tradeoffs - if a single device - we are doubling wire runs
+Easier to do a double box - 
+But: note that separating devices as at bottom right does not address the double box issue - must use double boxes for each run.
+2-sided arrow means that there is a wire return for that run
+Outlet
+Light
+Switch
+Circuit downstream
++
+Outlet
+Light Switch
+Where does this occur?
+elelaun
+
+Box Fill Practice - Can a Standard Box Suffice for an Outlet and Junction?
+
+
+Box fill for a standard box with 1 device continuing downstream (functioning as junction box):
+20 cu in $3.5 or 18 cu in box $3.6 or 14 cu in $2
+20A example - 2.25 multiplier
+1 wire in, 1 wire out - 4 conductors - 4
+1 device - 2
+Clamps - 1
+Grounds - 0.5
+Total: 7.5*2.25 = 16.9 cu in ->18 cu in box  would work
+Box fill - triple - 3 devices, all continue downstream
+Decora wall plate fits: standard outlet, GFCI, rocker switch, but not toggle switch 
+3 gang 55 cu in box - 2 14 ga + 1 12 ga
+14 ga for lights - 2 for device + 4 wires + 1 clamp + 0.5 ground= 7.5 wire units
+15 cu in for wire cubic inches. 2 of these, for 30 cu in total.
+The third gang is 16.9 as above.
+47 cu in total. Works.
+Box Fill - Single terminal outlet. 
+14 ga, outlet. 2 wire + 2 device + 1 clamps + 0.25 grounds = 5.25*2=10.5 cu in
+12 ga, outlet - 2+2+1+0.25=5.25*2.25=11.8 cu in
+Multiwire 12 ga - 3 conductor, 1 device, continues downstream
+6 wire + 2 device + 1 clamp + 0.5 ground=9.5 * 2.25  = 21.375 cu in (22 cu boxes are rare, use a double)
+Multiwire 14 ga, - Continues Downstream.
+6 wire + 2 device + 1 clamp + 0.5 ground = 9.5*2        = 19 cu in
+Terminal outlet 10 ga 4 wire - 2 device, 3 wire, 1 clamp, 0.25 ground *2.
+
+Box with outlet, continuing to another outlet.
+$2
+14 cu in
+$4.3
+25 cu in
+
+$3.5
+20 cu in
+
+$6.8
+55 cu in
+
+laun
+
+Map of 81 modules - 47 Exterior and 34 Interior
+
+3
+2
+1
+4
+5
+6
+7
+8
+9
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+I1
+I2
+I3
+I4
+I17
+I18
+I19
+26
+25
+24
+27
+28
+29
+37
+38
+39
+40
+41
+42
+43
+44
+45
+47
+I8
+I9
+I10
+46
+I14
+I11
+I12
+I13
+I5
+I15
+I16
+I20
+I21
+I22
+I23
+I25
+I26
+I27
+I32
+I29
+I30
+I28
+I31
+I34
+I33
+I24
+1st FLoor
+
+2nd
+
+30
+31
+32
+33
+34
+laun
+
+#1 - w15
+
+(looking from kitchen side)
+Right Stud @44” 
+KITCHEN CIRCUIT
+1 - 20A GFCI-protects 3 downstream
+2 - 20A regular outlet 
+
+
+
+20A Multiwire
+Multiwire does not fit in a 20 cu in box - 6 wire - 2 ground 20.25 CI no clamps, 22.5 clamps. Use double box to be safe.
+Validation Protocol for Labels:
+
+
+Take electrical 123.fcstd
+Turn off all the Circuits layers
+Turn on House:1st Floor Interior Wall Framing
+Turn on House:1st Floor Exterior Wall Framing
+Read #1 box cheat-sheet above:
+Look at FreeCAD file, locate the box as it would appear in the FreeCAD file from its description in cheatsheet
+Turn on the layer (Circuits:Kitchen Small Appliance) while looking at the FreeCAD screen - and observe if the box appeared where it should. This validates a match between the cheatsheet and the actual location in CAD
+Turn the circuit layer back off. 
+Move on to box #2 - by reading its location description and matching to the CAD file as above.
+Turn the circuit layer off every time you repeat the process. Do the same until you reach Box #72. You may turn on only the 2nd floor once you get to the 2nd floor, hiding the 1st floor - to see things more clearly.
+Alt option: use under cabinet receptacles.
+laun
+
+Boxes Notes
+Electrical Design Guide
+
+20 CI $2.9
+15 of + old order
+18 CI $2.1
+28 of
+New, clampless
+Old. Clamps.
+32 CI $3.28
+hello
+32 CI $2.75
+hello
+25 CI $4.10
+7 of
+47 CI $3.76
+11 of
+Box fill requirement: 
+18 ci clampless box  requires 20 ci with clamps. T
+or
+$11
+laun
+
+Outlets 2 - Washers Multiwire
+BOM
+20A Multiwire
+6
+Kitchen Wall 2
+
+
+Stud 2 Right
+18” from floor
+7
+Laundry Wall
+
+Mid Bay Right
+6
+7
+7
+Kitchen Walls
+laun
+
+Outlets 4: Living Room 
++ Heat Pump
+8-29 is 22 boxes
+8
+9
+Exterior GFCI
+Front Corner Wall 3rd Bay
+10
+11
+12
+13
+Double Box
+Double Box
+1st bay first stud
+Use lengthwise blocking. Midway in room, or 68”
+Light Box 2.35”
+1.5” Spacer
+3.5”
+Spacer not connected to sides. Note that overall height should add to ~4” (3.5”+ beadboard)
+Light Box 2.75”
+1.25” Spacer
+3.5”
+Light Box 2.25”
+1.5” Spacer
+3.5”
+Screws 2” max
+laun
+
+Outlets 5: Living Room + Heat Pump
+
+14
+17
+16
+15
+Double Box
+Halfway = 95” Down the Mid Bay
+Wall Module 4
+
+Right Stud 18“
+Wall Module 2
+
+Left Stud 18” & 44”
+Double Exterior -Mark from inside with box as template for hole location
+laun
+
+Landing Wire Routing
+
+12 wire
+2 devices
+6 ground =41 CI
+no go as common old work is 32 CI 
+12 ga
+14 ga
+laun
+
+3
+Kitchen Wall 2
+Stud 3 Right 
+Switches and Outlets
+$2 backwire 20A TR Receptacle
+$2 backwire 15A TR Receptacle
+Leviton 15A backwire rocker switch $1.75
+Dimmer Switch $8
+$2 Cover plate for dimmer + rocker can be a toggle-
+rocker double plate
+$5 double plate with single hole
+Wiring 2 outlets in a box. But you can also jumper from first outlet to the next. If using Wago connectors, B is faster, though with wire nuts I would do A as 4 wires in a wire nut may take time to wrap.
+Other hot passes through
+A
+Other hot passes through
+A
+Got 100 on Ebay
+=4-hole Wago 221
+laun
+
+3
+Kitchen Wall 2
+Stud 3 Right 
+Backwire vs Regular Outlets
+This $6 is what we want. It looks like a W - stick wire in, screw down clamp. No loop required. Box doesn’t mention backwire.
+There are other styles that look like they have a hole, not the W-shape, but back wire accepts 14 ga only. 
+Specifically - we want a screw-clamp type backwire connection.
+Not back-wire:
+Not back-wire
+Product description: Backwire capability with screw-pressure-plate back wiring ensures excellent electrical connections and easy wiring
+
+Backwire
+laun
+
+Outlets 1 - Kitchen Small Appliance  
+BOM
+15
+
+Stud 4
+44” high
+(to mid of box) 
+1
+1
+2
+3
+4
+5
+2
+3
+Kitchen Wall 1
+
+
+Stud 2 Right
+Kitchen Wall 2
+Stud 3 Right 
+4
+Laundry Kitchen 
+Wall
+Right Side
+Triple Box
+20A 
+Multiwire
+Laundry Closet
+Left Stud, offset
+18” up
+5
+6 wire+
+2 ground
+5 wire+
+2 ground
+20A 
+single
+4 wire+
+2 ground
+laun
+
+Marking & Mounting Boxes, Running Wire, Stripping Wire at Boxes
+BOM
+Label boxes with numbers - have a stash for all the builds:
+Print out labels
+Label framing, so that instructions box type, wire, device, wire size) are all on the label (no referencing of plans is required) Attach label with tape avo
+Mark box locations - use a sticker!
+Leave romex in boxes, unstripped
+
+Use boxes with knockouts.
+Do wires have to be clamped at box, or just sapled within 12” of box
+Romex stripers for 14 and 12 gauge
+Cable clamps - not required for single boxes, but must be stapled within 8” of box. Required for larger boxes, and stapling within 12”. If clamps exist, they are not to be removed.
+Single plastic boxes do not require internal cable clamps - but do they require a clamp at all? No sez 314.17(B)(2) Exception.
+Pay attention to hot and neutral - hot is gold-colored, neutral is silver
+22 cu in single old work boxes seem to be  hard to find. For anything above 20 ci, use a double old work box and double new work box.
+No Clamps
+Clamps 47 cu in
+Clamps 49 cu in
+Knockouts must be closed
+laun
+
+Old Work Boxes and Plugs
+
+Do plugs get loose when old work boxes are used? Old work boxes are easier to loosen.
+Screw through box may fail NEC 110.3(B) - follow instructions. Clause that gets you generally screwed, no pun intended. No screwing through plastic boxes recommended.
+Carlon B618RR (50 lb) is not same as Carlon B618R (6 lb)
+RR is clearly labeled for loads, R is not 
+Old work metal pinching box
+
+$2.9 Menards
+20 cu in
+
+$4.1 Menards - 18 cu in
+Metal is nice - won’t break
+
+Shallow
+$1.7
+
+1 gang 18
+$3.2
+
+B618R not rated for fixtures in ceiling
+50lb $4.3
+Sutherlands
+
+Screws pinch tabs, not go into wood
+$4
+
+laun
+
+Outlets 12: Bedroom
+Heat pump disconnect
+laun
+
+Outlets 12: Bedroom
+laun
+
+Outlets 12: Bedroom
+Wall 16
+Right Stud - Double Box for  30A Plug
+37
+38
+39
+37
+laun
+
+Outlets 12: Fridge
+Wall 16
+Right Stud - Double Box for  30A Plug
+37
+37
+38
+36
+laun
+
+Boxes 12: Heater+Kitchen Lights
+laun
+
+Outlets 10: Induction Cooktop
+
+32
+Wall 16
+Right Stud - Double Box for  30A Plug
+laun
+
+Outlets 9: Bathroom GFCI
+
+30
+31
+Left Wall - Right Stud
+Plywood Direction
+Middle Wall - Mid Bay Right Side 
+laun
+
+Outlets 8: Living Room + Heat Pump
+
+Regular Box for Smoke Alarm. Pay attention to outside vs inside, and label on the correct side, even if we’re looking from the opposite side here.
+27
+28
+29
+Bedroom 2 Wall - Right Side of Left Bay, inside 
+Left side of Right Bay, Outside
+Left Side of Left Bay, Outside 
+laun
+
+Outlets 7: Living Room + Heat Pump
+
+Light Box for Smoke Alarm
+22
+24
+26
+Right Stairway Wall -
+Left Side of Right Bay 
+Left Stairway Wall -
+Right Side of Left Bay
+laun
+
+Outlets 6: Living Room + Heat Pump
+
+18
+19
+21
+20
+23
+25
+Wall 5 - Mid Bay Left - Double Box
+Wall 5 - Mid Bay Left - 84” up - Light Box
+Left Stud - 51.5” up to knockout - heat pump disconnect
+Left Stud - Exterior Box - Mark Hole from Inside
+Wall 6 - Bay 1 Right - 
+Hidden Door - Bay 3 Left
+laun
+
+Outlets 4: Living Room + Heat Pump
+8-29 is 22 boxes
+8
+28
+23
+19
+18
+17
+16
+15
+14
+13
+12
+11
+10
+20
+22
+25
+27
+26
+29
+9
+21
+24
+Living Room Circuit from 20 onwards is 14 ga wire (due to box fill at 23=20 ci clamp and 18 ci no clamp 
+Make sure old work has no clamp if it is 18 ci (clamp takes up space)
+laun
+
+LEDs
+BOM
+Put double box here, power cord for heater goes through shelf.
+Shelf
+Get rid of this
+laun
+
+Outlet Box Detail
+BOM
+Boxes easy to mount
+Outlets, switches - all mounted on studs.
+Special provisions:
+Ceiling + Carport Underside - side-mounted ceiling box + framing
+Carport Deck - Mounting box 
+Front Carport - solar in mounting box, decorative
+Canopy - already installed
+Box easy to take off
+Wires can be threaded in and out easily into box.
+Rails
+Rails
+box
+S
+T
+ud
+Sheathing
+Ceiling light needs extra stud for mount. 
+Same for carport
+Use pancake light box. 50 lb hang limit - just with the one screw in middle. Instructions
+laun
+
+Build Instructions 2 - Mount Boxes - 1 hr
+BOM
+Boxes for Refrigeratino
+Rails
+Rails
+Channel
+laun
+
+Wiring Build Instructions- Process Details
+BOM
+Full circuit CAD
+Mount outlets - lights, switches, and others.
+Rationale: this follows ‘interface design’. With outlets mounted, then it is much easier to run wires as we know exactly that wires go to specific  nodes.
+Run wires
+Pair wiring so that 2 wire sets can be stapled at a time. Plan the order rolling wires and stapling.
+Drilling is absolute minimum
+
+Inspect
+Rails
+Channel
+laun
+
+LED Strip Details
+BOM
+Connectable LED strip - plug in one time, connect 3 strips to each other.
+
+laun
+
+Vent Details
+BOM
+Rails
+Specs. 3 pin connector. Trash the third wire, which is for speed control.
+$15 8”x12” - outer 10”x13.75”
+Vent register install
+12”x12”
+$9 8”x8”
+1A power supply
+Specs UL1310 class 2 PS + LED PS - Amazon $12
+Specs UL 8750 LED PS - Amazon $12.
+LEDSupply - $6. Get this for LED strips?
+Has terminals
+Wall vents - Quiet DC fans+ grate.   Mount the DC converter in the switch box serving the fan, and run a wire to fan. Small project box by fan? Or use split wire loom at junction?
+
+laun
+
+Front Door and Wire Routing Details
+BOM
+Channel is 3.25” wide around doors
+The 1x4 rails make for 4.75 width. 
+From door frame to outer rail - we have 4” - so all wires should be within a 2x4’s width from frame, and 1” away from frame
+We should mark this at the framing level - so that wiring follows a guide
+Stapling horizontal runs is every 4.5 feet, and 12” within boxes
+Run cables as pairs:
+Run 1 circuit, and a second circuit - and staple 2 together to minimize the amount of stapling
+
+Mark wiring limits on framing
+Rails
+Rails
+Channel
+Mount the blocking on main door
+laun
+
+Dishwasher, Washer, Water Heater, Stove
+
+
+
+Dishwasher - so it can be unplugged, through a small hole in back of sink bottom cabinet
+Rough Plumbing Inspection
+
+
+Connect to water line - trench to source, no breaks. Joints sealed, possibly using sharkbites for joints underground with silicone tape - Menards.
+
+laun
+
+Hole Drill, Fill, Staple + Nail Protection Considerations
+
+
+Firestop if going between floors
+2-4 cables:
+4 cables in ¾” hole are allowed. 
+3 12 ga  wires in ¾” hole are allowed
+General rule - 2 cables through ¾” hole
+With derating, you still get 4 12/2 or 4 14/2 through the same hole. 
+Some inspectors will get you if you do more than 1 per hole, citing NEC 110.12
+¾” nm connector should have no more than 2 cables
+Staple up to 2 cables together.
+½ or ⅝” hole for single wire.
+8.38” for Dewalt stapler space
+Long bits may be useful, and flex also
+For home runs - we have 3” space or 6 cables next to each other. We have 9 home runs, so we can fit all of these when double-stack stapled 
+
+2x4 lumber
+1.25” code requirement
+1” hole max, but ¾” is standard
+Flex bit
+Long bit
+
+
+
+
+
+
+
+
+
+2x6 lumber
+2.25” space
+1” hole
+3” space
+6 wires fit, or 12 if stacked on top of each other
+Switches supposedly at 48”. But since plates can be different - measure to mid of switch.
+laun
+
+Bedroom 2 Routing
+
+
+Wire from bedroom 2 joins Smoke Alarms here, goes only to light
+Bedroom line in cavity or in utility channel? Utility channel for uniformity.
+Double box, joins to 
+laun
+
+Bedroom Circuits
+
+
+Bed 1 - contains bathroom lights for both bathrooms
+Bed 2: contains porch and hall lights
+
+Bath switch: one for both lights, one for fan
+laun
+
+Double Boxes
+
+
+Issue:
+What to do with double boxes? They are needed for box fill. Solution: Use a double receptacle
+
+Hall Light: 3 way solution by motion sensor
+SEH_4_Electrical#Working_Doc
+Or Amazon
+Upstairs hallway and landing lights are on a motion sensor, which provides an alternate 3-way light solution
+elelaun
+
+Carport Light Switch + GFCI
+
+
+Issue:
+Weather proof for carport. Expensive.
+
+Solution:
+Get one on Amazon. ¾” box.
+
+Box Fill Calculator
+elelaun
+
+Light Channel
+
+
+Issue:
+Depth? Make it deep enough for a standard ceiling light box. 1x4 would do. For supporting 50 lb - or 10 lb with old work?
+Weight rating: do 50 lb in case we want a really nice show light.
+Carport: wall penetration requires deep channel - full depth of joists.
+Solution:
+3.5” deep in living room.
+
+Carport Interior
+elelaun
+
+Landing Detail
+
+
+Issue:
+Routing through the landing is challenging without utility channel. There are downstream circuits. Going through landing means mouseholes or threading of wire, not simple rollout as elsewhere. Key: allow for rollout like everywhere else.
+Solution:
+Use Utility Channel like everywhere. But - can we go around the stairs easily? Yes, first tread is above utility channel.
+No wires going inside landing - prevents workflow conflict.
+Utility channel behind landing, channel ends below first tread.
+CAD detail.
+elelaun
+
+Light Circuit Design + Optimization
+
+
+Lights:
+Stairway 3-way - motion sensor lights are automated. Eliminates need for 2 switches. One light at heat pump indoor unit wall - activated either by entering house - or by stairway
+Carport interior - 1 motion sensor is useful for arriving in carport. Can be upgraded to one of the lights activated by a kinetic switch. Cost of $10 per light.
+Carport Exterior - Solar Motion Sensor Lights, no switch needed. No wiring needed through walls. Can be an issue with aesthetics, though.
+Canopy - a wall-mounted light switch is useful as this should be controlled by the user. This is required by code.
+Living Room - wall controlled light. Dimmable. Double switch box controls canopy light and room light.
+Closet - motion controlled light would be useful. S6 for a bulb. No switch.
+Smoke alarms:
+From first floor, goes straight up to 2nd floor hallway, to bedroom, to second bedroom.
+Motion Lights
+Read this as 2 lines going to this  point - as opposed to going first to Light 1 and returning to Light 2. The latter takes more wire (and lights are not independent).
+Light 1
+Light 2
+elelaun
+
+3 Way Switch
+
+
+Wiki kinetic switch sourcing
+
+Wireless kinetic
+Receiver + Light
+Light
+Wiring minimal - to nearest circuit
+Regular switch
+No wires
+laun
+
+Is 1 Light enough for upper hallway?
+
+
+laun
+
+Smoke Alarms
+Notes on the Wiki
+Types:
+$50 a pop. Want interconnected ones.
+Why is it called wireless interconnect
+Manual
+Smart interconnect hardwired
+Wired interconnect
+Manual
+Battery Operated
+Wireless interconnect
+Manual
+Kidde Model p12040
+Wired with battery backup
+Interconnected
+With integrated battery - can we find lower cost?
+Hardwired, Wireless interconnect, battery - DNE?
+Hardwired, Wireless interconnect, integral battery - DNE?
+Need:
+Hardwired, Interconnect, battery - Kidde i12060A $12. 3 wire connection with 2 power wires and 1 signal. Kidde i12040. First Alert 9120B $10. Install.
+Hardwired, Interconnect, integral battery -  
+Installation
+Run power to first detector (2 wire), then connect all downstream using 3-wire. The third wire (ground) is the interconnect so they all go off at the same time.
+Use standard rectangular outlet boxes. See The Spruce.
+laun
+
+Lights
+
+Canopy Light
+Switched on right side of door
+In double box - also has living room light
+Is box fill ok
+Canopy Light + Living Room Light Junction Box
+(2 wires come out)
+(Box Fill?)
+laun
+
+Wiring Routing and Box Support
+
+Use boxes with built-in wire clamps - don’t have to use clamps then
+Use Wiring Efficiency Logic that the Utility Channel produces
+Share bays for devices whenever possible
+This simplifies stapling if you run 2 lines instead of 1
+It minimizes mousehole requirements
+Mounting blocks are used for exterior GFCI boxes, where the hole is through the mounting block. This is because these are surface mount boxes.
+On indoor walls - 2 boxes can’t be back to back inside the same interior wall - as the space is tight and thus hard to work around. In this case, stagger the boxes.  Only shallow boxes (1.25” deep) would fit - but space is still tight
+In the example below, there are 3 ways to wire. Green saves 2 feet of wire. Red has a higher number of wires in one connection.  Understand the detail of each way.
+Wire routing determinants:
+Next to studs (for attachment)
+Double up lines so you can staple 2 lines together
+Use same bay for opposite-side outlets to save wire as shown below
+Save 1 foot by using green path instead of red or 2 feet compared to orange. 
+Read this as 2 lines going to this  point - as opposed to going first to Light 1 and returning to Light 2. The latter takes more wire.
+Light 1
+Light 2
+laun
+
+30” Broan Nu-Tone Model 403001 Range Hood Installation
+
+Source - amazon
+Wiring and Mounting - plug-in to a receptacle.
+Which Circuit to connect to?
+Lighting circuit
+Manufacturer Installation Guide
+Manufacturer Specs
+
+Instructions
+Duct directly to back
+Knock out the duct knockout to back
+Knock out top electrical knockout - assumes wire goes up to cabinet
+Mount hood in position on wall - mark the duct hole by tracing over paper or cardboard?
+For recessed bottom cabinets, use a spacer so hood is flush against bottom:
+Cabinet      .
+Hood
+Spacer
+Single Outlet, accessible. Grounded plug.
+Power cord must be 18”-48” long
+laun
+
+Induction Cooktop
+
+Requires 10/3 - it’s a 4 wire connection. 14-30P is flat blade (our case), L14-30R is twist lock. L14-30R or 14-30P?
+Plug + Receptacle $24 - 14-30P 
+Plug $9 
+Plug or hardwire?
+Plug is simpler to install at the end. Separates the rough-in, making final plug-in easy.
+Convert to 4-prong - 
+Disconnect ground from neutral on appliance and then connect 4th wire ground (green) of plug to the appliance
+Make outlet - double box is used.
+Looks like 4-screw and 2-screw cover plates are ok
+Cover Plate Holes
+Box Holes
+laun
+
+Laundry and Outlets
+
+
+Laundry closet needs outlets on walls
+HIdden door wall needs an outlet
+2’ rule: any wall 2’ or longer needs outlet.
+Kitchen side wall fed from SA circuit
+Bathroom side laundry wall fed from SA outlet?
+Needs outlet
+Needs Outlet
+ No outlet: door
+Outlet: hidden door
+Split beadboard sheet into 2 on the kitchen side - facilitates wire routing as shown here. Otherwise need to go down and up for 3-5 wires. 
+laun
+
+Utility Channel and  Corner Detail
+
+
+Beadboard covers 1x2 and 1x4 trim
+Nailing occurs only on trim, never on ends of beadboard or corners where wires run behind beadboard
+Nailing is never done - in general - where there are wires. No metal plates are necessary, because the 1.25” rule for nailing plates does not apply.
+Wiring efficiency logic:
+No drilling. No holes are drilled in general. Saves a day.
+No threading. Thus, no threading of wires through holes. Saves a day.
+Double Automatic Stapling. Wires are stapled double to halve the stapling requirement. 
+Multiwire Circuits. 8 of the circuits are multiwire, reducing the number of home runs by 30%.
+Run and go. Wires are simply laid in the channel, and stapled.
+Plug-on-Neutral:  pre-wire CSED is used, easier to wire.
+1x2 trim
+1x4 trim
+Beadboard covers utility channel
+Wires are stacked double to halve the stapling requirement. 
+laun
+
+CSED Install + Runs
+
+
+Max height of circuit breaker handle - 6’7” = 79”
+Specifications\
+Code: NEC 2011 315.5(C)e  states you must strip the wire sheath once the wires are inside breaker box.
+You can strip Romex and run it in conduit.
+Can you use split wire loom as conduit? Maybe - this shows PVC flexible. Is this article to be trusted?
+On a 2x6 - how much space do I have? Subtract 2.5” from edges, and we have 3” of space. Easily fits 3 staples side to side - if overlapped slightly - 4-5 runs should be practical.	
+Double stacked means 8-10 wire runs up a stud before we need cable stacker
+laun
+
+Door Utility Channel Modifications
+
+
+Original usable channel space: ¾”x4”
+Good not
+French Door is 4.5” wide - this is inset 1”
+Final design of door utility channel:: 3.5” deep, 3” wide channel. Inset ¾” (width of rail from rough opening. Door is built up with 1x6 trim
+1x4 cut ⅜” thinner (covers beadboard)
+1x4 trim
+laun
+
+Utility Channel
+
+
+Double door utility channel is wider and shallower than carport door: 5.5” wide, 2.5” deep. 
+Double door has 0.75 depth of wire run proper, 4” wide
+Carport door utility channel is 3.5” wide and 3.5” deep
+Utility Channel
+
+
+4” wide
+laun
+
+Box Installation Strategy for the Seed Eco-Home
+
+
+
+Select a circuit that you want to run - there are 9 for the Seed Eco-Home.
+Mount your boxes on studs .
+Take home runs and run them to boxes. Make junctions in the junction box in the Utility Channel.
+Staple wires in utility channel and to studs.  
+Measure and precut box locations in beadboard.
+
+Mount the beadboard, fishing wiring through the cutouts.
+Box fill - 
+
+Box next to studs
+Junction box in the utility channel
+Wire attached to studs
+Different circuit runs downstream
+Same circuit runs downstream
+laun
+
+Electrical: Outlets, Switches, Lights, 3-Way Switch
+Water Heater, Dishwasher, Washer, Heat Pump + Shutoff, Outdoor Receptacles
+Bathroom Ceiling Light
+
+
+
+For kitchen cabinet, 2-4 foot rule, receptacles no higher than 20” above cabinet
+Must be 2’ from sink. Sink doesn’t count as the countertop space (there will be no toasters etc inside sink)
+Receptacles are measured to center
+If they don’t fit - move the center. You may be constrained by cabinets or other trim.
+Decorator covers: 
+For the kitchen, we run wires in wall cavity, no drilling.
+Stapling of wire. See Wire Stapler.
+Howto. 8” from boxes. Use Wire Stacker if needed.
+Some staples bottom out. 
+Stripping of wire - See Wire Strippers
+Utility knife start + peel, cut inside box almost at entrance to leave the required ¼” inside box. Nice + quick, no special tools needed.
+Strip outer wire - Klein stripper and cutter does the entire NM wire, no slitting. Also - underground wire stripping	
+Dimmable switches. Vanity would do well with one.
+Light switch location - how far from edges?
+Standard trim is 2.25
+In our case, we use 2x and 4x
+We may want 4” distance from edges to assure trim can be put in. 
+Panel end
+4”
+Compare to box sizes and locations. About ½” space on sides.
+laun
+
+Water - 3 Outlets Floor 2
+
+
+8
+10
+9
+laun
+
+Water - 7 Outlets Floor 1
+
+
+10 water outlets - 7 on floor 1, 3 on floor 2
+Pressure Reducer manual
+Handle is at 36”, bottom of access door. Design for service of P-reducer
+1
+2
+3
+4
+5
+6
+7
+laun
+
+Continuing
+print
+
+
+1
+Run hose bib line. 
+Drill out 5” hole, save punchout to retrofit for PEX holder
+Mount a hose bib mounting block on the exterior wall, so that hose bib can be attached firmly at 36” high
+Cut line to length
+Mount hose bib outside
+36” high
+1
+2
+Run ¾” cold line to second floor.
+On the second floor, build double tee assembly, attach ¾” to water expansion line, and attach expansion line with PEX mount clip. Measure length on 2nd floor
+Drill through floor inside the wall cavity on 2nd floor using a small hole saw for the ¾” PEX.
+Measure length of ¾” PEX to ceiling on 1st floor
+Cut and install PEX.
+
+½”
+¾”
+¾”
+3
+10” 2x4
+1
+
+
+2
+
+
+3
+
+
+Mount shower drop ears using a pre-mounted Shower Valve Assembly.
+Prep: Attach drop ears to adapters. Use thread tape. Point adapters up.
+Attach one drop ear to 10” lumber, so faucet will be centered on the lumber. (before faucet attachment so faucet is not in the way of mounting the drop ears)
+Attach faucet to this adapter, and swing onto place to mark out location of second drop ear.
+Attach second drop ear with faucet in place, using right angle drill. It’s tight. Use 1.5” deck screws. Possibl y the 3rd screw of drop ear may be inaccessible, so 2 of 3 screws is ok.
+Then take off the faucet. Prep work done, now to tub.
+Mark 6” separation in bath tub to drill 2 handle holes. Magic number is 4” for height of spout above tub rim, 28” above unfinished floor. This is really the 4-6-8 formula, as height of drop ear center is 8” above tub rim.
+Now mount the 10” lumber-adapter assembly on the shower mounting block. This is now ready for final trim. Check that the faucet still goes on easily, and check also whether both faucets go on easily (replacability of parts)
+laun
+
+Continuing - Build Plan Step 2
+
+
+1
+Run hose bib line. 
+Drill out 5” hole, save punchout to retrofit for PEX holder
+Mount a hose bib mounting block on the exterior wall, so that hose bib can be attached firmly at 36” high
+Cut line to length
+Mount hose bib outside
+36” high
+1
+2
+Run ¾” cold line to second floor.
+On the second floor, build double tee assembly, attach ¾” to water expansion line, and attach expansion line with PEX mount clip. Measure length on 2nd floor
+Drill through floor inside the wall cavity on 2nd floor using a small hole saw for the ¾” PEX.
+Measure length of ¾” PEX to ceiling on 1st floor
+Cut and install PEX.
+
+½”
+¾”
+¾”
+3
+Mount shower drop ears using a pre-mounted Shower Valve Assembly.
+Prep: Attach drop ears to adapters. Use thread tape. Point adapters up.
+Attach one drop ear to 10” lumber, so faucet will be centered on the lumber. (before faucet attachment so faucet is not in the way of mounting the drop ears)
+Attach faucet to this adapter, and swing onto place to mark out location of second drop ear. If there is space, attach second drop ear, otherwise mark its location and attach without faucet in place.
+Mount faucet on both attached dropears to verify unstrained fit. Then take off the faucet. Prep work done, now to tub.
+Mark 6” separation in bath tub to drill 2 handle holes. Magic number is 4” for height of spout above tub rim, 28” above unfinished floor.
+ This locates the drop ear separation  fully. Now mount the 10” lumber-adapter assembly on the shower mounting block. This is now ready for final trim. Check that the faucet still goes on easily, and check also whether both faucets go on easily (replacability of parts)
+10” 2x4
+Get rid of stud so valve Pre-mounting Block is a single block. Recess Pre-mounting Block so that Shower Valve Assembly can be mounted directly on it.
+laun
+
+Hot Water Feed - As Built 3
+
+
+Run hot water line - about 10’4”. Bend with Pipe Bend Support. Cap is 4” in front of kitchen wall - 16”. 78” for the cold inlet. Note wide loop.
+Hot water outlet - 21” long, sticks out 4” from kitchen wall surface, mounts 3” away from bathroom stud faces.
+laun
+
+Hot Water Feed - Planning
+
+Drill ¾” hole through ceiling, for ½” line to 2nd floor.
+Measure and cut line to 2nd floor ending with a ½” tee
+Measure and cut line - ending with ¾-¾-½ tee to first floor. 
+With a ¾” line, supply the kitchen sink and bidet  via cross to reducer assembly (which continues to ½” shower)
+Don’t supply the kitchen sink - until second wall is framed in.
+Drill out mounting block for bidet and friction fit the line.
+Supply the shower 1 - do trim later
+With a ½” line, supply the bathroom 1 sink via a ½” tee
+Supply washer
+With ½” line, go to second floor -up to a tee.
+Mark and cut a line for bath sink 2
+Mark and cut a line for tub 2.
+Tim out tub 1.
+Attach drop ears and adapters
+Attach faucet 
+Attach to a 10” 2x4 with drop ear metal to edge of wood, locating drop ear spacing on the 2x4
+Take off faucet.
+Mark the 4-6-8 rule on tub
+Drill out tub with 1.25” hole saw, making sure that the hole separation matches the drop ear adapters
+Mount Faucet Preassembly on back of tub.
+Attach faucet to verify it fits and that the escutcheons go all the way to the tub surface.
+Attach water lines
+Do shower head mounting block on both tubs.
+Shrinks here
+laun
+
+Hose + Shower + Floor 2 Cold - As Built 2
+
+
+Hose bib, attached with trim screws. Located by drilling a 6” screw from inside. Used ¾” hole saw from outside, and inside to go through 2x blocking. PEX length was 3’, trimmed at end.
+5” hole drilled on inside wall, blocking inserted to outside wall to screw bib into. Filled with insulation, and used interior block with suspension clamp.
+Prepare double tee assembly for second floor. Drill 1-¼” hole to second floor. Measure at 74”.
+Result of 74” of ¾” line, up to double tee and connection to water expansion. Note that in this build, we ran an expansion of cold water only, assuming another heater in the addition.
+Shower Assembly is 2 drop ears + eccentric adapters put together in a vise. Faucet is attached, and that locates the Faucet Assembly exactly on a 2x4 block, 10” long. Then faucet is unscrewed. 1-¼” hole saw is used at 6” separation at 8” above tub rim.  Drop ear ends exactly at back surface of tub. Front trim has escutcheon touching tub, and a thread or two exposed in front of escutcheon. Drop ears metal ends at edge of 2x4. Actual valve mount block height = .  
+Dropears accessible so that PEX can be attached and removed. Remember the PEX insert. Double tee mounted on another block about 5” above floor.
+Finish running the ½” to shower, toilet, and bath sink 2. Note that bath sink 2 is a curve, not a fitting.
+Mounted to relieve strain
+41”
+40”
+9’
+Bath sink 2
+laun
+
+Water - 7 Outlets Floor 1 - As Built 1
+
+
+Handle is at 36”, bottom of access door. Design for service of P-reducer
+36” at countertops
+Make pipe come out straight vertical from under ground
+Water line can come pre-plumbed in wall module
+54” up to cabinets
+Adjustable, so can be pre-plumbed. First floor water/plumbing can be finished with framing.
+6’8”
+Cold is on left as is, next time make it on right of drain
+46”
+29”
+29”
+laun
+
+Sharkbite Map For  Water System - Floor 1 + 2
+
+
+
+1”-¾”
+½” tee (cold)
+¾”
+¾”
+¾”
+½”
+½”
+¾”-¾”-½” tee for cold
+¾”-¾”-½”-½” crosses
+¾”-½” -½”tee for hot
+¾”-¾”-½”
+¾”-½”-½”
+½”
+¾”
+¾”
+½”
+½”
+½”
+½”
+½”
+½”
+½” (hot)
+½”
+½”
+¾”
+½”
+½”
+½”
+½”
+3/4" x 3/4" x 1/2" x 1/2" Sharkbite Brass Cross (Lead Free)
+¾”-½” -¾”
+Might need an elbow
+¾”
+¾”
+Compelling to have smaller valve here 
+½”
+½”
+¾”
+½”
+½”
+2
+1
+4
+5
+½”
+½”
+24 fittings without caps
+¾” then all downstream is ½”
+
+Interior Panel Installation for Tight Fit
+
+
+Try to fitting wall panels into place tightly - is still a challenge. 
+Using a top plate is unsatisfactory on floor 1 - it doesn’t fit in places, and it requires double the measuring - install top plate, make walls vertical. Combining top plate with wall would make alignment easier. But - what if it doesn’t fit?
+Grinding to a wedge with a rasp wheel sounds like an ideal solution - quick and self-wedging. 
+On second floor - needs ½” space for installing ceiling. There, we can probably use a 1x as a bottom plate. Can shave off top if ceiling doesn’t fit in. But we already have ¾” space for ceiling. Prior to ceiling, we screw in through top plate. We back out these screws to insert ceiling without having to cut the ceiling.
+On the first floor, put a double sill plate on - so that only a single thickness of top plate exist. But the sill plate should be a 2x and a 1x - so we have ¾” space available. For the staircase wall, we use the full 2x, twice on the bottom. Need to shave off top if it doesn’t fit - but fit must be tight. 
+‘Triple sill’ with 2x and 1x 
+First Floor 9’
+
+
+‘Double sill’ with 2x and 1x 
+Second Floor 9’
+
+
+¾” space available
+¾” space available, beadboard is pre-fit to make sure
+laun
+
+Toilet Installation
+
+
+Build Procedure 3
+Mark from below for predrill, and drill hole from above  for main stack, 5’ hole saw interfloor penetration.
+Measure and Cut. Measure by holding top elbow in place. Main vent Distance, sending exhaust as high as possible to clear bath fan.
+Cut Main Vent, and glue to Top Elbow. This allows top elbow to be higher.
+Send through floor, and glue to the double sanitary tee.
+Drill out hole in bathroom interior wall. Predrill center of hole in exterior wall, drill from outside to drill cleanly through exterior siding.
+Measure length of pipe, cut, and glue the final elbow on the ground (3 piece). Cut length of vertical so vent outlet is 6” above roof (so we don’t shade PV).
+Attach  vertical in place inside the house for dry fitting.
+Go back outside, dry fit the final assembly. Go inside,  mark the vertical. Then glue together, aligning the vertical marks.
+
+5
+Put elbow on first to make sure we have enough height
+Top Elbow
+
+Build Procedure Actual - Step 4+
+Sink in first bay of 3rd wall module
+Sink 2 Run - 45” CAD
+52” CAD
+Glue 2” elbow to Sink 2 Run, measure length to the Sink 2 sweep elbow - mid of first bay of wall module 3.
+Connect the Sweep Elbow and 6” stub. Done with 2nd bath.
+
+4
+4
+
+Build Procedure 2 - As Built
+Sink in first bay of 3rd wall module
+Sink 2 Run - 45” CAD
+52” CAD
+2
+Measure distance of toilet run, holding the double sanitary tee in place (such as on a temp attachment), cut it. Turns out to be 22”.
+Glue the  3” double sanitary tee to Toilet Run (on the ground) and glue to sweep elbow (at height). Support by screw as connection is in progress..
+To measure the vertical distance - glue 3” main offset (PREGLUE), and measure the height to double sanitary tee. It was 6’-11.5”. Cut and glue the Main Vertical.
+
+Toilet Run
+connector
+2
+Main Vertical
+Toilet Run
+Toilet Run
+heel
+heel pipe
+Sweep elbow
+3
+3
+Connect drain tube to Bath Tub 2 (see instructions).
+Connect overflow tube to Bath Tub 2 (see instructions).
+Notch out bottom plate of wall module.
+Hold sweep elbow in position and measure length of pipe
+Glue rear 1.5”  slip adapter to sweep elbow.
+Put slip adapter on the tub overflow. Glue it while on the overflow, otherwise it won’t fit. Now the sweep elbow directs flow horizontally.
+Lay sweep and regular turn down in the shortest distance, to mark location of hole for the vertical. Hole for the elbow was 1-⅞” from the end of the sweep.
+Dry-fit a stub (4”) to determine trap arm length on the floor below.
+Goal: down pipe from Tub 2 is even with trap arm
+Then we just pop the Trap U to fit.
+21” vertical
+90 to simplify through-hole
+Tub 2 Vertical
+
+Build Procedure 2 - Preliminary
+Sink in first bay of 3rd wall module
+Sink 2 Run - 45” CAD
+52” CAD
+2
+Measure distance of toilet run, holding the double sanitary tee in place (such as on a temp attachment), cut it. Turns out to be 22”.
+Glue the  3” double sanitary tee to Toilet Run (on the ground) and glue to sweep elbow (at height). Support by screw as connection is in progress..
+To measure the vertical distance - glue 3” main offset (PREGLUE), and measure the height to double sanitary tee. It was 6’-11.5”. Cut and glue the Main Vertical.
+
+Toilet Run
+2
+3
+3
+Connect drain tube to Bath Tub 2 (see instructions).
+Connect overflow tube to Bath Tub 2 (see instructions).
+Notch out bottom plate of wall module.
+Hold sweep elbow in position and measure length of pip
+Glue [2] 1.5”  slip adapters to sweep elbow.
+Connect drain and overflow with 1.5” sweep elbow to direct flow horizontally.
+Make sweep and regular turns down in the shortest distance, to determine trap arm length.
+Build trap arm
+Connect Tub 2 Vertical
+90 to simplify through-hole
+Tub 2 Vertical
+Glue 2” elbow to Sink 2 Run, measure length to the Sink 2 sweep elbow
+Connect the Sweep Elbow and 6” stub. Done with 2nd bath.
+
+4
+4
+
+Build Procedure
+Toilet in first bay of 2nd wall module. Center is 4” right from left edge of  2nd wall panel, and 22” (measured) from bath tub
+Sink in first bay of 3rd wall module
+45” CAD
+52” CAD
+1
+1
+Start at toilet flange. Locate toilet flange location and install 12.5” from wall (½” allowance for beadboard, using standard 12” rough-in. 22” from tub. 
+Hole saw the toilet flange hole with 5” hole saw. Will need reaming just slightly, rasp.
+Mark Sink 2  heel. Cut with 3” hole saw. 
+Glue flange to closet elbow (3 pieces) as close together as possible, stick through hole, and screw down toilet flange. The 3-piece fits in the hole.
+Cut 10” heel from 2” PVC, glue heel pipe-heel-connector-sweep elbow. Fit heel pipe through 3” hole, which determines the length of toilet drain. 
+Measure the length of toilet drain so that Elbow is located in the wall cavity. (turns out 12”)
+Make Sweep Elbow turn immediately, which sets the height of the 3”  double sanitary tee.
+Measure distance of the Toilet Run.
+Minimum height, as long as toilet drain clears floor rafters
+Toilet Drain 12”
+Elbow
+3” Double Sanitary Tee (Fix CAD)
+Heel for Sink 2
+Toilet Run
+
+Second Floor Distances - Pre-Build
+Toilet in first bay of 2nd wall module. Center is 4” right from left edge of  2nd wall panel.
+Sink in first bay of 3rd wall module
+45” CAD
+52” CAD
+1
+1
+Start at toilet flange. Locate toilet flange location and install 12.5” from wall (½” allowance for beadboard, using standard 12” rough-in. 
+Hole saw the toilet flange hole.
+Glue flange to closet elbow (3 pieces) as close together as possible, stick through hole, and screw down toilet flange. Adjust length of toilet drain so that Elbow is located in the wall cavity. 
+Make Sweep Elbow turn immediately, which sets the height of the 3”  double sanitary tee.
+Minimum height, as long as toilet drain clears floor rafters
+Toilet Drain
+Elbow
+3” Double Sanitary Tee (Fix CAD)
+
+Plumbing Design Guide
+See build of the Seed Eco-Home for plumbing detail 
+This does not work? Or could we use a wye?
+Goal: fit under the top beadboard at 13”
+It is not clear whether long sweep (combo) wye or wye + 45 deg street elbow will be any better.
+3”-2” wye
+2” 45 deg street elc
+2”-1.5” reducer
+1.5” pipe
+1.5” Slip adapter
+
+1.5” Slip adapter
+
+3”-2” wye
+2”-1.5” reducer
+1.5” pipe
+Strategy conclusion: make sink connections straight horizontal, with wide sweep.  The 45 degree angle is more difficult to set. Then make a rise. This rise sucks the water right through, as opposed to a horizontal design where water moves slower. This would be key to fast-draining pipes.
+3”-2” long sweep wye
+Elbow
+End of rough-in
+2”-1.5” reducer
+1.5”
+1.5” Slip adapter
+
+2”
+2”
+Elbow
+When setting this one - use a long handle so angle is clear
+
+Detailed Build 
+
+
+
+Cut main drain at 3” above top of bottom plate (1)
+Cut 22” of 3” pipe to kitchen sink (2)
+Glue (2) to 45 degree street elbow (3). Orientation doesn’t matter yet.
+Glue street elbow (3) to sanitary tee (4), with (5) placed into (1) but not glued.. Glue (3+4) such that (2) is parallel to the floor.
+Glue sanitary tee (5) into (1) such that (2) is parallel to the bathroom wall.
+
+
+1
+1
+2
+3
+4
+5
+Make sure tee angles down
+Tub Gasket:
+Rubber goes on exterior
+Because of gasket between drain-tub-drain tail - if water leaks through silicone seal, it ends up going down drain and not causing an unwanted leak
+If gasket were not there - the red leak could occur to the outside.
+
+Gasket on outside of tub
+Silicone goes here
+Drain 
+tail
+tub
+Pop-up drain
+laun
+
+Steps 2
+
+
+
+5
+Tub Drain 1
+
+
+
+6
+To Second floor + trap + toilet
+
+
+
+
+1.5”
+
+
+
+
+2”
+
+
+
+
+7
+Tub Drain 2
+
+
+
+Wye Not Allowed if this is part of venting. Use Tee.
+
+
+
+8
+To sink
+
+
+
+laun
+
+Steps
+
+
+
+1
+Do [3]  45 degree street bends to enter wall cavity. Do top 2 bends with their pipe together. Do bottom 3 pieces dry fitted to get proper angle on horizontal.
+
+
+
+No max exists. But slope of ½” or more is not desirable.
+
+
+
+2
+Do 45 degree to sink, with street 2” 45 degree, reduced to 1.5” pipe stub, 6”. Pipe strap as needed to hold.
+ 3”-2” sweep tee
+3
+Do 90 degree to sink, reduced to 1.5” pipe stub, 4”. Straight through is reduced to 2”.
+2”
+1.5”
+3”
+4
+2” washer drain, so standpipe is located inside laundry wall. Extend stub on top for washer box, reduce to 1” for water heater overflow, which CAD says is 6’ long. Give it 7’.
+17” 
+18” 
+laun
+
+Plumbing Build
+
+
+
+Water lines fit above plumbing
+14.6” CAD length exposed pipe, clearance of first module constraint (first stud of second module)
+21.8”
+3” plumbing comes forward into wall cavity 
+San tee to sink goes as far as to just clear the framing of the wall - just past the first stud of second wall
+1
+Pipe length constraint: just clear 3rd stud of 2nd wall module
+X
+X
+18” exposed length or 20” full length. Likely to have extension above into washer box..
+17”
+18”
+X
+X
+laun
+
+Carport
+
+
+
+Huh?
+laun
+
+ Bath Tub Wall Build and Mod
+
+
+Make blocking even - run water supply from the bottom. Make the fittings stick out the bottom, so that water line can be removed. Mount blocks by toenailing so that the blocking can be adjusted upon installation
+1
+2
+One challenge is the exact spacing for the water supply and its attachment. 
+Procedure
+1. Attach one blocking with fitting and water line attached.
+2. Space the 5.9” separation - mark it on the second blocking
+Toenail blocking in place.
+Even the blocking
+laun
+
+Build Procedure - Interior 1-32
+Numbered by Build Order
+Orientation and Order of Build:
+Do sill plate bath 1 wall 1 and follow with wall install - get spacing right to transverse sill plate
+Cut out vent fan hole, and go through exterior wall
+Install top plate.
+Grind down top plate if it doesn’t fit
+Fit bathroom door wall to size - starting with sill plate
+Put in ladder blocking where needed
+Do laundry closet including top.
+Install the water extension on second floor and cap it.
+Do second floor (8-10), and connect to ceiling 
+Install vents, plumbing, water lines
+Now fill in the second wall of the double wall, and laundry closet (11-16).
+Do rough  electrical
+Paint
+Install kitchen
+Install bathroom
+Do floor
+Do trim.
+Summary:
+Sill plate
+Do first wall of double wall, and close both bathrooms. Attach to ceiling. Do all plumbing.
+Do second wall of double wall + rest of framing.
+Do rough electrical.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+laun
+
+Interior Walls 2
+
+Total Number of Walls - Right Hand of House - After Bathroom - 2 Floors:
+
+31 total
+Double blocking allows us to slip wires through without drilling  holes
+32
+22
+23
+24
+25
+26
+
+27
+
+28
+29
+30
+31
+laun
+
+Ultimate Guide to Utility Channel Height
+First floor sits on a sill plate, while the second floor does not.
+We should aim for both floors to have identical ‘utility channel height’ - but how to do this if first floor has a 1.5” utility channel? What will change?
+Interior panels remain at 96” height
+Bath shower trim mounting - should remain same
+Critical variable is blocking location
+Ideally - blocking location allows for uniform location of outlet from edge of beadboard for both floors
+Solution:
+9-⅛” magic number for bottom of channel - always
+11-⅝” for bottom of beadboard
+Thus, the only difference between first and second floor is 11-⅝” vs 13-⅛” height to beadboard - meaning a wider bottom beadboard piece on 1st floor.
+Universal ModuleDimensions.fcstd
+laun
+
+Drip Edge
+
+
+D-style Menards
+laun
+
+Corrosion and HDG
+
+
+
+A:  The MSTC52 has the standard G90 galvanized finish which provides a low level of corrosion protection and is only recommended in dry service with limited treated woods. Please see the Corrosion section of our website to determine the recommended finish for your specific application based on environment, type of treated wood being used, chemical retention, etc. Thank you!
+Ref
+Doc from Simpson Strong Tie. Are brackets/plates to be galvanized in addition to nails/fasteners? Sounds like yes.
+FAQ from Simpson
+Triple Zinc is G-185. AKA Z-max by Simpson.  It appears to be allowed with PT and exterior.
+Continuous vs post/batch HDG - note HDG can be G90. Put post-dipped is the heavy stuff. See the Faq. To be more clear, people say Continuous, vs HDG.
+HDG is 75-200 microns. G-185 is 40 micron.  ½-⅓ the life of G185 cf. HDG?
+Need Zmax= G-185= TripleZinc.
+Mitek publication
+Notes: must go beyond insulation box of 5” + OSB (¾”) so that holes must start after 6 “
+3x7 zmax $2.50
+Simpson HRS416Z ZMAX $12. Must
+MSTA 30 Zmax $4
+MSTA 18” Zmax $2
+MSTA 21” Zmax $3
+Mitek Triple Zinc $1.23
+
+MSTA 12” Zmax $1.55
+
+Or Fasteners Plus
+30” $3.89 HD special order. $4.45 in stock Menards for 36” . Or 24” for $2.18 not triple zinc. Or coil at $1/ft triple zinc.
+laun
+
+PV Mounting: Bottom
+1/16”x 2¾” angle
+
+
+
+
+Triple Galvanized angle  for bottom of PV panels. Flattened to a 10 deg angle. 2 per bottom of panel. Screwed in with 1.5” galv screws
+Triple zinc strips
+2x4 treated lumber
+Same bracket as on bottom of panel 
+Link to PV panel.
+laun
+
+PV Mounting 
+Triple galvanized mounting angle for bottom of PV panels
+Triple zinc strips
+laun
+
+PV Mounting
+
+
+
+$8
+
+
+
+$3.4/10”
+
+
+
+$5
+
+
+
+$13
+
+
+
+$2/ft - 1.25” 16 ga
+
+
+
+$2.18 - 3”x7”
+
+
+
+$2.7 - 3.5”x9”
+
+
+
+A:  The MSTC52 has the standard G90 galvanized finish which provides a low level of corrosion protection and is only recommended in dry service with limited treated woods. Please see the Corrosion section of our website to determine the recommended finish for your specific application based on environment, type of treated wood being used, chemical retention, etc. Thank you!
+bySimpson Strong-Tie|Sep 1, 2017
+laun
+
+Straps
+
+
+
+laun
+
+
+Always work from left to right, except where not possible such as behind tubs. 
+Always overlap the next sheet over the former - don’t try to stick it under
+If you have to move right to left, follow the same overlapping convention. Otherwise you’re fighting to get the sheet under the lip.
+Always start and end the beadboard on a stud. If the starting panel face is shorter than 48” and overall wall is >48” - then cut the beadboard - don’t let it run over to successive panels as edge will not match studs. Cut on the starting side (so you keep the lapping side)
+If a wall is <48”, then it doesn’t matter which panel side you cut (because there is no further overlapping).
+Design the wall modules so that you always keep studs 16” on center. This is self-evident when wall modules are 48” wide - but if there is a shorter panel - always continue the 16” on center pattern
+Use 1x4 and 1x6 trim on corners
+When designing corners, recess the framing so the beadboard will  be flush with the adjacent wall so that 1x6 trim goes over a flush surface
+Beadboard Attachment Convention Follows 8 Rules 
+
+4
+Short
+Short
+48”
+48”
+6
+16” on center
+Top view, recessed interior wall framing
+8
+laun
+
+Sill Plate
+
+
+Every junction is a ⅜” space for beadboard thickness allowance
+Laundry has ⅜” beadboard allowance as well
+Ramset all interior walls to concrete
+Circular saw
+Ramset Gun
+Ramset Nails
+Hammer
+Lumber
+Tape Measure
+Pencil
+Hole Saws:
+ 3” for vent fan
+3.5” for PVC
+½” hole for wire
+Parts:
+[2] Vent fan
+[2] Bath vent louvres
+Install beadboard behind behind tub first. Use ¾” spacer under tub to hold legs.
+Extra ½”  spacers of Beadboard
+Extra Studs or Ladder
+Note that distance is measured to beadboard - so with beadboard on 2 sides it is longer
+laun
+
+Wall I1
+
+
+Valve mount blocking sticks out 0.5” thus beadboard has a small cutout
+⅜” beadboard
+Use a 2x and use a grinder with diamond wheel to shave top plate if it doesn’t fit.
+Nope. Use 1x lumber, too much time is wasted on 2x shaving.
+Attach 1x at 5’-¾” from back wall
+Jam in additional 1x right under joists to make a tight fit.
+Note that ladder framing is missing behind bathroom walls
+Future: cut down studs by ½”? Or - just do 1x. Or cut down 2x4 on table saw for a 1x1.5” strip? Not clear.
+Wall I1
+
+
+Wall I2
+
+
+laun
+
+Wall 2
+
+
+Blocking is flush
+Wall 3
+
+
+laun
+
+Wall 4+6
+
+
+Wall 5+7
+
+
+Short side to wall
+Blocking on both sides everywhere
+Note this leaves us ½” to ceiling
+laun
+
+Wall 8-10
+
+
+Vent must work around main vent stack, and be above shower..
+
+
+laun
+
+Wall 17 - Laundry Closet 2
+
+
+Side (x2)
+
+
+Top
+
+
+Note Top needs to have both sides covered with beadboard.
+Down the middle
+Cut just a bit off here - 104”
+104”
+laun
+
+Wall 17 - Laundry Closet
+
+
+Note this unusual artifact. This is not a precut stud length. Get rid of this shit!
+Side (x2)
+
+
+Top
+
+
+Note Top needs to have both sides covered with beadboard.
+Why is this sticking up?
+We are allowing a space here, then to be filled in. No,use a precut stud, shave off top of wall module if it doesn’t fit. Filling in with spacers is finicky.
+laun
+
+Bathroom Walls - First Floor - Bath Interior
+Electrical File
+Plumbing File
+
+30”
+30”
+6” CC
+Notch Out 30x30” from a panel, and attach to Interior Panel 1
+laun
+
+Building the Utility Panel Walls: Overview
+Electrical File + Plumbing File
+
+Orientation and Order of Build:
+Start with Sill Plate. No sill plate on second floor. Note sill plate has ⅜” spacing for beadboard. Detail.
+Build tub wall with plywood on Floor 1 first, continue to enclose first floor bathroom (Modules 1-5, including 6-7 top sections), with 1-3 buttoned to ceiling.
+Do only the bathroom-side wall of the double wall
+Build laundry (17-19)
+Do second floor (8-10), and connect to ceiling (assuming other walls are already installed)
+Install vents, plumbing, water lines
+Now fill in the second wall of the double wall, and laundry closet (11-16).
+Do rough  electrical.
+Summary:
+Sill plate
+Do first wall of double wall, and close both bathrooms. Attach to ceiling. Do all plumbing.
+Do second wall of double wall + rest of framing.
+Do rough electrical.
+I1
+I2
+I3
+4
+5
+6
+7
+Note that this space is exactly 1.5” and fit is exact if we use a 2x. Does exact fit work? Router would be useful.
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+note top of laundry is framed with 1x lumber
+Narrative of Build Order: 
+Floor 1 bath first layer wall, include laundry
+Floor 2 bath first layer wall
+Do plumbing, water, electrical
+Do second layer Floor 1 and then Floor 2
+laun
+
+Sill Plate
+Electrical File + Plumbing File
+
+Sill Plates:
+Those are sill plate lengths - but note that there is a ⅜” space for the beadboard
+Long wall - 2 full sections, an 13.5” segment - that’s just how much space we need if we use a standard vanity.
+Other bathroom wall - 2 full sections, plus 1-¾” provided by a 2x - but still has ¼” short which can eliminate
+109.5”
+36”
+97.75”
+(more than 8’ (96”) needed so kitchen counter doesn’t stick out further than this wall) 
+Note ⅜” inset
+⅜” gaps everywhere
+5’ tub + ⅜” on bathroom side + 12” double wall + ⅜” on kitchen side - and counter is 25” - making for a excess of exactly 8’-1.75” so cabinet is even with wall. Then there is trim, so 1.75” is good. 1.75” space is attained with one 2x board, leaving us ¼” short - but that is fine as we can trim that up with two 1x corner trims, or use shims for the trim if needed
+laun
+
+Wall 1-3
+
+Wall 1
+30x30 notch in it, plywood attached to top
+Screwed or nailed into the Exterior Wall
+2 blockings are used to hang water line.
+Toenail for removability
+
+Wall 2
+Has blocking for toilet s 
+
+
+Note sill plate is not part of module
+30”
+30”
+24” from bottom of module
+Interior Wall Module 1
+Exterior     Wall
+Blocking is used behind the edge here, same height as rest of house.
+Reconcile with CAD file
+Blocking not needed behind shower tub since that area is hidden
+25-¾” 
+11.5”
+laun
+
+2.  Bathroom Walls - 1st Floor
+There are 4 mount blocks for water system on the 2nd Floor:
+2 shower, 2 water
+25.5”
+28.25”
+27.25”
+Dimensions ok but procedurally confusing
+laun
+
+3.  Bathroom Walls - 2nd Floor
+Bottom Beadboard is uniform - 10” to bottom
+There are 4 mount blocks for water system on the 2nd Floor:
+2 shower, 2 water
+18” & 27.5” to bottom of mount” 123
+laun
+
+4.  Bathroom Walls -2nd Floor - Mount Block Details
+Shower support
+18.5” to floor
+27.5”
+Beadboard Cutout 29-¼”
+laun
+
+Breaker 1 - Small Appliance 1
+
+CSED
+ 
+ 
+ 
+ 
+ 
+Light in third joist bay
+laun
+
+Circuits and Outlets - Legend
+
+ 
+ 
+Single electrical box 20A. TR
+ 
+ 
+Double
+Triple
+Switch box
+Any combination of functions can be used
+240V 30A box (in standard double box)
+ 
+Light box, shallow
+ 
+Light box, deep
+Junction Box
+15 A
+Wire continues up a  floor (penetration to 2nd)
+ 
+GFCI 20A
+240V disconnect switch  (heat pump)
+ 
+E
+Kinetic Switch Emitter
+ 
+Single GFCI, 15A
+ 
+Red border around means dedicated circuit
+R
+Kinetic Switch Receiver
+laun
+
+Wire and Cost
+20A wire is 1.33x the cost of 15A wire
+Multiwire is 32-55 cents/circuit/foot for 14-12 ga, respectively
+For 50 feet this is $11.5 extra
+Multiwire vs single 12 ga is 11 cents cheaper per foot
+Multiwire vs single 14 ga is 18 cents cheaper per foot
+Use 14-3 and 12-3 for multiwire and 240
+Multiwire 2 circuits in one - saves a lot of stapling for runs
+
+10-3 30 amp orange $179 at about $3/ft at big box, cheaper online - $111
+You can run 12 ga wire to handle more circuits, or for using a 15A breaker if you want to upgrade to 20 later [ref]
+
+12-2 ga NM-B, 
+20 amp
+$0.66/ft
+14-2 ga NM-B
+15 amp
+$0.5/ft
+14-2-2 ga NM-B
+15 amp
+$1.1/ft
+
+
+14-3 ga NM-B
+15 amp
+$0.63/ft
+
+10-3 ga NM-B
+30 amp
+$1.5/ft
+12-3 ga NM-B
+Amazon 
+20 amp
+$1.1/ft 
+12-2-2 NM-B, 
+20 amp
+$1/ft
+Chest fridge or freezer multiwire circuit
+
+10-2 ga NM-B
+30 amp
+$2/ft
+
+Breaker Box 3 - Finalization
+125A/24 125A 20 125A 30 200A Eaton 20 200A Homeline Plug-On Neutral
+15 spaces required on Leviton
+13 breakers total.
+
+20 A GFCI at outlet for 2 bathrooms - lights, fan, outlets must be on a separate circuit.
+Kitchen Lights
+Living Room
+Bathroom 1&2 GFCI
+Heat Pump 30A 240
+Induction Cooktop 30A 240
+Bedroom 1 & 2
+10/2 wire 
+20 A. Includes deck outlet and light. Incudes 2nd fl  bath light + fan. Use GFCI for deck.
+20A. Run porch + closet lights. Includes bath light + fan, + GFCI outdoor outlets (F, B, S) .
+Dishwasher
+20A. Requires 15A dedicated circuit, but we use 20A for possibility of adding a sink disposal. GFCI @outlet
+
+ Kitchen Small Appliance 1  .        
+Requires 2 20A dedicated circuits for small appliances. 12/2 for each. Includes microwave. GFCI at outlets. 
+Kitchen Small Appliance 2
+15A dedicated circuit. 14/2.
+Water Heater
+15A. Bosch Minitank Heater. Dedicated. GFCI at outlet  
+Washer/Dryer
+20A. Dedicated. GFCI at outlet 
+Chest Freezer
+10/3 wire. 240V appliances don’t need AFCI. Needs GFCI if within 6’ of sink. Ours is within 6’. All 120V cooktops need AFCI.
+Refrigerator
+15A Dedicated.
+15A Dedicated.
+Note that GFCI outlet is $8, so it helps to use outlets instead of breakers because combo AFCI/GFCI breakers are $84. Combo is $40 more than AFCI only.
+AFCI
+AFCI
+AFCI
+AFCI
+AFCI
+Normal breaker
+AFCI
+AFCI
+AFCI
+GFCI
+GFCI
+Totals:
+20A AFCI - 2 Kitchen small app, Dishwasher, Washer/Dryer, Living, Bed - 6
+15A AFCI - Kitchen Lights, Fridge, Freezer, Water heater - 4
+30A GFCI - Heat Pump + Cooktop - 2
+20A regular - Bathroom - 1
+$618 for breakers
+ 
+
+AFCI
+AFCI
+laun
+
+Breaker Box 2 - Superwasher Version 
+125A/24 125A 20 125A 30 200A Eaton 20 200A Homeline Plug-On Neutral
+15 spaces required on Leviton
+13 breakers total.
+
+20 A GFCI for 2 bathrooms - lights, fan, outlets must be on a separate circuit.
+Kitchen Lights
+Living Room
+Bathroom 1&2 GFCI
+Heat Pump 30A 240
+Induction Cooktop 30A 240
+Bedroom 1 & 2
+10/2 wire 
+20 A. Includes deck outlet and light. Incudes 2nd fl  bath light + fan.
+20A. Run porch + closet lights. Includes bath light + fan, + outdoor outlets.
+Dishwasher
+20A. Requires 15A dedicated circuit, but we use 20A for possibility of adding a sink disposal.
+
+ Kitchen Small Appliance 1  .        
+Requires 2 20A dedicated circuits for small appliances. 12/2 for each. Includes microwave.
+Kitchen Small Appliance 2
+15A dedicated circuit. 14/2.
+Water Heater
+15 A. Bosch Minitank Heater. Dedicated. 
+Washer/Dryer
+20A. Dedicated. 
+Note that exterior outlets don’t need their own breaker.
+Chest Freezer
+10/3 wire. 240V appliances don’t need AFCI. Needs GFCI if within 6’ of sink. Ours is within 6’. All 120V cooktops need AFCI.
+Refrigerator
+15A Dedicated.
+15A Dedicated.
+AFCI/GFCI/ no requirements are shown.
+AFCI
+AFCI/GFCI
+AFCI/GFCI
+AFCI/GFCI
+AFCI/GFCI
+GFCI
+AFCI
+AFCI
+AFCI
+GFCI
+GFCI
+Totals:
+20A Combo - 2 Kitchen small app, Dishwasher, Washer/Dryer - 4
+20A AFCI - Living, Bedroom - 2
+15A AFCI - Kitchen Lights, Fridge, Freezer - 3
+
+15A Combo - Water Heater - 1
+30A GFCI - Heat Pump + Cooktop - 2
+20A GFCI - Bathroom - 1 
+
+AFCI
+AFCI/GFCI
+laun
+
+Breaker Box 2 - More Efficient Wiring Version 
+125A/24 125A 20 125A 30 200A Eaton 20 200A Homeline Plug-On Neutral
+17 spaces required
+20 A. Lights, fan, outlets.
+Kitchen Lights
+Living Room
+Bathroom 1&2 GFCI
+Heat Pump 30A 240
+Induction Cooktop 30A 240
+Dryer 30A 240
+Bedroom 1 & 2
+10/3 wire 
+10/2 wire 
+20 A. Includes deck outlet and light. Incudes 2nd fl  bath light + fan.
+Run porch + closet lights. Includes bath light + fan, + outdoor outlets.
+Dishwasher
+Requires 15A dedicated circuit, but we use 12/2 for possibility of adding a sink disposal.
+
+ Kitchen Small Appliance 1  .        
+Requires 2 20A dedicated circuits for small appliances. 12/2 for each. Includes microwave.
+Kitchen Small Appliance 2
+15A dedicated circuit. 14/2.
+Water Heater
+Bosch Minitank Heater. 14/2 wire. Dedicated. 
+Washer
+20A. Dedicated. 
+Note that exterior outlets don’t need their own breaker.
+Chest Freezer
+10/3 wire. 240V appliances don’t need AFCI. Needs GFCI if within 6’ of sink. Ours is within 6’. All 120V cooktops need AFCI.
+Refrigerator
+15A Dedicated.
+15A Dedicated.
+AFCI/GFCI/ no requirements are shown.
+AFCI
+AFCI
+AFCI/GFCI
+AFCI/GFCI
+AFCI/GFCI
+AFCI/GFCI
+GFCI
+AFCI
+AFCI
+AFCI
+AFCI/GFCI
+GFCI
+GFCI
+GFCI
+laun
+
+NEC 2020 Updates for GFCI/AFCI
+
+GFCI is extended for 240V protection from 2020 onwards?
+laun
+
+Breaker Box 
+125A/24 125A 20 125A 30
+20 spaces required
+20 A. Lights, fan, outlets.
+Kitchen Lights
+Living Room
+Bathroom 1
+Bathroom 2
+Heat Pump 30A 240
+Induction Cooktop 30A 240
+Dryer 30A 240
+Bedroom 1
+Bedroom 2
+10/3 wire 
+10/2 wire 
+Includes carport interior lights and exterior lights. 12/2 wire.
+20 A. Same as first floor.
+15 A. Includes fan for heating/cooling.
+Front, Back, Carport Exterior 20A
+Run porch light, closet light, off wherever is convenient.
+Dishwasher
+Requires 15A dedicated circuit. 14/2.
+Chest Freezer
+Kitchen Small Appliance 1
+Requires 2 20A dedicated circuits for small appliances. 12/2 for each.
+Kitchen Small Appliance 2
+Dedicated 15A dedicated circuit. 14/2.
+15 A. Includes fan for heating/cooling. Run Deck light and exterior outlet.
+Water Heater
+14/2 wire. Dedicated.
+Bosch Minitank. 
+Washer
+10/3 wire. Dedicated. 
+Microwave
+Requires 20A dedicated circuit. But small ones can be on Small Appliance circuit. 10/2
+Note that exterior outlets don’t need their own breaker.
+Refrigerator
+10/3 wire 
+20A Dedicated.
+20A Dedicated.
+Can’t find 240 PoN breaker. May need to use pigtail one?
+laun
+
+Outlets Required
+Electrical File + Plumbing File
+
+Any wall 2’ or more requires at least one receptacle (code)
+Outlet required on this wall
+Outlet required on this wall
+laun
+
+Efficient Wiring
+
+Is is useful to connect the bathroom 20A GFCI - and extend this protection to upper bathroom. This saves running a separate 20A dedicated wire to the 2nd bathroom, and saves using a second GFCI outlet as the first GFCI can protect downstream outlet.
+laun
+
+Before
+Panel Fastening
+
+Instruction booklet
+Nail set: standard + spring loaded, including for taking door hinges off
+
+Bath Fan Location
+
+Location rationale: when we had the washer vent prior to July 2022 versions, we ran the ventpipe in the utility double wall.
+We put the Bath Fan above the tub. 
+Looks good, but in practice:
+There is no way to install the fan using its designated mounting procedure because the mounting screws are inside the wall
+The only way to mount the fan is from behind, which means that a panel would have to remain off behind the fan (exterior wall panel)
+This is doable, but requires taking off an exterior panel - more work
+Simpler solution: mount fan in the cavity double wall! This is possible because we removed the dryer vent - by using a condensing washer/dryer - which does not require a vent. Ventless design is a major simplification in the mechanical systems, and about $600 savings in electrical/vent materials and labor.
+In the cavity double wall, the back of the vent is readily accessible in the rough-in phase where no wall panels are mounted yet.
+Bath Fan - move it over to where dryer vent was 
+Dryer Vent
+Bath Vent Cap 3” pipe
+
+1st Floor Bath  Fan
+
+82.25 up from foundation at bottom of vent?
+Actual distance from floor - SEH 2 - 92”
+laun
+
+1st Floor Bath  Fan
+
+Procedure: 
+Remove fan motor plate from box
+Remove wiring compartment by pulling straight up. Attach one 2-slot Wago 221-412 connector to each wire end 
+Send Wago connectors through hole, replace the wiring compartment. This allows the wires to be wired from the outside.
+Mount the fan as needed
+Mount on framing, determine vent location
+Drill vent hole and attach to vent fan box
+With fan located, mark fan grate location in panel above bath tub (outside of fan box, give it ¼” play on each side)
+Remove fan box and cut out the square hole in panel above tub - for the fan grate
+Remount fan, starting with vent and hose clamp, and screw down to frame
+Mount grate on other side to verify. Take off later for painting.
+Tab
+Pry with screwdriver next to tab from inside the housing to remove fan panel from inside housing
+1
+2
+3
+4
+5” hole with hole saw - allows 2” up or down adjust, Outside hole is 3.5”
+Hose clamp
+Vent with louvres
+Final location at bottom of vent  87” from floor, adjusted vent 1.25” up to match siding
+Square cutout, ⅜” corner holes + jigsaw. Moved vent out of way  to cut
+Blocking above and below fan, so beadboard can be stiffened on shower side with screws
+2 screws on base, so stiffened back of fan box with 2x4 to eliminate vibration
+3 wires with Wago connectors stick out back, ready for wiring. Wires must be exposed by opening up wire compartment unless they can be hooked and pulled outsie
+laun
+
+Bath Vent Goes Right into Pipe Included with vent cap
+
+No extra duct needed - cap comes with pipe
+
+2nd Floor Bath  Fan
+
+82.25 up from floor
+laun
+
+Final Build Procedure
+
+If no adjustment in height , vent cap may not match the siding ridges. Need up to +/- 1” adjust, which is done easily with a small stub of flex vent tube. Ideal would be a sealable grate insert for inside of 3” pipe. The advantage is that wherever it comes out of PVC - it can be sealed. And, it can be mounted without going outside. Outside caulking is still needed. It can possibly be hole sawed with 3” hole saw from the inside.
+Interior tub panel
+Fan cutout i sheet
+Cutout on side panel clamped with plate proectors 
+laun
+
+Fan
+Order Link
+
+
+laun
+
+Fan
+
+
+laun
+
+Second Story Floor Area - For Flooring
+
+210 SF area of south room, bathroom, top landing
+Not counting 11 sf double wall
+13 sf bathtub
+Without bathroom - -45 = 166.5 sf
+43.5 sf - area of bathroom. 
+laun
+
+Breaker Box
+Need 125A
+Wire must match or exceed circuit breaker capacity.
+
+Plug on neutral box- easier connection. Snap in breakers, prewire them. Wires go to terminals, not breakers.
+Combination GFCI/AFCI breakers exist
+Square D breaker - $30 AFCI 15A
+Square D AFCI 20A - $40
+Murray - not afci - Siemens equivalent - $9 bolt-on (not plug-on)
+Square D 30A 240 Plug On $13
+Eaton 20A Combo AFCI/GFCI $50
+GE Plug-in with pigtail $50
+Square D Combo 15 or 20A  $54 
+Square D QO 15A $44 in 9 pack plug-on
+Square D QO 20A $49 in 9 pack plug-on
+20A combo $40 plug-on in 10-pack
+Square D Homeline Dual Purpose 15A/20A AFCI/GFCI also exist at similar prices
+Exterior disconnect is required. This is ok.
+Square D - Sub-panel can come from here if we expand electrical.
+This is a feed-through lug
+Living Room 20A
+10/3 multiwire with water heater
+Bathroom 3 GFCI 20A
+Heat Pump 2 - 30A 240
+10/3
+Bedroom 3 & 4
+12/3 multiwire with bathroom
+Water Heater 20A
+No way to feed through for a subpanel
+This is a plug-on neutral panel
+Expansion needs for 2000 SF house. Suggested: run more wires via utility channel or exterior conduit at base of house, minimum of /3 wire times 3.
+Snap breaker in, then connect wires to the terminals on breaker panel, not on the breaker 
+Leviton is proud to bring the Load Center into the 21st century with a focus on improved safety and ease of installation. Thanks to its revolutionary design, all hot and neutral wires terminate at custom lugs in the panel, rather than at the circuit breaker*, which allows the entire panel to be wired at rough-in. Branch circuit breakers are simply plugged-in at final installation, increasing jobsite efficiency. Outdoor Load Centers are manufactured with a weather-resistant enclosure and a solid cover designed to withstand the elements. Available in a variety of sizes and configurations, Leviton offers a complete portfolio of Load Centers to meet the needs of any job.
+laun
+
+Brands of Breakers
+Wire must match or exceed circuit breaker capacity.
+
+Siemens makes 30A plug on-neutral GFCI 240v 1 pole - $40 Siemens QPF2N. And QPF2 is not plug-on neutral.You can tie 2 single pole breakers together. Instructions for tying together
+Schneider Electric - Does Square D make 30A GFCI plug-on neutral breakers? The video (left) shows only 15 and20A 30A don’t come in the plug-on neutral form and cost more - $120
+We need 3 GFCI 30A 240 breakers.
+Eaton 
+Square D plug on neutral Homeline breakers
+Tandem breaker (2 circuits, one breaker box slot) AKA split, double, or twin. The only caution is - make sure the box can handle the added load and that the 2 sides of the breaker panel are balanced.
+Leviton PoN Pre-Wireable Breakers:
+laun
+
+Load Centers vs Combination Service-Entrance Device (CSED)
+Design is for the most efficient install: with integrated meter, external disconnect, breaker slots, plug-on neutral (PoN) design - 
+2x-3x faster installation than separate meter socket non-PoN design.
+Panelboard vs Load Center - Panelboard is more advanced - it accommodates bolt on and plug-on breakers.
+Plug-on Neutral is not the same as plug-on breakers. Plug-on Neutral (PoN) is a specific type of plug-on breaker. Plug-on neutral breakers will not work on standard plug-on because these breakers don’w have a means to connect to the neutral other than plugging one end onto a neutral bar. Pigtail breakers, however, can install on both plug-on and plug-on neutral panel types - though the pigtail must be connected in both cases because the plug-on neutral bar is not used.
+CSEDs- Integrate meter and disconnect.  Schneider electric makes them, Eaton.
+Some CSEDs are solar-ready. What makes for a solar ready CSED? Essentially, 2 inputs (solar, regular) and clear markings for which is which.
+Transfer switch - can we use a generator transfer switch? Wiring a manual transfer switch for a generator. These are about $300-400 for 10 spaces. A manual (handle) transfer switch should be able to switch under full load. In Seed Eco-Home, this will rarely be the case (cooking and clothes dryer, and all other loads being on. From grid to solar - all loads can in principle be on. From solar to grid - never - because we only have 6 kW solar and 100A switch is 24kW. There are $40 rotary switches at 125A?, but they disrupt power. This video lays out 3 options: lever switch, a lockout switch, and a subpanel is recommended as a low-cost option. 
+Concept of subpanel: feed in grid from main panel and solar power. Rocker lockout allows you to switch between solar and grid. Main panel feeds subpanel with a 60A 2-pole breaker, and subpanel has rocker lockout between 60A 2-pole of grid and 30A 2-pole of solar. The subpanel contains all loads you want to run off-grid (but these can also run on grid). For our case, we put all loads on subpanel, and use a 125A breaker on main panel - and shift between the 125A ($60) grid and 30A home on the subpanel.
+Must be - Outdoor (rainproof) NEMA 3R
+Some are rated only for overhead service entrance like this one 
+Make sure it’s PoN - plug-on neutral type
+Has built in power meter socket location (CSED)
+Must be 125A minimum. We need 110A with 30A 240 dryer, but with combo washer/dryer we go down to 80 so 100A is ok. 
+Must have 19 minimum circuit spaces
+Meter Mains vs All-in-One entrances. 
+Main Lug panels don’t have main disconnect - don’t use main lug
+Main Lug panels are typically sub-panels
+Utility requirements must be specified:
+Does your local Utility require Ring Type or Ringless Type?
+Does your local Utility require a Bypass on the meter and if yes, what type of bypass(Slider type, Manual, Test Block, Horn or Lever type)? 
+Does the device need to be Main Lug or Main Breaker (Main lug means there is NO Main disconnect and the device is designed for the NEC 'Six Service Disconnect Rule'.
+4) Does the device need to be a Meter Main or All-In-One?
+     A) Meter Main device contains only provisions for 1 up to 6 service disconnects.
+     B) All-In-One device contains an integrated load center, if integrated load center, how many full 1-pole spaces are required? (For example: 20 full spaces with no tandem breakers or 20 spaces, 40 circuits by using tandem breakers).
+    Note: a Tandem breaker is one that requires One Full Pole Space, but contains Two separate circuits.
+5) Does your local Utility require the device to be Overhead or Undergound feed?
+6) What maximum amperage rating of the device does the application require (for example, 100amp, 125amp, 200amp, 225amp or 400amp)
+7) Does the device need to be Surface Mount (means it mounts surface on a wall) or Semi-Flush Mount (means that it mounts partially in a wall and partially out)
+8) Will a Plug-On Neutral Arc Fault Breaker load center be required? 
+
+Not plug-on neutral
+laun
+
+Combo Service Entrance Device (CSED) Choice
+How to Select a CSED
+Schneider Catalog
+Mounts on surface of a wall. That’s the simplest for us - no wall cutouts.
+Plug-on-Neutral
+Same box for different feeds
+More integrated
+Ring vs ringless - ring you can’t get your hand energized; ringless - bc it’s open, you can see if you dropped a wrench in there. East coast uses ringless. West is ring. Horn vs lever bypass - horn is typical in residential. Ringless horn bypass is common in Menards territory.
+QO vs Homeline
+Surface vs flush. If flush- it’s a loss of insulation for exterior mounting 
+Panelboard vs load center
+Super-efficient option with superwasher suffices on 100-125A. Once large or inefficient loads are used, would need more. Current superefficient design is 80A for 1000 sf. If use 125A box, we have 45A of power for expansion.
+Conclusion: 
+X-QC816F125PS
+Depends on utility
+Minimum breakers
+
+Options:
+SC2040M200PS $214
+SC3042M200PS $455
+Key to home expansion: can feed all power through to a subpanel. In our case, we can use more breakers (M with 2040) or feed-through (F). Subfeed vs feed-thru lugs. Feed through and subpanel breaker are 2 options for going downstream. Subpanel breaker is simplest on parts count.
+
+laun
+
+Siemens
+How to Select a CSED
+Siemens 2040 - yes for CSED, no for PoN
+Eaton
+This design appears to be a different PoN scheme where you still connect wires to the breakers? Doesn’t appear to come in all-in-one (CSED) form. 
+Leviton
+PoN CSED w/ Prewire!
+30A or 20A GFCI breaker - $65 and 58
+20A breaker
+laun
+
+Dishwasher Installation - Practice
+Source doc 
+Dishwasher manual - Key Tasks
+Feed cord through as in manual p12, plug in to wall outlet (this allows easy replacement of dishwasher in the future)
+Dimensions - 33.5 tall - so adjustment legs must be extended as in manual p14
+Manual p7 shows that wire is on RHS of washer, water connection is on LHS of washer looking at the washer
+Put connections on the side, not behind?
+Behind would mean no need to drill through cabinets
+Dishwasher hardwire vs plug
+Put recessed outlet  with power cord directly behind dishwasher, on dedicated breaker. Avoids having to drill through or cut through cabinets for wall outlet in adjacent cabinets
+Water supply inlet hole
+Water return line to sink
+Recessed Outlet
+For now: plug under sink. That way if someone wants to add a garbage disposal, they can.
+
+Dishwasher Installation - Practice - 2
+Source doc 
+Considerations: plug behind washer is acceptable, ‘see it all the time’
+Jim sez:
+‘Two things about a dishwasher. 1 must be gfci protected and 2. Must have a disconnect or lockout. The easiest way to meet both requirements is for the dishwasher disconnect to be a cord plugged into a gfci receptacle (210.8(D)kitchen dishwasher branch circuit) under the sink and not behind the dishwasher. The cord pigtail can be routed with the water and drain line that already goes to the sink for connections.
+Building Code Forum sez:
+‘Yes, the electrician can install the receptacle; according to the code; behind the dishwasher. It's just going to take a little longer to get through all the inspections and final the house.’
+“In case of fear of electric shock, most people can locate the breaker box and turn the power off to the dishwasher.It is not only code compliant. It is generally accepted practice.
+One way is: GFCI receptacle behind dishwasher. Padlock on the breaker box after disconnecting the breaker - NEC 422.31(B). Disconnecting means - 430.109 - breaker ok. Also: 110.25 - Lockable disconnecting means.
+
+Dishwasher Installation - Theory
+Source doc 
+Dishwasher manual
+Needs flexible braided water supply line.
+Fasten dishwasher discharge to underside of counter for proper drainage per 802.1.6
+DFU of sink + dishwasher = 4. 1.5” pipe can do only 3 dfu, so we would need 2”, except codes call for 1.5” for the kitchen sink with dishwasher 
+
+Note - Menards site has links to all supporting documents. Discharge is 1”
+With a dishwasher - we also have a dishwasher tee
+Here we show p-trap going to the side for easy disassembly - but it is fine to go straight back to save space under sink.
+We can easily drop the p-trap lower, so we can locate the drain pipe in the utility channel. Otherwise there are 2 sheathing penetrations: suppy and drain
+(We must go back to version with lower drain pipe)
+3-3-2” wye 
+
+Cabinets
+
+Order
+laun
+
+Cabinet Wiring
+
+Channel cannot be behind cabinets because that does not fit the inspection schedule
+Exposed walls (not sheathed) are present for rough inspection 
+There would be no way to install sheathing if electrical is there, unless the sheathing be broken into multiple parts (above and below cabinet surface)
+Transition to the utility channel can be complicated
+Thus, the solution is sending wires up to cabinet level 
+Freezer + Fridge  ampacity - 7 cu ft
+36” long
+Similar fridge says 15 or 20A outlet
+Similar larger freezer-to-fridge - 15 or 20A per install manual
+Low cabinet at SE corner of Rosebud
+Water heater
+LED strip
+LED strip
+Dish washer outlet
+ 
+Fridge + Freezer Outlets -
+2 dedicated 15A
+Utility channel must be removed in CAD
+laun
+
+Start with Breaker Box which is reflective of a minimum set of breakers required for the Seed Eco-Home.
+Design Circuits using Floor Plan as the top view of 1st Floor Framing.
+Lay outlets every 12 feet, and within 6’ of all doors - at the Wall Outlet Layer
+4” above  Bottom of Beadboard (z=17.125”)
+For Kitchen cabinets, follow 2’ cord rule
+For bathroom, nee
+Add light switches at the Switch Layer:
+Every room has a switch for lights. 
+Outside lights: deck, porch, carport
+Under Stair Closet can be a pull-cord
+Stairway must have 3-way switch
+Add lights:
+2nd story bath - 2 lights above mirrors at 80”
+2nd bath - ceiling light in crosswise channel, 1x12
+1st bath - as in Electrical CAD, sides of mirrors
+1st bath - full between joists, hiding plumbing
+Outlet inside cabinets above kitchen counters - 3 strips
+Bedroom sconces - on far channel of adjacent wall module at 72” high
+First floor, as in CAD for the XY location 
+Carport - with pan box between joists all way across
+Add 240V devices
+OSE Electrical Design Guide in a Nutshell
+
+1
+2
+laun
+
+Electrical Boxes - Beadboard + Electric Box Detail Method
+Design Doc
+
+Select First Floor Bottom of Beadboard sketch layer in file
+All lines are  the beadboard next to relevant walls, all starting a the same location of z= 13.125”
+Note corner detail must account for ⅜” thickness of beadboard
+Make beadboard ‘long’ on the 32’ side of house
+Draw up all the individual beadboards in separate sketches - so that each beadboard can be modified for its corresponding cuts - outlets, partial pieces, etc.
+Use convention just like 1-24 for wall modules
+Note that because of the slowness of manipulating 24 sketches at once, we want to build out sketches starting at the simple locational template without interfaces between adjacent items
+Beadboard exceptions:
+When we need a clean edge, we start with starting edge of beadboard and go to the left outside (left arrow), and to the right inside (right arrow) - of stairway wall edge
+Must account for ⅜” thickness of beadboard
+laun
+
+Utility Channel Around Main Door
+Notes
+Notes
+Breaker Box
+Transfer Switch
+Power Meter Socket with Meter
+Ground Rod
+How does this fit to door?
+
+Key Interface Design Marker: Bottom of Beadboard
+Or: how do we select a location that determines locations of other details in the simplest way?
+First Floor - Bottom of Beadboard is most deterministic
+
+
+First Floor - Bottom of Beadboard Determines:
+Top of 9 foot module - 96” up
+Wall Module Frame - 5.5” or 3.5” thick
+Flat blocking - Midpoint of 2x4 
+Flat Cover Beadboard (⅜” thick)
+Utility Channel Upper Lath (¾” thick 1x2)
+Utility Channel Cover Beadboard
+Baseboard trim (raised if Finish Floor)
+Finish Floor (¼” thick)
+Top of beadboard (for 9’ walls)
+Joist Cover Beadboard
+Top Trim (¾” thick 1x4)
+Utility Channel Lower Lath (¾” thick 1x4)
+Channel trim (½”x1-¼”)
+Electrical box (2x3”)
+96” to top 
+of module
+Flat Blocking
+Frame - 9’
+1
+Flat Cover Bead-
+Board
+2
+3
+4
+Utility Channel Upper Lath
+5
+Utility
+Channel Cover Bead-
+Board
+6
+Base-
+Board
+Trim
+Floor
+                     Finish Floor
+7
+8
+9
+10
+Top Plate Assembly
+Joist Cover 
+Beadboard
+Top Trim
+11
+Utility ChannelLower Lath
+12
+13
+Channel Trim
+⅜”
+¾”
+1-⅛”
+1-⅝”
+1-⅞”
+13.125”
+
+Note this is
+Z direction
+laun
+
+Second Floor - 8’ Tall
+
+Second Floor - Bottom of Beadboard Determines:
+Top of 9 foot module - 96” up
+Wall Module Frame - 5.5” or 3.5” thick
+Flat blocking - Midpoint of 2x4 
+Flat Cover Beadboard (⅜” thick)
+Utility Channel Upper Lath (¾” thick 1x2)
+Utility Channel Cover Beadboard
+Baseboard trim (raised if Finish Floor)
+Finish Floor (¼” thick)
+Top of beadboard (for 9’ walls)
+(not present - beadboard always goes all way to top) (but in case of 9’ wall modules on 2nd floor - utility channel is 2.5” higher (4”-1.5” no bottom plate))
+Top Trim (¾” thick 1x4)
+Utility Channel Lower Lath (¾” thick 1x4)
+Channel trim (½”x1-¼”)
+Electrical box (2x3”)
+<96” to top 
+of module
+Flat Blocking
+Frame - 8’
+1
+Flat Cover Bead-
+Board
+2
+3
+4
+Utility Channel Upper Lath
+5
+Utility
+Channel Cover Bead-
+Board
+6
+Base-
+Board
+Trim
+Floor
+                     Finish Floor
+7
+8
+9
+Top Plate Assembly
+Top Trim
+11
+Utility ChannelLower Lath
+12
+13
+Channel Trim
+-⅜” lower than top plate assembly;
+slanted
+Front is just top plate
+Back is riser
+Sides are stepped
+Interior is triangles
+-⅜” lower than top plate assembly;
+sloped
+Electrical Box Location
+laun
+
+Interface Design Method of Generating CAD
+
+Use multiple sketches and extrude them.
+laun
+
+Top Plate Build Cheatsheets
+Design Doc
+
+Why 5’6”?
+laun
+
+Corrections
+
+Lengthen stairway short wall section by 1.5”, including plywood. Keep same stud spacing (always laying left to right)
+Lengthen stairway short wall section by 1.5”, including plywood.
+Except on right side here, where we lay there first 
+Note that offset plywood means a small gap on NW wall - this is correct.
+Sill plate by carport door (and front door) is too short in CM foundation file
+Upward turn in bathroom plumbing must be added so trap is above floor of cabinet.
+Bathroom file (detailed) is not positionally correct. Only the final Electrical file is PC.
+Elbow bend - needs to rise above base of cabinet.
+1” gap needs
+laun
+
+Exterior Plywood on Short Side Matches Framing
+Door is offset in frame. CAD.
+Need to remove upper blocking (update from T1-11)
+And flatten bottom blocking and make it uniform
+laun
+
+Carport Door 2
+Door is offset in frame. CAD.
+Beadboard is also offset
+Exterior plywood is also offset.
+laun
+
+Carport Door
+CAD - BOM - Build
+Note that door sits on top of sill plate
+Needed for closure of channel
+Fix inset of sill plate
+Flange inset
+Flange outset
+Edge needed for inset flange
+Door rough opening is 38.25”, but sill is 39. Fix it.
+laun
+
+Utility Channel and Beadboard Interface Design Guide
+
+Types of Channel - but more specifically: how to address a horizontal boundary between beadboard sheets.
+First Floor
+Electrical
+First Floor
+Flat (no elect.)
+1. First Floor
+Plumbing
+First Floor
+Double-sided Interior
+First Floor
+Single-sided Interior
+First Floor Plumbing - Utility Channel serves to house the plumbing instead of electrical. This is the first floor only. 13-⅛” corresponds to beadboard ending on top of 9’ panel. 1.5” is added from sill plate.   CAD. This is same channel height as exterior walls.
+1. Second Floor
+Electrical
+Second Floor
+Flat (no elect.)
+Second Floor
+Bathroom
+First Floor
+Double-sided Interior
+First Floor
+Single-sided Interior
+First Floor
+Doors
+First Floor
+Single-sided Interior
+Raised.
+2nd Floor Electrical. CAD. 9.5” tall. 11” to top of blocking. 12” to electrical box.
+Blocking should be wider to accommodate the flat adjacent section.
+
+Flat Channel Design Guide
+
+First Floor
+Flat (no elect.)
+Use case: bathroom exterior wall, behind tub, or staircase, or under-staircase closet - where no electric channel is found.
+Useful to have flat blocking- which supports both the beadboard and the channel lath. CAD.
+Second Floor
+Flat (no elect.)
+Flat Blocking
+Beadboard
+Upper Lath
+(1x2)
+This is the channel detail. It has vertical 2x4 blocking. For flat channel (no electrical) - the vertical blocking allows us to attach the bottom section of beadboard.
+Case with electrical. When there is no electrical, Lath and 1x4 Lumber are removed and beadboard cover is flat against framing
+½”x2 trim
+Lower Lath
+(1x4 lumber)
+Beadboard
+Cover
+
+2 Main Types of Channel: Flat and Wired (2nd Floor)
+
+
+FreeCAD Download 
+Utility Channel Concept
+Wired
+Flat
+laun
+
+Door Utility Channel
+
+Note that door utility channel for carport door goes only to frame of wall 
+But utility channel of double door goes into the door framing. (bc door frame is inset)
+laun
+
+Utility Channel
+Door Utility Channel goes in ¾”
+1.25”
+⅜”
+Sticks out 1-⅝” from wall frame
+Sticks out 1-⅞” from wall frame
+Sticks out 1-⅛” from wall frame
+Outer Flange goes out ⅜” further into interior space  than inner flange
+laun
+
+Note that in cases of fit under ceiling - we frame to the ceiling and then infill. 
+This framing member is inserted, then other ones are filled in below.
+Note that this leads to a generalization:
+
+Exterior wall top plates are put on top of modules
+Interior wall top plates are attached to ceiling joists, with the intermediary of a ⅜” spacer, which allows for the ceiling beadboard to be inserted later. Then the rest of wall  is filled in going down.
+Top Plates: Exterior vs Interior
+
+Note also that interior wall top plates -  these must be installed after the ground floor ceiling joists are installed. These would be fit in tightly, ideally before joists are loaded down too much in case the top plates have a hard time fitting.
+
+If fit is difficult, can use a circular saw as ‘sander’. Or use belt sander with large grit paper.
+laun
+
+Note that 2 sides of laundry closet are offset by ¾” vertically. This is an artifact of top detail
+Note ⅜” gaps in 3 places
+Laundry Closet Detail
+Reduce top laundry structure cap to 1.5” from current 2.25” (replace 2x4 framing with 1x4 framing)
+Modified:
+laun
+
+Laundry Trim Detail
+1x6
+1x4
+1x4
+1x4
+Note we may need to fill in small gap.
+This here is an inaccuracy. Should be even with 2x4.
+laun
+
+Laundry Trim Design
+This must match other walls and is correct here
+It is 1.5” below the top, not to the top as in the last version.
+Note that the top cover is attached directly to floor joists above (not shown) 
+Modified - recess the siding so it ends flush with wall surface, and can be trimmed easily at the end.
+Sink
+Top Plate
+Top Cover
+Modified
+laun
+
+Laundry Closet
+Note that framing on the back wall must be moved 0.3” because pipe hits stud
+That can be accomplished by notching out the stud by this much or squeezing the pipe slightly
+See exact dimensions
+81” to bottom of vent, so vent is above the dryer
+Small dryer option - top of dryer is 83”
+Washer is 42” to top, make sure there is 17” for lid to open
+This is Plumbing 14c - with ledge for small dryers on top.
+Stairs need to be narrowed. 42.5” now, but plywood needs to be put on the inside of  wall
+
+81”
+laun
+
+Master Interface Design Guide - Layers
+Structure Layer
+Channel Layer
+Trim Layer
+Skin Layer
+Exterior
+Interior Beadboard
+Ceiling
+Baseboard
+Wireless Channel
+Upper Lath
+Lower Lath
+Wiring
+Foundation
+Sill Plate
+Walls 1
+Top Plate
+Joists
+Joists
+Subfloor
+2nd Floor Wall
+Top Plate
+Joists
+Roof Riser
+¾” OSB
+Foam Insulation
+Insulation Box
+EPDM
+House Wrap
+Siding
+Trim
+Channel Cover
+Junction Box
+Outlet
+Switch
+1st Floor Ceiling Closures
+First Floor
+Second Floor
+Wireless Channel Cover
+laun
+
+ Master Interface Design Guide: Create Patterns in FreeCAD
+Top Plate
+Foundation (0, 0, 0) origin at red dot.
+192”x384”
+Sill Plate - z=1.5”. Goes in 5.5” from outside
+Utility Channel Lath
+Framing Layer. 107-⅝”. 
+z=0
+z=1.5
+z=109.125
+Top Plate. 1.5”
+Joists. 11.25”
+Inner Beadboard: x,y=-5.5
+Outer Sheathing: x,y=0 - housewrap, siding, lighting fixtures, trim
+Subfloor. 0.75”
+Floor. 0.25”
+Second Floor Framing
+x,y=-5.5
+Utility Channel Top
+z=13.125
+Upper Lath ends at 13.125”
+Lower Utility Channel Lath
+Upper Utility Channel Lath
+Structure Layer
+Channel Layer
+Trim Layer
+Skin Layer
+Note that z height of a layer  refers to the beginning of that layer 
+Top Trim. 3.5”. Ends at top of top plate, thus extends 2” below top plate layer.
+z=107.125
+laun
+
+Stairs
+Lower Lath
+CAD
+Stair Design Guide
+7-⅜”*14=103.25”
+We have 122-⅞” from first floor to second floor
+122⅞”-6¼” = 116-⅝” - verified in CAD
+There are 15 steps.
+This means 7.775 rise. Ok.
+Stairs need to be narrowed. 42.5” now, but plywood needs to be put on the inside of  wall
+
+Use a stem wall to hide and support remaining stairs.
+Framing goes to nosing -¾”, so that trim ends even with nosing.
+Landing is 37”
+laun
+
+Master Interface Design Guide - Layers Narrative
+Lower Lath
+First Floor Structural Wall: 12’-4.5”
+
+Gap must be built in the sill plate so that sheathing is facilitated 
+
+Length of bathroom (right)
+Wall:
+
+60-¾” (bath + 2 beadboard)
+12” (utility wall)
+⅜” (beadboard)
+25” (countertop)
+
+=98.125”
+
+Thus - length of sill plate for bathroom wall:
+
+98.125”-0.375 = 97 ¾”
+(because ⅜” gap at back wall)
+¼” gap may need to be used there
+
+laun
+
+The Uber Interface Design Guide - SH 3 
+CAD
+Sink
+Layers same as before, except second floor is now 9’ modules instead of 8’ modules. This greatly simplifies the build of the house top, where before we added a facade on top to complete the trellis. Details:
+All layers are identical, 2nd floor walls are 9’ instead of 8’
+No additional facade is used.
+Interior trim detail now follows first floor design more closely, which has 9’ walls.
+laun
+
+First Floor Bathroom -  Tall Wall - How to Sheathe and Trim?
+Part 2
+Break tall module into 2?
+Yes. First section goes up to the height of standard modules - or 107-⅝”, and the second adds to 118-⅜”.  
+118.375−107.625=k10.75
+These match other walls, and sit on a sill plate.  
+These also match the laundry framing, sheathing, trim pattern.
+Sink
+Top Plate
+Vertical is longer than 9’
+Height up to here is 107.625
+Door and wall module
+
+First Floor Bathroom - Wall - How to Sheathe and Trim?
+CAD Door. CAD Wall.
+Where do we put the beadboard?
+Note module is taller than 8’
+Note height is taller than normal 8’ wall module
+Thus, would potentially use 3 strips of beadboard.
+Requirement:
+Match the rest of house for baseboard trim
+Match the upper trim near ceiling
+Trim there is 1x4 by the under-stair closet
+Trim goes up to joists.
+Beadboard goes up to top plate.
+To match side walls, beadboard would need to end  here and beadboard would match pattern on inside of exterior walls
+Sink
+Bathroom Door
+Top Plate
+Trim
+Vertical is longer than 9’
+
+Fitting Modules Under Ceiling
+CAD 
+General strategy is to attach blocking to ceiling, such as laundry ceiling to ceiling joists
+Then, beadboard attaches to the blocking to attach to ceiling
+Sink
+Laundry 
+
+Module Design Guide - Tall First Floor Modules
+(1st Floor Bathroom Door. )
+To top of floor joists. That is the height limit of interior wall modules - to right under the subfloor.
+121-⅞”
+Need a sill plate - to align walls better, concrete nailed to foundation
+Leave space for a 2x on top - this will be the top anchor for the module
+Thus, make the module end up 2” below the subfloor so we make sure it fits
+Numbers: 121.875 - 1.5 (sill plate) - 2 = 118.375”
+118.375” tall without sill plate
+Add a 2x4 to ceiling for attachment
+Use 2-¼” screws
+CAD
+
+Most codes require 30” to next fixture. We barely make it here
+We need to be 15” from either side of toilet
+CAD - plumbing 29
+Where sink ends, after fitting toilet, determines location of right wall
+Toilet
+Sink
+
+Door finish opening is 36x80-¾. Installation Instructions.
+We have 42.5” frame-to-frame
+And 109-⅛” vertical.
+Sweet Home. - "SH2 - Interior Understairs Door"
+
+First Floor Upper Trim 1x4
+Baseboard Trim
+1x4
+Too Long. Requires 3 pieces of Beadboard 1x4
+Inside closet
+
+Caulk edges.
+Or use caulk strip.
+Upper Trim Design Guide
+
+Miter this
+CAD
+Baseboard and trim is even with front trim of door 
+Trim around and inside of door is 1x6 so it hides everything, not like the former 1x4 trim
+
+For stairway beadboard, there must be blocking on the staircase side, under trim
+
+Note: model does not have ceiling beadboard
+
+CAD Finishing Details
+
+The trim ends at end of first step.
+See stair design guide
+
+CAD is not as-built - built stairway frame goes all the way to left edge of joist.
+Door finish opening is 36x80-¾. Install.
+
+Note that this is the adjustment panel at 46.5” - so beadboard runs into the hidden door module.
+
+
+Details
+
+Door Width is 38 Inches
+
+Back beadboard goes all way to frame, not to right beadboard
+
+Back wall beadboard is under the ceiling beadboard
+
+Beadboard is ⅜” under ceiling framing to account for ceiling beadboard.
+
+This needs to move down.
+
+Blocking and closure on Bay 1 is different width.
+
+
+Details - Stairway and Door Trim
+
+Bottom Trim 1x6
+Sound staircase area
+
+CAD
+
+Joist by stairway should bisect 2 modules, as joist is in the middle of house. Does it?
+Flange on interior split-jamb doors appears to be 1.75”
+
+
+Light Locations
+Bathroom
+Symmetric around sink. Means second floor is above sink.
+CAD
+Sink
+
+Beadboard Cut Strategy Including Kinetic Switches
+
+Sheet goes furthest to top - stops ⅜” before ceiling joists
+
+CAD Validation + Buildability Checklist
+
+Shower Backing cutout - 30” and 30” - first and second floor
+30”
+30”
+This stud is not on center - slightly less:
+Key number is 31.5”
+Leave this member
+Need this, as dropear mount must remain adjustable
+Exact height of cutout will be different for 2 floors, as they have a 9’ and 8’ floor height, and panel starts at top
+
+
+CAD Validation + Buildability Checklist
+
+Notes: CAD validation means that the CAD is true to reality of parts and practice.
+Doors: verify openings are correct rough dimension. Start a document with all the correct dimensions and installation procedures, including build pictures.
+6 crew leaders handle 7 doors at a time - doable in 2 hours and 4 hours for main door.
+Bathroom walls are directly on top of each other.
+Uniform thickness trim is used
+1x2 furring strips for channel
+1x2 primed trim for ceiling
+1x4 primed trim for baseboard
+Rough-in for interior doors is 83”
+Note - no cripple at end needed because yellow wall is attached solidly to exterior wall (not shown)
+Note - 9.5 inches for the utility channel allows 10 pieces to be cut from an 8’ piece. If 10” tall - it  woul be 9 pieces.
+Tell me what is wrong with this module.
+
+Main Coordinate system - 2nd Floor
+
+Notes: 
+¾” subfloor
+1” = subfloor + finish floor
+11-¼” - joists
+122-⅝” to top of subfloor
+(finish floor goes on top of subfloor)
+18.6” of Vertical Cross Section Detail matches the full house file
+
+Main Coordinate system - 1st Floor
+
+Notes: 
+Top of the concrete slab - front left of the house = (0,0,0) Cartesian coordinate
+For Seed Eco-Home 2 as-built - that is the south-east corner of the house.
+As prescribed by the 8’ beadboard, the Utility Channel on the first floor dictates a 13” utility channel (width of covering beadboard)
+Logic: panel is 107-⅝” (⅜” short of 9’), add 1.5” for sill plate to get 109-⅛”. Which is 1-⅛” more than 9’. Hence the 13-⅛” width of closure.
+It will be 1.5” shorter on the second floor - as there is no sill plate on the second floor.
+The working surface of 2nd floor is:
+1.5” sill plate + 107-⅝” module + 1.5” top plate + 11.25” floor joists + ¾” subfloor plywood.
+This comes out to 122-⅝” height.
+L280 Moulding
+1x2 batten
+Detail TBD
+13-⅛” is the correct width of closure (13” is fine)
+122-⅝” to top of subfloor.
+13.125”
+
+CAD of
+Cross Section 
+Detail
+
+Interior Sheathing And Ceiling Plate Detail - Slanted Roof Version
+
+Items :
+118-⅞” for the Right Bedroom back wall ceiling plate. See Electrical 10 CAD.
+Corner Detail:
+
+Interior Wall Design Guide: Use 4x8 Foot Interior Modules, Respectiing Utility Chann
+
+Principles :
+When joining other walls at 90 degree angles - we design for beadboard remaining as full sheets
+Ie, leave a spacer for sheathing. This spacer is taken out when full sheathing is installed later. Check with AHJ (authority having jurisdiction) for feasibility.
+This applies to the ceiling as well.
+When meeting at right angles, use another stud as needed to make a full connection
+There are exceptions. Module 68-69 do not use a spacer
+This is done explicitly for the purpose of using only 1 beadboard sheet for the front and back of Module 68 - which would be too short if the beadboard reached all the way to the corner here
+Second story - for bottom of electrical box to be at 12”, we end up with 9.5” to the bottom of the blocking. See detailed CAD.
+For the tops - because max space is 5” to ceiling beadboard - only narrow triangles are required as in design doc. When space is <1.5”, no need for ‘studs’
+There is a beadboard spacer under ceiling joists
+The assembly is screwed from below into the roof joists.
+Start walls at location which hits a ceiling joist. Otherwise, can’t anchor top of wall effectively. This spacing is 2-4’. See CAD. The same goes for locating floor joists below - which are also on a 2’ spacing. 
+If there are doors and walkways, minimum is 4’ wide - so that a module fits in between.  Thus, one could envision a max of 8 tiny private bedrooms of 6x8 size. upstairs if this were a max-occupancy house.
+Utility Channel is designed like this.
+Sheathing goes all the way up to the ceiling. On inclined walls (right and left side) - sheathing moves up an inch every time.
+Use 1x4 trim on top. Minimum would be 1x2.
+Narrow triangle.
+
+Further Optimization
+
+Start:
+Evolution 1:
+
+These prevent wall from getting knocked over. Sheathing (⅜”) also helps this. Thus, ¾” trim doesn’t need to add to reinforcement.
+Here screws can stabilize walls.
+Here plywood only stabilizes walls. Mid-stud not needed.
+Max vertical is only 4”
+Anchored to roof joists, so this member is solid
+This one here is only 1.5” tall. See CAD.
+Evolution 2
+Note that 10’ OSB is almost 2x the price of 8’ OSB
+Beadboard
+Spacer
+
+Gap Detail - from Dividing Walls to Ceiling
+
+How to Fill Gap
+Note roof joists are above walls
+How to Fill Gap?
+Gap starts at 1.5” - but after ceiling it is 1.125
+Procedure wise - add ⅜” spacer on top, screw in every 2’ 
+1.5”
+
+5.5”
+
+3.5”
+
+2.5”
+
+4.5”
+
+Thus - Gap starts at 1.5” - but after ceiling it is 1.125
+⅜” spacer
+1.5” board  
+2’ 
+¾” lumber
+Conclusions:
+1x lumber starts low side
+Minimum trim requirement is x2 - if max gap is 1” 
+1” max gap comes from plywood staggered moving 1” up each 4’
+Stagger allows us to leave no upper triangle sheathing requirement - it’s already sheathed
+If trim serves as structural reinforcement - we want wider trim.
+
+Ceiling Detail - Interface to Dividing Walls 
+
+Roof Joists
+Note roof joists are above walls
+How to Fill Gap?
+
+2nd Floor Utility Channel
+
+2nd Floor:
+Roof riser means that we have 5.5” on top
+Plywood will thus extend 5.5” further than top of 2nd floor modules
+There is thus only 6.5” left over on the bottom of the panels if utility channel is 12” wide.
+This is scrap. 
+Current bottom of electrical box is 13.5” on the 2nd floor:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Drop this to 11.5”, so bottom of box is ½” clearance  at 12”
+
+
+
+
+
+
+
+
+
+
+
+Conclusions:
+Only 4.5” is wasted from each sheet
+9-⅝” and 11-⅛” are the critical dimensions
+9.5” - 11” is the correct approximation (current CAD is all 10” at bottom)
+
+CAD
+
+
+Utility Channel Design - Door Inswing
+
+2nd Floor:
+This is the inswing direction for privacy reasons - for both bedrooms
+
+Utility Channel Design
+
+2nd Floor:
+Here we consider utility channel design for second floor. 
+The distance to ceiling determines where beadboard is cut. 
+Since ceiling slopes, this is more complicated than first floor, and beadboard >7’ tall
+
+7’ tall beadboard - NOT!
+Actually, slightly taller: it reaches to ceiling with riser.
+
+1’ strip
+
+Note: this is not so for the sides and back of house - because the ceiling slopes up. The front of house will be >8’ because there is a top plate there.
+
+8’ panel mark
+
+
+Utility Channel
+
+General design:
+Full sheet on 1st floor
+The walls sit on a sill plate, so utility channel is taller than on 2nd floor
+We should design for plywood electrical outlet holes to be same distance from edge, though. That should be 4” above - if we use a 2x4 lumber there
+What is the trim detail?
+Blocking is 2x4 slit in half. Halves cost of blocking from $300 to $150 if we use slit blocking. Is it worth it? Needs table saw.
+Useful for lowering the height of outlet boxes.
+Note: as built had blocking at mid point of beadboard. 
+
+No longer neede as we go to 10’ OSB.
+
+Utility channel is 11-⅝” + sill plate - making it 13-⅛”. This is taller than 2nd floor.
+The 13” sections - we have to cut them here from full sheets.
+
+Quality Control
+
+Will this do on 1st floor?
+Why or why not?
+What are these 2 nail marks? (see picture detail)
+Is there an issue here with the yellow beadboard?
+Is there an issue with thickness of
+exterior plywood
+
+Utility Channel Width
+
+Generally:
+How tall is the utility channel on the first floor?
+Basis: we start the panel at top 
+Pictures show 12” and 11.75”
+CAD shows 11.5.
+First Principles:
+9’ precut walls are 104-⅝”+3” = 107-⅝”
+Thus the blocking should start at 11-⅝” from bottom
+1st Floor
+
+2nd Floor
+
+
+Rough-in and Insulation/Framing
+Can insulation be inspected at the same time as rough-in?
+
+
+Corner Detail Must be Considered for Interior Walls
+
+Doorway
+
+Doorway
+
+Flat
+
+Module 61
+
+Generally:
+Design for beadboard remaining as full sheets.
+That means we make provisions upon rough-in to keep the spacing required
+Spacers are used. These are unscrewed when installing final beadboard.
+
+Beadboard Must Be Considered at the Electrical Design Phase
+CAD
+Cut Simplification:
+Cut one sheet to 24.75”, other sheet becomes the other half, or 23.25”
+This means that the corner has no spacer in it at framing stage
+But - spacer must be added here for the exterior wall beadboard
+But also note that Module 30 needs to be modified so that interior wall has another stud as shown
+
+
+30
+NOTE: no spacer only for purposes of material usage - this design allows us to use 1 sheet of beadboard instead of 2.
+
+Interior Adjustment Wall
+
+Strategy:
+Make it ½” shorter - that is the adjustment.
+Make both outer studs flush
+Adjust on one side, understanding that the ½” shortening must make it fit. 
+½” design for tolerancing - this must be quality controlled
+Otherwise - walls must be exactly 16’ wide - with plywood to match
+May need to cut down the ½” tolerance if needed.
+Top view - shows 0.375” space
+
+Can Full Sheet Pattern Be Optimized?
+What happens when we use a spacer at every corner to allow insert of full sheet of beadboard?
+Overall - we can use 3 more full sheets of beadboard - meaning 3 less cuts need to be made
+If we consider interior of exterior walls - there would be 4 more cuts there if we did not use spacers towards the outside walls.
+Conclusion: spacers are worth it.
+But: ceiling remains to be addressed. If we cannot sheathe the ceiling - we
+                Have to work around the walls, which will extend build time.
+= location with beadboard    
+   over the framing. 
+
+Only exception is this corner
+
+Optimization by Using Spacers On All Corners - More Full Beadboard Sheets Can be Used
+Notes for CAD, what if we change corner?
+Result: better by 1 full sheet compared to last page
+ -> one less cut
+As built
+Full sheet can be used here (not on last page). Thus, correct the CAD and do what is implied here.
+This detail is problematic because door module doesn’t have a stud to attach to. Scab was used this time. If we build as in the original CAD, then we end up on a stud.
+Make sure we modify final CAD for extra stud or no? Width of interior panel must be designed accordingly. File
+
+Using Full Sheets of Plywood - Part 2
+Notes for CAD, not as-built:
+Full framing -
+Cut Panel -  
+Full Panel (can have door cut)
+As-built:
+No gap
+Gap
+As built not same as CAD
+Door could be ‘inside’ or ‘outside’. Inside gives us more hallway space - as opposed to more bathroom and room space.
+
+Using Full Sheets of Plywood - Part 1
+Notes
+Using full sheets of plywood allows build process to be simpler
+But, corners and butting walls makes this impossible - as they can break the full sheet pattern.
+Solution: use full sheets, such as by making these walls 4’ (marked Orange)
+Note these must be cut - these are shorter that 4’ (marked red)
+Same argument applies to ceiling and floor - addressed next.
+
+Electrical Item List
+Notes
+Notes
+Breaker Box
+Transfer Switch
+Power Meter Socket with Meter
+Ground Rod
+Transfer Switch
+How does this fit to door?
+We have 13-⅞” height
+
+Breaker Panel + Exterior Outlets and Lights
+Notes
+Notes
+Garage Outlet - by door
+Exterior Outlet - Garage
+Exterior Panel
+Breaker Panel
+PV Electrical Panel
+Power Meter
+PV Panels
+Transfer Switch
+
+Cutouts in Walls
+Notes
+Notes
+Use a magnetic marker
+Advantage: allows you to lift panel into wall only once - no lifting, taking off, and cutting
+Disadvantage: need a bunch of them if doing many panels at the same time.
+Another vid says use hole + jigsaw with beadboard, but can’t cut out if next to stud.
+Multitool as best cutout tool?
+Note that box sticks out slightly, so multitool is well suited for cutting out siding without cutting box
+Also: DIY version of locator
+
+Locating Boxes
+Notes
+Notes
+DIY magnet route - simple enough - use one strong magnet
+But - at rough-in, only wires are hanging out, device is not installed - so there is no way to locate this magnet
+And, light switches don’t have middle hole
+
+
+
+
+
+
+
+And metal tab is sticking out if one is cutting the outlet out in place
+But, the tabbed box is a good idea
+Also: DIY version of locator
+
+Wall Outlet Strategy
+
+Notes:
+Cutouts of wall panels are problematic, and ideally, there are 2 routes which save work:
+Old work boxes - after rough-in, boxes are dismounted, wires are fed through hole. Old work box is installed. Full adjustability exists on location of old work box. Panel is pre-cut, so that panel is put on the wall once only.
+Magnetic locators are used, wall panel is cut after it is installed. This requires preparation of locators - too  many of them if we have a swarm build
+Cutting Tool
+Rotozip (cutout tool) - basically a limited router. Has depth control.
+Has ¼” and ⅛” collets
+Multitool - good, but has no depth control
+Should outlet boxes be recessed up to ¼” for non-combustible siding (drywall) -  or flush or protruding from combustible siding (wood)
+Types of boxes:
+Weatherproof
+Adjustable
+Round Weatherproof
+Side Tab - Not for beadboard. Note ENT vs EMT.
+Old Work
+With recessed tab. But why would this not work for us? Hint: tab on right
+4-gang old work.
+Recessed tab. ENT.
+Works with ⅜”-⅝” wallboard
+Old Work $3
+
+Utility Channel Trim
+
+Notes
+Use a common ½”x1-¼” trim grade primed lumber
+Or use more complex option
+Use wall panel moulding .
+Furring strip
+1x4
+
+Seed Eco-Home 2 Electrical Design
+Notes
+Past Work Links:
+Utility Channel Concept
+Electrical Layout
+Utility Panel - Initial Doc
+Electrical Design Guide
+Breaker Panel
+Kitchen
+Bathroom
+PV Electrical Panel
+Power Meter
+Motion Light
+Front Carport Lights
+PV Panels
+Transfer Switch
+1st Floor Lights
+Heat Pump
+1st Floor Outlets
+2nd Floor Lights
+2nd Floor Outlets
+Interior Carport Lights
+Top Carport Lights
+Exterior Outlet - Garage

@@ -1,0 +1,462 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRHrI-ynf2XqiFHa348bcM5PxzyQ3LpIXSWNT5P_wrMX0aIeAns6D0XKxf3ZrnFaC5asbgd54pebqlx/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019
+
+## slide 1
+Modular Breakdown
+
+1. Soil Drawer - soil only. Block within hammermills prevents soil backflow
+2. Hammermill - located low so that less support structure is needed and allows for low soil hopper
+3. Soil Hopper - near ground level, can be loaded with wheelbarrows on ramp OR tractor loader, allowing for lower cost of loading step
+4. Cement Doser - independent electronic control to simplify design significantly. Uses 1”, cleanable wood drill bit
+
+Hammermill
+
+Hopper
+
+Soil Loading Drawer
+
+Doser
+
+Structure
+
+Controls
+
+Chute
+
+Mister
+
+## slide 2
+Hammermill
+
+Hammermill -
+1. located low so that less support structure is needed and allows for low soil hopper
+2. Block within hammermills prevents soil backflow
+3. Calculations for 16” rotor - 3000 RPM - 50”/12”*3000rpm= 127 mph.
+4. Minimum travel requirement of cylinder
+5. Motor, ⅝” shaft, 3000 RPM, 15 gpm, $220
+
+6” hole
+
+6x16x6=
+576 cu in=
+6x12x8
+
+16” rotor
+
+24” hammermill box
+16” deep (matches drawer width
+
+2” shaft
+½” hammers
+
+## slide 3
+Hammers
+
+Requirements -
+1. Double split collar design for easy replacement
+2. ½” steel for inertia and rock crushing
+3. ¼” separators
+4. 10 hammers
+5. 3000 RPM = 60,000 hits per minute, or 1000 hits per second
+6. 3” DOM with ½” wall is $4.50 per inch - or $73
+
+16” long hammers.
+$73 for DOM
+
+2” shaft $20/ft
+
+Bearing $25
+
+3”
+
+3”
+
+2” shaft
+
+½” bolt + nylon lock nut
+
+## slide 4
+Hammermill Rotor
+
+Design Notes
+1. Use 1” threaded for hanging hammers
+2. Hammers use 1” schedule 40 pipe for pivots
+3. Rotor is clamp-on for hammer replacement and modification
+4. Disks are used instead of ears in concept to simplify fabrication
+5. Tube is slit in half to provide clamping
+
+2” shaft
+
+1” Schedule 40 pipe hammer pivot
+
+½” flats
+
+2” DOM with 2” shaft or Schedule 80 2” Pipe with 1-15/16” shaft
+
+1” threaded rod with nylon lock nuts
+
+## slide 5
+Soil Mixer Concept
+
+Main Design Rationale:
+Precise loading drawers add a controlled amount of soil and cement to a hammermill mixer, which crushes the soil, mixes, and loads the CEB press all in one. The hammermill works on material for 1 block at a time, requiring low power input while attaining a perfect mix. A gate opens to load the CEB Press every ~10 seconds. One bag of cement produces 50-100 SCEBs, and the process runs continuously as long as soil and cement are fed into the hoppers.
+Other Details:
+Dosing of Soil and Cement at known quantities
+Mix is made for one SCEB at a time
+Vigorous mixing occurs via a hammermill and not a slow mixing rotor
+Requires soil with proper moisture content
+Uses loading drawers with hydraulics for soil and cement
+Door opens to empty contents into CEB press
+
+CEB Press
+
+CEB Press
+no hopper
+
+Soil Mixer
+
+1 block Mixing Chamber
+
+Cement Doser
+Part
+
+Soil Doser
+Part
+
+CEB Press + Loading Soil Mixer
+
+## slide 6
+Soil Mixer Concept
+
+Mixer stands next to CEB Press
+Full automation sequence via Arduino
+Mixer loads CEB Press one block at a time via an opening latch
+Hammermilling action of mixer mixes soil perfectly, no dead spots
+100 lb bag of cement is used every 50-100 block (10-20 minutes)
+Tractor loader loads soil into big soil mixer hopper
+
+Hammermill mixer/crusher part of soil mixer
+
+Cement dosing via hydraulically activated drawer.  Loaded with 100 lb cement bags.
+
+Big hopper for tractor soil loading
+
+Soil drawer loads hammermill mixer
+
+Hydraulically activated opening latch
+
+CEB Press
+No large hopper
+
+## slide 7
+Cost
+
+PTO Motor - $300
+Hammermill Rotor with bearings - $250
+Cylinder for Soil and cement and opening $75
+Cylinder for cement - $50
+Opening cylinder - $50
+Controller - $10 add-on
+Steel - $800
+Hoses - 6 hoses at $20 - $120
+2 spool solenoid valve - $320
+Coupler for motor- $20
+Hydraulic Fittings - $50
+Bolts - $50
+
+Total: $2105
+
+Hammermill mixer/crusher part of soil mixer
+
+Cement dosing via hydraulically activated drawer.  Loaded with 100 lb cement bags.
+
+Big hopper for tractor soil loading
+
+Soil drawer loads hammermill mixer
+
+Hydraulically activated opening latch
+
+CEB Press
+No large hopper
+
+## slide 8
+Design Concept Detail
+
+Basic Functions:
+Hopper
+Soil + cement loading function
+Hammermill function
+Ejection to CEB Press
+Loading/Ejection cycle is combined
+Industry Standards:
+Auroville does soil crushing, followed by mixing, followed by pressing
+
+Material Loading Drawers
+
+Same concept as soil loading drawer in CEB Press
+Separate smaller drawer for cement
+
+Soil Drop Door
+
+Soil Ejection Door
+
+Controlled amount of soil falls down from hopper
+
+Soil Exit Cavity
+
+Loading into CEB Press
+
+## slide 9
+Machine Orientation
+
+Mixer stands to the side of existing machine, and pallet of cement stands next to Mixer:
+
+CEB Press
+
+Mixer
+
+SCEB Ejection
+
+Drawer
+
+Top View
+
+Side View
+
+Double Drawer adds cement and soil from 2 hoppers
+
+Large Stationary Soil Hopper
+
+Small Stationary Cement Hopper
+
+Pallet of Cement Bags
+
+## slide 10
+Power and Pressing Workflow
+
+1. Use 2 power units -
+a. One is 27 hp, 16 gpm
+b. 27 hp can drive 18 gpm at 2500 PSI
+c. Second power unit is 8 GPM
+d. Approximately 40 hp are required for operation, 1.5 gallons of fuel per hour
+2. Steps on Mixer:
+a. Load soil and cement into mixer via 2 drawers on 1 cylinder
+b. Pulverize
+c. Open the door
+3. Steps on CEB Press
+a. Run CEB Press as you normally would, but without need of large hopper
+b. Time both CEB Press and Mixer  via 1 controller running both machines for proper timing
+
+CEB Press
+
+Mixer
+
+SCEB Ejection
+
+Pallet of Cement Bags
+
+Pallets of CEBs
+
+## slide 11
+Production Rate and Cost in the USA
+
+1. 6 block per minute, 1.5 gal fuel /hr = $4.50/hr
+
+2. One operator for the tractor loader + cement bag loading + occasional removal of full SCEB pallets to storage
+
+3. 1 person stacking block, 4 hour shift
+
+4.  300 block per hour (1.5 pallets) - each pallet is 4000 lb or 6000 lb per hour (2-3 cubic yards/hr)
+
+5. 1200 block per shift
+
+6. Cost per hour in the USA - $20/stacking, and $25 for operator, and $5/gas, and $30 for cement, $18 for 1.5 pallets. $98/hr - or
+a. 33 cents/block (not counting capital equipment)
+b. With free labor - hard costs are 18 cents/block for SCEB
+c. Without labor - hard costs are 8 cents/block for CEB
+
+CEB Press
+
+Mixer
+
+SCEB Ejection
+
+Pallet of Cement Bags
+
+Pallets of CEBs
+
+## slide 12
+Loading Drawer Logic 1
+
+1. Ejection chute is open in Soil Ejection Position, and closed in Soil Loading Position
+2. Soil loading chute is open in Soil Loading Position, and closed in Soil Ejection Position
+
+Side View
+
+Soil Drop Door Closed
+
+Soil Ejection Door Open
+
+Soil Ejection Position
+
+Soil Loading Position
+
+Soil Drop Door Open
+
+Soil Ejection Door Closed
+
+Mix can escape here
+
+## slide 13
+Requirements - Loading Drawer
+
+1. Has 2 compartments: soil and cement
+2. Powered by 1 cylinder
+3. Width same as top of hammermill
+4. 2 cavities - one for loading, one for ejection
+5. 12” wide for soil part, just like block
+6. Adjustable volume via spacer
+7. 8” deep for up to 5” block
+8. Final compression ratio of 1.6 or 1.8 following industry standards
+
+12”
+
+6”
+
+14” Cylinder
+
+Top View
+
+9. Cement comparment has 3”x4” aperture (16% the area of soil compartment)
+10. Soil compartment has 6”x12” aperture
+
+Hammermill top
+
+Blocked at Drawer
+
+## slide 14
+Loading Drawer Concept Clarity
+
+1. Use 1 cylinder only to load and eject soil and cement. Brute force would be to use 3 cylinders: one for loading with soil, one for loading with cement, and one for ejection. But we can combine all this in one to reduce the number of actuators (and cost) involved
+2. Loading drawer that allows this is as follows
+
+Side View. Ejection
+
+Hammermill
+
+Loading
+
+Hammermill
+
+Block prevents backflow of soil towards hopper
+
+## slide 15
+Loading Drawer Concept Clarity
+
+1. Use 1 cylinder only to load and eject soil and cement. Brute force would be to use 3 cylinders: one for loading with soil, one for loading with cement, and one for ejection. But we can combine all this in one to reduce the number of actuators (and cost) involved
+2. Loading drawer that allows this is as follows
+
+Side View. Ejection
+
+Loading
+
+Loading Drawer Concept Clarity
+
+1. Use 1 cylinder only to load and eject soil and cement. Brute force would be to use 3 cylinders: one for loading with soil, one for loading with cement, and one for ejection. But we can combine all this in one to reduce the number of actuators (and cost) involved
+2. Loading drawer that allows this is as follows
+
+Side View. Ejection
+
+Hammermill
+
+Loading
+
+Hammermill
+
+## slide 16
+Loading Drawer Concept Optimization
+
+1. With rapid cylinder motion, can accept slight leakage of soil during transition motion
+2. Allows for shorter drawer or hopper closer to hammermill
+
+Side View. Ejection
+
+Hammermill
+
+Loading
+
+Hammermill
+
+## slide 17
+scribbles
+
+It seems the main feature needs to be a large soil hopper ~4ft wide for a loader or 2 hand shovelers.
+
+Single block metered milling is compact & lower energy.
+
+Utilizing gravity for clean feed and exit of material would help reduce time of material movement.
+
+Logistics of loading over top or from the side of the CEB Press is a challenge. Especially for cement.
+
+Drawer cylinder could be oriented more than one way?
+
+Moisture control?
+
+Timing or sync control to CEB Press methods?
+
+## slide 18
+Press
+
+What kind of CEB Press is  in Belize? See: wiki/Mader’s_Machine
+Belize CEB
+
+
+Also other infrastructure and tool considerations?
+
+## slide 19
+Hammermill
+
+Auger
+
+Variable Pulley
+
+Motor
+
+Gear Reduction
+
+Auger
+
+Pulley
+
+Stabilizer
+
+Trying to solve issue of relying on gravity feed of soil and stabilizer mix. An auger would supply a constant force to aid in loading of soil. This would make the first loading of soil and stabilizer more consistent. Auger Trough either has a bottom opening near its end or an end opening that feeds into drawer.
+
+## slide 20
+Hammermill
+
+Auger
+
+Variable Pulley
+
+Motor
+
+Gear Reduction
+
+Auger
+
+Pulley
+
+Stabilizer
+
+Soil is metered into the drawer pickup chamber. Force of auger pushes soil in
+Shape of trough means no gate is required. Opening at bottom of trough.
+
+Gear reduction 10:1
+
+Pulley reduction: 3:1 to 1:1
+
+Motor mounted to hammermill or separate motor for augers. Single motor preferred
+
+Variable Pulley or Step Pulley for setting mix ratios

@@ -1,0 +1,110 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRY5SsNce-wW5sQld3BrDqC3cdUVZpdeXAU3WFBRVji58nPFptQCeZUrV89UANnsmA3NU5ZgOEst-RL/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Grade_Control
+
+## slide 1
+Automation Levels
+
+Remote control with a cell phone + Arduino
+Remote control with Arduino + Joystick
+RC with RC transmitter and Ardupilot
+Lidar height station with rotating light source like a laser level  + manual blade control
+Auto blade control module
+
+Manual Hydraulics
+
+Pushbutton Hydraulics + Solenoids
+
+Arduino Automation Module
+
+Tutorial
+
+Channels
+2-and up
+
+Remote control via cell phone and short distances.
+
+Concepts
+
+Test-Driven Design
+
+Integration
+
+Arduino Automation w/ RC
+
+Remote control via RC controller
+
+Arduino Pro Mini Controller with antenna up to 700 m and IMU
+
+Ardupilot Rover
+
+## slide 2
+Arduino RC Controller
+
+Basic Controller - includes Gerbers for building it
+Download Gerber, and upload zip right to JLCpcb
+Transmitter
+Receiver
+$11-$20 to get made for board only
+
+Tutorial
+
+Arduino Pro Mini Controller with antenna up to 700 m and IMU
+
+## slide 3
+Notes
+
+To Dorkmo
+
+Got inspired by Ardupilot again to do a rover.
+
+I have https://wiki.opensourceecology.org/wiki/MicroTrac_Controller_v18.02 here.
+
+And I just saw this Arduino controller that looks more refined - in my work doc
+
+or https://howtomechatronics.com/projects/diy-arduino-rc-transmitter/
+
+If I'm gonna do practical remote control - do you suggest I try out yours or go to the howtomechatronics version?
+
+The goal is auto grading with LifeTrac, as we're getting back to the Seed Eco-Home for prime time next year, and want to build many of the homes. General idea is to facilitate foundation grading. Doing a Bobcat is abusive work on the body if you go at it very aggressively, so I just wanted to do remote control as a first step - me just with a joystick. Then move on to height detection for automated blade control. And after that - autonomously, probably mission planner via Ardupilot Rover. None of this is too difficult, the open source software/hardware seems to be available.
+
+MJ
+
+## slide 4
+Notes 11/5/20
+
+To Dorkmo
+
+https://www.bobcat.com/loaders/features/max-control-remote-control-operation - of course! I can vouch that this would be useful, for me especially to do aggressive work and not get all bruised up in the cab with an 80 hp machine ramming into tree stumps to take them out.
+
+On Thu, Nov 5, 2020 at 9:14 AM James Wise <dorkmo@gmail.com> wrote:
+sounds good. maybe we could tweak that one a little, i dont think we'd need so many knobs and switches.
+it might be easier to adopt some of the parts to make a more basic version. alternatively, it might be worth looking into the possiblility of using a game controller https://www.makeuseof.com/tag/arduino-robot-game-controller/
+
+)This looks great - using Processing and Arduino sound like good options
+
+Probably do need joysticks with built in potentiometers. that was lacking from the old version.
+
+i tend to like the digi brand wireless cards bc theyre a bit more standard, and easy install with an arduino uno shield.
+
+one tricky part is also the speed control of the hydraulics. the most precise control would be to use proportional hydraulic valves, i believe.
+in the past i think we might have been planning to use actuator directly on the power cube throttle.
+
+I think that's for later, if we can figure out full basic on/off, that is more than enough for now. But you're right - these valves are even affordable - https://www.northerntool.com/shop/tools/product_200339017_200339017?cm_mmc=Google-pla&utm_source=Google_PLA&utm_medium=Hydraulics%20%3E%20Hydraulic%20Valves%20%3E%20Adjustable%20Flow%20Valves&utm_campaign=Brand%20Hydraulics&utm_content=20165&gclid=CjwKCAiA4o79BRBvEiwAjteoYEdy0h8KYvd17CFoUOiXzeaNCKw-wacHGn1jWbF9j4WhiVP8sVrjjhoCcfEQAvD_BwE&gclsrc=aw.ds
+
+
+https://continentalhydraulics.com/products/valves/proportional-valves/directional-control-without-on-board-control/
+
+*Wow, I didn't think they would be affordable, but that's not too bad at $300 -https://www.ebay.com/itm/303731071831?mkevt=1&mkcid=28&chn=ps
+*Non-proportional are 1/3 the cost, definitely start with those. I have a few lying around, and would do the 10 gpm ones with a system based on 19 hp power cubes  - see
+
+file:///C:/Users/dorkm/AppData/Local/Temp/VED05M_Proportional_Directional_Control_Valves_Form_1013137-Rev-06-20.pdf
+
+here is what bobcat sells for their remote option
+https://www.bobcat.com/eu/attachments/remote-control/specs-options
+
+*Only 13 thousand dollars:) https://www.bobcatparts.com/bobcat-accessories/7185234-loader-remote-control-kit.html
+
+*If we do what they do, that is perhaps 4x $300=$1200 for the proportional valves, plus controller, or $400 minimum version with 4 valves, 2 for skid steer wheels, 2 for loader. One for PTO would need to happen as well.
+
+MJ

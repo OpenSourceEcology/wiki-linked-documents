@@ -1,0 +1,719 @@
+Title: Greenhouse Nursery Module
+Source: https://docs.google.com/presentation/d/1oXM0WKcavlBBAkEXG3uDMpT6yEv8BOeQgw6kL2CAy9w
+Linked from: https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_Automation; https://wiki.opensourceecology.org/wiki/Bottom_Watering_Regulating_Fittings; https://wiki.opensourceecology.org/wiki/Greenhouse_Nursery_Module
+
+Greenhouse Nursery Module
+Abstract: We have current revenue projections of $1k/month for growing greens in a system consisting of 48 growing towers over two 25’ water beds, 30”x36” deep. The sustainable tilapia stocking rate for such a system is 300 lb of live fish, indicating 3lb live weight increase daily at 1% growth rate for $180/month revenue at $2/lb. We are adding a nursery area to the greenhouse, sufficient for 10,000 seedlings that can be sold at $4 each ($40k), and other crops to fill the rest of the system. Solar angle allows 4 vertical rows of 8’ height, such that a separation of 4’ exists between them. The combined revenue from the nursery, growing towers, and tilapia adds to $54k/year from partial use of an 800 square foot space, or approximately $67/sf yields, or approximately 4 orders of magnitude larger than corn and soybeans.
+4’
+8’
+fish
+tank
+fish
+tank
+Greens Towers
+Shelves
+Gutters
+Greenhouse Cross Section
+
+Watering + Fittings  2021
+
+Table of Contents
+Overall Control Design
+Shelf Layout
+Pump Control Panel
+Basic Diagram
+Control Panel Detail
+Arduino Wiring
+Relay Wiring
+Solenoid Wiring
+Build Phases
+Shelf
+Shelf Wood Detail
+Shelf  Hanging Detail
+Weight Calculations
+Water Pumps
+Power Usage Calculations
+Shelf Build
+Drainage Holes
+Structure Build
+Formal Design Process - Automatic Watering:
+Scope, functions accomplished. Allows process to be outsourced or done in house.
+Background: other projects, design guides, books, other projects.
+Data collection - site specific data points, materials constraints, etc that need to be considered for design.
+Greenhouse Plumbing Layout
+Scalability and cost/performance ratios. How to design for scalability., especially within a system like this.
+requirements
+Logistical and site/Project specific constraints
+Goals and Roadmap - outlines what is in the future assuming this is to be time-bound
+module breakdown
+SEBD and Integration
+Tech tree - after outline of systems and integration, need to evaluate choices. Best to develop them in parallel.
+Available components  and costs
+Innovation + R&D Elements
+ProductIzation
+BOM
+Build instructions
+Build documentation
+Data collection
+Distributive Enterprise
+
+Bank 1
+Bank 2
+Greenhouse Irrigation Plumbing Layout for Growing Shelves (currently 12,000 nut seedlings)
+Bank 3a
+Bank 4
+Bank 3b
+Bank 4b
+4 water lines coming off a pump header would be ideal to take advantage of the 25 gpm flow of the sump pump. These are pumped up to the ceiling. 275 gallons is about 10% of the water volume of the 2 ponds. Guess: ¼ of this volume is used up per watering. 
+60 gal
+75 gal
+2 Harvesting drums, interconnected at bottom - pumped from outside pond. Gravity feed, activated via a valve. ½” feed line from up the hill. Feed line drained in winter.
+40 gal
+30 gal
+30 gal
+40 gal
+All return lines tee into this one line. Make sure overspill condition does not happen.
+
+Irrigation Detail
+4 water lines coming off a pump - 25 gpm flow 
+275 gallons pumping= 20% volume of 1 pond
+All water returns to one pond for overspill purposes
+2 harvesting drums are connected at the bottom
+Harvesting drums can be opened to fill the ponds passively
+Harvesting drums have overspill exits into ponds
+Quadruple header comes off pump
+Bank 1
+                              Bank 2
+Bank 3a
+Bank 4
+Bank 3b
+Bank 4b
+2 Harvesting drums, interconnected at bottom - pumped from outside pond. Gravity feed, activated via a valve. ½” feed line from up the hill. Feed line drained in winter.
+Pump
+Stiff  ½” tubing
+Tubing goes straight to ceiling, is hung with wire and screws into greenhouse rafters.
+Fitting
+Return
+Fitting
+Fitting
+3-level bank of shelves
+3-level bank of shelves
+
+Irrigation Installation Steps
+Design one fitting
+Drill hole for one fitting 
+Install one fitting in Bank 2, top tray, including rubber washer (cut out rubber washers from garden hose or rubber sheet )
+Take out plant trays
+Line with polyethylene
+Connect drain to pond
+Test single bank, no plants - test both weep hole and overspill. Check level of bank lengthwise
+Replace plants
+Water the plants using new system
+Continue installing other trays until all are installed
+Test proper filling of each bank individually
+Connect header with 4 outlets
+Bank 1
+           Bank 2
+Pump
+Return
+1-¼” OD fitting 
+1-¼” NPT
+1.7 OD
+
+Fitting Design
+Requires 3D Printed Drain Part
+Drills ⅞” through 3” holes
+1.5” - Menards
+2x lumber or plywood
+Weep hole, 3/16”
+Drain, 2” tall
+Countersunk Hole, 3”x1/4”
+Dia x deep
+Rubber 
+Washer
+Nut
+Threads
+Flange - 2.5” so it has ¼” slope until countersink
+¾” barb - controlled drain to shelf below via ¾” tubing
+
+Fitting CAD Design
+
+Weep hole, 3/16”
+1” ID, 1.125” OD
+Rubber Washer
+Nut
+Flange
+1.2” OD barb - controlled drain to shelf below via 1” tubing. Heat tubing to slip it over barb.
+2”
+¾”  Wide  flange
+Thread, 1” ID tube
+Flange slopes up for printability
+2.5”
+1.5”
+Bolts:
+Screw library
+
+Weep hole, 3/16”
+5 mm
+1” ID, 1.125” OD
+r=0.563”
+Rubber 
+Washer
+Nut
+Flange
+1.2” OD barb - controlled drain to shelf below via 1” tubing. Heat tubing to slip it over barb.
+2”
+¾”  Wide  flange
+Thread, 1” ID tube
+Flange slopes up for printability
+2.5”
+1.5”
+Bolts:
+Screw library
+h=1 mm
+r=1.25”=32 mm
+h=14 mm
+R bot=1.25”=32 mm
+R top=.563”=14 mm
+h= 140 mm
+r=.563”=14 mm
+Hole in wood is 3” diameter, 2.5” for the flange
+Threaded 
+55 mm high
+
+
+
+nut
+5 mm weep hole cylinder
+r=2.5 mm, h=14 mm  in x direction
+Threads run from 40 mm to 104 mm
+h=30
+h=90
+h=91
+h=0
+h=50
+r=11.5 mm - producing a 2.5 mm wall
+Note: need to print nut at 1.05 scale
+Fitting CAD Design in BlocksCAD - 2x version
+
+
+Fitting CAD Design in BlocksCAD - Plywood Version
+Note: this fitting is smaller than the last page, and is designed for ½” plywood
+
+Flange
+h=1 mm
+r=1.25”=32 mm
+h=14 mm
+R bot=1.25”=32 mm
+R top=.563”=14 mm
+h= 108 mm
+r=.563”=14 mm
+Hole in wood is 3” diameter, 2.5” for the flange
+Threaded 
+25 mm high
+
+
+
+Nut
+h=16 mm
+Threads run from 40 mm to 104 mm
+h=25
+h=58
+h=59
+h=0
+h=45
+Max thickness to flange is ½” from h=45. Thus, flange starts at h=58
+Minimum is ¼” 
+
+Allow max distance from h=40 (13 mm)
+
+If min distance, from h=40 we still need 7 mm of thread. Thus, threads can end at h=47. Make it at h=50 to be safe.
+
+Thus., threads span from h=25 to 50
+h=108
+
+BlocksCAD logic - threads are imported as an STL, the rest is drawn in BlocksCAD. Thread file: 25 mm high threads.stl
+
+Drain Fitting Data Collection
+
+Test 1
+Pumping with ⅛ hp Ironton Submersible, 25 gpm
+Fill time about 3 minutes for 20’ shelf using ⅝” garden hose
+Weep hole works well
+High water level and polyethylene slightly below the top of the tray - water spills a little bit where polyethylene does not reach all the way up. One place.
+-> need to make sure polyethylene reaches all way up the sides
+Fitting is not tightened all the way - it broke at the 1.5 mm wall, printing a new one with 2.5 mm wall. Crazy glued (ABS print) the fitting, nut not on tight, slight leak at fitting, but just a drip.
+Conclusion: 
+Pumping to lowest level causes a spill, but with four ½” black poly tubes and pumping to top shelf (more head) should dissipate flow into any one shelf, making the overflow fully effective without overflow not working fast enough. I could see the water level continue to rise above the overflow
+Time for drainage via weep hole: 1 min 40 sec for 1 quart. Estimated volume is 5 gal x 5 sections - 25 gal, perhaps reduced by ⅓, or about 18 gallons. 72 quarts, or about 120 minutes to drain.
+Rough data shows ¾” in 45 minutes - yes, about right - an inch per hour.
+
+Print Time - 2 hrs vs 3hrs for one and 2 copies?
+
+
+Threaded Rod
+
+1” ID, 1.125” OD
+r=0.563”
+
+Automatic Watering Scope
+Generalized Arduino-based controller with washer solenoids and pumping directly from ponds and drainage back to ponds, with 16 channels.	
+Usable for mist, water, and drain applications at 50 psi.
+Relay is $1/channel, such that combined cost per channel is $2 for the electronics 
+Pumping cost is $3/channel ($40 pump)
+Tubing - about 1000 feet needed at $12/100 feet - so each channel costs  up to $6 unless solenoids are found 
+Can be extended readily to feedback - such as watering when soil moisture is low. However, this is not desirable prior to shakedown of complete system
+System is documented: for replicability or further development, which allows outsourcing of design
+The boundary of this is Basic Applied Arduino Operation with Natural Fertility in a Greehouse
+
+Background: other solenoid-based watering projects
+Adafruit DC water valve - $7 per channel -  shows a design application
+3D printed solenoid-based 2 cylinder motor
+Arduino misting
+Arduino watering for plants
+
+
+Data Collection: Cost to Performance ratios.
+Ampacity of 24 ga Cat5 wire as easy plug-in for power elements. Would require custom plugs.
+$50 for 1000 feet
+0.6A  for power transmission, 3.5A for wiring
+This implies 12W for a washer solenoid - so about 1/10A of current. One CAT5 should be able to control 4 solenoids at a distance:
+<3 Ohm loss for 24 ga wire at 100 feet. IE, V=IR drop of .3V - negligible loss.
+Advantage: flexible, and small - right for the application in that you can control a large number of solenoids with a small, flexible wire.
+Solenoid Valves
+Are they bidirectional? 1 inlet to 2 outlets is favored.
+Wiring Concept: wire is cheap for sending power to relays - and water tubing is the limiting cost since there is one central controller and a lot of tubing. Wiring is 5 cents per foot - for 4 channels  with Cat5 - or about 1 cent per foot. Tubing is $12 for 100 feet - or 12 cents per foot - much more expensive. Thus, place the water pump in the optimal place to minimize lenght of tubing. Normal house wire is $126 for 1000 feet, or 13 cents per foot.
+
+For safety reasons we keep all electrical at control panel, such that after the control panel only tubing is used.
+
+Control Panel should thus be located wherever the  Tubing lengths end up being the shortest.
+
+
+
+Cat5 to Terminal  Block
+How
+How to connect Cat5 to Solenoids? Through a terminal block.
+
+Shelf Structure Build
+
+2x6 lumber
+2x8 lumber
+2x4 lumber - 12” - $3.30 for 8’ cf. $4.8 for 2x6
+
+Pump Control Panel
+AC Water
+Solenoid
+(f. washing machine)
+4 Channel 5V Relay Module Board Shield For Arduino: $3
+AC Relay - $2.50
+Washing machine solenoids (closed center) - $5/channel - 16 channels needed for about $80
+$8 Maytag, $8 Eaton, $8.5 Prime
+$2, nonstandard thread, long shipping time
+Whirlpool - $9-11 - best form factor
+Hoses - $2 ea
+May need 3DP barbs
+No, go straight from solenoid to 3Dp part, save $2/channel
+Allows rubber gaskets, appears
+Arduino
+Relay
+Solenoid
+Wall Wort
+Power Outlet
+
+Pump Control Panel 2
+Arduino
+16 channel relay module
+Washer solenoids 
+Use Cat 5 plugs for quick prototyping
+Cat 5 sockets or this
+Hot water DC pump
+1 GPM 40 PSI pump - 
+
+Pump Control Panel Detail
+Requirements
+Electrical plug on solenoid is not below the water connection
+
+Panel Design 1
+2x4 lumber
+3D printed 
+Barbed 
+12-header
+Solenoid is on 
+front of 2x4
+Solenoid is on 
+back of 2x4 (alternating)
+Weather proof box is on back of panel
+
+Bottom View - 1’x8’
+(not to scale)
+Cost comparison:
+2x8 and 2x6 side by side - 16’ lengths
+2x6 -$11 for 16 feet
+2x8 - $15 for 16 feet
+$26 total
+Plywood Route
+2x4 lumber - one board cut in half - $3.75 to cover 8 feet - at $3 per 8’ stick
+Plywood - ½” - $23 
+Enough for 32 feet
+Total: $19 and lower weight
+Labor
+Plywood route includes cutting on table saw + screwing
+Wood route includes cutting a 12” member for the top of brackets to support the 2 lumber boards lengthwise
+Issues
+Drain hole may be an issue with plywood
+Shelf Wood Detail
+Sheet of ½” treated plywood
+$23 Menards
+2x4 Treated, Ripped in Half
+HD $3, Menards $3.7
+6 of these shelves are needed for 1st section of the greenhouse
+
+Build Phases
+Prototype + build shelf
+Controller is portable and quick-connect slip-on
+Add 55 gallon drum on each corner
+Interconnect for redundancy
+Use a controller with spare boards, solenoids, and relays
+Logic:
+There are 6 banks of shelves
+ Run each system independently
+25% of water is absorbed per watering
+Bung detail:
+Interconnection requires one tank only to be filled
+55 gal drum
+1
+2
+3
+4
+5
+6
+Overflow goes into ponds
+Tubing is below walking surface
+Each barrel has 2 bungs
+½” threaded CPVC adapter, ⅝” hole works for plastic drum + tap
+½” CPVC 
+pipe
+½” schedule 20 greenhouse irrigation tubing slips over ½” cpvc
+How to drain bottom shelf? Barrel must be buried, or sump pump
+
+Overall Controls Design
+3D printed Bung Fitting is desirable for overflow - with rubber washer. Must be large enough to accommodate pumping rate.
+Sump bucket with pump - single one is used for all trays
+Bottom overflows are countersunk. Need special 3D printed flush screw-on bung barb.
+Ardunino + 16 Relay. 
+Need 24 channels total.
+Module - $22 Prime
+
+½” Tubing
+Tubing should be 0.05” wall + .6” ID & .7” OD
+Normal water tubing has a thicker wall, will not fit around ½” CPVC without heating - Product Inside Diameter: .622 Inch inch, Product Outer Diameter: 0.742 Inch inch
+Amazon
+Home Depot - YES -  $12, 
+Menards has smaller tubing - .63”ID, .54OD - $10 on sale 
+Also .71 OD, .62 ID - irrigation - $13/100ft
+
+
+Water Pumps
+Bilge: very low head
+Submersible: little more head
+Sump: better head
+
+
+How to drain bottom shelf? Submersible pump.
+¾” barb
+fits ⅝” garden hose
+8’ head
+Auto switch
+$30
+$19
+No switch
+Johnson, Mayfair + 
+SPX are interchangeable
+Current Pump - Henri Sudios Inc PS7 pump, 1.3A, says 59W
+Max 900 GPH
+Discharge Size 3/4" threaded outlet coupling
+40 Bucks
+1000 GPH
+100W
+$40
+13’ head
+600 GPH
+35W
+$40
+8’ head, one review says 2 gpm at 8’
+⅕ hp sump pump, 25 gpm, or 1500 GPH
+$50
+24’ head
+1/8 HP (275 running watts) submersible, Ironton
+½”, ¾” & 1” fittings
+24’ head
+$40, Northern Tool
+
+1/8 HP (275 running watts) submersible, Ironton
+½”, ¾” & 1” fittings
+24’ head
+$50 with shipping, Northern Tool
+Water Pumps
+Note that this one is $63 total including float switch, but float switch must be above pump - so it doesn’t pump down more than at top of float switch. What is that height? Will  a 5 gal butcket suffice?
+H=10.5”, so double with float. Bucket is about 15” tall, 7 gal bucket is 20” tall
+$63
+No float switch
+$50 Prime
+No float switch
+$47 Prime
+Menards - $40 on sale, ¼ hp, 25 gpm
+
+Barracuda ¼ Hp Sump Pump
+Menards - $40 on sale
+ ¼ hp, 25 gpm
+3.8A - Ironton is 2.5A
+450W - why is it called ¼ hp?
+¼, ⅓, and ⅕ hp pumps have similar wattage - these are just nominal values
+
+
+Power Calculations
+Sump Pumps
+ ¼ hp, 25 gpm is 20 gpm @10’ head - Menards Barracuda - 3.8A
+Assumption - if restrict the opening, flow is that much lower
+Can test it
+Power to pump 360 gallons (shelves) - .3 hr x .46kW  = 0.1 kWhr or 1 cent. Probably every 1-2 days once it’s hot. 30 cents per month.
+Power to pump 3000 gallons (ponds, 1 recirculation) - 2.5 hours @ .46 = 1.25 kWhrs = 13 cents.  $4/month.
+ Ironton is 2.5A - 15 gpm @10’ head assumption - 
+Saves 2.5/3.8 on electricity, but loses 20/15 on flow
+Shelves: 27 cents/month
+Towers: $3.5 /month
+Fountain/Aquaponic  pumps
+Active Aqua, 90W, 1200 GPH@0 head
+@10’ of head, 300 GPH
+This means ¼ the flow - at .36 kW - which is comparable to the sump pump, about 20% less efficient
+Practical Considerations for Sump Pumps
+For 24 towers, 900 GPM existing pump - watering holes on top get clogged when using ½” tubing. 
+Could possibly address this by going to ¾” header 
+Otherwise need 2 pumps for robustness
+
+
+Sump Pumps
+ ¼ hp, 25 gpm is 20 gpm @10’ head - Menards Barracuda - 3.8A
+Assumption - if restrict the opening, flow is that much lower
+Can test it
+Power to pump 360 gallons (shelves) - .3 hr x .46kW  = 0.1 kWhr or 1 cent. Probably every 1-2
+
+Hydraulic System Overview
+Initial State: manual watering
+Final State: Arduino automation
+For robustness, system should allow manual or automated filling
+Automatic filling uses submersible pumps - pumping from fish pond
+Different arrangements should be considered for the optimal solution
+Considers tanks, access, simple plumbing, robustness, minimization of storage
+Tank size: 5 gallons per 4’ of length, or 20 gallons to fertilize one row - 8 trays
+
+Hydraulic Diagram: Option 1
+Row 1
+tank
+Bilge pump
+Requires 60 Gal of Tank Storage
+Logic:
+Pump runs and fills 3 trays at the same time
+Pump outlet is divided into 3 circuits
+Top tray is filled last because of additional head
+Requires spillway for overflow prevention
+System is spill-safe because spill tube allows only a certain level of fill
+Trays drain via same tube as they are filled
+Advantage: simple on-off timer logic
+Disadvantage: required 60 gallons to fill the 3 trays. If done manually
+Water level goes up to spill tube only
+
+Hydraulic Diagram: Option 2
+Row 1
+Row 2
+
+tank
+Bilge pump
+Requires 20 Gal of Tank Storage
+Logic:
+Pump runs and fills 1 tray at the same time
+Solenoids control 3 filling circuits
+Pump turns on for one ciruit
+Pump stops and solenoid closes to prevent water from returning
+After a bottom-watering delay - solenoid turns on again
+After full drainage - 
+Solenoids are normally open to allow drainage if electronics break
+System is spill-safe because spill tube allows only a certain level of fill
+Advantage: simple on-off timer logic
+Disadvantage: required 60 gallons to fill the 3 trays
+Solenoids
+Controller
+Row 3
+
+Shelves for Front of Greenhouse
+See Nut Breeding for tray design
+
+
+Bottom Watering Weight Calculations
+We are considering 1’ wide trays, where shelf brackets at 70 lb load per pair are used. The weight calculation indicates 100 lb. 
+ How much does lumber (2x12) + tray + water weigh?
+
+4 Foot Long Tray:
+[2] Tray - @28 lb- 56 lb
+Specifically - 24-28 lb wet for SC7 and SC10 conetainers
+[1] Lumber - 16 lb (assumes 2x12, which is slightly too small)
+[1] Water - 1x4 feet, 2” deep. -> 8.3 lb/gallon -> 5 gal x 8.3 lb = 42 lb
+12”x2”x12”x4 cu in = 1152 cu in = 5 gal
+
+Total:
+114 lb per shelf. Need 100 lb rated brackets at least
+In practice - used pipe hanger.
+100 lb shelf brackets:
+*$3, 10x12
+*$1, 12x14
+
+
+48”
+
+
+12”
+
+
+2” water depth
+
+
+2x12x48/231 cu in/gal= 5 gal
+
+Tray 
+Tray 
+
+Overall Weight Calculations
+Row 1
+Row 2
+Row 3
+Question: if all shelves are watered all at once with 2” of water (42 lb per 4’ section of 1’ wide shelves) - how much additional volume of water and  weight (total and water only) is that for the entire greenhouse?
+Row 1
+Row 2
+Row 3
+Row 1
+Row 2
+Row 3
+Row 1
+Row 2
+Row 3
+Row 1
+Row 2
+Row 3
+Row 1
+Row 2
+Row 3
+[12]x114 lb=1370 lb total
+[12]x42 lb =504 lb water
+[12]x5 gal=60 gallons water
+[15]x114 lb=1700 lb total
+[15]x42 lb =630 lb water
+[15]x5 gal=75 gallons water
+[14]x114 lb=1600lb total
+[14]x42 lb =590 lb water
+[14]x5 gal=70 gallons water
+[14]x114 lb=1600lb total
+[14]x42 lb =590 lb water
+[14]x5 gal=70 gallons water
+Total weight per structural module: 342 lb for 1’, 684 for 2’ (4’ wide modules)
+
+Total hang on greenhouse:
+6270 lb
+
+Total water volume per watering:
+275 gallons
+
+Time: @4 gpm at 10’ height with ⅝” garden hose, needs 70 minutes pumping per day.
+
+
+
+Bank 1
+Bank 2
+Bank 3
+Bank 4
+
+Shelf Layout
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+13 sections, 4’ each - 52 feet of planting. If 3 layers, the 156 feet, enough for 7800 plants.
+Can add 2 more sections on other side of door - 180 feet - enough for 9000 plants
+Each
+51 deg latitude at peak of sun, March 23. 63 deg April 23, 69 deg May 15, 73 deg on summer solstice for Cameron
+Total shelves: 360 gallons of pumping to fill all trays.
+
+Shelves  32” apart
+
+Lumber Considerations
+2x6 lumber - 5.5” wide
+2x8 lumber - 7.25” wide
+If done in lumber, this would be required. So preferred route is plywood with lumber reinforcement.
+12.75”
+
+Actual Length - 26’4”~8m
+Shelf Layout 2
+1
+2
+4
+5
+6
+11
+12
+13
+3
+East side: Double Width
+South Side: single width
+Door
+7
+Door
+8
+10
+9
+14
+Door
+15
+16
+West  side: Double Width
+[9] 1’ wide sections at front = space for 18 trays x3 layers = 54 trays
+[7] double sections on sides = space for 28 trays x3 layers = 84 trays
+Space for a total of 138 trays. Currently have 104 as of March 22, 2016, still planting about 20 more trays.
+If total 124 trays: can avoid using #16
+
+
+Tray Hanging Detail  1
+Front:
+4’ allows 2 trays side by side 
+Brackets attached to 2x6s
+Add ½” on each side for tray edge 
+Sticks out 1”, still needs downspout. 4” are available until door
+Lip of water trough, 3” tall
+Note: see this for procedure to build 20’ shelves with 2x6 and 2x8 lumber. 16’ shelves are easier, as they are built in one piece, but 20 footers are built in 2 tends so that in each case one person can handle this.
+25” for 1’ shelves, 36” for 2’ shelves
+
+Polycarbonate edge - 5.5” tall 
+(4” above lumber)
+2x lumber - 2 side by side-
+2x6 and 2x8 for 12.75” width
+Pipe Hanger Strap
+Supporting Angle Bracket, 6x8,70 lb rating. Straps carry the rest of the weight. 2 brackets in mid, one at end.
+Tray Mount Detail 2
+Filler is drain
+2x6 block
+6.5” long reaches to top of planting pots
+Second Block Underneath shelf, above bracket
+Note: this works for 1’ wide trays only, 2x6 block crumples the side when 2’ wide shelves are used. 2’ wide shelves are hung from sides, not from front.
+
+Brackets mounted
+Build Pix
+1’ trays - observe straps, blocks for straps. 2x4 is mounted on top of angle brackets since these are only 8”, not enough for the 12.75” width of 2 shelves (2x6+2x8). Screwing in strap tensions it
+
+Water Proofing Detail

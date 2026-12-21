@@ -1,0 +1,258 @@
+Title: Power Cube 2017
+Source: https://docs.google.com/presentation/d/17sdF8ByUDI5o6Ivxao410x7GDtIX1-eMVDXT0SJHeqU
+Linked from: https://wiki.opensourceecology.org/wiki/Polemidis_Log; https://wiki.opensourceecology.org/wiki/Power_Cube_Design_Sprint_2017; https://wiki.opensourceecology.org/wiki/Power_Cube_v17.08
+
+Power Cube 2017
+
+
+Power Cube Genealogy
+MinimumViableProduct
+Gasoline powered power cube
+CNC Cut frame - integrate the fuel tank. Simplify. 
+Use a tank sealer instead of finished weld for seal
+Modular hydraulic pump (you can dismount and reuse) the hydraulic pump
+Hypermodular Power Cube - separate cooler. Separate hyd tank. No battery for Power Cubes, just pull start in version 1
+Multiple of 16hp - as far as basic power level - 1-4 power cubes
+Both tracks and wheels are retrofittable 
+Modular Wheel Unit - OSE Part Library
+Or - use the hydraulic wheel motor without the frame
+Modularity 2.0 over the 2015 version - tracks easier to biuld, Power Cube Lite,  more modular power cube, more modular track
+4. Other Features
+Solar Powered for slow operation - requires a solar panel + small electric motor + small hydraulic pump
+See prior work at Power Cute - driving the tractor.
+Charcoal Powered - gasifier
+Robotic vision + guidance - computer vision 
+Remote control + programmable for extended tasks
+3D printed track pads? For this, we would need filament maker and extrude our own rubber filament
+
+
+Design Sprint - Power Cube 2017
+Sat Aug 5 , 2017
+Noon - 4 PM CST USA time
+
+
+
+Power Cube - CNC Cutting
+Modular Breakdown
+New Frame with integrated gas container
+Separate Hydraulic Fluid
+New Cooler Module
+Assignment to participants
+
+
+Power Cube 2017 - Study of Past Work
+
+
+Advantages:
+Control panel is plug and play
+Compact design
+Symmetrical design
+
+
+Disadvantages:
+Mounting of cooler fan to oil cooler has been a weak point, due to special mountings
+Builder must have detailed understanding of mount system
+Pump is not easily accessible  as it is covered on 3 sides
+Engines have trouble starting without pump priming
+
+
+Power Cube 2017 - Modules
+
+
+Modules:
+Frame - ¼” style, CNC Cut with 2” widths on corners
+Engine - full CAD needed. Start with simpliefied version. BOM
+Engine mount (to frame)
+Pump (see 16.08) 
+Start with simplified version
+Pump Coupler 
+Hydraulic reservoir - with integral hydraulic return
+Integrated Hydraulic Reservoir
+No integrated Hydraulic Reservoir - ie, Master Power Cube provides the fluid
+Quick connect filter
+Cooler - independent module with ¼”x2” frame
+Oil FIlter - quick connect to hyd reservoir
+
+
+Overall Modularity Strategy
+
+
+Pump is dismountable
+Pump Couples directly to hydraulic tank
+Hydraulic tank is frame integrated for Master Power Cube
+Other power cubes are tankless
+Cooler Module is separate
+Gas tanks are built into engine
+MVP doesn’t have battery. It’s an easy add-on
+
+
+Engine CAD - Dimensions Diagram for Reverse Engineering. BOM
+Sketchup.
+
+JOZEF
+
+Engine CAD FreeCAD 
+
+
+Not sure if that’s accurate. That’s for the 7hp motor, not the 18hp but it’s the only pic I’ve found so far. 
+The dimensions are different on every page (Home Depot, amazon, generator factory outlet. So I’ll go off Emmanouil’s or default to the largest. 
+
+20.47 in. L x 18.5 in. W x 22.0 in. H. 
+My model is the XP16, but it looks it has identical dimensions with the XP18 model19” H×22” W ×14” Depth + 3.5” shaft
+
+Pump CAD - Dimension Diagrams for Reverse EngineeringBOM
+
+
+Pump CAD
+
+ABE
+
+Purchasing Source
+
+Manufacturer Page with PDF and Schematic Diagrams
+
+Note: Do not use rear port - too complicated fittings
+
+FreeCAD Wiki file link
+
+
+Coupler - take engine shaft and motor shaft and draw up a coupler. Start with coupler diagrams for reverse engineering.BOM
+
+
+Coupler CAD
+
+AYO
+
+1” Shaft Coupler -  take
+
+5/8” Shaft Coupler
+
+⅝” 9 Spline Coupler
+
+
+Coupler Lengths
+
+
+1” Shaft Coupler
+
+⅝” 9 Spline Coupler
+
+Shaft Size: 1 in. Dia, 2-3/4 in. Long, 1/4 in. Keyway, shaft end drilled & tapped w/ 3/8 in. 24 UNF.
+2”
+⅝” spline coupler welded on
+1-⅛”
+
+Engine Mount to Frame. BOM
+
+
+EMMANOUIL
+
+Engine CAD FreeCAD 
+
+
+Mounting Holes distances7 11/16” L × 3 11/16” W
+
+Frame Design - D3D - 6x flat side - ¼” Steel. 2’x2’
+Tank sides x2
+  X4
+(front bottom, top, back)
+right side  
+AHMED/
+Emmanouil
+
+4”x24”x24” inner tank volume
+Tank Volume Calculation - 
+4”x24”x24” - 10 gallon
+ 
+24”
+24”
+2”
+Frame_module
+http://opensourceecology.org/wiki/File:PC_1708_frame.fcstd
+
+Reservoir Design
+Pipe Chart
+
+
+reservoir
+¾” Suction line + valve.
+No suction strainer.
+½” Return + female quick coupler
+Separate filters
+Part count for the ½” return:
+4 quick couplers
+4 nips
+TOTAL - 8
+Breather/Filler with a dipstick
+¼” Case Drain + female quick coupler
+hose barb to nptm
+
+Coupler Mounting
+
+
+Engine
+
+Oil Filter 
+Link
+
+
+ISRAEL
+
+Modular 
+Couples directly to hydraulic tank
+Hydraulic tank is frame integrated for Master Power Cube
+Other power cubes are tankless
+Cooler Module is separate
+Gas tanks are built into engine
+
+Male QC
+Female QC
+Fitting
+Fitting
+
+Fan - Diagram for Reverse Engineering BOM. Amazon link. 
+
+
+Fan CAD
+
+Alejandro
+
+Bolt pattern - 
+L, W, H -
+
+
+Cooler - Diagram for Reverse Engineering BOM
+
+
+Cooler CAD - File
+
+Roberto
+
+Heavy Duty Oil Cooler Specifications Page 5 / 371
+Hayden Automotive 1268 Heavy Duty Oil Cooler
+
+
+Separate vs combined Quick Connects
+
+
+reservoir
+Suction - valve
+Return w/ quick coupler
+Separate filters
+Part count for the return:
+6 quick coupler pieces, 5 female, one male
+6 nips to couplers
+3 tees
+2 nips between 3 tees
+TOTAL - 17
+
+Modular QC  Filter
+
+
+Oil 
+Filter
+Suction - valve
+Return w/ quick coupler
+Male quick connect
+Female quick connect
+Israel…

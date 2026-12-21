@@ -1,0 +1,232 @@
+Title: [MicroCar] OSE BOM
+Source: https://docs.google.com/spreadsheets/d/1fvWuT4-mWqZSLr63uyELVjBdHXodnaYO-0dziRCSATA
+Linked from: https://wiki.opensourceecology.org/wiki/Victor_Log
+
+## sheet: Overview
+Module Number	Module Name	Estimated Price	Phase	Status	Kit #	Sub-System
+G26M01	Frame		Detailed Design	Doing	1.0	Hub Carrier Body
+G26M02	Front Train	Detailed Design	Doing	2.0	Brake caliper + direction rod fixation
+G26M03	Rear Train	Detailed Design	Doing	3.0	Ball joint
+G26M04	Energy Pack	Conceptual Design	Review	4.0	Tubes
+G26M05	Dashboard	Conceptual Design	Stuck	5.0	Ball Joint / Tube Connector
+G26M06	Aeroshell	Conceptual Design	Stuck	6.0	Connecting rod
+G26M07	Seat	Detailed Design	Stuck	7.0	Pivot connector
+G26M08	Trunk		Conceptual Design	Stuck	8.0	Shock absorber
+				9.0	Direction box
+			10.0	Steering column
+		11.0	Direction Head
+		12.0	Handlebar Stem
+		13.0	Handle bar
+		14.0	Rim
+		15.0	Spacer
+		16.0	Central Beam
+		17.0	Vertical Beam
+		18.0	V plates
+		19.0	Pivot support
+		20.0	Small pulley
+		21.0	Large pulley
+		22.0	Stop ring
+		23.0	Keyshaft
+		24.0	Profile
+		25.0	Motor box
+		26.0	Rear axis
+		27.0	Caliper mount
+		28.0	Strut support
+## sheet: BOM
+Module	System	Part Number	Item	Type	Quantity	Drawing	Make or Buy?	Specification	Status	Inventory	Kit	Supplier Part Number	Unit Price	Total Price
+Frame	Spinal column	G26M01.001	Central beam	Raw	1.0		Make	Multipurpose 6061 Aluminum Rectangular Tube, 3/16" Wall Thickness, 2" x 4" Length, 6 ft	Done	OK	16.0	http://www.mcmaster.com/#6546k44/=t2kzvq
+Frame	Spinal column		Vertical beam	Raw	1.0		Make	Multipurpose 6061 Aluminum Rectangular Tube, 3/16" Wall Thickness, 2" x 4" Length, 6 ft	Done	OK	17.0	http://www.mcmaster.com/#6546k44/=t2kzvq
+Frame	Spinal column		Vertical profile support plates (V plate)	Raw	2.0		Make	Multipurpose 6061 Aluminum Sheet, .125" Thick, 24" x 24"	Done	OK	18.0	http://www.mcmaster.com/#89015K48
+Frame	Spinal column			Stock	9.0		Buy	Black Class 12.9 Socket Head Cap Screw, Alloy Steel, M8 Thread, 65mm Length, 1.25mm Pitch	Done	OK		http://www.mcmaster.com/#91290a458/=t2l2f3
+Frame	Spinal column			Stock	9.0		Buy	Black Class 8 Steel Serrated-Flange Hex Locknut, M8 Size, 1.25mm Pitch, 13mm Width, 7mm Overall H	Done	OK		http://www.mcmaster.com/#94920a500/=t2l2f3
+Frame	Spinal column			Stock	9.0		Buy	Metric High-Strength Steel Flat Washer, M8 Screw Size, 16mm OD, 1.4mm-1.8mm Thick	Done	OK		http://www.mcmaster.com/#91455a130/=t2nqur
+Frame	Rear train pivot		Pivot support	Raw	1.0		Make	Multipurpose 6061 Aluminum, 3" Thick x 4" Width 6" Length	Done	OK	19.0	http://www.mcmaster.com/#8975K282
+Frame	Rear train pivot			Stock	1.0		Buy	SAE 841 Bronze Flanged-Sleeve Bearing for 5/8" Shaft Diameter, 3/4" OD, 1" Length	Done	OK		http://www.mcmaster.com/#6338k471/=t1kxrg
+Frame	Rear train pivot			Stock	1.0		Buy	Alloy Steel Shoulder Screw, 5/8" Diameter X 5-1/2" Long Shoulder, 1/2"-13 Thread	Done	OK		http://www.mcmaster.com/#91259a816/=t1l05k
+Frame	Rear train pivot	Stock	2.0		Buy	Type 316 Stainless Steel Type A SAE Flat Washer, 5/8" Screw Size, 1-5/16" OD, .07"-.13" Thick	Done	OK		http://www.mcmaster.com/#91950a035/=t1l0a0
+Frame	Rear train pivot	Stock	1.0		Buy	Plain Grade 8 Steel Nylon-Insert Hex Locknut, 1/2"-13 Thread Size, 3/4" Width, 19/32" Height	Done	OK		http://www.mcmaster.com/#90630a125/=t1l6d6
+Front Train	Suspended arms	Stock	4.0		Buy	Super-Swivel Ball Joint Rod End, 1/2"-20 RH Male Shank, 1/2" Ball ID, 1-5/8" Long Thread	Done	OK	3.0	http://www.mcmaster.com/#6960T11	20.36
+Front Train	Suspended arms	Stock			Buy	Zinc Yellow Plated Grade 8 Steel Thin Hex Nut, 1/2"-20 Thread Size, 3/4" Width, 5/16" Height	Done	OK	3.0	http://www.mcmaster.com/#93839a825/=t1lixa	11.53
+Front Train	Suspended arms	Stock	4.0		Buy	Alloy Steel Shoulder Screw, 1/2" Diameter X 2" Long Shoulder, 3/8"-16 Thread	Done	OK	3.0	http://www.mcmaster.com/#91259a716/=t1lm5h
+Front Train	Suspended arms	Stock			Buy	Grade 8 Steel Nylon-Insert Hex Locknut, Zinc-Yellow Plated, 3/8"-16 Thread Size, 9/16" Wide, 29/64" High	Done	OK	3.0	http://www.mcmaster.com/#97135a230/=t1lmjy
+Front Train	Suspended arms	Stock	1.0		Buy	18-8 Stainless Steel Shim, .125" Thick, 1/2" ID, 3/4" OD	Done	OK	3.0	http://www.mcmaster.com/#98126A837
+Front Train	Suspended arms		Part			Make	Easy-to-Weld 4130 Alloy Steel Round Tube, 1.250" (31.75mm) OD, .049" (1,2446mm) Wall Thickness, Length = 6	Done	OK	4.0	http://www.mcmaster.com/#89955k379/=t1lp6o
+Front Train	Suspended arms		Part			Make	Multipurpose 4140/4142 Alloy Steel, Rod, 1-1/2" Diameter, 3' Long	Done	OK	5.0	http://www.mcmaster.com/#8927k17/=t1m46z
+Front Train	Suspended arms		Raw			Make	Multipurpose 4140/4142 Alloy Steel, Rod, 1-1/2" Diameter, 3' Long	Done	OK	7.0	http://www.mcmaster.com/#8927k17/=t1m5ol
+Front Train	Suspended arms	Stock	10.0		Buy	18-8 Stainless Steel Unthreaded Spacer, 1" OD, 3/8" Length, 5/8" Screw Size	Done	OK	7.0	http://www.mcmaster.com/#92320a403/=t1m7b6
+Front Train	Suspended arms	Stock	8.0		Buy	SAE 841 Bronze Flanged-Sleeve Bearing, for 3/8" Shaft Diameter, 5/8" OD, 1" Length	Done	OK	7.0	http://www.mcmaster.com/#6338k465/=t1m7ao
+Front Train	Suspended arms	Stock	4.0		Buy	Alloy Steel Thread-Locking Shoulder Screw, 3/8" Diameter X 2-1/2" LG Shoulder, 5/16"-18 Thread	Done	OK	7.0	http://www.mcmaster.com/#91264a593/=t1m7rv
+Front Train	Suspended arms	Stock	1.0		Buy	Rockshox Monarch R Adjust Rear Air Shock* 1.5X6.5"	Done	OK	8.0	http://www.amazon.com/gp/product/B00K0LZSHO/ref=ox_sc_act_title_2?ie=UTF8&psc=1&smid=A1J8F6C6C3Q5GZ
+Front Train	Suspended arms	Stock	1.0		Buy	RockShox Rear Shock Mounting Hardware-3-Piece Set (1/2X1/2-Inch 38.0x8-mm)	Done	OK	8.0	http://www.amazon.com/gp/product/B0030HUWRQ/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1YTS7KD6U9JIO
+Front Train	Suspended arms	Stock	2.0		Buy	Alloy Steel Shoulder Screw, 8mm Diameter x 45mm Long Shoulder, M6 Thread	Done	OK	8.0	http://www.mcmaster.com/#92981a250/=t1mapy
+Front Train	Suspended arms	Stock			Buy	Metric Type 316 Stainless Steel Nylon-Insert Hex Locknut, M6 Size, 1mm Pitch, 10mm Width, 6mm Height	Done	OK	8.0	http://www.mcmaster.com/#94205a250/=t2xig8
+Front Train	Suspended arms		Raw			Make	Multipurpose 6061 Aluminum, Rectangular Bar, 1-3/4" X 1-3/4", 1' Length	Done	OK	8.0	http://www.mcmaster.com/#9008k51/=t1mbsu
+Front Train	Direction	Stock			Buy	Steel Ball Joint Rod End, Linkage, 5/16"-24 RH Thread Male Shank with Right-Hand Threaded Stud	Done	OK	6.0
+Front Train	Direction	Raw			Make	Multipurpose 6061 Aluminum Tube, 3/8" OD, .277" ID, .049" Wall Thickness Length, ft. 3	Done	OK	6.0	http://www.mcmaster.com/#9056k64/=t2xcht
+Front Train	Direction	Stock			Buy	Black Oxide 18-8 Stainless Steel Hex Nut, 5/16"-24 Thread, 1/2" Width, 17/64" Height	Done	OK	6.0	http://www.mcmaster.com/#97149a170/=t2xd54
+Front Train	Direction	Plate	Raw			Make	Multipurpose 6061 Aluminum, Sheet, .125" Thick, 24" x 24"	Done	OK	9.0	http://www.mcmaster.com/#89015k48/=t1mgbo
+Front Train	Direction	Pivot Lock	Raw	4.0		Make	Multipurpose 6061 Aluminum, Rectangular Bar, 1/2" X 2", 2' Long	Done	OK	9.0	http://www.mcmaster.com/#8975k74/=t1mgdk
+Front Train	Direction	Column Lock	Raw			Make	Multipurpose 6061 Aluminum, Rectangular Bar, 1/2" X 2", 2' Long	Done	OK	9.0	http://www.mcmaster.com/#8975k74/=t1mgn0
+Front Train	Direction	Stock			Buy	Type 316 Stainless Steel Flat-Head Socket Cap Screw, M5 Thread, 14mm Long, 0.8mm Pitch	Done	OK	9.0	https://rizzoma.com/topic/a5212914631b842ff2bd22839ca5e34d/0_b_4ate_5fumv/
+Front Train	Direction	Raw			Make	Easy-to-Weld 4130 Alloy Steel Round Tube, 1.500" OD, .049" Wall Thickness, 6' Length	Done	OK	10.0	http://www.mcmaster.com/#89955k399/=t1mnds
+Front Train	Direction	Raw			Make	Self-Lubricating MDS-Filled Nylon Rod, 2" Diameter, Black custom spacer	Done	OK	10.0	http://www.mcmaster.com/#8554k6/=t1mndj
+Front Train	Direction	Raw			Make	Multipurpose 6061 Aluminum, Rectangular Bar, 1-1/4" x 2-1/4" Length, 0.5 ft	Done	OK	11.0	http://www.mcmaster.com/#8975k955/=t1mqks
+Front Train	Direction	Raw			Make	Multipurpose 6061 Aluminum, 1/2" Thick x 2-1/2" Width Length, ft. 2	Done		12.0	http://www.mcmaster.com/#9872t118/=t2xgcy
+Front Train	Direction	Raw			Buy	ASTM A193 Grade B7 Alloy Steel Threaded Rod, Zinc Yellow Plated, M6 Size, 1-Meter Length, 1mm Pitch	Done	OK	12.0	http://www.mcmaster.com/#98942a114/=t2xgd8
+Front Train	Direction	Stock			Buy	Metric Zinc-Plated Steel Heavy Hex Nut, Class 8, M6 Screw Size, 1mm Pitch, 10mm Wide, 6mm High	Done	OK	12.0	http://www.mcmaster.com/#90725a043/=t2xgex
+Front Train	Direction	Raw			Make	Easy-to-Weld 4130 Alloy Steel Round Tube, 1.250" OD, .049" Wall Thickness, 3' Long	Done	OK	13.0	http://www.mcmaster.com/#89955k379/=t1mt1e
+Front Train	Direction	Stock			Buy	Round Grip, Hex Surface, Fits 1-1/4" OD, 4-5/8" Overall Length	Done	OK	13.0	http://www.mcmaster.com/#9729K76
+Front Train	Direction	Smartphone holder	Part			Make	ABS Filament	Doing	OK
+Front Train	Wheel	Stock	2.0		Buy	2.5-16 Bridgestone TW9 Front Tire	Done	OK		http://www.ebay.com/itm/2-5-16-Bridgestone-TW9-Front-Tire-/371097182103?pt=Motorcycles_Parts_Accessories&hash=item56671d9f97&vxp=mtr
+Front Train	Wheel	Stock	2.0		Buy	ELECTRIC RAZOR MX500 MX650 FRONT TIRE TUBE 16 X 2.5 INNER TUBE ELECTIC DIRT BIKE	Done	OK		http://www.ebay.com/itm/ELECTRIC-RAZOR-MX500-MX650-FRONT-TIRE-TUBE-16-X-2-5-INNER-TUBE-ELECTIC-DIRT-BIKE/191204796988?_trksid=p2047675.c100011.m1850&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D24144%26meid%3D8290371870339610836%26pid%3D100011%26prg%3D10240%26rk%3D1%26rkt%3D10%26sd%3D201121453127
+Front Train	Wheel	Raw			Buy	Multipurpose 6061 Aluminum Rod, 2-3/8" Diameter, 1' Long	Done	OK	15.0	http://www.mcmaster.com/#8974k51/=t1mwx6
+Front Train	Wheel	Stock	1.0		Buy	Metric Zinc-Plated Steel Nylon-Insert Locknut Class 8, M14 Size, 1.5mm Pitch, 22mm Wide, 14mm High	Done	OK	15.0	http://www.mcmaster.com/#90576a147/=t1r9io
+Front Train	Wheel	Stock			Buy	Metric DIN 125 Type 316 Stainless Steel Flat Washer, M14 Screw Size, 28mm OD, 2.3mm-2.7mm Thick	Done	OK	15.0	http://www.mcmaster.com/#90965a220/=t491dp
+Front Train	Wheel	Stock			Buy	Type 18-8 Stainless Steel Socket Head Cap Screw, M5 Thread, 45mm Length, 0.8mm Pitch	Done	OK	15.0	http://www.mcmaster.com/#91292a195/=t4926u
+Front Train	Direction	Stock	1.0		Buy	Type 18-8 Stainless Steel Socket Head Cap Screw, M5 Thread, 45mm Length, 0.8mm Pitch	Done	OK	11.0	http://www.mcmaster.com/#91292a195/=t1ravi
+Front Train	Wheel	Stock	1.0		Buy	Class 8 Steel Nylon-Insert Hex Flange Locknut Zinc-Plated, M5 Size, .8mm Pitch, 8mm Wide, 7.1mm High	Done	OK	15.0	http://www.mcmaster.com/#92461a200/=t1rc0d
+Front Train	Wheel	Raw			Buy	Carbon Fiber Cloth Fabric 2x2 Twill 50" 12k 19.7oz 10yd x1	Done	OK	14.0	http://www.ebay.com/itm/111398620579
+Front Train	Wheel	Raw			Buy	Fiberglass 2x2 Twill Cloth Fabric 38" 8.5oz Style 7725	Done	OK	14.0	http://www.ebay.com/itm/111398609150
+Front Train	Wheel	Raw			Buy	Epoxy Resin 2:1 slow Carbon Fiber - Fiberglass - Kevlar	Done	OK	14.0	http://www.ebay.com/itm/121377398723
+Front Train	Hub carrier			Part	2.0		Make	High-Strength 2024 Aluminum 1-1/4" Thick, 2" Width	Doing	OK	1.0	http://www.mcmaster.com/#89215k194/=t1reel	147.77
+Front Train	Hub carrier		C-Clip	Stock	2.0		Buy	Zinc/Yellow Plated Steel Internal Retaining Ring for 1-11/16" Bore Diameter	Done	OK		http://www.mcmaster.com/#98409a245/=t1rgvc
+Front Train	Hub carrier		Bearing	Stock	2.0		Buy	SKF 3302 A-2RS1TN9/MT33 Bearing AMAT 0040-95446 Lot of 4 New	Done	OK		http://www.ebay.com/itm/141324388977
+Front Train	Hub carrier			Part			Make	Multipurpose 6061 Aluminum, 1-1/2" Thick x 2" Width Length, ft. 2	Doing	OK	2.0	http://www.mcmaster.com/#9872t198/=t42m23	42.82
+Front Train	Hub carrier			Stock			Buy	Class 10.9 Steel Button-Head Socket Cap Screw, M6 Size, 18 mm Length, 1 mm Pitch	Review		2.0	http://www.mcmaster.com/#91239a323/=t42nhg	10.57
+Front Train	Brake	Disc	Stock	2.0		Buy	NEW BENGAL Bike Bicycle Disk Disc Brake Caliper 203mm F & R Set + PADS	Done	OK		http://www.ebay.com/itm/120946747779	57.62
+Front Train	Brake	Caliper	Stock	2.0		Buy	NEW BENGAL Bike Bicycle Disk Disc Brake Caliper 203mm F & R Set + PADS	Done	OK		http://www.ebay.com/itm/120946747779	57.62
+Front Train	Brake	Hose	Stock	1.0		Buy	ODYSSEY BMX BIKE GYRO G3 UPPER BRAKE CABLE 425MM LONG	Done	OK		http://www.ebay.com/itm/300703733928
+Front Train	Brake	Hose	Stock	4.0		Buy	BICYCLE BIKE Brake Cable + Housing Braid Silver NEW TW	Done	OK		http://www.ebay.com/itm/120600862661
+Front Train	Brake	Levers	Stock			Buy	Levers Golden motor that came with motor	Done	OK
+Rear Train	Motor	G26M03.001		Part	1.0		Buy	Motor	Done	OK
+Rear Train	Transmission		Belt	Part	1.0		Buy	5mm HTD® Timing Belts	Done		http://www.beltingonline.com/5mm-htd-timing-belts-4575%3A75ad1cc589b643e46330bbee7ba79dc1
+Rear Train	Transmission			Stock	1.0		Buy	20 Tooth HTD5 Pulley (20-5M-25F)	Done		20.0	http://www.beltingonline.com/20-tooth-htd5-pulley-20-5m-25f-7794
+Rear Train	Transmission			Stock			Buy	24 Tooth HTD5 Pulley (24-5M-25F)	Done		20.0	http://www.beltingonline.com/24-tooth-htd5-pulley-24-5m-25f-7797%3Ad532c6a9e27ee47d64345a776a8c45ff
+Rear Train	Transmission			Raw			Make	Multipurpose 6061 Aluminum Rod 2-3/8" Diameter, 1' Long 1feet	Done	OK	20.0	http://www.mcmaster.com/#8974k51/=t1rsyh
+Rear Train	Transmission			Stock	1.0		Buy	72 Tooth HTD5 Pulley (72-5M-25)	Done		21.0	http://www.beltingonline.com/72-tooth-htd5-pulley-72-5m-7807
+Rear Train	Transmission			Raw			Make	Multipurpose 6061 Aluminum Rod 2-3/8" Diameter, 1' Long 1feet	Done	OK	21.0	http://www.mcmaster.com/#8974k51/=t1rsyh
+Rear Train	Transmission			Stock			Buy	Black Class 12.9 Socket Head Cap Screw, Alloy Steel, M5 Thread, 70mm Length, 0.80mm Pitch	Done	OK	21.0	http://www.mcmaster.com/#91290a272/=t2xtw8
+Rear Train	Transmission			Raw			Make	Multipurpose 6061 Aluminum Rod, 2-3/8" Diameter, 1' Long 1feet	Done	OK	22.0
+Rear Train	Transmission			Stock			Buy	Class 10.9 Steel Button-Head Socket Cap Screw, M6 Size, 18 mm Length, 1 mm Pitch	Done	OK	22.0
+Rear Train	Transmission		Keyshaft	Raw	1.0		Make	Metric Key Stock Oversized, Zinc-Plated Steel, 5mm x 5mm, 12" Long	Done	OK	23.0	http://www.mcmaster.com/#92288a120/=t1runq
+Rear Train	Arm	Profile	Raw			Make	Multipurpose 6061 Aluminum Rectangular Tube, 1/8" Wall Thickness, 2" x 4" Length, ft.6	Done	OK	24.0	http://www.mcmaster.com/#6546k42/=t2m24g
+Rear Train	Arm	Raw			Make	Multipurpose 6061 Aluminum, Sheet, .125" Thick, 24" x 24"	Done	OK	25.0	http://www.mcmaster.com/#89015K48
+Rear Train	Arm	Stock			Buy	Thread-Locking Socket Head Cap Screw, Alloy Steel, M8 Thread, 20mm Long, 1.25mm	Done	OK	25.0	http://www.mcmaster.com/#91760A426
+Rear Train	Arm	Stock			Buy	Metric Type 316 Stainless Steel Large-Diameter Flat Washer, M8 Screw Size, 24mm OD, 1.8mm-2.2mm Thick	Done	OK	25.0	http://www.mcmaster.com/#95211a180/=t2xpfl
+Rear Train	Arm	Raw			Make	Multipurpose 6061 Aluminum, 2" Thick x 4" Width Length, ft. 1/2	Done	OK	26.0	http://www.mcmaster.com/#8975k266/=t2xq41
+Rear Train	Arm	Stock			Buy	Type 316 Stainless Steel Flat-Head Socket Cap Screw, M5 Thread, 14mm Long, 0.8mm Pitch	Review		26.0
+Rear Train	Brake	Disc	Stock	1.0		Buy	NEW BENGAL BIKE BICYCLE Disk Disc Brake Caliper 203mm Rear SET	Done	OK		http://www.ebay.com/itm/330761057276
+Rear Train	Brake	Caliper	Stock	1.0		Buy	NEW BENGAL BIKE BICYCLE Disk Disc Brake Caliper 203mm Rear SET	Done	OK		http://www.ebay.com/itm/330761057276
+Rear Train	Brake	Part			Make	Caliper mount	Doing
+Rear Train	Brake	Caliper mount	Raw			Make	Multipurpose 6061 Aluminum, 1-1/2" Thick x 2" Width Length, ft. 2	Done	OK	27.0
+Rear Train	Brake	Hose	Stock	1.0		Buy		Done
+Rear Train	Suspension	Stock	1.0		Buy	Rockshox Monarch R Adjust Rear Air Shock* 1.5X6.5"	Done	OK		http://www.amazon.com/gp/product/B00K0LZSHO/ref=ox_sc_act_title_2?ie=UTF8&psc=1&smid=A1J8F6C6C3Q5GZ
+Rear Train	Suspension	Stock	1.0		Buy	RockShox Rear Shock Mounting Hardware-3-Piece Set (1/2X1/2-Inch 38.0x8-mm)	Done	OK		http://www.amazon.com/gp/product/B0030HUWRQ/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1YTS7KD6U9JIO
+Rear Train	Suspension	Stock			Buy	Black Class 12.9 Socket Head Cap Screw, Fully Threaded, Alloy Steel, M8 Thread, 45 mm Long	Done	OK	28.0	http://www.mcmaster.com/#91290a211/=t2zsgq
+Rear Train	Suspension	Raw			Make	Multipurpose 6061 Aluminum, Rectangular Bar, 1" x 4", 1/2' Long	Done		28.0	http://www.mcmaster.com/#9872t175/=t2zt10
+Rear Train	Suspension	Raw			Make	Multipurpose 4140/4142 Alloy Steel, Metric Tight-Tolerance Rod, 8mm Diameter, 1' Long	Done	OK	28.0	http://www.mcmaster.com/#5836t225/=t2ztla
+Rear Train	Wheel	Stock	1.0		Buy	2.5-16 Bridgestone TW9 Front Tire	Done	OK		http://www.ebay.com/itm/2-5-16-Bridgestone-TW9-Front-Tire-/371097182103?pt=Motorcycles_Parts_Accessories&hash=item56671d9f97&vxp=mtr
+Rear Train	Wheel	Stock	3.0		Buy	ELECTRIC RAZOR MX500 MX650 FRONT TIRE TUBE 16 X 2.5 INNER TUBE ELECTIC DIRT BIKE	Done	OK		http://www.ebay.com/itm/ELECTRIC-RAZOR-MX500-MX650-FRONT-TIRE-TUBE-16-X-2-5-INNER-TUBE-ELECTIC-DIRT-BIKE/191204796988?_trksid=p2047675.c100011.m1850&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D24144%26meid%3D8290371870339610836%26pid%3D100011%26prg%3D10240%26rk%3D1%26rkt%3D10%26sd%3D201121453127
+Rear Train	Wheel	Raw			Buy	Multipurpose 6061 Aluminum Rod, 2-3/8" Diameter, 1' Long	Done	OK	15.0	http://www.mcmaster.com/#8974k51/=t1mwx6
+Rear Train	Wheel	Stock	1.0		Buy	Metric Zinc-Plated Steel Nylon-Insert Locknut Class 8, M14 Size, 1.5mm Pitch, 22mm Wide, 14mm High	Done	OK	15.0	http://www.mcmaster.com/#90576a147/=t1r9io
+Rear Train	Wheel	Stock			Buy	Metric DIN 125 Type 316 Stainless Steel Flat Washer M14 Screw Size, 28mm OD, 2.3mm-2.7mm Thick	Done	OK	15.0	http://www.mcmaster.com/#90965a220/=t2zqs6
+Rear Train	Wheel	Stock	1.0		Buy	Type 18-8 Stainless Steel Socket Head Cap Screw, M5 Thread, 45mm Length, 0.8mm Pitch	Done	OK	15.0	http://www.mcmaster.com/#91292a195/=t1ravi
+Rear Train	Wheel	Stock	1.0		Buy	Class 8 Steel Nylon-Insert Hex Flange Locknut Zinc-Plated, M5 Size, .8mm Pitch, 8mm Wide, 7.1mm High	Done	OK	15.0	http://www.mcmaster.com/#92461a200/=t1rc0d
+Rear Train	Wheel	Raw			Buy	Carbon Fiber Cloth Fabric 2x2 Twill 50" 12k 19.7oz 10yd x1	Done	OK	14.0	http://www.ebay.com/itm/111398620579
+Rear Train	Wheel	Raw			Buy	Fiberglass 2x2 Twill Cloth Fabric 38" 8.5oz Style 7725	Done	OK	14.0	http://www.ebay.com/itm/111398609150
+Rear Train	Wheel	Raw			Buy	Epoxy Resin 2:1 slow Carbon Fiber - Fiberglass - Kevlar	Done	OK	14.0	http://www.ebay.com/itm/121377398723
+Seat	Canvas	Raw	Buy	Multipurpose 6061 Aluminum, Sheet, .125" Thick, 36" x 36"	Done	OK		http://www.mcmaster.com/#89015k75/=t2xju4
+Seat	Foam	Raw	Buy	Super-Cushioning Polyurethane Foam, 3/4" Thick, 36" x 36" Firmness 5	Done	OK		http://www.mcmaster.com/#8643k535/=t2xk9s
+Rear Train	Transmission	Stock	Buy	Black Class 8 Steel Serrated-Flange Hex Locknut, M5 Size, 0.8mm Pitch, 8mm Width, 4.3mm Overall H	Done	OK	21.0
+	Buy	Multipurpose 6061 Aluminum, 1-1/2" Thick x 3" Width X 1' Length	Done	OK
+## sheet: Machines
+Machine	Kit Setup
+1.0	2.0	3.0	4.0	5.0	6.0	7.0	8.0	9.0	10.0
+CNC Table
+## sheet: Tools
+Groups	Tool	Quantity	Supplier link	Status	Inventory	Unit Price	Box #	1.0	2.0	3.0	4.0	5.0	6.0	7.0	8.0	9.0	10.0	11.0	12.0	13.0	14.0	15.0	16.0	17.0	18.0	19.0	20.0	21.0	22.0	23.0	24.0	25.0	26.0	27.0	28.0	29.0	30.0
+	Economy Tap Wrench, Straight Handle, for No. 0 to 1/2" Tap Sizes	1.0	http://www.mcmaster.com/#25605A75	Done	Stored	7.0					x
+Suspended arms	General Purpose Tap, Starting (Taper), 1/2"-20 Thread Size	1.0	http://www.mcmaster.com/#2521a665/=t1lwl2	Done	Stored	15.09	7.0					x
+Suspended arms	Gen Purp Black-Oxide High-Speed-Steel Jobbers' Drill Bit, 29/64", 5-5/8" Oal, 3.5" Drill Depth, 135 Degree Point	1.0	http://www.mcmaster.com/#2901a138/=t1m483	Done	Stored	7.0					x
+PRFC	High-Speed Steel Metric Size Chucking Reamer, 8MM/.3150" Diameter, 1-1/2" Flute LG, .2792" Shank Diameter	1.0	http://www.mcmaster.com/#8851a23/=t1m99h	Done	Stored	25.11	7.0								x
+PRFC	Metric Black&gold Oxide High-Speed-Steel Jobbers Drill Bit, 7.9MM, 114MM Oal, 79.8MM Drill Depth, 135 Degree Point	1.0	http://www.mcmaster.com/#30565a304/=t1m99s	Done	Stored	5.19	7.0								x
+Suspended arms	3M Adhesive Cartridge, DP460 High Strength Epoxy, 1.25 Ounces	1.0	http://www.mcmaster.com/#7467a26/=t1mdho	Done	Stored	7.0
+Suspended arms	2: 1 Mix Ratio Dual Cartridge Plunger for 3M Gun	1.0	http://www.mcmaster.com/#7467a48/=t1mdho	Done	Stored	7.0
+Direction	General Purpose High-Speed-Steel Slitting Cutter, 2-3/4" Cutter Diameter, .008" Thickness, 1" Hole Diameter, 72 Teeth	2.0	http://www.mcmaster.com/#3062a38/=t1mpsh	Done	Stored	7.0											x
+Direction	1/4 inches drill in the shop	1.0	Done	Stored	7.0
+Direction	General Purpose Tap, Starting (Taper), 5/16"-18 Thread Size 5/16 - 18 tap	1.0	http://www.mcmaster.com/#2521a572/=t1mptu	Done	In Use	6.61	7.0							x		x
+Direction	High-Speed Steel Lathe Tool, Style 8, 5/16" Square x 2-1/2" Overall Length	1.0	http://www.mcmaster.com/#3364a36/=t1r6pt	Done
+Direction	Metric Hex Die and File Set for Thread Repair	1.0	http://www.mcmaster.com/#2616a22/=t1r6ps	Done	Stored	7.0
+	High-Speed Steel Chucking Reamer 1/2" Diameter, 2" Flute Length	1.0	http://www.mcmaster.com/#2995a74/=t1rfb2	Done	Stored	26.96	7.0	x
+Hub carrier	Carbide-Tipped Boring Tool for Steel, 7/16" min Hole Diameter, 3-11/16" Long	1.0	http://www.mcmaster.com/#3296a552/=t1rfg1	Done		24.38	7.0	x
+Hub carrier	Grooving Tool for Retaining Ring 0.85-1.35mm Groove Width, 1/4" Shank Diameter	1.0	http://www.mcmaster.com/#32335a75/=t1rfc3	Done	In Use	19.86	7.0	x
+Hub carrier	TIN Coated High-Speed Steel Two-Flute End Mill 1/2" Mill Diameter, 1/2" Shank Diameter, 3" Overall Length	1.0	http://www.mcmaster.com/#8949a23/=t1rff6	Done	Stored	19.86	7.0	x
+Hub carrier	Heavy Duty Fixed-Tip Retaining-Ring Pliers Internal with Straight Tip, 3/4" to 2-3/8" Bore Diameter	1.0	http://www.mcmaster.com/#5449a92/=t1rffe	Done	Stored	22.96	7.0	x
+Transmission	Replaceable-Blade Adjustable-Size Hand Reamer 27/32" - 15/16" Range, 8-1/8" Overall Length	1.0	http://www.mcmaster.com/#2987a17/=t1rpn6	Done	Stored	7.0																				x
+Transmission	Square File Medium Finish, 4" Long	1.0	http://www.mcmaster.com/#4235a17/=t1rpnr	Done	Stored	7.0											x
+Wheel	nitrile gloves	Done	Stored	2.0
+Wheel	Disposable Respirator, for Organic Vapors, Medium	3.0	Done	Stored
+Wheel	measuring buckets	Done	Stored
+Wheel	canvas dropcloth	Done	Stored	2.0
+Wheel	brushes	5.0	Done	Stored	2.0
+Wheel	acrylic	1.0	Done	Stored	2.0
+spot welder	1.0	Done	Stored	3.0
+General Purpose Tap, Starting (Taper), 3/8"-24 Thread Size	1.0	Done	Stored	7.0
+General Purpose Tap, Starting (Taper), 3/8"- 16 Thread Size	1.0	Done	In Use	7.0		x
+tin coated high-speed steel two-flute end mill 3/4" mill diameter, 3/4" shank diameter, 1-5/16" length of cut	Done	Stored	7.0
+Standard Multipropose Cloth Sanding Sheet, 240 Grit, 9" X 11'	10.0	Done	Stored	7.0
+hss 1/4 3/8 1/2 x 2-5/16	Done	Stored	7.0
+hs endmill ball endmill 1/2 x 1/2 x 2-7/32 x 4	Done	Stored	7.0
+	Tunsten Electrode, Pure Tungsten, 2-14" Long, 1/16" Diameter	1.0	Done	Stored
+	Tunsten Electrode, Pure Tungsten, 2-14" Long, 3/32" Diameter	Done	Stored
+	Replacement Part for TIG Torches, 1/16" Collect for Torche Series No. 17, 18, 26	1.0	Done	Stored
+	Replacement Part for TIG Torches, 1/16" Collect Body for Torche Series No. 17, 18, 26	1.0	Done	Stored
+	Replacement Part for TIG Torches, 3/32" Collect Body for Torche Series No. 17, 18, 26	1.0	Done	Stored
+	Replacement Part for TIG Torches, 3/32" Collect for Torche Series No. 17, 18, 26	1.0	Done	Stored
+	Welding Rod, TIG, 1/16' Diameter, Trade No. ER4043, 1lb	1.0	Done	Stored
+PRFC	Metric Class 8.8 Plain Steel Threaded Rod, M8 Size, 1 Meter Length, 1.25 mm Pitch1	http://www.mcmaster.com/#99055a125/=t2wlt8	Done	Stored
+PRFC	Metric Plain Steel Hex Nut, Class 8, M8 Size, 1.25MM Pitch, 13MM W, 6.5MM H, packs of 1001	http://www.mcmaster.com/#90592a022/=t2wp77	Done	Stored
+PRFC	Miniature Blade for Dremel-Type Tools for Ceramic & Acrylic, 7/8" Diameter, .011" Thick	http://www.mcmaster.com/#4301a24/=t2wp78	Done	Stored	7.0
+Wheel	Dremel Electric Die Grinder for Bits/Burs, 100-N/7, Single Speed, with 7 Accessories	http://www.mcmaster.com/#catalog/120/2617/=t2wq2z	Done	Stored	7.0
+General Purpose Tap, Starting (Taper), 6 x 1mm Thread Size	http://www.mcmaster.com/#8305a17/=t2wux1	Done	In Use	7.04	7.0		x
+General Purpose Tap, Starting (Taper), 5 x 0.8mm Thread Size	1.0	http://www.mcmaster.com/#8305a16/=t2wujo	Done	Stored	6.67	7.0									x
+General Purpose Tap, Starting (Taper), 5/16"-24 Thread Size	http://www.mcmaster.com/#2521a662/=t2wuoe	Done	Stored	6.61							x					x
+Metric Black&Gold Oxide High-Speed Steel Jobbers Drill Bit, 4.2mm, 83mm Overall Length, 49.2mm Drill Depth, 135 Degree Point	1.0	http://www.mcmaster.com/#30565a263/=t2x1v0	Done	Stored	2.02	7.0									x
+Gen Purp Black-Oxide High-Speed Steel Jobbers' Drill Bit, 5/16", 4-1/2" Overall Length, 2.7" Drill Depth, 135 Degree Point	1.0	http://www.mcmaster.com/#2901a128/=t2x279	Done	In Use	4.28			x
+Metric Black&Gold Oxide High-Speed Steel Jobbers Drill Bit, 5.0mm, 92mm Overall Length, 61.1mm Drill Depth, 135 Degree Point	1.0	http://www.mcmaster.com/#30565a272/=t2x2fg	Done	In Use	2.59	7.0		x
+Round Grip, Hex Surface, Fits 1-1/4" OD, 4-5/8" Overall Length	http://www.mcmaster.com/#9729k76/=t2x3jy	Done
+Very Easy-to-Machine 1215 Carbon Steel, Square Bar, 1" Square 2x 1feet	http://www.mcmaster.com/#4416t47/=t2x4ey	Done
+General Purpose Tap, Taper, 8 x 1.25mm, D3 Pitch Diameter, 4 Flute	http://www.mcmaster.com/#26015a167/=t2zuvp	Done	Stored	7.0													x
+PRFC	Power Cord with Three-Blade Plug, 18 Gouge Wire, 6' Long SPT-1 Cord	Done	Stored	10.0
+Resident-Repellant Power Cable 18 Gauge, 3 Wires, 10ft	Done	Stored	10.0
+TICN Coated High-Speed-Sheet 4-Flute Center Cut End Mill 1/8" Mill Diameter, 3/8" Shank Diameter, 3/8" Length of Cut	Done	Stored	7.0
+PRFC	Vaccum	1.0	http://www.ebay.fr/itm/POMPE-A-VIDE-FRIGORIFIQUE-V115-/141218481384?pt=FR_YO_MaisonJardin_Outils_OutilsElectriques&hash=item20e14704e8	Done	Stored	shop
+PRFC Molds	3M 5153 Teflon PTFE Glass Cloth Back 500 Degree Tape	http://www.ebay.com/itm/120804005035	Done	Stored
+PRFC Molds	Premium MDF (Common: 3/4-in x 48-in x 96-in; Actual: 0.75-in x 49-in x 97-in)	http://www.lowes.com/pd_37461-99899-M31LW1249097_4294801325__?productId=3604212&Ns=p_product_qty_sales_dollar|1&pl=1&currentURL=%3FNs%3Dp_product_qty_sales_dollar%7C1&facetInfo=	Done	Stored
+PRFC Molds	Titebond 128-oz Wood Glue Adhesive	http://www.lowes.com/pd_2500-970-1416_0__?productId=1071495&Ntt=titebond&pl=1&currentURL=%3FNtt%3Dtitebond&facetInfo=	Done	Stored
+PRFC	Ball-End High-Speed-Steel Tin-Coated Two-Flute End Mill, 1/2" Mill Diameter, 1/2" Shank Diameter, 4" Overall Length	http://www.mcmaster.com/#8900A36	Done	Stored
+PRFC	General Purpose Tape - Adhesive on Both Sides, 1/2" Width X 36 Yards Length	http://www.mcmaster.com/#77185A21	Done	Stored	7.0
+PRFC	Dremel Electric Die Grinder for Bits/Burs, 100-N/7, Single Speed, with 7 Accessories	http://www.mcmaster.com/#catalog/120/2617/=t2wcwf	Done	Stored
+PRFC	Microwave Oven Ventilation Motor ASM WB26X167	http://www.ebay.com/itm/221402383614	Done
+PRFC	AGPtek® Dual Digital Display PID Temperature Controller SSR(2 Alarms)	http://www.amazon.com/AGPtek%C2%AE-Digital-Display-Temperature-Controller/dp/B005NGL4KG/ref=sr_1_1?ie=UTF8&qid=1405313520&sr=8-1&keywords=Dual+PID+Digital+Temperature+Controller	Done
+PRFC	1/2" x 49" x 97" MDF Panel	http://www.menards.com/main/building-materials/panel-products/industrial-panels/mdf/1-2-x-49-x-97-mdf/p-1907422-c-13338.htm	Done
+PRFC	Very High-Temperature Mineral Wool Insulation, Plain Faced, 1" Thick, 24" X 48" Sheet	http://www.mcmaster.com/#9328k41/=t3hjdk	Done
+PRFC	High Temperature Aluminum Foil Tape 4" Width x 5 Yards Length, .005" Thick	http://www.mcmaster.com/#7631a84/=t3hjom	Done
+PRFC	Surface-Mount Hinge Steel, Zinc-Plated, Removable Pin, 3" High, 2-1/2" Wide	http://www.mcmaster.com/#1798a25/=t3hjw9	Done
+PRFC	Light Duty Friction-Grip Caster 2-3/8" Nylon Wheels, 1-3/16" x 2" Plate	http://www.mcmaster.com/#22575t25/=t3hk77	Done
+PRFC	Oval-Grip Pull Handle with Through Holes Tubular Steel, Zinc Plated Finish, 4-1/8" Center-to-Center	http://www.mcmaster.com/#1646a13/=t3hki4	Done
+PRFC	Ultra-Thin Heat Sheet 115 VAC, Square, 6" x 6", 180W @ 5W/sq. in.	http://www.mcmaster.com/#35475k632/=t3hlb3	Done
+PRFC	480°F Braided Wire 18 Gauge, Tan	http://www.mcmaster.com/#8240k31/=t3hlr4	Done
+PRFC	Metric Type 316 Stainless Steel Large-Diameter Flat Washer M6 Screw Size, 18mm OD, 1.4mm-1.8mm Thick	http://www.mcmaster.com/#95211a160/=t3hnbi	Done
+PRFC	Screw for Plywood and Particleboard Flat Head, Number 10, 1-1/2" Long	http://www.mcmaster.com/#90252a239/=t3ho30	Done
+PRFC	Easy-to-Attach Thermocouple Probe Bolt on, Type K, 24-Gauge Wire, 32° to 900°F	http://www.mcmaster.com/#3648k24/=t3ho3u	Done
+PRFC	AC Motor-Run Capacitor 370 VAC, 10 Microfarad Rating	http://www.mcmaster.com/#7602k27/=t3ho3u	Done
+Straight - Blade, Three - Blade Famale Connector, NEMA 5-15	Done	Stored	7.0
+TICN Coated High-Speed-Sheet Two-Flute End, Mill 1/2" Mill Diameter, 1/2" Shank Diameter, 3" Overall Length	2.0	Done	Stored	7.0
+Gen Purp Black-Oxide High-Speed-Steel Jobbers' Drill Bit, Size P, 4-5/8" Oal, 2.8" Drill Depth, 135 Degree Point	1.0	Done	Stored	7.0											x
+Gen Purp Black-Oxide High-Speed-Steel Jobbers' Drill Bit, Size I, 4-1/8" Oal, 2.5" Drill Depth, 135 Degree Point	1.0	http://www.mcmaster.com/#2901a152/=t2x2m8	Done	Stored	3.96	7.0						x
+Gen Purp Black-Oxide High-Speed-Steel Jobbers' Drill Bit, 5/16", 4-1/2" Oal, 2.7" Drill Depth, 135 Degree Point	1.0	Done	Stored	7.0
+Long-Life Tin-Coated High-Speed-Steel Jobbers' Drill Bit, 1/8", 2-3/4" Oal, 1.4" Drill Depth, 135 Degree Point	1.0	Done	Stored	7.0
+Misting Coolant Concentrate, Kool Mist Formula 78, 1-Gallon Container	1.0	Shelf
+Metric Black Oxide High-Speed Steel Jobbers' Drill Bit 6.0mm, 93mm Overall Length, 45mm Drill Depth, 118 Degree Point	1.0	http://www.mcmaster.com/#2958a94/=t479pz	Done	Stored	3.0										x
+screw for Plywood and Particleboard Flat Head, Number 10, 1-1/2" Long

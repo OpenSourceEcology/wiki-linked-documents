@@ -1,0 +1,80 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vStH7vwDcDkftT3st9M5Vyu4PAveOeT5qi49OSsO253o_UehRl4WwXrrp3HeW8Il08mT_CANrKfw_xj/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Precious_Plastic_Shredder
+
+## slide 1
+Production Engineering Review
+
+No need to machine shaft. Just use hex bearings with 3D printed holders:
+
+Get rid of countersunk holes inside machine. No way to hold bolt for tightening. Extra tooling is needed for countersink hole.
+
+Get rid of coupler - use 3D printed hex coupler
+
+## slide 2
+Production Engineering Review 2
+
+Eliminate requirement of machining a precise distance on shaft. Done by using heavy duty 3D printed hex coupler on 3D prined geardown.
+
+## slide 3
+Solution
+
+Shorten breaker bar (better material efficiency)
+
+Enlarge spacer disk
+(allows shorter breaker bar, less clogging)
+
+Add final spacer to butt up against bearing, as part of bearing holder so last spacer is not necessary
+
+3D print the spacers; they are not doing anything. 30% reduction of  the CNC cutting requirement.
+
+## slide 4
+Solution 2
+
+1. Rotor is assembled separately.
+2. Assembly breaker bars are all welded, held in place with through-rod.
+3. 3 other sides are put on
+4. Rotor is inserted from the top, located by welding the bolt plate where needed
+
+Avoids whole mess of putting the entire thing monolithically together in a way that is precise. Just slip the rotor in to an assembly
+
+Bearing w/ holder
+
+## slide 5
+Precious Plastic Shredder + OSE
+
+CAD from
+Precious
+Plastic
+
+OSE CAD
+
+x 18
+
+## slide 6
+Build Procedure - GhettoShredder
+
+1. Build breaker bar
+a. [18] ¼”x2” flat, 1” long
+b. [18] 3/16”x2” flat, 3” long
+
+
+
+
+2. Build shallow (2” deep) Box around breaker bar
+
+
+
+3. Add bearings
+
+
+
+
+4. Add shaft
+5. Weld on tines
+6. Put a handle on shaft, test it
+7. When it works, extend sides up to get a box shape:
+
+6”
+
+Results: Careful attention must be brought to having flat bars. Cutting with abrasive cutoff works, but not metal shear as that flattens out the steel. Spacing can be obtained by using say ¼” and 3/16”  flat bar.

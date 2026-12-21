@@ -1,0 +1,173 @@
+Title: Dev Team - Jul 5, 2017
+Source: https://docs.google.com/presentation/d/1QPrkDaIak28j-njEjqI-Hq-BCWMjK8ojUip2Uz8Y9Sc
+Linked from: https://wiki.opensourceecology.org/wiki/July_2017; https://wiki.opensourceecology.org/wiki/Wed_Jul_5,_2017
+
+OSE Dev Team Meeting Agenda
+Wed Jul 5 , 2017
+1 PM CST USA Time
+
+
+Welcome - Team Numbers
+Timeline
+Progress Report
+Work Allocation 
+
+Link
+
+
+
+D3D CNC Circuit Mill - Shane Log, D3D CNC Circuit Mill
+  
+Progress
+
+
+
+Try 1
+  
+
+D3D CNC Circuit Mill - Shane Log, D3D CNC Circuit Mill
+  
+Progress
+
+
+
+Broken bit                      Try 1               Lowering XY Gantry
+
+Progress
+
+
+
+Open Source Power Meter
+  
+
+Progress
+D3D 13” Version - by Marcin
+
+Progress
+Print Cluster - Frames
+
+D3D 13”
+  
+
+Print Cluster
+
+
+Raspberry Pi
+V3 w/Built in Ethernet
+Computer with FreeCAD
+Wireless
+Router with Internet
+SD Card
+Micro USB for Power
+Wall Plug 5A 2V
+3D Printer
+RAMPS BOARD
+Wireless Add-On
+SD Card
+USB Hub
+USB to UART Converter
+UART Transmitter
+Arduino
+1km UART Transmitter
+3D Printer
+3D Printer
+3D Printer
+External Power Source
+Cable
+
+Loading an Operating System on a Raspberry Pi 
+D3D 13” Version - by Marcin
+
+Creating the OSE Printer Cluster OS
+Octopi 
+
+¾” barb from Sand Filter
+Sand Filter Backwash Suction
+1.5” flexible tubing
+Cistern 
+Drain
+Drain Detail - Working Doc Link
+
+¾” barb from Sand Filter
+Sand Filter Backwash Suction
+1.5” flexible tubing
+Cistern 
+Drain
+CNC Torch Table
+Oliver Log
+
+¾” barb from Sand Filter
+Filament Maker
+Israel Log
+
+Filament Maker
+
+Team Swarm on Filament Maker
+vBOM - ok
+Full CAD - current step 
+Fabrication Drawings 
+Purchasing BOM
+Step-by-Step
+Tool List
+Precutting
+3D Printing
+Assembly
+
+12 Extruder Case
+11 Case TR
+13 H Hopper
+1 Case TL
+2 Knob
+10 Case BR
+8 Corner Panel + Hole
+7 Bottom Panel: BL - BR - TL - TR 
+6 Front Panel
+5 Fan Bracket
+9 Side Panel: R - T - L
+Big Box Enclosure + Hopper
+Roberto Log
+
+3 Case BL
+4 Corner Panel: TR - TL - BL
+Final Assembly: (20 parts)
+with Sketches (202 KB)
+w/o Sketches (73 KB)
+After opening a STL file, I use the tool: "Create shape from mesh..." and "Refine shape", both in Part Wb.  For measure the circles I use the "Measure distance" tool in Tools menu, because I can't create circular dimensions in the Drawing Dimensioning Wb with the shapes I get from the STLs. To create shortcuts: Tools menu -> Customize -> Keyboard. To take the measurements it is very useful to change Draw style to Points or Wireframe in View menu. I will wait feedback before uploading the files w/o sketches.
+
+Website progress
+
+CNC Torch
+
+
+Roberto
+Cedric
+Jose
+Chas
+Ayo
+Abe
+Filament Extruder
+Website
+Universal Controller - FreeCAD of Electronics
+Kassie
+Israel
+Oliver 
+Dixon
+Jozef 
+Extruder
+Marcin
+Height Controller
+New Dev Orientation
+Will
+FEA FreeCAD
+Filament Extruder
+Print Cluster
+Christian
+
+Dixon finding/questions
+
+Proper upload of unsimplified/simplified files?:http://opensourceecology.org/wiki/File:LFX_Nipple_Black_Iron.fcstd unsimplified may still be useful in some levels of instructionals and for those with poweful workstations, but simplified file has reached 5kb with all major features.  Small enough?
+
+File conventions:OSE Linux says no slashes in filenames, seems to not accept saved files in some locations?
+
+Roberto: 
+Why use simplified FreeCAD files for print, instead of the original STL files available in the Lyman filament extruder Part library?

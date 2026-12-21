@@ -1,0 +1,304 @@
+Title: CEB Press (drawer module)
+Source: https://docs.google.com/presentation/d/11ZlpOzMNlIssL34HmSo-Q4j0asGqrDSd10Xue7zYJZQ
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_6; https://wiki.opensourceecology.org/wiki/Chrisc_log; https://wiki.opensourceecology.org/wiki/Greg_Log
+
+Lead Contributors:
+Chris Chou
+Greg Buckland
+
+Source File:
+Go to OSE Wiki
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+CEB 6 Drawer Module
+Assembly Summary
+Open Source Ecology Developer’s Manual
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Estimated time to complete:
+Preparation and Parts Inventory: 20 min
+Initial assembly and Tack Welding: 20 min
+Seam welding: 50 min
+Grinding and finishing: 15 min
+TOTAL: 105 min (~2 hrs)
+
+Difficulty: 6/10 (final product measurements must be accurate  to +/- 1/32-1/16)
+Build Time and Overview
+Final Product: Drawer Module
+Top view
+Bottom view
+Design Rationale:
+
+The drawer is the beating heart of the CEB Press. If you understand its design and function, you understand the essential mechanism of how the CEB Press loads soil, compresses it into bricks, and ejects them.
+
+The drawer loads soil, ejects bricks, seals the chamber for brick pressing, and it the surface against which bricks are pressed.
+
+Assembly note: Tabs and slots allow 3D-jigsaw-puzzle assembly style. Pieces will only fit together one way.
+DONE
+
+Drawer ModuleDrawer Location in CEB Press
+Drawer (in Green) resides in the center of the press.
+
+It is moved back and forth by the Secondary Cylinder (in Blue) between it’s 3 positions (Loading, Compression, Ejection).
+
+The soil is compressed by the Primary Cylinder (in Orange) and then ejected.
+
+See next slide for stepwise walkthrough of compression cycle.
+
+
+
+Functional 
+Schematic
+Ongoing: Soil loaded into hopper
+
+Brick is Ejected out of compression chamber. Main cylinder reaches top.
+
+Brick is ejected from machine. Brick is pushed out as main cylinder moves down, soil fills compression chamber, 
+
+Soil filling. Main cylinder reaches bottom of stroke. Soil passes through drawer pass-through chamber, fills open compression chamber (in frame).
+
+Drawer Closes compression chamber by moving to the middle position (by timing).
+
+Main cylinder Presses a Brick. It trips a pressure switch and presses slightly more, then releases pressure by moving down 1/16”.
+
+Drawer opens the compression chamber by moving to the far left.
+
+Continue this please, this will go into the Controller manual
+-Marcin
+1
+2
+3
+4
+5
+6
+CHRIS CHOU’S VERSION
+
+Functional Schematic
+Ongoing: load soil into hopper
+1) Soil passes through drawer pass-through chamber, fills open compression chamber (in frame)
+
+2) Secondary Cylinder (drawer cylinder) pulls drawer back to compression position, sealing compression chamber (which is now full of soil)
+
+
+3) Primary Cylinder (compression cylinder) compresses soil in compression chamber, forming brick
+
+4) Primary Cylinder backs off slightly to release compression
+
+
+5) Secondary Cylinder pulls drawer back again to ejection position
+
+6) Primary cylinder pushes up, ejecting brick from compression chamber, loading it into drawer ejection position
+
+
+7) Secondary Cylinder pushes forward, ejecting completed brick onto waiting roller conveyer and resetting drawer pass-through chamber into load position
+
+8) Primary Cylinder is lowered to load position, soil falling by gravity into compression chamber as primary cyl lowers, filling compression chamber with soil. GO TO STEP 1 and repeat.
+
+
+Green = Drawer
+Blue = Secondary Cylinder
+Orange = Primary Cylinder
+Red = Compression chamber
+IN PROGRESS 
+-Greg
+Greg’s description of brick pressing sequence
+1) Soil passes through drawer pass-through chamber, fills open compression chamber (in frame)
+2) Secondary Cylinder (drawer cylinder) pulls drawer back to compression position, sealing compression chamber (which is now full of soil)
+3) Primary Cylinder (compression cylinder) compresses soil in compression chamber, forming brick
+4) Primary Cylinder backs off slightly to release compression
+5) Secondary Cylinder pulls drawer back again to ejection position
+6) Primary cylinder pushes up, ejecting brick from compression chamber, loading it into drawer ejection position
+7) Secondary Cylinder pushes forward, ejecting completed brick onto waiting roller conveyer and resetting drawer pass-through chamber into load position
+8) Primary Cylinder is lowered to load position, soil falling by gravity into compression chamber as primary cyl lowers, filling compression chamber with soil. GO TO STEP 1 and repeat.
+
+Safety is important during assembly. 
+Be sure to wear: 
+Hard hat
+Ear protection
+Protective gloves
+Steel toed boots
+Safety glasses
+Welding shield
+Full body coverage clothing
+ Be sure to know the location of your emergency equipment: 
+Emergency shower
+First aid kit
+Fire extinguisher
+Eyewash station 
+Drawer Module:Safety Equipment
+
+Materials and Equipment
+Equipment
+Test Dummy Icon by Luis Prado; Gloves Icon by Veselin Andreev; Boots Icon by Nick Green
+All Icons from The Noun Project
+Test Dummy Icon by Luis Prado; Gloves Icon by Veselin Andreev; Boots Icon by Nick Green
+All Icons from The Noun Project
+Test Dummy Icon by Luis Prado; Gloves Icon by Veselin Andreev; Boots Icon by Nick Green
+All Icons from The Noun Project
+All Icons from The Noun Project
+measuring tape
+grinder
+level welding table
+welder
+Marker
+While checking inventory, mark all the drawer parts with their Labels for easy assembly
+Parts
+
+D1
+D2, D3
+D4, D5
+D6, D7
+D8
+D9
+D10, D11, D12
+D13
+Materials and Equipment
+While checking inventory, label all parts with their Part Names for easy assembly.
+Parts
+
+
+
+
+
+
+
+
+
+All the parts laid out on the table.
+
+D1
+D2
+
+D3
+D4, D5
+D6
+
+
+
+D7
+D8
+D9
+D10
+
+
+D11
+
+
+D12
+D13
+
+
+Before assembly, use a round file to deburr the holes through D4 and D5 to ensure that a 1” round shaft can easily slide through. 
+
+Assemble the parts in the following order: 
+D1, D9, D6 =>
+D8, D2, D10, D11, D12
+D3, D4, D5, D7, and finally D13.
+D3
+D1
+D10
+D11
+D12
+
+Drawer ModuleAssembly Overview
+Note: Final product as shown here is upside down. i.e. this is a bottom-view.
+
+Piece all the parts together and tack weld all over starting in the middle and working outwards.
+x2 (mirrors)
+D1
+D2, D3
+D4, D5
+D8
+D6, D7
+D6
+D7
+D10, D11, D12
+D9
+D13
+D7
+D6
+Orient D6 and D7 so that the sharp corner is on the front edge of the drawer.
+
+
+Check to make sure that the drawer is square before clamping and tack welding, the box between D6, D7, D2, and D8 must be square. The horizontals need to have the tightest tolerances because every brick is being pressed against them. The drawer slides back and forth horizontally so use a level to ensure that the top and bottom are even. ENSURE YOU ARE WELDING ON A LEVEL SURFACE. 
+
+Use clamps to make sure that the drawer remains perfectly square as you tack weld.
+
+Welding Procedure
+General Practices 
+Make sure the table is level & clear of bumps and scrap metal
+Grind  spatter and bumps from your weld table; the table down for easier assembly
+Welding heats the metal to high temperatures so the metal will warp if not careful
+To minimize warping, tack weld all parts first in different places first
+Then spread the weld apart into many different places, not closing any gaps until the very end
+Order the welding so each wield are far apart from the previous weld, welding about 2%, then 5%... 10%... 20%... 50%... 100% at each spot.
+Millermatic 200 welders - use High Voltage, 2 power setting, 60 wire speed.
+We used MIG welders at 18.6 volts and 205-210 wire speed.
+
+Practice welding!
+
+
+
+Fully tacked!
+
+Clamp as you finish the welds.
+
+
+
+Rotate the drawer so you are welding horizontally.
+
+
+
+
+Before welding D4 and D5, slide a 1” round stock pin through them to ensure that they are perfectly parallel. Cut 1” steel stock to 3 ⅞” long. Check the distance between D4 and D5 with the secondary cylinder to make sure it fits. We needed to grind about 1/16” off each side of the secondary cylinder to make it fit.
+
+
+Prepare the shaft by turning it on a lathe. We cut a groove for the snap ring approximately .1” from the end of the shaft and .25” deep.
+
+Weld a washer on the opposite side to create the pin for attaching the secondary cylinder to the main drawer.
+
+Tack weld the washer to the side of the pin without the groove.
+
+Completed pin:
+
+
+
+
+Finish welding all the seams on the outside going through proper welding percentage sequence.
+
+Grind down the essential parts.
+
+
+Then briefly grind down
+the sharp corners and 
+edges on the outside for 
+safety for others.
+
+The highlighted box is what the main cylinder presses against to make each brick. This must be ground to ensure that it is totally flat. The welds inside the drawer are less important as soil simply falls through the opening.
+
+Drawer Module
+
+Were these instructions helpful? 
+Please rate from 1 to 10 (10 being the highest) 
+
+
+
+Are there any parts that needed improvement?
+
+
+
+
+What parts did you like that you found helpful?

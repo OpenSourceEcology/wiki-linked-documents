@@ -1,0 +1,117 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTc_MRmo1a617KWDf7aAvDe5VNyNwKkD_i6MaRLvU82GdJBhKVOqWsRhG2WYzawCMs1puNVg9XlFbnH/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Screw_Machine_Concept
+
+## slide 1
+Screw Machine
+
+Concept
+Feed axis
+3 jaw chuck, 12”
+With feed-through for up to 3” round stock
+2” Universal Axis base
+Cross slide with toolpost
+Material feed with live center
+Material feed allows turning of stock
+Material Holder Wrapper - holds irregular stock
+Live center
+Toolhead with multiple toolheads
+Irregular material holder
+Stepper rotary axis - 425 oz in NEMA 23
+100 lb drive on each axis (dual drive)
+3D Printed large bearings for hollow pipe
+
+Indexing, Feeding Chuck
+
+Stepper + 20x GT2 belt geardown
+
+Material Feed + Holder + Live Center
+
+Live Center +  CNC Rest
+
+3’ slide
+
+3’ feed
+
+Y-Z Axis Multiple Tool Head
+
+Calculations
+425 oz in motor = 25 lb in
+100 lb drive using a ½” diameter pulley (r=0.25”), 15 mm wide  GT2
+250 lb in torque on the chuck
+
+X-Y CNC Tool Post :
+tools and grinders
+
+CNC rest allows material following for thin stock
+
+Chuck clamping
+key module
+
+X
+
+## slide 2
+UNIV
+AXIS
+
+UNIV
+AXIS
+
+UNIV
+AXIS
+
+3” bearing
+
+3” bearing
+
+Universal axis
+Feed module
+
+1. Allows for a any stock with a Stock Wrapper Module
+Lathe with indexing head, driven by one Nema 23 stepper with 25 in lb
+20x belt geardown = 500 in lb indexability
+2. Any number of  heads work around the lathe head, mounted on linear universal axes
+Transverse axis makes 2D toolheads
+Another gantry is needed to make for 3D control on toolheads
+3. Feed throught the lathe head
+4. Works from 1-2” round stock
+
+5. Stepper motor with key loosens and tightens a manual chuck
+Easy way to automate a standard chuck
+
+Universal axis
+
+Open Source Screw Machine Initial Concept
+
+12”
+automated chuck
+
+Nema 23
+
+3” hollow shaft
+for feed through
+up to 2” stock
+
+pulley
+
+Belt for 20x geardown
+
+Cutoff
+bit
+
+Tap
+
+Material holder - bearing with set screw
+
+Nema 23 with key
+
+Lathe Key
+
+Universal axis
+tool feed module with transverse axes for 2D tool feed. As many heads as needed.
+
+12”
+opposed chuck
+
+Drill/
+Mill

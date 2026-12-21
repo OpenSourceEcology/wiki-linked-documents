@@ -1,0 +1,79 @@
+Title: Final HydraFabber CNC Mill Spindle BOM
+Source: https://spreadsheets.google.com/ccc?key=0AkSuVVFQDiQndExDOHBtc0ctSEpxazhlcHpGMkRNaFE
+Linked from: https://wiki.opensourceecology.org/wiki/HydraFabber_CNC_Mill_Spindle_BOM
+
+## sheet: FINAL
+Final HydraFabber CNC Mill Spindle BOM
+Vendor	Part #	Link	Description	QTY	Unit Cost	Total Cost	Notes
+DigiKey	ATMEGA88-20AU-ND	http://www.digikey.com/product-detail/en/ATMEGA88-20AU/ATMEGA88-20AU-ND/739803	ATMega88	1.0	3.76	3.76	call Digikey for unit price of more than 1 piece
+	296-6857-5-ND	http://www.digikey.com/product-search/en?vendor=0&keywords=+ATMEGA88-20AU-ND	DIFF. BUS TRANSCEIVER	1.0	0.75	0.75	The same as ATMEGA88-20AURCT-ND with Minimum Quantity of 1. call Digikey for unit price of more than 1 piece
+	LM2940IMP-5.0CT-ND	http://www.digikey.com/product-detail/en/LM2940IMPX-5.0/LM2940IMPX-5.0CT-ND/3700149	5V 1A VOLTAGE REGULATOR	1.0	1.83	1.83	call Digikey for unit price of more than 1 piece
+	SW262CT-ND	http://www.digikey.com/product-detail/en/B3SN-3112P/SW262CT-ND/60835	TACTILE SWITCH	1.0	1.24	1.24	call Digikey for unit price of more than 1 piece
+	160-1169-1-ND	http://www.digikey.com/product-detail/en/LTST-C150GKT/160-1169-1-ND/269241	LED, GREEN	7.0	0.34	2.38	step, dir, and power indicators. call Digikey for unit price of more than 1 piece
+	160-1167-1-ND	http://www.digikey.com/product-detail/en/LTST-C150CKT/160-1167-1-ND/269239	LED, RED	1.0	0.39	0.39	call Digikey for unit price of more than 1 piece
+	PCE3517CT-ND	http://www.digikey.com/product-detail/en/EEV-FK1V680XP/PCE3517CT-ND/465462	68uF CAPACITOR	1.0	0.325	0.33	call Digikey for pricing. out of stock
+	399-1248-1-ND	http://www.digikey.com/product-detail/en/C1206C104M5RACTU/399-1248-1-ND/411523	100nF CAPACITOR	1.0	0.11	0.11	call Digikey for unit price of more than 1 piece
+	399-3498-1-ND	http://www.digikey.com/product-detail/en/C1206C474K5RACTU/399-3498-1-ND/754791	470nF CAPACITOR	1.0	0.34	0.34	call Digikey for unit price of more than 1 piece
+	311-0.0ERCT-ND	http://www.digikey.com/product-detail/en/RC1206JR-070RL/311-0.0ERCT-ND/732131	0 OHM RESISTOR	1.0	0.1	0.1	call Digikey for unit price of more than 1 piece
+	P120FCT-ND	http://www.digikey.com/product-detail/en/ERJ-8ENF1200V/P120FCT-ND/1746546	120 OHM RESISTOR	1.0	0.1	0.1	optional RS-485 termination. call Digikey for unit price of more than 1 piece
+	P560ECT-ND	http://www.digikey.com/product-detail/en/ERJ-8GEYJ561V/P560ECT-ND/203347	560 OHM RESISTOR	8.0	0.1	0.1	call Digikey for unit price of more than 1 piece
+	P20.0KFCT-ND	http://www.digikey.com/product-detail/en/ERJ-8ENF2002V/P20.0KFCT-ND/89851	20K OHM RESISTOR	2.0	0.1	0.2	call Digikey for unit price of more than 1 piece
+McMaster	2867T57	http://www.mcmaster.com/#2867t57/=o1b22i	Bronze Bushing, 0.625"ODx0.5"IDx1.5"L	1.0	4.48	4.48	spindle housing
+	57155K337	http://www.mcmaster.com/#57155k337/=o1b2uq	Ball Bearing, 0.5"ODx0.25"ID Flanged	2.0	7.0	14.0
+	6408K61	http://www.mcmaster.com/#6408k61/=o1b01e	Flexible Spider	1.0	1.81	1.81	make sure it's the 5/8" OD spider
+	6408K11	http://www.mcmaster.com/#6408k11/=o1b1fd	Flexible Spider Shaft Coupling Hub 1/4" Bore, 5/8" OD, Without Keyway	2.0	3.61	7.22
+	91124A010	http://www.mcmaster.com/#91124a010/=o1b441	Shim Washer, 0.255"ID x 0.005"T	1.0	13.44	13.44	1 pack = 50 spindles
+	94639A195	http://www.mcmaster.com/#94639a106/=o1b54f	Nylon Spacer, 0.25"ODx2.3mmID	1.0	8.43	8.43	94639A195 (Same as 94639A106) Nylon Unthreaded Spacer 1/4" OD, 1/2" Length, #2 Screw Size In stock at $8.43 per Pack This product is sold in Packs of 100
+Mouser	538-15-91-0060	http://www.mouser.com/ProductDetail/Molex/15-91-0060/?qs=%2fha2pyFadug%2f%2fMXTTpDCoIWd5ILjjpaU%2f%252bftpm2RP31hbAcn1wg1Cg%3d%3d	2x3 PIN HEADER	1.0	0.57	0.57	programming header
+	538-15-91-2080	http://www.mouser.com/ProductDetail/Molex/15-91-2080/?qs=%2fha2pyFadug%2f%2fMXTTpDCoI8YyayP0qnPQeXlqLP9PkyGBTNsOKEIuw%3d%3d	2x4 PIN HEADER	4.0	0.57	2.28
+	815-ABLS-16-B2	http://www.mouser.com/ProductDetail/ABRACON/ABLS-16000MHZ-B2-T/?qs=%2fha2pyFaduifCJ%2fH2%2flIBrpYLvAh4VufHw0sqiLb45HUV7I4zZxomQ%3d%3d	16 MHZ CRYSTAL, 20PF LOAD	1.0	0.45	0.45
+	581-12065A6R8CAT2A	http://www.mouser.com/ProductDetail/AVX/12065A6R8CAT2A/?qs=sGAEpiMZZMvQvaS66kI3TipQdfLXKDMC2IwyxiF9m0k%3d	6.8pF CAPACITOR	2.0	0.35	0.7	crystal load
+	649-71600-008LF	http://www.mouser.com/ProductDetail/FCI/71600-008LF/?qs=%2fha2pyFaduijs3ittPo7hH55FqA%252beqyU%252bAJTcbKC97mouBBZ%252bqUFvg%3d%3d	2x4 PIN RECEPTACLE	4.0	0.87	3.48
+SDP-SI	A 7X 1-08021	https://sdp-si.com/eStore/Catalog/PartNumber/A%207X%201-08021	Shaft, 0.2497"ODx2.125"L	1.0	2.81	2.81
+	S5147Y-G50-7	https://sdp-si.com/eStore/Catalog/PartNumber/S5147Y-G50-7	Shaft Coupler, 0.125" Bore	1.0	10.95	10.95	Other bore sizes avaliable.
+Jameco	232047.0	http://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?search_type=jamecoall&catalogId=10001&freeText=232047&langId=-1&productId=232047&storeId=10001&ddkey=http:StoreCatalogDrillDownView	MOTOR,DC,6-12V,19850RPM,2.1A 79.7G-CM,16.2W,SHFT 02.3X13mm Manufacturer JAMECO RELIAPRO Manufacturer no. MD5-2445	1.0	3.25	0.0	Spindle DC motor alternative
+	232101.0	http://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?search_type=jamecoall&catalogId=10001&freeText=232101&langId=-1&productId=232101&storeId=10001&ddkey=http:StoreCatalogDrillDownView	MOTOR,DC,12-24V,22600RPM,1.4A 88.5G-CM,20.6W,SHFT 02.3X13mm Manufacturer JAMECO RELIAPRO Manufacturer no. MD5-1980AS-AA	1.0	3.95	3.95	Spindle DC motor alternative
+Carbide Depot	0.1250" DIA 2FL SE AlTiN 1/8	http://www.carbidedepot.com/detail.aspx?ID=180149	COATED CARBIDE ENDMILL 1/2" LOC - 1-1/2" OAL - 1/8" SHK DIA	2.0	6.73	13.46	Product ID: CU 130051 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY				2.0	COATED CARBIDE ENDMILL 1/2" LOC - 1-1/2" OAL - 1/8" SHK DIA	6.73	13.46	Product ID: CU 130051 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY
+	0.0312" DIA 2FL SE AlTiN 1/32	http://www.carbidedepot.com/detail.aspx?ID=180143	COATED CARBIDE ENDMILL 1/8" LOC - 1-1/2" OAL - 1/8" SHK DIA	2.0	10.0	20.0	Product ID: CU 129985 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY				2.0	COATED CARBIDE ENDMILL 1/8" LOC - 1-1/2" OAL - 1/8" SHK DIA	10.0	20.0	Product ID: CU 129985 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY
+	0.0156" DIA 2FL SE AlTiN 1/64	http://www.carbidedepot.com/detail.aspx?ID=180142	COATED CARBIDE ENDMILL 1/32" LOC - 1-1/2" OAL - 1/8" SHK DIA	2.0	14.8	29.6	Product ID: CU 129974 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY				2.0	COATED CARBIDE ENDMILL 1/32" LOC - 1-1/2" OAL - 1/8" SHK DIA	14.8	29.6	Product ID: CU 129974 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY
+TOTAL	103.555	149.26
+## sheet: Ordered HydraFabber CNC Mill Sp
+Ordered HydraFabber CNC Mill Spindle Mechanical BOM
+Vendor	Part #		QTY	Description	Unit Cost	Total Cost	Notes
+McMaster	2867T57	http://www.mcmaster.com/#2867t57/=o1b22i	1.0	Bronze Bushing, 0.625"ODx0.5"IDx1.5"L	4.48	4.48	spindle housing
+57155K337	http://www.mcmaster.com/#57155k337/=o1b2uq	2.0	Ball Bearing, 0.5"ODx0.25"ID Flanged	7.0	14.0
+	6408K61	http://www.mcmaster.com/#6408k61/=o1b01e	1.0	Flexible Spider	1.16	1.16
+	6408K913	http://www.mcmaster.com/#6408k11/=o1b1fd	2.0	Flexible Spider Shaft Coupling Hub 1/4" Bore, 5/8" OD, Without Keyway	2.54	5.04
+SDP-SI	A 7X 1-08021	https://sdp-si.com/eStore/Catalog/PartNumber/A%207X%201-08021	1.0	Shaft, 0.2497"ODx2.125"L	2.81	2.81
+	S5147Y-G50-7	https://sdp-si.com/eStore/Catalog/PartNumber/S5147Y-G50-7	1.0	Shaft Coupler, 0.125" Bore	10.95	10.95	Other bore sizes avaliable.
+Jameco	232101.0	http://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?search_type=jamecoall&catalogId=10001&freeText=232101&langId=-1&productId=232101&storeId=10001&ddkey=http:StoreCatalogDrillDownView	1.0	MOTOR,DC,12-24V,22600RPM,1.4A 88.5G-CM,20.6W,SHFT 02.3X13mm Manufacturer JAMECO RELIAPRO Manufacturer no. MD5-1980AS-AA	3.95	3.95	Spindle DC motor alternative
+				TOTAL	32.89	42.39
+## sheet: Ordered HydraFabber CNC End Mil
+Ordered HydraFabber CNC End Mills BOM
+Vendor	Part #	Link	QTY	Description	Unit Cost	Total Cost	Notes
+Carbide Depot	0.1250" DIA 2FL SE AlTiN 1/8	http://www.carbidedepot.com/detail.aspx?ID=180149	2.0	COATED CARBIDE ENDMILL 1/2" LOC - 1-1/2" OAL - 1/8" SHK DIA	6.73	13.46	Product ID: CU 130051 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY
+	0.0312" DIA 2FL SE AlTiN 1/32	http://www.carbidedepot.com/detail.aspx?ID=180143	2.0	COATED CARBIDE ENDMILL 1/8" LOC - 1-1/2" OAL - 1/8" SHK DIA	10.0	20.0	Product ID: CU 129985 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY
+	0.0156" DIA 2FL SE AlTiN 1/64	http://www.carbidedepot.com/detail.aspx?ID=180142	2.0	COATED CARBIDE ENDMILL 1/32" LOC - 1-1/2" OAL - 1/8" SHK DIA	14.8	29.6	Product ID: CU 129974 Sold in packs of: 1. Availability: CARBIDE DEPOT STOCK ITEM - USUALLY SHIPS SAME DAY
+TOTAL	31.53	63.06
+## sheet: HydraFabber CNC Mill Spindle El
+HydraFabber CNC Mill Spindle Electronics BOM
+Vendor	Part #		Description	QTY	Unit Cost	Total Cost	Notes
+DigiKey	ATMEGA88-20AU-ND	http://www.digikey.com/product-detail/en/ATMEGA88-20AU/ATMEGA88-20AU-ND/739803	ATMega88	1.0	3.76	3.76	call Digikey for unit price of more than 1 piece
+	296-6857-5-ND	http://www.digikey.com/product-search/en?vendor=0&keywords=+ATMEGA88-20AU-ND	DIFF. BUS TRANSCEIVER	1.0	0.75	0.75	The same as ATMEGA88-20AURCT-ND with Minimum Quantity of 1. call Digikey for unit price of more than 1 piece
+	LM2940IMP-5.0CT-ND	http://www.digikey.com/product-detail/en/LM2940IMPX-5.0/LM2940IMPX-5.0CT-ND/3700149	5V 1A VOLTAGE REGULATOR	1.0	1.83	1.83	call Digikey for unit price of more than 1 piece
+	SW262CT-ND	http://www.digikey.com/product-detail/en/B3SN-3112P/SW262CT-ND/60835	TACTILE SWITCH	1.0	1.24	1.24	call Digikey for unit price of more than 1 piece
+	160-1169-1-ND	http://www.digikey.com/product-detail/en/LTST-C150GKT/160-1169-1-ND/269241	LED, GREEN	7.0	0.34	2.38	step, dir, and power indicators. call Digikey for unit price of more than 1 piece
+	160-1167-1-ND	http://www.digikey.com/product-detail/en/LTST-C150CKT/160-1167-1-ND/269239	LED, RED	1.0	0.39	0.39	call Digikey for unit price of more than 1 piece
+	PCE3517CT-ND	http://www.digikey.com/product-detail/en/EEV-FK1V680XP/PCE3517CT-ND/465462	68uF CAPACITOR	1.0	0.325	0.33	call Digikey for pricing. out of stock
+	399-1248-1-ND	http://www.digikey.com/product-detail/en/C1206C104M5RACTU/399-1248-1-ND/411523	100nF CAPACITOR	1.0	0.11	0.11	call Digikey for unit price of more than 1 piece
+	399-3498-1-ND	http://www.digikey.com/product-detail/en/C1206C474K5RACTU/399-3498-1-ND/754791	470nF CAPACITOR	1.0	0.34	0.34	call Digikey for unit price of more than 1 piece
+	311-0.0ERCT-ND	http://www.digikey.com/product-detail/en/RC1206JR-070RL/311-0.0ERCT-ND/732131	0 OHM RESISTOR	1.0	0.1	0.1	call Digikey for unit price of more than 1 piece
+	P120FCT-ND	http://www.digikey.com/product-detail/en/ERJ-8ENF1200V/P120FCT-ND/1746546	120 OHM RESISTOR	1.0	0.1	0.1	optional RS-485 termination. call Digikey for unit price of more than 1 piece
+	P560ECT-ND	http://www.digikey.com/product-detail/en/ERJ-8GEYJ561V/P560ECT-ND/203347	560 OHM RESISTOR	8.0	0.1	0.1	call Digikey for unit price of more than 1 piece
+	P20.0KFCT-ND	http://www.digikey.com/product-detail/en/ERJ-8ENF2002V/P20.0KFCT-ND/89851	20K OHM RESISTOR	2.0	0.1	0.2	call Digikey for unit price of more than 1 piece
+Mouser	538-15-91-0060	http://www.mouser.com/ProductDetail/Molex/15-91-0060/?qs=%2fha2pyFadug%2f%2fMXTTpDCoIWd5ILjjpaU%2f%252bftpm2RP31hbAcn1wg1Cg%3d%3d	2x3 PIN HEADER	1.0	0.57	0.57	programming header
+	538-15-91-2080	http://www.mouser.com/ProductDetail/Molex/15-91-2080/?qs=%2fha2pyFadug%2f%2fMXTTpDCoI8YyayP0qnPQeXlqLP9PkyGBTNsOKEIuw%3d%3d	2x4 PIN HEADER	4.0	0.57	2.28
+	815-ABLS-16-B2	http://www.mouser.com/ProductDetail/ABRACON/ABLS-16000MHZ-B2-T/?qs=%2fha2pyFaduifCJ%2fH2%2flIBrpYLvAh4VufHw0sqiLb45HUV7I4zZxomQ%3d%3d	16 MHZ CRYSTAL, 20PF LOAD	1.0	0.45	0.45
+	581-12065A6R8CAT2A	http://www.mouser.com/ProductDetail/AVX/12065A6R8CAT2A/?qs=sGAEpiMZZMvQvaS66kI3TipQdfLXKDMC2IwyxiF9m0k%3d	6.8pF CAPACITOR	2.0	0.35	0.7	crystal load
+	649-71600-008LF	http://www.mouser.com/ProductDetail/FCI/71600-008LF/?qs=%2fha2pyFaduijs3ittPo7hH55FqA%252beqyU%252bAJTcbKC97mouBBZ%252bqUFvg%3d%3d	2x4 PIN RECEPTACLE	4.0	0.87	3.48
+			TOTAL		12.295	19.11

@@ -1,0 +1,115 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSuqOYIh-GJ5TUsb72-ViHQVrOG-XTfP7E0ikG-4WUqt6wRDP12tnzq1gF9OShwKqn5dKdTzXMC7ENR/pub
+Linked from: https://wiki.opensourceecology.org/wiki/RAMPS_on_24V
+
+## slide 1
+Heat Bed Wiring Diagram
+
+## slide 2
+RAMPS on 24V with 120V Heatbed
+
+Requirements
+Fast bed heating in time same as extruder heating (1 minute) using 120AC with less current.
+Steppers need  24V for better high speed performance
+Use 24V for extruder heat so we can run Supervolcano without external power switch
+All 24V Fans - because same connection is used as Extruder heater
+
+Options
+1. You can convert JUST THE STEPPERS to 24V, but that means rewiring all the steppers instead of one power rewire for the whole board.
+
+## slide 3
+RAMPS on 24V with 120V Heatbed
+
+Design Considerations
+1. To allow for minimal modifications - keep 11A heat bed connector section at 12V, so we don’t need te remove the yellow fuse on p5 (which is not rated for 24V)
+2. Do this by using a dual voltage power supply
+3. Use industrial grade solid state relay for long life
+4. Power Arduino with Barrel Jack
+
+5A Arduino
+Extruder Heat
+Steppers
+Fans
+Thermistors
+End Stops
+
+11 A Heat
+Bed
+
+12V
+
+24V
+
+There are 2 power circuits on RAMPS
+
+To Arduino
+
+Do not do this - Ardunio sustains only 285 mA on 12V when powered via barrel jack.
+
+## slide 4
+Power RAMPS through Endstop pins
+
+Use a 5V source
+1. Use 24V to 5V switch mode buck converter
+2. Use + and - of endstop connector.
+
++
+
+-
+
+## slide 5
+Step 1: Remove power to Arduino
+
+D1 Diode sends power to Arduino. Cut it out by snipping on either side.
+
+## slide 6
+Step 2: Replace Fuse
+
+Remove big yellow fuse.
+Replace with Auto Fuse, 10A.
+Solder on spades to accept auto fuse. NOTE: DON’T NEED TO DO THIS BECAUSE WE ARE FEEDING 12V INTO THE HEAT BED SECTION
+
+12V
+
+24V
+
+## slide 7
+Step 2: Check capacitors
+
+Check that 6 stepper yellow capacitors are rated 35V or higher. Steppers will be using 24V.
+If these are not 35V, use a different RAMPS.
+
+## slide 8
+Step 3: Power Arduino from 12V supply source through Barrel Jack. Split power to 12 and 24 V of RAMPS (p3)
+
+## slide 9
+Step 4: Check that fans and heater cartridge are rated for 24V.
+
+## slide 10
+Checklist - Using a Single Dual Voltage 24V Power Supply
+
+1. Feed hotbed power terminal with 12V so you don’t have to make board modifications for the heated bed by using a 120V relay switched with 12V
+2. D1 Diode sends power to Arduino. Remove it.
+Power Arduino via barrel jack and 12V output of dual power supply
+3. Check that capacitors under stepper drivers are rated for 32V
+4. Remaining components are ok for 24V
+Steppers - 24V is ok for A4998 (36v), DRV8880 (48V)
+Extruder - 24V cartridge, or  step-down for 12v. Needs 4A, so 24V cartridge is easier.
+Fans - run from 24v
+5. Titan Aero 24V - ok
+
+## slide 11
+24-12V Stepdown. Use this for 12V or used 12/24DC power supply
+
+Good reviews for 3D printer. Under $2 each.
+
+Amazon’s Choice, under $1.5 each. 3A.
+
+5A version. $3
+
+## slide 12
+Videos
+
+D1 Diode sends power to Arduino. Remove it.
+
+https://www.google.com/search?q=24V+arduino+mega&oq=24V+arduino+mega&aqs=chrome..69i57j0l2.6392j0j4&client=ubuntu&sourceid=chrome&ie=UTF-8

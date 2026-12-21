@@ -1,0 +1,66 @@
+Title: Dev team meeting oct 30
+Source: https://docs.google.com/presentation/d/1tYrS8s1Kp_RIucJsivOzlIZqYWVfTJJ_DRdUe7-Efb4
+Linked from: https://wiki.opensourceecology.org/wiki/October_2018
+
+OSE Dev Team Meeting Agenda
+Tue  Oct 30,  2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - D3D Mini Design Sprint. Workshops - first ever Professional Development + OSE Club 3 Day Event. January - first ever build of shredder and filament maker.
+
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+Workshop_Interest_Form
+
+
+Design Sprint - Friday 1-3 PM CST
+
+
+
+
+Cubic shaped frame with OSE Piping Workbench corner pieces - ¾” - 12” - for a 6x6” bed (n-6”)
+Left y
+Right y
+X axis
+Z axis
+rod
+rod
+X axis
+Bed Holder
+Bed
+
+D3D Mini PVC on the wiki
+
+1 - generate corners, save into [[D3D Part Library]]
+2 - start assembling into a 12x12” cube with FreeCAD
+3 - ⅛” platform - steel - 
+4 - Extruder - generate 3D print file or find it online - simple Mk8 extruder
+5 - Part - 8 A Power supply
+6 - Axes Y
+7 - Axes X
+8 - 1 Z axis
+9 - Arduino/RAMPS - 
+10 - Cube - Part Workbench - start placeholder
+Big deal - holder for axes - concept design needed:
+Mounted on PVC, so no drilling is needed for PVC
+Clamp/bolt design so it can be removed easy
+
+Power Cubes & LifeTrac 
+
+Resized PC v18.01 again to fit LT better
+https://docs.google.com/presentation/d/1xuGsPGhbtTUaespbW9WlWgM1uy4IAv6TmEuJy8VVH-c/edit#slide=id.p
+Reorganizing CAD into more individual part files with more modular assemblies in repo’s to future changes easier
+LT back end frame needs changes to accomodate PC’s
+
+
+
+Abe OSE Working Doc -LifeTrac v17.10
+Back end frame around PC’s needs to be wider. More room could be made if CNC cut plate can be used. Likely requires more complex shape than these simple diagrams for strength.
+The front arm portion looks like it needs some tweaks still. Maybe more CNC cut parts of the front.

@@ -1,0 +1,98 @@
+Title: OSE CEB Earth-Machine-Energy Calcs
+Source: https://docs.google.com/spreadsheets/d/14LRmlsePjRLDhC4OhC3mYoErsFMjeaWn-XnX25_X6AY
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_2016; https://wiki.opensourceecology.org/wiki/CEB_Press/User's_Manual
+
+## sheet: Earth Calcs English Units
+Calculations for CEB Earth Volume, Dirt makeup, Additives, Scaling, Cost benefit Curves, and EROEI for Open Source Ecology
+Earth Volume Estimates	CEB Length	CEB Height	CEB Width (wall thickness)	~cu ft per CEB	Gal Fuel per hr	$ per Gal	KWhr	$/ KWhr
+English Units	12.0	4.0	6.0	0.1666666667	1.75	3.25
+0.5gal/hr+ for single 18HP Duramax @ half load with powercube 16.8
+BPM	BPH	~cu ft earth per hr
+8.0	480	80
+10.0	600	100
+11.0	660	110
+12.0	720	120
+13.0	780	130
+14.0	840	140
+15.0	900	150
+Total CEB's ( for 6" thick walls )	Linear feet of wall
+Wall Height inches	80.0	120.0	160.0	200.0	240.0	280.0	320.0	360.0	400.0	440.0	480.0
+72	1440	2160	2880	3600	4320	5040	5760	6480	7200	7920	8640
+96	1920	2880	3840	4800	5760	6720	7680	8640	9600	10560	11520
+120	2400	3600	4800	6000	7200	8400	9600	10800	12000	13200	14400
+144	2880	4320	5760	7200	8640	10080	11520	12960	14400	15840	17280
+168	3360	5040	6720	8400	10080	11760	13440	15120	16800	18480	20160
+192	3840	5760	7680	9600	11520	13440	15360	17280	19200	21120	23040
+~Earth Total cu ft	Linear feet of wall
+Wall Height inches	80.0	120.0	160.0	200.0	240.0	280.0	320.0	360.0	400.0	440.0	480.0
+72	240	360	480	600	720	840	960	1080	1200	1320	1440
+96	320	480	640	800	960	1120	1280	1440	1600	1760	1920
+120	400	600	800	1000	1200	1400	1600	1800	2000	2200	2400
+144	480	720	960	1200	1440	1680	1920	2160	2400	2640	2880
+168	560	840	1120	1400	1680	1960	2240	2520	2800	3080	3360
+192	640	960	1280	1600	1920	2240	2560	2880	3200	3520	3840
+Operation Time in Hours (8 BPM)
+	3	4.5	6	7.5	9	10.5	12	13.5	15	16.5	18
+	4	6	8	10	12	14	16	18	20	22	24
+	5	7.5	10	12.5	15	17.5	20	22.5	25	27.5	30
+	6	9	12	15	18	21	24	27	30	33	36
+	7	10.5	14	17.5	21	24.5	28	31.5	35	38.5	42
+	8	12	16	20	24	28	32	36	40	44	48
+Additives Needed per Volume of Earth
+% vol of CEB	oz	Need to use mass based on pH tests and calcs then convert to volume for mixing
+Lime	0.05	3.0
+270	405	540	675	810	945	1080	1215	1350	1485	1620
+360	540	720	900	1080	1260	1440	1620	1800	1980	2160
+450	675	900	1125	1350	1575	1800	2025	2250	2475	2700
+540	810	1080	1350	1620	1890	2160	2430	2700	2970	3240
+630	945	1260	1575	1890	2205	2520	2835	3150	3465	3780
+720	1080	1440	1800	2160	2520	2880	3240	3600	3960	4320
+Cement
+Enzymes
+Asphalt
+Fuel/Energy Use (8 BPM)
+Cost benefit Curves
+## sheet: Earth Calc Graphs & Charts 
+Calculations for CEB Earth Volume, Dirt makeup, Additives, Scaling, and Cost benefit Curves for Open Source Ecology
+Earth Volume Estimates	CEB Length	CEB Height	CEB Width	~cu ft per CEB	Gal Fuel per hr	$ per Gal	KWhr	$/ KWhr	Units of Block	0.5gal/hr+ for single 18HP Duramax @ half load with powercube 16.8
+English Units	12.0	4.0	6.0	0.1666666667	1.75	2.0	10.0
+BPM	BPH	~cu ft earth per hr	Wall Height inches (default 8ft)	Linear ft of wall	Square ft of build	Total CEB's	~Earth Total cu ft	Earth Total cu yd's	sq area 1ft deep
+8.0	480	2.4	72	80.0	400	1920	9.6	1.066666667	3.098386677
+10.0	600	3	96	120.0	900	2880	14.4	1.6	3.794733192
+11.0	660	3.3	120	160.0	1600	3840	19.2	2.133333333	4.38178046
+12.0	720	3.6	144	200.0	2500	4800	24	2.666666667	4.898979486
+13.0	780	3.9	168	240.0	3600	5760	28.8	3.2	5.366563146
+14.0	840	4.2	192	280.0	4900	6720	33.6	3.733333333	5.796550698
+15.0	900	4.5
+#'s for Square buildings
+#'s are for 6 in thick walls double them for 12in thick walls
+~op hrs at 8 BPM	~energy costs	~J $/unit	~op hrs at 10 BPM	~energy costs	~J $/unit	~op hrs at 11 BPM	~energy costs	~J $/unit	~op hrs at 12 BPM	~energy costs	~J $/unit	~op hrs at 13 BPM	~energy costs	~J $/unit	~op hrs at 14 BPM	~energy costs	~J $/unit	~op hrs at 15 BPM	~energy costs	~J $/unit
+4	14	0.07291666667	3.2	11.2	0.5833333333	2.909090909	10.18181818	0.5303030303	2.666666667	9.333333333	0.4861111111	2.461538462	8.615384615	0.4487179487	2.285714286	8	0.4166666667	2.133333333	7.466666667	0.3888888889
+6	21	0.07291666667	4.8	16.8	0.5833333333	4.363636364	15.27272727	0.5303030303	4	14	0.4861111111	3.692307692	12.92307692	0.4487179487	3.428571429	12	0.4166666667	3.2	11.2	0.3888888889
+8	28	0.07291666667	6.4	22.4	0.5833333333	5.818181818	20.36363636	0.5303030303	5.333333333	18.66666667	0.4861111111	4.923076923	17.23076923	0.4487179487	4.571428571	16	0.4166666667	4.266666667	14.93333333	0.3888888889
+10	35	0.07291666667	8	28	0.5833333333	7.272727273	25.45454545	0.5303030303	6.666666667	23.33333333	0.4861111111	6.153846154	21.53846154	0.4487179487	5.714285714	20	0.4166666667	5.333333333	18.66666667	0.3888888889
+12	42	0.07291666667	9.6	33.6	0.5833333333	8.727272727	30.54545455	0.5303030303	8	28	0.4861111111	7.384615385	25.84615385	0.4487179487	6.857142857	24	0.4166666667	6.4	22.4	0.3888888889
+14	49	0.07291666667	11.2	39.2	0.5833333333	10.18181818	35.63636364	0.5303030303	9.333333333	32.66666667	0.4861111111	8.615384615	30.15384615	0.4487179487	8	28	0.4166666667	7.466666667	26.13333333	0.3888888889
+Metric Units
+BPM	BPH	~cu m earth per hr	CEB Length	CEB Width	CEB Height	CEB Volume cu ft	~Total # CEB for Project	~Input Earth Volume Total	~hrs of press operation
+8.0	480
+10.0	600	3.0	12.0	4.0	6.0
+Earth agregate makeup %'s from soil tests
+Additives Needed per Volume of Earth
+Lime
+Cement
+Enzymes
+Asphalt
+Cost benefit Curves
+## sheet: Labor
+Labor Time Calculations
+Operation Hours (8 BPM)
+Linear Feet of Wall
+Wall Height
+72	3	4.5	6	7.5	9	10.5	12	13.5	15	16.5	18
+96	4	6	8	10	12	14	16	18	20	22	24
+120	5	7.5	10	12.5	15	17.5	20	22.5	25	27.5	30
+144	6	9	12	15	18	21	24	27	30	33	36
+168	7	10.5	14	17.5	21	24.5	28	31.5	35	38.5	42
+192	8	12	16	20	24	28	32	36	40	44	48
+Scaled by Number of Laborers

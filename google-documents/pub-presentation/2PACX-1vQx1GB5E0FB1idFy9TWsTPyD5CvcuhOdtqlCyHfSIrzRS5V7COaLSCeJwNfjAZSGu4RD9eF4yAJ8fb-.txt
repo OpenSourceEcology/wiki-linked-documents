@@ -1,0 +1,138 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQx1GB5E0FB1idFy9TWsTPyD5CvcuhOdtqlCyHfSIrzRS5V7COaLSCeJwNfjAZSGu4RD9eF4yAJ8fb-/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Heater_Elements
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Heater Elements
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Heater Elements  - Table of Contents 1
+
+Summary   – How to make insulated nichrome heaters for heated beds, small furnaces, and plastic extruders. Calculations. Applications – If you want to  build a large 3D printer with a heated bed, a kiln for pottery or for melting non-ferrous metals, or a bioplastic extruder - this lesson teaches you how to design nichrome-based  electric heater elements.
+
+1. About Heater Elements
+a. How resistive heaters work
+b. Why it works - properties of Nichrome
+c. Other heater types - plasma (flame + chemical), radiant (EM infrared),  induction (EM),  laser (EM light) thermoelectric (semiconductor), friction, chemical (non-oxygen)
+d. Conservation of energy and 100% efficiency
+2. Design considerations
+a. Calculations and power density - nichrome calculator
+b. Melting point compared to steel, copper, brass, aluminum
+c. Connecting to copper wire
+d. Insulation
+e. Control with the OSE Universal Controller
+f. SSR Power Switch
+g. Thermal design - applying heat where it’s needed
+h. Heating time, hysteresis
+i. Temperatures
+i. Max temp 1400/900 C and steel
+ii. Kanthal - FeCrAl - 1500/1400C and steel
+iii. PEI surface - 177C
+j. Temperature Sensors: Thermocouples and thermistors
+k. System integration
+l. Scalability considerations
+m. Case Study: a 3D printer heating bed and scalability
+
+## slide 3
+Heater Elements  - Table of Contents 2
+
+3. Designing your own heater
+a. Power requirement and power density
+b. Heating speed data - 450W heater reference
+c. Visual Bill of Materials: wire, connectors, sleeve, kapton tape, sensors
+d. FreeCAD Part Libraries. FreeCAD Coil Generator
+e. Thermal design - general and FreeCAD simulation
+f. Design checklist
+4. Building your own heater
+a. Applications - from yogurt makers to melting metal
+i. 3D Printer Fast Heatbed
+ii. Actual Build
+b. Types of heaters - bed, furnace, other
+i. Simple kiln design and refractory materials
+ii. Scalable heatbed
+c. Overall build procedure
+d. Safety considerations
+e. Tools and materials
+f. Flat bed plate options  - Tile - $5/sf, $3/sf for ⅛”
+g. Build techniques
+i. Technique for building a flat metal plate
+ii. Practical lengths of heater elements and building them
+iii. Coiling wire around fiberglass
+iv. Adding connectors
+v. Proper moutnig of sensors
+vi. Wiring considerations + GFCI
+vii. Using multiple heating elements
+viii. Insulation - blankets for surfaces, other
+h. Overall cost
+i. Build checklist
+j. Testing and data collection
+i. IR Camera
+ii. IR Thermometer
+
+## slide 4
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 5
+1. Hello
+Subtitle
+
+Time Estima
+
+Use magn
+
+[6] Frame
+
+[2] 14” Rod
+
+[4] Magnets
+
+[1] 16” Rod

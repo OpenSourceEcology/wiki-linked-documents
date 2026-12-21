@@ -1,0 +1,108 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSZ8-cleZ46Y4iAJyjWb53t9HC5donSyR83-ZQxc8-HQ7c_y-HASZ6teq5BUSh77h3WgvHuj0tX3WGa/pub
+Linked from: https://wiki.opensourceecology.org/wiki/50kW_PV_System
+
+## slide 1
+50 kW PV System
+
+217 panels as at Sunelec.com
+$160 - charger - 24v - 60A - 1.2kW - need 40 of these for
+2.1kW, 48V, $185
+4kW $530
+4.5 kW $670
+1.2kW $75
+5kW $620 - $6200 for 50kW, max 140V input
+2.4kW $200 - max input 96v - 5kW for $425
+10kW $1178 48V bats, up to 450V input
+50kW $1800 480 AC 3 phase
+66kW $2700 480 AC 3 phase
+$5k for 50kW , 120/240 2 phase
+
+But: large charge controllers -  10kW - typically charge 48V bats
+
+g
+
+https://sunelec.com/solar-panels/
+
+PV
+250V
+200A
+
+Charge
+Controller
+
+Inverter
+
+PV
+1000V
+200A
+
+3 phase inverter 480
+$1800
+
+Transformer
+$3k 30kW
+3phase $2k 45 kW
+
+## slide 2
+Wanxiang - 32 cents - new
+Specs
+Voc=36V
+For 50 kw -  need 217 panels
+$15,970
+
+50kW Array - $15970
+Sunelec.com
+
+## slide 3
+Use Roofless Roof
+Mount these on the Universal Prototyping Structure
+54’x65 feet needed for 10x20 array (200 panels, 46kW)
+
+Roof Layout
+Sunelec.com
+
+## slide 4
+Using string inverters
+Max residential voltage is 600V
+
+Power Tap and Distribution
+Sunelec.com
+
+50kW array
+
+600V DC line to campus
+Use local open source string inverters to tap this power
+These do not exist yet
+Can use simple switch mode power supplies to regulate for 0-600 V DC.
+Can use all types of DC devices.
+Micro-switch mode power supplies can be a good idea
+
+600DC tapped for different DC needs using simple duty cycle switching. Advantage: transmission ability through campus at low cost with distributed energy conversion (not requiring large power electronic devices)
+
+Small PWM Charge controllers to small local inverters with 12/24V battery. Note that PWM does not waste power - it just does not use it.
+
+SSR-Arduino -based Transfer Switch
+
+Campus
+
+grid
+
+## slide 5
+Grid Tie Inverter
+Sunelec.com
+
+50kW array
+
+600V DC line to campus
+Use local open source string inverters to tap this power
+These do not exist yet
+Can use simple switch mode power supplies to regulate for 0-600 V DC.
+Can use all types of DC devices.
+Micro-switch mode power supplies can be a good idea
+
+600DC tapped for different DC needs using simple duty cycle switching. Advantage: transmission ability through campus at low cost with distributed energy conversion (not requiring large power electronic devices)
+
+Small PWM Charge controllers to small local inverters with 12/24V battery
+
+600DC tapped for different DC needs using simple duty cycle switching

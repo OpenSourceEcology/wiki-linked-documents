@@ -1,0 +1,150 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vT1kFTkaYeiD0Mv8J-NwLEwdT32JWCdcmWpF6gz_kTHqw4y9ohNb3Rqyv7KjBxJLkMFrO836gYPxrgY/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_CNC_Circuit_Mill
+
+## slide 1
+D3D CNC Circuit Mill - Workshop Prep
+
+Design Documentation
+Z Motion - springs -  Post about it
+Overview of Toolchain
+Bed Leveling Procedure -
+Motion + Spindle
+Marlin Firmware
+Copper Carve Tollchain
+
+Copper Carve Source https://github.com/ShaneOberloier/gcode_leveler
+
+https://help.github.com/articles/cloning-a-repository/ (How to Clone)
+
+http://opencircuitinstitute.org/content/configure-circuit-mill-development-log-spindle-dropping-auto-probing-and-z-axis-failure-mode
+
+July - 6-8
+Risks:
+1. Biggest risk - not getting the proper resolution calibrated.
+2. Dial indicators - get some more.
+3. Checklist:
+a. Screws tight
+b. Belts tensioned
+c. Parts aren’t slipping on axes
+d.
+
+July - 6-8
+Power Meter afterwards. Pictures: Sarah
+
+## slide 2
+Hello
+Sample Text
+
+36 oz in motors are sufficient
+(small form factor)
+
+X = 20 cm = 7.9”
+Y=12 cm = 4.7”
+
+What screws
+
+## slide 3
+Bed Leveling Procedure
+
+1. Connect Alligator Clamp from RAMPS Pin X to Cutting tool
+2. Connect Alligator clamp from RAMPS Pin Y to Copper clad fiberglass
+3. Jog tool to desired (0,0,0) and Set Zero machine (Machine Control tab)
+a. Move in x and y by eye
+b. Move down in z, will stop automatically (connected to endstop) when it hits board
+4. Enter Size X and Size Y in mm - must be equal to or larger than your designed board size
+5. Select the amount of probing points for each axis - more points will increase the accuracy of compensation. Use at least 5x5 for 4”x3” board
+6. Click Start Probe
+a. This probes the 25 points by itself
+b. Leveling file is generated
+
+Copper Carve
+
+## slide 4
+Running Procedure (Doing a Real Cut)
+
+1. At this time, we have obtained a calibration file. At end of probing it stops where it finished calibration
+2. Verify measurement of Z - make sure you stop at z=0
+3. Typical depth of cut is 0.1mm. Accuracy should be 0.01
+4. Marlin (wiki):
+a. Software endstops are disabled in Marlin
+b. Minimum segment length - configuration_adv.h
+i. Global for all movement
+c. Jerk and acceleration - increased to high - didn’t work
+Now:
+1. Generate Gcode in FlatCAM -
+2. KiCAD - generate Gerber File - sample file
+a. Front layer - cutting path
+b. Edge.cut layer (1 mm endmill)
+c. Drill File
+3. To generate in KiCAD, go to File-Plot
+4. From 3 Gerbers, go to FlatCAM. Generate the 3 miles
+a. 50 mm speed, .1 mm depth, 0.1 mm depth
+b. Drill - do if 1 mm and above
+c. 50 mm speed, 1 mm cylindrical endmill
+d. Or do edge in FlatCAM - board cutout. .15 mm left at end
+
+## slide 5
+From Circuit to Holes
+
+1. Zero the z when you start with a new bit
+2. Use same probing data
+3. Normally:
+a. 0.1 mill
+b. Drilling
+c. Mill out >1mm holes
+d. Finally cut out cont
+4. Save steps - just use the size of the board
+5. Save mill bits - just copper should be milled - .
+
+## slide 6
+Copper Carve Manual Control Screen (QT)
+
+1. Set Zero tells machine you’re at 0,0
+a. 0,0,0 is your declared position with bit hitting the
+b. What actually happens is a G code command G92 X0 Y0 Z0
+
+Move to 0,0
+
+//Set the current location to (0,0,0)
+	SendGCode(SetPosition + " X0 Y0 Z0");
+	//Reset All backlash tracking variables.
+	PosX = 0; //Tracking position of X motors
+	PosY = 0; //Tracking position of Y motors
+	PosZ = 0; //Tracking position of Z motors
+	DeltaX = 0;
+	DeltaY = 0;
+	DeltaZ = 0;
+
+## slide 7
+Wiring Diagram
+
+RAMPS
+
+X
+Driver
+
+Y Driver
+
+X Driver
+
+Y Driver
+
+Z Driver
+
+Power Suply
+
+Sindle to Digital 9
+M106 is inserted by Copper Carve
+
+Screw Down
+
+48V adjustable supply
+
+Relay signal
+
+Probe is 2 pin
+
+Header connection
+
+http://a.co/1wG9rXX

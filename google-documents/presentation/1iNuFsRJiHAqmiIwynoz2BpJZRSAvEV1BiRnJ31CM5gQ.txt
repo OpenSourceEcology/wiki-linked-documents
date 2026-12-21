@@ -1,0 +1,112 @@
+Title: Dev team meeting Jan 8, 2019
+Source: https://docs.google.com/presentation/d/1iNuFsRJiHAqmiIwynoz2BpJZRSAvEV1BiRnJ31CM5gQ
+Linked from: https://wiki.opensourceecology.org/wiki/January_2019
+
+OSE Dev Team Meeting Agenda
+Tue  January 8,  2019
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - 
+Jen- Representing OSE  in Hackathon upcoming Saturday, https://www.hackathon.com/event/hacky-new-year-52740707877
+Ruslan - D3D Printer testing
+Abe - GH controller code
+
+
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+   
+
+Notes
+
+Jen - Code Hackathon in Seattle
+Present ideas for various OSS projects
+GPS
+Improve 3D printer features
+Electrical Power systems control
+Small solar charge controllers
+ Small Battery charger modules
+Smart multi type battery BMS
+Modules/platform for O-scopes
+Modules/platform for Bench supplies
+Control code for other larger projects
+Robotics platforms/organize existing OSS modules
+Ruslan - testing Germán’s D3D printer
+Tested first printing
+Workbench development
+
+Abe - climate controller projects.
+when code is modularized into libs they should be useful for many arduino
+Getting existing master branch good enough to record sensor data.
+Plan to background modular code and prioritize most relevant CAD
+
+Notes
+
+
+London International Academy - OSE Club
+
+
+
+https://www.facebook.com/marcin.jakubowski.378 
+
+OSE Clubs
+
+
+Ecology
+Dev Team
+Clubs 
+Design weekly
+Every quarter 
+Cordless drill
+HeroX
+Crowd design
+Return to the Book
+Collaboration Ecology
+Part libraries
+Design Guides
+FreeCAD
+Kdenlive
+Google Docs
+Work Logs
+
+Build 1 
+Build 2
+https://wiki.opensourceecology.org/wiki/3D_Printer_Extruder 
+
+Cluster Back Up
+
+
+Worked on arduino code during break for GH controller, since the many existing solutions usually complex & not very open.
+Branched code for later modular libraries
+Getting master branch to basic sensor recording for live testing in GH.
+Next prioritize continuing CAD of projects important to growing OSE participation
+D3D Mini PVC assembly
+Rework LT into sub assemblies
+Status of torch table? Important for LT, Shredder, etc.
+
+
+
+Abe
+https://wiki.opensourceecology.org/wiki/D3D_Mini_PVC 
+
+Takacs
+Struggling to get out in the workshop with kid and work. 
+Hopefully will get D3D OH running [soon?].  It’s all built, I just have to go though the programing and startup side of things. 
+I like the modular attachments to the PVC frame! My ideas on that were to have a friction mount, two halves that would be secured by screws to the PVC. one of the halves would have a small magnetic uAxis hardpoint, so you could still magnetically snap on and off uAxis pieces. May make the frame a bit bigger, however. 
+How is the new extruder doing? 
+
+Simplified Lyman Filament Maker
+
+Ruslan
+*Added an important feature to OSE piping workbench. I used German OSE wiki for documentation (Link?) because OSE-USA wiki does not support mathematical formulas. 
+*Printed my first test object (cube or die) with 3D Printer from Germán.
+
+
+Expected:
+Actually got:

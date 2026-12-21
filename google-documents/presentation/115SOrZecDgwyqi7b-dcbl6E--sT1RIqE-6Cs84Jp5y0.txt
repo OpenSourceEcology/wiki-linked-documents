@@ -1,0 +1,36 @@
+Title: CEB Press Hydraulics
+Source: https://docs.google.com/presentation/d/115SOrZecDgwyqi7b-dcbl6E--sT1RIqE-6Cs84Jp5y0
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Overall_Machine_-_Hydraulics_Optimization; https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Solenoid_Assembly_-_Review_Suggestions
+
+CEB Press Hydraulics
+Issue: when running the machine at 54 hp, the pressure builds up to an excessive value (2200 PSI) prior to hitting the limit of cylinders (2600 PSI relief) - which must be avoided to minimize stress on the system, and to avoid the pressure sensor (set at 2200 PSI) from being triggered prematurely.
+
+Solenoid Valves
+2 for cylinders. Note 25 gpm < 26 gpm system flow with 2 Power Cubes (54 hp) 
+1 for shaker motor 
+
+Pressure Testing
+Data: Pressure of cylinders on 27 HP - bottom power cube of LT 4. See YouTube Video of pressure -
+Using a manual valve: 
+No cylinders triggered:
+Main cylinder:
+Secondary cylinder:
+Shaker: with zero relief: 
+Shaker  with complete bypass:
+Using the solenoid valve:
+No cylinders triggered:
+Main cylinder:
+Secondary cylinder:
+Shaker: with zero relief: 
+Shaker  with complete bypass:
+
+Hydraulic Pump - Selection Optimization
+Reduce system pressure on Power Cube to 2000-2200 to achieve 3000/2000 higher flow - from 13 gpm to 20 gpm. Almost 50% speed increase - from existing 6 to 9 bricks per minute - still at 27 hp. 
+Note: existing engine can drive a .98 cu in pump at 3100 PSI without stalling.
+Note: pressure switch range is 1000-3000 - so pressure switch is compatible with all required design space.
+Pump selection:
+Current - Hydreco .98 cu in CW 11 tooth ¾” coupler ; see also PC 7
+Proposed - Prince 1.4 cu in splined ⅝” shaft, Hydreco 1.2
+This means that we need larger couplers for the power cube, or we need to diouble them up if we are to use the same couplers  
+See CEB Optimization Order
+Problem Statement: we have a 27 hp Power Cube. How best to select a hydraulic pump - optimized for the CEB Press? This takes advantage of the modularity of the Power Cube - pumps are interchangeable, and will be quick-coupled in the future.

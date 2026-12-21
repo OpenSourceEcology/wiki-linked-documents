@@ -1,0 +1,126 @@
+Title: OSE Icon Creation step by step v1-1
+Source: https://docs.google.com/presentation/d/1TBXLMkuDKVi9my-G4R1mJJMpBO97uGSKLmltmGVGpWM
+Linked from: https://wiki.opensourceecology.org/wiki/Graphics_Working_Team; https://wiki.opensourceecology.org/wiki/Graphics_Working_Team_Log; https://wiki.opensourceecology.org/wiki/Inkscape_Tutorial; https://wiki.opensourceecology.org/wiki/Jean-Baptiste_Log; https://wiki.opensourceecology.org/wiki/Jean-Baptiste_Log_-_2015
+
+OSE Icon Creation Guide
+Step by Step
+
+OSE Icon Creation step by step 1
+1. Download and install Inkscape (learn more about Inkscape here)
+for Linux
+for Windows
+for Mac
+
+OSE Icon Creation step by step 2 - 6
+2. Choose the icon you would like to create from the list here
+ 
+
+OSE Icon Creation step by step 2 - 6
+3. Select and Download the corresponding reference image for the icon
+3.2 Click on the link
+3.3 Then right click on the image that appears in the new tab and download it
+3.1 First update the icon status to Your Name
+
+OSE Icon Creation step by step 2 - 6
+4. Download the inkscape icon template file
+This Template allows for proper sizing of icon
+
+OSE Icon Creation step by step 2 - 6
+5. Open the icon template file in Inkscape
+
+OSE Icon Creation step by step 2 - 6
+6. Click on layer “reference image”, then go to File menu and choose Import from the dropdown
+6.1 Click on the layer labeled “reference image”
+6.2 Go to file menu and select “import”
+Upon import, click 
+embed (in Ubuntu 12.04)
+If this layers window is not open, open it by clicking on Layers Menu -> Layers...
+
+OSE Icon Creation step by step 2 - 6
+7. Once you´ve selected the download from step 3, choose the embed option in the popup window
+6.2 Click on the embed option
+
+OSE Icon Creation step by step 2 - 6
+Now that you´ve imported the reference image it´s time to prepare to trace over it.
+
+OSE Icon Creation step by step 2 - 6
+8. Reduce the image transparency to 50% so you can see the grid underneath
+8.1 Input the transparency here
+
+OSE Icon Creation step by step 2 - 6
+9. Select one of 3 options to resize the image to fit the live area:
+
+3 or Hold down the Ctrl key and drag the modifier arrow to resize the image proportionally
+1 Click on the Object menu and select transform
+2 or: Click on the lock and input the size in pixels manually
+
+OSE Icon Creation step by step 7 - 8
+10. Lock all the layers except for the one labeled “icon”
+
+OSE Icon Creation step by step 7 - 8
+11. Select the bezier tool (in illustrator it´s calle the pen tool)
+
+OSE Icon Creation step by step 7 - 8
+12. Using the Bezier tool, click on the vertices of the underlay icon
+ learn more about using the bezier tool (pen tool in illustrator)
+As a general guideline try to use as few nodes  as necessary to describe the shape you´re tracing.
+
+OSE Icon Creation step by step 7 - 8
+13. Using the Bezier tool, trace the remaining icon elements
+
+OSE Icon Creation step by step 7 - 8
+14. Apply a fill to the outlined shape
+14.1 or Click on the Object menu and select Stroke and Fill
+14.2 Click on the first box to apply a solid fill to the shapes
+
+OSE Icon Creation step by step 7 - 8
+15. Click on the Stroke paint tab and remove the stroke
+We remove the stroke from the icon so that when it is resized it will not lose its definition. Imagine the case of shape that has a stroke of 1px thickness, when the icon is 16x16px the proportion of the stroke thickness to overall icon height is 1:16, but when the icon is enlarged to 200x200px the stroke would stay the same (1px) and suddenly those lines would look much thinner with a proportion of 1:200!!
+
+OSE Icon Creation step by step 7 - 8
+16. If necessary, adjust the nodes to fine tune the icon proportions
+ learn more about using the bezier tool (pen tool in illustrator)
+videos about modifying existing vector paths
+- https://www.youtube.com/watch?v=lWdiGvzriP0
+- https://www.youtube.com/watch?v=LJc3pfR3wgM
+
+
+OSE Icon Creation step by step 7 - 8
+17. Hide all layers except for “icon” layer
+
+
+
+Drawing Notes
+Use Circle Tool for circle shapes
+Ctrl-Shift for proportional circle, otherwise proportion of circle is not maintained
+Stack shapes one on top of another
+Shapes can be layered
+To assess how to start on a shape - look for underlying shapes (underlying form)
+For example, bullseye cosists of: 
+3 circles
+Center is a filled circle with 0 stroke
+Others are 2 circles with wide line
+2 Triangles - red one and a white one around it
+
+OSE Icon Creation step by step 7 - 8
+18. Save the file in .SVG format
+
+
+
+OSE Icon Creation step by step 7 - 8
+19. Upload the SVG file to a cloud storage service and copy the shareable link
+19.1 Copy the shareable link and paste it in the icon list spreadsheet
+
+
+
+OSE Icon Creation step by step 7 - 8
+20. Paste the link into the “file source” field, update the status and add your initials as contributor
+19.1 Past the link in the column labeled “File Source”
+19.2 Update the icon status to “completed” 
+19.3 Add your initials to the contributor field 
+
+
+
+CONGRATULATIONS
+& THANK YOU!!
+Thank you very much for helping us add to the OSE icon library. We hope you´ve enjoyed the experience of working on this project and we invite you to create more icons if you have the time or check out other projects that OSE is working on and see if you´d be interested in contributing there..

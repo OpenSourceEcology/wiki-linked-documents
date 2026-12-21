@@ -1,0 +1,69 @@
+Title: Sara: Kit Certification #3 - Steps, Time, and Quality Control
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vQbk7-bsLpbaWuEbSzvln5VMHQrovs9NHqfDUi_GCvC9X_h7oUe3oz67zhxR0lqO5xMuJxNEL47_Z88/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Sara_Bajor_Log
+
+## sheet: Sheet1
+NAME	Step	Time (minutes)	Picture #	Picture	Quality Control	Check	Check Notes	Notes
+	Frame and Axes
+	Cut 12 rods + 2 rods + 1 rod (for spool holder)							Includes grinding down; 22 minutes cutting and 11 min grinding
+	Cut 5 belts
+Frame			1.0		spread on table and take a picture so all 5 frame pieces are clear along with 5 belts and 15 rods so that comparative size indicates clearly that the cuts are correct		put rods right on the frame so it's visible that the rods are slightly smaller than the frame when referenced to the frame. Put 2 frames right next to each other and stretch belt lengthwise so that the belt is 3 inches longer than the 2 frames next to each other.
+	Pack 16 Neodymium magnets
+	Pack zip ties
+Box	Put belts and magnets inside ziploc bag and place frame + rods + belts + magnets + JB Weld Kwik Weld in a 14"x14" cardboard box.		2.0		Take a picture so all content of box is visible.
+	Axes + 3D Printed Pieces
+Motors	Attach 5 pulleys onto 5 motors.
+Bearings	Pack 10 idler bearings, and 20 plastic bearings.		3.0		Take picture on ziploc bag - put all in ziploc bag.		On bag, not in
+Bolts	count and pack 3 screw and 2 nut types		4.0		Take picture on ziploc bag (arranged in a way that they can be counted) - put all in ziploc bag.		Bolts - not easily countable. Picture on bag, not in bag.	62 axes nuts; 4 bed holder nuts; 17 M6x30; 45M6x18; 20 motor screws
+Plastic	Lay out 10 belt pegs, 2 endstop holders, 1 sensor holder, 14 idler pieces, 10 motor pieces, 10 carriage pieces, 51 cable chain, 2 cable chain ends, and 1 cable chain start. 2 rod holder prints. Clean all parts so that bolts can be inserted easily. Clean up parts so that all printed pieces are ready for use.		5.0		Take picture on ziploc bag - put all in ziploc bag. WOULD NEED A CLOSEUP PICTURE OF EACH PART TYPE TO DETERMINE QUALITY		Not countable or quality controllable. Belt pegs did not fit (effectively missing)	Add 2 spool rod holders; 45 cable chain links for 13" frame.
+	Belt pegs fit: test ALL belt pegs by fitting in a single carriage.				PICTURE OF BELT PEGS in one sample carriage with belt inserted. 5x. Add 2 extra pegs in case they break.
+	Put these 3 ziploc bags in the packing box.
+	Heated Bed
+	Cut power wires - [1] 30", [3] total of 7", 8", 9"
+	Cut PEI							High quality scissors work - scour with box cutter on both sides first
+	Cut double sided adhesive tape							1 8x8 or 2 4x8 pieces
+	Extruder
+Nozzle	Screw in nozzle and heat break and heat tighten using controller. (note - this is done in the first heating of the electronics testing)		6.0		Take picture showing an ever small or nonexistent gap between nozzle and heater block			heated through control panel to 260
+	Attach gear to motor							Use measuring tape doubled over to get correct spacing
+	Make all wire extensions, 7 heat shrinks, and tin them - fan wire, heater element wire, z probe, stepper extension for extruder so it's 4" longer than the heater element wire							skipped extruder motor extension; 5 heat shrinks; fan motor extension length? Missing from https://wiki.opensourceecology.org/wiki/D3D_Cut_List
+	While you are on soldering - get out the heat bed - and solder everything that needs to be soldered at one time. Tin all remaining wires (power cord, 12V red/black power, MOSFET); solder the power wire to arduino; solder heat bed power wire.
+	Pack extruder mounting pieces							2 lock nuts, 2 m3 nuts, 2 threaded rods, 2 m3 washers, 2 m3 lock washers
+Heat Bed			7.0		Show back of the heat bed with the wire attached, and thermistor in place. Show PEI and adhesive cut to size.
+	Closeup picture of thermistor head under tape, from bottom side				Shop underside of heatbed to make sure it's visible that thermistor is not poking out onto the hot side, or it will be crushed by the PEI.
+			8.0		Take picture of soldered power wire on RAMPS - with closeup of ends of 3 more wires to show proper tinning - heater element wire, fan wire, and MOSFET signal wire . 14 ga and solid.			https://smile.amazon.com/Southwire-28827423-SIMpull-residential-electrical/dp/B000BQKBXY/ref=sr_1_4?s=hi&ie=UTF8&qid=1542648577&sr=1-4&keywords=14+gauge+house+wire
+	Control Panel + Electronics
+	Cut plexiglass and drill holes		9.0					Scour plexi then break; use hole drilling template. 7 minutes for first holes includes marking holes and drilling them. + 1:15 for last holes.
+	Repin stepper motors							added this step
+	Do Electronics Testing		16-25
+	Final Packing
+Extruder	After testing all electronics, re-pack the extruder in its original box.		10.0		with components showing as much as possible			disconnect fan, thermister
+Electronics	Pack RAMPS, LCD, MOSFET, Z-probe, and Endstops in the original cardboard box that the controller came in.		11.0		with insides of box showing			disconnect mosfet, end stops, stepper cables
+Motors	Pack all motors with their stepper wires and pulleys in their original boxes.		12.0		Picture, showing motor face plate, pulley, and wire.
+	Secure heat bed cables and thermister with kapton tape		13.0
+	Pack the heat bed, plexiglass, PEI, and double-sided tape in bubble wrap		14.0		Show hint of each part sticking out just so it can be verified as present for customers
+			15.0		Inside of shipping box with all components. Picture 7 and 24 should make it transparent that everything is in teh shipping box.
+	Ready to ship.				Add the tool pack: 5 mm Allen, #2 phillps, and 3 mm flathead, side cutters, pliers, 0.4 mm needle, welding wire for clogs
+	TOTAL TIME:	0
+	Notes on improvements/suggestions:					50/75=67
+## sheet: Sheet2
+Cutting Rods	# Cuts	13" Rod Count	14" Rod Count	10" Rod Count
+Cut [3] 6' rods into [2] rods so you have [3] 39" and [3] 33" rods	3.0
+Cut [1] 39" into [3] 13" rods	2.0	43171.0
+Cut [1] 39" into [3] 13" rods	2.0	43263.0
+Cut [1] 39" into [1] 13", [1] 14", and [1] 10"	3.0	43293.0	43101.0	43102.0
+Cut [1] 33" into [2] 13"	2.0	43355.0	43101.0	43102.0
+Cut [1] 33" into [2] 13"	2.0	43416.0	43101.0	43102.0
+Cut [1] 33" into [1] 13" and [1] 10"	3.0	43446.0	43101.0	43133.0
+17
+Time per cut: ~20s
+Total time: 22 min
+Finishing Rods
+15 rods in 11 minutes
+Time for one rod: ~15s
+repin stepper motor cables: 4.5m
+## sheet: Sheet3
+Item	Number	Weight (g)	Specificity +/-
+Axis nuts	62.0	130.0	2 nuts
+Motor screw	20.0	29.0	2 screws
+M6x30 bolt	17.0	134.0	-
+M6x18 bolt	45.0	259.0	-

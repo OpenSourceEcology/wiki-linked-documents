@@ -1,0 +1,63 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRQ62eUra6T3xcmDnQENOw9guBCj4GbT6dI1xdEtXsgrXBt6fnm6RPtAv72GhSBpnf147bNjT4b2CGY/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_CNC_Circuit_Mill
+
+## slide 1
+OSE D3D CNC Circuit Mill Calculations
+
+16” Frame
+Weight
+
+Axis Travel Speed
+
+Total Machine Weight
+
+Z1 Axis
+
+Z2 Axis
+
+Holding Force of Circuit Board Holder
+
+Base Plate Holding Torque
+
+Spindle Torque
+
+Spring Force
+
+Part Print Time
+
+Spindle Power Draw
+
+Machine
+Cost Breakdown
+
+Frame Deflection
+
+Axis Backlash
+
+Axis Torque
+
+Build Time Breakdown
+
+## slide 2
+
+
+## slide 3
+Backlash
+
+.125 mm on x, 0.01 on y
+
+Variation is 1/10 mm on either side on x
+
+Variation in y is similar - 1/20th
+
+Also my backlash calibration method works pretty well. The one I talked about earlier about that involves no measurement tools. If you sweep through the pattern below with different compensations - all you need to do is pick the compensation where the two shapes are closest. Looking at the attached images, you can see the 0.3mm compensation is closest. I did more testing on another board to dial it in further, and .4 is even closer. But you can see .5mm is too much.
+
+## slide 4
+Backlash 2
+
+So I was introduced to this awesome software called ImageJ (Free and Open source). I did a bunch of calibration shapes, took an image with my camera (see attached) and then used the software to measure how repeatable the cut is. Basically the software calibrates by you drawing a line (in my case on the ruler) and telling it the length of the line. Then it knows the dimensions that a single pixel represents, and you can now make measurements. And there are TONS of automatic features as well - I could have likely measured all of the cuts at once but I'm not too familiar with the software.
+
+Just thought I'd share this cool software - this eliminates having to use an expensive microscope to make these measurements - which is a great improvement
+
+https://imagej.net/Welcome

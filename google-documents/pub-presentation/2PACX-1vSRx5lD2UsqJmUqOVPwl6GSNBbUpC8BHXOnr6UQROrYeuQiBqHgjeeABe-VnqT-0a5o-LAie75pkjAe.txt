@@ -1,0 +1,142 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSRx5lD2UsqJmUqOVPwl6GSNBbUpC8BHXOnr6UQROrYeuQiBqHgjeeABe-VnqT-0a5o-LAie75pkjAe/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Production_Engineering_2018
+
+## slide 1
+Carriage Hits Y Bracket
+
+Y Bracket
+
+Y Mounting Bracket: Design for Weldless Frame Using Frame Corner Brackets
+
+Carriage Hits Bracket. Need offset on Y Bracket.
+Frame is designed for both welding or using corner  brackets instead of welding.
+Allows for easier kitting of 3D printers.
+Corner brackets serve same function as brackets in T-slot
+Force is at the corners on the X and Y axis, so this should work. Needs to be tested.
+Alternative is the Formufit Corners, but that takes more development
+Requirement: Use m30 bolts, don’t add any new bolts
+For Frame corner brackets: issue is bolt head interference
+Use m18 bolt
+
+## slide 2
+Y Mounting Bracket: 2 Connection points.
+What about other side?
+
+If offset on one side,
+
+
+what to do on other side?
+
+Motor
+piece
+
+Bracket
+
+6 mm bolt head
+
+5 mm bolt spacer
+
+Idler
+
+25 mm
+
+30 mm
+
+19 mm
+
+11 mm
+
+3 mm
+
+8 mm
+
+6 mm
+head
+
+2 mm of bolt remaining after nut.
+Not enough distance for 5 mm spacer nut.
+
+## slide 3
+Y Mounting Bracket: Front Y Connection can be made with washer spacers and 60 mm Bolt
+
+Idler
+
+25 mm
+
+60 mm, 24 mm thread
+
+19 mm
+
+41 mm
+
+3 mm
+
+38 mm
+
+6 mm
+head
+
+Idler
+
+1.5+25+8+3
+
+25 mm
+
+60 mm, 24 mm thread
+
+3 mm
+
+22.5 mm
+
+Note that more spacers on other side of idler may be needed if corner bracket mounting bolts interfere with each other.
+
+8 mm spacer
+
+## slide 4
+Changes for Non-Welded Frame
+
+1. 8 Corner pieces are used
+2. Y Axis Mounting bracker on rear needs 8 mm offset for Y axis to avoid corner bracket bolt heads
+3. Bracket has 6 mm bolt head sticking out, so 2 mm of clearance exists
+4. 60 mm bolts are used on Y front idler to keep parallel between the  Y axes. 8 mm printed spacer is used.
+
+How Does this Work for Welded Frame?
+
+1. 8 Corner pieces are omitted
+2. Y Axis Mounting bracket on rear needs 8 mm offset for Y axis to avoid corner bracket bolt heads
+a. When corner bracket bolts are not used, leave this identical in both cases as a general build case. This simplifies the documentation
+3. 60 mm bolts are used on Y front idler to keep parallel between the  Y axes. 8 mm printed spacer is used.
+
+## slide 5
+3D Printer Production Engineering
+
+Extrusion rate will vary as a function of temperature. Cold means mintemp error, and probably slower extrusion. ‘’’Solution’’’ - insulatate sock
+
+Performance Benchmarking
+
+Motion Speed
+
+Accuracy
+
+Alignment
+
+Extrusion Rate
+
+## slide 6
+Wire Box
+
+Frame
+
+Frame
+
+Wire Box
+
+## slide 7
+Slicing
+
+Min layer time has a significant effect on print time here.
+Don’t really understand the flaring red at Layer 36
+
+## slide 8
+Slicing 2

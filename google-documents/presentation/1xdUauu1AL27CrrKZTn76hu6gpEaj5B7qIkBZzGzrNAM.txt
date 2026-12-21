@@ -1,0 +1,42 @@
+Title: Iconic CAD Progress Update 3/24/2026
+Source: https://docs.google.com/presentation/d/1xdUauu1AL27CrrKZTn76hu6gpEaj5B7qIkBZzGzrNAM
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_3-24-26; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_6-2-26
+
+Iconic CAD Progress Update
+3/24/2026
+GitLab Repo
+TLDR: Today was a pivot. The SVG/Inkscape compiler was proving brittle - corner alignment depended too much on icon placement and couldn't be reliably fixed. A browser-based drag-and-snap workflow was prototyped instead: user places wall modules visually, exports JSON with one click, compiles to FreeCad with a 60-line compiler. All 3 module types work, both square and L-shaped builds work, and the compiler no longer has to guess at corners.
+
+Where we started off today
+SVG Compiler workflow achieved some success but acts sort of like a house of cards. Output is not reliable due to corner complications
+Grids have difficulty expressing all possible corner alignments especially with non-square wall modules. The compiler can only compensate so much for this
+Possible to-dos for today were to refine the run based compiler with new ports & module numbering system OR attempt simple web UI workflow
+
+Possible New Approach - Web UI Workflow
+Idea: Browser-based drag-and-snap replaces Inkscape. User places wall modules visually, exports JSON, compiles to FreeCAD.
+Possible gains: User controls placement directly with no compiler guessing at corners. Easier expansion to other system (ex: elec, plumbing, interior). Streamlined compiler & workflow for end user. Web dev is also quite easy especially with AI tools.
+Possible questions: Could this be a larger undertaking than fixing the existing compiler? Snaplogic, overlap detection, and corner rules all need to work in JavaScript.
+
+Web UI Concept Prototype
+- Select wall module and direction from sidebar library
+- Place first module freely, subsequent modules snap to existing wall ports
+- Corner connections preview before placement. Allows user to see architectural errors before compiling
+- Export layout as JSON with one click, compile to FreeCAD with one command. New compiler is only 60 lines (!!)
+- Supports any building shape the user can snap together.
+
+Web UI Output Examples
+All 3 modules supported :)
+Both square and L-shapes work great
+
+Possible enhancements to the Web UI Workflow
+3D Preview Mode in browser
+Mobile version
+Auto generate bill of materials from the layout
+Staged interface: create your wall layout, then roofing, then plumbing/elec, then interior design
+General web UI improvements: save, load, rotate/control keybinds, eraser, etc
+Protect against edge cases: numbering mode, OSB notching, etc
+
+Next Steps
+- Continue iterating on web UI approach?
+- Or revisit SVG/Inkscape workflow?
+- At this point, looking to gather more information on the targeted end user and desired experience. After this, clear direction can be established

@@ -1,0 +1,182 @@
+Title: OSE Design Guide - CNC Machine Design
+Source: https://docs.google.com/presentation/d/15a4kcnYKsOOQ84KmISsUypTjxuj5_jNW-7-RYuFjf5Y
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_CNC_Machine_Design
+
+Editors:
+Marcin Jakubowski, Ph.D.
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+
+
+
+Version:
+Date:
+CNC Machine Design
+v19.05
+First Edition
+Open Source Ecology Design Guide Series
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+CNC Machine Design - Table of Contents 1
+Summary – Survey course on general design and  special considerations for building a wide range of CNC machines: 3D printers including metal-printing 3D printer, heavy duty CNC mill/drill/lathe; screw machine; CNC torch table; metal-printing 3D printer, small laser cutter; CNC router/aluminum mill. EDM and Air Bearing Lathe. Applications: Design a CNC machine for any specific purpose. While CNC machines consist essentially of a frame, a motion system, and a specific tool head or function – if a CNC machine contained only these 3 elements – it would not work well.  There is a certain supporting infrastructure  that is required to execute that function effectively. Here we discuss what those considerations are for each machine so we design them into the system  – and our machine actually attains industrial productivity.
+
+
+5 Components of all CNC Machines: frame, motion system, toolhead, controller, and Supporting Infrastructure
+Survey of of CNC Machines: 3D Printer, Material Sampler, Mill, Drill, Lathe, Circuit Mill, Router, Torch Table, Laser Cutter, Water Jet Cutter, Electric Discharge Machining, Air Bearing Lathe
+Concepts: understanding workflow; understanding materials; using a dial indicator; backlash; feedback; contact vs non-contact
+Scales of precision and requirements for attaining up to air bearing accuracy
+Tradeoff between tool force and precision
+Techniques for achieving each scale of accuracy
+Measurement tools appropriate for each scale of accuracy
+Calculations - Cost and Performance. Important quantities that need to be considered.
+Precision of motion
+Structure and deformation - steel + concrete
+Feed rate and force on tool tip - the Rouch Calculation
+Acceleration and Inertia; Jerk
+Cost
+Advanced features: automatic tool changers, digital readouts, coordinate measurements
+Building Precision Drive and Components
+Ball bearings
+3D Printed Linear Bearing
+Air bearings
+Precision rods - from wire and rod mill to  grinding
+Using schedule 40 pipe
+
+Add:
+Lasersaur
+Freecad
+Kdenlive
+GIMP
+Inkscape
+OpenSCAD
+Blender
+OpenOffice
+LibreCAD
+OSB Studio
+Debian/Ubuntu
+
+
+CNC Machines Table of Contents - 2
+
+3D printer and related devices - non-contact machining. 
+Uses and specifications. Production rates.
+How it Works. Why it Works.
+Process steps and safety. Tool change. Operator ergonomics.
+Extruder, heatbed, height sensor, part cooling, heated enclosure, heated build chamber, ventilation, automatic part harvesting, remote viewing
+Printer heads and special requirement for each: plastic, metal, metal in plastic,  ceramic/clay, paste, bioprinting, syringe, fiber/wire composite; robot arm + metal; metal clay ; wire open source
+Metal deposition rates
+Other printer types: powder + laser (SLS), liquid + laser (SLA)
+Syringes - pick-and-place, material movers/samplers
+ Mill/Drill/Lathe - large forces, heavy structure. 
+Uses and specifications. Production rates.
+How it Works. Why it Works.
+Process steps and safety. Tool change. Operator ergonomics.
+Part holding, part cooling/lubrication, enclosures and inert environments
+Spindles - electric, hydraulic
+Circuit Mill - low force, fast spindle device. 
+Uses and specifications. Production rates.
+How it works. Why it works.
+Process steps and safety. Tool change. Operator ergonomics.
+Holding circuit boards, surface leveling, dust handling
+Router - medium force, fast spindle. 
+Uses, specifications. Production rates.
+How it works. Why it works.
+Process steps and safety. Changing tools. Operator ergonomics.
+Holding the workpiece, air system, materials handling.
+Torch Table - plasma-based non-contact machining. 
+Uses, specifications. Production rates.
+How it works. Why it works. 
+Process steps and safety. Operator ergonomics.
+Torch types, material placement, water table, ventilation, auto ignition, gas control, height control
+Oxyhydrogen as a multipurpose gas
+Laser Cutter - fast-moving, light-based non-contact machining.
+Uses, specifications. Production rates. See discussion on 8 bit.
+How it works. Why it works.
+Process steps and safety. Operator ergonomics.
+Material holder, ventilation, optical environment, safety enclosure, assist gases
+Add:
+Lasersaur
+Freecad
+Kdenlive
+GIMP
+Inkscape
+OpenSCAD
+Blender
+OpenOffice
+LibreCAD
+OSB Studio
+
+
+CNC Machines Table of Contents - 3
+
+ Water Jet Cutter - water-based non-contact machining
+Uses, specifications. Production rates.
+How it works. Why it works.
+Process steps and safety. Operator ergonomics.
+Water bed, abrasive materials, high pressure pumping.
+How to design your own waterjet cutter.
+High pressure pump using hydraulic cylinders.
+Electric Discharge Machining (EDM) - spark-based non-contact machining
+Uses, specifications. Production rates.
+How it works. Why it works.
+Process steps and safety. Operator ergonomics.
+Insulating bath; wire feed; material holding.
+Towards an open source EDM machine.
+Air Bearing Lathes - grinder-based light-contact machining for clean-room and earospace applications
+Uses, specifications. Production rates.
+How it works. Why it works.
+Process steps and safety. Operator ergonomics.
+Granite frame; air bearing.
+Towards an open source air bearing lathe.
+Plotter
+Uses, specifications. Production rates.
+How it works. Why it works.
+The open source drawing tool mount
+Process steps, workflow, and safety
+Making Drawings
+Making Cut patterns
+Further Resources
+
+This work builds upon these great open source projects:
+Notes On Using this Guide
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org 
+
+
+10. Further Resources 
+Subtitle
+
+Resources -
+Dan Gelbart - diy air bearing lathe
+EDM DIY
+CNC Cookbook - CNC basics

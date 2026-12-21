@@ -1,0 +1,226 @@
+Title: CEB Press Controller
+Source: https://docs.google.com/presentation/d/1YP7nzauYgHjDtEZVx8hBtgQjhTyE_SsoqjOfgd5Wl1g
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v17.08; https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v19.01
+
+Kliment Edition 2014  Controller in 2017 CEB Press
+
+Overview See 2014 Version
+
+Simplified from earlier versions by eliminating manual button controls
+Manual button control is only in hardware (buttons)
+On/off turns on power
+Selection between auto and manual:
+Manual operation means power is provided only to pushbuttons
+Automatic operation means power is cut from the pushbuttons, and only the electronics send signals
+Logic: 
+Calibrate secondary cylinder only
+Main cylinder can simply be timed for thickness - absolutely no need for calibration - and therefore we save on time upon startup
+Main cylinder goes on without timing, but only until pressure is high
+Calibration starts every time that the machine is turned on
+Manual operation is not in the code	
+Fault conditions:
+Upon any fault, simply cycle the power (turn machine off)
+This simplifies the code
+Calibration of drawer follows
+Simplification:
+Building around Teensy adds more parts to the GVCS. The more univeral Arduino Mega should be used, and OSE controller should be redesigned.
+Universal solution is Arduino Mega + 5V Relays - which are more widely available and relays are already part of the GVCS (heated bed relay for AC heated beds)
+Credits + License:
+
+Fuse
+Holder
+From top
+
+Power in (2 pin):
+GND
++12V
+
+
+
+Solenoid (6 pin):
+COMMON+ ()
+SHAKE GND
+RIGHT GND
+LEFT GND
+DOWN GND
+UP GND
+
+
+
+Pressure sensor (2 pin):
+Sensor output
+GND
+
+Round Parts of 10 pin socket (phoenix connector) are facing to the right)
+From top to bottom for the 2x8 connector:
+power, auto, up, down, left, right, shaker, bottommost is free
+
+for 2x3:
+Pots A&B, A is on top, B is on bottom
+10 pin Connector - but using 2, 2, and 6 pin connectors for modularity
+
+Wiring: Manual Control
+Power
+When power switch is on, and selector is on manual - all the manual switches are powered for direct operation with push-buttons, not involving the controller (blue path)
+When buttons are pressed, power goes to the solenoids through the CAT 5 wire pairs (2 Cat 5 wires are used for 5A ampacity (2.5A per wire))
+D
+U
+L
+R
++
+
+Wiring: Automatic Control
+Power
+Based on the manual operation buttons - these are the corresponding pins on the controller (by matching the button wiring to controller output wiring):
+D
+U
+L
+R
++
+
+Now turn to the other end of the extension cord
+Gather a 2 pin Phoenix Connector
+Place it so screws face up
+Insert cables considering that Polarity matters and wrong polarity will blow the fuse. Consider this:
+Black Wire is Ground
+White Wire is +12V
+The round parts of the connector face right upon insertion
+Note that in our pictures, cables are properly aligned so you can follow.
+Screw in the wires tightly.
+Battery Cable	
+Power in (2 pin):
+
+GND (Black Wire)
+
++12V (White Wire)
+
+Pressing Sequence v2
+Move main cylinder down 500 ms  to release any pressure
+Move Secondary cylinder right all the way until high pressure triggers
+This is ‘start position’
+This is a reasonable position because soil does not load the chamber here and reduces chance of bridging
+Initialization (Power On)
+ 
+
+Secondary cylinder extends fully, and time of extension is measured, text (until pressure is high)
+Needs to happen or otherwise machine won’t learn how to close chamber
+Calibration
+3
+Main cylinder moves all the way down to load soil
+Secondary cylinder retracts half way to ‘compression chamber closed’ position (using Calibration result + a time multiplier that accounts for rod volume)
+Main cylinder presses up until compression, and continues for 1 second after high pressure is triggered (2200 PSI trigger set point)
+Pressing/Soil Loading
+ 
+4
+5
+Main cylinder moves down ½ sec to release pressure
+Secondary cylinder opens the chamber by moving right to Start Position
+Release
+Primary cylinder moves all the way Up to eject brick
+Secondary cylinder extends left all the way to eject brick
+Ongoing recalibration occurs here (electrons are cheap) - Time is measured as secondary cylinder moves all the way out
+Ejection
+ 
+2
+1
+ 
+ 
+We measured extension time, so we need  a multiplier (<1) to account for the rod.
+
+(2.5^2-1^1)/2.5^2 =
+(6.25-1)/6.25 = 0.84
+
+Code Structure
+Initialization (Power On)
+Calibration
+Press
+Release
+Eject
+Recalibration on every cycle
+
+Arduino Code 101
+Set Variables
+Define pins
+Define if pins are inputs or outputs
+Actions used:
+Measure time - millis()
+While(condition) - does something, and moves on if condition is no longer true
+While (pressure is low) - move
+While (pressure is high) - stop
+While (time is under the chamber closing time) -  move
+Read pressure sensor
+
+x == y (x is equal to y) x != y (x is not equal to y) x <  y (x is less than y)   x >  y (x is greater than y)  x <= y (x is less than or equal to y)  x >= y (x is greater than or equal to y)
+Comparisons:
+
+Arduino: Initialize and Calibrate
+x == y (x is equal to y) x != y (x is not equal to y) x <  y (x is less than y)   x >  y (x is greater than y)  x <= y (x is less than or equal to y)  x >= y (x is greater than or equal to y)
+Comparisons:
+#define SOLENOID_RIGHT 5                             //swap these pin numbers for wire inversion      (deafult pin 5)#define SOLENOID_LEFT 4                                //    (default pin 4)#define SOLENOID_DOWN 15                          //swap these pin numbers for wire inversion   (default pin 15)#define SOLENOID_UP 14                                  //    (default pin 14)#define PRESSURE_SENSOR 41                         //labeled A3 or F3 silkscreen on the PCB#define PRESSURE_SENSOR_DEBOUNCE 20 //milliseconds to delay for pressure sensor debounce#define COMPRESS_DELAY 500                        // 1/2 sec extra to compress brick via main Cyl (default 500ms)#define RELEASE_PRESSURE_DELAY 200       //releases pressure from the drawer bottom after compression (default 200ms)#define K_A_DRAWER 0.4                                        //closure time defined as fraction of extension time// custom structures, function declarations or prototypes
+bool lowPressure();    //function to read if pressure sensor is HIGHvoid setup() {  //initialize pin I/O Inputs use internal resistor pullups where needed and outputs get set low to prevent glitches while booting  pinMode(SOLENOID_RIGHT, OUTPUT);  digitalWrite(SOLENOID_RIGHT, LOW);  pinMode(SOLENOID_LEFT, OUTPUT);  digitalWrite(SOLENOID_LEFT, LOW);  pinMode(SOLENOID_DOWN, OUTPUT);  digitalWrite(SOLENOID_DOWN, LOW);  pinMode(SOLENOID_UP, OUTPUT);  digitalWrite(SOLENOID_UP, LOW);  pinMode(PRESSURE_SENSOR, INPUT);  digitalWrite(PRESSURE_SENSOR, INPUT_PULLUP);}
+
+Arduino: Initialize and Calibrate
+x == y (x is equal to y) x != y (x is not equal to y) x <  y (x is less than y)   x >  y (x is greater than y)  x <= y (x is less than or equal to y)  x >= y (x is greater than or equal to y)
+Comparisons:
+void loop() {  unsigned long previousMillis = 0;
+  static unsigned long drawerRetTime = 0;   //calculated as .4
+  static unsigned long drawerExtTime = 0;    //measured
+
+
+Control Box Interface Strategy
+Outdoor breaker box with lid
+Main Power 
+Switch
+Manual/
+Automatic Selector
+Simple and intuitive design
+Power Switch
+1-manual / 2-auto selector
+Manual mode is self-explanatory - push buttons to move cylinders up and down, and side to side
+Single RJ45 power-over-ethernet connector to battery
+Ground of solenoids plugs into battery connectors via a Cat 5 splitter
+2 RJ45 signals to solenoids, coupled via Cat 5 splitter
+Operator initializes machine manually upon start 
+Operator moves the machine to a specific state, allowing for automatic calibration
+Signal to 
+Solenoids
+Power from Battery
+
+Controller Board Interface Strategy
+Simple and intuitive design
+
+ 
+
+Pressing Sequence
+Move main cylinder down 1 second to release any pressure
+Move Secondary cylinder right all the way until high pressure triggers
+This is ‘start position’
+This is a reasonable position because soil does not load the chamber here and reduces chance of bridging
+Initialization (Power On)
+ 
+Main cylinder bottoms out (helps soil bridging in compression chamber when secondary cylinder allows soil in during calibration)
+Secondary cylinder extends fully, and time of extension is measured, text (until pressure is high)
+Soil is loaded into chamber here
+Calibration
+3
+Secondary cylinder retracts half way to ‘compression chamber closed’ position (using Calibration result + a time multiplier that accounts for rod volume)
+Main cylinder presses up until compression, and continues for 1 second after high pressure is triggered (2200 PSI trigger set point)
+Start Pressing
+ 
+4
+5
+Main cylinder moves down ½ sec to release pressure
+Secondary cylinder opens the chamber by moving right to Start Position
+Release and Open
+Primary cylinder moves all the way Up to eject brick
+Secondary cylinder extends left all the way to eject brick
+Ongoing recalibration occurs here (electrons are cheap) - Time is measured as secondary cylinder moves all the way out
+Ejection + Recalibration
+Soil Loading
+Main cylinder moves all the way down to load soil
+Pattern continues from Step 3
+ 
+2
+1
+ 
+6

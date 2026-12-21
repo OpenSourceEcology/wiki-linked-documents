@@ -1,0 +1,116 @@
+Title: Sprint Blog Post
+Source: https://docs.google.com/document/d/1VbsBeisATBoRqZ2Xtdmien-R4DqhcJ-56g_rLMI90_0
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Sprint_Blog_Post
+
+﻿OSE Design Sprints Blog Post - Storyboard
+
+
+
+
+This is a document that is the equivalent of a Treatment in Film work. Storyboard?
+
+
+Overview the concept, purpose, goals, steps (black slide), HydraFabber as tool (based on OrdBOT) Trying to demonstrate a method of rapid design and prototyping as a feasible way to develop as opposed to proprietary development. 
+
+
+Concept (best defined in video) + Video - http://opensourceecology.org/wiki/OSE_Design_Sprint
+From the Wiki: 
+Are you ready for Extreme Design?
+Open Source Ecology is launching the 6 in 60 Campaign: Building out 6 of our open source Global Village Construction Set machines in 60 days. And we’re inviting you to participate.
+Last year, we have built one of our machines - the automated Compressed Earth Brick (CEB) Press - in a single day. This year, we aim to achieve a similar speed for design - 1-day design times for our machines. How? With modular design and radical collaboration - where we design and document interchangeable modules - as building blocks of these machines.
+Do you know Sketchup or LibreCAD? Do you have a 3D printer or a laser cutter? Can you do modeling, analysis, animations, or infographics? Can you do video? Are you a writer, script writer, or technical writer? Then we need you to participate. Don’t know Sketchup? Take our 11 minute tutorial and you may learn enough to participate in 1 hour.
+We’ll be holding a remote development sprint  / hackathon session in which we design and document modules for 6 modular machines - and prototype them in 3D using a 3D printer and laser cutter. Because everyone has access to Sketchup - that is the main tool we’ll use during the event. This will be a sprint at Factor e Farm - but we encourage remote parallel sprints - and remote collaboration. Later on - we’ll cut these out on a CNC Torch Table - which we are currently building - and weld them to make full size, fully functional machines.
+As such we will build the open source microtractor, bulldozer, truck, car, backhoe, ironworker machine, to be cut with the CNC Torch Table. See our 3 month Prototyping Plan. Initial concepts are here, and initial 3D drawings are here.
+How to get involved: First, fill out our survey - Tech Team Culturing Survey - if you are interested in getting announcements on this and future sprints. Our first event will be a Design Sprint where we will collaborate remotely or in-person in designated locales. Most of the effort will focus on design - and others are encouraged to produce scale models with 3D printers and laser cutters for rapid prototyping. Others are encouraged to create video instructionals of model assembly - or of the rapid prototyping process itself. We will send more details before the event.
+ 
+We will hold these sessions for the next 3 weeks, with event details sent to those who fill out the Tech Team Culturing Survey - the signup sheet for Design Sprint announcements.
+Dates: May 10-11
+Friday, May 10 - (evening, 7-8 PM CST-USA, via Google Hangout - or conference call-in if more than 15
+people show up) -- Meet-up to lay out vision and perform a technology check.
+              11 May (beginning 9 AM CST - Saturday all day) -- Design Sprint. Factor e Farm - OSE
+Headquarters near KC, Missouri + Parallel Locations (Europe, Asia)
+The next sprints will be held May 17-18, and May 25-26.
+ 
+If you have any questions, please contact OSE's Technical Community Manager, Audrey Rampone:audrey@opensourceecology.org
+ 
+Liberate technology. Evolve to freedom. One day.
+
+
+
+
+
+
+
+
+Video Link: http://www.youtube.com/embed/EXau4L6Ghk8
+
+
+OSE Design sprints dashboard - http://opensourceecology.org/wiki/Dashboard
+
+
+First event - technical troubleshooting was focus (3 remote people participated)
+
+
+Next step - Refine this. General Concept: If we can break down tech into bite-sized modules and define things enough, have people look meaningfully at different parts. We need an interface that allows someone who is absolutely new can look at it an overview and intro., and understand the concept. (Will do 2nd and 3rd video that describes at which point you can get into the SketchUp design.)
+
+
+3rd Step - The granular definition of the requirements for beginning the Sketchup design. Started to define the design process - http://opensourceecology.org/wiki/OSE-OSHW-Dev-Backhoe. See the black slide. In order for you to begin the SketchUp phase of the design, you first need to complete the 11 (or so) steps in the diagram. Each of these has a set of specifications. We are refining as time goes on as we developing this process and publishing it on the wiki as a series of steps.
+
+
+We aim to have a development board, just like we have the dashboard. We would create a page where each of these steps has seeded content, so that participants are fully prepared to begin work on a SketchUp model. At best, you would present a person with that page, and that person, without asking a single question, begins drawing in SketchUp. If we can do this for each of the components in machines and modules, then we are on our way to creating a scalable platform for doing this. Because, if we sufficiently define the process, so that the amount of explaining is minimal, then a single manager can manage a much larger team of people going straight into the SketchUp design. For example, We can consider having a session where we do nothing but define the 13 or so conceptual design elements. (Say you’ve got 50 people in a room, then, in principle, 50 people in one day could define all 50 machines. (50 people is a nice-sized group.) And, in principle, if you’ve got all the machines defined, the next day another 50 people could come up with the actual SketchUp Design. And in a matter of days and days, you can be knocking out every single element that’s required up to a machine build. And we’ve already shown the last step is doable in one day. So, in fact, we are talking about 6 machines in 60 days. Well, I’d like to turn it around: 60 in 6. If we do that, we will have achieved an amazing scalable platform. The hydrafabber is a great step towards that. Intent: showing method where advanced development can happen in extremely rapid time frames by the mere virtue of building on others’ knowledge. That’s the whole promise of Open Source—that we are not reinventing the wheel. Six years to create the RepRap. I think the rate of development, once documentation becomes good, will enable a much more rapid pace. Design/dev pages—that’s where we are heading. Working on further scripts. The black diagram is a big deal. If you can define all that for all the major machines.... It’s all about having information that’s easily accessible and combining that with a social process and a simple web platform which combines preparation for design using the conceptual design platform, design on SketchUp, physical prototyping on HydraFabber (how do you use it to validate 3D design and 2D torch table cutouts). So there’s another process for that. 
+
+
+Working with Rob Kirk to create video instructionals: how do you generate the conceptual design using this platform, how do you generate the technical design, how do people set up parallel sessions to scale the different projects that are being worked on. Each module and each machine will have it’s separate development page, so we want to help others replicate that, cut and paste the code,  imbed their own information in a simple form, such as on a wiki. We are trying to create replicable scalable platform for open product development.
+
+
+OK, the process comes down to 5 Stages
+* Documentation (Critical, we suck on this, documentation jam gave us serious headway into what that would look like, established some standards)
+* Conceptual Design (break down)  
+* SketchUp 3D CAD design 
+* Rapid prototyping 3D, 2D, take video of how you assemble them (using HydraFabber)—single day, produce video documentation for the assembly of 50 machines (50 people using 50 printers—manageable number) Massive dev sessions leveraging power of the crowd. If you are inviting not just average people but the world’s leading experts, then you can be talking about an Apollo program for rapid development.
+* Real builds
+
+
+HydraFabber (Leo at first design sprint, will be collaborating on HydraFabber. If we get somebody else on a different aspect, then we can really accelerate some other project. Leo’s case as a perfect example of the kind of collaboration that is happening. Bring the HydraFabber to a Design Sprint. (Laser cut on paper to simulate how the pieces will be cut on the CNC torch table. Validate 3D design and 2D cutting.) First iteration will be 3D printer plus laser cutter. Build one that is basically stock. Build a high precision quick change mount for the head. Quick connect electronics plug and play, possibly with both heads driven by the same software, using different commands. Same controller, for laser diode and extruder head. Want to avoid having a lot of recalibrating to do. Getting the mounting repeatable is one of the challenges. The bed has to be such that laser isn’t bouncing or cutting the bed.
+
+
+ORD Bot – Seeking people who have built ORD Bot who can come for a dedicated visit (or excellent documentation).  ORD Bot offers a “scalable, rigid and square 3 axis platform to build a 3D printer.” Simplicity “which allows us definitely to achieve the printer and laser cutter function in a foldable fashion.” Limited part count. In the blog announce that we are looking for a person who built one, and inviting them for a Dedicated Project Visit (DPV), contact audrey@opensourceecology.org to apply. 
+
+
+Leo, “We are in a space of exploration.... We need to take some sensible first steps...so that we learn as much as possible as quickly as possible.”
+
+
+Leo’s personal perspective: “I’ve always liked making things all through my life. I started as soon as I could stand, with my mum, we used to make things for fun.” Academic background—computer science, software engineering. 7 years ago—”I started to get really frustrated with the fact that software is totally intangible. There is something very unsatisfying about spending your every waking effort making something you can never see or touch. In parallel with that, I’ve been getting increasingly frustrated with the proprietary model of software development where everything gets retained, kept secret, and then it has to be invented over and over again. So most tasks that people do in that world are very boring. It’s simply solving a minor variation of an old problem that has already been solved tens, hundred, thousands of times before when the solution that was used last time is not recyclable for engineering reasons or for, more often, organizational ones. It’s proprietary to some other organization. In fact, it’s always both, because the organizations change the engineering, so as soon as I heard about open source software, I’ve wondered whether it would be possible to apply the same ideas to hardware. Fast forward to 3D printing, and the Rep Rap. As soon as I heard about it, I thought, I want to get involved in this.” (John Robb: Global Gorillas, Resilient Communities) Working on building up the RepRap company, investing in this new enterprise (worked at Google). When I realized that Google wasn’t for me, I realized that software engineering wasn’t for me. Set up workshop for RepRap Kit.
+
+
+Audrey’s work is key. Try to identify one person from the Open Source printing community who can come for a dedicated visit to Factor e Farm. Or if somebody has already done spectacular documentation. The value of simplifying design and making documentation better enables rapid development time scale.
+
+
+Announce and invite—#OSE_dev 
+Facebook and Twitter
+In the development platform for each machine, we should have an “announce and invite” window that blasts to different platforms. Trying to do a prototype of all these useful tools that people can then remix and make their own __ with it.
+Interactive app for process? Interactive tutorial that contains functional gifts. Contributions from gaming community?
+
+
+Gamers, help us out. You’ve got design talent. Gamify this process. Create a game which simply explains, leads through how the OS development sprints work, includes apps for making things happen.
+
+
+Add a window to announce and invite - blast to all media + interactive + connect + gamer community. Create a game which simply explains how the sprints work. 
+
+
+Going Shuttleworth gathering (in 2 weeks) (need some details about this gathering) - Dogfood sessions where we get people involved in our work while presenting our work. Will take 3d printer.  Will present on last day (Listen to recording). Will tell people, download the file, download the printer software, print this part, that part. Then on the last day we will build this thing together, making an instructional video about how to build a scale tractor. 
+
+
+Show Shuttleworth case example - dogfood session for assembling and videoing a tractor.
+
+
+Contact Audrey to apply. 
+
+
+Overview, vision, touch on each of the steps but keep the post from running too long. Plan to dig into the details in later posts and on the wiki.
+
+
+Hydrafabber—sprints (working on more than one project at a time, so whoever can help can work at any design sprint, come for a dedicated visit), CNC Torch Table (check spelling), 
+
+
+Marcin “My goal this week is to document each of the six machines up to the full conceptual stage (the 13 items on the black slide) for each machine.” Getting reading for the developers; it’s a collaborative development tag team.

@@ -1,0 +1,140 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vT8ar6ZF4VT8NUzgNCC3G5wVWOSvhl-Jpo2WVSFYyZ7RQ0flV8sDjc7JuixSBzbODf2qcqzV25KMNI9/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Toolpath_Generation
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Toolpath Generation
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Toolpath Generation - Table of Contents 1
+
+Summary  – How to generate toolpath files for automation and manufacturing applications. Manual generation of simple files, 3D printer slicers, and other open source g-code generators. Applications – Do you want to convert design concepts into machine instructions so that your CNC machine builds something for you? You will learn how to create these machine instructions for various machine types.
+
+1. Toolpath Generation Introduction: What is it?
+a. How it Works
+b. General workflow from CAD to Machine Operation
+c. Gcode - most widely used NC programming language
+d. Manual vs automated generation of Gcode
+e. Admissible toolpaths - understanding what makes a toolpath executable
+2. Toolpath Generation concepts
+a. Kerf and tool width,  offset, runout, backlash, shavings or swarf, rest
+b. Rough and finish cuts
+c. high-speed, low speed high torque, lubrication, cooling, heating
+d. trochoidal motion, ramping, onion skinning, holding tabs
+e. two-sided milling and registration
+f. Nesting and Material Efficiency
+g. 2, 2.5, 3, 4+ axes, vertical and horizontal mills
+h. lead-in, -out
+i. How to test cutting physically or in simulations
+3. Open Source Software Toolchain
+a. GRBL and g code - 30kHz of command pulses
+b. List of open and free software; Inkscape and Gcodetools extension, FreeCAD Path Workbench, LibreCAD -> DXF to Gcode, Generic CAM, OpenBuilds CAM
+c. LinuxCNC
+d. Hacking Marlin and Cura for 2D toolpaths
+e. Online - LaserWeb for lasers and mills
+f. FreeCAD - STL  - Marlin - Cura for 3D printing + 2D
+g. PyCAM or FreeCAD for 3D gcode for various tool definitions
+h. Open Source Nesting software
+
+## slide 3
+Toolpath Generation - Table of Contents 2
+
+4. 3D Printing
+a. How 3D printing toolpaths work
+b. General workflow
+c. 3D printing slicing algorithm
+d. Slicing parameters
+e. How to design objects that are 3D printable
+f. Nozzle sizes
+g. Vase mode
+h. G codes and M codes
+i. Available slicing software - Cura
+j. Speeds and Temperatures
+k. The Lulzbot Cura interface
+l. Matching printer slicing to the physical system: software vs hardware features
+5. Milling - circuits, 2D 3D
+a. How it works
+b. Overall workflow and considerations
+c. 2D and 3D milling
+d. Wood vs metal
+e. Circuit milling
+f. Available software tools
+6. Cutting - Laser + Torch
+a. How laser cutting toolpaths work for narrow-kerf cutting
+b. Overall workflow and considerations
+c. Laser System
+d. Torch system - oxyfuel
+d. Available software
+7. Other machines
+a. Lathe
+b. Screw Machine
+c. CNC Drill
+d. CNC Grinder - towards an air bearing lathe
+
+## slide 4
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 5
+1. Hello
+Subtitle
+
+Time Estima
+
+Use magn
+
+[6] Frame
+
+[2] 14” Rod
+
+[4] Magnets
+
+[1] 16” Rod

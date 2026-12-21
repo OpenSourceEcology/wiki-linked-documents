@@ -1,0 +1,360 @@
+Title: Open Source Incubator
+Source: https://docs.google.com/presentation/d/1kdFeGAR_hA9dDgHG7inS6Z4pmQ7yLNntFpJxA-JvXno
+Linked from: https://wiki.opensourceecology.org/wiki/Alec_Log; https://wiki.opensourceecology.org/wiki/Open_Source_Chicken_Incubator; https://wiki.opensourceecology.org/wiki/Open_Source_Incubator
+
+Open Source Incubator
+Planning Document
+
+Requirements	
+General:
+Scalable up to incubation space for 300 chicken eggs at one time, with a hatching tray for 100. This allows for the addition of 100 eggs per week. 
+Automation: the bare bones version should include automatic temperature regulation, with options to add modules for automatic egg turning, and automatic humidity regulation. 
+Modular to allow for customization (eg. low-cost, low-feature versions, egg trays for different species of egg). 
+Low cost
+Easy to build
+If possible, design for flat-pack delivery for kit-building enterprise
+Technical:
+Able to maintain temperature of 99 - 99.5° F
+Able to maintain relative humidity of 60 - 65% (80 - 90° wet bulb)
+Adequate ventilation allowing for 20 - 21% oxygen
+Egg rotation of one half turn at least 3 times daily
+
+
+Module Overview
+Cabinet
+Shelves
+Heating Element
+Humidifier
+Control Unit
+Hygrometer
+Temperature Sensor
+Control Interface
+Egg Trays
+Egg Turner 
+Fan
+Hatching Tray
+
+Industry Standards
+SurehatchCapacity: 360Price: $812220V, 500 Watts
+GQFCapacity: 270Price: $858Hatching tray separate110-120VAC, 325 Watts
+SportsmanCapacity: 288Price: $800Video
+Ova EasyCapacity: 144Price: $1260
+
+Design Concept
+Cabinet Incubator General Pattern
+Humidifier Tray
+Tilting Shelves 
+Hatching Tray
+Tray Capacity: 3 dozen 36 eggs, 13”x13”
+Shelf Capacity: 3 trays 108  eggs, 15”x42”
+Setting Capacity: 3 shelves (324  eggs)
+Hatching Capacity: 1 shelf (108  eggs)
+To allow adding one shelf of new eggs and removing one shelf of hatched chicks every week:
+The Sportsman 1502
+
+Egg Tray Module
+Egg tray dimensions determine the size and shape of the shelves and in turn the cabinet. 
+Keeping the eggs in movable trays rather than fixed egg holders allows user to load and unload whole batches at a time without handling individual eggs. 
+Must be able to hold eggs at a steep incline for automatic turning. 
+A 36-egg tray measures approximately 13”x13”x2”. We should stick with industry sizing for interchangeability. 
+Can we 3D print these as 6-egg modules that clip together to form a larger tray?  
+
+
+Shelving Module
+Tilt OrientationRequired angle: 40 - 45°
+Front-to-back tilt
+Side-to-side tilt
+Shelf Layout
+A. 3 trays per shelfFront-to-back tilt, wide and short cabinet, 1 shelf per week, better access but more heat loss when door open. 
+B. 1 tray per shelfEither tilt orientation, tall narrow cabinet, 3 shelves per week, less heat loss, multiple hatching trays. 
+This layout allows vertically stacking multiple units for scalability without adding another mechanism. 
+To add another unit in this layout (side-by-side), another turning mechanism would be required. Front tray must be removed to access rear tray for candling etc. 
+
+Cabinet Module
+6”
+9”
+4”
+4”
+12”
+35”
+37”
+48”
+45”
+Approximate dimensions for Layout A
+Cabinet
+Insulation
+Shelf Mounts
+Egg Trays
+Hatching Tray
+Moisture Pan
+
+Cabinet 
+
+Shelving Module
+
+Cabinet Sub-Modules
+Exterior BoxOSB: ⅝” x 4’x 8’ = $12.72Epoxy Paint: $73.07 (1 gal)Plywood: ½” x 4’ x 8’ = $16.15Barn Paint: $12.45 (1 gal)
+Door(s)
+Easiest build:
+Best access and use of space:
+Optional viewing window
+Insulation - ½” foam? What R value is required? 
+
+Heating Element Module - Examples
+Sportsman 1502Watts: 225Link
+Incukit fan/heaterWatts: 125Link
+Flex Watt Heat TapeWatts: 20 per footLink
+Incubator ElementWatts: 2Link
+
+Egg Turner Module - Examples
+Vertical shaft motor with threaded rod driveLink
+Horizontal rotation to vertical linear motionLink
+Fancy armsLink
+
+Egg Turner Motor Assembly
+
+Thermostat Module
+Brewpi - a fancy thermostat/controller for brewing: proportional, programmable, high precision, logs and graphs, web interface. Arduino/Pi. PID library for Arduino.    
+
+Temperature Sensor Module
+DH22 Temp/Humidity Sensor
+$9.953 to 5V power and I/O2.5mA max current use during conversion (while requesting data)Good for 0-100% humidity readings with 2-5% accuracyGood for -40 to 80°C temperature readings ±0.5°C accuracyNo more than 0.5 Hz sampling rate (once every 2 seconds)Body size 27mm x 59mm x 13.5mm (1.05" x 2.32" x 0.53")4 pins, 0.1" spacingWeight (just the DHT22): 2.4g
+Version with wires. 
+LM35  Temperature Sensor
+Calibrated Directly in Celsius (Centigrade)
+Linear + 10-mV/°C Scale Factor
+0.5°C Ensured Accuracy (at 25°C)
+Rated for Full −55°C to 150°C Range
+Suitable for Remote Applications
+TMP36Temperature sensor$1.50
+Used here in a house thermostat.
+
+Hygrometer Module
+
+Control Module
+Thermostat control from here. 
+Temp and humidity control from here. Can we still use RAMPS with this board to run the motor? Some more connection details here. 
+Other combined humidifier/thermostats: 
+1
+2, a classy one with separate probe and shield
+3, this guy gets fancy, smoothing out the temp curve by auto-adjusting resistance to the sensor. Or something. See the links at the bottom. 
+
+
+Electronic Hardware Options
+Arduino
+$25
+Grove Water Atomizer$13
+
+Pond Fogger
+$30; AMZ
+AM302 H&T Sensor$17; YT
+
+Probe & Shield
+$27
+
+
+
+Breadboard$7
+
+Jumper Wire$7
+
+H&T Sensor
+Humidifier
+Nema 17 Stepper Motor
+$15 
+What size?
+
+Heating Element
+What kind and how big?
+RAMPS
+$10
+Fan
+Timer or always on?
+LCD Display
+$10
+Atomizer Plug Shield
+5V wall wort for arduino power
+Relay for Fogger. Needs wiring.
+2x Shield Doubler or Tripler to Handle RAMPS, Atomizer Plug Shield or Atomizer Relay, and Probe Shield
+Arduino Relay for Fogger. No wiring. Plugs into Arduino
+Double Stacked Motor Shield from Adafruit. Can drive a stepper, and stack another shield on top. RAMPS does not allow stacking. 
+
+Route 1 - Motor Shield from Adafruit
+Arduino
+$25
+Pond Fogger
+$30; AMZ
+H&T Probe & Shield. Not stackable so must be on top
+$27
+
+
+
+Nema 17 Stepper Motor
+$15 
+Use the bed motor from Prusa i3.
+
+Heating Element
+Ceramic heater. Also moves air.
+Ebay
+Ceramic bulb. Need socket.
+Fan
+Small fan, always on. Needs to resist humidity. 
+Arduino Relay for Fogger. No wiring. Plugs into Arduino. Appears to be stackable.
+Double Stacked Motor Shield from Adafruit. Can drive a stepper, and stack another shield on top. RAMPS does not allow stacking. 
+5V wall wart for arduino power
+120V power in
+
+Route 2 - Mega Expansion Shield
+Arduino Mega 2560
+$45.95 (or $15.12...?)
+DFRobot Mega Expansion Shield
+$24.95
+DFRobot Relay Shield
+$14.55
+Adafruit Motor Shield
+$19.95
+H&T Sensor Shield
+$25.00
+H&T Probe 1
+(inc.)
+H&T Probe 2
+$8.00
+Stepper Motor
+$14.00
+Humidifier
+$29.50
+Heating Element
+$10.50
+Fan
+$2.35
+Spare Relay
+Spare Relay 
+Spare Probe Jack
+Spare Probe Jack
+Spare Stepper Motor Control 
+Current total is about $165 without all connecting parts or shipping. 
+Spare relays/probes could allow adjacent modules to run off same brain, e.g. hatching tray, brooder, egg stasis cooler etc. 
+
+
+akdracom 
+May 24
+Hi Alechiggins
+I think it would work without pin 8 and 10 - without losing 2 channels (I think you can still have the 4 probe channels available (board comes with 1 probe standard)
+The switch are for user convenience purpose and is not required for the probes' functionality
+Hope this help
+alechiggins Alec Higgins 
+May 24
+Hi, I have a question about the probe shield. I want to use it on top of a stack of shields, and digital pins 8 and 10 won't be available. Will it still be possible to use 2 jacks without these pins (it looks like they are connected to switches 1 and 3)? Thank you! [Sent from IoT Arduino Temperature and Humidity Shield & Probe page]
+To respond, reply to this email or visit http://discuss.tindie.com/t/h-t-probe-shield/9477/2 in your browser.
+
+Previous Replies
+
+To respond, reply to this email or visit http://discuss.tindie.com/t/h-t-probe-shield/9477/2 in your browser.
+
+Pond Fogger
+Stepper Motor
+Sensor 2
+Sensor 1
+Heating Element
+Fan
+Conflict for SW1 and SW2 of probe shield? Does this matter?
+
+Pond Fogger
+Heater
+Fan
+Stepper Motor
+Sensor 2
+Sensor 1
+DFR0144
+Wiring tutorials 1, 2
+
+Pond Fogger
+Heater
+Fan
+Stepper Motor
+Sensor 2
+Sensor 1
+DFR0144
+Wiring tutorials 1, 2
+
+Mega has PWM on 44, 45, 46
+http://en.comebuy.com/arduino-arduino-shields-om50661.html
+http://www.dealsmachine.com/best_176252.html
+https://www.adafruit.com/products/2448?gclid=CICxzv7-8MwCFQusaQod9pwJqA 
+
+Electronic Hardware Tech Tree of Choices
+Arduino
+$25
+Grove Water Atomizer$13
+
+Pond Fogger
+$30; AMZ
+AM302 H&T Sensor$17; YT
+
+Probe & Shield
+$27
+
+
+
+Breadboard$7
+
+Jumper Wire$7
+
+H&T Sensor
+Humidifier
+Nema 17 Stepper Motor
+$15 
+What size?
+
+Heating Element
+What kind and how big?
+RAMPS
+$10
+Fan
+Timer or always on?
+LCD Display
+$10
+
+Control Interface
+16x2 LCD
+
+Fan Module
+
+Humidifier Module - Examples
+In the Sportsman 1502
+
+Humidifier Module - More Examples
+The standard Ova Easy 190 and 380 Advance egg incubators provide a continuous readout of incubation humidity to achieve the ideal average level. The humidity pump effectively maintains the humidity level precisely at the level the user sets irrespective of changes in room humidity and overcomes problems that can commonly lead to eggs failing hatch, especially in the largest stages of incubation. The humidity pump includes an external water reservoir eliminating the chances of water in the incubator harboring bacteria. The humidity pump module is designed to work seamlessly with the Ova Easy Advance incubators. Installation is a simple plug-in.
+The sophisticated capacitive sensor (fitted as standard to most Brinsea® Advance Incubators) provides a highlyaccurate measurement of the relative humidity level within the incubator. The Advance Digital Control Systemdisplays this % Relative Humidity (RH) level on the LCD display.The incubator control system provides a signal to the Advance Humidity Pump to operate a tiny water pumpwhich transfers exactly the amount of water required into the incubator to maintain the required relativehumidity which is set by the user. The control system compensates for changes in ambient relative humiditylevel and, within working limits, will maintain a constant relative humidity level.
+In the Ova Easy
+From the humidity pump manual:
+
+Humidifier Module - DIY Examples
+Video using Hygrotherm and Pureguardian ultrasonic humidifier.Video using a pond foggerOpen Source Ultrasonic Humidifier and Arduino Control. Looks good, but need a robust way to keep ultrasonic transducer positioned. Could use a pond fogger, but these are apparently not long-lasting.  This hydroponic site makes a pond fogger alternative and points out problems with them. 
+In this Arduino-controlled incubator, humidity is controlled by opening a door to a water reservoir to raise humidity (top) and lifting another door to a desiccator (bottom) to reduce humidity. More details here. 
+This guy uses an ultrasonic nebulizer. Looks easy to install, but has lights. Here’s something similar without lights. 
+
+Smart Humidifier
+Based on this. Video here.  
+WATER
+FLOAT VALVE OR SIMILAR MAINTAINS WATER LEVEL
+WATER SUPPLY
+SIMPLE FRAME HOLDS TRANSDUCER IN PLACE
+ULTRASONIC TRANSDUCER
+CONCEPT FOR STABILIZING TRANSDUCER
+The bottom side has to be in contact with the water while the top is out of the water. 
+
+Links
+Videos:
+DIY Cabinet IncubatorDIY automatic turner with rotary mechanismDIY Incubator with worm drive auto turnerDIY Incukit equivalent12V DC kitSportsman 1502
+Products:
+660 Egg IncubatorJohn F Marshall
+GQF Replacement Parts
+Manuals:
+Sportsman 1502Ova Easy Advance
+Studies
+Tilting vs. TurningTurning angle and frequency
+
+Links
+Incubation Info:
+UMN hatching and brooding

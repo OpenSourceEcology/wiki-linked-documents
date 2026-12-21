@@ -1,0 +1,168 @@
+Title: Dev Team - April 24, 2017
+Source: https://docs.google.com/presentation/d/1nYW_tcIAu6oZqOj-qIhlbZy_-XTsStuhqLfQl4UFCCM
+Linked from: https://wiki.opensourceecology.org/wiki/April_2017; https://wiki.opensourceecology.org/wiki/Mon_April_24,_2017
+
+D3D Team Meeting Agenda
+Monday, April 24 , 2017
+11 AM - Noon CST USA Time
+Link to Video Scripts 
+Link to Logs
+Checklist
+
+
+5 min - Welcome to New Developers + Numbers from Time Sheet
+5 min - Product Release Schedule - for Perspective
+2 min - Review of Last Week
+5 min - Celebration +  Protocol Review Case Studies - discussing good things that happened for morale
+10 min - Team Member Progress Updates - Scrum Standup
+20 min - Team Work Assignments
+5 min - Questions Page - List any questions to be covered during meeting
+5 min - Suggestions Page - what could be improved? Is this working for you?
+
+Product Release Schedule 
+Releases, beyond experimental
+
+
+Machines- 
+April 29 - D3D
+July - CNC Torch
+October - Eco-Tractor
+Release is:
+Product
+Workshop model
+Construction Set Book/eBook + FreeCAD Design Workbench
+Enterprise website
+D3D
+6’ Tall D3D
+Filament Extruder
+Print Cluster
+
+Exploded Part Animations Index
+
+Use D3D Part Library + D3D 2 Week BOM + D3D Integration for parts
+Or simply - take Overall Assembly and strip parts out from there
+Axis Sub-Assemblies:
+Axis Motor Side 
+Part 1 (see next slide) - Chas
+Part 2  - Chas
+Carriage Side - Jean Baptiste
+Idler Side - Roberto
+Axis Assemblies:
+X Axis 
+Part 1 - Abe
+Part 2 - Abe + Gregory
+Y + Z Axis
+Part 1 - Laszlo
+Part 2 - Michael
+Other Parts
+Heated Bed -  Roberto
+Frame - Jose/ Frank
+Extruder - Cedric?
+Cable chain 
+Spool Holder
+
+Other work:
+Jose - D3D 12”
+
+Initial Script Written
+Explosions done in FreeCAD
+Video done
+Kdenlive file, FreeCAD, video source+voice source to YouTube
+MORE:
+Magnet attachment
+Tool Mount
+Motor, Carriage, Idler
+Power Supply, Controller, Cable Chain
+Endstops
+Electronics Wiring
+Cable chain threading
+Power supply
+Controller connections
+Final assembly - Script
+Belt tightening
+Y Axes to Frame
+X Axis
+Z Axis
+Electronics Mounting
+Cable Chains
+Wiring
+Filament Holder and loading  the extruder
+
+Scrum Standup:  Marcin
+
+
+Learnings - flashing bootloader on Arduino; Cura extrusion parameters from cura site; using Lulzbot Cura for D3D
+Want to learn - how to build a Filament Extruder
+Product - D3D Mini prototyping
+
+Scrum Standup :  Jose Carlos
+
+
+Optimized part for Extruder Holder
+Verification of print Volume for 12 inch version. (failed to meet the 8x8x8 inch specification)
+Exploded Frame model including magnets, and angles
+Script recording of Frame Sections
+Instructional Editing in Kdenlive (Audio should be improved)
+
+Scrum Standup:  Laszlo LG
+
+
+Y axis assembly video is almost ready (script’s 1st part).https://www.youtube.com/watch?v=8qbH_bcYgDs I used  Ortographic view (view/O) instead of Perspective view for video creation(view/P)
+Learnings:
+Freecad views (Ortographic / Perspective view)
+Freecad python basic: camera viewpoint setting with button
+Kdenlive effects basic
+Questions:  - should assembly videos have a subtitle for youtube videos which can be translated later to any language (maybe automatically)?
+
+Scrum Standup:  Cedric
+
+
+Questions - 
+
+Scrum Standup:  Emmanouil
+
+
+
+Scrum Standup:  Chas
+
+
+
+Scrum Standup:  Roberto
+
+Working on Heated bed
+http://opensourceecology.org/wiki/File:Heated_bed_01.fcstd
+
+
+
+Scrum Standup:  Jean-Baptiste
+
+
+
+Questions
+Cedric - full BOM of Prusa i3 MK2 Extruder? - BOM
+Jose: Scrumy not working, not being used., Replication of content in the meeting googleslides  and the Log documentation. It takes some-time to document here and there, can we lean this a little bit, simplify it?
+Richard - can you do it?
+Suggestion: leaner with docs. Use Scrum Presentation Standup more. Wiki - just files. Docs. Dev questions on Network.
+Roberto: Is Brian working on Heated bed too?
+Laszlo: should assembly videos have a subtitle for youtube videos which can be translated later to any language (maybe automatically)?
+
+
+
+Process Improvement, Assignments + Other Suggestions
+Perspective view in FreeCAD for video creation (view / P)
+
+
+
+
+Followup (Process Improvement) Email
+Process Improvement:
+
+If you haven’t filled Timesheet, do so. 
+Ongoing discussion at http://opensourceecology.org/wiki/OSE_Development_Network 
+Use Scrum Standup Presentation that is found on the D3D Log page instead of your own work Log. Log only links to work product - including specific slides of Scrum Presentation. So this means that you are not dismissing your log - just using it to link to things - which is actually its initial intent. Of course you are welcome to log other learnings in there as well.
+
+So we need to establish a perfect workflow between FreeCAD, Google Docs, Development Network, and Scrum Standup Presentation
+
+Work Assignments:
+This week is game week!
+All out on Instructional Videos. If anyone is done, go to Overall Assembly Script.

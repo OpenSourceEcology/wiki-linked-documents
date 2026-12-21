@@ -1,0 +1,40 @@
+Title: Kanban Template
+Source: https://docs.google.com/spreadsheets/d/1yqSAXgG5yy_j1C5IBICMjXMenmjF2LjGfUlOEnBjGLk
+Linked from: https://wiki.opensourceecology.org/wiki/Andreas_Log; https://wiki.opensourceecology.org/wiki/OSE_Kanban_Board
+
+## sheet: KANBAN
+Kanban Task Tracking - add tasks in the sheet named Queue
+Project	Kanban		Project Manager	Andreas
+Iteration	2.0		Work Duration
+	Queue	Development			Done
+	[1] Testing a new template Due: 2027/01/06 [3] This happens without due date	[3] Share Kanban Template Due: 2027/01/06 [2] Evaluate kanban template			[2] Create Kanban list Due: 2027/01/06 [3] Add logic to enable date-free entries Due: 2026/12/20
+		Proposed	In Progress	Done
+## sheet: Queue
+Kanban Template
+Task	Status	Iteration	Create Date	Due Date	Assigned Date	Complete Date	Primary Contact	Demand (1-4)	Project / Category
+Create Kanban list	Done	1.0	42079.0	46393	John Park	2.0	AGILE - KANBAN	[2] Create Kanban list Due: 2027/01/06
+Testing a new template	Proposed	1.0	42079.0	46393	Mai Ping	1.0	AGILE - KANBAN	[1] Testing a new template Due: 2027/01/06
+Share Kanban Template	In Progress	1.0	42079.0	46393	Andreas	3.0	AGILE - KANBAN	[3] Share Kanban Template Due: 2027/01/06
+Evaluate kanban template	In Progress	1.0	46393		Andreas	2.0	AGILE - KANBAN	[2] Evaluate kanban template
+This happens without due date	Proposed	1.0	Marcin	3.0	AGILE - KANBAN	[3] This happens without due date
+Add logic to enable date-free entries	Done	1.0	46376	46376	Andreas	3.0	AGILE - KANBAN	[3] Add logic to enable date-free entries Due: 2026/12/20
+				[]
+				[]
+				[]
+				[]
+				[]
+				[]
+				[]
+				[]
+				[]
+## sheet: Instructions
+Using this template
+This template is designed to help you visualize the work to do, the work being done and the work completed. To effectively use this only work on the items proposed, finish the work planned until it is complete and moved to the work done.
+Understand the processes and workflows
+At the beginning of each iteration decide which work will need to be completed. Each of these tasks should be able to complete by themselves. On the Queue tab write each task that needs to be included in this iteration. You may category these pritoritize items, and include review, completion or other dates.
+Publish and Share KANBAN tab
+## sheet: HIDE-InProgress
+#REF!
+In Progress		Proposed		Done
+[3] Share Kanban Template Due: 2027/01/06	In Progress		[1] Testing a new template Due: 2027/01/06	Proposed		[2] Create Kanban list Due: 2027/01/06	Done
+[2] Evaluate kanban template	In Progress		[3] This happens without due date	Proposed		[3] Add logic to enable date-free entries Due: 2026/12/20	Done

@@ -1,0 +1,371 @@
+Title: OSE Open Source Leadership Summit Talk
+Source: https://docs.google.com/presentation/d/1Vl-vwD4RTDxLcxXcLSZGo1SGcKQIWkhx74xRaujNDxM
+Linked from: https://wiki.opensourceecology.org/wiki/Microfactory_Boot_Camp_-_Introduction_and_Overview; https://wiki.opensourceecology.org/wiki/OSE_Bootstrap_Funding_Milestones; https://wiki.opensourceecology.org/wiki/OSE_Introduction_and_Big_Picture; https://wiki.opensourceecology.org/wiki/Open_Source_Leadership_Summit_Presentation
+
+Translating Linux Success to Open Hardware
+Marcin Jakubowski, PhD
+ED, Open Source Ecology
+March 8, 2018
+
+Abstract
+“I finished my 20’s with a PhD in fusion energy, and I discovered…      I was useless.”
+-Marcin Jakubowski
+This presentation explores the challenges of scaling an open hardware business. The presenter's team builds open source industrial machines and houses - and they are pushing the limits towards non-proprietary development across the ~$20 trillion economy of the non-software, physical goods. Marcin will share his experience with the Global Village Construction Set experiment - an initiative to open source critical infrastructure machines for building modern civilization. As Linux has changed the world of software development to non-proprietary - what are the key ingredients and lessons learned for translating this model to physical goods - to shifting the proprietary and patented norm to open source? Marcin discusses Open Source Ecology's program aimed at this transition, and how OSE is approaching financial feedback loops in volunteer-based, non-proprietary hardware development.
+
+Overview
+What is Open Source Ecology
+What is the Open Source Economy
+Extreme Manufacturing Business Model                       
+
+
+ And This is the scene that I saw when I left Poland - tanks rolling down my streets - no - it wasn't a parade. These were the grey times of Martial Law behind the iron curtain - a clear state of material scarcity. When I was 10, my family fled to America where our lives were transformed. 
+
+and University of Wisconsin earning a PhD in Plasma Physics, and that’s where I discovered 
+
+that I was useless.
+
+
+That's where we start from raw land - Factor e Farm, our main development facility in the Kansas City area  - 8 years ago - and begin to build.
+
+Milestones
+By 2013, we prototyped 16 of the 50 machines, and as of beginning of 2015, we stand at a total of 110 machines, and 27 independent replications in 8 countries around the globe. One dozen of the replications is the CEB Press.
+
+There were 6 major milestones in that Journey - here is the list and then examples. 
+First, we showed that they are replicable by independent people downloading our plans.  
+Second, we demonstrated that we can compress build time of one of our heavy machines - to One Day.
+Third, we demonstrated radical modularity and part interchangeability. 
+Fourth, we have demonstrated that such modularity allows us to compress prototyping cycles from months - to days.  
+Fifth, we showed realtime documentation - an instructional published at the same time as the build - important because in most cases, people don’t go back to documentation - so you typically lose it unless you document in realtime.
+Sixth, we have shown a swarming social production model of immersion educational workshops - Extreme Manufacturing -  significant because we are reskilling people - as we build real product.
+
+
+
+
+
+
+33% Done
+
+Replications
+
+
+
+
+
+2. One Day
+To achieve a one day build - we used using a swarming build process - based on our modular design. We did this with the brick press. This is important because we have shown 2 main points: one - that serious manufacturing can be carried out in the framework of a fun and educational social production model - and 2: because the build is so efficient - we can hold immersion skills-training around such an event - allowing us to combine production and education into one. What we have learned to do is simply to adapt the production engineering such that the build time = total build time/ number of people - such that a 50 hour build time is more or less divided by the number of people participating.
+
+On December 18, 2012 - we achieved a major achievement - and built the Liberator Brick press in one day.
+The machine is fully automated with an arduino controller, and can produce up to 5000 bricks per day - enough for a small house. It costs $4k in materials, and the nearest competitor sells one of the same throughput for $52k. We pride ourselves as the simplest machine design of this sort in the world - with careful attention to ease of build.
+
+Thus, One Day became our motto - an aspirational message - and a measure of efficiency. 
+
+
+
+
+    3. Radical Modularity
+We demonstrated radical modularity and part interchangeability - that allows our machines, literally - to be put together like a life size lego set of interchangeable modules - like Transformers - for multipurpose flexibility
+
+For the radical modularity - we Start with the modular erector-set tubing for frames from the tractor, bulldozer, backhoe, trencher, CNC torch table frame, or ironworker machine,  For example, the power unit can interchange. We have run the tractor on between 1 and 80 hp - using an electric micro-power cube - or up to 3 full sized power cubes of 27 hp each. Our universal rotor can drive the Trencher in one instance, or the tractor in another  - in addition to functioning as a tree planting auger, string trimmer, tiller, or honey extractor - which we have all done. 
+
+We demonstrated radical modularity and part interchangeability - that allows our machines, literally - to be put together like a life size lego set of interchangeable modules - like Transformers - for multipurpose flexibility
+
+For the radical modularity - we Start with the modular erector-set tubing for frames from the tractor, bulldozer, backhoe, trencher, CNC torch table frame, or ironworker machine,  For example, the power unit can interchange. We have run the tractor on between 1 and 80 hp - using an electric micro-power cube - or up to 3 full sized power cubes of 27 hp each. Our universal rotor can drive the Trencher in one instance, or the tractor in another  - in addition to functioning as a tree planting auger, string trimmer, tiller, or honey extractor - which we have all done. 
+
+
+
+We demonstrated radical modularity and part interchangeability - that allows our machines, literally - to be put together like a life size lego set of interchangeable modules - like Transformers - for multipurpose flexibility
+
+For the radical modularity - we Start with the modular erector-set tubing for frames from the tractor, bulldozer, backhoe, trencher, CNC torch table frame, or ironworker machine,  For example, the power unit can interchange. We have run the tractor on between 1 and 80 hp - using an electric micro-power cube - or up to 3 full sized power cubes of 27 hp each. Our universal rotor can drive the Trencher in one instance, or the tractor in another  - in addition to functioning as a tree planting auger, string trimmer, tiller, or honey extractor - which we have all done. 
+
+
+
+4. Prototyping Cycle Reduced from Months to Days
+The best example of this is the ironworker machine - a steel cutting and punching machine - which can cut up to 1” thick slabs of steel, 10” wide. We build the first ironworker shear prototype over 6 months. With our radically redesigned, modular version based on our stock tubing - we built the second prototype in 12 hours! 6 months - to 1 day. That is over a 100x compression of build time. 
+
+
+
+Another example is the backhoe prototype, built and run in about a week.
+
+
+5. Real-Time Documentation
+Realtime is important for documentation - if you don’t do it, you lose it. For one, you lose small details. We got Dozuki, team 1 built the machine and took pictures, uploading them realtime via Dozuki, and communicated notes on a Google Hangout, and took some video. Remote team took the notes and assembled the pictures into an instructional  - right as the build was finished! The video came out the next day. This leveraged remote help in documentatio, as the build team wrenched and took pictures. 
+
+
+6. Revenue Model: Extreme Manufacturing Workshops
+
+Based on the 1 day build - we are transitioning now to a sustainable revenue model.  It is the workshop production model - as an economically sustainable move forward based on open hardware. 
+
+This is important because this is a bootstrap approach that can scale the movement to many locations - as we intend to scale this work globally.
+
+The economics work. The machine costs $4000-5000 in materials. We sell the machine for $10k, and the nearest competitor costs $52k. Tn our workshop last year, we make $5k from the sale, and $5k from tuitions - $10k net earned over a weekend.
+
+We are taking these methods to Housing as well - showing that we can build a house on the time scale of a weekend. So far, it took us 5 days to build our 800 sf microhouse 4 addition - up to the roof and insulation. We did not finish the interior during that time - but we learned a lot as a proof of concept to see what is needed to achieve completion. We disovered that CEB by itself is difficult, so we intend to provide the house as a Product Service system - via our tractor + CEB press infrastructure and skill. It turns out that hybrid CEB - carpentry can be a highly replicable business model.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OS Hardware Does not Exist
+~1/1000 of 1%
+Compare to ~4% of the world economy in (OS) software ($2T)
+
+Linux Won the Battle
+But it lost the war
+Stallman provides rocket fuel to
+       platform monopolies?
+What is the war?
+The distribution question
+“Linux is an open source operating system for Computers”
+
+“Open Source Ecology is an open source operating system for Earth.”  
+
+
+Distribution is a Major Global Issue
+“War is the extension of politics by other means” 
+
+- Carl von Clausewitz
+
+Gini Coefficient Shows Improvement
+Gini Index is improving 
+Wealth of top billionaires is increasing
+Lower 50% of world got 41% poorer in 2010-2015
+8 in 2017
+#Billionaires
+50% World Wealth
+Billionaires - ~2000, $8T
+1988
+1800
+2050
+
+Economic Evolution is About De-Externalizing
+Slavery abolished - 1865
+
+Rise of Linux - 1990s
+
+Natural Capitalism - 1999 -internalize social and environmental issues into economic  accounting
+
+Open Source Economy - internalizing distribution into our accounting system.
+
+
+What is the Open Source Economy?
+Open Source hardware - for creating infrastructures of civilization
+Collaborative development as the norm
+Hardware is crucial - in tangible ways
+Information Economy is a misnomer
+-> The Revolution must be based on hardware 
+
+Why is Infrastructure Crucial?
+Software: $2T
+Hardware: $23T
+Services: $53T
+
+2% of war deaths are over religion, rest is resources 
+
+Politics is economics is resources. “War is the extension of Politics by other means.” 
+ - Carl von Clausewitz
+10x more economic impact than software
+War, poverty, corruption, government are about resources
+Provides basis for service industry
+Meets tangible needs + freedom + self-determination
+Cost of living - 64% = house + car + food
+
+History of Economic Evolution
+Agrarian -> Industrial -> Information 
+3 Sector Theory
+Mining - Manufacturing - Service
+10-20-70 %
+Experience Economy is emergent
+
+The OSE Paradigm
+Create the open source economy
+Collaborate
+End war, poverty, and corruption
+Solve the distribution issue
+End artificial scarcity
+		-> Evolve as humans 
+
+
+OSE Business Model Philosophy
+To make a better world, it is more important to distribute existing technology than to concentrate on new technology.
+Tools of Distribution is the necessary     innovation
+
+
+Bold Claim: Expanding the OS Slice
+1.3% Open Source Hardware
+Global Economy
+0.001% Open Source Hardware
+
+Tipping Point to the Open Source Economy is $1T
+T=10% tipping point
+Assumes it’s “Salaries”
+H=30% of world is hardware (first and second sectors)
+S=Salaries are 40% of GDP
+
+            $940B
+
+= GDP x (TxHxS)
+= $940B
+    
+
+Distributive Enterprise
+Can distributive enterprise go viral w/o protectionism?
+What is competitive advantage
+What is the answer to defection and the freeloader dilemma?
+Bootstrapped distribution trumps finance capital?
+
+How do we get to the OS Economy?
+Linux: modular project architecture
+OSE: modular project architecture
+
+The Answer is in the Distributive Approach
+It is ethical
+Requires massive parallel collaboration infrastructure
+Design, build, business dev, marketing
+Requires massive parallel business development
+The Open Source Everything Store
+3D Printing of consumer goods, housing, etc.
+Requires large market items
+Distributive Marketplace
+Built via Open Source Microfactory and Open Source Materials Production Facility
+
+Vision of a Distributive Economy
+2 hours of work per day
+Appropriate technology can be ridiculously effective 
+Tim Ferris’s 4 Hour Work Week remains a hit in popular culture
+Pursuit of self-determination as main focus
+Deep quest for evolution 
+Human augmentation makes this likely as the next phase of the economy
+It’s not a technological change, but a social change
+
+Distributive Enterprise Must Create Financial Feedback Loops
+Linux did it
+We must do it with “Brick and Mortar” Digital Enterprise
+What is the competitive advantage? 
+Ethics!
+
+
+Incentives Rely on Distributive Goal, Large Market Size and High Cultural Fit
+
+Self-determination is the promise for ethically-motivated, augmented pragmatists
+Relies on high human integration
+Timing may not be right
+Immersion entrepreneurial training is method
+Similar to 1517 Fund, promises heresy 
+to the system of power concentration
+Recruiting challenge - 0.1% - 2Y for $1T at $75k salary 
+Stanford is 5% acceptance
+Must avoid communistic stagnation 
+Can the vow of poverty scale?T
+
+We do Extreme Manufacturing (XM) 
+Workflow
+14
+Mixing Station
+4 hours
+Carefully designed workflow for 1 day builds
+Combines education and production
+Experience Economy
+Provides prosumer value + reduces cost drastically
+Tends against platform monopoly
+
+XM Revenue Model Includes Education, Production, Training
+Revenue streams from XM:
+Tuition - $100/person/day
+Product sale - 
+Training - for distributive enterprise
+Other revenue streams
+The Open Source Everything Store
+
+
+Revenue Milestone - Seed Eco-Home
+$25k for 5 day workshop
+Cost of ⅓ the industry standard
+$30k materials
+~$70k turnkey
+
+Revenue Milestone - CEB Press
+$10k for 3 day workshop
+$5k tuition
+$5k product sale net
+Leverages digital fabrication
+
+Revenue Milestone: 3D Printer
+$3600 for 1 day workshop
+12 builds
+Leverages digital fabrication
+
+
+It’s all about execution (if the timing is right)
+Concept
+1. Run XM Builds 
+2. Train startup pairs to run XM Builds 
+3. Develop full training campus
+Capitalization assistance for startup entrepreneurs - 
+Students produce OS Microfactory tools during training
+Scholarships via mentors/pull from student’s community
+OSE organizes XM Builds and equipment for additional infrastructure:
+Print Cluster
+Open Source Microfactory
+Seed Eco-Home
+Materials Production Facility 
+Collaborate on continued open source product development
+Optimize sourcing, logistics, event organization for turnkey execution
+People take enterprise to different geographical areas
+All Enterprise Developers collaborate on future product development - diversify
+laser cutter, CNC circuit mill, drones, cell phone, camera, microscope, drill
+The Open Source Everything Store -, turnkey embed code
+Extreme Manufacturing Business Model
+
+Infrastructure includes the Open Source Materials Production Facility
+Plus steel, charcoal, bioplastic, hydrogen
+
+12 or 24 1-day events per year 
+12 or 24 builds per event
+$300 revenue per printer, $7200/month
+Preparation time - 1 full day
+Execution time - 1 full day
+$86k/year revenue - $43k revenue share each
+$86k/year revenue from XM
+Depends on XM optimization down to a science
+Marketing - scalable by region and country 
+Training Program - one month
+12 students per year. 50% graduation rate.
+$5k tuition + materials 
+$60k/year from teaching
+Requires bootstrap capitalization of equipment
+Requires quality learning materials
+Year 1 - ½ training capacity, 3 workshops.  $51k. 
+Year 2 - full capacity, 3 Enterprise Fellows. $318k
+Year 3 - 6 Enterprise Fellows. $576k
+
+Projected Revenues - 3D Printer
+
+Projected Revenues - House
+https://www.openbuildinginstitute.org 
+4 quarterly events, then moving on to 6 builds per year
+50 participants - 5 days
+$500 revenue per participant
+Preparation time - 2 weeks
+Client pays all costs (about $45k)
+Client receives at least $160k value
+Training Program - 3 months
+12 students per year. 50% graduation rate.
+$10k tuition + materials
+Financial assistance from mentors and clients 
+Year 1 - ½ training capacity, 2 workshops.  $110k. 
+Year 2 - full capacity, 3 Enterprise Fellows. $570k
+Year 3 - 6 Enterprise Fellows. $1.02M
+
+
+E: marcin@opensourceecology.org
+W: http://opensourceecology.org
+Facebook: OpenSourceEcology

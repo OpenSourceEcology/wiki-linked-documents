@@ -1,0 +1,113 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRecNkdDuyI9QpebfwVbcr8VJyPsQnMvTawTNJNAlgjKdjiWzAcp1pKgXN4TQtqd5H7I_-yfrss4iPi/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Quality_Control
+
+## slide 1
+Burn-In Algorithm
+20 minutes of successively wider motion
+
+Run an expanding square pattern to reach with motion to every corner of the bed
+Do this for 20 minutes
+Start at 50% speed and follow the entire pattern, while extruding a single strand
+Go to 100% - 150% - 200, 250, 300, 350, 400, 450, 500
+Reverse at end and continue back to start posit
+
+Start Position
+
+20 min
+
+## slide 2
+Z Offset From Extruder Variation
+
+Print a 2 cm square in the middle of the bed with 0.4 mm nozzle
+Take a picture with cell phone microscope
+Record height of print. Print should be 0.2 mm tall (half-way flattening of bead)
+Do this 10 times, keeping nozzle temperature and temperature at the same value (210 and 70C)
+Plot this result
+Compare variation to z probe accuracy (from Tom’s Guide on Z probes) - ½ micron deviation
+Repeat with 1.2 mm nozzle
+
+60 min
+
+## slide 3
+Motion Friction Measurement
+
+Take single axis not mounted to frame, and measure force required to pull axis. Pull by attaching hook of scale to a wire at the mid point of the carriage
+Do same with axis mounted to frame - this tests for axis being constrained
+Do that for all axes
+
+
+Measure transverse tension of belt by pulling down on mid point of belt until it touches the other belt, with carriage all the way to the idler side
+
+60 min
+
+1
+
+1
+
+2
+
+3
+
+## slide 4
+General Initial Procedure for Determining Performance of Axis Motion
+
+2
+
+Test Axis Friction
+
+Test Range of Motion
+
+1
+
+Set Axis Force at Required Value (V at pot)
+
+Validate relationship between V and force
+
+Test for Play in Static Axis
+
+Test for inertial effects on stability
+
+5
+
+6
+
+After initial data, continuing test requirements are determined.
+
+3
+
+4
+
+Narrative:
+1. Motion on axes must not have resistance, or motors will stall at higher speeds
+2. The higher the speed, the more sensitivity to motion resistance
+3. The tighter the motion - the less wobble on the extruder
+4. The closer the extruder to the center of mass of carriage, the less wobble
+5. Rods get tighter towards ends - because there is less flex possible. Motion is most problematic at outer edges of print surface
+6. Play in axis and low friction are inversely related. The more friction, the less play.
+7. Failure point of motion is when extruders begin skipping steps
+8. Lower acceleration can increase maximum velocity for larger prints that allow reaching of full speed
+9. Strategy for removing play while keeping friction low:
+keep one Y axis loose, with other tight,
+spring load the second Y attachment so Y has give.
+Use smaller diameter rods for second Y to allow small play between bearings and rods
+Add tape around linear bearings to constrain more rigidly
+10. Strategies for reducing rod friction:
+Keep only one Y side tight
+Use smaller rods
+Verify quality of printed pieces to assure that rods are parallel
+Verify straightness of rods
+
+Friction will determine max allowable speed and acceleration
+
+Weight determines inertial effects, so keep center of mass close to line of force
+
+Play can be detected by flatlining.
+
+Validate Velocity Limit as a Function of Friction
+
+7
+
+Validate that acceleration failures happen after velocity failures
+
+8

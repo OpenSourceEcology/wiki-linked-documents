@@ -1,0 +1,98 @@
+Title: D3D Universal v20.07
+Source: https://docs.google.com/presentation/d/1t2C8gVsWm3RczL_tVF29uGrTbt3jZ1FnQAMsOBoBrGI
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_v20.07_Conceptual_Design
+
+Y Axis Mount Strategy
+
+Mounted with m6x30 bolts from top, via the set screw holes and rods retracted
+Mounted from bottom with m6x18 bolts
+
+Issue: LCD connector can’t interfere with bed.
+Needs side holes in base for USB, power, and D8-10 connectors
+Electrical Component Placement
+
+Issue: easy access to 120V and DC out - above the base
+Issue: power cord goes backwards
+Issue: moving cord from SSR to bed
+
+Issue: Head of M6 is 10 mm wide. Interferes with motor.
+Bolt Head Interference
+
+Solution: Use 2 m6x10 set screws. First one bottoms out on the 8 mm rod. Second one bottoms out on the first set-screw. As long as second set screw transfers clamp force from plastic of base to  the z axis, we are good. The second set screw does exactly this.  But also: clamping against Z axis can happen anywhere against the motor piece.
+
+Snap in RAMPS with 4 barbs - easy dismount for serviceability
+Also 4 barbs for easy removal and serviceability
+Location of Electrical Components
+
+
+Print Mass - 314 Grams For Base
+
+
+Floor Plan - 11.8 x 11.8 Inch
+
+Base Integration - Include Control Panel Integration?
+screen
+Power supply
+GFCI
+SSR
+RAMPS
+Z axis
+Integrated motor piece
+30 Deg Overhang - printable?
+Minimalist  idler - 2 rods, 2 set screws, idler hole
+motor
+Easiest mounting is m6 through set screw holes from top - for Y Axis
+Consider wall mounting via Z ends and base. 
+Control Panel built into base.
+
+Elementary Base Geometry
+4 Screws in internal screw holes
+Standoffs
+Z mount hole
+4-point attach
+
+Thread-in ⅛” shank Screw holes
+Thread-in ¼”/6mm Bolt holes
+
+Basic Universal Geometry
+
+Elementary Base Geometry
+4 Screws in internal screw holes
+Standoffs
+Z mount hole
+4-point attach
+
+Thread-in ⅛” shank Screw holes
+Thread-in ¼”/6mm Bolt holes
+
+Issue 1: Z Mounting
+Base
+1.5”
+1.7”
+Motor Piece
+Best place to lock the Z motor piece to base
+
+D3D Universal v20.07
+Base
+Indent  or hole for bed axis motor and carriage
+Bed Axis
+Bed - 6x8?
+Stepper
+Base
+Z mount hole
+Stepper Hole
+
+Spring Steel
+Bed Design
+31 ga, 11 feet, 160W at 120, for 450C max
+1mm PEI
+36 ga nichrome in cer-beads with fiberglass insulation
+
+Steel
+Clip
+Adhesive
+Carbon Fiber Blanket Insulation
+Spring Steel
+
+Fiberglass Insulator
+Or even mineral wool

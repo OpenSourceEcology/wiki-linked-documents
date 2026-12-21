@@ -1,0 +1,51 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRH-B3QbI_CSvqJmeXpMaR7CH2pgNQRG3ccQGSbPkcVM8KesyZ6G-9DhE83gdyz5MKgoUkhXLfvfIrc/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Pile_Driver_Calculations
+
+## slide 1
+Universal Rotor Belt Geardown
+
+2” shaft with clamp collar
+
+2.5” sleeve
+
+3” shaft is 12” long
+
+Sprocket D=5
+
+5” long, 5” diameter sleeve - 1.3 kg
+
+4 days
+1” thick ring, 5” high
+ 4.5 kg
+
+## slide 2
+Large Sprocket Concept:
+
+1. Printing a 15” diameter sprocket is cost prohibitive with COTS filament, though not with DIY filament
+2. Thus - print only a shell with the tooth profile, and mount it onto a steel cylinder that is about 14” in OD. So the print needs to cover only the geometrical aspect of what is needed - but it has to have keying so it does not slop around the drum.
+a. Large hex pipe or octagon pipe would do well here.
+b. Or round pipe with ribs welded on:
+
+## slide 3
+Large Sprocket Concept:
+
+1. But, welding is harder than CNC cut from ½” flates, so 10 disks are put together for exactly the right tooth profile at $1.5 /lb for CNC cut with 50% waste.
+2. 20 halves give 10 full gears - 5” thick total
+3. Between CNC cut and 3D Printed belt - we can produce a decent heavy duty sprocket.
+4. Cost is driven by belt cost - $80, and $20 in plastic for small sprocket.
+5. Applicable to pile drivers and shredders
+
+## slide 4
+Belt Calculation: 4.5” Wide, ¾” thick
+
+1. Small sprocket and large - pull is same, but is spread over a longer belt length on big gear
+2. ½” belt meat if teeth are ¼” - so strength is measured by thinnest part of belt
+3. ½” x 5” = 2.5” area at 5000 psi
+4. 12500 lb pull allowed - breaking strength at 7.5” diameter - corresponding to torque of 94,000 in lb.
+5. Required torque is 45,000 in lb (3x geardown of Universal Rotor)
+6. We thus have a safety factor of 2!
+
+Belt is 3 days+, almost 4 kg. $80.
+
+5” long, 5” diameter sleeve - 1.3 kg

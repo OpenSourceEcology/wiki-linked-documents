@@ -1,0 +1,5703 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRxHDnP_9VV8rp3VDHV3N-gSQVzk9hAu3V0tdU86mPuv4cIK1eIqXVnjpB9sZaFWwhq0t028TDcDBgm/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Plate_Compactor; https://wiki.opensourceecology.org/wiki/PV_Panel_Grounding; https://wiki.opensourceecology.org/wiki/SH4_Build_Docs_Working_Page; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions
+
+## slide 1
+Heat Pump Installation Overview
+Cheatsheets
+Heat pump design (previous work doc)
+Ergonomics
+Improvement Guidelines
+Collaborative Design Method
+Open Source Compactor
+Drywall Jack
+Materials Handling Ergonomics Efficient Trenching
+Garage Beadboard
+Hardscape and Landscape
+Deck
+Sewer + Water Build
+Documentation for city
+Final water hookup
+Water Tap to Meter
+Water and sewer planning
+Meter Base + Mains Install - slides  101-121
+Meter Base Shopping
+Power Subassemblies
+About Ground Wires and Neutral Feed-Through
+Main Through-Tube
+Main breaker panel
+Meter Base
+AC disconnect
+Subpanel + Transfer Switch
+Inverter
+PV Combiner (next doc)
+DC disconnect + GFPD
+Power Center - next doc
+Design considerations
+House Wiring
+Power Center Wiring - concept
+Power Center Beadboard
+Water heater vBOM
+
+ToC - Power Center Finishing
+
+PV
+PV Grounding
+PV Ground Fault Protection Detail
+PV Wiring + Routing
+Penetration to House Interior
+Transfer Switch
+Transfer Switch Design/ Wiring Detail
+vBOM
+Build Instructions + Cheatsheets + QC
+Subpanel
+Design + vBOM
+Build Instructions + Cheatsheets + QC
+Inverter
+Hybrid inverter considerations
+Wiring + Conduit Lengths
+Build Instructions + Cheatsheets + QC
+AC Disconnect
+Design + vBOM
+Build Instructions + Cheatsheet  + QC
+DC Disconnect
+Design + vBOM
+Build Instructions + Cheatsheet  + QC
+Water Heater vBOM
+Collaborative House Design + Documentation Method
+
+## slide 2
+24000 BTU R410a charge
+
+89.6 oz for this one - 5.6 lb. @$10/b.
+91.7 oz for Senville Aura 24000
+IF P1
+
+P1 V1
+
+PV=nrT
+P1V1=P2V2
+V2=2v1
+P1V1=2P2V1
+P1=2P2
+p2=½ p1
+Thus - if Very little got
+
+If 14<<p2<<p1, then refrigerant in v1 is good. P should be under 60 PSI.
+
+Orig volume v1, later volume v2=2v1
+
+Suggestion:
+1. Set charge in cooling mode with a pump that has  a TXV
+a. In this video, if in cooling mode, high p gauge is connected to liquid line (thin line)
+2. Remove released refrigerant. Weigh. Only 3 oz. Assume 24 turns of coil, 4’ - about 100’ of coil.
+a. Recovery tank is about 3 gal
+b. Volume of 100’ of ¼” tubing - ⅕ gal
+i. Volume inside coil should be much less than tank, thus 3 oz should be close to total amount.
+3. 200 psi initial charge in example when off
+*Remove
+
+
+Refrigerant recovery pump procedure.
+ Can a regular vacuum pump be used? No, need a recovery pump.
+
+Suggestion:
+*remove released refrigerant. Weigh.
+*Remove
+
+
+Refrigerant recovery pump procedure.
+ Can a regular vacuum pump be used? No, need a recovery pump.
+
+## slide 3
+1. Cut tubing - 36” - measure to verify.  Have a little excess. Distance from top of exterior unit to bottom of hole: __________ . Distance that liquid line sticks out________________, distance that vapor line sticks out. Total length liquid line cut:______________       Total length vapor line cut - _____________. CAD says 33-36”.  5 min ideal - ____________________ actual.
+2. Connect tubing  -  Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same
+a. Flare + Torque - 18.4-19.2 in lb, and 33.2-34.7 lb
+b. Ideal 15 min,  Actual _________________
+3. Pumpout. 20 min optimized ____________________________– actual
+a. Remove valve core
+b. Connect vac pump and pump
+i. Purge valve core tool valve (just by turning it on once)
+c. Once pumped, turn off valve core and turn off pump
+d. Wait 10 min - see if all ok. His went from 340 to 440 microns
+e. Open up gas - both sides.
+f. Remove pump hose. Replace valve core.
+i. Loosen slightly connection at valve core tool and heat pump (o-ring loosened, otherwise valve core insertion is restricted)
+ii. Insert valve core rod (with valve core) to valve, tighten exterior fitting
+iii. Open the valve core tool valve to allow full insertion of rod
+iv. Purge introduced air from valve core tool (loosen exterior fitting till spurt)
+v. Screw in valve core
+vi. Remove rod partly, close valve.
+vii. Remove rod completely
+viii. Test Cap valve core tool, put bubble solution on cap
+4. Measure outdoor signal wire length needed from hole  - _____________________,  cut and terminate with ferrule.
+5. Cut power wire 40” - actual ________________ - and terminate with ferrules.
+6. House wire in LFNC, connect both wire sets to terminals. Connect 10/2 to 6/2. Do 30A breaker last.
+
+Heat Pump Final Run Cheatsheet
+
+1
+
+1” lower on outside
+
+## slide 4
+Heat Pump Final Tidy
+
+1. Through-Hole - plug it up with insulation, but only internally + uphill from aperture so it doesn’t get wet.
+2. PVC drain:
+a. Measure, cut, make a bend in ½” PVC water outlet, and run provided water drain into this PVC. Butyl tape the connection.
+i. Send water 12” away from house, beyond the skirt pavers.
+Use 4/0 interior stiffener for bending the PVC with heat gun
+b. Install drain joint - extend outlet into the main drain via a tee.
+c. Clamp with [2] 12” PVC clamps to wall
+3. Prepare downspout.
+a. Cut 50” of downspout. Actual length: ______________.
+b. Cut down 3.5”, leaving back flap
+c. Slit 2 front edges adlwn 1” + fold front back + 2 triangles inside
+d. Heat gun and fold top 3.5” of the top at an angle to minimize water intrusion
+e. Cut a hole for the tubing bundle 7” (________ actual). From the top of downspout, and slit the back going down starting from the hole.
+f. Install
+g. Insert wood block and screw down to close the top
+4. Insulate and cover - insulate exposed pipe at outdoor unit and cover with split  loom
+
+OD of 3” PVC - 3.5”
+
+Module Map
+Working Doc for SH4
+Original Working Doc
+Mfg Instructions cheatsheet
+Full Install Instructions
+
+1
+
+2
+
+3
+
+4
+
+5
+
+a
+
+b
+
+c
+
+Cut + fold:
+
+d
+
+fold:
+
+Insert block + screw:
+
+g
+
+## slide 5
+Blocking Installed. Remember to do some insulation under heat pump blocking.
+Penetrations installed + wiring . Probe thru-hole before indoor unit blocking, to adjust blocking if needed. Make thru-tube end up not on a vinyl seam.
+1. Indoor Unit Main Thruhole - up to flush blocking inside, full water seal outside. Vinyl hole can be 2”.
+a. Cut on an angle 0.75” lower on one side. 0.4” longer than horizontal
+b. Center hole in blocking
+c.
+2. Disconnect - press fit + caulk + screw inside, screwed and caulked outside as stub ready for fitting, 20’ of 10/2
+3. Outdoor outlet - identical to disconnect method, with 18” 12/2, stapled + accessible for  back to back box. Run wire straight to side along wood, screws will be above and below as convention
+4. Indoor outlet - its wire must be connected now, as it needs to be stapled prior to insulation + BB. Box is installed by routing later.
+
+Probe for outdoor unit.
+1. Premount bar on outside at 0, 9, 18.5, 28.5 points, and remove to be mounted monolithically
+2. Reattach bar to outdoor unit assembly
+3. Lift into place with lift table
+4. Screw down with impact wrench
+
+
+Add insulation. Pack insulation around Thruway, and other locations around blocking.
+
+
+Install beadboard
+1. After beadboard, we have 1 wire to the heat pump disconnect, 1 wire to 12/2 outlets - visible in the utility channel.
+2. Route the Main Thruhole - 6 side x19 from top in left bay Outdoor Unit Module as in Measures Cheatsheet
+3. Route the outlet box - 15” from framing, center of Indoor Unit Module
+
+Install indoor unit. At this point ready for plumbing outside.
+1. Predrill in interface plate edge and suck in interface plate if needed
+
+Heat Pump Final Setup
+
+Indoor + Outdoor + Disconnect Mounted
+
+1
+
+Blocking
+
+2
+
+3
+
+4
+
+5
+
+1” lower on outside
+
+## slide 6
+Heat Pump Pre-Install Cheatsheet
+Heat pump done first when in winter.
+
+1.  Prep the indoor unit
+a. Mount wire in indoor unit - marking 1-2-3
+b. Prep tubing bundle and wrap it
+c. Make Interface Plate
+d. Attach Heat Pump indoor unit to interface plate
+2. Prep outdoor unit:
+a. Mount it on the  mount
+b. Attach 64” of ½” LFNC with connector to left knockout. Attach cable to it,  For cable from  indoor unit.
+c. Attach disconnect wire to outdoor unit because its electrical compartment is finicky - do it first while there is more degrees of freedom. 40” 10 ga in 56” LFNC - with ferrule + spade
+3. Prep the disconnect:
+a. Attach pigtail of 20’ 10/2 wire, through back knockout. 2 Knockouts on left - bottom and back. Back connector - ½” adapter for PVC to slip onto protruding PVC
+4. Through-wall penetration
+a. 3” PVC, Slight down angle
+b. Blocking -  2x6 blocking 3” down from topmost - in 2nd + 3rd bays
+5. Blocking - Add wide blocking for Outdoor Unit - for good vibration control - place fiberglass insulation behind it for vibration control, double blocking. Mount  - 33” high, second module from corner, 2nd and 3rd bay looking from inside.
+6. Attach exterior unit from outside using lift table. Probe +Prescrew lags with horizontal
+7. Add outlet L3  - 18” for back to back. Wire stapled, accessible
+8. Make through-penetration for indoor unit.
+9. Fill insulation into 2 walls, make 18” L3 wire accessible, and make accessible 15’ of 12/2 back to L1,  and attach beadboard.
+10. Route outlet L2 + mount outlet +  12/2 wire
+11. Route the hole for the heat pump plumbing bundle
+
+Parts and Tools
+
+1”
+
+½”
+
+3.5”
+
+or
+
+1”
+
+Module Map
+Working Doc for SH4
+Original Working Doc
+Mfg Instructions cheatsheet
+Full Install Instructions
+
+½”
+
+2x12
+
+2x6
+
+18 ci legrand quick or other regd
+
+1x4 primed - 4’
+1x4 regular - 7’
+1x2 - 10’
+
+½”
+
+3”
+
+3.5”
+
+15’ of 12/2
+
+Doesn’t fit on factory mount
+
+## slide 7
+Measures Cheatsheet
+3 Penetrations, 4 more blocking, 2 more routing
+
+2x12
+
+3rd Module from Corner
+
+2nd Module from Corner
+
+1.  Prep the indo
+
+2nd bay
+
+3rd bay
+
+2x6 blocking 3” from top
+
+14.5”
+
+13.75”
+
+2x6 blocking
+¾” hole with edge 1/2” from double stud
+
+2nd bay
+
+3rd bay
+
+More Wiring:
+[3] 56” 10 ga power to heat pump
+[1] 40” of ½” LFNC for the above
+[1] 64” LFNC conduit from outdoor unit to plumbing bundle
+
+14.5”
+
+13.75”
+
+2x10 blocking
+Double blocking
+Insulation Behind
+
+18 ci box
+3” up from bottom of beadboard
+
+Beadboard starts at top of module
+
+2x6 blocking
+¾” hole in center
+
+20’ of 10/2 to subpanel
+
+18” 12/2 to outside
+
+30”
+
+51”
+
+15” from framing
+
+51”
+
+4.5”
+
+17.5” from framing
+19” from beadboard
+
+3.5” hole
+4.5” from stud
+6” from BB
+
+15’ of 12/2 to subpanel
+
+1
+
+2
+
+3
+
+Looking from outside, right vertical  of heat pump mount ends on stud - probe there.
+
+## slide 8
+2x12
+
+1
+
+Blocking
+
+Blocking
+
+2
+
+Pilot hole through wall + vinyl from inside. Drill 3/4” hole in OSB from inside.
+
+Suck in and caulk the blocking
+
+3
+
+4
+
+Blocking
+
+1.1”
+
+1.25” sticks out. Thus, OAL is 3.5” for conduit.
+
+3/4”
+
+Attach blocking with conduit, match hole through OSB. Saw vinyl from other side.
+
+Caulk a hood on the vinyl? ______________
+
+1
+
+Heat pump penetration:
+Pilot hole
+
+2
+
+Drill 3.5” hole at an angle in the OSB
+
+3
+
+Use 2x6 blocking, mount it with screws, drill through it in place
+
+4
+
+Fit PVC. Caulk by the OSB side. Make it flush on the blocking side
+
+5
+
+Drill vinyl side with 2.5” or even 2” if it fits. Butyl tape around the penetration. Ready for feed-through.
+
+Heat Pump Disconnect + Exterior Box
+
+Send wire from disconnect preassembly through this.
+
+6
+
+Install beadboard (after outlets), route in place
+
+Heat Pump Penetrations Cheatsheet
+
+## slide 9
+Heat Pump Disconnect Preparation
+
+Prep and Mount the Disconnect
+1. Punch or drill ½” bottom left knockout.
+2. Punch or drill rear left knockout
+3. Attach adapter to rear knockout
+4. Cut 40” of ½” LFNC and terminate with an LFNC connector on one end. Connect to bottom knockout
+5. Cut 56” 10 ga to heat pump - 3 wires, label hots, and ground
+a. Terminate one set of wire ends (3 of them) with ga 10 ferrule (6 mm2)
+b. Terminate other end of wire with spade terminal.
+c. Connect to output terminals and ground terminal in disconnect box.
+6. Feed wire going to outdoor unit through the 40” LFNC tail
+7. Cut 20’ of 10/2 home  run. Feed through rear knockout with conduit connector
+8. Route and staple home run routing it into the subpanel (or to heater wire in winter)
+9. After heat pump blocking is done, fill wall with insulation, ready for bead board
+
+½”
+
+½”
+
+40”
+
+56”
+
+20’ 10/2
+
+Module Map
+Working Doc for SH4
+Original Working Doc
+Mfg Instructions cheatsheet
+Full Install Instructions
+
+## slide 10
+Heat Pump Interface Plate Build Cheatsheet
+
+1. Prep the indoor unit as in the Heat Pump Interior Unit Prep
+2. Verify: measure indoor unit, verify it is 47” long and 13.5 tall on the back face
+3. Build the Interface below to exactly the verified dimensions. Start with Top Horizontal.
+4. Match the above Interface to the Indoor Unit, and mark the exact mounting location of the
+Mounting Plate for attaching the Interface
+5. Attach the Mounting Plate to the Interface. Now we have a sandwich:
+a. Indoor Unit
+b. Factory Mounting Plate
+c. Interface Plate
+Unit is now ready for hanging on the wall. To hang, insert plumbing bundle through hole in wall, and attach with [4] 3” deck screws (red) at the exposed part of the Top Horizontal. If bottom is not flush, use trim screws to suck in the bottom - double stud should start 6.5” from edge of indoor unit on the hole side.
+
+Looking from back of indoor unit
+
+1x4 pine
+
+Interface Plate + Mounting Plate + Indoor Unit
+
+Top horizontal is select pine. All else is standard pine. 1x2 can be MDF.
+
+1x2 trim on edge
+
+1x4 centered on factory mount
+
+Top Horizontal 1x4
+
+Double Stud starts 6.5” from edge of indoor unit
+
+## slide 11
+Pumpout and Run
+
+Is it possible to precut length from the CAD, or is tolerance too tight? Try it, formula is 33” + length to indoor unit joint.
+
+Deburring
+
+Module Map
+Working Doc for SH4
+Original Working Doc
+Mfg Instructions cheatsheet
+Full Install Instructions
+
+Flaring
+
+Lubricant
+
+Charging and Recovery
+
+Summary:
+1. Connect Hoses - from indoor unit and to outdoor unit, cutting to length. Nylog + Torque as below, back off and slightly more torque. ⅝” + 1” torque wrenches.
+2. Use valve core tool and pump out the system
+3. With valve core tool attached, release refrigerant by opening up both high and low side.
+
+Crowfoot for torque
+
+5-80 ft lb
+
+Valve core tool
+
+Knobs shown as 3 circles
+
+Low P
+ Gauge
+
+High P
+Gauge
+
+Valve Core and pumpout:
+1. Remove core at the beginning - there is no pressure in indoor hoses, and compressor has the gas.
+2. Connect pump through valve core tool, open valve core valve
+3. Pump out system, few minutes, and once pressure no longer drops, shut the valve core tool off, shut down pump. Note: during pumping, you can switch the valve off-on to suck out any air trapped inside the valve core tool valving. Pumpdown to about 200 micron range. After pump is off 10 minutes - condition of satisfaction is <500 microns on the gauge.
+4. Release refrigerant. This is the point of no return. If leaks etc, need to start over.
+5. Replace valve core: as soon as you release refrig, insert valve core. As soon as the rod is inserted into the hole of valve core tool, a gas lock is made. So you can open the valve core tool valve. Loosen up the tool-fitting connection at the pump, as gasket may be squeezed and valve core will not fit. Purge air that was injected by insertion of valve core rod - by letting the tool fart - ie - loosen the rod connection slightly - listen to the slightly gas spurt (of pressurized refrigerant pushing out the air from inside the valve core tool). With gasket unsqueezed at heat pump connection, screw in the valve core. Pull rod out past the valve, close valve prior to taking rod out completely. Take rod out completely, put test cap on valve core tool, with leak tester. No bubbles - then take valve core tool off completely, unit is ready to run.
+6. Connect electrical.
+7. Understanding units: 500 microns is pumpout pressure
+a. Dials show 30 in Hg on the pump gauges.
+
+## slide 12
+Set screw holds conduit when fitting is installed from outside
+
+g
+
+Disconnect Penetration through Vinyl Siding
+
+Steps
+
+Module Map
+Working Doc for SH4
+
+Learn about gas system:
+1. What fraction of refrigerant lives in indoor unit under operating conditions? Assumed less, since hard work occurs outside
+2. Compressor pumps to indoor unit or outdoor unit?
+3. Expansion happens outside, inside, or both?
+
+Inside unit
+
+Outside Exchanger
+
+Compressor
+
+1
+
+Blocking
+
+Set screw
+
+Blocking
+
+3
+
+Make 13.75” blocking assembly with ½” conduit, fitting conduit tight in blocking using 3/4” drill for press-fit. Caulk around PVC and set screw.
+
+Pilot hole through wall + vinyl from inside. Drill 3/4” hole in OSB from inside.
+
+Caulk the back of blocking and around conduit. Attach lightly inside by screwing/nailing  blocking to studs.
+
+4
+
+2
+
+Make disconnect assembly:
+
+50.5”
+
+1”
+
+2nd module from corner looking from inside, measure from inside of 2x
+
+Hole for ½” conduit ½” from edge of 13.75” blocking
+
+5
+
+Drill for fitting from outside. Drill about 1.1”, tight around fitting. Lift up vinyl slightly - screw + caulk from outside without taking off the vinyl.
+
+Set screw
+
+Blocking
+
+6
+
+PVC glue the fitting to the conduit.
+
+1.1”
+
+Lay a bead outside to shed water, attaching more to vinyl to create a hood.
+
+7
+
+1.25” sticks out. Thus, OAL is 3.5” for conduit.
+
+3/4”
+
+## slide 13
+Heat Pump Outdoor Unit  Prep
+
+Goal: get to the correct tubing distance digitally by design-for-tolerancing of
+
+1. Do blocking
+2. Do mount
+3. Get heat pump on the mount.
+4. Electrical - run 64” of LFNC through fitting to the signal wires for interior unit,
+a. and 56” of ga 10 wire (3 strands) in 40” of LFNC, with 6 terminations, is already on heat pump disconnect
+5. Plumbing - Nothing yet
+
+Module Map
+Working Doc for SH4
+Original Working Doc
+
+## slide 14
+About Gas
+
+Goaafsd
+
+1. Generic install instructions manual:
+
+Module Map
+Working Doc for SH4
+Original Working Doc
+
+## slide 15
+Heat Pump Interior Unit Prep
+
+Prepare indoor unit wiring and plumbing.
+1. Attach cable. Locate and open cable compartment on front, take off cable clamp, loosen terminals, and from back bottom left panel, feed cable through. Attach cable. Numbers are marked 1-3, need to label which number is on the other end of the factory-provided cable. Close 2 latches after connecting. To save cutting the cable, use the cable to wrap the plumbing bundle when tidying everything up, which eliminates having to strip and terminate this cable.
+2. Bend + Wrap bundle with drain on bottom. Bend tubing bundle straight out the back combining the wire (4 items). Wrap with the tape provided and electrical tape. Place the drain on the bottom.
+3. Attach the factory Mounting Plate to the indoor unit
+
+1
+
+2
+
+Front panel
+
+Back panel
+
+Indoor unit
+
+2
+
+## slide 16
+Heat Pump Interior Unit Interface Plate and Assembly
+
+Concept:. Usual workflow requires using a template on a wall, and then attaching the heat pump mount, and then making the penetration through the wall. However, the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed. This is done prior to interior sheathing. Heat pump is mounted on an interface pladte.  Upon install, sheathing is added. The plumbing bundle is inserted into hole, no measuring needed. With the standard method - first studs must be located, and the mount plate mounted. Hole location comes from template, but issues can occur when something interferes with hole location. In the OSE case, we mount mounting blocks (adjustable) and prep the hole. No measuring from this point on, just attach 4 screws to the wall. Better yet, do this all at the module build phase, with the disadvantage of added weight, and having to mask the heat pump for interior painting. For the usual build route, we can settle to apertures+blocking at the module build phase, and for the installation - the ready Indoor Unit Asembly with interface plate.
+1. Make the framing assembly below, and aperture in wall. Predrill mount holes, and start 3” screws in them
+2. Attach indoor unit + indoor unit mount plate to interface assembly
+3. Ready to hang on wall using the 4 red exposed screw locations
+
+1x6
+
+On edge 1x2 trim (white)
+
+Use these 4 holes on each vertical, goint through 1.5”
+
+1.5” space above indoor unit for final attachment
+
+1x6
+
+1x6
+
+1x6
+
+Interface plate adds about 14 lb (1 lb/ft for 1x6)
+Or 9 lb for 1x4
+
+## slide 17
+g
+
+Heat Pump Installation
+Cheatsheet
+
+Steps
+1. Mount blocking: AC disconnect, outdoor unit, indoor unit
+2. Run wire from subpanel to disconnect
+a. Wire the disconnect, with pass-through neutral and ground connected to box
+3. Make penetration, using 2.5” PVC
+4. Run wires and insulation in wall
+5. Mount beadboard. Paint area immediately around indoor unit
+a. Consider an interface plate (2x flat with beadboard, painted, where indoor unit mounts to it, and installation requires only 4 screws and pushing bundle through wall
+b. Frame the penetration/blockign system before this, interface plate mounts readily to this
+6. Prep interior unit
+7. Prep exterior unit
+8. Mount interior unit, run wire bundle through wall
+9. Mount exterior unit
+10. Plumb, evacuate, fill refrigerant
+11. Connect electrical
+12. Test the system
+13. Finish tidying up the plumbing
+
+Module Map
+Working Doc for SH4
+
+Learn about gas system:
+1. What fraction of refrigerant lives in indoor unit under operating conditions? Assumed less, since hard work occurs outside
+2. Compressor pumps to indoor unit or outdoor unit?
+3. Expansion happens outside, inside, or both?
+
+Inside unit
+
+Outside Exchanger
+
+Compressor
+
+1
+
+2
+
+3
+
+## slide 18
+g
+
+Generalized Beadboard Optimization
+
+Steps
+1. Mark studs at top of wall (bottom studs are visible, except for rare cases such as landing wall)
+2. For channel-less walls: Install 2 adjustable jacks under ply, for exact height location
+3. For walls with channel, beadboard rests on top of the utility channel 0.5x1.5” trim
+4. There are breaks in walls where beadboard is not overlapped. Identify these. One is the heat pump module, with divider trim allowing beadboard to start at Module 50. This means that we can install this module with beadboard and heat pump already installed.
+
+Module Map
+Working Doc for SH4
+
+Learn about gas system:
+1. What fraction of refrigerant lives in indoor unit under operating conditions? Assumed less, since hard work occurs outside
+2. Compressor pumps to indoor unit or outdoor unit?
+3. Expansion happens outside, inside, or both?
+
+Inside unit
+
+Outside Exchanger
+
+Compressor
+
+1
+
+Module 50
+
+## slide 19
+g
+
+Generalized Design for Routing (DfR) Strategy
+
+Design-for-Cutout. 74 boxes total. 79 with vents.
+1. 74 boxes - all blind holes. Includes several major pains: 2 ceiling in garage, bath 2 light,
+2. 8 vent cutouts - 2 bath, 6 registers (3 double-sided) - blind holes
+3. 3 cutouts on Power Wall:  for PV DC, on-demand heater, main wire bundle
+4. 9 plumbing/wire holes eliminated in Utility Module - cut out a long rectangle in area which otherwise has individual apertures. Shower 2, main vent, cold water to 2nd shower, wires (4 including 2GFCI), hot water, 2nd sink drain.
+5. 10 Windows - major savings in measurement time.
+6. 10 Cutout for 5 Interior Doors - beadboard installed, routed in place afterwards.
+7. 2 Interior modules with cutouts -  Module i1 bathtub cutout, 2nd floor bathroom cutout. Install beadboard, cut along framing.
+8. Water shutoff panel - in kitchen
+9. 2 holes - Hose bib + wiring - eliminated by inserting stud on exterior wall for the beadboard location, which is then routed in place.
+10. Partial walls: cut them in place. 2 on 2nd floor, 2-4 laundry, small landing wall.
+
+Module Map
+
+Rework for DfR.
+
+## slide 20
+g
+
+Design for Cutout
+
+Design-for-Cutout Steps. 74 boxes total. 79 with vents.
+1. Complete framing
+2. Add framing for a box between 2 existing studs for the corresponding box dimensions
+Box choice: old work - clamp adjustment is under 1”, so can’t use the clamps for mounting. Can screw through the box with regular box.
+3. Add wires, stapling out of way of wood router (routing cutout). Stap
+4. If module has boxes on both side, do not put them back to back. Use same box framing, but place box on other side of vertical box framing member
+5. Mark base of module for horizontal box location
+6. Label for box type
+7. Install module
+8. Run wires for interconnection
+9. Fill insulation
+10. Cover with beadboard.
+
+Module Map
+
+Use install friendly mechanism for device:
+
+Vertical box framing member
+
+Box location marker
+
+2x3 lumber
+
+2x3 lumber
+
+2x4 lumber
+
+Electrical wire staple
+
+Tuck wire behind 2x3 lumber out of way of wood router
+
+## slide 21
+g
+
+Beadboard Apertures
+
+Design-for-Cutout Concept
+Use template routing for all circular boxes, regular boxes, and other cutouts by Design for Cutout
+The framing informs you, and framing is annotated with a cheatsheet
+Plunge with router into the marked location
+Critical info: box type (single, double, round) so that operator is clued in to blind routing
+Allows measureless cutout of beadboard apertures such as boxes
+Boxes are ‘framed in’, and circular boxes use premade round cutouts; 3D printed templates would help here.
+For windows, window framing is the template - no other provision needed
+Ergonomics + Accuracy:
+Saves one beadboard carrying operation. Allows moving beadboard once (to wall mounting position), and not twice, where first movement is to a work table for cutting
+Eliminates need to use a box cutting template - template is already built into the module
+More accurate results: match cutting is used
+Cases covered:
+
+
+
+
+
+
+
+
+
+
+
+
+Modified Cases. Includes robust design for tolerancing:
+Main power entrance: 2 holes to transfer switch (OSB hole is cut at framing stage). PVC is inserted after beadboard cut. +/- 1.5”
+Subpanel: template block for main wire bundle aperture. +/- 1”
+PV DC feed: DC source. Allows for +/- 1” tolerancing
+
+Module Map
+
+Stud
+
+Box framing
+
+Wiring
+
+Plunge route with panel pilot bit
+
+Panel Pilot
+
+Cheatsheet on module (traveler)
+
+3D Printed Stud Infill
+(nonstructural)
+
+Box center marker
+
+Wire attached to back side of panel for routing
+
+Lights
+
+Kitchen and Bathroom Outlets
+
+Regular outlets - any number of gangs
+
+Smoke Alarm
+
+Bath Fan
+
+Ceiling Fan Register and corresponding hole through floor. Routing used for the beadboard
+(3 assemblies)
+
+## slide 22
+Workflow for Garage
+(do after all finished as Quad Module Process Changes a lot of process)
+
+Drywall
+
+Ceiling Bead
+Board
+
+Update CAD for drywall blocking at Module 55
+
+Wiring
+
+1. On–demand heater wire coil is built into Module 48, with matching 48 and 64 aperture. Threaded through the Power Tube  Assembly to Main Breaker Box.
+2. PV DC feed - conduit and wire is run to Module 67
+3. Front Garage Lights -  workflow is to install box at module level, meaning we use house wrap, wire, blocking, electrical box, vinyl box at that stage. Then we fit vinyl siding around the mounting box, which is how vinyl should be installed.
+4. Garage Door Trim - mount 1x6 stained, after interior beadboard is all painted. Mount garage door hardware through this trim. This allows easy trim of garage door, without mess around beadboard finishing because the stained trim covers the garage beadboard seams.
+5.
+
+Meter Base and Main Breaker Box
+1. Requires main through-tube - for 5.5” lumber, add ½” for OSB and 0.75” for siding - so that total tube is 6.75” long
+2.
+
+All apertures
+
+Module Map
+
+Walls Beadboard
+
+Mask + Paint
+
+Garage Door
+
+Garage Door Opener
+
+‘2x6’ does not work here for mounting - top hardware sticks up around 8”
+
+## slide 23
+Quad Modules: Modules with Structure, Apertures, Blocking, and Mechanical ,Electrical, Plumbing
+
+Apertures
+
+Blocking
+
+Boxes/
+Devices
+
+Wires and Coils of Wire
+
+Water Lines
+
+Plumbing
+
+Plumbing Pipe Strap
+
+Pex Holders
+PEX Aperture Holders
+
+Ideal Scenario: Quad Modules
+
+Module Map
+
+## slide 24
+Apertures/
+Blockings Prep
+
+Heat Pump
+
+Meter Base
+
+Inverter
+
+PV Combiner
+
+Main Panel/Transfer Switch
+
+DC Disco (PV)
+AC Disco (PV)
+
+Bath Vent 1
+
+Bath Vent 2
+
+Hood Vent
+
+Bathroom Light Closure
+
+Living Room Light Closure
+
+Living Room 2 Light Closure
+
+Kitchen Light Closure;
+
+Cheatsheet Plan
+
+Sill + Top Plate
+
+Initial beadboard
+
+Interior Framing
+
+Module Connections
+
+Blocking
+Apertures
+Devices
+
+Bead
+Board
+
+Surface-
+Mount  Devices
+
+Elect boxes, lights, HVAC, elect devices, kitchen, cabinets
+
+Doors
+
+Trim
+
+Paint
+
+Finish Floor
+
+2 Ceilings
+
+13.125” dolly
+
+Light Closures
+
+## slide 25
+Beadboard Workflow and Workflow Revisited
+
+Mark sill+top, apertures, blocking
+
+Initial beadboard + Drywall + insulation
+
+Interior Framing
+
+Module Connections
+
+Bead
+Board
+
+Interior Surface
+Mount  Devices
+
+Power Center (interior parts), Elect boxes, lights, heat pump indoor unit, elect devices, kitchen + bath cabinets, all finish plumbing connections
+
+Doors
+
+Trim
+
+Paint
+
+Finish Floor
+
+House Ceiling
+
+13.125” dolly
+
+General: Workflow and Workflow Revisited
+
+Stairway, 2 Tubs, Garage common wall + water extension 2nd floor.
+
+Garage Included.
+
+Wire Runs: Power Center + PV
+
+Install Blocking + Sills +  Ext. Penetrations
+
+Interior Sheathing Workflow
+
+Garage Front Door
+
+House Ceiling
+
+Garage Ceiling
+
+Behind tubs
+
+Water Extension
+
+Behind Stairs
+
+Top of Laundry
+
+Stair Closet Door Install
+
+Includes drywall
+
+All
+Beadboard
+
+Interior Walls
+
+Includes drywall in garage + under stairs
+
+Box+Pigtails to Subpanel Hole
+
+Workflow Notes:
+1. Sub-panel is installed after the interior wall modules, therefore the length of wires to the breaker box must be exact to sheathing strip point, but not attached to the breaker box itself. First it’s garage  sheathing with drywall and beadboard.
+2. When we do the Subpanel, only wires can be run, and penetrations are done only after garage beadboard is installed (as we penetrate beadboard-drywall-OSB all at the same time)
+3. At initial beadboard step, penetrate wires if walls are finished, such as all wires going through garage-house wall.
+
+Can do subpanel only at this point
+
+Power Center + Inverter Conx
+
+Wire + Mount Exterior Devices, Service Entrance
+
+PV to Inv hole, Mains to subpanel, power pole to mains, disconnects, GFCI outlets
+
+Penetrations Except for garage which is penetrated after Drywall/ Beadboard
+
+Prerequisites:
+Wire run box-pigtails
+PVC/PEX subassy
+PVC/PEX mounts
+
+From exterior walls only
+
+Insulation
+
+Wire Continuity tests
+
+Pre-req - router
+
+Garage Ceiling
+
+Apertures already present at module build phase
+
+Also:
+Ext. Doorknobs
+Window boxes
+Ext. touchup
+Water/power/sewer
+Ext. skirt
+
+## slide 26
+Checklist for 1 Day Sewer, Power, Water: Pre-work
+
+Work Planning prior to Equipment Rental:
+1. Draw up Power Meter Install Procedure
+a. Mount meter box + main panel
+2. Calculate time requirement for digging and leveling
+3. Mow so that dig route is absolutely clear
+4. Mark exact locations of dig with flags, spray lines for pits, etc.
+a. For sewer line, mark dig depth at beginning, end, ‘valley’, and midway to end - so dig can be rough and fast
+5. Lay out sewer pipe, next to trench, and preglue full sections (leave ends)
+6. Lay out electrical conduit, next to trench, and preglue full sections (leave ends)
+7. Finalize dig plan, location of soil placement.
+8. Secure all plumbing fittings + prepare cleanout prior to backhoe work - cut drain to size, glue the riser, add the 45 degree bend, 90 degree drop
+9. Verify on sewer/water:
+a. that we can turn the water on ourselves at the pit. So we finish interior as needed
+b. Angle of final descent to sewer - can we actually double up sewer for next lot?
+c. Verify water location with Jeff - 40” deep. Reconcile As-Builts
+d. Verify 8-10’ distance from manhole is ok.
+10. Call and Dump gravel in the correct location
+11. Prepare a depth stick of 8’ for sewer depth
+12. Schedule Backhoe
+.
+
+Time Calculations
+Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.
+1. Dig 3’ deep line to power pole - 1 hr
+2. Dig water tap - 1 hour
+3. Dig water line - 30 min
+4. Dig  sewer line
+a. Rough - 1 hr
+b. Mark and string line - 1 hr
+c. Correct the Base w/ Gravel - 15 min
+d. Smooth gravel - 15 min
+5. Lay sewer pipe, connect to house - 30 min
+6. Bury sewer with gravel, to 30’ from tap - 30 min
+7. Dig sewer tap - 1.5 hr
+8. Dig water pit - 30 min
+
+Prep Time -
+9. Mark all dig locations and spray paint - 1 hr
+10. Mount main panel + meter box - 15 min
+11. Prep blocking, hole, wall through-hole with PVC - 30 min
+12. Wire up the power panels - punch knockouts, strip wires, add breakers, conduit fittings, conduit,wire  - 2 hr
+13.
+
+## slide 27
+Meta:
+1. process starts with selecting optimal parts, locating, them, routing connections and penetrations, locating blocking for penetrations.
+2. Because we work with modular design, a team of any size can collaborate if the overall design is broken up clearly using the principles of modular design
+3. When everything is located in the building, we move on to thinking how we build.
+a.  the scope of each  subassembly is optimized for ease of modular fit so that build process breakdown is easy to follow.
+b. Scope of each subassembly is determined in a way that  we can maximize the work done during the  benchtop prep phase
+c. Ideally, no problem-solving has to be done on site, as all considerations are made in the design/documentation phase of subassemblies
+d. Once we have designed the subassemblies, we define the overall build procedure.
+e. The overall build procedure may require submodule redesign, as informed by the overall build process.
+f. Subassemblies are built on the benchtop,  and are brought to the site
+4. As new submodules are scoped and defined, integration can occur using a Continuous Integration Process for Hardware
+
+Operationally:
+1. Design - start based on Design Guides and Admissible Parts
+2. Select parts to use and document  in Component  vBOM.
+3. Do CAD Design to begin locating everything.
+4. Routing of wires and plumbing will lead to positioning refinements in CAD.
+5. Blocking + Penetrations technical design follows routing.
+6. Subassembly vBOMs. Then we move on to Subassembly decisions - documented in Subassembly vBOMs. Which parts fit on which subassembly to create the most effective build process? General rule: preassemble the most difficult parts. Work on the most difficult-to-open/assemble subassemblies on the benchtop to minimize difficulty of the final assembly process
+7. Tech Drawings - Once subassemblies are determined, scoped, and located - we can create technical drawings to build from
+8. Build instructions are a combination of:
+a. Submodule - identifies the components used
+b. Tech drawing - identifies locations + dimensions of components
+c. Wire/tubing routing - info may be found in technical drawings, other info needed is lengths of wires/tubing
+d. Notes and instructions - written procedural information, swarm design, ergonomic design
+9. Build Cheat-sheets - based on build instructions, Cheat-sheets summarize the essential information. May be used solo or in addition to Build Instructions.
+
+Summary:
+
+Collaborative Design Metamethod Narrative
+
+Design
+
+CAD
+
+vBOM
+
+Build Instructions
+
+Cheatsheets
+
+Subassembly vBOM
+
+Ikea-Style Build Diagrams
+
+Language Agnostic Instructionals
+
+Design Guides
+Admissible Parts
+
+Routing
+
+Blocking/
+Penetrations
+
+Tech Drawings
+
+Component vBOM
+
+CAD
+
+Routing
+
+Blocking + Penetrations
+
+Subassembly vBOM
+
+Technical Drawings
+
+Build Cheatsheets
+
+Build Instructions
+
+## slide 28
+g
+
+For every build step, make sure that you master each of these points - thinking about them and taking notes on them before starting any work. Building is a mental game, not a physical game. Even for heavy work such as building and hoisting modules: each can be designed out, tooled, jigged, mechanized, and automated.
+
+1. The golden pentad - before beginning any work, and with sufficient time ahead and planning - ask if you can facilitate progress in this order of priority or ease: redesign something or design something out, get a better tool, create a jig, mechanize it, or automate it.
+2. Variable Efficiency - the range of speed or efficiency of a build can vary tremendously between good skill/technique/efficiency/effectiveness - and amateur work. This efficiency can easily be up to about 10x faster for the proper way
+3. Deception by simplicity  - don’t be deceived by simple looking tasks. Even the most simple tasks can be done much more efficiently - or even avoided - by careful consideration of Procedure.. Or, a simple task without detail procedure means that you are spending time figuring things out or not doing things efficiently
+4. Tolerancing - this is perhaps the most important and overlooked aspect of building. Do you understand tolerancing requirements, which have significant impact on the speed of a task? A precise cut can take up to an order of magnitude longer than a rough  cut.
+5. Sequence  - the sequence of steps to be followed must be attended to carefully. This could be a huge difference in difficulty, depending on order of build.
+6. Right Tools  - night and day between a proper tool and an improper one. Ex - metal connector nailer vs hammering by hand.
+7. Surprising use of tools - Cutoff with circular saw, vs tubing cutter - deception! Since both need cleanup with a pipe deburring tool, it may be that circular saw is quicker for fat pipe.
+8. Right fastener - This can be deceptive, as a very similar fastener can produce significantly different results. Night and day. Just witnessed that 2.5” 15 ga DA finishing nails don’t go in 100%, needed to punch down 30-50% of them with a hammer. This effectively doubled the ceiling beadboard install time over using a 2” 15 ga DA finish nail.
+9. Batch - can parts of the work be batched together, or is there too much overhead in keeping track of/moving batched parts?
+10. Layout - what can you rearrange in your workspace to make flow better?
+11. Just-in-time Materials - which materials can you procure just in time to save massive amounts of logistics/storage/moving?
+12. Scheduling - how tightly can you schedule the build to minimize inventory, plan cash flow, plan workforce, minimize logistics?
+
+Building as a Mental Game
+
+## slide 29
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+Ergonomics
+
+Stair Climbing
+
+Electric Stair Climbing Truck
+
+Electric Panel Lift
+Only $3k compared to $160.
+No remote, meaning ergonomics are poor when the panel blocks operator access to control switch
+
+Moving Skates
+
+## slide 30
+g
+
+Finishing: Last Mile
+
+Compact gravel
+Gravel on SH2 roof? Patch the small hole
+Turn off Hablab water?
+Gutters
+Window Boxes
+Deck
+Finish off canopy detail
+Add garage lights
+Mount Window Frames
+Heat Pump
+PV Connection
+Interior Beadboard
+Power Center
+Finish garage door
+Interior!
+
+Priorities
+Beadboard ceiling in garage
+Beadboard walls in garage
+
+Module Map
+
+Supplies:
+1. Spiral pilot bit
+2. Batteries
+3. Hole Saws
+4. Tape
+
+## slide 31
+g
+
+Garage: Top Beadboard + Trim Instructions + Cheatsheet
+
+Module Map
+
+Proposed Procedure:
+1. Do right wall. Use  a 1.5” spacer for putting on beadboard.
+2. Measure and cut top piece for house and back wall only. Tolerance is 1.5”, so this can be quick.
+3. Move on to trim. Do top wall trim first - all 4 sides
+4. Move on to 4 corners trim on front and back of garage, butting into top wall trim
+a. Start at top, leave cut part at bottom
+b. Use a 1x4 treated trim spacer for determining bottom length
+5. Move on to Mid Wall Trim, 1x3, in back right corner. 2 sides only
+6. Finish with the Ceiling Seam Trim along the short edges.
+
+Supplies:
+1. 1x4 sample as spacer
+2. [15] 1x2 MDF trim
+3. More bats
+
+Mid Wall Trim 1x3 white
+
+Top Wall Trim 1x2 white
+
+Top Wall Trim 1x2 white
+
+Ceiling Seam Trim 1x2 white
+
+Corner Trim 1x2 white
+
+1
+
+2
+
+3
+
+4
+
+1
+
+4
+
+3
+
+Laser Line this
+
+Pivot around 2a before nailing to match laser line
+
+Typical starting panel will not be full size if it starts at corner.
+
+2
+
+5
+
+Also: Test route yeast hole in power wall
+1. Conditions of satis: 2 minutes and done. Pull out wire. Ready for termination.
+
+Run corner trim all way up to BB not trim
+
+## slide 32
+g
+
+Garage Wall Beadboard Instructions
+
+Module Map
+
+1. Marking Procedure:
+a. Shoot-to-mark house wall at top and bottom.Mark with tape at bottom and Punch back bottom nails
+b. Mark all remaining walls at bottom with chalk (or limestone gravel)
+c. Mark right wall - ceiling at top with marker
+2. Install panels. 60 bump nailing actions per panel, about 1000 nails total
+a. Route out door panel
+b. Mark and cut Panel 67.
+3. Do top beadboard pieces
+4. Do trim.
+
+Supplies:
+1. Spiral pilot bit
+2. Batteries
+3. Hole Saws
+4. Tape
+
+Tested Procedure:
+1. Lay down ¾” spacer board. 4’ board. Not too long, move every time so it is easy to take out if pinched.
+2. Attach handle with finish nail to make adjusting easy.
+3. For starting panel, nail at 3, using vertical laser line for exact alignment. Adjustment is possible only by moving bottom right edge up to pivot around 4.
+4. For consecutive panels, fix bottom left corner at 4 to align with former panel
+5. Holding handle 2, pinch edge and nail off left edge with 15-17 finish nails as far as you can reach. Leave last few (of 19 total) for working from a scaffolding.
+6. Move to next stud, with 9 nails in the field. Continue to leading edge.
+7. Take out board 1 and shift it to next module
+8. Move next Beadboard into place.
+9. Remount handle 2  on next panel, and start at step 4 for consecutive panels.
+
+1
+
+4
+
+3
+
+Laser Line this
+
+Pivot around 2a before nailing to match laser line
+
+Typical starting panel will not be full size if it starts at corner.
+
+2
+
+1
+
+5
+
+## slide 33
+g
+
+Garage Beadboard Walls Procedure 2
+
+Module Map
+
+Double stud
+
+Single stud
+
+2 studs: edge of Beadboard always ends up on double stud (except at corners)
+
+Mark tops with marker above the 8’ point.
+
+Don’t need to mark ceiling, just follow top nailing pattern
+
+Mark edge of first panel only, as the following edges are automatically determined
+
+1
+
+3
+
+2
+
+3
+
+Notes:
+1. Top Studs are not located at drywall edges
+2. Corner modules have a single stud exposed. Front-of-garage corners have 2 studs exposed. Non-corner BB joints span 2 studs
+3. All corner panels are cut down. Do not start a full sheet at corner - you’ll miss the stud.
+
+Marking - Important Procedure
+1. Mark floor at house wall with tape .Door to garage is a good reference point for studs - 4.5” to left is the first double stud, you can work everything else at 4’ intervals and 16” centers. Note that all panel edges should have been marked on the floor with tape at the framing stage, as drywall covered the edge locations and edges now need to be re-marked. Re-marking takes longer because starting point must be measured, and all 16” points must be measured not from module edges but from a central point, possibly compounding errors.
+2. Mark all other walls on floor with tape
+3. Mark top of house wall above the 8’ mark (so BB doesn’t block the mark once it is in place). Quickest and most accurate way to do this is to shoot a finish nail above every blocking on each side of stud (except for Module 55)
+Back wall does not require top mark because studs are visible
+4. Mark ceiling for double studs and studs on Right wall
+
+4
+
+## slide 34
+g
+
+Garage Beadboard Walls Procedure 1
+
+Numbers:
+1. Requirements:
+Align: Place at height
+Align: Set first leading edge perfectly vertical
+Rapid fire: cordless 2” finish nailer in bump mode
+Blocking in place
+DfT (Design for Tolerancing) for rapid cutting - triangle pieces have 1.5” tolerance in height, cut should be immediate.
+Quick Cut: use groove as line marker for front cuts
+2.5” 15 ga DA - for trim and beadboard into drywall
+2” 15 ga DA - for beadboard
+Mark the stud locations on top and bottom before installing beadboard + use beadboard grooves for alignment once nailing.
+60 nails for BB
+8 nails for trim
+
+Module Map
+
+Spacer
+
+Full Sheet
+
+17 vertical
+
+12” horizontal Nailing on all top and bottom  edges - because trim will reinforce this later.
+
+9 vertical
+In the field
+
+Laser Line this
+
+Bottom Trim 1x4 treated
+
+Top Trim 1x3 white
+
+Top Trim 1x3 white
+
+Triangle Trim 1x2 white
+
+Top Trim 1x2 white
+
+Seam Trim 1x2 white
+
+Corner Trim 1x2 white
+
+1
+
+## slide 35
+g
+
+Module 67 Design-for-Router
+
+Module Map
+
+Route DC Feed:
+1. Measure center of circle as pierce point.
+a. Measurement from floor and wall:_____________________________________
+b. Measurement from Beadboard bottom: __________________________________________
+2. Route and move over to the right to find edge of template
+3. Complete the Yeast cutout
+4. Pull out wiring
+5. Terminate the conduit
+6. Mount DC Disconnect with 3 screws
+
+Route Transfer Switch Holes
+1. Measurement:
+a. From floor: _____________________
+b. From beadboard:________________
+2. Similar procedure as above. Tuck the heater wire out of way, make it accessible, and install power feed conduit after routing out the beadboard. and the main power feed tube
+
+Main power feed conduit
+
+Heater wire
+
+## slide 36
+g
+
+Garage Beadboard Walls Consist of 25 Panel Pieces
+
+Total Pieces: 25 Wall Beadboard, 38 Trim
+1. 15 large pieces - with one door cutout using router
+2. 10 small pieces - rectangle on house wall, triangle on back wall
+3. Horizontal + vertical cut tolerance is 1.5”
+4. DfT special cases: Vertical cut tolerance on 10 + 15 is ¾”
+5. DfR: Module 14 is routed in place. Make sure you don’t block yourself inside without router. Use spiral downcut panel pilot bit, or use spiral  flush trim bit
+6. 35 Pieces of White Trim:
+9 of 1x3:  mid wall trim. Front is special case with stained 1x6.
+26 of 1x2:
+8 corner, 6 ceiling, 12 top wall
+
+Module Map
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+Back Wall
+
+House Wall
+
+1x2 corner wall trim flat on back and front walls
+
+Mid wall trim: 1x3
+
+Bottom trim: 1x4 stained (after painting)
+
+1x2 corner trim is cut at bottom, where cut is less visible
+
+Top wall trim: 1x2 is flat on walls
+
+Ceiling Trim: 1x2
+
+1
+
+2
+
+3
+
+4
+
+5
+
+## slide 37
+Garage Beadboard 2
+
+4 hr
+
+2.75”
+
+Start Here
+
+Start Here
+
+End Here. Cut panel.
+
+End & cut
+
+Start Here
+
+End & cut
+
+“Start Here” means beadbaord edge is against framing on trailing edge of beadboard
+
+Installation of Garage Beadboard
+1. Mark all joist locations on vertical walls for nailoff
+2. Mark for panel fit. - every 4 feet on sides
+3. Start in back left corner -  installing towards front then towards side
+a. Use Beadboard Jig for front and right panels, have ¾” tolerance (trim thickness)
+b. Remember 8th panel has apertures
+
+Mark joist locations so you know where to nail to joists.
+
+1
+
+2
+
+Mark 4’ linse to verify
+panel edges line up w/ joists
+
+No, because in practice joist is visible from far end + ride the grooves.
+
+## slide 38
+In Workshop
+1. Prepare box template for router, beadboard jig. Precut wire to size. Get  lumber + BB.
+2. Route the cutouts in Beadboard
+ceiling beadboard for light/opener outlets + wood block + wire
+Cut out outlet boxes for 2 GFCI outlets.
+On Site - Start with Data
+3. Validate Power Center and Subpanel beadboard hole locations and drill them
+4. Measure wire lengths: ___________ light 1, _________light 2
+5. Install drywall - ¾” above floor. Note full sheets everywhere but above door
+Route the G1 outlet in Drywall from garage side  + OSB from house side
+6. Install blocking -  97.5” up back wall - 15 pcs and 5 min to cut using measureless jig
+7. Run Wire:
+Garage outlets - G1&G2. G1 - 19’8” 12/2 back to subpanel, G2 - 37’4”12/2 back to G1
+Garage light, door opener -  3’ 14/2 between boxes. 19’2” 14/2 back to G1
+Door opener signal - 24’ of 14/2 to wall switch level
+Wire up on-demand heater - pigtail out of wall
+8. Install ceiling
+9. Install beadboard (3 walls)
+On drywall side, rout box G1
+10. Install 1x4  trim on top of walls
+11. Install 1x2  trim on ceiling, and flat on
+               front + back sides. This is the only high
+               strength trim requirement, others are
+	Decorative
+12. Install door
+13. Caulk everything, ready for paint..
+
+Beadboard
+
+Drywall - raise it ¾” off ground
+
+OSB
+
+Door model
+
+4 hr
+
+See Tech Draw
+
+Tools + Supplies:
+
+3”
+ 1.5”
+
+Work table:
+
+20 ci
+x4
+
+20’
+
+x28
+
+Is model missing the OSB in garage?
+
+Framing
+
+Drywall
+
+3”+1.5”
+
+38.25” RO
+
+Garage Beadboard 1
+38 sheets
+
+G1
+
+G1
+
+G2
+
+L10      L11
+
+Sig
+
+Pilot for subpanel, 2 holes for transfer switch, 1 pilot for DC
+
+Tuck DC wire out of way, terminate later
+
+(back to subpanel not done here)
+
+Drill 1” hole as 3 wires pass through
+
+Bay 7 from back
+105” & 122” f. ledger
+
+1st bay next to door
+
+First bay 3rd module f. back
+
+Mid bay
+LHS
+
+Turn left
+
+In starting rows - use laser for straightness of edges.
+
+## slide 39
+g
+
+Gravel Calculations
+
+Driveway - 24*24+50*14=576+700=1276 sf
+
+Practice:
+1. 11 + 9 tons of 1” clean on trailer
+2. 19 ton ⅜” clean
+3. 20 ton 3” road base
+
+## slide 40
+g
+
+Steele Mixer Assembly
+
+1
+
+Assemble handles - 3 bolts each
+
+2
+
+3
+
+Don axle - heads outside tub
+
+Place on legs
+
+## slide 41
+g
+
+Cunning Plan
+
+Retaining Wall
+1. Dig & Cut Shape to 10” below house
+2. Compact
+3. Correct the base
+4. Geotextile up wall
+5. 2” gravel + 2” leveling gravel
+6. First course level
+7. Lay 6 courses. 10:10 hr.
+8. Backfill + Geotextile
+9. Go up 3 more courses
+10. Earth-gravel separating geotextile
+11. Reinforcing geotextile under Cap
+12. Fill rest & smooth
+
+Skirt
+1. 9” down to 10’ out everywhere
+2. 9” to 15” out everywhere
+3. Deck - 11” indent, 51” out
+4. Deck ledger install
+5. Correct-the-base + Compactor
+6. Geotextile
+7. Insulation
+8. Bury edge, flat required to 19”
+9. Bury deck area
+10. Leveling gravel 2”
+11. Compaction
+12. Final level + pipe
+13. Deck frame install
+14. Lay brick - start
+
+Driveway + Walkway Edger
+1. Spread geogrid
+2. Spread gravel
+3. Done
+
+S
+
+
+Skirt Finish
+1. Deck correction
+2. Lay brick
+3. Backfill
+4. Edge stabilization
+5. Finish Dead Zone to final grading (between garage & deck)
+Driveway + Walkway
+1. Finish grade slope and curve
+2. Base correction
+3. Geotextile
+4. Base
+5. Leveling course
+6. Edger install
+7.
+
+house
+
+Retaining Wall
+
+6”
+
+2” base + 2” leveling gravel
+
+Base Correcton + Geotextile
+
+Geotextile
+
+10”
+
+1
+
+2
+
+4
+
+3
+
+Deer fence - 750 lb/sf tensile strength
+
+Retaining Wall
+
+2” base + 2” leveling gravel
+
+5
+
+Monday
+
+Sunday
+
+sATURDAY
+
+## slide 42
+Base Gravel                                                         .
+
+g
+
+House Skirt Detail v2
+
+Foundation
+
+2”
+
+9” excavation for skirt
+
+3”
+
+12”
+
+Start of Vinyl Siding
+
+Paver
+
+4”
+
+2” or least that allows leveling
+
+4”
+
+1.5”
+
+Base Correction Base Correction Base Correction Base Correction Base Correction Base Correction
+
+Concrete
+
+Gravel
+
+0.5” base correction - key layer
+
+18” (slightly wider than compactor)
+
+## slide 43
+g
+
+Deck Detail v3
+
+Foundation
+
+11” excavation for deck
+
+51”
+
+Start of Vinyl Siding
+
+4”
+
+1.5” insulation
+
+Base Correction -
+
+Concrete
+
+Gravel
+
+6.75”
+
+4” - 2 base and 2 leveling
+
+Deck
+
+## slide 44
+Deck
+
+House
+
+g
+
+Deck Detail v2
+
+Ground
+
+7”
+
+10’
+
+13”
+
+2-⅜” paver
+
+3”
+
+4”
+
+4”x10’
+
+Deck (7”)
+
+House
+
+Ground
+
+7” below vinyl at 4’
+
+4”x10’
+
+Finish Grade Detail
+
+2-⅜” paver
+
+2-⅜” paver
+
+9” at 10’
+Initial and final
+
+7.5” initial for skirt
+
+3”
+
+11” initial
+
+11.5” initial for porch
+
+Skirt + Walkway Gravel
+
+Deck is ¾” below house
+
+2 ledgers are used, 2x6
+
+Ledger can’t stick out beyond door frame?
+
+Deck ¾” below foundation
+
+Deck ¾” below foundation level
+
+## slide 45
+g
+
+Driveway allows for 4’ in-turn from door at 16’
+And 6’ to edge of garage
+And 8.5’ from edge of garage at 20’
+Average turning radius of a car is 34 feet.
+10-12’ driveway width recommended.
+
+## slide 46
+g
+
+Soil Profile at Front of House
+
+House
+
+51”
+
+7.5”
+
+9”
+
+9”
+
+10’
+
+House
+
+51”
+
+7.5”
+
+9”
+
+9”
+
+10’
+
+## slide 47
+Base Gravel    1.5”                                                     .
+
+g
+
+Skirt Detail v3
+
+Foundation
+
+2”
+
+9” excavation for skirt
+
+3”
+
+12”
+
+Start of Vinyl Siding
+
+Paver
+
+4”
+
+1”
+
+4”
+
+1.5”
+
+Concrete
+
+Gravel
+
+18” (slightly wider than compactor)
+
+## slide 48
+g
+
+Skirt Detail v1
+
+Foundation
+
+2-⅜”
+
+8.5” excavation for skirt
+
+3”
+
+12”
+
+Start of Vinyl Siding
+
+Paver
+
+½” lip
+
+4”
+
+2”
+
+4”
+
+1.5”
+
+Base Correction Base Correction Base Correction Base Correction Base Correction Base Correction
+
+Concrete
+
+Gravel
+
+## slide 49
+g
+
+Garage Slope Detail
+
+House
+
+Start
+
+Initial Grade
+
+15” at 10’
+For garage
+
+9” initial for garage
+
+3”
+
+10’
+
+Concept: treat it as 10’ drainage slope, then dig more for garage. Do 1 step at a time
+
+House
+
+Start
+
+Initial Grade
+
+9” at 10’
+
+7” initial for skirt
+
+3”
+
+10’
+
+Concept: uncover all, then cover back after skirt is done
+
+House Slope Detail + Initial garage prior to Driveway as Separate Step
+
+## slide 50
+g
+
+Skirt Slope Detail
+
+House
+
+Start
+
+Initial Grade
+
+9” at 10’
+
+7” initial for skirt
+
+3”
+
+House
+
+Finish
+
+Final Grade
+
+Skirt - 4”
+
+9” at 10’
+
+3”
+
+10’
+
+Bury it back at the end
+
+Concept: uncover all, then cover back after skirt is done
+
+## slide 51
+g
+
+Bulk soil moving - could use 2x as large machine
+Improved slope on West side for easy access to skirt + 10’ drainage  grading  - with it, otherwise manual work finishing skirt
+Digging out around tree - hard soil
+Skirt next to house - side to side with bucket gets it exactly to 7”
+
+ground
+
+ground
+
+2” of Geogrid - 1.5” clean. Color topping.
+
+2-⅜” paver
+
+4” of base - 2” minus
+
+Base Correction - 1.5”
+Clean. 1” high
+Needs 3.1 yd for 1000 sf
+
+1.5” leveling layer
+
+Build Notes
+
+Bottom fine
+
+Top coarse
+
+Process & Improvement Notes
+
+## slide 52
+Deck
+
+House
+
+g
+
+Deck Detail v1
+
+Ground
+
+7”
+
+10’
+
+13”
+
+2-⅜” paver
+
+3”
+
+4”
+
+Dig a little under deck
+
+4”x10’
+
+Deck (7”)
+
+House
+
+Ground
+
+7” below vinyl at 4’
+
+4”x10’
+
+Finish Grade Detail
+
+2-⅜” paver
+
+2-⅜” paver
+
+9” at 10’
+Initial and final
+
+7” initial for skirt
+
+3”
+
+11” initial
+
+11” initial for porch
+
+Skirt + Walkway Gravel
+
+Deck is ¾” below house
+
+2 ledgers are used, 2x6
+
+Ledger can’t stick out beyond door frame?
+
+## slide 53
+g
+
+Porch
+
+## slide 54
+ground
+
+g
+
+Stabilized Gravel Driveway Cross Section Detail
+
+Pavers - 8-12” under driveway
+6-8” for gravel driveway with geotextile base
+60x 60 lb bags per yard, or $240 in materials per yard. Cheaper to get a truck to deliver.
+One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.
+Steele Mixer takes 1:30 min per 60 lb bag.
+SV280 - $959/week  $284/day. 72” wide 2800 loader,  Case 410 $860 60” 1500 load rating
+
+ground
+
+Base Correction - 1.5”
+
+Woven Geotextile
+
+2” Geogrid
+
+2-⅜” paver
+
+4” base - ¾” clean sharp ASTM 57 (open grade)
+
+Concrete 1” below paver surface at a steep angle so grass can establish. Dig a little trench 2-3” below paver. 2x 80 lb bags get 20-25’ of edge (10-12’ per bag).
+
+Driveway - 16x16 +50*12=856 sf
+16x75= 1200 sf
+
+Walkway - up to 4*30 around 120 sf
+
+1200 sf at 6” is 600 cu ft of 22 yd.
+
+ground
+
+ground
+
+2” of Geogrid - ⅜” clean. Color topping.
+
+2-⅜” paver
+
+4” of base - 1.5” minus
+
+Base Correction - 1.5”
+Clean. 1” high
+Needs 3.1 yd for 1000 sf
+
+1.5” leveling layer
+
+## slide 55
+g
+
+Shopping List
+Menards, gravel, geogrid
+
+1. Bobcat
+2. Tamper
+3. Menards
+4. Gravel
+
+12x28’
+14c/sf
+
+6x100’
+12.5c/sf
+
+X2
+1796017
+
+X2
+1796015
+
+x400 sienna
+1794087
+
+X1
+1891138
+
+X40
+1891030
+(60/yard)
+
+x35 sienna
+1794088
+
+x800 sienna
+1793075
+
+X8
+
+x23
+6856805
+
+## slide 56
+g
+
+Process Ergonomics Analysis
+Menards, gravel, geogrid
+
+12x28’
+14c/sf
+
+6x100’
+12.5c/sf
+
+x2
+
+x2
+
+x400 sienna
+1794087
+
+X1
+1891138
+
+X40
+1891030
+
+x35 sienna
+1794088
+
+x800 sienna
+1793075
+
+How do we minimize non-machine labor? Steps:
+1. List tasks
+2. Quantify
+3. Suggest alternatives
+Bobcat:
+1. $959.wk, $284.day. Week costs 3.4 days.
+2. Need:
+a. Bulk - day
+b. Driveway - day
+c. Skirt - day
+d. Retaining wall - day
+3. Or:
+a. All grading - day with bobcat
+b. Correct the base - day inc moving with bobcat
+c. Do base for everything inc. retaining wall - bulk gravel moving day
+d. Retaining wall - day to lay, move with bobcat
+e. Retaining wall - backfill, bobcat work
+f. Do all edging - day to lay. Carry with bobcat.
+g. Fill gravel into geogrid - bobcat
+
+X8
+
+Bulk grading + cleanup
+6 hr
+
+Spread gravel for base correction
+4 hr
+
+Correct the base everywhere
+4 hr
+
+Move pallets
+15 min
+
+Gravel behind retaining wall
+15 min about 4 yd
+
+Lay block for retaining wall
+4 hr
+
+Lay edger block
+4 hr
+
+1200 sf /12=100 cubic feet - base correction gravel at 1”
+3.7 yd
+
+Gravel spread for skirt retaining wall
+15 min
+
+Needs to do layers
+3.9  yard for 12” space behind
+
+## slide 57
+2x4 jamb support
+
+g
+
+Porch Transition Detail
+
+Clay vs gray color
+
+Jamb
+
+Porch
+
+3”
+
+Gravel box
+
+4.75”
+
+1.25” decking
+
+Gravel box
+
+## slide 58
+g
+
+Gravel Color
+
+Clay vs gray color
+
+ASTM C-33
+
+## slide 59
+g
+
+Detail of Stabilized Subgrade Hardscaping
+
+1
+
+Grade
+
+2
+
+Tamp soil
+
+3
+
+Correct the base - 1-2” of gravel.
+Comparing sizes.
+Size - ¾” clean
+
+Bed Prep on top before surface layer
+
+Correct the base
+
+Separate corrected base for strength with woven geotextile which allows drainage
+
+4
+
+Geotextile to reinforce
+
+5
+
+Gravel - point is to permeate. Water gets to subsoil faster. Clean, with geotextile below - is your drainage.
+
+6
+
+Level using pipes as screed rails.
+
+7
+
+Compact this base - ¾” clean gravel
+
+8
+
+Install screed layer using screed rails. This is the final sloping step - where mallet is used to move the screed rails to get exact slope for drainage purposes. The gravel type: clean, angular for locking, small for screeding (⅜” ideal). Sand and stone dust will hold on to water and make your pavers heave.
+
+## slide 60
+g
+
+Reinforcing Retaining Walls
+Howto without reinforcement
+
+50c/sf
+
+33c/sf
+
+5.2 oz woven (stronger)
+Less permeable than nonwoven.  Strength over drainage.
+10 c/sf
+driveways
+
+5.2 oz nonwoven (cloth) . Drainage more than strength.
+12 c/sf
+landscaping
+
+## slide 61
+g
+
+Skirt - Edging + skirt are the same?
+
+1. Slope next to house
+2. Retaining wall
+3. Driveway
+a. Driveway to garage interface
+b. Driveway to road interface
+c. Driveway to skirt interface
+4. Skirt
+a. Skirt to front porch interface
+b. Skirt to garage interface
+5. Walkway
+a. Walkway to porch interface
+b. Walkway to driveway interface
+
+1. Holland paver apron?
+2. Stained concrete - color pavers?
+3. Drivey paver: 75’*2
+4. Walkway - 20’*2
+5. Apron - 20’*4
+6. House - 150’ (or 350’ treated 2x4)=$150 in treated lumber cf $100 in Long Way Holland
+TOTAL EDGE: 420’
+1. Long Way  Holland - $320
+2. Short Way Holland -  $640
+3. Square -  $370
+4. Long Dog - $410
+
+6x6
+44 c
+6 lb
+
+4x8
+49 c
+3.7 lb
+
+4x8x2-⅜” tall
+54 c
+5.8 lb
+
+4x16
+$1.3
+12 lb
+
+square
+
+square
+
+Holland long
+
+elongated
+
+Cheapest
+Leanest labor
+
+2x the block
+Most aesthetic
+Most stable
+
+Square driveable
+
+Square driveable,
+Uniform apron of 3 courses
+
+Holland short driveable
+
+Leanest
+Creative apron?
+
+porch
+
+Apron min 3 courses
+
+D
+
+D
+
+D
+
+## slide 62
+g
+
+Retaining Wall
+
+68c
+
+$1.33 3.5x11.5
+
+Design:
+1. 30’ of wall. 40” tall
+2.  12 block high, 32 block long=$510 + 6720 lb
+
+Cut slope
+
+## slide 63
+g
+
+Details: Cobblestone Apron AKA
+Holland Paver Apron
+
+1. Slope next to house
+2. Retaining wall
+3. Driveway
+a. Driveway to garage interface
+b. Driveway to road interface
+c. Driveway to skirt interface
+4. Skirt
+a. Skirt to front porch interface
+b. Skirt to garage interface
+5. Walkway
+a. Walkway to porch interface
+b. Walkway to driveway interface
+
+1. Concrete cobblestone that looks like real cobblestone. AKA concrete pavers?
+2. Holland paver apron?
+
+$5/sf but Not for driveway.
+
+## slide 64
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+Details
+
+1. Slope next to house
+2. Retaining wall
+3. Driveway. Single lane to 2-car garage is ok
+a. Driveway to garage interface
+b. Driveway to road interface
+c. Driveway to skirt interface
+4. Skirt
+a. Skirt to front porch interface
+b. Skirt to garage interface
+5. Walkway
+a. Walkway to porch interface
+b. Walkway to driveway interface
+
+15’
+
+42” tall = 12 courses
+
+24’ of semicircumference = 25 block
+
+300 block design: $400 or
+
+Dig out to sides, 1 bucket width + Level with rest of driveway
+
+One bucket
+
+Finish grade on top to make consistent with rest of landscape
+
+Workflow
+
+Move and grade with drainage slope
+
+Even out pile, move to west end of house to improve slope there, save some for topping off the retaining wall area
+
+3
+
+Dig for retaining wall, and flatten all area by skirt -
+
+2
+
+Bury and even out  plumbing, water, electrical holes
+
+1
+
+Get gravel for correcting the base at skirt, driveway, walkway, retaining wall
+
+0
+
+Prep:
+1. Make deck
+2. Make skirt modules
+
+4
+
+6 layer 36” gravity
+$4.8
+6x17”, 55 lb
+18x7 block = $604
+
+5 layer 40” gravity
+$6.7
+8x17”
+18x5 block =$604
+
+$400
+
+## slide 65
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+110’
+
+125’
+
+50 ft
+
+29’
+
+1003 Sycamore
+
+Driveway Integration
+
+Skirt
+
+Retaining Wall
+
+Walkway
+
+Driveway
+
+## slide 66
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+110’
+
+125’
+
+50 ft
+
+20 ft
+
+64 ft
+
+8’
+
+29’
+
+House
+
+Garage
+
+1003 Sycamore
+
+1005 Sycamore
+
+Driveway
+
+## slide 67
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+Grid Tie vs Hybrid vs Off-grid vs Grid-Interactive vs Grid-Noninteractive vs AC Coupled vs DC Coupled vs Transfer Switched Inverter Topologies vs Solar Priority vs Grid Priority vs Backup Priority vs Grid in Parallel with Inverter
+As applicable to integrated design
+
+1. DC Coupled System  - DC from sun goes directly to batteries
+2. AC Coupled System - inverter converts  DC from sun to AC - then to house or back to batteries after rectification
+3. Grid Inverter  - solar input only, no other inputs. Single bidirectional output.
+4. Off-Grid - inverter, charger, batteries, backup generator
+a. Off-grid with grid backup - PV panels supply, if power needed is more than inverter, grid supplies all the power - it is a grid feed-thru system. Implies transfer switching between solar AC and grid AC.
+5. Hybrid Inverter - solar inverter, battery inverter, grid feed, grid backfeed. Limited power.
+6. Parallel - grid and solar top each other up. It is called hybrid - 1st diagram here.
+7. Grid Tie Either-Or - this Outback shows that either grid or solar provide power, and not the grid topping off the solar. P. 24.
+
+manual
+
+Notes: AC from inverter is always disconnected in PV Mode in the SEH system, because transfer switch disconnects loads from grid. The only question is - if inverter is producing power - does that power leak to the grid through the AC input of the inverter?
+IF SUB is selected and Feed to Grid is Disabled at the same time, what happens? Possibly, SUB is incompatible with ‘feed to grid disable’
+
+manual
+
+## slide 68
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+Drywall Jack
+
+1.Triangular part slips into base of holder - with 2 touch points about 6” apart
+
+2. Knob on head slips into vertical stand
+
+3. Release on base allows base to fold up
+
+3. Release on drive wheel lets drive wheel fold up
+
+No need to take apart head - knob sticks right in and spins freely, just gravity attachment
+
+Disassembly:
+1. Lift head off the trunk. There is no head lock, it is slip fit + gravity
+2. Lift trunk off base. No lock either, just gravity fit with notches
+3. Release lock on base and fold up base.
+
+Head
+
+## slide 69
+Garage Beadboard 3 - Jig
+
+4 hr
+
+2.75”
+
+8’
+
+8”
+
+8”
+
+Design Rationale:
+1. Fix on one side with nail
+2. Telescope out and lock (self-locking)
+3. Transfer over to a new sheet
+
+Point:
+1. Saves significantly on measurements - measurement consists of telescoping out to the correct width, even at angles
+2. Used as a straight edge for cutting using the measureless cutting jig
+
+Circular saw mounts in this 3D printed jig - edge cutting jig
+
+## slide 70
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+110’
+
+125’
+
+Ameren Power Pole
+
+50 ft
+
+20 ft
+
+64 ft
+
+8’
+
+29’
+
+House
+
+Garage
+
+1003 Sycamore
+
+1005 Sycamore
+
+1005 Sycamore Sewer Hookup Diagram
+
+Water Meter Pit + water line 6’ from sewer
+
+4” SDR 5’ deep  before drop to 8” sewer main at 9.5’ deep.
+
+49’6”
+
+4” SDR Sewer Line 86.5’ to double cleanout at house
+
+City Sewer
+
+64” sewer depth at house
+
+Ameren Power Pole
+
+Sewer slight bend at 45’ away from cleanout
+
+Water main crosses under sewer  41’ from double cleanout and 143” from lot corner post
+
+6” water main
+
+45” start
+
+27.5’
+(from far edge of manhole)
+
+cleanout
+
+manhole
+
+## slide 71
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+1005 Sycamore  Sewer Hookup
+
+Sewer main depth is 9.5’.
+4” sewer line drops 5’ into the 8” sewer main.
+Sewer line is 4.5’ below ground level before it drops.
+Sewer is 27’5” from far edge of manhole.
+
+Finished sewer,  set in 2 bags concrete each with gravel around sewer main.
+
+Sewer from 1005 Sycamore
+
+7’ stub
+
+5’ drop
+
+3’ below ground
+
+4.5’
+
+Sewer
+
+Future Stub
+
+36”
+
+1/6” drop per foot
+
+Tracer  wire runs from 2-way  cleanout at house end, terminates at future sewer stub cap
+
+Warning tape buried 2’ above sewer
+
+Double Cleanout at house end
+
+## slide 72
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+1005 Sycamore  Sewer Hookup
+
+Ameren Power Pole
+
+Distance to finished 1005 Sycamore Sewer from far edge of manhole - 27’5”
+
+Depth to sewer line - 9’6”
+
+36” separation
+
+Distance to Future  Sewer stub cap
+from far edge of manhole - 29’10”
+
+Sewer tracer wire runs to 2-way  cleanout at house end, terminates at future sewer stub cap
+
+## slide 73
+Water Hookup Finish
+
+1. Connect copper to mains
+2. Plug the end inside house
+3. Test!
+4. Bury!
+
+[notes]
+laun
+
+## slide 74
+Garage Finishing: Results
+
+1. PV DC ready for routing
+2. Holes above door major pain due to quadruple stud + small spacing +  nailsl
+a. Garage, light circuits, one half of k=living room
+b. Test flat grinder wheel for notching
+
+[notes]
+laun
+
+## slide 75
+Module 4 Beadboard
+
+____ min
+
+2.75”
+
+Leading edge cut
+
+Validate box dimensions
+
+Right hand side rear knockout is used
+
+Trailing edge intact
+
+Do 3” hole - more tolerance.
+
+Drill pilot only, full hole after beadboard hung (goes through 3 layers)
+
+Module Map
+
+## slide 76
+Module 67 Beadboard + Transfer Switch Holes
+
+____ min
+
+2.75”
+
+Cut the trailing edge
+
+Leading edge intact
+
+Just do ¼” hole. Can route in place - just need to plunge cut:
+
+Can make hole 3” for ¼” tolerance
+
+Thread water heater wire through hole, leaving _______” sticking out (needs to go to 70A breaker).
+Leave it inside house, ready to close beadboard.
+
+Checklist:
+1. 2 holes + 1 pilot
+2. DC wire tucked away but readily accessible through hole
+3. Water heater 6/2 wire pigtail pulled through.
+4. Double caulk the main power feedthrough.
+5. Validate 43.5” & 23.2”
+
+43.5” to main hole
+
+65.3”
+
+Module Map
+
+## slide 77
+Exterior LFMC Penetration Detail
+
+Final Design Specification:
+Must be code
+Water Tight
+Easy to build (5 min)
+Easy to thread wire through(5 min)
+Aesthetic
+Minimum part count
+Easy to source
+
+IMC or RMT
+
+But can we get exact 2.5’ length here. Thread it. Get a $45 threader.
+
+9 part. 2 cuts of pipe to size.
+
+7 part. Needs 2 threads, one cut.
+
+Entrance to PV disconnect
+
+Note - final design was a Drip Loop see pictures of LFMC from roof
+
+## slide 78
+PV Wire Routing
+
+From roof to indoor - cavity next to garage
+Poke with probe.
+Run LFMC from  top of 2nd floor module to DC disconnect - 17.75’ long - add 2’ on power wall end - make it 20’ long
+Cut wire - 3 sections - and mark red, black, green
+20’+3’ to roof + 25’+3’ extra = 51’ of wire
+Feed wire from 2nd floor to garage simply by pushing through the 20 foot length to garage. Easy.
+Terminate the LFMC behind the DC Disconnect Blocking
+
+I used 2x6 - will it work?
+Add 2x4 on top, in case we run out of room.
+
+Module Map
+
+## slide 79
+EMT & ENT
+
+Metallic conduit is required for PV on rooftop and inside walls
+Diagram of grid tie, grid tie with generator backup, and grid tie with battery backup.
+Grid, off-grid, hybrid - none of these describe a hybrid non-intertie system that OSE favors.
+EMT to LFMC transition fitting howto. Different at Menards for non-liquid tight..
+Requirements: metal, watertight, outdoor
+
+Rigid to rigid but has threads so can use other fittings
+
+Indoor + leaky connection due to set screw
+
+EMT ok outdoor but how to seal connection?
+
+EMT wet
+
+EMT dry
+
+Rigid indoor
+
+RMC  wet outdoor
+
+RMC $28 or IMC $20
+
+Rigid Simpush
+
+RMC hub threaded wet outdoor
+
+EMT indoor dry. Home depot says wet indoor.
+
+Exterior RMC
+
+Exterior RMC/EMT
+
+EMT/Rigid wet/outdoor
+
+If threaded, thread tape will seal the screw hole
+
+Note - final design was a Drip Loop see pictures of LFMC from roof
+
+## slide 80
+PV Penetration Water Intrusion Detail
+
+Penetration Procedure:
+1. Pre-assembly. Make 2 PV penetration preassembly pieces, with exterior parts tightened. No LFMC yet.
+2. Define hole locations + LFMC lengths. Probe drill through to the outside, in bay closest to garage. Penetrate to the right of  the stud so you can strap the nipple to stud later. Make sure you are not on a vinyl joint outside,  which is bad for leakage. Move up or down if too near a seam.
+2.1. Drill 1.25” hole size? ____ through trim for upper conduit body directly above probe hole.
+2.2. Hole determines LFMC length from PV combiner - ____________ ‘After confirming penetration location, drill for the pipe, same diameter through vinyl - ⅞”?
+3. Send pre-assembly through wall
+3.1. Connect to LFMC by sending LFMC through hole, tightening away from trim, and getting it close to trim, and climbing
+3.2. Send pipe through lower hole
+3.3. Attach clamp
+3.4. Attach elbow and fitting loosely - as will thread wire through later.
+
+1
+
+Fit loosely
+
+3
+
+2
+
+4
+
+## slide 81
+PV Penetration Water Intrusion Detail
+
+Penetration Procedure:
+1. Pre-assembly. Make 2 PV penetration preassembly pieces, with exterior parts tightened. No LFMC yet.
+2. Define hole locations + LFMC lengths. Probe drill through to the outside, in bay closest to garage. Penetrate to the right of  the stud so you can strap the nipple to stud later. Make sure you are not on a vinyl joint outside,  which is bad for leakage. Move up or down if too near a seam.
+2.1. Drill 1.25” hole size? ____ through trim for upper conduit body directly above probe hole.
+2.2. Hole determines LFMC length from PV combiner - ____________ ‘After confirming penetration location, drill for the pipe, same diameter through vinyl - ⅞”?
+3. Send pre-assembly through wall
+3.1. Connect to LFMC by sending LFMC through hole, tightening away from trim, and getting it close to trim, and climbing
+3.2. Send pipe through lower hole
+3.3. Attach clamp
+3.4. Attach elbow and fitting loosely - as will thread wire through later.
+
+1
+
+Fit loosely
+
+3
+
+2
+
+4
+
+Easthetic - pull elbow vs conduit body
+Fast - not Simpush
+Water - not water tight at fittings
+Code - plumbing fitting not!
+Part Count - 2 more than Simpush
+Mixes Plumbing fitting
+
+What are the 5 issues that don’t meet OSE Spec?
+
+Threaded Sch 80
+
+## slide 82
+Roof Wire Routing Build Instructions
+
+Starting from roof:
+1. Connect panels
+2. Mount Combiner
+2.1. Make combiner assembly with fitting and ________ feet of  LFMC
+2.2. Mount on a block under the last panel
+2.3. Run conduit to back right edge of house
+2.4. Screw down conduit with 4 clamps
+3. Run conduit to the inside of the house
+3.1. Make conduit body assembly with ________” of conduit
+3.2. Make hole through top band
+3.3. Make hole entering house
+4. Run conduit to Inverter
+4.1. Cut conduit length of ________” to DC disconnect and thread through walls
+4.2. Terminate with fitting
+
+Make conduit body assy and paint white
+
+3a
+
+2
+
+Drill holes
+
+2
+
+x4
+
+3b
+
+3
+
+1
+
+1
+
+Make conduit body assy and paint white
+
+Summary:
+
+3
+
+Warning: leak point
+
+Solution: caulk from inside
+
+## slide 83
+DC Disconnect Design for Tolerancing: Exposed Wires
+(not same as concealed wire case)
+
+Tolerancing strategy:
+1. Mark hole centered vertically on blocking
+2. From technical drawing, drill 2” hole, which locates marker to within 1” tolerancing - easy
+3. Use exposed marker (fiducial) to locate the conduit fitting location
+4. Drill precisely for the fitting location with 2” hole saw
+
+Use probe with 2” hole in blocking
+
+Increase blocking to 2x10. Only ¾” tolerancing (probably less) is available at the bottom. No, actually dims are 4.7"L x 3.7"W x 6.3"H
+
+## slide 84
+PV Shopping List
+
+Return rotary hammer
+
+DC In  disco
+
+Special order
+
+x10
+
+x15
+
+x2
+
+2”
+
+3/4“
+
+1/2“
+
+500’#10
+
+1/2“
+
+## slide 85
+Solar String Detail
+
+Notes:
+1. PV was installed so that junction box is on the right hand side of panels (RHS) except for the 11 panels shown with L
+2. 3 cable extenders need to be used (red lines)
+3. Combiner box - mount it. Location determines digital length of conduit to roof band.
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+This string is connectable without wire extension
+
+Combiner under panel
+
+Verify 24” distance of panels to roof trim
+
+## slide 86
+vBOM: Routing of PV to Inside of House
+
+1. Metallic conduit is required indoors
+2. PV wire or THWN-2 is wet or dry 90C, whereas THHN is 90C dry. Roof wire can be UF.
+3. If using LFNC, wires are derated to their 60C rating
+4. LFNC should not be used on roof.
+5. Southwire LFMC - 80C. LFMC - rated 150C in dry, 70C in wet location
+6. Southwire LFNC - 80C, UV ok
+a. ½” – bend radius of 6.5”
+7. UF is $2.5/ft for 10 ga
+8. THHN 10 ga  is 56 cents per strand or 60 red
+9. THHN is 30 cents locally
+
+68
+
+48
+
+67
+
+Conduit body or bend
+
+LFMC
+
+LFMC
+
+3 wire total with 10 ga ground (30A)
+
+1
+
+4 wire, surface mount
+
+4 wire, surface mount
+
+Penetrates Inside wall
+
+DC In  disco enters box from Inside wall
+
+240 feed to inverter. Note side knockouts are 1.5”, which allows 2 4/0 wires. Do we go in the bottom knockouts then?
+
+Square D QO 30AQO2L30SCP30A interior disconnect for usability. Tech draw.
+40A?
+
+Homeline
+Tech draw
+
+30A standard
+
+AC In disco
+
+DC Disco
+
+6 ga exposed on roof for grounding frames
+
+Roof pic
+
+x2
+
+x2
+
+x2
+
+## slide 87
+Takeuchi TB250
+
+11,000 lb, 39 hp 12’ dig depth
+Called 11k
+Spec: 12’ is good for 9’ sewer - so we have good vertical capacity to go under pipe.
+
+6,000 lb, 24 hp 9’ dig depth
+
+## slide 88
+Updated Build Strategy
+
+To Do:
+1. Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.
+2. Place Open Sector Certifications for  penetrometer tests
+Digging Strategy:
+1. Dig 3’ or clearly above known water lines.
+2. Probe at 3’ to 18” further depth
+3. Dig 12” more
+4. Dig to 4 feet.
+5. Probe at 4’, to 18” further depth
+6. Dig to 5 feet.
+7. From here, we would have passed the water lines, though one can never be sure and 6 feet may be a good idea.
+8. From 6’, go down to 8’ - then start looking for sewer line
+9. Dig 3’ shelf, probe for water line.
+10. Dig 4’ shelf on one side, with ⅔ of hole to deep part
+11. Probe deep part, dig to 5’
+12. Deepest part can be 2’ wide. Just enough to get boot on pipe.
+
+shelf
+
+shelf
+
+deep
+
+9’ wide hole, 3 sections of 3’
+
+## slide 89
+Reconciled? No.
+
+No water shutoff  by hydrant?
+
+Exists.
+
+Exists.
+
+Missing one after bend?
+
+Exists?
+
+## slide 90
+Updated Sewer Build Strategy
+
+Work Planning:
+1. Given the ambiguity of water line locations, dig strategy is important
+
+Line marked by Maysville Water Dept (Ralph)
+
+Known  Line (visible 4’ under)
+
+Known  Line (visible 4’ under as dark blue)
+
+Likely tee?
+(4’ under)
+
+Mapped water line
+
+Stakes
+
+Actual 1?
+Actual 2?
+Actual 3? The only option consistent with shutoff map (red dots) in the plan above and 2 known lines (visible)
+
+We need a shutoff for hydrant
+
+We need a shutoff for street loop
+
+Hydrant downhill
+
+## slide 91
+Sewer Leveling Technique - Update
+
+Work Planning:
+
+1. Start the trench, rough dig half the trench. Cave-in prevention when riding over trench.
+2. Laser works well. Mark level at bottom of trench such that we have 3’ depth at shallowest point. Note that sloping terrain means different depth from soil surface.
+3. Use string line to mark laser level at bottom of trench at 10” above the bottom, on each side of trench
+4. Do a drop of ¼” per foot max - 10” for 40’
+5. More string lines to this lower point.
+6. Spray paint the mark for correct slope
+7. Tamp with bucket to get exactly 10 below mark
+8. Dump in 6” gravel, so we are 4” below mark now, with correct grade.
+9. Install and glue pipe
+10. Bury
+11. Continue second half
+12. Dig pit. Check every 3 feet for pipes.
+13.
+
+Depth from surface
+
+Bottom depth of trench
+
+2
+
+Bottom depth of trench.
+For 80’ of 2’ wide trench, need 6 yards.
+Got 8 yards.
+
+Note 6’ is pretty deep - issue becomes straddling without cave-in. Work in 2 pieces of 40’.
+
+## slide 92
+Sewer Leveling Technique
+
+Work Planning:
+1. Use plane or rotary laser, not transit as here. Transit requires 2 people. Set laser down. At house corner as reference on a solid block.
+2. Start the trench, rough dig entire length of trench
+3. Measure the depth required at bottom of pit.
+4. Continue digging. Just watch bucket teeth for laser reflection. Dig even.
+5. Every 10 feet, smooth out the bottom for 4” drop. This is rough drop. Continue to the beginning of sewer pit.
+6. Drop in 6” of gravel with bucket
+7. Run a string line from beginning to end, and Mark exact level near inside bottom of trench with white spray paint
+8. Work against string line to smooth + tamp gravel with backhoe bucket
+9. Once gravel is tamped for final gravel level - install pipe and glue
+10. Cover with more gravel, then bury and tamp with bucket and wheels
+
+House corner
+
+Depth
+
+Bottom depth of trench
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+String Line
+
+7
+
+Gravel
+
+8
+
+Install pipe at mark
+
+9
+
+10
+
+## slide 93
+Shopping 2
+
+6-6-4
+
+4”
+
+X2
+
+¾” sch 80 conduit
+
+
+¾” conduit adapter
+
+More hose clamps for sewer tap
+
+X2
+
+X2
+
+## slide 94
+Meter Base + Main Panel Shopping
+
+4 ga
+
+72”
+
+3”
+
+1/2”
+
+2”
+
+2”
+
+x4
+
+2”
+
+x4
+
+x4
+
+3”
+
+3”
+
+x2
+
+1/2”
+
+x2
+
+6 ga
+
+riser
+
+3”
+
+2.75”
+
+Sewer
+
+4”
+
+Get 8&10
+
+ASTM 3034 x10
+
+X2
+1.25 gal water for 60 lb
+
+45 min
+
+## slide 95
+Sewer Hookup - Materials and Costs
+
+Can clamp a pipe shut under pressure
+
+1. Gravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot
+2. Tracer wire for sewer line - Yes, should be used.
+
+ASTM D2729
+septic
+$18
+
+SDR35
+ASTM D3034
+Sewer $26
+
+ASTM D 4396
+Sch 40
+$31
+
+$3
+
+Sch 40 to S&D Adapter
+
+ASTM D5926 - flexible PVC for sewer saddles
+
+4”
+
+4”
+
+4”
+
+6”
+
+6”
+
+6-6-4
+
+## slide 96
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+110’
+
+125’
+
+Ameren Power Pole
+
+50 ft
+
+16 ft
+
+64 ft
+
+1” Water Line
+To meter pit
+3’+ 24’
+
+8’
+
+29’
+
+House
+
+Garage
+
+1003 Sycamore
+
+1005 Sycamore
+
+Water + Sewer Hookup
+
+Meter Pit
+
+¾” type k copper
+To water pit 32’
+
+Drop from corner of house to corner of parcel = 28”.
+Dig Depth: 36” - means at house dig is 36” + 28” drop=64”
+
+Drop from corner of house to sewer tap at ground level = 19”
+Dig Depth: 45”
+
+36’2”
+
+72’6”
+
+49’6”
+
+gravel
+
+4” Sewer Line
+(~76’ straight, 3’ to house)
+
+City Sewer
+
+Dig Depth: 64” sewer
+40” water
+
+## slide 97
+Sewer Depth Detail
+
+Can we prep for next build?
+
+foundation
+
+18” from finish grade
+
+46” drop for frost line (given dip in terrain)
+
+30”  drop +-8” for slope
+
+11’ drop from grade at house
+
+4.5’ drop
+
+foundation
+
+Drop first then 45 horiz. turn. Point: protect from freeze
+
+Only Possible Options
+
+## slide 98
+Overall Sewer + Water Build  Procedure - Prep Work
+
+Work Planning:
+1. Mount the meter base - Blocking + thru-hole - Meter Base + Main Panel
+2. Mark Lines - sewer and water
+a. Use white spray paint
+b. Run string line
+c. Mark water pit, sewer tap hole, water tap hole
+d. Mark depths - 64, 28, 45” - at house, dip, and sewer
+3. Prepare cleanout
+a. Dig out cleanout, prepare house exit plumbing
+b.  glue what can be glued
+4. Glue long pipe runs - Bell uphill for sewer
+5. Attach tracer to sewer pipe
+6. Glue conduit 2 pieces
+7. Mark gravel location
+8. Prepare a depth stick of 8’ for sewer depth
+
+house
+
+4
+
+5
+
+3
+
+1
+
+Gravel 10’ from trench?
+
+Glued pipe
+
+2
+
+Prep Tools
+Get flags
+Rebar stakes
+Shovel
+string line
+marking paint
+PVC glue
+Primer
+Plumbing fittings,
+
+Tools -
+Cordless drill
+4” hole saw
+2.75 hole saw
+2.5” hole saw
+1.5” spade bit
+1” spade bit
+Step drill
+
+parts -
+Pipe + mower
+Probing stick
+Shovel, rake, pick axe, heavy hoe
+Meter Pit + base
+Plumbing parts
+Conduit parts
+Cement bags
+Wheelbarrow
+3 gal water
+
+## slide 99
+As Built Distances
+
+Measurements:
+
+1/2” conduit:
+
+3/4” conduit:
+
+Slip Coupler
+
+3” conduit
+
+Slip Coupler
+
+4 ga ground
+5’?
+
+6 ga ground 7.5’?
+
+## slide 100
+Meter Base + Main Panel Cheatsheet
+
+x2
+
+x2
+
+Steps:
+1. Make meter base submodule. Dangle the ground wire..
+2. Make main panel submodule
+3. Make through-tube assembly
+4. Mark blocking location at inside of Power Wall - 6 inner and 8 outer
+a. Use measureless cutting jig to install blocking
+5. Install blocking
+6. Install Meter Base + Main Panel on the nipple
+7. Install ground rod assemblies and clamp them
+
+1
+
+3”
+
+5’
+
+1/2”
+
+70”
+
+6 ga
+
+3 knockouts
+4 mount holes
+
+2
+
+NOT glued
+
+glued
+
+5.5”
+
+2”
+
+2”
+
+3
+
+3 knockouts
+4 mount holes
+
+2.75”
+
+6”
+
+1.5”
+
+2.5”
+
+1”
+
+Add ground rod subassemblies (later for meter base, now for mains)
+
+## slide 101
+Meter Base Submodule Build Instructions
+
+Build Order:
+
+1. Preassemble meter base submodule - 3 apertures will be used:
+a. Punch or drill 4 mount holes
+b. Take out bottom left (wire enters left side, not center) 3” knockout for feed
+c. Take out right side 2” knockout for feed to main breaker panel
+d. Take out ½” bottom knockout for ground wire - drill it out to 3/4” for the ¾” sch 80 conduit adapter.
+e. Take out 4 small mounting hole knockouts
+f. For power feed, assemble expansion coupling + locknut + insulating bushing
+g. For ground, attach 5’ of ground wire, coil up after it leaves the box through the ½” fitting
+2. Prepare 3/4“ conduit, 50” long for the ground rod with clamp
+3. QC - meter base ready for mounting through 4 punched out hanging holes, with ground wire dangling and slip meter riser attached.
+
+1
+
+50”
+
+3”
+
+3/4”
+
+2
+
+How much adjustment room is there for pipe going into slip meter riser?If length is 18”, 9” play is allowed up + down.
+
+5’
+
+## slide 102
+1 Main Breaker Panel  Build Instructions - 2
+
+Procedure:
+
+7. (Continued)
+e. Install Terminal Covers
+8. Install Feed
+e. 70” of 4/0-4/0-2/0  wire
+9. Install Breakers:
+e. 100A breaker with 34” of 2/2/4 Al going to transfer switch.  4th wire is 8 ga ground - 9’ long
+f. 70A breaker - fed later after Transfer Switch (TS) mounting; pass-through TS
+g. 30A to  Inverter - fed through after Transfer Switch and AC Disconnect is mounted; pass-through TS
+10. QC: replace door, leave deadfront off, ground wire coiled inside.
+
+70”
+
+7e
+
+8
+
+35 in-lb for 10 ga
+25 in-lb for 14-12 ga
+25 in lb - neutral and ground bar
+
+Ground
+Bus
+
+120/240V loads - 2 hots on breaker, and neural + ground bar for 2 more wires. No neutral wire for 240V-only loads.
+
+120V load
+
+Neutral
+bar
+
+120V loads - 1 hots on breaker, and 1 neural + ground bar for 1 more wires
+
+General Breaker Box Wiring:
+
+9
+
+9e
+
+34”
+
+9’
+
+## slide 103
+1 Main Breaker Panel  Build Instructions - 1
+(source)
+
+Procedure:
+1. Cut 2” conduit stub, 3.5” long
+2. Left stub: Glue 2” adapters, don fittings
+3. Open  2” conduit knockout (2.375”) on left side of main panel (matches the knockout in meter base)
+4. Knock out ½” knockout on bottom  as shown
+5. Knock out bottom-rear-left knockout for power feed to house
+a. Punch out 2 top hang holes
+b. Drill - 10” from bottom - 2 more screw holes
+6. Attach 2” fittings to box
+7. Attach ground fitting + nut. Use 7.5’ of 6 ga ground, send pigtail out bottom
+8. Attach main wire, send through 2” stub out the left - see detail
+9. Attach the 3 breakers + lockout + wire them
+a. Take off door, invert if your wires are too short
+b. Remove deadfront by taking off mounting screw at bottom
+c. Remove mounting knockouts, screw down with exterior screws
+d. Strip (both sides) + Connect main wires
+i. Hold neutral with channel locks
+ii. Use antioxidant conductive paste. NEC does not require it, but it makes better contact.
+iii. Hold neutral with channel locks or grips when tightening (375 in lb is a lot)
+iv. Connect Bonding jumper
+v. Install top watertight closure
+
+To inverter 30A
+
+To Heater
+70A
+
+6 ga - 7’6”
+
+3.5”
+
+2”
+
+1/2”
+
+100A
+
+Knock out this ½” knockout
+
+1
+
+glued
+
+2
+
+3
+
+4
+
+6
+
+7
+
+2”
+
+34” 2/2/4 to TS + 8 ga ground
+
+9
+
+8a
+
+8b
+
+8c
+
+Strip 3/4”
+50 in lb
+
+Breaker: Strip 1”
+250 in lb
+
+Strip 1.5”
+375 in lb
+
+9d
+
+3/8” Allen
+
+Ground Bus (all grounds
+
+5
+
+inspection
+
+2”
+
+8
+
+70”
+
+(left stub)
+
+(left stub)
+
+glued
+
+10”
+
+Insert dist.
+= 1.25”
+
+## slide 104
+1 Main Breaker Panel
+
+Notes:
+1. Fit of 2.375 knockout for 2” conduit will be tight
+2. Test it on the box
+
+Main panel
+
+To inverter 30A
+
+To Transfer Switch
+
+To Heater
+70A
+
+70”
+
+6 ga. 5’.
+½” conduit is 50” long.
+
+6 ga ground for mains, 4 ga for meter base - 5’ long .
+½” conduit is 4’2” long.
+
+glued
+
+glued
+
+2.5” - 9 Pieces
+
+2.5”.All glued and string passed through.
+
+Bell fits on spigot, cut to size. Expansion coupling used for final fit.
+
+2.5”-3” transition, see spigot design
+
+3.5”
+
+Main Breaker Panel Submodule
+
+2”
+
+2”
+
+2”
+
+2”
+
+2”
+
+1/2”
+
+1/2”
+
+To subpanel 100A
+
+Use this hole for ground
+
+2”
+
+2”
+
+QC: Deadfront off, door back on, wire hanging out to side, and ground to the bottom
+
+Modify at benchtop  for the 3 lengths required
+
+## slide 105
+Main Panel - Feed Wire Bend Detail
+
+Wire Lengths:
+1. I needed 70”, ordered 72”, got 84” - and  ended up cutting off from an 84” source wire: 16.5”, 17.5”, and 20.5”, so that 3 wires are:
+a. Power 1 - 67.5”
+b. Neutral -  66.5”
+c. Power 2 -  63.5”
+2. Pre-Bend them into general shape, as they are harder to bend once installed and box is in the way
+a. Keep the meter base side straight - these need to be threaded through the hole
+
+## slide 106
+1. Make Pre-assembly - drill holes, with tight fit, glue or set screw to hold the fitting in place. 2” PVC is 6.75” long and insert into fitting is 1.25” long. Set screw is 1.25” long
+2. Mark location on the interior side of the exterior OSB, and mark blocking location
+3. Drill a probe through at upper edge of hole (in case of adjustment, hole will be hidden behind the main breaker panel)
+4. Drill out the 2.75” hole through the OSB  working from inside
+5. Drill out 2.75” hole through vinyl siding, work from the outside.
+6. Mount the pre-assembly with screws to the framing so that the PVC  tube is flush with vinyl siding, centered.
+7. Glue fitting from the outside.
+8. Caulk for water tightness on the inside
+
+Through-Wall Feed - Build Instructions
+
+Blocking location
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+2.75”
+
+Probe
+
+2.5” hole in blocking
+
+flush
+
+7
+
+8
+
+6.75” long
+
+2.75”
+
+1.5”
+
+⅛”
+
+2.75”
+
+Actual stub length: _________
+
+2.5” hole in blocking
+
+Note: actual procedure was fitting outside vinyl, not inside:
+
+2.25” actual
+
+2.25” separation as built
+
+## slide 107
+0 Main Panel Through-Tube Subassembly
+
+¾”
+
+Exterior OSB surface
+
+NM or M
+
+NM
+
+NM
+
+NM
+
+Heater 2 6/2
+
+standard
+
+Slope down slightly to outside
+
+2.75”
+
+14.5” blocking is part of assembly
+
+6”
+
+Critical reference point: Left bottom main panel hole + center of transfer switch hole with liquidtight through-wall assembly as the core of the house power entry from the grid.
+
+Beadboard
+
+Water heater wire + stud holes
+
+2.75” hole in OSB
+
+2.5” hole in siding
+
+5.5”
+
+1.5”
+
+2.5”
+
+1.25” deck screw set screw
+
+## slide 108
+Exterior Power Wall Blocking - Looking from Inside
+
+All 8 blocking is
+2x6 lumber
+
+8 Outer Blocking
+
+PV Conduit holes 11-13 at 69”
+
+Water heater wire holes 9-10 at 41.5”
+
+1”
+
+KEY LOCATION
+
+1
+
+Module Map
+
+## slide 109
+Interior Power Wall Blocking
+
+Start with power feed hole
+
+See detail
+
+6 Inner Blocking
+
+Mark all blocking first.
+
+2
+
+Module Map
+
+## slide 110
+8 outer blocking (3-10)
+
+Locate main breaker panel around power feed hole
+
+Hole through vinyl is 2.5”
+Hole through OSB is 2.75”
+
+41.5” from trim to 3” riser
+
+Exterior Preview for Main Hole Location
+(FYI only, only relevant info is clamps location, length of conduit, length of 3” riser)
+
+14”
+
+(correct 14” arrow)
+Did 15” in SH4 - missed -
+Go down more like 13” according to current blueprint. See pic - shift down 6” all together - move blocking down one vinyl row - measure from knockout to mid of next lower vinyl row for correct blocking location.
+
+Key Location
+
+Module Map
+
+## slide 111
+blocking
+
+Main Panel + Meter Base vBOM
+
+6” sticks out after conduit. 5’ total.
+
+56”
+
+Build Order:
+1. Preassemble main panel with 56” 4/0 , 28” 2/2/4 , and 5’ roll of 6 ga ground
+a. Take out 3” left bottom left side knockout for 4/0 and connect 4/0 to feed terminals with grease
+b. Take out 2” back left knockout to transfer switch, connect  2/2/4 to closest breaker
+c. Take out ½” bottom knockout for ground. Connect the ground pigtail of a full roll
+d. Need 2 ground rods for main breaker. Conduit goes all the way to ground surface
+2. Preassemble meter base module - 3 fittings
+a. Take out bottom left (not center) 3” knockout for feed
+b. Take out right side 2” knockout for feed to main breaker panel Take out ½” bottom knockout for ground wire
+c. Wire enters left side, not center
+d. Up to mounted expansion coupling and ground pigtail
+3. Mount main panel (before base, through hole)
+a. Mark hole location on vinyl. Use drill probe to poke through wall + verify no lumber in the way.
+b. Drill 2” through vinyl. Drill 2.75” exterior sheathing hole from inside.
+c. Lift up vinyl, insert the fitting under the vinyl so the 2” threads poke through
+4. Mount meter base, slipping the fitting into base
+5. Trench to here
+
+50”
+
+1
+
+2
+
+Add clamps
+
+Main panel
+
+50”
+
+BB
+
+Blocking with 2-¾” hole for conduit fitting
+
+5’ roll
+
+Sch 80 Above ground
+
+3/4”
+
+34”
+
+1/2”
+
+¾” because ½” is not sourceable locally
+
+Add clamps
+
+Add prebent wires
+
+## slide 112
+vBOM - Meter Base to Main Box
+
+2
+
+4 ga
+
+100A
+
+To transfer switch
+
+Inside the house
+
+Breakers go up to 125A
+
+outside the house
+
+Wall
+
+38” stub of 4/0 after entering box
+
+70”
+
+6 ga
+
+38” inside box here
+
+50” inside box here
+
+70” of 4/0
+
+3” in
+
+2” out
+
+## slide 113
+Main Panel + Meter Base Installation Cheat-sheet
+
+Steps:
+1. Install Main Panel Submodule with 4 screws, nipple pointing left
+2. Mount Meter Base Submodule on left of 2” nipple sending the 4/0 through nipple to meter base. Screw down with 4 heavy screws  + tighten locknut + bushing (from the main panel submodule)
+3. Wire the Base. Send wire through + tighten down connection of 4/0 from main panel neutral with 375 in lb for neutral and  and 250 in lb for hots
+4. Move on to power from the pole. Trench + install conduit.
+5. Punch in ground rod with rotary hammer under the meter base, using the hammer function. Punch in another rod  for the main panel.
+a. 47 seconds to punch
+6. Straighten ground wire, send through 50” of conduit, glue conduit at fitting, attach conduit mounting clamp at 14” below meter base
+7. Do the ground wire for the main panel. Attach the 6’6” of ground wire to ground bus (top left of breaker panel). Use 50” conduit. Conduit clamp is even with meter base clamp.
+8. Finish wiring Inverter + Heater breakers after interior part of power center is done.
+
+Blocking installed; see Tech Draw for Blocking
+Thru-tube installed
+
+1
+
+2
+
+3
+
+4
+
+66
+
+7
+
+QC before power from pole:
+1. Mounting:  boxes mounted stiff - try to move them
+2. Torques correct: 375 in lb torque on neutrals in Meter Base + Panel
+3. 25+ in lb torque on individual wires + ground
+4. 50 in lb on main ground
+5. Bonding jumper installed, 20 in lb torque.
+6. 3 breakers present in main panel: 100, 70, 30A
+7. 2 grounds connected, ground clamp tight. Clamps even.
+8. 2 ground rods + main feed strapped to wall through vinyl
+9. Doors installed, deadfront not.
+
+5
+
+## slide 114
+Power Pole to Meter Base - Efficient Trenching
+
+Issue: To finish up a trench will take as long as the whole trench job, so it’s useful to develop a technique for effective finishing. If you just dig to a common point, then the second dig buries the first so that you have to finish by hand, effectively doubling build time.
+1. Crossing or staggering - still messy
+2. Digging deeper? Yes! Example:
+a. If trench needs to be 2 feet, we can dig 4 feet at the intersection
+b. Swell factor = S =  of clay is 40%
+c. If Engaged Digger is 6’ long at 2’ depth, then we need to dig about 10’ intersection length
+3. Deeper Dig Formula: L=(1+S)L’*D/D’.Concept: how much length of deeper dig at what depth is required to bury all the unintentional backfill produced where the trenching meets in 2 directions?
+a. Real case:
+b. L’=6’, D=30”, D’=18” (if max dig depth is 48”)
+c. L=(1.4)*6’*30/18=14’
+i. In other words, dig a 14’ deeper section
+d. Extreme - L=1.4*6*30/3=> At 30” trench and 33” ‘intersection’ (3” delta) - we need 84’ of intersection. At 34” (4” delta)  intersection - we need 63’. That is safe.
+
+Result:
+
+2”
+
+2”
+
+50” of 3/4”
+
+Start 1
+
+Do this for Unidirectional dirt ejection? Unintentional backfill issues exist, but trenching may punch down the trench enough to work. Key: shallower trenching than max trenching depth
+
+Or this?
+
+D=30” here
+
+48” depth here at meeting point
+
+“Intersection” Length L
+
+Engaged Digger Length L’
+
+L=(1+S)L’*D/D’
+
+D’=additional depth
+
+Calculations: how long must we dig and at what depth if we can dig deeper to account for unintentional backfill? Find L  for a given D’.
+
+Digging from opposite direction
+
+Start 2
+
+Soil that provides unintentional backfill - approximately half the soil within distance L’
+
+Or this? This could allow the unintended backfill from Start 2 to fall into Trench 1, with gradual transition that requires no manual digging.
+
+Start 1
+
+Start 2
+
+Trench 1
+
+Extreme - L=1.4*6*27/7=> At 27” trench and 34” intersection (7” delta) - we need 32’
+
+Botom line: D=34” first pass from pole to house.  is a good depth to have 3” margin of depth
+
+## slide 115
+Power Pole to Meter Base Conduit Installation 2
+
+Steps:
+8. Meter Riser. Cut 46” of 3” Schedule 80 Meter Riser conduit from the bell end (or use coupler if no bell exists). Slip one end inside the 3” Slip Meter Riser, and glue the bell end to the Expander below.
+9. Clamp. Add the 3” conduit clamp 14” below meter base, same height as other clamps.
+10. Fish Tape. Send fish tape through the meter base, ending it at pole end. Leave the fish tape in the meter base enclosure, and put duct tape on other end so end doesn’t get clogged.
+11. Bury everything. Note in case of rain, conduit will float up.
+12. Call power company for inspection.
+13. Final QC: conduit with fish tape, buried, connected to meter base + clamped. Ready for pulling wire through meter base, after ground rods are installed.
+
+8
+
+46” - or length such that Expander is 3” underground.
+
+3” Schedule 80
+Meter Riser
+
+3”
+Slip Meter Riser
+
+Expander
+
+9
+
+Conduit Clamp
+
+10
+
+11
+
+## slide 116
+Power Pole to Meter Base Conduit Installation 1
+
+Steps:
+1. Glue Pipe. Easy to do it on straight ground prior to trenching - and length is easy to obtain as a straight line
+a. Glue 6” stub to last elbow at pole
+b. Glue all straight sections, up to the last full section. Last partial horizontal section is added later.
+c. Glue the expander to the second elbow
+d. Move the pipe out of the way for trenching
+2. Trencher. Min 24” requirement to top of PVC.
+a. From Pole to House - 34” Deep: as far as possible towards expansion coupling of meter base - or Delta=4”. Start 4-6” from pole
+b. From House to Pole - 30”Deep: Start under expansion coupling. Go as far as needed towards pole  so that depth ends up at is a minimum of 27” so we have 24” to top of PVC.
+3. QC - After trenching, verify 27” min everywhere
+4. Drop - the pipe into trench.
+5. QC - after drop, verify 24” everywhere minimum. Bury a small section of conduit towards the pole - so that pipe is immobilized from moving to/away from pole when finishing the house side of conduit.
+6. Final House Elbow Subassembly. Final Stub + Elbow. Measure last segment of horizontal pipe needed before the house; cut, and attach to the existing House Elbow Subassembly. Bell end points away from the house. Cut the non-belled end.
+7. Final conduit connection.  Apply glue and slip the Terminal Conduit Assembly into the long horizontal conduit section. Lift up the horizontal section as needed to fit the elbow section right next to the house.
+
+1a
+
+Unidirectional dirt ejection
+
+40” if ground is 6” below sill plate. Add 6” to make it a total of 46” - 3” for overlap of expander, and 3” for going 3” underground.
+
+3”
+
+3”
+
+3”
+
+2.5”
+
+2.5”-3” expander
+
+2”
+
+2”
+
+50” of 3/4”
+
+2
+
+6” Stub to ground level
+
+1b
+
+House Elbow Subassembly
+
+2.5”-3” expander
+
+1c
+
+3
+
+4
+
+5
+
+6
+
+7
+
+2.5” Pole Elbow Subassembly
+
+2.5” Horizontals
+
+Final House Elbow Subassembly
+
+## slide 117
+2 Meter Riser Design
+
+Notes:
+1. Thread the meter riser, don’t use an expansion coupling
+a. What is the difference between the 2 fittings?
+2. Main panel is mounted first.  Meter base is put into place afterwards.
+3. 2.5” conduit from pole comes after base is mounted
+
+6 ga ground for mains, 4 ga for meter base - 5’ long .
+½” conduit is 4’2” long.
+
+Clamp goes around neck
+
+40” if ground is 6” below sill plate
+
+Point of going to 3”: not easy to find sch 80 2.5” conduit, which is required for meter riser. From here to meter base, use 3”
+
+3”
+
+Go into left hole of meter base
+
+3”
+
+3”
+
+3”
+
+2.5”
+
+2.5”
+
+2.5”
+
+2.5”-3” expander
+
+3/4”
+
+3/4”
+
+4 ga
+5’ long
+
+2”
+
+2”
+
+Ground Conduit Knockout
+
+50” of 3/4”
+
+Check that ¾” allowed,
+As opposed to ½”;
+
+## slide 118
+Expansion Coupling Installation
+Do not use expansion coupling. Use a slip meter riser. The latter is threaded, requires fewer parts.
+
+Notes:
+1. Fit of 2.375 knockout for 2” conduit will be tight
+2. Test it on the box
+
+6 ga ground for mains, 4 ga for meter base - 5’ long .
+½” conduit is 4’2” long.
+
+2.5”.All glued and string passed through.
+
+Think of this as a ‘coupling’ - which it is called that - meaning that both ends are female sockets.
+
+This part is fixed, so the clamp goes on it. Makes sense, as that part is pipe size, not coupler (larger) size
+
+Moving joint is here. 3” pipe is glued at bottom.
+
+Clamp goes around neck
+
+Point of going to 3”: not easy to find sch 80 2.5” conduit, which is required for meter riser.
+
+Clamp goes around neck
+
+See next page
+
+## slide 119
+Wall
+
+Transfer switch
+
+Detail: Mounting Breaker Box on Vinyl
+
+2.5” knockout for 2” conduit
+
+Mounting Block cutout after vinyl is in
+
+Main
+breaker
+panel
+
+Slope down slightly to outside
+
+Sleeve goes through wall, fitting flange goes through oversized hole out on wall
+
+Nipple goes through 2” hole in vinyl
+
+Hole size to outside of sleeve (2.75”)
+
+2/2/4 URD Cable
+
+6 ga to heater
+
+Heavy wood screws, bottom screws ⅔ down the box away from conduit so blocking does not interfere with conduit
+
+Duct seal inside hole
+
+Oversize this hole by 1” over fitting flange to allow for easy tolerancing for the interior beadboard. Transfer switch added after interior painting.
+
+3.5 or 3.75” hole in wall, make sure transfer switch hides entire hole. But the hole in the transfer switch is 2” for fitting nipple.
+
+2.75 OD
+
+Caulk inside for water seal. Vinyl can leak, caulk prevents intrusion inside house
+
+Hole in box is 2” for nipple
+
+¾” knockout hole (1.1”) for water heater wire 2” left of main hole
+
+Make sure we are bottoming out in a way that allows locknut and bushing to fit
+
+Blocking
+
+## slide 120
+Water Service vBOM
+
+OD  pipe
+
+Or
+
+Water Tap
+
+House
+
+## slide 121
+Water Tap to Meter - Copper
+
+1. Can I use ⅞” copper? It is ¾”! ⅞” is OD.  Attractive at $6/ft
+2. K, L, M - k is heaviest by wall thickness. K is ASTM B88 - see sizes. ASTM B280 is refrigeration coil.
+3. Copper plumbing underground
+a. Compression
+b. Flare
+c. Pack
+4. Meter Setter installation:
+a. Gravel on bottom for meter pit, so it doesn’t settle
+b. Connect - insert copper, screw down 1.5 turns, and tighten clamp screw
+5. How a water tap works for PVC pipe:
+a. 4” service saddle
+
+Stabilizer bar for meter setter
+
+Compression joint
+
+Packed joint
+
+$300
+
+## slide 122
+Sewer Build Procedure
+
+Work Planning:
+1. Plan on digging everything, and backfilling after work is done - or even same day
+a. But, only with extensive planning
+2. Sewer and water may need time to install - if renting equipment - take it back and backfill with MicroTrac
+3. Mark and measure required depths for sewer prior to renting equipment
+a. Prepare cleanout prior to backhoe work - cut drain to size, glue the riser, add the 45 degree bend, 90 degree drop
+b. Secure all plumbing fittings
+4. Plan to dig water trench and install water pipe prior to sewer, as it likely needs to go deeper and both are next to each other (can’t dig under cleanout once installed)
+5. Mark water line location and sewer line location
+6. Verify water + sewer connection location
+7. Call and Dump gravel in the correct location
+8. Prepare a depth stick of 8’ for sewer depth
+9. Rent Terex TLB840R 16.4’ dig. 16.8klb, 72 hp, 7.5’ wall dig. $420+8% damage waiver
+Procedure (corresponds to numbers at right):
+1. Dig - 12” bucket  at 4’ deep for water. City line is 4’ deep. Use probe stick to verify location. Go from 2 ways to not block street traffic.
+2. Dig 12” line to sewer at 4’ deep
+a. See Sewer Leveling Technique
+3. Dig electrical
+4. Switch bucket to 2’ and dig  sewer pit. Use depth stick as gauge,  and when close (starting 7’ deep), use 3’ probing rod
+5. Dig 4’x4’ water pit, offset to the side
+Sewer Line Procedure Detail:
+1. Dig 4’ deep starting at house, straight line, so that you end up 3’ deep at the lower spot
+2. Drop the 30” after the cleanout, add 6” for gravel
+3. Dry fit fittings to verify they will work for dig direction
+4. Use plane laser for level. Put it right in the pit and observe on the bucket teet. This would be simpler than getting out to measure with grade stick + detector.
+
+foundation
+
+house
+
+1
+
+2
+
+4
+
+5
+
+Go this direction to not block street traffic
+
+1
+
+2 direction dig: between pole and house
+
+Dig w/ 12” bucket  from house past the sewer
+
+3
+
+gravel
+
+Tight space
+
+Glued pipe
+
+## slide 123
+Water  and Sewer Pits
+
+10’
+
+4’+
+
+7.5’
+
+9’
+
+11’
+
+6” space
+
+4’
+
+42”
+
+4’
+
+4’
+
+Top View of Sewer
+
+10’
+
+sewer
+
+4’
+
+Side View
+
+4’
+
+Blue                     copper
+
+pit
+
+3/4“ above soil level
+
+Gravel
+
+Top View Water Pit
+
+Offset to the side for easy access
+
+4’
+
+4’
+
+6” water main
+
+Top View Water Tap Pit
+
+How to make water connection
+
+## slide 124
+2
+
+1
+
+Sewer Hookup - Gravel Pile Location: 1 or 2?
+
+## slide 125
+Sewer Hookup - Dimensions and Locations
+
+Gravel Pile
+
+4’
+
+Top View of Hole
+
+10’
+
+sewer
+
+10’
+
+1’
+
+5’
+
+9’
+
+Procedure:
+1. Determine location of lines
+a. Shortest distance
+b. Easiest to dig
+2. Determine drop requirement for sewer by measuring elevations
+3. Determine location of gravel pile for best gravel logistics
+a. No interference with digging
+b. Most convenient location for dispersing
+c. Not in the way of other work
+4. Plan direction of soil deposition for easiest backfill
+5.
+
+11’
+
+## slide 126
+Water and Sewer Hookup - Sep 23, 2023
+
+g
+
+Water Line Runs on South Side of Lot
+
+Water line goes to fire hydrant down hill
+
+Water line appears to be 5’ south of the lot boundary
+
+A water valve appears to be located there
+
+By Rhodes Engineering. Rhodes Engineering also has a broad knowledge base in evaluation, rate studies, and permitting and funding
+
+970’
+
+960’
+
+950’
+
+Note elevations are consistent with my data
+
+Verify that yellow is not correct - it should be the blue
+
+Drawings indicate 6” water main
+
+Warning: according to this, there is an unmarked water line to hydrant 5’ south of our parcel. Appears to be going at an angle. Make sure to probe when digging to known water line.
+
+## slide 127
+Power Meter Installation Procedure: Trenching Phase
+
+Procedure:
+1. Prepare Main Panel Submodule
+2. Prepare Meter Base Submodule
+3. Cut and drill all Power Center blocking
+4. Using Tech Drawings:
+a. Install Exterior Blocking for Power Wall
+b. Drill through-hole for main power entrance
+c. Drill out wire holes in Power Center studs
+d. Add interior blocking for Power Wall
+5. Glue full pieces of conduit
+6. Trench
+7. Install Conduit and connect to expansion coupling
+8. Bury trench and bury warning tape 12” min up from line
+9. Thread the pull tape through, cap the pole-end at ground with duct tape.
+
+Install meter base for temp power. Requires: Exterior siding, Blocking, Tech drawing, Preassemblies
+
+## slide 128
+PV
+1. Tin-plated copper is industry standard for pv panel ground lugs with SS set screws
+a. Metal compatibility - tin is between copper (wire) and aluminum frames
+b. Another strategy:  HDG is actually most compatible with Al - Zinc is most compatible of metals (ZA)
+2. PV can be grounded at the service entrance panel using the same ground. Use 6 ga al or 8 ga copper.
+3. Panel frames should be grounded. 10 or 12 ga ok. See video about inverter inducing AC at the panels.
+a. Ground Lugs
+b. SS washers
+c. Al washers
+4. Ground wire with DC lines - same size as the power line ok
+Build Procedure:
+1. Cut 8” wire sections (rod cut in half)
+2. Use deck screw and start screwing in, 2 adjacent panels - top rear face of frame
+3. Wrap wire around deck screw
+
+PV Grounding
+
+Options:
+1. Bar + deck screw, 2 per panel. Al. 90 cents per.
+a. Similar to wire + screws - but connection is better to frames
+b. More drilling required
+c. Harder to do inter-row connection
+d. Efficient wiring. Zero galvanic corrosion.
+2. Wire + screw + washer - 2 per panel. Al.
+a. more parts
+b. Easy to source
+c. Good functionality/ zero galv corrosion
+3. Wire + screw - minimalist version. 2 per panel. 18 cents per panel, total of $11 for entire job.
+a. Cheapest
+b. Easiest to do. Clean with stainless wire brush. Twist wire around screw.
+c. Easy to source, but does need al wire unless we rip into 4/0 or 2 ga aluminum.
+d. Efficient wiring, Zero galvanic corrosion.
+4. Proper ground lugs - $1.4 each + wire
+a. Inefficient wiring. More wire needed - total $50 in wire. Other options are ⅙ the wire
+b. Easy to set wire
+c. More expensive - materials at $90
+
+Buy: 8 ga, 25 cents
+9 ga 33 cents
+12 ga 10 cents
+10 ga 17 cents
+8 ga 9 cents, another. Looks like 350 feet for ⅛” 5 lb of the 16” length, which would be 7 cents per foot. For 27 panels, need 27 feet.
+
+6c
+
+## slide 129
+Uxcell version
+UL Solar 1000V
+
+PV Ground Fault Protection Detail
+
+15A fuse required
+
+Solid (effective) ground
+
+Fuse connects between negative of PV and earth ground
+
+From PV (~30A, 335V)
+
+To ground rod
+(through inverter ground)
+
+63A (45A min)
+
+1A
+
+Indicating
+
+1000V rating on fuse, holder, breaker, 600V Wago
+
+1000V rating on fuse, holder + lightning arrestor, 500V on breaker
+
+## slide 130
+Ground Fault Protection Devices (GFPD) for PV Array
+
+GFPD code for PV: must detect, then Cut power + isolate DC from ground reference (690.41(B))
+About ground fault protection
+Typically, inverters have GPFD built in
+Implementation: connect - of PV through the GFPD to ground. Page 4, Section 6.
+GPFC is a 1A fuse + indicating fuseholder (LED in fuseholder is powered by fault voltage)
+PV says to use 15A fuse
+Seed Eco-Home Design - if we use the design shown here - we follow GFPD code:
+Fuse holder detects fault
+Inverter isolates fault
+Note: Morningstar GFPD functions more like breaker, cutting off DC connection to the inverter altogether
+
+Function: normal conditions - Ground is zero voltage. If one of the power feeds loses insulation and touches the ground, then point G would have non-zero voltage, and current would flow through the fuse (GFPD). Fuse blows, and inverter doesn’t get any voltage: PV circuit is broken:
+
++
+
+-
+
++
+
+-
+
++
+
+-
+
+Or:
+
+Either:
+
+Or:
+
+Short of + to ground
+
+Short of - to ground
+
+This appears to show DC grounding running separate from equipment ground. Is that so?
+
+This says this protection is typically in the inverter (p2, Grounding section). Protection should be a 1A fuse (introduction).
+
+## slide 131
+Transfer Switch (TS) Wiring Detail
+
+53” subpanel ground +20” TS ground to corner = 73” after TS
+30” from main panel to TS. 103” total. Make it 108” (9’)
+
+6/2 to heater. Feed-through.
+
+9’ total of 8 ga ground from main panel to subpanel. Connect at transfer switch ground bar.
+
+7’ of 2/2/4 Al wire going to subpanel
+
+34” of 2/2/4 aluminum wire going from main panel to transfer switch. 3 wires are 34”, ground is longer.
+
+Additional ground bus - grounds the TS
+
+Included neutral bus
+
+10/3 from AC Inverter Disconnect, feed-through to main panel
+
+10/3 Feed from Inverter Output
+
+8 ga ground because we need to protect possible short of 100A  feeder?
+
+## slide 132
+5-7 Power Center Subassemblies: Inverter, AC, DC disconnects
+
+¾”
+
+62” 10/3- goes all way back to main panel + neutral feed-through with Wago 221 for neutral continuation
+
+From main panel feeding through TS, total wire length
+
+13”  to TS
+
+12”
+
+22”
+
+Output into inverter
+
+AC In
+
+AC out
+
+DC in
+
+DC in from back side top mid
+
+DC out to inverter from bottom left
+
+24” - 2 wires. Ground is 24” extension of long wire, no break.
+
+14”
+
+Drill 2 knockouts + 4 mount holes
+
+wiring and routing and blocking for disco2, mains, transfer, subpanel, inverter, meter base, Combiner, PV DC Wall penetration. Then bath fans + Main Stack Vent + Hood Range penetrations. Then Heat Pump Submodules Finalization.
+
+NM or M
+
+NM
+
+NM
+
+NM
+
+For the build, the fitting is mounted on blocking, blocking is recessed so it can hold fitting only around the conduit, such that only threads stick out through beadboard:
+
+Attach wiring to the most difficult-to-open preassemblies to facilitate final assembly.
+
+Feed through transfer switch to AC disconnect for inverter.
+
+Use triple Wago or larger ferrule for 2 wires
+
+15”
+
+24” ext of long THHN.
+
+15” THHN
+
+4.5”
+
+From PV - 2 power + 1 ground continues to inverter
+
+DC Disco
+
+AC Disco
+
+Terminate stranded wire with ferrules
+
+UPDATE TO GFPD
+
+## slide 133
+Power Center Pre-assemblies: DC Disconnect
+
+Notes:
+1. ½” LFMC feeds the box from the back
+a. Challenge: pre-wiring and fitting, such that box is mounted in minutes to a predesigned, pre-blocked, pre-apertured location
+b. Box mounted after beadboard - so build order is blocking/apertures/preassembly/beadboard/box mounting.
+2. Build order
+a. Add blocking - recessed , and a stepped hole, 1.5” for 0.5”, then 1”
+i. Use ½” OSB for the 1.5”, then 2x8 for the 1”
+b. Run conduit (MC) from roof, feed through 1” hole
+c. Terminate and bottom it out in 1.5” hole
+d. Beadboard hole is 2.5” for easy
+e. tolerancing
+f. Terminate with LFMC straight
+
+NM only
+
+Need to add ground fault protection for PV
+
+## slide 134
+Power Center Design + Power Selection
+
+Submodules for Exterior Penetrations:
+1. Power Meter
+2. Power Center
+3. Transfer Switch
+4. AC Inverter Disconnect - is this function not addressed by the transfer switch? Transfer switch is between
+5. DC Inverter Disconnect
+6. Subpanel
+7. PV combiner
+Other:
+1. Heat pump
+2. Heat Pump interior unit
+3. Heat pump disconnect
+4. Water heater
+5. Bath fans
+6. Hood Vent
+7. Main stack vent (not electrical)
+8. 2 exterior outlets
+9. Terrace Light
+10. Front Garage Light
+
+1. Once installed, meter base is always powered
+2. Main panel disconnects service to house, while PV can still provide solar power even if main panel is switched off or grid goes down in the daytime
+3. Transfer switch is used to select between grid and solar
+a. When switched to solar, the inverter and on-demand heater are still powered
+i. Can switch off individual breakers for on-demand heater and inverter
+4. Suggested mode for low hot water demand is to turn off the hot water heater at the water heater or at the breaker.
+5. Under normal operation, inverter should draw no power from the grid if available solar power exceeds power demand
+a. QC: measure standby load, verify if it is zero when loads are less than available solar power
+6. To turn off all power downstream of the PV Combiner and downstream of the meter base, meaning that there are no live wires inside the house:
+a. Switch off power at the main panel
+b. Turn off the PV power at the combiner
+7. PV system has 2 disconnects: at the combiner on the roof with 10A individual breakers, 63A combined breaker, and lightning arrestor;  and at the DC disconnect box next to inverter.
+8. To turn off inverter power generation:
+a. Turn off the AC feed to the inverter
+b. Turn off the DC feed to the inverter
+c. Or turn off the inverter itself via its power switch, which could still produce inverter power if the switch fails. Thus, the safe way to turn off the inverter is to turn off the DC and AC feeds into the inverter.
+9. Lockout is required at subpanel for servicing the on-demand water heater, which is hard-wired
+10. To switch between PV and grid, there is the transfer switch. Note that on PV operation, the inverter may be receiving grid power.
+a. Grid power should be 0 if loads < available solar power. Test this in QC.
+b. Test that if we switch off AC power, how well does the inverter still work? What’s the maximum load that in can handle? Test this in QC.  If sun goes out, does it turn back on automatically, or does it need to be reset?
+11. Note that transfer switch does not have anything to do with AC disconnect for the inverter. The transfer switch controls only the output of the inverter.
+
+PV DC Disconnect to Inverter
+
+AC in Disconnect to Inverter
+
+Hybrid
+Solar Inverter
+
+Transfer Switch
+
+Meter Base
+
+Main Panel
+
+Sub-
+Panel
+
+Make both identical to reduce part count
+
+## slide 135
+3-4: Subpanel + Transfer Switch vBom
+
+¾”
+
+Subpanel consists of 2” clamp connector, breakers, and heavy wood mounting screws (4) or deck screws with washer - no blocking needed as we are going into 1-⅜” total of material (beadboard, drywall, OSB)
+
+NM or M
+
+NM
+
+NM
+
+NM
+
+2” to inside
+
+Water Heater
+20A (GFCI at outlet)
+
+Kitchen Lights
+15A AFCI
+
+12/3
+
+Bathrooms
+20A
+
+12/2
+
+Washer
+20A AFCI
+
+12/3
+
+Dishwasher
+20A AFCI
+
+Heat Pump
+30A
+
+10/2
+
+Bedrooms
+20A AFCI
+
+12/2
+
+Living
+20A AFCI
+
+Kitchen SA 1
+20A AFCI
+
+12/3
+
+Refrigerator
+15A AFCI  (GFCI at outlet)
+
+12/2
+
+Freezer
+15A AFCI
+
+14/3
+
+Induction Cooktop
+30A
+
+10/3
+
+12/2
+
+Heater 2 6/2
+
+standard
+
+Kitchen SA 2
+20A AFCI
+
+Garage
+20A
+
+wiring and routing and blocking for Combiner, PV DC Wall penetration. Then bath fans + Main Stack Vent + Hood Range penetrations. Then Heat Pump Submodules Finalization.
+
+Component vBOM - CAD/Design - Routing - Subassembly vBOM - Build Cheatsheet
+
+Transfer Switch
+
+2.5” hole for 2” knockout
+
+7/8” hole for 1/2” knockout
+to AC disconnect
+
+1.75” hole for 1.25” knockout to subpanel
+
+1-1/8” hole for 3/4” knockout - 6/2 to heater
+
+Subpanel
+
+Use template, screws are mounted then unit is hung. Run 6/2 through wall hole to heater clamp, no other conduit or clamp needed
+
+To transfer switch
+
+Feeder
+7’
+
+Subpanel
+
+¾ of top circle = 14”
+
+14”+22”+18”=54”
+ to corner
+
+29” to corner
+
+6’11” total - make it 7’
+
+33”
+
+Feeder
+6’11”
+
+1.25”
+
+1.25”
+
+7/8” hole for 1/2” knockout
+for PV AC input.
+
+## slide 136
+2 Pole AC Disconnect Wiring - the Neutral Feeds Through
+
+6” 10/3- goes all way back to main panel
+
+AC out
+
+2-pole 240. What about a 120/240 disconnect for 4-wire inverter? Just run neutral straight through the disconnect:
+
+Design Pattern: For 2-lug disconnects - route the neutral as feed-through,
+Do not bond ground and neutral except for main panel.
+If box is not metallic, don’t need to ground the box.
+Use the ground bar connection to ground whateve is upstream and  the metal enclosure
+If ground bar does not exist on a box, and box is metal - need to add a ground to ground the box.  Otherwise, don’t need to add a ground bar and can use the ground wire from upstream as a pass-through wire
+
+Neutral can feed through. It is isolated from ground if this is not the main breaker panel. Box itself must be grounded.
+
+## slide 137
+Notes:
+1. First means of disconnect bonds the ground to neutral.
+
+
+
+
+
+
+
+
+
+
+
+2. Need to separate into 2 systems in order to analize correctly:
+
+Grounding Wires : Add a Ground Bar. Point: all metal equipment should be grounded so if there is a short the breaker trips, and equipment does not  become energized
+
+house
+
+house
+
+3 wire
+
+4 wire
+
+3 wire
+
+4 wire
+
+4 wire
+
+house
+
+3 wire
+
+4 wire
+
+4 wire (heater is 2 hots + ground)
+
+house
+
+4 wire
+
+4 wire
+
+4 wire
+
+Main breaker panel: First disconnect for grid. Needs ground rod. Any device following the main breaker is either a load or a subpanel. Bonding occurs at this panel to allow all faults to run through the neutral wire.
+
+Transfer Switch (TS): First disconnect for PV. Needs equipment ground. Can use ground rod at main breaker panel. Needs dedicated neutral path to TS  so that breaker can trip. Thus, need to add ground lug here, separate from neutral.  Ground wire uses the main breaker panel ground rod.
+
+ground
+
+ground
+
+Need to attach ground wire
+
+Grounding: what if box doesn’t have ground bar mount holes?
+
+## slide 138
+14” - DC Disconnect to Inverter
+
+AC out
+
+NM or M
+
+NM
+
+NM
+
+NM
+
+Inverter Conduit Lengths
+
+13” AC Disconnect to TS
+
+12” AC Disconnect to Inverter
+
+## slide 139
+Routing Option: Exposed
+
+In
+
+out
+
+In
+
+Wiring shown is exposed and routed through LFMC, rest is inside walls. Knockouts drilled in top of transfer switch.
+
+Routing Option: Semi-Exposed
+
+In
+
+out
+
+In
+
+Cleaner. Side knockouts drilled in inverter. However, does not allow as easy tolerancing
+as the exposed option.
+
+No inverter knockout drilling required.
+
+Inverter knockout drilling required.
+
+Routing Option: Hidden
+
+No visible conduit. Can drill on back of disconnects, inverter, transfer switch, and would need corresponding holes in beadboard.  Too much effort for nominal gain, and harder to service with hidden wiring.
+
+## slide 140
+Inverter Wiring
+
+Inverter Manual
+
+## slide 141
+Wire Routing
+Routing-> Build Cheatsheet
+
+Inverter AC in - from mains breaker to transfer switch out the top of transfer switch
+
+DC in
+
+100A to Subpanel
+
+AC out
+
+Water Heater - from heater through walls to transfer switch through ¾” knockout to main breaker panel. It just passes through the transfer switch
+
+Subpanel
+
+PV
+
+To inverter through top
+
+To water heater
+
+Water heater prewire
+
+Leave water heater 6/2 coil in Module 67. Thread it from inside the house when installing. Leave ____ 6/2 sticking out from ¾” rear knockout.
+
+240V power line from grid
+
+## slide 142
+vBOM - 2 Breaker Boxes To Water Heaters - CAD
+
+1. Prepare each item before installation
+a. Fittings, weres
+b. CAD for penetration and blocking location
+c. Define boundary
+2. Next - expansion tank integration
+
+3
+
+Uses 2” adapter to transfer switch (TS), then ¾” push-in adapter out of the TS
+
+Junction box to LFNC ¾” goes through wall
+
+6/2
+
+¾” LFNC
+
+Comes with cord
+
+Cold inlet for Marey is on the right, in our case that inlet is hot water. Real hot goes into wall. Real cold for Bosch goes into wall.
+
+IN
+
+OUT
+
+System Cold In
+
+System Hot Out
+
+Pipe hole in cabinet floor allows rapid installation of connecting pipe
+
+E
+
+Wire hole through wall allows simple wiring using built-in junction box of the heater
+
+Not needed as we can go directly through wall into heater junction clamp
+
+Subpanel
+
+Main panel
+
+Controversy: installation manual says explicitly, 6/2 wire and 70A breaker.
+
+3/4”
+
+3/4”
+
+3/4”
+
+1/2”
+
+3/4”
+
+## slide 143
+vBOM - Transfer Switch to Subpanel + Heater + AC Disconnect
+
+1. 1.25” LFNC
+
+4
+
+To main panel
+
+To heater
+
+subpanel
+
+2/2/4 100A
++6 ground
+or
+
+To AC Disconnect
+
+Existing knockout for subpanel feed
+
+## slide 144
+Electrical Integration vBOMs
+
+1. Prepare each item before installation
+a. Fittings, weres
+b. CAD for penetration and blocking location
+c. Define boundary
+
+=
+
+1
+
+3
+
+2
+
+4

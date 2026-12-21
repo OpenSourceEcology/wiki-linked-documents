@@ -1,0 +1,34 @@
+Title: Display Scripts
+Source: https://docs.google.com/presentation/d/19xlMxdXZRqFtAtuCrpjEe2F_yG4035BCniAY-mf16xE
+Linked from: https://wiki.opensourceecology.org/wiki/Display_Scripts
+
+Display Scripts
+Concept
+Content is separated from display in OSE’s work. All of OSE’s development work is found in a database. That database consists of number of Google Spreadsheets - about a dozen or so for each machine, depending on the number of modules that each machine contains. By using simple scripts that convert the database to display contenet - we can generate embed codes that display required information in any way desired. This can be done on per spreadsheet basis, or numerous spreadsheets can be parsed. A measure of artificial artificial intelligence is introduced in the displaying of information when deliberate formatting of Development Spreadsheet items is used. The beauty of this is that  a large database can contain sufficient information to allow for the display of any type of content - from a Design Sprint Invitation, to a Review Platform, to a Business Process Management-like function, to an Event Announcement, to automatic documentation generatation, etc. The script can be enhanced if APIs for other software are available, to automate the use of many types of tools within an auto-generated Embed code. This can put advanced display capaicity within the hands of non-technical people.
+
+Example
+Embed, Image, graphic, 3D asset, text, video etc
+Text
+Embed, Image, graphic, 3D asset, text, video etc
+Text
+Embed, Image, graphic, 3D asset, text, video etc
+Text
+Embed, Image, graphic, 3D asset, text, video etc
+Text
+Embedded Wepgage Template - into Wiki, WordPress, etc.
+Sample page that shows this
+Process Requirement (v1):
+Fill out a Google Form for the info needed to be displayed.
+Form requests URL of the Development Spreadsheet
+Form asks for which items to display
+Script parses Google Form at the given URL, and generates embed code, based on Development Template
+Assets within the Dev Spreadsheet links have to be formatted a certain way, though parsing may inject artificial intelligence
+Using State of Completion in Spreadsheet, a Burndown can be generated (parsing something over time) for a given module
+
+
+...
+As many items as needed 
+script generates an 
+embed code for this
+display of info:
+Sample Development Spreadsheet

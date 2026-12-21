@@ -1,0 +1,24 @@
+Title: Contoller Review
+Source: https://docs.google.com/presentation/d/14XogDixPxrpIt7y3WpsPIIN790bmijr4GTAwVM3JPxQ
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Controller_Module_-_Review
+
+CEB Press Controller Issues - 2014 Tests
+Notches needed to be cut in cover for cover to open - there is a piece below that is in the way
+All 4 closing latches had to be cut down so that the latches could be inserted sufficiently far into the tabs that the screw holes could line up so screw could go in
+Screw Hole
+Screw Hole
+Top Cover
+Front of Box
+This controller was used to produce the bricks for MicroHouse 3 and 4 in late 2014. See CEB Documentation. 
+
+Controller Issues
+Screws for mounting the controller board are sticking up above surface of box and are in the way of the 4th latch. The box as shown was used without 4th latch, which cannot be inserted because of the screw heads.
+Back of Box
+Bottom of Box
+Bottom of box has no cover. Is that acceptable - say for water getting in from the bottom in strong winds and rain, or do we assume such conditions will not be present? Maybe pot the board to make it waterproof?
+The edge of the hole for the control panel wires lines up vertically with the controller board. Thus, it’s possible for a drip of water to fall right on the controller board.
+
+Other Issues
+It seems a good solution is to make the board with 10 solenoid spaces - leaving a 2x redundancy in case any MOSFET burns out (5 solenoids are needed) - and provide larger spacing around the MOSFETs/LEDs/resistors.
+The wiring around the MOSFETs, LEDs, and accompanying resistors is tight. Inexperienced board assemblers got solder to short circuit between wires. The spacing there should be relaxed to prevent solder bridges when amateurs build the controller board. 
+Also, there are 2 jumpers on the board. It appears we can get rid fo one by connecting the trace on the board itself?

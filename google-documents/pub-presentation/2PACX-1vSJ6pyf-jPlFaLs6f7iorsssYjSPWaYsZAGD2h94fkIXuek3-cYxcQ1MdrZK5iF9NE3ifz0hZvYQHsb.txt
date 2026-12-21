@@ -1,0 +1,70 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSJ6pyf-jPlFaLs6f7iorsssYjSPWaYsZAGD2h94fkIXuek3-cYxcQ1MdrZK5iF9NE3ifz0hZvYQHsb/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_6-2-26
+
+## slide 1
+Iconic CAD Progress Update 6/2/26
+
+GitLab Repo GitHub Repo
+
+TLDR Today was about deep technical work, not new features. A full audit of the project was ran, fixed a bug that quietly broke the main design-to-CAD workflow, and added automated tests. Also added progress update markdown logs into the repository itself.
+
+## slide 2
+Where we started off today
+
+After yesterday's update the repo is feature-rich but has never been hardened for outside eyes. Documentation is also lacking but could prove to be genuinely significantly useful for new contributors.
+Goals:
+Run a deep audit on the entire repository
+Harden documentation practices
+Back-document previous day’s work
+General housekeeping
+
+## slide 3
+AI Deep Audit
+
+Ran a deep, whole-repo audit using a second AI agent. This agent was directioned specifically to test if a stranger can understand, trust, run, and contribute to our repository. A massive prompt was created using the original AI agent. Read more about this behavior here.
+From this specific audit two findings were critical. The primary feature of being able to export a FreeCAD file from browser wasn’t proven through tests + the documented workflow crashed on the steps in the README.
+
+## slide 4
+Fixed broken run path
+
+The flagship workflow was secretly broken. The web UI exports the new entities schema but the compiler still reads from the old data model. The compiler now accepts both the new entities schema and the legacy modules shape. If a layout is empty it exits with a clear message instead of a traceback.
+Result: clone and run produces a proper FreeCAD file again.
+
+## slide 5
+Backed the browser-export claims with real tests
+
+Previous day’s work had claimed the browser CAD export was equivalent to the python compiler. This is true, but there was nothing behind it in the repo.
+The pure functions for the browser export have been updated to be unit-testable without a FreeCAD install.
+Then, created a node parity harness (at tests/parity.mjs) that checks browser output against golden data per blocking type. Also added a python unit test for framing math & a CI that runs both on every push to the repository.
+Result: headline feature is fully tested and run-able on any machine. New commits are automatically ran through the test making new contributions streamlined.
+
+## slide 6
+Single sourced the wall specs
+
+The browser export hand copied wall specs out of wall_instances.yaml. If you edit the YAML the browser export silently drifts from spec.
+Now, specs.json is generated from the YAML by scripts/gen_specs.py and the browser loads it at export time. CI fails if the two fall out of sync.
+
+## slide 7
+Reproducibility + Docs
+
+Pinned dependences and documented the full toolchain
+Synced the README with recent commits
+Added docs/layout_schema.md documenting the JSON contract the compilers consume + docs/aperture_framing_reference.md as a reference for window/door modules
+Left behind docs/adding_modules.md
+Baked previous progress updates into the repo for reference of AI agents + setup plan for future logs to be added
+
+## slide 8
+Where it stands + next steps
+
+Cleared up a few critical failures + added some serious documentation today.
+Still on the horizon:
+OSB notching + corner stud for drywall nailing (carried from 3/26)
+Usage demo video w/ voiceover + onboarding tips
+Default AGENTS.MD for canonical AI operation
+Re-create CONTRIBUTING.MD with contribution plan in mind
+Parameterize precut studs
+EZ-Add new modules to browser freecad export
+IFC4 exports? Exists as python tool, browser side is maybe
+Discuss future design steps here
+Discuss broader todo here.

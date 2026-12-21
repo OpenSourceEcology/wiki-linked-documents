@@ -1,0 +1,88 @@
+Title: D3D Integration
+Source: https://docs.google.com/presentation/d/1ZYJHUSiUDHIViehMUrEEtpcaxTkAeORrobh_BeK86M8
+Linked from: https://wiki.opensourceecology.org/wiki/D3D; https://wiki.opensourceecology.org/wiki/D3D_BOM_August_2017; https://wiki.opensourceecology.org/wiki/D3D_Integration; https://wiki.opensourceecology.org/wiki/D3D_Integration/fr; https://wiki.opensourceecology.org/wiki/D3D/fr
+
+CAD Work Breakdown
+Divide work between Emmanouil, Brian, and Cedric. There are 13 items here. Each should  be a separate file. After all files are drawn up, a separate final assembly document should be created. The image below is not accurate, but can be used to note the 13  items needed. Please upload a files here so everyone sees the status and others can join.
+4
+Overall Assembly File
+D3D Right Y Axis 
+2
+See note below:D3D Left Y Axis
+D3D X Axis
+1
+3
+D3D Extruder Only
+5
+D3D Z Axis
+6
+D3D Heated Bed
+7
+D3D Frame Single Piece 16 Inch
+8
+D3D Complete Frame 16 Inch
+9
+D3D Extruder With Mount
+10
+D3D Right Y Axis Simple
+11
+D3D Left Y Axis Simple
+12
+D3D X Axis S imple
+13
+D3D Z Axis Simple 
+Note: Simple means that no bolts are included, otherwise, bolts are included (they take time and memory)
+BH
+CL
+EK
+EK
+CL
+EK
+CL
+EK
+EK
+
+
+
+Build
+X axis. Idler - need to resolve 6mmx12mm bearing source
+Include extruder on magnetic mount, with z probe.
+
+
+
+Additional Parts
+Prusa i3 Cloning Video + BOM
+D3D Selection
+Note these come in different detection distances: 2mm, 4mm, etc.
+Ones without circuit are not found on Amazon Prime.
+D3D Selection
+Note Original Prusa Z Probe wiring
+
+Auto Bed Leveling Probe
+Instructables
+Tom’s Guide
+
+Frame and Fitting the 3D Printed Pieces
+Idler Side
+
+Motor  Side
+
+Carriage Side
+
+Make the magnet hole locations on idler and motor side such that they can attach to the 2” width of the frame
+
+Maybe remove this magnet hole left
+Maybe leave 
+This, but it won’t
+Work with 2” 
+Frame width.
+No other option
+Exists, but 6 
+Magnets are
+enough.
+You mean to move it left?Same with the bottom hole?
+
+D3D Geometry - XYYZ Configuration
+Make this in FreeCAD
+
+Make this in FreeCAD

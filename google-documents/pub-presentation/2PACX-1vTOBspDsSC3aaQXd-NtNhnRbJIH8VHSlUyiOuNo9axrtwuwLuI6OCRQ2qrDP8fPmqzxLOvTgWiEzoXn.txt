@@ -1,0 +1,356 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTOBspDsSC3aaQXd-NtNhnRbJIH8VHSlUyiOuNo9axrtwuwLuI6OCRQ2qrDP8fPmqzxLOvTgWiEzoXn/pub
+Linked from: https://wiki.opensourceecology.org/wiki/MIT_Master_Machine_Builder_Presentation
+
+## slide 1
+[notes]
+You can see my TED Talk from 2011, just google Global Village Construction Set TED Talk https://wiki.opensourceecology.org/wiki/TED_Talk
+
+## slide 2
+TOC
+Share both examples of machines you've made, and how you make them -- design tools, structural systems, actuators, control architecture. group developing a number of interesting options for each of those we can share.
+
+Spring machine-building class: https://fab.cba.mit.edu/classes/865.21/
+
+Overarching: Philosophy to Principles to Practice to Transformation
+Philosophy
+Solving pressing world issues
+Principles
+Collaborative design for a transparent and inclusive economy of abundance
+Practice
+Public engineering of systems: when we design, we don’t do design, we do design guides for sake of large-scale collaboration
+
+## slide 3
+Systems Overview
+
+Software
+FreeCAD + Design Workbenches, KiCad, Blender, Sweet Home 3D
+Arduino Environment, Cura, G-code export
+Design
+Module-based design for technological time-binding with Extreme Manufacturing participation
+Mechanical
+Grid beam with 4x4”, ½” wall steel - up to bulldozers
+Universal Frame
+Universal Rotor - 10 examples
+Power Cubes - 4 visions -  Basic, Mother, Micro, Solar
+Hydraulic actuators for heavy D - 20 hp for $188
+3D Printed belts - transmission, balers, etc.
+3D Printing WAAM - tractor parts.
+Rubber/plastic/metal composites
+Controls
+Universal Controller - 3D printing, circuit mill
+Augemented Unviversal Controller with external drivers
+Power Electronic
+200kW scale
+Universal Power Supply - basic diagram
+Detailed diagram - inverter, high F, solid state transformers, induction furnace
+Living Machines
+Aquaponics
+Integrated polyculture with swarm breeding
+Integrated Landscaping
+Closed loop water systems
+Living walls, roofs
+Closed Loop Cycles
+Metal, plastic, and rock into the shredder.
+
+## slide 4
+Builds
+
+Tractors
+Heavy fab - ironworker
+Houses
+Aquaponics
+CNC machines
+Printers
+CNC torch
+
+## slide 5
+Design Tools
+
+Construction Sets -50-500
+Pattern Language
+Open Source software toolchain
+FreeCAD, LibreCAD, KiCad, OpenSCAD, OpenCarve
+FEA
+3D print files, CNC torch files, Circuit Mill
+SweetHome 3D/Blender
+Coriolis for Microchips
+http://coriolis.lip6.fr/
+130k gates, 180nm, ASIC 2000 tech
+Parametric Generators
+FreeCAD workbenches - 3D Printer
+Screws/stairs/sprockets/gears
+belts/pulleys
+
+Automated BOM Generator
+Part Libraries
+Tractor
+Unviersal Axis - 5/16”, 1”, 2”, 3”
+Hydraulics
+Biodigester
+Online Calculators
+Lumber Cut List
+Nesting Software for CNC
+You name it: gravel,  volume
+
+## slide 6
+[notes]
+We design and build open source industrial machines, and publish the plans on the internet for free. https://www.opensourceecology.org/ We are working on all the critical machines that are used to build infrastructures and produce things, so that a civilization with modern comforts could be built. It is everything from a tractor, to a bread oven, to a circuit maker.
+
+## slide 7
+[notes]
+We use a construction set throughout. We have the tractor construction set, CNC machine construction set, and power electronics construction set - not only mechanical items lend themselves to this - it’s a universal approach.   https://wiki.opensourceecology.org/wiki/Construction_Sets
+
+## slide 8
+Pattern Language Icons Provide Graphical Representation of Technology - The 500
+
+[notes]
+We use a construction set throughout. We have the tractor construction set, CNC machine construction set, and power electronics construction set - not only mechanical items lend themselves to this - it’s a universal approach.   https://wiki.opensourceecology.org/wiki/Construction_Sets
+
+## slide 9
+Design Tools
+
+Software
+FreeCAD + Design Workbenches, KiCad, Blender, Sweet Home 3D
+Arduino Environment, Cura, G-code export
+Kdenlive, OBS
+
+## slide 10
+[notes]
+- so you can build a heavy duty CNC machine. https://wiki.opensourceecology.org/wiki/2%22_Universal_Axis
+
+## slide 11
+[notes]
+- so you can build a heavy duty CNC machine. https://wiki.opensourceecology.org/wiki/2%22_Universal_Axis
+
+## slide 12
+[notes]
+- so you can build a heavy duty CNC machine. https://wiki.opensourceecology.org/wiki/2%22_Universal_Axis
+
+## slide 13
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+We also use interchangeable power units, so we that we can run a tractor on one-10 of them. So far we only did 3. https://wiki.opensourceecology.org/wiki/Power_Cube
+
+## slide 14
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+We also use interchangeable power units, so we that we can run a tractor on one-10 of them. So far we only did 3. https://wiki.opensourceecology.org/wiki/Power_Cube
+
+## slide 15
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+But it can also be enlarged, to larger rod side - such as starting from the original 8 mm axis and going to 25 mm
+
+## slide 16
+[notes]
+Even up to much lareger Universal Axes with large rods - 2” or 50 mm
+
+## slide 17
+2”
+
+50 mm
+
+[notes]
+Even up to much lareger Universal Axes with large rods - 2” or 50 mm
+
+## slide 18
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+We also use interchangeable power units, so we that we can run a tractor on one-10 of them. So far we only did 3. https://wiki.opensourceecology.org/wiki/Power_Cube
+
+## slide 19
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 20
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you can see here is an emergence of a modular product ecology. We started with 3D printers, we 3D printed parts for the larger Universal axis, and ended up with the CNC Torch Table. Now the CNC torch table cuts flat sheets of steel, so we can make things like our tractor
+
+## slide 21
+[notes]
+So if you look at the tractor, you see the modular frames, 3 power cubes that can be used elsewhere, and Universal Rotors - circled - where in one case it can function as a wheel drive and in the other it drives the trencher.
+
+## slide 22
+[notes]
+It’s also worth noting that the one of the same power cubes - can be used in our microtractor.
+
+## slide 23
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 24
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 25
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 26
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 27
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 28
+[notes]
+We build in a modular way. This picture shows the Universal axis module - a universal CNC axis - https://wiki.opensourceecology.org/wiki/Universal_CNC_Axis -  with 10 micron step resolution - that is a building block of any CNC system. For example, the 3D printers above, D3D Pro - https://wiki.opensourceecology.org/wiki/D3D_Pro - and D3D Universal - are built from this axis.
+
+## slide 29
+[notes]
+Or compressed earth brick press
+
+## slide 30
+[notes]
+Or compressed earth brick press
+
+## slide 31
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+Or a 1 cubic meter 3D printer.
+
+## slide 32
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+Or a 1 cubic meter 3D printer.
+
+## slide 33
+[notes]
+Or compressed earth brick press
+
+## slide 34
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 35
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 36
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+Hello
+
+[notes]
+What you see here is a bunch of product ecologies where machines make other machines, and then recycle themselves to keep the loop going. Now instead of melting things down, it takes less energy to reuse things. That’s why we focus on modular design. In our system, we  use modular structural tubing and interchangeable parts such as the Universal Rotor. . https://wiki.opensourceecology.org/wiki/Universal_Rotor, which can be thought of as a heavy duty version of the Universal Axis for motion.
+
+## slide 37
+Devices
+Negative Pressure Rooms
+Non-Contact Thermomete
+
+[notes]
+So we can build a house with industrial efficiency - 5 days with a team of 50 people. https://wiki.opensourceecology.org/wiki/Seed_Eco-Home
+
+## slide 38
+[notes]
+Or  an aquaponic greenhouse.
+
+## slide 39
+Product Ecology
+
+[notes]
+We build all of this in our open source microfactory. For example, this was a build of the brick press for building houses.  So let’s taka a look at the basic product ecology. 3D printers make torch tables make brick presses and tractors. https://wiki.opensourceecology.org/wiki/Product_Ecologies
+
+## slide 40
+From Scrap to Virgin Metal and Plastic
+
+[notes]
+So here we add the next level of complexity, where we shred used tractors, cars, and other objects, and then we extract metal, which we can melt in an induction furnace, then roll into virgin steel, and CNC machine into products such as more tractor bodies, hydraulic motors, and engines. For the plastic, we can recycle that through the plastic extruder, to make 3D printing filament, and then start 3D printing plastic parts, car tires, and rubber tracks for more tractors.
+
+## slide 41
+[notes]
+We have covered metals and plastic, but we still need to cover rocks, plants, soil, and water, and there we have almost all of civilization’s infrastructure. You can turn soil into building blocks with the compressed earth block press, you can make cement blocks by burning limestone in a lime burner, you can turn straw into fuel pelltets and insulation, and you can turn trees to lumber, and if you want to go further, take trees and turn them to bioplastic and 3D printed glazing. https://wiki.opensourceecology.org/wiki/Materials_Production_Facility
+
+## slide 42
+[notes]
+For us, we envision a 40 acre facility, our site, where we have a microfactory that can make solar panels from sand (silicon), and go all the way up to extraction of aluminum from clay. So that clay is used for our CEB block, for clay 3D printing and ceramics, and for aluminum.

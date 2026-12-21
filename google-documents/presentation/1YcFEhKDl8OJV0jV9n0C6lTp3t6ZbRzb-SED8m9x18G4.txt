@@ -1,0 +1,84 @@
+Title: ai
+Source: https://docs.google.com/presentation/d/1YcFEhKDl8OJV0jV9n0C6lTp3t6ZbRzb-SED8m9x18G4
+Linked from: https://wiki.opensourceecology.org/wiki/Andreas_Log
+
+Frameworks and tools
+
+Tools and it’s learnings	
+Jupyter notebook - introduction 7 min, IDE
+Python
+pandas & numpy, Theano
+sklearn: preprocessing MinMaxcaler fit_transform, transform; model_selection train_test_split
+metrics: confusion_matrix, classification_report, 
+Tensorflow: estimator inputs, DNNClassifier; feature_column;   train GradientDescentOptimizer
+placeholder: placeholder(.tf.float32,shape=[None,num_feat])
+activation functions: relu
+layers: fully_connected
+loss function: losses.softmax_cross_entropy
+optimizer: train AdamOptimizer minimize;
+initialize: global_variables_initializer();
+leaky relu? sigmoid(logits)? activvation=tf.nn.tanh? “tf.variable_scope ‘gen’ vs ‘dis’ , reuse=reuse”?
+Keras: models; layers dense; losses, optimizers, metrics; compile
+Tensorflow Lite (android, iOS,embedded)
+Tensorflow serving (model as RESTful API) <- I like this . ai-aaS PCaaS
+OpenAI
+Networks: Reinforcement, 
+
+deploying ai
+cloud &/or data architect*
+App designer
+ai-rchitect**
+product & partner ecosystem - sales - negotiations
+*Cloud architect = cloud engineer + cloud architect + cloud security
+data architect = data integration, processing and handling
+aii-rchitect = deploying etc
+
+Deployment & Integration
+
+
+Architectures
+
+Reinforcement learning
+
+Recurrent Neural Network - RNN
+
+GAN - Generative adversarial network
+Generator
+Discriminator
+
+Autoencoder
+
+NLP - Natural Language Procesing
+Word2Vec
+Spacy
+vocablary matching
+tokenization
+visualize POS and NER
+NLTK
+sentiment analysis
+Sckik
+Non-negative matrix factorization
+Latent Dirichlet Allocation
+Topic modelling
+Python for text files, regular expressions for pattern searching in text
+
+Stemming & lemmatization
+part of speech tagging
+named entity recognition
+
+Computer vision
+YOLO
+pre-trained models
+VGG, ResNet, Inception, MobileNet
+
+Concepts
+
+
+Components
+
+Transfer learning
+2 approaches
+
+Convolutional Neural Network - CNN
+
+is there any unlimited type?

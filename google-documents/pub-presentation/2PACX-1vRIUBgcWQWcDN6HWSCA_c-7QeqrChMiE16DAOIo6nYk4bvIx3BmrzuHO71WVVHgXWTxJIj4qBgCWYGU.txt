@@ -1,0 +1,58 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRIUBgcWQWcDN6HWSCA_c-7QeqrChMiE16DAOIo6nYk4bvIx3BmrzuHO71WVVHgXWTxJIj4qBgCWYGU/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Battery_Management
+
+## slide 1
+Battery Management
+
+## slide 2
+Broad Research on BMS types and applications are needed. Different types and subtypes of cell chemistries are also useful to understand given the need to adopt ideal tech for maximizing good ecology.
+
+Most battery powered devices (like smart phones & cordless power tools), currently encourage rapid breakdown and recycling of cells and packs by favoring performance over longevity. Laptops added capabilities to stop overcharging the battery while plugged in for long periods years ago, but smart phones only have some power management and serious control is only possible to users via hacks. https://www.youtube.com/watch?v=fLCiuItRMyI
+
+So far for most systems extended life is only obtained slowly through chemistry improvements. However, with high enough densities existing already for most applications a lot of longevity could be obtained by using more advanced management. Keeping most chemistries between a narrower range of charging (maybe 25%-85%) cell life can be extended significantly versus full cycling frequently. This is reasonable in most applications although for some like the construction tool industry it may still be a challenge to change attitudes, which is more a symptom of that industry.
+
+More efficient balancing systems can also extend cell and pack life for relevant chemistries. Many cheap balancers just waste energy through resistors because networking cells together is harder.
+
+In general adding more integrated electronics saves long term assuming it doesn’t have bugs and fails gracefully in the end. More electronic safety and quality control makes it easy for end users to choose long life systems that they can maintain and recycle later easier.
+
+The electronics while expensive are typically the smaller costs in a system. If they are designed well they prevent failure and damage to other parts of the system and increase the longevity of cells and other connected devices.
+
+Arduino’s are not necessarily ideal for small internal BMS, but are more useful as the central controller with the smaller BMS devices networked to them and for user interfaces, IoT, and more advanced software control capabilities.
+
+General Concepts
+
+## slide 3
+Design Quality Factors
+
+https://en.wikipedia.org/wiki/Product_binning and volume production and supply chains have significant impacts on electrical systems. Common parts affected include battery cells (automated impedance matching), electronic components like MOSFETS, and magnets.
+
+Using more advanced electronics and BMS makes it easier to use cheaper off the shelf cells while still maintaining safety and longevity.
+
+Curves of cell operation are important and not just charts of static values.
+
+## slide 4
+BMS Research Links
+
+What is a Battery Management System / BMS? Good Explanations including of options for big and small systems.
+https://www.youtube.com/watch?v=MZyY1dpka7c
+
+Battery Management System. What is a BMS really doing? Explains difference in BMS and balancing. Demo’s how a basic BMS works with voltages using a PSU in place of a cell.
+https://www.youtube.com/watch?v=OG-UUXEOZ8E
+
+Visuals only of construction of simple BMS on perfboard. With hand drawn diagrams. Not the cleanest methods.
+https://www.youtube.com/watch?v=twDM_D8j21E
+
+http://scienceenvy.com/open-bms/
+
+https://github.com/Teslafly/OpenBMS
+
+https://forum.arduino.cc/index.php?topic=522501.0
+
+https://community.openenergymonitor.org/t/diy-lithium-battery-balancer-and-monitoring-bms/5594
+
+https://forum.arduino.cc/index.php?topic=487113.0
+
+https://youtu.be/5IPnQieycyA Battery pack build suggested by Gunther
+
+https://youtu.be/im4ggvoni5M Building a 48v LiFePO4 Battery w/ $72 Bluetooth BMS (low temp cut-off!)

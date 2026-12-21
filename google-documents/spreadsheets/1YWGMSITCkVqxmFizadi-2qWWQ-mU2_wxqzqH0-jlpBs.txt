@@ -1,0 +1,224 @@
+Title: Braced Wall Calculations
+Source: https://docs.google.com/spreadsheets/d/1YWGMSITCkVqxmFizadi-2qWWQ-mU2_wxqzqH0-jlpBs
+Linked from: https://wiki.opensourceecology.org/wiki/Seed_Home_2_Calculations
+
+## sheet: First Floor - West Wall (BWL A)
+Wall Length	28.0
+Distance to Parallel Braced Wall	12.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per distance to parallel braced wall line)	0.25
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	3
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	3
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	2.55
+Wall Height = 10 ft	1.0	2.55
+Number of Braced Wall Lines in Plan: 3	1.3	3.315
+Interior gypsum board omitted from inside face of BWP	1.0	3.315
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: First Floor - Middle Wall (BWL 
+Wall Length	28.0
+Distance to Parallel Braced Wall	24.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.25
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	6
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	6
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	5.1
+Wall Height = 10 ft	1.0	5.1
+Number of Braced Wall Lines in Plan: 3	1.3	6.63
+Interior gypsum board omitted from inside face of BWP	1.0	6.63
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: First Floor - East Wall (BWL C)
+Wall Length	16.0
+Distance to Parallel Braced Wall	32.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.25
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines less than 16 ft	1 x 48" or 2 less than 48"
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	8
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	8
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	6.8
+Wall Height = 10 ft	1.0	6.8
+Number of Braced Wall Lines in Plan: 3	1.3	8.84
+Interior gypsum board omitted from inside face of BWP	1.0	8.84
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: First Floor - Utility North Wal
+Wall Length	48.0
+Distance to Parallel Braced Wall	12.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.25
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines under 16 ft	1.0
+BWP Location
+Within 10 ft of each end of the BW line
+No more than 20 ft between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	3
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	3
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	2.55
+Wall Height = 10 ft	1.0	2.55
+Number of Braced Wall Lines in Plan: 3	1.3	3.315
+Interior gypsum board omitted from inside face of BWP	1.0	3.315
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: First Floor - North Wall (BWL 2
+Wall Length	48.0
+Distance to Parallel Braced Wall	16.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.25
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each end of the BW line
+No more than 20 ft between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	4
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	4
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	3.4
+Wall Height = 10 ft	1.0	3.4
+Number of Braced Wall Lines in Plan: 3	1.3	4.42
+Interior gypsum board omitted from inside face of BWP	1.0	4.42
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: First Floor - South Wall (BWL 3
+Wall Length	48.0
+Distance to Parallel Braced Wall	16.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.25
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	4
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	4
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	3.4
+Wall Height = 10 ft	1.0	3.4
+Number of Braced Wall Lines in Plan: 3	1.3	4.42
+Interior gypsum board omitted from inside face of BWP	1.0	4.42
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: Top Floor - East Wall
+Wall Length	16.0
+Distance to Parallel Braced Wall	48.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.15
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	7.2
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	7.2
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	6.12
+Wall Height = 10 ft	1.0	6.12
+Number of Braced Wall Lines in Plan: 2	1.0	6.12
+Interior gypsum board omitted from inside face of BWP	1.0	6.12
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: Top Floor - West Wall
+Wall Length	16.0
+Distance to Parallel Braced Wall	48.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.15
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	7.2
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	7.2
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	6.12
+Wall Height = 10 ft	1.0	6.12
+Number of Braced Wall Lines in Plan: 2	1.0	6.12
+Interior gypsum board omitted from inside face of BWP	1.0	6.12
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet: Top Floor - South Wall
+Wall Length	48.0
+Distance to Parallel Braced Wall	16.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.15
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	2.4
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	2.4
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	2.04
+Wall Height = 10 ft	1.0	2.04
+Number of Braced Wall Lines in Plan: 2	1.0	2.04
+Interior gypsum board omitted from inside face of BWP	1.0	2.04
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0
+## sheet:  Top Floor - North Wall
+Wall Length	48.0
+Distance to Parallel Braced Wall	16.0
+Wall Height	10.0
+Interpolation factor (ft of braced wall per of distance to parallel braced wall line	0.15
+Minimum Nr of Braced Wall Panels (BWP)
+Braced wall lines over 16 ft	2.0
+BWP Location
+Within 10 ft of each edge
+No more than 20 ft between between adjecent edges of BWPs
+Total Length of BWPs	CS-WSP
+Base Number	2.4
+Adjustments	Factor	Total
+2-story in Wind Exposure B	1.0	2.4
+Roof Eave-to-Ridge Height - for BW supporting 1 floor + roof = less than 5 ft	0.85	2.04
+Wall Height = 10 ft	1.0	2.04
+Number of Braced Wall Lines in Plan: 2	1.0	2.04
+Interior gypsum board omitted from inside face of BWP	1.0	2.04
+Minimum Length of Each BWP	CS-WSP
+Wall Height = 10 ft
+Adacent Clear Opening Height < 64"	30.0
+Adacent Clear Opening Height = 80"	30.0

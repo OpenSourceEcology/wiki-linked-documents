@@ -1,0 +1,476 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTfl05V8OOoY4uwH1n0bGX989yuylgXv4717BGLjqrx0fdw81a2FBz2TnJSp6sHIneeUEVwCRufgz_V/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Shredder_Conceptual_Design
+
+## slide 1
+Square Tube Option 2.5” and 2”
+
+Can we find decent gears? Yes, but that gets us into more expensive keys and shafts, instead of ‘spline’ fit
+Square 2.5 and 2” profiles are readily accessible, make a great shaft with ¼” wall.
+Note that we can gain another point of geardown via the gears , but not too much. To gain this advantage - motor should drive the smaller gear, not the larger gear.
+
+## slide 2
+Square Tube Option 2.5” and 1.5”
+
+700 grams at 20%
+4.7” radius
+2.5” for larger, 5 of them
+1.5” for smaller, 4 of them
+DO IT!
+Test slice for fit:
+
+## slide 3
+Belt drive
+
+Stage 4 Shredder Blades
+
+bearing
+
+Time to shift to CNC Torch deployment. Remount axes and cut!
+
+bearing
+
+CNC cut the gear, why not
+
+## slide 4
+Blade Drive Sprocket
+
+20% infill is still 836 grams here
+
+## slide 5
+Stage 4 Shredder Blades
+
+bearing
+
+Time to shift to CNC Torch deployment. Remount axes and cut!
+
+bearing
+
+CNC Cut Gears
+
+Wood
+
+Wood
+
+Belt drive
+
+Modular
+Belt drive
+
+## slide 6
+Stage 4
+
+984 Grams at 40% infill
+634 Grams at 20% infill
+Module 6 gear is from Guenther
+
+## slide 7
+Stage 3
+
+Insert - 3 hours at 50% - 229 grams
+
+## slide 8
+Stage 3 Pulley Generation
+
+35 mm wide
+1 mm chamfer
+Ring = belt
+Belts is 10 pitch, 80 tooth
+
+## slide 9
+Modular Belts - Double the Thickness
+
+Take existing 32 mm belt, double the thickness
+Addresses print time for rapid prototyping
+Belt design: max allowed thickness (of thin part of belt) is belt tooth size x number of engaged teeth
+Otherwise, teeth can skip or strip if overpowered
+Design is for prevention of tooth stripping
+Convenient number of belts: 2 for thicker hub allowance
+
+Actual Stage 4:
+8 hrs, 343 g
+7.2 mm thick 32 wide
+0.4 layer height
+1.2 nozzle
+
+## slide 10
+Stage 4 Shredder Blades
+
+2” square tubing - ¼” wall
+
+~2” Bearings
+½” balls
+
+Collar
+
+Blades
+
+End of Shredding Chamber
+
+## slide 11
+Stage 3 Large Pulley - 32 mm Belt
+
+35 mm wide
+Ends flanges are 6 mm wide
+47 mm total width
+
+1” more length
+1” wall
+
+4” Cross Section
+2” long
+½” wall steel
+
+Inner plastic core with hex
+
+## slide 12
+5x Stage 3 - 100 mm Wide?
+
+2.9 kg-M
+
+10x geardown
+
+25.4 mm pulley radius
+
+Stage 2 - 10X - 16 mm
+
+Stage 3 - 5X
+
+15 kg-M
+
+5x safety means 3000 kg ultimate strength - 1 square inch of material
+100x6.25 mm of material.
+Actual Belt: [2] of 7.2 mm x 32 mm - or 5160 lb or only 3.9 safety factor. Can add 3rd belt if needed.
+
+32 mm
+
+600 kg pull
+100 mm wide
+
+960 g
+20.5 hours
+
+6.25 x 100 mm
+
+Q: Will it bend around pulley?
+
+Stage 4 - 5X
+
+Shredder
+Rotor
+
+## slide 13
+5x Stage 3 - 64 mm Wide Belt
+
+2.9 kg-M
+
+10x geardown
+
+25.4 mm pulley radius
+
+Stage 2 - 10X
+
+Stage 3 - 5X
+
+50 RPM, 1” hex shaft
+114 kg force pulling at 1” radius of Stage 3 Small Pulley
+
+9 RPM, 1” hex shaft
+600 kg force pulling at 10” diameter of Stage 3 Small Pulley
+Belt designed for 1250 lb ultimate strength.
+
+15 kg-M
+
+5x safety means 3000 kg ultimate strength - 1 square inch of material
+64x9.8 mm of material
+
+32 mm
+
+600 kg pull
+64 mm wide
+
+860 g
+19 hours
+
+9.8 x 64 mm
+
+Q: will it bend around pulley?
+
+## slide 14
+Print Production Engineering
+
+Belt length result: 35”
+From this - 889 mm - need belt of 283 mm diameter
+
+100% takes 8 hours at
+0.4 layer height
+4.8 mm width
+
+5 hours at
+0.6 layer height
+
+4:20 hours at
+0.6 layer height - for 3.6 mm width
+
+## slide 15
+Pulley Calculator - Stage 3
+
+Belt length result: 35”
+From this - 889 mm - need belt of 283 mm diameter
+
+## slide 16
+20x First Stage
+
+0.014 kg-M motor
+
+½”
+
+10”
+
+0.29 kg-M at Stage 1
+
+10,000 RPM
+
+500 RPM, 8 mm shaft
+29 kg-cm - or 23 kg force pulling belt (for 1” radius pulley on Stege 2)
+
+50 RPM, 1” hex shaft
+114 kg force pulling at 1” radius of Stage 3 Small Pulley
+
+2.9 kg-M
+
+6 mm belt, 2
+
+pulley
+
+Stage 1
+
+Stage 2
+
+Stage 3
+
+21x geardown
+
+10x geardown
+
+5x geardown
+
+## slide 17
+5x Stage 3 - Continued
+
+No shaft? No problem! Use 2” square tubing and 3D printed bearings as Stage 4.
+Stage 3: use hex stub with metal-plastic composite
+Metal for strength
+Stage 3 goes from 2”- to 10” pulley
+
+2.9 kg-M
+
+Stage 3 - 5X
+
+10x geardown
+
+5x geardown
+
+25.4 mm pulley radius
+
+Stage 2 - 10X
+
+## slide 18
+5x Stage 3 - Continued 2
+
+What is the minimum size of the hex-based pulley that can pull 130 kg?
+32 mm belt. 4.8 mm wide
+48 mm OD
+5.3 geardown if large stage is 10” diameter
+
+## slide 19
+5x Stage 3
+
+Belt at Stage 2: 2.4 mm x 16 mm wide
+7000 psi min for TPU rubber
+2.4*16/645 *7000PSI = 420 min lb tensile strength at break
+Pull at stage 2: .294 kg-m at 12.7 mm radius of pulley is 23 lb pull, <10% of ultimate strength
+Design for 5x safety factor for next stage
+4.8 mm thick, 32 mm wide:
+4.8*32/645*7000PSI=1670 lb pull force
+2.9 kg-m torque pulls at 25.4 mm pulley radius with 115 kg force (250 lb)
+That is almost 7x safety factor, good.
+Use 3.6 mm x 32 mm for 5x safety factor at 1252 lb at break
+Little low, but good for prototyping
+
+2.9 kg-M
+
+Stage 2
+
+Stage 3
+
+10x geardown
+
+5x geardown
+
+2.4 mm thick belt
+
+25.4 mm pulley radius
+
+3.6 mm thick belt
+
+## slide 20
+Deployment
+
+Motor Mounting
+
+Stage 2 Mounting
+
+Stage 3 Mounting
+
+2 Bearings + Hole in Platform
+
+Steps:
+1. Print Motor holder
+2. Print Stage 2 bearing holders
+3. Cut hole in wood base
+a. Drill out ends of slot
+b. Plunge with circular saw (10” fits exactly)
+4.
+
+Stage 1
+
+Stage 2
+
+Stage 3
+
+## slide 21
+Design Rationale
+
+Use small, 100W, inexpensive motor and gear it down a lot. Has enough power to replace one human. Mount to a wood base.
+
+Use pulley with insert hub to drive smaller pulley. Use small round shaft, 8 mm, and common 8 mm skate bearings.
+Stage 1 Pulley needs to be attached to Stage 2 Pulley
+
+Use 1” hex shaft for drive - no reliance on keyway is needed (Keyways are more difficult to maintain).
+Stage 2 Pulley does not need to be attached to Stage 3 Pulley.
+
+Stage 1
+
+Stage 2
+
+Stage 3
+
+Stage 1
+
+## slide 22
+3rd Stage Hex
+
+Stage 1:
+
+## slide 23
+Stage 2 Generation
+
+Use rim, subtract belt from it using Blockscad
+80 tooth belt is 10” across
+Rim with teeth = 10” rim - 80 tooth belt
+
+## slide 24
+Pulley Calculator: Stage 1 Belt
+
+Belt length result: 32-11/16”
+From this - 830 mm - need belt of 264 mm diameter
+
+## slide 25
+What is a good formula for belt length based on 2 pulley sizes?
+Surely an online calculator must exist
+Large pulley: 254 mm
+Small sprocket - 12 mm, hole needs to be 5 mm for our motor
+Ratio - 21
+Pulley calculator - says for 10” pulley and ½” pulley - see next page
+
+Belt Size Considerations
+
+Stage 2
+
+## slide 26
+Large Geardown
+
+1. 20x10x10x5
+2. Need 10k X to go from 0.014 kg-m force to 140 kg-m
+3. From 1 kg to 10kg to 100 to 100
+a. 10x: From ½” pulley to 5”
+4. 100 kg is manageable. 1” shaft
+5. First 3 stages can go on 8 mm shaft if well-supported
+a. 8 mm bearing - radial loading of 130 kg
+b. OD of 8 mm is 22 mm
+6.
+
+8 mm
+174 lb
+
+16 mm wide
+22 mm OD
+10 kg
+
+2x8 belt * 7000 PSI = 174 lb
+2x16 belt * 7000 PSI = 350 lb
+
+20x 10x 10x 4x
+
+16 mm wide
+220  mm OD
+10 kg
+
+Here start getting into torsion-breakage of Stage 3, so use hex shaft to drive small Stage 3 in addition to mechanical connection of large Stage 2 pulley to Stage 3 Pulley
+
+Stage 1
+
+Stage 2
+
+Stage 3
+
+## slide 27
+Stage 2
+10x
+From 0.014 kg-m to 0.28 kg m
+Force on the 26 mm proposed diameter pulley -
+Force at ~1 cm is 100*0.28 kg = 28 kg
+Belt is 16 mm wide, 3 mm thick measured by width of thin part
+Belt = 48 sq mm / 645 sq mm = 0.075 * 7000 PSI = 500 lb max tensile strength, well within limits
+Make it Modular!
+Can put on different hubs after 20x geardown, helps in experimentation
+For 16 mm wide belt, with 25 mm wide hub, we need total of 41mm width
+Press fit inside
+Test Belt
+Note that Test Belt was 3.6 mm thick in CAD - 4 mm measured
+This was from i = 1.2 * 3 = 3.6 in the belt OpenSCAD
+Now we do i = 1.2 * 2 bc 3.6 was too stiff
+Print with 25% cooling fan
+
+Stage 2
+10 mm pitch - 9 teeth -  3 mm wall for belt
+
+Different size hubs go inside
+
+25 mm deep
+
+## slide 28
+Stages
+
+Stage 1
+20x
+1 kg pull (0.014 kg-m)
+On 8mm shaft, with skate bearing
+½” to 10”
+2 mm x 8 mm flat belt
+No teeth for more strength
+Belt = 16 sq mm / 645 sq mm = 0.025 * 7000 PSI = 173 lb max tensile strength, well within limits
+Pulley is 9 mm wide; can be 8 mm
+Large pulley - 10” diameter - 254 mm
+8 mm shaft
+
+2 hr 45 min
+100%
+0.4 mm layers
+
+3 hr
+20%
+
+## slide 29
+Use Belt Customizer

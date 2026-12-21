@@ -1,0 +1,128 @@
+Title: Truss Schema
+Source: https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs
+Linked from: https://wiki.opensourceecology.org/wiki/Truss_Schema
+
+g
+Truss Schema 3
+Prompt: With the instance - working gen 20 - create a schema for a generalized truss and truss assembly. Then create an instance, with these parameters:
+
+2x4 chords
+Heigh of truss - 16”
+Length of truss - 10’
+Number of trusses - 10
+Truss spacing - 24”
+Truss orientation - long axis is +y, height axis is +z
+Orienation to the right - flat OSB side is in the +x direction
+
+Works. Gitlab.
+
+Now, add roof. Take the existing schema and modify it to allow for ¾” layer of roofing material on top of the trusses, with outer perimeter of roofing matching the top area of all the trusses. Then generate another instance, now including the roof.
+Length of truss - 20’
+Number of trusses - 10
+Truss spacing - 24”
+Truss orientation - long axis is +y, height axis is +z
+Orienation to the right - flat OSB side is in the +x direction
+
+Truss schema with roof - Works. Scab is 6” if at 8’ from edge or greeted. 12” otherwise.
+
+
+
+
+
+g
+Truss Schema 2
+Prompt: Produce a truss as a FreeCAD script based on the specification. 
+
+
+Technical Drawing Schema: 
+w=Width of chord
+h=heights of truss 
+w’=width of chord + OSB
+h’= height of chord
+s=separation between chords
+L=length of truss
+W=width of truss assembly if multiple trusses
+S=sideways separation between trusses
+For side view, we are looking from the East or West side
+For front side, we are viewing from the South Side
+Include the front, side, and top view
+Include a break line to make drawing fit on one page
+w
+h
+h’
+s
+w’
+W
+Front View
+Side View
+L
+S
+L
+Top View
+
+g
+Truss Icon Specification
+Darken right side for right-facing truss, and left side for left-facing
+1
+O
+C
+16”
+20’
+16”
+7
+Periodic Table of the Walls
+2
+Truss length
+On Center Spacing - 16”, 24”, etc
+3
+4
+Truss Height -
+16” standard, range 3”-48”
+Number of truss units
+5
+Simplified visual of the icon
+6
+Icon : Produce an icon in SVG, 64x64 pixels
+
+g
+Truss Schema - chat
+7/16” OSB
+16” tall.
+Height can be anywhere from 3” to 48”
+Truss Design - https://wiki.opensourceecology.org/wiki/Truss_Design 
+2x4 lumber
+Front View
+Design Guide
+Truss consists of 7/16” OSB web, and two 2x4 pieces of lumber on top and bottom of the OSB to one side attached to the OSB
+The 2x4 lumber is attached on edge to the OSB, not flat.
+The OSB web goes all the way from the bottom of the bottom chord to the top of the top chord
+Truss can be any length. 
+OSB spans from beginning to end of truss in the long direction, but it is made of multiple pieces of 8’ long. The last pieces is cut if needed to match the end of the truss
+Max length of a 2x4 chord member is 20’, otherwise each chord member is made of more than one piece of 2x4.
+Bottom chord is in tension, top chord in compression.
+Shear in middle of truss is zero and highest at the bearing points.
+The ends of the truss are capped with another 2x4 attached on edge to the ends of the truss.
+Wherever the truss rests on a top plate, another vertical 2x4 is used between the top and bottom chords, attached on edge to the OSB and to the top and bottom chords.
+Trusses are spaced 24” typical, but a higher schedule can be used as well.
+16” height is convenient for getting 3 strips,  8’ long  from a standard sheet of OSB
+Convention is for the OSB to to be on the right side when viewed from the front
+Build Guide
+Nail OSB to the chords at 6” spacing using minimum 2-⅜” long ring shank nails
+The OSB web OSB web comes in 8’ long sections
+At every 8’, there is a scab made of 7/16” OSB which is directly in contact with the OSB web.
+Scab is attached to the inside of the OSB (side with the 2x4 lumber)
+Scab is 6 inches wide if it is more than 8’ from the end of the truss, and 12” if it is equal to or  less than 8’ from the end of the truss 
+Scab is as tall as will fit between the inner part of the chords,  minus ½”
+There is a 16 gauge, 1” or 7/16” wide staple - ½” long - for every 4 square inches of the scab connecting the scab to the web
+Depending on length of truss and psf rating, the bottom chord may be doubled depending on the calculations at Truss Design
+If chords are made from multiple pieces of lumber, the scab must be 4’ long for the bottom chord, and 2’ long for the top chord.
+Interface Design
+¾” floor or roof OSB is attached to the top chord. Nailing schedule is every 12” in the field of the OSB, and 6” on the edges of the OSB.
+Materials and Cost
+2x4x20 
+7/16” OSB
+2-⅜” ring shank nails, 0.120 gauge, bright, 30 degree. Offset round head.
+Orientation
+The default lengthwise direction is in the +y direction
+The truss is said to be facing right when the OSB is on the +x side.
+The default side is right.

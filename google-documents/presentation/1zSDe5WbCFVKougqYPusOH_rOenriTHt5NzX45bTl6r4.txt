@@ -1,0 +1,51 @@
+Title: LAI SOP
+Source: https://docs.google.com/presentation/d/1zSDe5WbCFVKougqYPusOH_rOenriTHt5NzX45bTl6r4
+Linked from: https://wiki.opensourceecology.org/wiki/Language_Agnostic_Instructional_Protocol
+
+Language Agnostic Instructionals Protocol
+Write a build procedure, or use an existing procedure.
+Extract isometric views (3D-like) of objects from the CAD file using the FreeCAD Drawing Dimensioning Workbench. Or draw by hand - but I think we can start with the FreeCAD isometric.
+Use arrows to show steps and how parts combine as in the picture to the right. It’s almost like an exploded part drawing.
+Label parts with Letter-Number (such as F for frame) so that a detail part drawing from the Drawing Dimensioning Workbench is included in an appendix to the LAI.
+Use ‘magnifying glass bubbles’ to show specific details.
+Use arrows to point to specific details
+Use Fab Tool Icons as needed
+Mark Quality Control Points with         
+Use        or         over a step to show how not or to do something
+Color over starting steps with 
+             Green, and finished step with red (here
+             Green is shown, it shoudl be red)
+  11.      Save FreeCAD source files for Isometric  views 
+
+LAIs Protocol Continued
+What is your document and how does anyone find it?
+SOP: 
+1 Log, 2 Linked Doc, 3 link in Role Allocation; 4 Cloud Editable; 5 Network Discussion; 6 LAI best practice documented 
+
+
+Follow script
+Lay procedure out in a LAI Google Presentation with Instructionals Cover Page
+Make a copy of Instructionals Cover Page - start this as your working LAI document Hyperlink
+your name at Role Allocation slide with the document link
+Open up edit permissions so anyone can edit
+Fit as much information per page without overloading page.
+Put a link to your working script in your document
+Put a link to your Isometric source files from FreeCAD in your document as well
+Also upload Inkscape files and link to them.
+
+Link to source
+How to draw lines
+Multiple objects vs single object
+Example of Isometric Drawing by Roberto
+
+Script - Fabrication Drawings + LAIs
+Language agnostic instructionals are a way to communicate build instructions by using clear pictures instead of words.
+To start an instructional, use FreeCAD 0.17. 
+
+To begin, open up FreeCAD. 
+
+Then Open up a file for which you would like to create a build instructional.
+
+First, extract an isometric view - by zooming in to the angle that you would like to extract. If you are selecting multiple parts, use the Part workbench and under the Part menu - select Compound. Then use the Drawing workbench to ‘Insert New Drawing’. Select the part you want to insert. Use the “Insert an Orthographic Projection” button. Select the secondary views that you would like to create.
+
+You will need to shift and scale the location of the part you need to make a good export.

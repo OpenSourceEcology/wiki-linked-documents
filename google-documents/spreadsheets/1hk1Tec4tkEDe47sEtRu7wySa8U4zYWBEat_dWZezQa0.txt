@@ -1,0 +1,188 @@
+Title: OSE ISO
+Source: https://docs.google.com/spreadsheets/d/1hk1Tec4tkEDe47sEtRu7wySa8U4zYWBEat_dWZezQa0
+Linked from: https://wiki.opensourceecology.org/wiki/Flatpak; https://wiki.opensourceecology.org/wiki/OSE_Linux_-_2.0_version_from_2020; https://wiki.opensourceecology.org/wiki/OSE_Linux_v3
+
+## sheet: OSE Linux 3.0 - Future Builders
+w	Link	Description	Add-Ons
+Arduino IDE		Electronics Prototyping Platform
+Audacity		audio editing program
+Blender		animation and BIM
+Cura - Lulzbot Edition	https://lulzbot.com/cura-lulzbot-edition	3D Printing Slicer
+Cubic	2020.07.29	Custom Ubuntu ISO Creator (for future iterations of OSE Linux)
+dxf2gcode		2D DXF drawings to CNC G-Code Converter
+FreeCAD		Parametric CAD Modeler
+Fritzing		Electronic Design Automation Software
+Gazebo		3D Robot/Machine Simulator
+Gimp		bitmap image editor
+Gmsh		3D Finite Element Mesh Generator
+Handbrake		video compression
+Inkscape		Vector Graphics	Inkcut Plugin
+Kdenlive		Nonlinear Video Editor
+KeePassXC		Password Manager
+KiCAD		Electronic Design Automation Suite
+LibreCAD		Computer-Aided Design in 2D
+MeshLab		3D Triangular Mesh Processor / STL Viewer
+OBS Studio		broadcasting app
+OpenSCAD		Code Based Solid 3D CAD Modeler
+QGIS		View/Edit/Analyze Geospatial Data
+QUCS-S		Electronic Circuit Simulator
+Screenshot		screen capture		included
+SimpleScreenRecorder		Screen Recorder
+Sweet Home 3D		Interior Design and house modeling Application
+Transmission		Torrent Manager
+Virtualbox		virtual machine
+VLC Media Player		video player
+Visual Studio Code		Code Editor	Extensions: Python, Python Docstring Generator, Python Test Explorer
+Vokoscreen		Screencasting
+## sheet: OSE Linux 2.0
+w	Version	Description	Add-Ons
+Arduino IDE	1.8.13	Electronics Prototyping Platform
+Calibre	4.99.4	E-book Collection Manager
+CAMotics	1.2.0	Computer-Aided Machining Simulator
+COLMAP	3.6	Structure-From-Motion and Multi-View Stereo
+Cura (Ultimater)	4.4.1
+Cubic	2020.07.29	Custom Ubuntu ISO Creator (for future iterations of OSE Linux)
+Darktable	3.0.1	Digital Camera Contact Sheet
+dxf2gcode	Py3.8.2 PyQt5.14.1	2D DXF drawings to CNC G-Code Converter
+Eeschema	5.1.5+dfsg1-2build2	KiCAD Electronic Schematic Design
+Flowblade	2.6.0	Video Editor with SFX	G'Mic Tools
+FreeCAD	0.16 and 0.18	Parametric CAD Modeler
+Fritzing	0.9.3	Electronic Design Automation Software
+Gazebo	11.1.0	3D Robot/Machine Simulator
+GerbView	5.1.5+dfsg1-2build2	KiCAD Gerber File Viewer
+Gmsh	4.4.1	3D Finite Element Mesh Generator
+Grace	5.1.25	XY Plotting Tool
+GRASS GIS	7.8.2	Geographic Resources Analysis Support System
+Guvcview	2.0.6	View and Capture Webcam Video
+Inkscape	0.92	Vector Graphics	Inkcut Plugin
+Joplin	1.0.227	Note-Taking and To-Do
+Kdenlive	19.12.3	Nonlinear Video Editor
+KeePassXC	2.6.0	Password Manager
+KiCAD	5.1.5+dfsg1-2build2	Electronic Design Automation Suite
+Kiwix	2.1.0	View Wiki Content Offline
+Lepton-EDA	1.9.10	Electronic Schematic Design
+LibreCAD	2.1.3	Computer-Aided Design
+MeshLab	2020.03+dfsg1	3D Triangular Mesh Processor / STL Viewer
+MyPaint	2.2.0+gitexport.af5225a	Digital Painting
+Netgen	6.2-dev	3D Finite Element Mesh Generator
+OpenBoard	1.5.4	Interactive Whiteboard
+OpenSCAD	2019.05	Solid 3D CAD Modeler
+ParaView	5.7.0	Visualize Large Data Sets
+Pcbnew	5.1.5+dfsg1-2build2	KiCAD PCB Layout
+PikoPixel	1.0 BETA9d	Pixel-Art Image Editor
+Processing IDE	3.5.4	Software Sketchbook
+QGIS	3.10.4 LTS “A Coruña”	View/Edit/Analyze Geospatial Data
+QT Creator	4.11.0 (based on QT 5.12.8)	Desktop Application Creation IDE
+QUCS	0.0.20	Electronic Circuit Simulator
+Recoll	1.26.3 + Xapian 1.4.14	Desktop Full-Text Search Tool
+SAGA GIS	7.3.0	System for Automated Geoscientific Analysis
+Scribus	1.5.5	Desktop Publishing
+Shotwell	0.30.10	Photo Organizer
+SimpleScreenRecorder	0.3.11	Screen Recorder
+Spatialite GUI	2.0.0-devel	Manage Spatialite/SQLite Databases
+Sweet Home 3D	6.2	Interior Design Application
+Transmission	2.94	Torrent Manager
+Visual Studio Code	1.48.0	Code Editor	Extensions: Python, Python Docstring Generator, Python Test Explorer
+Vokoscreen	2.5.0	Screencasting
+Xjadeo	0.8.7	Synced Video Monitor for AV Production
+Yoshimi	1.7.0.1	Real-time Synthesizer
+Zotero	5.0.89	Personal Research Assistant
+## sheet: Linux 3.0 Proposals
+Application	Version	Description	Add-Ons	Notes
+FEMM		Open Source Magnetic Modeling	http://www.femm.info/wiki/LinuxSupport
+OpenAFPM		open source axial flux wind turbine modeling	https://wiki.opensourceecology.org/wiki/OpenAFPM
+BlenderBIM addon		IFC file format import/export for Building Information Modeling in Blender	https://blenderbim.org/install-blenderbim.html	Will be included in OSE Linux 2.0
+Inkscape		There is a method of creating Inkscape part libraries. Inlude the Site Plan icon library for creating Seed Eco-Home site plans.	https://wiki.opensourceecology.org/wiki/Inkscape#Symbols_Library	Site Plan Library is yet to be created.
+Balena Etcher		mintstick works		Will be included in OSE Linux 2.0
+Inkscape		Is there a way to include Gcodeplot?	https://wiki.opensourceecology.org/wiki/Using_Inkscape_to_Generate_Gcode
+## sheet: 2019
+Software	download link	Notes	Installed Yet?	Live USB works?	Developer Testing	Operating System Tested	Hardware Tested	Verified as Done?
+BASIC STACK- OSE DEV
+Arduino IDE 1.6.8	http://opensourceecology.org/wiki/Arduino_Environment	Need version 1.6.8	X
+Audacity	link	Sound studio	X
+Blender	link	include three.js addon - https://github.com/mrdoob/three.js/tree/dev/utils/exporters/blender	-
+Chromium	link	jitsi screen sharing extension should be included; other plugins/extensions to make everything above work	X
+D3D Printer Profile	https://wiki.opensourceecology.org/wiki/File:Profile1-8.zip		X
+FreeCAD OSE workbench	https://wiki.opensourceecology.org/wiki/3D_Printer_Workbench_2020
+FreeCAD Add-on	http://opensourceecology.org/wiki/DXF_Export_in_FreeCAD	make sure that DXF export is set up in FreeCAD for creating CNC cutting files of steel	X
+FreeCAD Add-on	http://theseger.com/projects/2015/06/fasteners-workbench-for-freecad/	Fasteners Workbench	X
+FreeCAD Add-on	http://opensourceecology.org/wiki/Exploded_Part_Animations	Exploded Part Animation Workbench (add to intructions, to test)	X
+FreeCAD Add-on	http://opensourceecology.org/wiki/FreeCAD_Fabrication_Drawings	Include Dimension Drawing Workbench	X
+FreeCAD Add-on	http://opensourceecology.org/wiki/File:Iso_view.FCMacro	Include Isometrice View Extraction macro by Roberto	X
+FreeCAD Add-on	https://wiki.opensourceecology.org/wiki/OSE_Piping_Workbench	Include Piping Worbench by Ruslan Krenzler	X
+FreeCAD v0.16	https://launchpad.net/~freecad-maintainers/+archive/ubuntu/freecad-stable	main software for OSE. Use 16 legacy version until further notice.	X
+FreeCAD v0.18	https://www.freecadweb.org/wiki/Download	Add FreeCAD 18 as the cutting edge with new features, but 16 is still the main use.	X
+Fritzing	link		X
+GIMP	link	include g'mic plug-in - http://gmic.eu/gimp.shtml	X
+Gnome-Screenshot	link		X
+Handbrake	https://handbrake.fr/downloads.php	Compressing video for upload, useful with meetings	X
+Inkscape	link	Include export to gcode for CNC plotter.	X
+internet		make sure wireless and wired connection works out of the box	X
+Kdenlive	link	Newest version, not default ubuntu	X
+KeepassX		password keeper application
+KiCad	link	Use 5.1.5 Stable Release	X
+LibreCAD	link	it was buggy importing blocks into other documents - but we should try anyway to see if it's sufficiently functional	X
+Lulzbot Cura	https://www.lulzbot.com/cura	Include the official OSE settings .ino file - from http://opensourceecology.org/wiki/D3D_Lulzbot_Cura#Configuration_Profile_-_Files	-
+OBS Studio	link	Robust Video/Screen/Camera Capture platform	X
+OpenSCAD	link		X
+OSE Marlin	http://opensourceecology.org/wiki/File:OSE_Marlin.zip	So people can run their printer in the workshop (its in examples)	X
+SweetHome 3D	link		X
+Terminal		required to run more than 1 3D printer with cura by opening up new sessions in Terminal	X
+video/sound		make sure that video cam/sound works with meet.jit.si/opensourceecology - or wtih Google Hangout	X
+VLC	link		X
+QUCS	https://wiki.opensourceecology.org/wiki/Quite_Universal_Circuit_Simulator
+OpenShot	https://www.openshot.org/
+QGis
+GrassGIS
+OpenCast	https://opencast.org/governance	Server environment only?
+## sheet: 2016
+Software	download link	Notes	Installed Yet?	Live USB works?	Developer Testing	Operating System Tested	Hardware Tested	Verified as Done?
+BASIC STACK- OSE DEV				y	marcin	Ubuntu 16.04	Dell Precision M6500
+FreeCAD v0.16	https://launchpad.net/~freecad-maintainers/+archive/ubuntu/freecad-stable	main software for OSE	y		Abe	OSE v4.5	i5-4590 AsRock	works
+FreeCAD Add-on	http://opensourceecology.org/wiki/DXF_Export_in_FreeCAD	make sure that DXF export is set up in FreeCAD for creating CNC cutting files of steel	y		Christian	Ubuntu 16.04	Thinkpad X230	Working
+FreeCAD Add-on	http://theseger.com/projects/2015/06/fasteners-workbench-for-freecad/	Fasteners Workbench	y		Josh	Ubuntu 16.04	Dell XPS 15 (i7-7700HQ)	Working
+FreeCAD Add-on	http://opensourceecology.org/wiki/FreeCAD_Assembly_Workbench	Assembly2 Workbench	y		Stephen			broken
+FreeCAD Add-on	http://opensourceecology.org/wiki/Exploded_Part_Animations	Exploded Part Animation Workbench (add to intructions, to test)	y		Roberto
+FreeCAD Add-on	http://opensourceecology.org/wiki/FreeCAD_Fabrication_Drawings	Include Dimension Drawing Workbench	y		German	Windows 7 Home	Acer Apire 5820TG IntelCore i5 2.4 GHz 4 GBR RAM	Working
+FreeCAD Add-on	http://opensourceecology.org/wiki/File:Iso_view.FCMacro	Include Isometrice View Extraction macro by Roberto	y
+FreeCAD v0.17	https://www.freecadweb.org/wiki/Download	Newest version	y
+Kdenlive	link	Newest version, not default ubuntu	y
+Vokoscreen	link	set mpeg4 and avi as default settings	y
+Chromium	link	jitsi screen sharing extension should be included; other plugins/extensions to make everything above work	y					is it possible to include bookmarks upon startup? Is it possible to write a script that launches FreeCAD from within the browser?
+Lulzbot Cura	https://www.lulzbot.com/cura	Include the official OSE settings .ino file - from http://opensourceecology.org/wiki/D3D_Lulzbot_Cura#Configuration_Profile_-_Files	y
+Terminal		required to run more than 1 3D printer with cura by opening up new sessions in Terminal	y
+D3D Printer Profile	http://opensourceecology.org/wiki/File:D3DOriginal_config.ini		y
+Arduino IDE 1.6.8	http://opensourceecology.org/wiki/Arduino_Environment	Need version 1.6.8	y
+OSE Marlin	http://opensourceecology.org/wiki/File:OSE_Marlin.zip	So people can run their printer in the workshop (its in examples)	y
+Gnome-Screenshot	link		y
+GIMP	link	include g'mic plug-in - http://gmic.eu/gimp.shtml	y
+Inkscape	link	include export to DXF	y
+Audacity	link		y
+SimpleScreenRecorder	link	screencasts	y
+LibreCAD	link	it was buggy importing blocks into other documents - but we should try anyway to see if it's sufficiently functional	y
+SweetHome 3D	link		y
+Blender	link	include three.js addon - https://github.com/mrdoob/three.js/tree/dev/utils/exporters/blender	y
+KiCad	link		y
+OpenSCAD	link		y
+Fritzing	link		y
+Brackets	link		y
+Gnumeric	link		y
+Debsums	repository	Tool that finds corrupted files of installed packages	y
+OBS Studio	link	Robust Video/Screen/Camera Capture platform	y
+VLC	link		y
+Uninstall unnecessary Software		Like libreoffice, amazon etc (maybe seperate list?)
+Handbrake		Compressing video for upload, useful with meetings	n
+## sheet: 2020 - requests
+Application	Details	Link	Notes	Done?
+Platformio IDE	modern Arduino IDE alternative (VSCode plugin)	https://platformio.org/platformio-ide	compatible with all Arduinos and more	x
+KM-Laser	Inkscape plugin for laser cutters	https://github.com/KnoxMakers/KM-Laser	kmlaser_presets.py may require modification to work with OSE hardware. If so, we should fork the repo on GitHub and add the changes there. Need to upgrade Inkscape to 1.0+.	x
+SolveSpace	3D/2D parametric CAD	http://solvespace.com	recommended in Hacker News FreeCAD discussion thread https://news.ycombinator.com/item?id=24513340	x
+Chromium	Web Browser supporting extensions		x
+Remmina	Remote Desktop Client	https://remmina.org		x
+FreeCad 0.19		Need version that fixes Add-On Manager bug; 0.18.5 might work
+entangle	tethered external camera controller		x
+u8glib for Arduino	for monochrome tft/oled display support		x
+virtualbox			x
+mixxx		upgrade to 2.2.4 or above for livestreaming support	x
+BlenderBIM addon	IFC file format import/export for Building Information Modeling in Blender	https://blenderbim.org/install-blenderbim.html	x
+balenaEtcher		https://www.omgubuntu.co.uk/2017/05/how-to-install-etcher-on-ubuntu		x

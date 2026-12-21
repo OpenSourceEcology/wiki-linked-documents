@@ -1,0 +1,1654 @@
+Title: Daily Standup - Oct 8 - 14
+Source: https://docs.google.com/presentation/d/1kXGwK-brWx_yYJrj__2LOwoeXG9MfPhUCBIV-AQXpyo
+Linked from: https://wiki.opensourceecology.org/wiki/Daily_Standup_Log
+
+Agenda
+Check in 
+Updates and clarifying questions
+To do items 
+Blocks?
+  
+Action Steps 
+Sara
+Investigate Eventzilla registration issue 
+4pm: Go to harbor freight
+Begin setting up workspace for Friday certification
+Table layout: confirm -- does this layout actually work?
+Test the heat tightening (must be tight so that there’s “no gap,” but… there is… a tiny tiny gap because it’s butting up against the heat break and not the heat block, therefore use a torque wrench to measure the tightness) see “step 7, step 12” in titan aero assembly… do not trust “step 5” picture… because nozzle ‘looks like’  too close to heat block, when there *should* be a visible gap..of around .3-.4mm
+Test the cutter for PEI
+Duplicate control panel drilling template 
+Test replicable box ideas - 14”x14”x4” - maybe a little bigger? 
+Find out what similar sizes are standard from ups/fedex/usps 
+And any cost difference between those sizes 
+Newspaper infill/wrap
+Alex
+Reference the BOM for the kit build? (possibly, create one, to use as a checklist, with links to buy stuff from harbor freight or menards) (page 7 or 11 for HF: https://wiki.opensourceecology.org/wiki/California_Shipping, https://docs.google.com/presentation/d/1B7Q3TFzWEOP2x1TggcKpK-b-YhH7vROxBvkkiTzkgTQ/edit#slide=id.g1861bf60d5_0_6))
+Missing heat break: i passed one to the extruder
+Chat w/ Sara about details of sorting out what we need to buy from the hardware stuff
+Rent a car to take tomorrow or Friday and do trip planning and logistics w/ sara
+Go to Harbor Freight  or another hardware store and buy stuff
+Plan how to do the table-making
+Embed 2 docs in log
+Marcin 
+Harbor Freight Purchases:
+* vice grips
+* socket wrench
+* heat gun tightening
+* table clamp
+* cutters?
+* 4x8 ? from a hardware store?
+* razor holder
+* building saw horses or finding 55 gallon drums (https://www.popularmechanics.com/home/how-to-plans/how-to/g2456/how-to-build-stackable-sawhorses-from-a-few-2x4s/)
+* the chopsaw or hacksaw? (link to hacksaw is… in an email somewhere?)
+* (hacksaw 3mm & 8mm rods… they can always be cut if in trouble)
+Updates
+Down to last spools of filament 
+Received z probe shipment; now just missing heated beds 
+
+Blocks
+Sara Printer #2 not working with 2.85mm filament 
+
+Notes
+
+Thurs Nov 1, 2018
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+GOVERNANCE MEETING AGENDA
+Adopt [[Standup Protocol]]
+Appreciations - Alex likes posting updates, and focusing on Blocks. Sara - appreciates goal of 45 minutes
+Clarifying Questions - To Do items change  - Need Work Meetings
+Crosstalk - Alex - standing up is ableist; some people don’t have energy. Careful deliberation not allowed if standing up. Schedule special meeting if longer discussion is needed. Sara  - commonly situations that are not practical. Standing is suggestion rather. Public spaces - don’t facilitate standing up. MJ - Stand up when at home but not in inconvenient places? If tired or in a wheelchair - not. Counteroffer: If there is a block that takes more than 5 minutes - let’s schedule time after standup. Also: a protocol for making sense of something that happened (later in agenda)
+Adopt [[Work Log]] standards
+Appreciations - Alex - scalable is good. Sara - important for efficient meetings - just linking to work product. That helps stay accountability, ex [[Printer Log]]
+Clarifying questions - Time when log is ready for review? What level of detail.
+Crosstalk - Wiki organization is an ongoing job. Convention is modular breakdown of 50 machines + dev template.
+Adopt personal weekly [[Scorecard]]
+Circles & Strategies
+Clarify parts of the org into “circles” (ops?) and clarify the strategy of each circle. Marcin decides the strategy for each circle. A strategy follows this pattern “We will do X at the cost of not doing Y.” Strategies allow fellows to make decisions about what to prioritize using their own judgment, leading to shorter meetings and greater clarity and better decision-making.
+
+Tension: Shifting priorities makes it unclear when things change and whether things have changed or if something is “an exception.”. Would like more clarity so I can decide how to prioritize my work on my own.
+
+Here are some proposed circles:
+* OSE CIRCLE - vision for the future (GVCS, post-scarcity, extreme manufacturing)
+  ** Machinery - (create materials that support accessibility to 3d printer, even at the cost of not moving forward on the microfactory or... )
+** Product  - (6 hour workshops for OSE clubs, schools, makerspaces, and makers
+** Traction - opportunities & channels & marketing & market research ()
+** Community - ose developers, true fans, followers, potential contributors ()
+
+The 4 non-OSE Circles are inside the OSE Circle. 
+
+
+Wed Oct 31, 2018
+2. Fellows Responsibilities Clarification
+Clarify expectations on how we spend our time. 
+
+Tension: this was clear before immerision training, but not after. Need to make this sustainable and healthy on all fronts.
+
+* Before: 100% 40 hours: 25% Workshop, 75% Marketing
+* Currently?: 125-135% 50-55 hours:  30% workshop development (product) 30% workshop prep (product) 20% traction 20% machinery & community  20% workshop (product)
+* Proposal: 100% 40 hours: 40% traction, 40% product development, 20% workshop (product) 
+
+3. November Stipend
+Need money to do work. How much is doable?
+
+* $500-1000 plus profit from work, paid on Nov 15
+Structured Standups
+Try adhering to this structure to shorten meeting length.
+* Check-in
+* Updates
+* Sense-making - centering 1 question, go around in a circle twice.
+* Strategic Decisions - use governance style
+* Tactical - ask "what do you need?" -- and person says what it is they need to do their work
+
+
+''Do not''' make major decisions during updates.
+'''Do''' separate sense-making from decision-making.
+'''Do ''' share updates before sense-making.
+'''Do not ask for significant follow-up questions or share reactions during updates'''
+
+Expectations on Individual Prioritization
+* fellows decide what to do
+
+Honor Labor
+* can we make this a value?
+
+
+Title for the Agenda Item
+1 paragraph description of the proposal
+include tension it is addressing
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Agenda
+  
+Action Steps
+Unclaimed - Frame 4x8 CAD - with inset
+	Review
+Sara
+Print mini chop saw pieces - do you have more
+Go to harbor freight - today or friday? 
+Begin setting up workspace for Friday certification
+Test 3mm rod cutting with wire stripper tool 
+Table layout: confirm -- does this layout actually work?
+Test the heat tightening (must be tight so that there’s “no gap,” but… there is… a tiny tiny gap because it’s butting up against the heat break and not the heat block, therefore use a torque wrench to measure the tightness) see “step 7, step 12” in titan aero assembly… do not trust “step 5” picture… because nozzle ‘looks like’  too close to heat block, when there *should* be a visible gap..of around .3-.4mm
+Embed 2 docs in log
+Test the cutter for PEI
+Duplicate control panel drilling template 
+Test replicable box ideas - 14”x14”x4” - maybe a little bigger? 
+Find out what similar sizes are standard from ups/fedex/usps 
+And any cost difference between those sizes 
+Newspaper infill/wrap
+Alex
+Reference the BOM for the kit build? (possibly, create one, to use as a checklist, with links to buy stuff from harbor freight or menards) (page 7 or 11 for HF: https://wiki.opensourceecology.org/wiki/California_Shipping, https://docs.google.com/presentation/d/1B7Q3TFzWEOP2x1TggcKpK-b-YhH7vROxBvkkiTzkgTQ/edit#slide=id.g1861bf60d5_0_6))
+Missing heat break: i passed one to the extruder
+Chat w/ Sara about details of sorting out what we need to buy from the hardware stuff
+Rent a car to take tomorrow or Friday and do trip planning and logistics w/ sara
+Go to Harbor Freight  or another hardware store and buy stuff
+Plan how to do the table-making
+Embed 2 docs in log
+Marcin 
+Harbor Freight Purchases:
+* vice grips
+* socket wrench
+* heat gun tightening
+* table clamp
+* cutters?
+* 4x8 ? from a hardware store?
+* razor holder
+* building saw horses or finding 55 gallon drums (https://www.popularmechanics.com/home/how-to-plans/how-to/g2456/how-to-build-stackable-sawhorses-from-a-few-2x4s/)
+* the chopsaw or hacksaw? (link to hacksaw is… in an email somewhere?)
+* (hacksaw 3mm & 8mm rods… they can always be cut if in trouble)
+HAPPY HALLOWEEN!
+Sara fixed her printer issue by running at 200% -- this seems to give more power to the motor and prevents the stuttering that was causing failed prints 
+3 PM PST / 5 PM CST meeting with Russ today 
+Notes
+What is changing?
+When priorities shift - to kits - 
+Priorities are not clear
+Workshop Instructor Training
+Detailed build guide lik 
+Why this is a priority it is unclear?
+Sara can build it
+Teacher workshops?
+CLARITY: KIT PRODUCTION IS ABSOLUTELY NECESSARY TO ANYTHING THAT WE DO
+CLARITY: HOW GOOD? SO ANYONE CAN REPLICATE IT AND START BUILDING KITS
+CLARITY ON MANUAL: MISSING PARTS OF PROCEDURE, MISSING PARTS OF QUALITY CONTROL
+Sara: stick to things. Alex: I disagree with this. Marcin: both
+In startup mode, with new info, we must change action
+Prep:
+Little chop saw: will this work or not? (hack saw is not doable w/ 4 kits)
+Use the wire cutters to cut rods: does this work? (signs point to maybe not)
+Table layout: confirm -- does this layout actually work?
+Test the heat tightneting
+Cutting PEI for smooth edge
+Test the cutter for PEI
+Oakland - 4 spaces - large bedroom (not), studio (shared with painter), backyard. Only doable when not raining. 4x8
+Do all the steps in the https://wiki.opensourceecology.org/wiki/Kit_Certification#Certification_Process 
+Kit Build Manual - Take Photos of everything
+Wed Oct 31, 2018
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Agenda
+Cancel the Sacramento
+Focus on Being Certified?
+Marcin: we need to be performance athletes, and focus on ONE thing.
+Sara: before, let’s get signups
+Alex: we should talk to people first. See what they want. 
+Marcin: iMade3D teaches the Jellybox in 6 hours, we can too.
+Marcin: if we do a “do-along,” then people can go much faster. 
+Port Makerspace: let’s not do the 3d printer workshop? (or how to market the 3d printer workshop)
+Plan to Make Money? (switch to collaborating on the filament maker?)
+Marketing Materials:
+Some example copy to use for social media
+Links to prev events
+Links to microfactory site, flyer, 
+Links to comparisons to Prusa?
+Anything else?
+Governance Meeting: do it first on Wed, rather than last?
+Governance Meeting: made a slide to add things to
+Why are the extruders so fickle still?
+They’re best in the world but…
+
+Action Steps
+Unclaimed - Frame 4x8 CAD - with inset
+	Review
+Sara
+Review step-by-step at  Nview:3D_Printer/Workshop::Accessibility_Improvements
+Narrativive of build focusing on troublespots
+Did tools work
+Improvement suggestions
+Time it took for steps 
+Reorganize and re-inventory parts and tools 
+Prep for Kit Test tomorrow
+Google ad: focus on people developing makerspaces 
+Prusa vs ose printer
+Reschedule meeting with Russ 
+Alex
+Review Certification Kit Building and provide Q&A
+Cancel the meeting scheduled in Sacramento
+Follow up w/ Virginia to chat about OSE club.
+Send out onboarding emails and finish them
+Write-up how to compare “the upstart” and “the prusa”
+Draft up how an online-supported build would work.
+Think about the paradigm for what kind of support people need, to build an axis or other thing “from instruction” with “visual support” (how does iMade3D do it?)
+Marcin 
+
+Updates
+Scheduled: Event at Port Makerspace: Nov 24, 8am-8pm
+Russ can talk about OSE Club Wednesday @ 3pm
+Inventory needs: Heated bed & Z-Probe 
+Sara printing issues; stops half way? 
+Check retraction settings
+Check tensioning screw?
+If it heats up, things could shift around?
+Even if it works initially, the motor gets heated up, the filament might slip? (right now, it’s at the haflway point. If it’s tighter than that, the wheel bogs up and stutters, esp. w/ 3mm filament). 
+W/ a small pancake motor, maybe i needs more strength for 3mm filament. This means you need a stronger motor.
+Reorganized: Alex Au Log
+
+Notes
+
+Tue Oct 30, 2018
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Hey Ethan,
+
+Thanks for chatting. Here's a recap of how Open source Ecology can run an event at Port Makerspace and both benefit:
+
+About the Workshop
+The workshop is designed to be an 8-hour build where up to 6 teams of 2 or more people build a 3D printer. Participants build the Open Source Ecology 3D printer, which has the lowest unique part count in the world, making it easy to build and understand. To see more info about the workshop, including printer specs, our nonprofit mission, and the workshop schedule, please follow this link.
+
+Space Requirements
+Each building team needs a 6x4 foot table for their work station, so about 500 square feet would be great. We'd also need WiFi and electrical outlets. Other than that, we bring all the tools and parts necessary to build a 3D printer.
+
+Pricing
+We charge $799 to the individual or organization that takes a 3D printer home for parts and instruction. However, we invite all folks interested in how 3D printers work and making open source hardware to participate in the build for free.
+
+
+Benefits for Port Makerspace
+We propose that for all paying workshop participants that Port Makerspace brings into the space, that Port Makerspace take 30% of the profit from their workshop fee. The printer material cost is $499. We charge $799 for paying participants for a $300 profit. Port Makerspace can make up to $600 by bringing in 6 building teams.
+
+Because the workshop is free for anyone to participate, it is a great event to bring new people to the space. Friends and curious onlookers can visit for brief bursts, get a taste of building hardware, and have a good time. 
+
+Next Steps
+We propose to hold the first event on Saturday November 24, 2018 from 8am-8pm. 
+
+Both Open Source Ecology and Port Makerspace can promote the event through our social media channels. Open Source Ecology will also promote the event through Google Adwords and other means. Folks register through our site, and we can use a unique link and Google Analytics to track the origin of paying participants.
+
+Open Source Ecology is actively evolving the kinds of events we hold and is open to closer collaboration on the kinds of things we do, such as building a 1 meter printer, replicating an open-source CO2 Laser, teaching CAD design to teachers who run makerspaces, and building other open source industrial machines. We'd love to see how this collaboration grows into what could be a monthly rotating event held at Port Makerspace.
+
+Looking forward to hearing back.
+
+Best,
+Alex
+
+
+Mon Oct 30, 2018
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Updates
+Hong Kong - workshops April or later
+Updates - Nov 23-25 - London, ON. First Professional Education Teacher/OSE Club Training
+Russ Parvis in BC, CA interested in starting this as well 
+Jan 25-27 - Los Angeles - Filament Maker, Shredder, 3DP
+6/10 review of build - Sara - 8/10 for Alex
+Performance - 8/10 rather than workshop experience
+3-4 people were working on the printer
+Issues
+Frame fell apart
+Nozzle tightening didn’t work
+Doable - if things line up perfectly
+Alex got there 8 AM
+Matthew - all assembled - not  time to test
+Summary - 3 seasoned people neededfor 12 hours	
+Onboarding emails 
+https://docs.google.com/presentation/d/1OsfsIR_780cZRJ5AYvIpPBenu0_HnW7YVH43tyUk2bQ/edit#slide=id.g454d00ba08_0_111
+East Bay Maker Faire
+Get Involved
+
+Notes
+Everyone asks how this compares to Prusa i3 MK2
+22 immutable laws of marketing - being 1st is the best
+Take underdog position. Upstart
+Agenda
+Build results and discussion. Kit prep - 3mm rod, shaft cutting, frame drilling, frame gluing.
+Followup Survey - Matthew Survey.
+Writeup - time data 
+Conclusions
+Kit Certification + Kits Fulfillment - needs and date
+Height sensor
+More frame materials - LibreCAD + update CAD for 1/4" edge
+Build Certification - date
+Tuesday - kit prep
+Wed - Kit Build
+Governance meeting - right after regular meeting Wed
+Team Building Meeting - Friday - 4 PM 6 PM - 
+Design Sprint Friday 1-3 PM CST USA
+D3d Mini
+Action Steps
+Unclaimed - Frame 4x8 CAD - with inset
+	Review
+Sara
+Review step-by-step at  Nview:3D_Printer/Workshop::Accessibility_Improvements
+Narrativive of build focusing on troublespots
+Did tools work
+Improvement suggestions
+Time it took for steps 
+Reorganize and re-inventory parts and tools 
+Prep for Kit Test tomorrow
+Google ad: focus on people developing makerspaces 
+Prusa vs ose printer
+Reschedule meeting with Russ 
+Alex
+[x]Review step-by-step at  Nview:3D_Printer/Workshop::Accessibility_Improvements (extruder)
+Send out onboarding emails and finish them
+Write-up how to compare “the upstart” and “the prusa”
+Draft up how an online-supported build would work.
+Marcin 
+Form 990 + Posting London International Academy + Workshop Inerest Form Followup + Steel Order + Z Probes
+
+Mon Oct 28, 2018
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Build Results
+Extruder - 1.5 hours
+Nozzle wasn’t tightened to heatblock
+Nozzle got loose, no longer touching 
+
+
+Checkin
+Dixon: 
+Alex: 
+Sara: Splendid~ 
+Marcin:
+Updates
+Sara: Certification business model idea 
+
+2.85mm gcode https://drive.google.com/drive/folders/1JMUTu6B6yoTZRQxHRbsmyRH91V6gt3oa?usp=sharing 
+Onboarding Emails: https://docs.google.com/presentation/d/1OsfsIR_780cZRJ5AYvIpPBenu0_HnW7YVH43tyUk2bQ/edit#slide=id.g454d00ba08_0_174
+Alex Pitch:
+300 people at $10 or 60 people at $50 each to support 1 Fellow
+Do a 2 hour event everyday in November, or early December
+Discussion
+Kids: is it kid friendly?
+13 and up is what we think folks can do for belt tensioning and attention span and stuff like that.
+Teachers: buying structure sucks
+People buying 3d printers and starting makerspaces
+Takeaway
+Let’s come up with a different event offering
+So let’s try hard to reach out to people.
+Workshiop Design:
+https://wiki.opensourceecology.org/wiki/Nmap:Management/Workshop_Design::3D_Printer_X_18.10	
+Agenda
+
+Action Steps
+Sara
+[]Build a frame 
+[] Cut metal rods
+[] prep part kit  
+[] pre-load Arduino with Marlin 
+[] Google ad: focus on people developing makerspaces 
+Prusa vs ose printer
+Alex
+[x]setup thumb drive w/ Marlin and other files.
+[x] Setup Google survey with questions to answer every time
+[] Setup how people will use the eevvverryyything.
+[] Finish the final onboarding email
+[] Send the first onboarding email starting on saturday
+[x] Go to makerspace at 8pm to meet Ken
+[x] Make a template for inquiry-based convos
+[x] Interview with Amy, inquiry-based
+Priority List
+
+Noted
+
+Thurs Oct 24, 2018
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Amy came to California to learn about how to start a makerspace 
+Demetrius is in North Louisiana (Longview area) 
+Says it is a technology desert 
+Colleges buy packs of memberships at makerspaces so students can get access -- and roll this in to student tuition fees 
+Hes got retired engineers working with him 
+Kids, old people, business owners want 3D printing access 
+Has background in engineering technology - building automation - industrial automation - PLC (programmable logic controller)  
+Is in national society of black engineers 
+Louisiana tech students writing a grant for filament maker 
+They want: 
+Blueprints and documentation
+Quality control checklists 
+Tool list for the build 
+A 3d printer kit  
+Link to ose club interest form
+Presentation explaining OSE so they can connect us with orgs 
+An in-person meeting summer 2019 
+They can:
+Share data on their programs, how people use the machines, what they use it for 
+Connect us  to “Nation of Makers” 
+Connect us to STEM Ecosystem (a centralized organization with purpose of bringing together other organizations to collaborate and share tools) - https://www.bayareastemecosystem.org/ 
+Fri Oct 26, 2018
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+
+
+Hey Dimitrius and Amy,
+
+Thanks again for chatting. Really excited about how we can work together to bring open source hardware, maker spaces, and local enterprise to LA. 
+
+See below for some links to the things we chatted about.
+
+Also, please let us know the following when you can:
+Introductory conversation with Kendra Renee Pollen on professional development
+Intro to STEM ecosystem by Amy
+For a winter build, whether we can support you by delivering a kit
+Timelines for any remote workshops or other requests and what you need to be taught or supported in
+
+Links
+Open Source Ecology presentation that can be used and modified to teach folks about open source, our work, and open source economy
+Link to Form for folks interested in starting an OSE club at their school or who want to request a 3d printer build workshop
+A initial BOM for a 3D printer that costs $250 using our same open source design but still needs prototyping
+Tools list for what you need to build a 3d printer for your first winter build
+A work in progress Teacher’s Guide with quality control checklists to help organize 3d printer builds
+OSE 3D Printer Build Manual
+OSE 3D Printer CAD Files
+OSE 3D Printer Bill of Materials
+
+Thanks again. Looking forward to hearing back next week about the timelines.
+
+Best,
+Alex & Sara
+
+
+Build a 3D Printer in a Day Workshops Website
+Quality Control check lists and Teacher’s Guide
+https://docs.google.com/presentation/d/1rUhTMleIRipqhow2xcj9W2i2JxVswxyEp-P3yOgWDPg/edit?pli=1#slide=id.g44b829b5a0_0_0
+3D Printer build Tools List
+https://docs.google.com/presentation/d/1B7Q3TFzWEOP2x1TggcKpK-b-YhH7vROxBvkkiTzkgTQ/edit#slide=id.g1861bf60d5_0_6 
+Demo Presentation
+
+Indicate interest to start an OSE Club or have a workshop
+https://microfactory.opensourceecology.org/request-a-workshop/ 
+Link to the low-cost build at a future time, still needs to be fully designed:
+https://wiki.opensourceecology.org/wiki/Simple_3D_Printer_BOM
+
+Requests
+Timeline on remote workshops
+Kendra Renee Pollen: professional development
+Deliver a kit now, and then do full training to source 3d printers later (especially making the frame)
+
+Orgs mentioned
+Alice Report -- united way, for current grant
+Black engineers society North louisiana STEM allianceSTEM ecosystem site“Nation of Makers”
+“Mobile Makerspaces”
+Robotics team considering 3d printers.
+
+Comparisons:
+CR10
+Aenet88
+
+Hey Alex,
+
+I'm so close to pulling the trigger!
+
+I guess my last question is if I show up at 1 pm (soonest i can get there after work), can I still build the thing?
+
+My main challenge will probably be the metal framework, getting it to be set (since epoxy takes a while).
+After flipping through the instructions, everything else looks remarkably doable if not easy (especially if I bring my own tools).
+
+-Matt
+
+TODO
+Put Marlin on an Arduino just in case.
+Alex: setup a flash drive to be able to upload Marlin from my OSE Linux.
+Fri Oct 26, 2018
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Of course you can! 
+
+What we can do for you is setup the frame ahead of time, so you don't have to do the epoxy, and we can build a few of the axes while leaving you some to do yourself so you understand it. That should speed up the process significantly. 
+
+While we may not be able to cover everything in as much depth, we can definitely answer any questions you have and if you’ve already looked through the manual, I think that will also speed things up a lot.
+
+When you arrive, please bring a laptop so we can walk you through the 3D printer software.
+
+Let me know if you have any other questions.
+
+If you're ready to move forward with buying the printer, please go ahead and register at https://microfactory.opensourceecology.org/portfolio/1-day-3d-printer-workshop-october27-oakland-ca/.
+
+
+Checkin
+Dixon: 
+Alex: 
+Sara: Splendid~ 
+Marcin:
+Updates
+HAPPY BIRTHDAY TO ALEX! thaanks.
+https://www.facebook.com/OpenSourceEcology/videos/247512489260059/ 
+Negotiating with Eventzilla 
+Event registrations so far: 0  |73 page views for Oct18-Oct 24]
+416 page views to site in general
+Saturday workshop page is 73
+Facebook respondings: Sara is moderating OSE main FB page 
+Teacher’s Guides & QC: https://docs.google.com/presentation/d/1rUhTMleIRipqhow2xcj9W2i2JxVswxyEp-P3yOgWDPg/edit?pli=1#slide=id.g44c1616e7a_5_23 
+3D Printed parts: https://pinshape.com/items/16663-3d-printed-4-inch-angle-grinder-chop-saw 
+MOSFET debugging experience 
+Replaced the MOSFET
+After 1-2 successful prints, then it fails AGAIN. Fails to heat bed, which leads to “thermal runaway, please reset.”
+Replaced AGAIN!! WITH A 3RD MOSFET. IT’S NOT THE MOSFET OMG.
+Mosfet has power w/ a red LED
+Aruduino knows to heat bed, also turns red.
+Mosfet turns blue when it gets message from Arduino.
+Seems like arduino is working, with a red light, but the mosfet is not turning blue. 
+The blue and white wire is responsible for this communication.
+We’ve been told that the polarity doesn’t matter. Swithced it around, and it stilld idn’t work.
+The solution: tin the wires. So it can have a strong connection.
+Onboarding Emails: https://docs.google.com/presentation/d/1OsfsIR_780cZRJ5AYvIpPBenu0_HnW7YVH43tyUk2bQ/edit#slide=id.g454d00ba08_0_174
+Wed Oct 23, 2018
+
+RAgenda
+Structure for Workshop Participants: https://wiki.opensourceecology.org/wiki/Nmap:Management/Workshop_Design::3D_Printer_X_18.10
+Action Steps
+Sara: Follow up with Belinda & Shanti for 1-on-1s 
+Priority List
+
+Noted
+Makerbot Curriculum for Teachers: http://pages.makerbot.com/rs/444-ZTM-866/images/NEW_MakerBotEducatorsGuideBook_Lite.pdf
+Makerbot Curriculum for Teachers 2: https://makezine.com/2018/04/17/makerbot-launches-new-educator-certification-program/
+Hackaday Coverage of Prusa: https://hackaday.com/2018/10/22/a-close-look-at-the-prusa-i3-mk3/
+Updated Demo Presentation:
+https://docs.google.com/presentation/d/1cVB_268L6cNe6GjFJnDnw1Mq0Tyu2uinqpVTPqVsYpA/edit#slide=id.p	
+
+https://steadystate.org/brian-czech/
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Checkin
+Dixon: 
+Alex: 
+Sara: 
+Marcin:
+Updates
+Rocklin HackerLab is CONFIRMED for Nov 17 - with $150 base cost
+Last day of being 30
+Sara’s #1 Printer is up and running 
+Reciprocating Saw: :) :) :) (When cutting rods, cut off saws broke really quickly ))
+Alex’s Printers are not running. No space.
+https://docs.google.com/spreadsheets/d/1V-d3z2GIUhYdK24AdZt-hjTxC_BJ1sJtDmX-2hyE1TQ/edit#gid=502190885 
+Event registrations so far: 0  |73 page views for Oct18-Oct 24]
+416 page views to site in general
+Saturday workshop page is 73
+Teacher’s Guides & QC: https://docs.google.com/presentation/d/1rUhTMleIRipqhow2xcj9W2i2JxVswxyEp-P3yOgWDPg/edit?pli=1#slide=id.g44c1616e7a_5_23 
+
+Nmap:3D Printer/Selling::Purchasing Criteria
+
+Wed Oct 23, 2018
+
+Agenda
+Review Alex’s onboarding emails 
+Discuss Amy and West Valley College? 
+Friday @ 10:30 
+Nov 27: wants to come for the workshop
+She lives in the bay, is starting up makerspace in Louisiana
+Revisit Google Adwords
+Tension processed: many visitors, no registrations.
+Prioritize kits 
+Events should be $40 pariticipation cost for a 2 hour event. They come and they say it’s cool. Then they make a decision to buy. Go on the workshop, and then buy. 
+ then: CAN’T DO IT AT LIBRARIES 
+Making it free discourages people from buying because “they can do it themselves.” (after going through the workshop). 
+We should have a scholarship program that changes it so anybody can attend. 
+2 hour event. Have some supplies to learn how to do it.
+We supply the tools you need: heat gun, solder, etc., it’s all-inclusive.
+People are wanting to buy a Prusa MK3 or RepRap, and they see OUR add, decide that ours is better, buys a kit or gets on an email thing where they can learn more. And then eventually, there’s a remote build they can attend that happens regularly once a month or twice a month.
+Add Specs Comparison to Prusa MK3?
+Nmap:3D Printer/Selling::Purchasing Criteria
+Contingency plan for no registrations this Saturday @ CCL 
+
+Discuss Quality metrics
+Super brief survey after each module - and maybe some specific points along the way? 
+Discuss Quality Control Role for Participants
+Providing an example of the completed module + the 1-page QC check list 
+Train the QC to be available but not overbearing! 
+Action Steps
+Add things to 2 event calendars: free stuff, science stuff
+Finish Onboarding Flow?
+Develop “Introduction to Soldering” lesson
+Develop Control Panel hole drilling template
+Add email signup to microfactory site: Content Upgrade! 
+Sara: revise teacher’s guides keeping in mind each Build Phase is followed by a QCCP (quality control check point) 
+Sara: think about page 3 https://docs.google.com/presentation/d/1OsfsIR_780cZRJ5AYvIpPBenu0_HnW7YVH43tyUk2bQ/edit#slide=id.g454d00ba08_0_174 
+Priority List
+Extruder, Printing Process, Wiring, Cable Chain
+Noted
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Checkin
+Dixon: 
+Alex: 
+Sara: 
+Marcin:
+Updates
+Nmap:Management/Workshop Design::3D Printer X 18.10
+Nmap:Beachhead Market/Dentists
+Nmap:3D Printer/Selling::Purchasing Criteria
+Ndoc:Marketing/Email List Signup::East Bay Maker Faire X 2018
+Tue Oct 23, 2018
+
+Agenda
+Inventory check: stepper motor cables, Z probe, frame magnet holders 
+Clarify length of extruder mounting rods -- 100mm? 
+
+Action Steps
+
+
+Priority List
+
+
+
+Noted
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Axes Teachers Guide
+
+Theme: First listen to your intuition: if something doesn't seem right, STOP, and get information. If you don't know, STOP, and get information. If you need clarification, STOP, and get information.
+
+In this phase, we're combatting the need to look smart and not rely on others. The most important thing is to ask for information when you need it. Nobody knows everything. But together we do.It's the wise person who seeks out the information they need, rather than just accepting not knowing and guessing.
+
+Build Phase 1: Preparing for Axis Movement
+* have a demonstration carriage for sliding things: aim for 1 per build
+* check the following:
+  * holes cut
+  * carriage slides
+
+Build Phase 2: Setting up the 3 Major Axis Components
+* check the following:
+  * carriage belt holes lined up correctly after fastened together
+  * idler bolt is in correct location
+  * motor height is OK
+  * test that allen wrench cannot be further tightened
+
+Tue Oct 23, 2018
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Build Phase 3: Linear Motion w the Belt
+
+* check the following:
+  * motor half piece bolts facing the right way
+  * correct motor plug orientation
+  * belt teeth facing the right way
+  * belt is looped around the motor
+  * screws are somewhat tight, but not too tight
+
+Do-together Transition: Connect the Axis
+* put the axis together
+* check the following
+  * all 3 pieces of axis are oriented correctly
+  * rods are flush
+
+Build Phase 4: Complete the Belt
+* show folks the pull-apart-the-idler-trick-to-loop-the-belt
+* show folks the wisdom of developing intuition: try putting in the belt peg first, then pulling out
+* explain how belt attaches to the carriage
+* check the following:
+  * pegs facing the right way
+  * belt threaded through pegs correctly
+  * belt pegs plopped into small hole
+
+Optional Do-together Transition: Setup Positioning Feedback to 3D Printer
+* super glue end stop holder piece to motor piece
+
+
+Hi Mayrin Li,
+
+Thanks so much for chatting with us at the East Bay Maker Faire. This email confirms that you have been added to the monthly update OSEmail.
+
+We also subscribed you to an “Intro to Open Source Ecology” email mini-course that lasts for 1 week. If you do not wish to receive these emails please unsubscribe to the email that you will receive tomorrow.
+
+Please let us know if you have any questions and feel free to reach out at any time.
+
+All the best,
+Alex & Sara
+
+p.s. 
+Mayrin Li -- you checked the “follow-up” section on our list. We’re having 30-60 minute convos with folks to better understand why you’re interested in 3D printers, plastic grinder, filament makers, or Open Source Ecology. We prioritize what we teach and develop based on these conversations and really appreciate you sharing what your needs are. 
+
+Tue Oct 23, 2018
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Checkin
+Dixon: please post your printer at [[3D Printer Logs]]
+Alex: 
+Sara: 
+Marcin: feeling so cute and lovable I could hardly stand myself
+Updates
+https://wiki.opensourceecology.org/wiki/Nview:Marketing/Events/East_Bay_Maker_Faire::2018_X_Reflections
+
+Mon Oct 22, 2018
+
+Agenda
+Immeidate Follow-ups
+
+Workshop Design
+Action Steps
+[] Convo w/ Michael: Clarify how to Get Emails On List
+[x] Investigate Excel Personalization of Emails
+[x] Put Emails onto Excel Sheet
+[x] Send first email: “you are on a list.”
+[] Make first onboarding email to send tomororw.
+[x] Create a calendly, on my gmail, and we can figure out later how to make this visible to everyone automatically? -- 10:30-11:30am, 5-7pm, for 3 1 hour slots. 
+[] Draft and sending an email to (after collecting emails of friendly orgs at maker faire) -- just saying hello. “We’d love to have a conversation, look at this calendly.” 
+[x] Send a thank you note to the maker faire people
+Alex: create a teacher’s outline for building an axis, highlighting check points throughout 
+Sara: create a teacher’s outline for building the heated bed, highlighting check points throughout Sara: condense quality control check list for each module here: https://docs.google.com/presentation/d/1rUhTMleIRipqhow2xcj9W2i2JxVswxyEp-P3yOgWDPg/edit#slide=id.g414d767b01_0_24 
+
+Priority List
+Belinda Lesser - Belinda.Lesser@gmail.com (teacher)
+Shanti ?Kollui? - shantigavini@gmail.com (teacher)
+JOE - joe.cabezas@gmail.com (maybe Design Jam collaborator?) 
+
+
+Noted
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Mon Oct 22, 2018
+
+High Level Considerations
+Strategy: High volume labor for CCL, so have potential for folks to build things to prep for a “quick build” in SF, but without doing EXTRA work since Sara would be doing all the prep and it’s risky anyways.
+Pre-assemble the FRAME
+Teach on a per-quality-control checkpoint sprint, then everyone turns around and helps each other out
+Before we teach a new “build phase,” we navigate on our phones to the correct place to write questions. And when we hear qusetions, we use voice to text, or write it in there. So then we can improve later on. 
+
+Workshop Design
+8am -- provide breakfast (coffee and snacks), start first talk at ~8:15pm
+8:15am - emphasize the top 3 guidelines: (this is a draft, improve this)
+You are not working alone, we are a team
+Follow instructions
+When you’re done, help other people
+8:30am - Prep for axis build
+Theme 1: (what folks should focus on doing, if they’re newbs)
+Re-explain the steps that people follow: 
+They will do a portion of the build, until the first quality check point.
+They will go to me or sara for a quality check. / They will be trained on how to do quality checks.
+Let them go through the quality checklist while we watch
+For the next person that comes through, let them “go through the checklist again” w/o support (they are actually training the next person). If it’s good, then they pass.
+Have 
+We will move their card on the SCRUM Board
+2 states: PASSED+QCPerson-inTraining
+Workshop prep
+Liability? Waivers! 
+Get gloves for epoxy fun 
+Cut 8mm rods down to size 
+??? do we have enough tools 
+Envision a scrum board 
+Print out quality control checkpoints
+List out how many “teach-do-check” phases there are.
+A checklist for workhop leads to transition btwn “build phases”.
+
+Some examples of themes:
+Do Quality control
+Put your tool back in the same place
+Use the right tool. Even if you have to find it.
+If you have a question, ask. 
+Use Orientation. Memorize front left right top bottom.
+If something’s not working. Figure that out before moving forward. Things will bite you in the butt later on. Every little thing matters bc it’s a complex system.
+
+Considerations:
+Should we video record on the fly and post onto the website where the copy is? 
+Should we on-the-fly cateogrize questions: Starter/Experienced/Expert
+Should we set up a separate manual for foundational skills?
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Mon Oct 22, 2018
+
+Axes - 97 pages - https://docs.google.com/presentation/d/1TTD37XprJd4XY3mH5VT_HldC_gVEJgwmnfkqqsi3-NM/edit
+Heated Bed -16 page - https://docs.google.com/presentation/d/1s5AegnLxKq7ZiLAsFgFNFoc4d8AP754RfedruAq9p0Q/edit
+Control Panel 1 - 14 pages - https://docs.google.com/presentation/d/1aBBDnb5BOOd5hlk0kIikrccO8AkO7YDq1UPU24SK2Rg/edit
+Control Panel 2 - 26 pages - https://docs.google.com/presentation/d/1Hiy-QPo3O3DvzdwibmlOo3LfsaaIsxR_E5ItTV2ANWQ/edit
+Extruder - 69 pages - https://docs.google.com/presentation/d/18Mmtzg77ReZTkRX71Jj6aQxyved0_uTLHiqL938cRpo/edit
+Cable Chain + End Stops - 6 pages - https://docs.google.com/presentation/d/1fmX39PLtbTdwLny7znp4_6jiupC2Btqr7rWWZw_LMpk/edit
+FinalAssembly - 76 pages - https://docs.google.com/presentation/d/1LRL6PQtWm0LT6j6YNjLNjDAdbKkd3TmO8_aOBdfskhI/edit
+Wire Routing and Final Touches - 15 pages - https://docs.google.com/presentation/d/1pRM-WLf2sCLncmWI63n1H41oRC-EkL96ZY3CYGV8diU/edit
+Software - 4 pages - https://docs.google.com/presentation/d/1Jng33ox5_ZXnTE244ZYxwuZSTqdk4DktIJxZbDOjls8/edit
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Hi {Name},
+
+Thanks so much for chatting with us at the East Bay Maker Faire. This email confirms that you have been added to the monthly update OSEmail.
+
+We also subscribed you to an “Intro to Open Source Ecology” email mini-course that lasts for 1 week. If you do not wish to receive these emails please unsubscribe to the email that you will receive tomorrow.
+
+Please let us know if you have any questions and feel free to reach out at any time.
+
+All the best,
+Alex & Sara
+
+p.s. 
+{Name} -- you checked the “follow-up” section on our list. We’re having 30-60 minute convos with folks to better understand why you’re interested in 3D printers, plastic grinder, filament makers, or Open Source Ecology. We prioritize what we teach and develop based on these conversations and really appreciate you sharing what your needs are. 
+
+To schedule a time to chat with us, please click here to pick a time on our calendly.
+
+Mon Oct 22, 2018
+
+Amy
+
+Hi Alex, This is Amy. I met you at the Oakland Mini Maker Faire this morning. I am helping with the NWLA Makerspace in Shreveport, Louisiana. I am interested in what you have accomplished with Open Source Ecology. It's a fantastic idea! I will look over all the information on your website this month. I am also cc'ing Demetrius Norman on this email. He's the president of NWLA Makerspace. We're looking forward to learning more about your 3D printer program and finding ways to collaborate across states. Feel free to contact me at XXXXXXX or Demetrius at XXXXXX. Thank you for all the information. Best regards, Amy Vu
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Checkin
+Dixon: please post your printer at [[3D Printer Logs]]
+Alex: 
+Sara: 
+Marcin: feeling so cute and lovable I could hardly stand myself
+Updates
+Sara - trouble identifying some pieces of extruder
+[[Press Releases]]- added Oakland Workshop
+2 flyers put up at Library + 1 Community Space - [[Flyering List]]
+Market Research
+Planning with One Community - Filament Maker, Grinder, 3DP - Jan 25-27
+Meetings next week: T, W, Th at 5pm PST  - 8 AM Hong Kong 
+Sacramento - said they would confirm for Nov 3 library
+
+
+Printers
+[[Printer Logs]] - Dixon - can you post yours? It’s part of 3D Printer Data Collection in Dev template
+Sat Oct 13, 2018
+
+Agenda
+Industrial Productivity on a Small Scale - Visioning and Planning
+Standup protocol
+Action Steps
+Focus on building
+Sensor holder - https://wiki.opensourceecology.org/wiki/FreeCAD_Lesson_-_Designing_a_Sensor_holder_for_the_Titan_Aero 
+
+Noted
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Fri Oct 17, 2018
+
+Agenda
+Plan B?
+2 more venues today
+Marketing - full time
+Go through 23 item list in Tractrion
+Not leaving meeting until we are on the same page regardging immediate strategy and marketing
+How OSE is established in Maker culture
+Character stand and promise
+What to bring to Sunday Maker Faire? 
+Decisions
+New standup protocol?
+How to proceed with HackerLab?
+
+Today’s Action Steps
+Marcin: personal contacts marketing
+Survey to send out to people
+Follow up with Workshop Interest Form people
+Alex:
+Friday:
+Before noon: write emails, make phone calls, finish any outstanding event stuff that is in progress and needs clarification (chat w/ sara how to have a productive sunday convo)
+After noon: print more flyers and post them around - physically visit
+Sat: try to do onboarding and demo stuff to prepare for productive maker fair convos on sunday, and attend a dinner on Sat w/ other maker fair folks
+Statement on strategy:
+Higher-level strategy: “Create livelihoods for fellows  to research OSE critical path machines”
+For creating livelihoods, that strategy is…? 
+MJ: create immersion social production experiences (and get paid for it)
+Currently: (investigate if we can and then) survive with kits while keeping it educational 
+Currently: make ends meet by investigating and executing on kits, and then remote builds if possible.
+Before: “Host & promote events to make money from 3d printer build workshops ”
+After: “Investigate whether kit-building is a viable market for OSE”
+(transform ppl’s ability to interact in a physical environment)
+(kits: they must be accompanied by a transformative  xp where ppl’s perceptions are shifted)
+Marcin is aiming for 12 simultaneous builds that barely requires supervision.
+This meets the larger picture of eliminating mass production, and transitioning to masses producing.
+Updates:
+Marcin - proposing new Standup Protocol for approval
+HackerLab does corporate team building: https://www.hackerlab.org/en/page/corporate 
+Finances
+Today - $2404 in the bank account
+$3400 accounts receivable (CUHK) end of month; 
+True Fans receipts - $385/mo (41 True Fans)
+Oct 1 bank account:
+
+
+
+
+
+4. 12 hours by Sara
+5. Marketing Protocol - lists
+
+Notes:
+24 total 
+Oct 27 - Counterculture
+Nov 3 - Sacramento Public Library - pending approval
+Nov 10 - SFPL
+Nov 17 - Sacremento HackerLab - pending
+Nov 24 - Port Makerspace - pending - 85% confidence 
+Dec 1 - Counterculture Labs - 80% confidence
+Dec 8 - 
+2 oct 27
+2 nov 3 (4 registrations by this date)
+4 nov 10 (8 registrations by this date)
+4 nov 17 (12 registrations by this date) 
+6 nov 24 (18 registrations by this date)
+6 dec 1 (24 registrations by this date)
+6 dec 8
+2. Onboarding flow for True Fans
+3. Traction - reaching poeple. Disciplined Entrereneurship - finding what people need
+	Verifying what customer pain points are
+4. Guess and check - but what are we doing now?
+	
+	
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Aug 1
+Oct 1
+Sara: 
+Confirm Nov 17 with HackerLab and post to website 
+Continue posting all confirmed events to event calendars 
+Draft up web page for kit? =
+Receiving & inventorying pallet shipment today
+Build printers on Sunday
+
+
+Fri Oct 17, 2018
+
+Alex Log
+Ideas for Maker Faire
+
+Context:
+We are indoors
+We have 1 table.
+It looks like it is a meet and greet.
+
+TABLE - 6 ft, you can have 3 sections?
+Section 1 - reading materials for understanding OSE
+Section 2 - 3d printer stuff and builds
+Section 3 - Email Sign-ups, hooking into follow-up convos, handling objections
+
+Objectives:
+Follow-up convos
+Finish printers
+Create relationships w/ other makers, suggest partnerships
+
+People will re-assemble the 3d printers
+Should we have a schedule to come by and see something specific
+People should learn about OSE
+Should we have something printed out, so we ppl can learn stuff, and then ask questions
+Fellows should make relationships w/ other makers
+People should sign up to learn more about OSE
+A “OSE Crash Course” Email list
+Name, Email, 3d Printer?, Follow-up Convo?, 
+Check boxes if: they’re interested in 3d printer, or something else?
+People should elect to have follow-up inquiry-based convos with OSE 
+A separate list? Or part of the email sign up list?
+
+Have something to talk around, with a Display.
+Sara Log
+Priorities
+Dixon Log
+
+Fri Oct 17, 2018
+
+Traction
+Product as marketing
+Speaking
+Affiliate
+Email
+Trade shows
+Existing platforms
+Sales
+Business dev
+Viral marketing
+Content marketing
+SEO
+Ofline ads
+Social and display ads
+SE marketing
+Unconventional PR
+Pbulcity
+Targeting blogs
+Critacal path
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Immediate Metrics
+# registrations to workshops
+# workshop attendees
+# Interactions
+# people on Workshops Interest Form
+# people on Marketing Research Form
+Ask attendees: how ppl found out about workshop, and connect to effort+$$ put into generating that channel
+Long Metrics
+# ethical livelihoods created
+
+Notes on Strategy
+
+Traction
+Scaling OSE workshops has not happened
+Heart of hearts - thinks that it’s to support OSE
+Waiting for feedback on one think
+Would still work for OSE
+Realistically - for how long?
+Long-term work Alex
+Doing critical path; microfactory-machines-houses
+Social infrastructure - onboarding flow
+Financial infrastructure
+Alex: 
+onboarding - explaining OSE in an automated way
+Learn to do CAD - to do 
+Discourse for Feedback loop
+Put order around entrepreneurship on toolset parts that already exist
+Such as recycling business
+Critical path work - OSE Fellows as project stewards for a machine
+Sara
+Onboarding ramp is critical
+Demo Facility - that does us justice - heard this from multiple people
+Person in charge of the OSE Gala Event
+Alex - working 3D printer workshops would be a Proof
+Live event w
+Dixon - learn 3D printer fabrication via a suite of tools
+Unique thing is the Ecology
+Laser cutter is a better example - for people
+Identify assumptions
+Cannot get people to pay - who wants to buy?
+Market research
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Workshop Design
+Refine the design of the workshop
+Sell a kit - we support people building them
+Weekend time and travel wears Sara down
+Makes sense if we prepare an event that is secure
+We are focusing on R&D as we do kits.
+
+
+Thurs Oct 17, 2018
+
+Agenda
+Can we do….this??? https://imgur.com/9kSgqjw RE: Donation Drive a.k.a “Keep OSE Afloat: 3D Printed Boat Giveaway”  
+Sara: Hackerlab update… they want the recycling set! Affiliate marketing is agreed… proceed Nov 17 or Dec 1
+Event announcement check list / work flow 
+[[Event Posting Checklist]]
+New website page: https://microfactory.opensourceecology.org/donate/  - nice 
+Kits
+Full kit - $300 - define the scope
+Just 3dp + drop ship
+https://microfactory.opensourceecology.org/?page_id=3918- 404 error
+Keeping meetings short
+Posting new workshops
+Motor Photos
+Difficult Questions:
+Compare PrusaI3 to RepRap to D3D
+Logistics Events Calendar: http://calend.ly
+Today’s Action Steps
+Post 2 workshops on site
+[] Alex: update the flyer
+[] Alex: share flyer as editable
+[] Alex: post in places or send emails that make sense: libraries, coworking spaces, 
+[] Alex: Meetup.com: setup for CounterCultureLabs
+[] Alex: EventCalendars: do what CCL recommends 
+[] Alex + Sara: Post link to Sacramento Library Room Request Form / Hackerlab Contact on Venue Spreadsheet
+[] Alex: create a template for meeting notes when talking w/ folks
+[] Alex: draft an onboarding flow to ask for donations
+[] Alex: prep demo presentation to be ready for Maker Faire
+Sara: Confirm Nov 17 Sac Hacker Lab 
+Follow up with Sacramento Public Library 
+Wiki donation drive…. 
+Put paypal donate direct on microfactory 
+Notes:
+Events: check check check	
+
+Final Schedule
+Oct 27 - Counterculture
+Nov 3 - Sacramento Public Library - pending approval
+Nov 10 - SFPL
+Nov 17 - Sacremento HackerLab - pending
+Nov 24 - Port Makerspace - pending
+Updates
+One comunity - https://www.facebook.com/onecommunityfans/ 
+Scope of Kit
+Shipping
+Copy
+Kit making process
+Buy button
+Workshops
+CounterCultureLabs
+Nov 3  secured?
+Online form
+Port Maker Space
+New maker space is being created
+Nov 24 looks good
+Affliate marketing 30% of what they bring in
+Clarity on 30% of $300, not $800
+Connections:
+https://sites.google.com/site/bioprinterwiki/
+Nov 17-  good for Counterculture Labs
+6 weeks planning time is ideal
+Mr. Nile at Hackerlab - Sacramento - same affiliate - $90
+They are a FabLab
+Interested in Filament Maker + Grinder
+Patrick from BioCurious - San Jose at Biocurious
+Processes
+https://wiki.opensourceecology.org/wiki/P-documentation_naming-conventions
+Tidbits
+https://colleengraves.org/new-here/
+https://web.media.mit.edu/~mres/papers/IDC-2005.pdf
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Wed Oct 16, 2018
+
+Agenda
+Flyer Plan for Events -
+Speaking at Conferences
+Podcasts? 
+Sara: Website Update 
+https://microfactory.opensourceecology.org/workshops 
+Sara: CA BOM Inventory 
+https://docs.google.com/spreadsheets/d/13xlcwpE_tG0Q4b1glRe4apmjujSjTKmn80Ga5mkkcrk/edit?usp=sharing
+Sara: Hackerlab venue update
+Sara: Marketing materials for Maker Faire 
+Sara: 8mm rod shipping delay….? 
+Venue - Nail the Sacrameto Libraries
+Nov - 3rd - Non-hackerspace at Sacramento Library
+Nov 17 - 
+Nov 24 - Hackerspace at SPL; or Biocurious; or Omni Commons
+Today’s Action Steps
+
+Educator page on Microfactory 
+Marcin - Marketing Protocol.
+Track 3D Printed part production on printer log pages - Embed a spreads heet so we can graph production
+Alex: make a new flyer w/ QR code and adjusted copy w/o $799 w/ kit
+Alex: Follow-up w/ Michael: ask to get flyer up in other libraries
+Alex: meet up Port makerspaces at 2pm and see if we can setup workshop
+Alex: email hackerspaces w/ new flyers and see if they’ll post it up in Bay.
+Alex: get the sacramento space.
+Follow up on rod shipping delay with McMaster 
+Business card: remove bracket around logo (use just text LARGE) - change website to opensourceecology.org 
+https://wiki.opensourceecology.org/wiki/OSE_Graphic_Guidelines 
+Alex Log
+Sara Log
+Notes:
+Hackaday superconference - alex went to a Hackaday Meetup
+“Hackers=social mission> Makers=entertain yourself mission”
+ https://wiki.opensourceecology.org/wiki/Conferences 
+Clarifying: traction… using channels you might not think of at first.
+Port Maker Space 
+Wiki: graphics guidelines (arvol + ubuntu condensed?)
+True Fans - $600/month
+Donation levels; Swag
+Onboarding: https://wiki.opensourceecology.org/wiki/P_:_Onboarding
+https://wiki.opensourceecology.org/wiki/True_Fans + https://wiki.opensourceecology.org/wiki/Donate 
+Patreon costs ? Transparency on the wiki
+4 information products:
+Civilization Starter Kit DVD v0.01
+OSE Videos 
+OBI Webinar (12 webinars)
+3D Printer Build Manual
+3D Printed - Keep OSE Afloat
+Locations:
+Nov 3 - off the table, this is Sacramento library.
+Nov 10 - off the table, scheduled in SF library already.
+nov 17 + nov 24 - 
+Options: biocurious
+sacramento hackerspace, (affiliate marketing, 30%)
+Nile; first weekend of dec; 
+Nov 17 
+Meetup groups on meetup 
+3 locations; nile says sac or rocklin 
+You are a fablab ; rocklin has sierra college partnership ; ccmi cal col maker initiative 
+They’ll print flyer - description 4:3 photo 
+Nile says name drop him to Tim Priers of World of Wonders (Lodi kids science museum) 
+They want a plastic grinder & filament maker REALLY BAD 
+Omnicommons
+port makerspaces
+Documentation Naming Conventions: 
+BEM - Block Element Modifier (CSS thing) - make object oriented CSS
+Non-leading questions are harder than leading questions
+Sales conversation - sell. Discovery Conversation - discover
+Save the sales conversation for another specific time, where they offer
+Stay to one hour at one hour - stay to time limit	
+Soft understanding - that we should take no more than 1 hour
+Meeting Saturday 10/8
+
+Priorities
+Dixon Log
+
+Tue Oct 15, 2018
+
+Agenda
+Build Event Attendance : 2, 2, 4, 6, 6
+Post SFPL -  Nov 10
+Secure libraries? Sacramento Public Library - Nov 3
+Nov 17 - San Jose Public Library or 
+Nov 24 - Omni Commons
+Shipment receiving - Harbor Freight Purchases - more tools
+Prep for Maker Faire - 
+Marketing report -
+Kit Certification? - Wed October 24tj
+Documentation: abbreviated
+Flyer 
+Post flyers at library
+Today’s Action Steps
+Visit SFPL - Alex 
+Post SFPL on website - Sara
+Google Ads
+FB post on Maker Faire
+Workshop included.
+Follow up with Sacramento Public Library - they have a maker space
+Marketing of first event - Marcin
+Eventzille Credentials to Sara
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Notes:
+Main tension - $800 - and how many people are willing to do this
+Better understand what we are doing
+Remote events as a possibility
+Sara - pushing forward donations
+40% of 15% can sign up for True Fans
+Workshops are a burden logistically
+Not unless we get lots of people
+Securing libraries - prebuilding work?
+Prep for maker faire
+1 printer + parts
+Presentation - on widescreen monitor
+Networking dinner night before
+Laser Cutter - Dixon - 
+Document bed coordinates
+Adjusting bed location in gcode
+First Round Documentation - Alex
+Ask: Dixon to go thru it w/ laser cutter
+Example: plastic grinder
+Documentation Standards: Abbbreviation
+David Li - Robotics Construciton Set of Universal Axis
+Posting on FB for Maker Faire
+
+Mon Oct 15, 2018
+
+Agenda
+https://wiki.opensourceecology.org/wiki/Venue_Selection_Protocol
+https://wiki.opensourceecology.org/wiki/Cold_Email_Cold_Phone_Call
+Google Adwords, etc.
+
+Action Steps
+Add working openly disclaimer into email signature
+Get places for 
+Send a follow-up to Counter Culture Labs
+
+Strategy
+Get the VENUE FIRST!!! -- see below for info to fill out to know when it’s good.
+A contact, the date and time
+“Lead time” -- 
+“Availability” -- always in use?
+Hours… 
+Find out calendar spaces… to figure out when weekend… etc. 
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Updates
+Zello?
+7 day OSE crash course, blog SEO marketing & email onboarding flow: targeting public and highly interested folks to onboard, and to get donations
+Updated demo presentation, still a WIP
+
+Checkin
+Dixon: managing despair (seasonal affective disorder in northern utah humans)
+Alex: going back to the bay
+Sara: doing good.
+Updates
+Maker Faire: 8x10 space to do what we will. Turn demo presentation into 3 little booklets people can read through, then sign up. Also have a 3d printer running, and a schedule to build differene pieces of the thing.
+Thinking about onboarding: what ppl should learn about OSE in first 2-3 emails that are sent as an autoresponder, teaching them, followed by an ask.
+Workshop PR draft: https://docs.google.com/document/d/1RgimEd0XKdA_Or0CwNGKRH59Kr_TqJSNnUuGWUlpVo8/edit?usp=sharing 
+Microfactory WP set up with Analytics, can’t find how to add this on OSE WP. 
+Some style edits made to Microfactory WP 
+
+Printers
+Alex’s printer: bed not level? (on edges, the first layer fails) and lack of print cooling fan ruining prints (plastic is being connected between prints)
+Solution 1: use a box fan: 
+Solution 2: print “one item at a time” through machine settings, set printer head size, and then do the “Print 1 object at a time”
+Sara’s printer: got the filament out….but can’t get it in! 
+S1: sharpen fiament end lilke a pencil so it’s less likely to get into a lip
+S2: bend filament straight so it goes straight down
+S3: measure the extruder size
+D1: hole in the heat sink that goes down to the heat break:
+3mm: this will be 3mm (bc it fits perfectly for… 2.75mm filament)
+1.75mm : this will will be 4mm (bc it needs teflon)
+Fri Oct 12, 2018
+
+Agenda
+
+Action Steps
+Sara: Wordpress sites; set up conversions for Google Analytics & Ads 
+Send out workshop press release with some photos to media outlets in bay area 
+1 Million Cups application? 
+Set up Sacramento workshop for first weekend November 
+Alex: document what sara does
+Dixon: get the laser welded, get the other parts for your shredder
+Go to staples and get 25 copies of flier printed for distribution in Oakland
+Alex: partially document the shredder
+[x] Alex: create a template for making partial documentation (to be re-used in different contexts for training folks too)
+Alex: make demo presentation better and turn it into a thing for Maker Faire
+Dixon: get the zello app to communicate by walkie talkie w/ ose legends
+All: talk to Steven at 5pm PT.
+
+Noted
+Open source Weed killing machine for inviting lots of ppl to campus https://hackaday.io/project/53896-weedinator-2018
+http://rosagriculture.org/
+https://www.spacebuckets.com/ - drag and drop to make, total cost: $100 to grow herb  or weed. Yields typically 1oz, maybe 2oz if you’re a wizard. $400 for an oz of weed. Takes… a month to 3 months?
+Board game idea: https://wiki.opensourceecology.org/wiki/Board_Game_Sketch:_ReVearth
+https://www.youtube.com/watch?v=ALOs57a3dGs
+Gaming engine: godot, unity, unreal engine -- can be mobile ready
+Build a village of 200 people you know? Can leverage OSE ideas.
+Go around the world mobilegame you can playfor 3 minutes.
+https://www.youtube.com/watch?v=gTDlSORhI-k&vl=en
+https://godotengine.org/showcase
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Checkin
+Note - OSE Linux video does work - documented at [[OSE Linux]]
+Alex tired but good - printed
+Sara - tired but good
+Updates
+Survey - update + email
+Application to East Bay Maker Faire - submitted
+Shipping - $280, UPS freight via Uship
+Gigabit fiber ¾ mile away - will follow up
+Thu Oct 11, 2018
+
+Agenda
+Dixon - log it - 
+Shipping - $280, 450 lb. Sara - coordinate? Pickup time. 
+93.33 for Sara and Alex, $186.66 total
+Dropoff detail. Add 1.75 mm neck.
+OSEmail posting
+We are sending our first ever survey to the email list
+Involve 
+Part printing?
+Drop Ship of 4 part sets - 3 mm extrude
+Venue  
+Marketing - 
+Calendars online
+Flyer postings - visit hackerspaces, friendly coworking spaces 
+Log in to website - done
+
+Action Steps
+[x] Sara - Follow up with UPS to get pickup time 
+Marcin - Send survey to OSEmail -
+[x] Marcin Bio - Sara Bio and Alex Bio: https://wiki.opensourceecology.org/wiki/Alex_Au_Log#Thu_Oct_11.2C_2018
+[x] Sara and Alex - Continue printing parts
+Post to Calendars
+Research some more
+Add spreadsheets
+Start a Newsletters Spreadsheet sheet
+Venues as well in same 
+Coworking spaces - they may charge
+
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+Marketing’
+Google Ads
+Applicable to schools
+Ex - buy 3d printer | build 3d printer | make 3d printer
+Really understand it
+If you’re doing 5-10 prints /month
+Lowest part count in the world
+Most well documented printer in the world
+If you don’t like it, we’ll take it back, money back guarantee, no questions asked, 30 days
+Conversion through wordpress site
+Needed for relevant adwords at $3-5 / click
+FB ads
+Landing pages for website
+
+Make your own 3D printer
+You own it!
+Money back guarantee - 30 days
+Build your own printer
+Buy a 3D printer
+
+Google Ads
+
+Notes
+
+
+
+Updates
+Picture and post at Uship after meeting
+Possible to include 1.75mm neck and PTFE tubing? 
+1st flyer: https://wiki.opensourceecology.org/wiki/File:3D_Printer_Workshop_Flyer.pdf
+Please link to source
+Add useful prints in future flyers? 
+Market research will tell us
+Talk to more people
+Professional email footer: https://webapp.wisestamp.com/
+New 2nd email: https://wiki.opensourceecology.org/wiki/Cold_Email_Cold_Phone_Call
+Sara still unable to log in to Wordpress 
+Maker faire in east bay: http://eastbay.makerfaire.com/ (presenter application due TODAY!!!) 
+Let’s do it
+Printing?
+Alex - first thing
+Sara - 2.85 neck
+Design curriculum for 3d printer objects?: https://www.udemy.com/designing-for-3d-printing-with-fusion-360/ 
+FreeCAD 0.17: https://www.youtube.com/channel/UCcaEIX-zzevqeqQsGLqiRuA/videos
+FreeCAD 0.16: https://www.youtube.com/channel/UC_9HwDkwxllq5lFGkYBIH9g
+We want to reduce freeCAD so it’s like blocksCAD or tinkerCAD?
+How do we reduce time spent
+Do 80% of design w/ 1 hour of instruction?
+Create a workbench in freeCAD that facilitates workflow
+Also team management, process mgmt in coordinated design
+Design engineering sensibilities 
+Design engineering challenges of increasing complexity
+WED Oct 10, 2018
+
+Agenda
+Marketing progress
+Metrics and weekly goals - marketing, production, products
+Saturday collaboration architecture
+Weekly product - on the wiki
+Dev Template and CAD for laser cutter
+Notes
+Curriculum on 3D printer - link?
+
+Action Steps
+Login for sara
+1.75 neck and PTFE tube for sara
+Part printing - Sara + Alex
+Survey for people on our list - get real data - from people interested about our work
+OSEmail - Survey (Google Forms), Paragraph on Immersion Program
+$5 to hold your spot - option for workshop - register for free
+Clarity on Ask:
+Conversation is for a phone call
+Hosting workshop space
+Meeting them, presentation, 
+Post this flyer
+Do you have event calendar
+Press kit - press release
+Website + blogs - for press release
+
+
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Tue Oct 9, 2018
+
+Check-ins
+Getting bids today. Shipping what’s on pages 3-6 here
+Sara ran into issues
+Alex - working with Sara was easier than alone. JB weld on spool holders. 3-4 hours to get everything together. Bad part. Got it running from another control.
+Dixon - able to Print - guitar picks are good.
+ Notes
+Visit hackerspaces and post flyers - get market researh
+Open Source Clubs - https://opensource.mozilla.community/find-club/ 
+Linux User Groups - http://lugslist.com/ctry/usa.php?lg=en
+Wiki -https://wiki.opensourceecology.org/wiki/Friendly_Organizations 
+https://wiki.opensourceecology.org/wiki/Open_Source_Projects  
+Action Steps
+[X] Flyer - today or tomorrow. Change flyer from colorful prints to useful prints.
+3d prinerPallet Pictures + Bids. Sara Bajor, Lodi.
+Mozilla Headquarters Event  Hackaday  , Appropedia, Humboldt 
+[X] Venue - Anthony call
+Sacramento + San Jose - library + hackerspace visits 
+University groups on Open Source 
+Alex - start a blog post to post + pictures 
+Ferdi followup for Fab Labs in SF area
+OSE - Workshops FB Page 
+
+OSEmail - for Califrnia friends
+Post to OSE Workshops. 
+Library in the running? 9-5 days in Oakland
+Alex oods and ends: 
+Agenda
+[[Sara Printer #1 Log]] + 
+Printing Parts Update 
+Market Research Update
+Who to talk to? Schedule conversations
+Venue for Oct 27 Update - talk to Anthony
+2 More Venues + Posting at microfactory - FreeOTP + Google Authenticator
+Priorities
+5A Grinder, M5 + M3 Bit, P1 + P2 Bit
+Go over tools list for Harbor Freight Visit
+Tax exempt at Harbor Freight
+FreeCAD Workflow Intro - big picture.
+Alex Log
+Sara Log
+Priorities
+Dixon Log
+
+Mon Oct 8, 2018
+
+Updates
+Cold_Email
+Location Research: Location research 
+Discourse: no updates
+ NOTES:
+Main purpose of OS design is to demistify, not design.
+30-45 minutes for activities
+15 min intros
+Motivating is a bigger picture
+Teaches people to prototype
+
+Agenda
+
+
+Action Steps
+[x] Alex calls Oakland makerspaces AND LIBRARIES?
+[x] Alex calls dad’s friends for community college connections
+[]Alex makes a flyer and begins posting them around
+[]Sara researches local event calendars 
+[]Sara submits workshop event to local event calendars
+[]Sara investigates 1 Million Cups presentation 
+[]Alex organizes questions to improve demo presentation
+[x]Marcin Add Sara + Alex to Analytics
+[]Marcin Email Michael about the other analytics OS
+[]Marcin Add sara to edit old site
+[]Add San Jose and Sacramento venue search
+[x]Marcin Publish 3DP Manual
+[]Marcin ship Uship
+[]Sara and Alex add log hours
+Alex Log
+Sara Log
+
+Oct 8 Agenda:
+Taxonomy on wiki - 2 minutes. Dev Template, Using that as Taxonomy, knowing when to start new pages and at what level of modularity
+Quarterly Product Release - Low 3D Printer Kits on Website. Sara - filament maker. Dixon - Laser Cutter. Alex - assist Dixon on docs. First draft of docs - by end of year. Finish getting parts printed right now.
+Printing reliably - Dixon - 1 printer working. 40 mm/sec + 2 mm retraction. Second - swap out motors.
+Shipping - grinder for cutting rod, drill for hole frames
+3dp website lesson from Catarina and logins to Sara (Wordpress permissions - Sara)
+Post Nov 3 and 10 events
+Modules for Curriculum  - CAD in 1 hour - [[FreeCAD 101]] - [[OSE Development + Taxonomy in 1 hour. The latter is a crash course on 'how to coordinate and keep track of information'. 3rd - from shop - 2nd - one with extruder taken off.
+3Day Curriculum Definition
+Onboarding reference: https://wiki.opensourceecology.org/wiki/Alex%27s_Onboarding_Notes
+3D Printer Design Guide and FreeCAD Design Workbench Specification
+Get someone to execute from FreeCAD community 
+Venue secured?
+Marketing plan - hackerspace flyer and hackerspace postings throughout the Bay Area - 3 fablabs, 15 hackerspaces [1], 13 community economic development organizations in the bay area - [2]. Strategy - visit and post, talk to people if they are available. 
+Clarify date of payment - Bank Check mmid month and end of month.
+Rosa got a job
+One time payment for Alex this week.  
+Priority list, contextualized in terms of org strategy
+Wiki List of items on the plate
+So that if there is free time, then could work on other things.
+Dev meet - 12 PT, 2CT
+1 Million Cups - Alex and Sara worth doing - Sacramento Sara - opportunity to articulate message.
+TechWorkersCoalition - send email
+Google Ad Words - set up conversions with website. Puts a cap of $2 of cost per click. If you use a specific bidding strategy - Google Analytics from an ad - includes some Javascript. Google Ads also requires a 5% click rate? Impressions - how many people were shown the ad.
+Next - craft your campaign

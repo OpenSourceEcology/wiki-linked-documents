@@ -1,0 +1,127 @@
+Title: Dev Team Meeting Aug 14, 2018
+Source: https://docs.google.com/presentation/d/1k-rqAbnBa1aBxqpAfQBlNv8yyvD5frbONlaBWF6umyQ
+Linked from: https://wiki.opensourceecology.org/wiki/August_2018
+
+OSE Dev Team Meeting Agenda
+Tue Aug 14, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - Lyman + Recyclebot filament Makers
+Eric - 
+Jon - continuting progress on 3D printer
+Abe - COLMAP & PC CAD
+Task Allocation
+Note taker - 
+Meeting Maintainer
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+Using github extension syn ? for scrum project management
+Gitlab
+
+Notes
+New Fellow Sarah & Alex joining meeting
+New Devs - Miles and Jesse on Power Supply
+Filament maker work
+Simple Arduino power supply
+Final day for fellowship dues
+Good spike in Dev team hours GO TEAM!
+See FB groups page First 3mm filament off latest Lyman Filament Maker from pellets
+Next steps to grind & recycle plastic instead of pellets
+Larger screw system for filament extrusion speed
+Precious plastic system good
+COLMAP point cloud of drill by Harman
+John continuing work on D3D including plastic frame
+Work on transformer testing for Arduino PSU
+Jose in Netherlands commons platform
+Go Commons Team Presentation
+Open group organization - Use git
+GitKraken GUI for git for timelines and projects
+Discussions on git platforms and openness
+CNC plasma torch table on github by Polemidis (Emmanuel)
+YT video of CNC Torch Table
+Firewood Processor on github
+
+NotesHow
+
+Polemidis - https://www.youtube.com/playlist?list=PLQLtWF0kQdgJpG03wtzPxphBPQT3o1nQ1
+Github repo - firewood processor - https://github.com/goscommons/firewood-processor 
+Service on top of Github that does Scrum - project boards into scrum framework.
+
+
+Questions
+Can this work for an AC-DC power supply?
+Wall Outlet
+120V
+Rectifier
+Arduino 10kHz 
+Switching + 
+Power 
+Transistors
+1/10 duty cycle means we now have apparent 12 V. Done?
+Do we still  need a transformer if we are at 12 V?
+Apparent 12V output (time scale 10 kHZ, >100 pulses per 60 hz cycle) 
+
+Continuing D3D
+
+
+Takacslog - 
+D3D Ohio 8/14
+
+Assembly of D3D hotend almost finished.
+Some electronics rigging
+
+Precious Plastic Shredder Arriving Today
+CAD from 
+Precious
+Plastic
+OSE CAD
+x 18
+
+Build Procedure
+
+Build breaker bar
+[18] ¼”x2” flat, 1” long
+[18] 3/16”x2” flat, 3” long
+
+
+
+
+Build shallow (2” deep) Box around breaker bar
+
+
+
+Add bearings
+
+
+
+
+Add shaft
+Weld on tines
+Put a handle on shaft, test it
+When it works, extend sides up to get a box shape:
+Shaft on Top
+6” 
+
+Recyclebot Build - Parts Ordered from BOM
+
+Dev Narrative
+
+Ruslan
+
+
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+Made changes to PCv17.11 added to PCv18.01 including engine dimension corrections requiring the larger frame.
+
+Power Cube on CAD on Github
+Next more plumbing
+Photogrammetry tests using COLMAP
+GPU and time efficiency of 3D from photos

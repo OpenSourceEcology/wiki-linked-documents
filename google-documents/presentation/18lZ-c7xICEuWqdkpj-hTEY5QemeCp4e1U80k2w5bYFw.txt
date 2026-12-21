@@ -1,0 +1,310 @@
+Title: D3D Tech Tree of Choices
+Source: https://docs.google.com/presentation/d/18lZ-c7xICEuWqdkpj-hTEY5QemeCp4e1U80k2w5bYFw
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Printer_Design; https://wiki.opensourceecology.org/wiki/Tobben_Log
+
+D3D Printer - Tech Tree of Choices
+Functional Requirements
+Frame
+Structural components
+Coordinate System
+Shape
+Geometry
+Bed
+Linear Actuators
+Motors
+Feedback mechanism
+Extruder
+Hot end
+Controllers
+General purpose chips
+Firmware
+Specialized chips
+Circuit boards
+
+D3D Printer - Tech Tree of Choices
+Functional Requirements
+Frame
+Structural components
+Coordinate System
+Shape
+Geometry
+Bed
+Linear Actuators
+Motors
+Feedback mechanism
+Extruder
+Hot end
+Controllers
+General purpose chips
+Firmware
+Specialized chips
+Circuit boards
+
+Functional Requirements
+Buildable during 1 day workshop, even for inexperienced builders.
+OSE label documented.
+Automatic bed leveling mechanism
+OSHWA certification compliant
+$500 in parts for single print head version
+Wirelessly controllable
+Capable of storing and independently running wirelessly uploaded gcode
+Ninjaflex print capable
+Single print head version easily extendable to accommodate quadruple parallel printing
+Capable of hours of maintenance free printing between any required fix
+Independent parts must be used in such a way that the complete design is easily scalable up to sizes that support meter scale 3D printers
+Addable clear enclosure
+Modular tool head attachment
+Functions as an effective Repstrap
+XY-fixed build platform
+Heated build platform that can be retrofitted readily without compromising bed leveling mechanism.
+Capable of bumping (strong and tall) prints off of build platform without human assistance
+Works with open source filament from open source filament extruder
+Functional Logic and design rationale is fully documented
+Capable of printing currently mass produced conductive filaments
+Modular linear actuators
+
+Note that this is the snapshot from Requirements presented on the OSE wiki that regulates version 1 or the Tech Tree of choices. Any development of the requirements themselves takes place on the OSE wiki page.
+
+D3D Printer - Tech Tree of Choices
+Functional Requirements
+Frame
+Structural components
+Coordinate System
+Shape
+Geometry
+Bed
+Linear Actuators
+Motors
+Feedback mechanism
+Extruder
+Hot end
+Controllers
+General purpose chips
+Firmware
+Specialized chips
+Circuit boards
+
+Structural Components
+Ready built structures
+Threaded Rod
+Square Tubing
+Round Tubing
+Beams
+Tubing
+Rods
+Smooth Rod
+Furniture
+Walls
+Open
+Beam
+Round Tubing
+
+D3D Printer - Tech Tree of Choices
+Functional Requirements
+Frame
+Structural components
+Coordinate System
+Shape
+Geometry
+Bed
+Linear Actuators
+Motors
+Feedback mechanism
+Extruder
+Hot end
+Controllers
+General purpose chips
+Firmware
+Specialized chips
+Circuit boards
+
+Coordinate System
+Orthogonal
+Cartesian
+Cylindrical (XY-polar)
+Non-
+orthogonal
+Delta Rostock-
+style
+SkyCam-
+style
+2d serial manipulator
+SCARA
+3d Parallel
+2d Parallel
+3d serial manipulator
+Full delta
+
+D3D Printer - Tech Tree of Choices
+Functional Requirements
+Frame
+Structural components
+Coordinate System
+Shape
+Geometry
+Bed
+Linear Actuators
+Motors
+Feedback mechanism
+Extruder
+Hot end
+Controllers
+General purpose chips
+Firmware
+Specialized chips
+Circuit boards
+
+Shape
+“Standing cross”
+“Tower”
+“Prism”
+“Box”
+“Standing 2D frame”
+“Robot arm”
+“Steward Platform”
+
+Linear actuator
+From https://www.firgelliauto.com/blogs/news/18090539-linear-actuator-how-to
+Sequence of questions that Firgelli Auto ask customers choosing linear actuator:
+What are you using it for?
+How much force do you need?
+How much stroke ('travel') do you need?
+How fast do you need it to move?
+And finally, how often do you need it to do this?
+
+
+
+D3D Tech Tree of Choices
+XYZ Beam Frame
+Structure
+Box Frame
+Bed
+Extruder
+Threaded rod prism shape (Mendel Type)
+Geometry
+Hanging Printer
+Threaded rod prism shape
+Heated Platform as Structure
+Square Tubing
+Round Tubing
+Delta Printer
+Direct Extrusion
+Bowden Extrusion
+Flex Drive Extrusion
+Precision System
+“Standing cross”
+Controller
+Threaded Rod
+Stepper Motors
+Motion
+Smooth Rod
+Coordinate System
+Cartesian
+
+D3D Tech Tree of Choices
+XYZ Beam Frame
+Structure
+Box Frame
+Bed
+Extruder
+Threaded rod prism shape (Mendel Type)
+Geometry
+Hanging Printer
+Threaded rod prism shape
+Heated Platform as Structure
+Square Tubing
+Round Tubing
+Delta Printer
+Direct Extrusion
+Bowden Extrusion
+Flex Drive Extrusion
+Precision System
+“Standing cross”
+Controller
+Threaded Rod
+Stepper Motors
+Motion
+Smooth Rod
+Coordinate System
+Cartesian
+
+D3D Tech Tree of Choices
+XYZ Beam Frame
+Structure
+Box Frame
+Bed
+Extruder
+Threaded rod prism shape (Mendel Type)
+Geometry
+Hanging Printer
+Threaded rod prism shape
+Heated Platform as Structure
+Square Tubing
+Round Tubing
+Delta Printer
+Direct Extrusion
+Bowden Extrusion
+Flex Drive Extrusion
+Precision System
+“Standing cross”
+Controller
+Threaded Rod
+Stepper Motors
+Motion
+Smooth Rod
+Coordinate System
+Cartesian
+
+D3D Tech Tree of Choices
+XYZ Beam Frame
+Structure
+Box Frame
+Bed
+Extruder
+Threaded rod prism shape (Mendel Type)
+Geometry
+Hanging Printer
+Threaded rod prism shape
+Heated Platform as Structure
+Square Tubing
+Round Tubing
+Delta Printer
+Direct Extrusion
+Bowden Extrusion
+Flex Drive Extrusion
+Precision System
+“Standing cross”
+Controller
+Threaded Rod
+Stepper Motors
+Motion
+Smooth Rod
+Coordinate System
+Cartesian
+
+D3D Tech Tree of Choices
+XYZ Beam Frame
+Structure
+Box Frame
+Bed
+Extruder
+Threaded rod prism shape (Mendel Type)
+Geometry
+Hanging Printer
+Threaded rod prism shape
+Heated Platform as Structure
+Square Tubing
+Round Tubing
+Delta Printer
+Direct Extrusion
+Bowden Extrusion
+Flex Drive Extrusion
+Precision System
+“Standing cross”
+Controller
+Threaded Rod
+Stepper Motors
+Motion
+Smooth Rod
+Coordinate System
+Cartesian

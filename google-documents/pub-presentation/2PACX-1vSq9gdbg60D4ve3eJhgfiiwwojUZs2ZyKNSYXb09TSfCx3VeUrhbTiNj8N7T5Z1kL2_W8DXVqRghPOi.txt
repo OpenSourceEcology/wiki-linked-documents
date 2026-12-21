@@ -1,0 +1,30 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSq9gdbg60D4ve3eJhgfiiwwojUZs2ZyKNSYXb09TSfCx3VeUrhbTiNj8N7T5Z1kL2_W8DXVqRghPOi/pub
+Linked from: https://wiki.opensourceecology.org/wiki/DXF_Export_in_FreeCAD
+
+## slide 1
+DXF Export from FreeCAD
+
+Process: Shape2DView in Draft gets 2d from 3d
+SVG export, open with Inkscape and save as DXF. Note there is R12 and R14 DXF, I used R14.
+Scaling Issues: units come out different in each. Units in FreeCAD and LibreCAD are inches.
+
+g
+
+## slide 2
+Results are Random when units in FreeCAD are Inch vs mm - no visible scaling factor
+
+2.82 ratio of sizes results when import is from mm unit or inch unit in FreeCAD
+Resulting saved DXF from inkscape appears same as before
+Conclusion: WTF? This issue must be nailed, or it will be a perennial problem for in-house and outsourced flat CAM jobs
+
+g
+
+## slide 3
+Import of 1-18 scaled.dxf
+
+Very small - when units are inches
+
+g
+
+25.4 scale factor when LibreCAD units are mm

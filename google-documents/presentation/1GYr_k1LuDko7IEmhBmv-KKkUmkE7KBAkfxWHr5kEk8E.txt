@@ -1,0 +1,544 @@
+Title: CEB Controller
+Source: https://docs.google.com/presentation/d/1GYr_k1LuDko7IEmhBmv-KKkUmkE7KBAkfxWHr5kEk8E
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_2016; https://wiki.opensourceecology.org/wiki/CEB_100; https://wiki.opensourceecology.org/wiki/CEB_Controller_Automation; https://wiki.opensourceecology.org/wiki/CEB_Press_6; https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Controller_Module_-_3D_CAD; https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Controller_Module_-_CAM_Files; https://wiki.opensourceecology.org/wiki/CEB_Press_6_-_Overall_Machine_-_Firmware; https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v19.01; https://wiki.opensourceecology.org/wiki/CEB_Press/Current_Downloads
+
+Lead Contributors:
+Kliment Yanev
+Marcin Jakubowski
+Edo Licina
+Arif Yilmaz
+Aidan Williamson
+Jose 
+Gabriel Kind
+
+Source File:
+OSE CEB Press Controller Files
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+CEB 6 Control System Integration
+Kliment Edition, Revision 2 - June 2014 
+Open Source Ecology Build Instructions
+
+CEB Controller
+Kliment Edition
+rev2, v14.06
+Controller Mount Plate
+Controller Case
+Controller Board
+
+Table of Contents
+Controller Overview
+Build Instructions
+Old Trovebox assets
+Controller Wiring
+Controller
+Solenoids + Pressure Switch
+Battery Connection
+Code
+Arduino Environment
+Uploading code to Teensy
+Testing Codes
+Manual Motion Testing - 0
+Automatic Testing - 
+Code Logic
+Final Running Code
+Enclosure - see Trovebox for Kliment build
+Logic
+Startup and Troubleshooting Procedure
+Controller Case - Ponoko ordering
+
+We are using a controller redesigned from Zach Dwiel’s implementation to a professionally-fabricated PCB and a laser-cut transparent case.
+Arduino provides the platform basis
+Solenoids are off-shelf, proprietary
+Brick Press electronics design and mechanical design is 100 % OSHWA Open Hardware compliant
+OSE license is GPL for code and CC-BY-SA 2.0 International for designs
+
+Controller Introduction
+
+See build on Trovebox
+Download schematic and layout- 16  MOSFET version
+Fritzing appears to not work with .sch files
+Eagle CAD and gEDA work.
+Download Eagle on Ubuntu; right click for Properties and under Permissions click on “allow executing file as a program”  
+Now open the Schematic
+Note that the schematic shows the theoretical connections between components, and Layout is the actual routing that will be printed on your circuit board. These are 2 views of the same board.
+See tutorial on how to convert from a Schematic to an actual Board Layout. It’s a process which begins by an automatical generation of connections, and then you provide manual assistance on the actual routing.
+Controller Wiring Diagram
+
+*indicator light panel not connected
+
+For proper wiring and understanding troubleshooting of code, we need to start with understanding main connections and identifying connection is which:
+Wiring: Simplified
+CEB Controller 
+Board
+(needs to be annotated)
+
+
+Solenoid 1
+(Main Cylinder)
+Pressure Sensor - 1000-3000 PSI
+12V Battery
+
+7 Indicator Lights
+1 ground wire
+1 left
+1 right
+1 up
+1 down
+1 shaker
+1 auto
+1 manual
+
+Manual Controls
+3 wire - up/down
+3 wire - left/right
+2 wire -shaker
+3 wire - brick height
+3 wire - drawer adjust
+3 wire - manual/automatic
+
+Solenoid 2
+(Drawer Cylinder)
+Solenoid 3
+(Shaker Motor)
+6 power wires (5A)
+5 solenoid (low side), 1 power
+2 wires
+power, ground
+2 signal wires 
++ and -
+main connector
+8 signal wires
+1 ground, 7 indicator lights
+8 signal wires
+1 ground, 7 indicator lights
+header plug
+
+First, verify wiring and pinout for code to be correct. See Test Code vs. Run Code
+Wiring: Troubleshooting
+CEB Controller 
+Board
+(needs to be annotated)
+
+
+Solenoid 1
+(Main Cylinder)
+Pressure Sensor
+12V Battery
+
+8 Indicator Lights
+1 ground wire
+1 power indicator
+1 auto
+1 manual
+1 left
+1 right
+1 up
+1 down
+1 shaker
+
+
+Manual Controls
+3 wire - up/down
+3 wire - left/right
+2 wire -shaker
+3 wire - brick height
+3 wire - drawer adjust
+3 wire - manual/automatic
+
+Solenoid 2
+(Drawer Cylinder)
+Solenoid 3
+(Shaker Motor)
+6 power wires (5A)
+5 solenoid (low side), 1 power
+2 wires
+power, ground
+2 signal wires 
++ and -
+main connector
+8 signal wires
+1 ground, 7 indicator lights
+8 signal wires
+1 ground, 7 indicator lights
+header plug
+Reverse Polarity Fries the Fuse (we are using a reverse polarity protection diode)
+main connector
+UP
+DOWN - 
+LEFT - 
+RIGHT - 
+PRESSURE SENSOR +/- (polarity doesn’t matter) 
+POWER +12VDC 
+POWER -12VDC 
+
+Download software. Current version is Arduino Environment 1.0.5
+Install add-ons for the Teensy++2 
+Arduino 101
+
+Before using any of the code, need to have Teensyduino add-on installed to Arduino Environment
+Download Arduino Environment from arduino.cc, as Ubuntu install via Package Manager does not support Teensy
+Current version is 1.0.5 (as of June 14, 2014)
+Download and Install Teensyduino add-on 
+Critical: “If you are using Linux, the 49-teensy.rules file must be copied to /etc/udev/rules.d/ to give non-root users permission to access the Teensy USB device.”
+Save a text file named 49-teensy.rules on your Desktop. Then press Ctrl-Alt-T to go into a Terminal window:
+cd Desktop
+sudo cp 49-teensy.rules /etc/udev/rules.d/ - THIS COPIES THE FILES INTO AN EXISTING FOLDER IN YOUR SYSTEM TO GIVE YOU ACCESS TO TEENSY AS A USB DEVICE
+
+Deprecated: Download code from Zach Dwiel (will not compile without Teensyduino add-on)
+Control Code and Header File
+Use Testing Code for Troubleshooting
+This code allows for manual control of all solenoids - measure that all solenoids receive signal
+Add pressure sensor and use Serial Monitor to see output value of pressure sensor (high or low)
+Reconcile Testing Code and Dwiel code
+Arduino Environment and Teensy++2.0
+
+Code 2: Working with Teensy 
+After Teensyduino is
+Downloaded - click on Properties and make Executable
+Teensy
+install
+Arduino Environment now shows Teensy++2.0 as a Board option under Tools
+Download Arduino 1.0.5 from Arduino.cc
+Teensy
+Download Site
+
+Code 3: Uploading to Teensy 
+Open Arduino Environment (Teensy add-ons installed)
+Plug in micro USB connector to Teensy
+Click the Upload button on top of the Arduino Environment interface to uplaod to the controller board - that’s it.
+LED on Pin 6
+
+Code Logic Matches Brick Pressing Sequence
+1
+2
+3
+4
+5
+6
+To set brick height in code (Dwiel Code):
+Line 508:
+      knob_primary_setting = 0.75 + analogRead(knob_secondary)/1024.0;
+
+0.75 determines the minimum size of brick, and 1024 determines how big of a size range you can vary between.  If you want a bigger range than 1", I'd suggest making 1024.0 into something like 256 to give you 4x the range.
+
+
+
+Eject (Brick)
+Load (Soil)
+Move (Brick)
+Close
+(Chamber)
+Compress
+(Soil)
+Open
+(Chamber)
+To Understand Code, Understand the Pressing. SEE VIDEO  Sequence
+Startup procedure: (1) Reset, (2) Calibrate
+Reset:
+Regardless of position, lower main cylinder slightly. Rationale: release pressure
+Move secondary cylinder right until pressure trips. Rationale: remove soil from chamber
+Calibrate: every pressing cycle, so if engine throttle changes, machine continues to press effectively
+Count time from start (left most position) to end of cycle (right-most position) on drawer cylinder.
+
+ 
+
+setup() - Set all digital outputs off -Verify if serial monitor is running on computer for printing debugging info
+Download code from Zach Dwiel
+Control Code and Header File
+First, understand the code:
+Code Logic - Dwiel Code
+Get pin numbers (addresses_
+from CEBManual.h
+Check the mode switch.
+if running manual or auto mode
+
+
+
+manual()
+set each output relay to the states of the input switches
+
+
+Loop through maschine states
+turn_shaker_on()
+
+Read the knob value for the primary cylinder
+
+Move the primary cylinder down until delay or pressure sensor reached limit
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Release soil into chamber:
+turn_shaker_on()
+
+Read the knob value for the secondary cylinder 
+
+Move the secondary cylinder down 
+
+Did pressure sensor reach limit ?, or if limit reached before (jammed) then correct jam (case 50)
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Move primary cylinder up until pressure reached
+Compress block
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Prepare for Release
+Slightly retract cylinder (primary cylinder down) to ease off pressure to prep for release
+Move secondary cylinder to the left
+
+Release Block
+
+Move secondary cylinder to the left
+
+Move primary up again
+
+then if it over extends, retract back slightly.
+
+Move primary down again
+Eject Block
+Move secondary to the right, then return it to the centre
+
+Start with simplified old code v2.0
+Use an output monitor to see what is happening
+Select Tools-> USB type->”Keyboard+Mouse+Joystick”
+Then select Tools-> Serial Monitor
+Needs to handle from 5 hp to 50 hp to produce 1-10 bricks per minute
+This means we can run 2 or even 3 actuators simultaneously to avoid necessity of flow reduction in hydraulic circuit
+Need to accommodate power fluctuation, for example, if Power Cube throttle is varied or if 1 of 2 stacked Power Cubes runs out of gas
+Develop individual modules and then put them together into one code so that one single code can run the machine AND include troubleshooting in off mode:
+Code Logic - from the Ground Up
+Startup - everything is OFF.
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Compress block
+Move primary cylinder up until pressure reached
+Compress block
+Move primary cylinder up until pressure reached
+Compress block
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Turn_shaker_off()
+Move primary cylinder up until pressure reached
+Move secondary cylinder to the left
+Read on/off switch on control panel, read auto/manual switch
+on-manual
+Manual Code
+Auto Code
+Read 5 buttons
+Test Codes
+Move Cylinders and Shaker Accordingly
+Read 5 buttons
+Go Through Test Codes
+Left
+Down
+Up
+Right
+Shaker
+Pressure Sensor Read - Drawer Bounce
+Drawer Timing - Drawer with Mid Stop + potentiometer
+Main Cylinder Bounce
+Main Cyl Timing - use the pot to adjust brick height
+Secret Button: Selects High Power Mode
+on-automatic
+Pressure sensor is adjustable from 500-1500 psi
+off
+Documentation in code
+
+Implementation  Code Download
+Startup - everything is OFF.
+Read on/off and auto/manual switch on control panel
+on-manual
+Auto Code
+Read 5 buttons
+Test Codes
+Move Cylinders and Shaker Accordingly
+Read 5 buttons
+Go Through Test Codes
+Left
+Down
+Up
+Right
+Shaker
+Pressure Sensor Read - Drawer Bounce
+Drawer Timing - Drawer with Mid Stop + potentiometer
+Main Cylinder Bounce
+Main Cyl Timing - use the pot to adjust brick height
+         none
+on-automatic
+Pressure sensor is adjustable from 1000-3000  psi
+off
+Code Requirements:
+Onlly essential functions are provided for manual, automatic, and testing operations
+Must work for any flow rate of hydraulic fluid, from 1-30 GPM.
+Pressure setting on bypass valve is 2300, and pressure sensor - 2000 - so we have a 300 PSI window of robustness - sensor may be giving up to  ~100 PSI high reading
+Sensor is +/- 35PSI + 3% of setting = +/- 35PSI + 60 PSI = +95/-25 PSI
+Manual pressing: buttons are used to move up/down, left/right, and shake the shaker
+Auto code:
+Initialization turns everything low
+Debounce  makes sure that a reading is taken only once for a high pressure event
+Time of stroke is measured on retraction of both primary and secondary cylinder (measure of interest is retraction for both cylinders)
+Auto code runs the shaker only during the full ejection of the brick (long stroke of the secondary cylinder). Note: secondary cylinder and shaker are turned on at the same time
+Drawer closing is set with a timer - moving from 0 to full retraction of secondary cylinder from left based on time calibration of drawer
+Upon pressing a brick, main cylinder retracts slightly to relieve pressure from drawer.
+Main cylinder retraction is timed by potentiometer from 0 to full retraction from top (0 to full stroke of main cylinder)
+At minimum pot setting, the main cylinder goes not by time, but by pressure going high (end of stroke)
+Test Code. Uses up/down/left/righ buttons. Shaker button not used.
+Bounce of Drawer: Single iteration - move all way left and then all way right, reversing upon full extension and stopping upon full retraction, and do another step
+Bounce of Main Cylinder: Single iteration: move all way up, reverse direction upon topping out, and then stopping upon bottoming out.
+Timing of Drawer: Single iteration - potentiometer is adjusted, then drawer moves left, reverses, and stops based on reading from pot. Range should be full from 0-14” of right motion. 
+Timing of Main Cylinder: Single iteration - pot is adjusted - main cylinder moves up, reverses, and stops based on reading from pot. Range should be full from 0 to 8” for an 8” cylinder. 
+
+
+Simple Code Logic
+Declare Pinout and Variables
+1
+55
+Define Different Operating Modes
+185
+Drawer Bounce
+Measure Retraction Time
+210
+Calculate Movign Time for Drawer
+227
+Drawer Timing
+230
+Main Bounce
+270
+Main Timing
+307
+Test Buttons - Drawer Bounce, Drawer Timing, Main Bounce, Main Timing
+347
+Auto State Machine
+380
+PUSHBRICK_Shake
+DROP_MAIN
+Closechamber_Shake
+COMPRESS_BRICK
+OPENCHAMBER_SHAKE
+OPENCHAMBER_SHAKE
+RAISE_BRICK
+
+Arduino 101
+RBasic syntax, commands, structures
+Loops
+Variables and Constant - to optimize performance, Arduino is specific about how it defines constants and variables, and it’s a pain in the ass.
+Reading values
+Writing values
+#include
+#include
+
+Ponoko Ordering
+Set up an account at Ponoko.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Generate OpenSCAD file - 5.6mm, hide and unhide 2 sheets, export them to DXF
+Go to Ponoko - open Template sheet from svg file, and open DXF file
+Select Layers - hide Bird Layer
+Select Object - line blue (for cutting), scale 1, 0.01 MM LINE THICKNESS (minimum thickness for cutting)
+Then send to Ponoko - c
+Download their Large P3 template for inkscape
+
+Ponoko Ordering - Detail
+Go to http://www.ponoko.com/starter-kits/inkscape
+Download controller box CAM files (dxf) 
+Download P3 and P1 templates for Inkscape
+The enclosure is a single P3 with all parts except control panel, and the second part is just the control panel in P1 size so you can get that cut from thinner material. I had to remove the bottom to make it fit however. Cut plate1 from 5.6mm material as before, plate2 from something thin enough that the buttons and pots fit
+Open up SVG templates in Inkscape
+Select Layer ->Layers… and select Bird Layer, and click - to delete that layer
+Drag and drop your DXF file into the template, and move it with the pointer inside the boundaries
+
+
+
+
+
+
+
+
+
+
+
+
+
+Select Object->Fill and Stroke-> Fill - turn off. Then go to Stroke Paint -> 
+          Flat color -> and select Blue 255 - to make line blue. 
+Then select Stroke Style - and select 0.01 as line thickness.
+Now you are ready to send to Ponoko -
+Go to order process - select materials
+Total $119 including $13 rush for up to 5 calendar day production
+          and $18 for faster shipping (USPS priority, 1-6 days)
+Thus, base price should be $90 for order. `
+
+Ponoko Ordering - OpenSCAD File Generation
+Generate OpenSCAD file - 5.6mm, hide and unhide 2 sheets, export them to DXF
+To hide and unhide parts:
+Double slash means comment - uncomment one or the other. You need to comment out the assembly for the 2D display to work!
+Press F5 to compile, and F6 to render.
+How to move to a plane? See 3D to 2D projection instructions.
+After moving to 2D, export to DXF
+Detailed Instructions:
+
+To show the assembly, uncomment assembly(); and comment out both projections and both plates
+
+To show a specific plate:
+
+//assembly();
+//projection(cut=true)
+//plate1();
+projection(cut=true)
+plate2();
+
+or equivalent for plate 1.
+
+If you left assembly active, and you can't convert to 2D if you have 3D objects active.
+
+*Never set cut=false. It's not significant on this design but if you do it it will take into account holes that are in a different plane and can mess up your design.
+
+OpenSCAD Detail
+The second plate is obtained by pressing F5. Pegs?
+The first plate - F5 to compile - 2 minutes to render -  with the following code (see commented and uncommented lines at end). 
+hit F6
+If you hit F6 (compile + render), it takes only 8 seconds.          Then Design-> Export as DXF

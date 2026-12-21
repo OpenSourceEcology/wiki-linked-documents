@@ -1,0 +1,383 @@
+Title: Open Source PV System
+Source: https://docs.google.com/presentation/d/1EA9adOaXxA-n57t0G98FV8iAtR-AKGA0xdaweKaP_sQ
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_PV_System; https://wiki.opensourceecology.org/wiki/PV_Panel; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_PV_Cost; https://wiki.opensourceecology.org/wiki/Sunelec
+
+Sun 285W, 60 Cell Solar Module, C Grade, Silver
+Nominal voltage
+
+
+$1840.50
+
+
+Actual Build, PV on Roof
+
+Open Source Low Cost Power Meter - Requirements
+Link to Shane’s Working Document
+Tentative Paper:
+Open Source Low Cost Power Measurement System for Solar Energy
+Low cost
+Simple
+Measures power - voltage + current
+Use CAT5 for connections
+Use M-M cable for connection - these could be made to any length
+Wired sensors, located on the PV control panel
+Use Arduino brain
+Make it extensible - extensible in units of 12 data channels
+Dump to SD card
+Measurements every 15 minutes
+Use non-invasive current sensor
+
+Electrical Panel - Detail
+Incoming power uses individual  switches for disconnect
+#7 ga
+AC 100A Load Center
+DC Power Bus
+5kW 
+Inverter
+Ground Rod
+Battery Bus Bar + Fuses
+1 ga
+500W Night Time Inverter
+Loads to house
+DC Loads
+[3] 4-gang box
+MPPT Charge controller
+
+[12] 
+240V inverter
+[16] mechanical lugs
+[6] 20A Circuit Breaker
+Specs
+6ga
+Q: do panels have built in diodes?
+
+Inverters
+8kW split phase 24VDC - $340 
+65*23*16 cm
+5kW 24V DC - 120AC - $220
+
+Electrical Panel
+CC
+This says max PV input is 1040W for charge controller. This says max # of 60 cell panels is 2 (ie, 80V max). Rest must be parallel.
+switches
+Direct PV Load Fuse block
+20VDC Bus bar
+Tests: does charging still occur with 20V?
+40VDC Bus bar
+24V Inverter
+CC
+CC
+Breaker Box
+120VDC Bus bar
+Battery Connections
+24VDC battery bus bar
+50A Battery Fuse Block
+24VDC Load Switches
+Split phase inverter is rated for 9kW intermittent loads (welder)
+24V Split Phase Inverter
+Direct Battery Load Fuse block
+Do we need night time diodes on PV, or does Charge Controller already cover that?
+Battery Bank
+
+20A
+Fusing Requirements: Need to Address 
+Panels + Batteries as Current Sources
+For Panels as Current Sources: If any panel shorts, then all current will go through that panel if panels are wired in parallel. Need to protect so wires to panels don’t catch on fire.
+We have 40V series:
+Panels
+Switches
+Direct DC Load Fuses
++-
++-
++-
++-
++-
++-
++-
++-
++-
++-
++-
++-
+14 ga
+14 ga
+Up to 10A
+Up to 10A
+20A
+20A
+20A
+Up to 10A
+$50 - 250f
+Charge Controller Fuses
+issue:
+
+Not Used
+
+Fuse Holder Blocks
+With spade terminals
+
+
+Screwdown:
+
+
+Electrical Panel
+vBOM
+Incoming power uses individual  switches for disconnect
+
+Available Battery Power
+Motorcycle battries are rated at 30AH reserve capacity, but have 200 cold cranking amps
+Thus, they could last 1 hour at 4kW of power draw
+14 gauge household wire is convenient for minimizing part count when using clamp-on battery lugs
+Ampacity is 17A enclosed, 32 free air
+Using bundle of 3 (standard household wire) means 50A ampacity
+Battery bank is wired at 24V, with 50A ampacity, or 1kW per battery pair
+Thus, an 8 battery bank can do:
+ carry 4kW continuously
+and 8kW intermittently
+and probably 16kW for motor start
+Thus, an 8kW inverter (32kW peak) should start a 3kW motor assuming motor startup is 10x the rated motor power
+Limit in this case is battery cables - but even [3] 14 ga wires could probably suffice for a few seconds.
+Relevant for further construction and workshop on an off-grid site:
+Large 240V air compressor
+Welder
+Advantage of such a system is significant modularity
+
+Visual BOM
+Connector
+39 cents - Sun 285
+
+PV System Engineering Breakdown
+PV Panels
+5 kW Inverter
+8kW, 10kw pure, 8kW VV; 24V10kW
+Wiring
+Household 120 V
+Battery Bank 10A for 1hr 
+TEG 
+[4] Charge Controller 
+Breaker Panel
+Grid
+Transfer 
+Switch
+Windmill (future)
+DC Loads
+Hybrid AC/DC Hacks
+Loads:
+AC - 250W 2A minimum, but really 5A
+Hydronic pump - .35-.7A (40-80W); 50W
+Lights - [5] 3W
+Computers - 50W
+TEG cooling pump - 20W
+Aquaponic air pump - [2] 18W
+Aquaponic water pumps - [2] 100W
+Water heater blower + Igniter - 10W
+Refrigerator - 100W, 8A average
+Internet 10W
+Phone charging - 1W
+Possible DC Loads
+1000 GPH, 30W, 12V
+Hack - dryer - 15A
+Main issue: if batteries are small - we use them simply for starting currents - but then we assume that the inverters are taking most of the energy from solar panels directly?
+Best solution: run everything using DC
+Super Best Solution: perfect load matching because we have a smart power system. Train the appliances to use solar power DC directly
+Backup Power Without Batteries - HPMag
+
+
+2 kW  12V Inverter 
+2kW MPPT charge controller
+720W MPPT Controller $34
+360 W “MPPT” Controller $9
+30A Amazon Prime $30
+Bus Bar 
+Uninsulated Bus Bar
+
+PV System Requirements
+http://sunelec.com/
+Most loads run in the daytime, such as Air conditioner C
+PV
+inverter
+inverter
+
+Power Usage Requirement/Strategy
+Robustness relies on using nearly all loads only in the daytime
+This works well for aquaponics and hydronics, which can operate during the day and rest at night
+Phone, internet, appliance charging at day
+Minimal battery storage - 30AH at 12V using 6 lawnmower batteries for $120
+30AH capacity per battery at 20hr discharge rate, or 5AH for conservative draw.
+Maximum power during the day
+3000W PV
+4 cheapo chargers - 24v by 30A - 720W -  2880W total
+Batteries cannot handle all the power, but this allows PV to be connected directly to loads 
+10kW inverter for heavy peak load
+6 batteries give 1200 amps max, so startup loads can actually draw 10kW
+Normal battery operation - limited 
+Chargers at c/5
+Night time draw - 8W fridge, 9W lights, 3W internet.
+Computers run from their internal battery
+400AH storage
+Day time loads:
+200W water pumping for productive greenhouse
+20W air pump
+100W pumping for solar thermal heating of ponds through 500’ of  ½” or ¾” tubing.
+50W hydronic heating pump
+Default: put all power into resistive heating of tilapia ponds - unless another load demands power (clothes dryer, for example)
+Power Distribution controller - 360W used in daytime as base load
+Detects light level during daytime - allocates power to critical functions first
+Aquaponic air pump x2 - 20W 
+Aquaponic circulation - 200W
+100W in low power condition
+Hydronic heating - 60w
+Hydronic heating fan - 60W
+One solution for a battery-less system operation - outside of improved wide-voltage range inverters -  could be a PV-hydraulic hybrid system, where hydraulic power conversion can occur under variable sun conditions 
+
+Layout
+
+Layout
+65”x39” = 5’5”x3’3”
+280 or 285 Watt - 12x285 = 3420 Watts
+Sun ZNSCA285M3AM5 - 285
+20’
+48’
+Concept: cells in middle of house to maximize solar gain, due to trees east and west of house
+13’
+16’3’’
+
+Mounting Costs - Unirac
+13’
+16’3’’
+$135 for 10 feet
+Need 5 rows of 16’3”, or 81’3”
+Need 9, or $1215
+Need clamps - 60x2.75= $165
+L-foot - every 3 feet - 50x4.50=$225
+Nuts and bolts - $150 ($28 a pack?)
+TOTAL - $1605 + shipping
+More than double the cost of PV itself
+
+Mounting Costs - OSE
+13’
+16’3’’
+$5
+$1840.50 panel cost
+Base lumber - $19.49*6 = $117
+⅛”x1.5” angle - 15lb per ridge x 8 ridges - $120
+Clamp blocks - 3D printed ($15/kg) * 2
+Screws and bolts - $50
+TOTAL - ~$317
+17% of panel cost
+
+
+
+Mount Hole
+Angle mounts to side of PV Panel, bolted
+Space required is only that of angle iron metal
+$1840.50
+
+Mounting Cheat Sheet
+Team Lead: ______
+13’
+16’3’’
+$5
+Angle mounts to side of PV Panel, bolted
+Space required is only that of angle iron metal
+[24] Cut ⅛”x1.5 angle  to size - 1650 mm
+[24] 65”
+Total: 
+Needs rubber washer between anodized aluminum and steel frame for rust and thermal expansion
+¼”x1” SS screws
+Lock washers
+
+Rubber washer
+Angle of frame
+
+Mounting Cheat Sheet
+Team Lead: ______
+13’
+16’3’’
+$5
+Angle mounts to side of PV Panel, bolted
+Space required is only that of angle iron metal
+Cut base 2x4 cedar lumber rails
+990 mm => [4] 39” + [4] 3” space 
+[6] 14 footers
+[24] Cut ⅛”x1.5 angle  to size - 1650 mm
+[24] 65” - but make it 5’ to have 0 metal waste (20’) stock sections
+Total: 120’
+Needs rubber washer between anodized aluminum and steel frame for rust and thermal expansion
+¼”x1” SS screws
+Lock washers
+1-⅝” Exterior deck screws to fasten steel to base rails
+Use sealing rubber/metal washers
+
+Rubber washer
+Angle of frame
+5’ length is convenient for 0 metal waste 
+156+12=168” or 14’ rails
+
+Parallel Workflow + More Efficient Wood Use
+$13 per board
+Use only 4 rails instead of 6
+Make the 20’ stock lengths of steel have 0 waste except for last piece (8’ waste)
+[16] 4’ long - 64’ tot
+[8] 6’ long - 48’ tot
+Need [6] sticks of 20’
+Prepare wire connections - 14/2 UF
+Attach them to side of base boards
+Preattach connectors
+Terminal block for Power Center, bare wire connection
+4’ length of angle iron. But panels are 5.5’, so angle iron is shorter than panel. That is ok.
+6’ length of angle iron
+Junction boxes face up
+Length
+Side View of Board
+Wiring preattached to boards
+14’ length per side
+
+BOM
+[4] 2x4x16’ Cedar wood (4 in stock) (or [2] of 8’ instead of 16’)
+[6] ⅛”x1.5”x1.5” angle steel, 20’
+Makes [8] ribs, 14’ each
+Rubber washers 
+End of cedar is 1’ from rib
+3’ rib spacing
+Rubber washers for first panel
+
+Electrical Panel - 2nd Floor Power Panel
+
+Terminal block - multiple inputs and outputs; reconfigurable
+Solar Panels go to terminal
+Then to direct DC, or through charge controller to batteries to inverter
+[4] Charge controllers 
+24V 720 W each
+Terminal Strip (3DP)
+[12] 20V nominal from all PV panels
+AC 100A Load Center
+DC Power Bus
+10kW 
+Inverter
+240V Inverter
+Ground
+Battery Bus
+500W Night Time Inverter
+Loads to house
+DC Loads
+
+Load Strategy
+Panel 1 - solar pond pump, 29W. Relay to aquaponic pond heating when not in use.
+Panel 2 - aquaponics + fans 
+[2] 24W for Hillbilly Heater water pump
+[1] EcoPlus Air pump - 1-18W
+[1] Solar air pump - 60W
+[1] Fish breeding tanks air pump - 5W
+[4] bilge fans - 120W
+[1] lift pump - pond - 29W
+Panel 3 - Computers + internet + lights
+Panel 4-8 - Washer + dryer
+Night time conservation - small inverter or direct DC
+Only 3W lights
+Computers run on their batteries
+Internet - 5W
+Energy conservation setting on stove (10W fan power)
+Energy conservation setting on hydronics pump (10W)
+Goal: TEG so it provides system maintenance power to maintain batteries
+Arduino relay flips all power to one large load as needed - dryer is the only

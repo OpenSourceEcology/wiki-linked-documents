@@ -1,0 +1,34 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTpAlLkRdlMq5FwiA4LZXvdh2pzu4Lhqn0uhIbmcrK8zNkf-thphm6G5SElzE28tMkQOSLqBh5vcAw-/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Pro_2_v20.07_Cut_List
+
+## slide 1
+Use OSE 3D Printer Workbench. This has an 18” frame (14” steel angle)
+ Y comes out properly based on accurate corners in the finished version of the 3D Printer Workbench (it’s to be finished)
+ Y needs to be Y+3”. For 18” frame - this is 21”.
+For v20.04 on 4/3/20 (3D printer workbench is not complete)  - it is based on D3D Pro measurements.
+Minimum could be Y+2.5”
+X needs to be X+4”. For an 18” frame - this is 22”.
+Note that X is the longest axis
+Minimum could be X+2.5”
+Z rods - 1” shorter to allow for spool holder rods, so [8] 17”
+Spool Holder:
+Spool holder horizontal is now same size as frame, which is also same as the bed holders. For an 18” frame, this is [1] 18”.
+For spool holder verticals - it is [2] 18” to keep unique part count down
+Thus, bed holders are also 18”, so [4] 18” for double bed support.
+For supporting control panel, use a 1” shorter than frame - [1] 17”
+Overall rod cut list:
+X - [2] 22”
+Y - [4] 21”
+Z+controller - [9] 17”
+Bed, spool holder - [7] 18”
+Overall Angle cut list:
+[12] 1.5” x 1/4” angle
+Cut time total: rods and angle - 1 hour to cut with 15A abrasive cutoff, grind, and paint.
+
+Rod Length Extraction - 18” Frame - D3D Pro 2 v20.07
+
+22 rods tootal, 7 over Pro
+
+[notes]
+4

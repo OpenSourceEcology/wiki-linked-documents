@@ -1,0 +1,1561 @@
+Title: Wall Module Build Cheatsheets
+Source: https://docs.google.com/presentation/d/1KRK3ti4N4kDHfRlniSUiLrpw_jmTOHT0VQGb7vFhU88
+Linked from: https://wiki.opensourceecology.org/wiki/120_Design_Lessons; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_1; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_12; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_16; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_2; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_3; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_4; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_5; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_6; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_7; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_8; https://wiki.opensourceecology.org/wiki/Build_Cheatsheet_for_Wall_Module_9; https://wiki.opensourceecology.org/wiki/Logan_Log; https://wiki.opensourceecology.org/wiki/Seed_Home_v2_3D_CAD; https://wiki.opensourceecology.org/wiki/Seed_Home_v2_Conceptual_Design; https://wiki.opensourceecology.org/wiki/Wall_Module_Build_Cheatsheets
+
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+27
+26
+25
+24
+47
+32
+31
+30
+29
+28
+Role Allocation - 2nd Floor CAD
+Wall Modules 25-48
+Window
+Window
+Window
+Window
+Door
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+
+Role Allocation - Wall Modules 1-24 -CAD
+FreeCAD Part Library of Wall Module
+Wall Module Design Guide - including trim and 2nd story floor
+House Design Guide
+Door Pre-Frame
+3
+2
+1
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+Door Frame
+OSE Workshops FB thread
+Discourse Forum - to be set up
+Video Gallery
+First team meeting:
+
+
+B
+Corner Update
+p
+Door
+Double Door
+p
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+p
+
+48
+49
+50
+52
+51
+53
+57
+58
+54
+59
+Role Allocation 49-59 CAD
+Interior First Floor
+56
+55
+Washer: 42” height
+Dryer: 27” high
+Space between: 17”. Total - 86” 
+Laundry: must be 48+
+Door
+Door
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+
+67
+68
+61
+66
+62
+63
+Role Allocation - Wall Modules 60-69 CAD
+Interior Second Floor
+60
+65
+69
+64
+Door
+Door
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+
+Role Allocation - Wall Modules 1-24 -Build Cheatsheets
+FreeCAD Part Library of Wall Module
+Wall Module Design Guide - including trim and 2nd story floor
+House Design Guide
+Door Pre-Frame
+3
+2
+1
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+Door Frame
+OSE Workshops FB thread
+Discourse Forum - to be set up
+Video Gallery
+First team meeting:
+
+
+B
+Corner Update
+p
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+
+Wall Module Build Summary - Regular Panels
+
+We know we have 4 corners
+mainwall corners
+sidewall corner
+[2] on first
+Double door and single door on first story
+“Hidden door” (module 9) on first  story
+
+Of 23 we have -4 corners, -2 window, -door, -doubledoor, -hiddendoor.
+
+14 regular framed modules
+
+Marcin Sez:
+4 precut stud
+2 top/bottom plate - 4’
+6 blocking - 14”
+Cut & Pick  List:
+[56] PRECUT 9’ STUD (104-⅝)
+[28] 4’
+[84] blocking 14”
+We know we have 4 corners
+[4] 8 foot corners
+[2] mainwall corners
+[2] sidewall corner
+[4] Windows on second story
+Single door on second story
+“Hidden door” on second story
+
+Of 24. -4 corners, -4 window, -door, - hiddendoor
+
+14 regular framed modules 
+9 foot (1st Floor)
+
+8 foot (2nd Floor)
+
+Joshua Sez:
+4 precut stud
+2 top/bottom plate - 4’
+6 blocking - 14”
+Cut & Pick List:
+[56] PRECUT 8’ STUD (94-⅝)
+[28] 4’
+[84] blocking 14”
+
+Wall Module Build Summary - 9’ Corners
+(First Floor)
+
+Longside Corner
+
+Marcin Sez:
+2 2x6 4’ - Top plate/Bottom plate
+5 2x6 precut studs 9’
+2x4 precut stud, 9’
+4 14” blocking, split 2x4s
+2 9” blocking, split 2x4s
+Cut & Pick List:
+[8] 4’ 2x6
+[20] 9’ 2x6 precut studs
+[4] 9’ 2x4 precut
+[16] 14” blocking
+[8] 9” blocking
+Shortside corner
+
+
+MJ Corrects and Sez:
+2 top/bottom plate - 4’
+4 precut stud 9’
+4 blocking - 14”
+2 blocking - 8.5”
+Cut & Pick List:
+[8] 4’ 2x6
+[16] 2x6 PRECUT 9’ STUD 
+[28] 4’ 2x6
+[16] blocking 14”
+[8] 8.5” blocking
+
+Wall Module Build Summary - 8’ Corners
+(Second Floor)
+
+Longside Corner
+
+Marcin Sez:
+2 2x6 4’ - Top plate/Bottom plate
+5 2x6 precut studs 8’
+2x4 precut stud, 8’
+2 14” blocking, split 2x4s
+1 9” blocking, split 2x4s
+Cut & Pick List:
+[8] 4’ 2x6
+[20] 8’ 2x6 precut studs
+[4] 8’ 2x4 precut
+[8] 14” blocking
+[4] 9” blocking
+Shortside corner
+
+
+MJ Corrects and Sez:
+2 top/bottom plate - 4’
+4 precut stud 8’
+2 blocking - 14”
+1 blocking - 8.5”
+Cut & Pick List:
+[8] 4’ 2x6
+[16] 2x6 PRECUT 8’ STUD
+[28] 4’ 2x6
+[8] blocking 14”
+[4] 8.5” blocking
+Assumes no exterior blocking. Need exterior blocking detail.
+
+Wall ModuLe Template - ______ module - Cad file link - VIdeo Link
+CUT LIST
+[_] Studs
+[_] top plates 
+[_] 2x4 blocking - ___ long
+Exterior Plywood
+Df
+Fda
+Dfsad
+Fsad
+F
+Sad
+F
+Sdfsd
+F
+Adf
+Dsaf
+D
+
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill Studs
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+Dfa
+Dsf
+Asd
+F
+Daf
+D
+F
+D
+F
+Das
+Fdasfasd
+Sdf
+d
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+
+Wall ModuLe Template - Universal Build Procedure
+Generate Cut List
+Vertical studs
+Top and Bottom
+Blocking
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+
+Interconnects: laser-shoot sill plate + use lag bolts as  locating pins 1
+Problem Statement: how to align wall modules?
+Wall modules are 4’x9’ and sit on top of sill plate
+Sill plate must be laser aligned.
+Work with a laser on each corner:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Line sill plate against laser, to +/- ¼” over 32 feet. Recommendation is 1” per 32 feet, so straightness with laser is overspecified and thus allows for leeway when working with large, unskilled crews. 
+Shoot ramset nails to locate sill, use mudsill anchors for the actual hold-down
+As final alignment step - if sill is not to within ⅛” of laser line, use spacers.
+
+Interconnects: laser-shoot sill plate + use lag bolts as  locating pins 2 
+Alignment of sill plate:
+Sill plate (not to scale)
+Tolerance is to within ⅛” over entere 32’ length
+Detail:
+Use 2x blocks
+Sill plate (with exaggerated warping for emphasis)
+Blocks are used so that the wall modules are backed against blocks - 2 blocks for every 4’ panel determine panel location completely in the horizontal direction. These are lined against the laser line. Laser line is useful as you cannot accidentally bump a laser line.
+Use 2x blocks
+Use shims under the blocks to align with laser line 
+
+Interconnects: laser-shoot sill plate + use lag bolts as locating pins - 3 
+We have horizontal alignment. Vertical alignment of adjacent panels occurs as holes are drilled accurately into side studs. Procedure here is necessary because all wood is not straight - so we must enforce straight alignment by bending things into shape by lag bolting into the side studs: 
+Right/Left Stud
+Center hole
+24” down
+12” down
+24” down
+12” down
+Alignment process:
+Screw down wall module into sill plate with [3] 3” screws, at a 30 deg angle (so it doesn’t bottom out in concrete). See back stop detail.
+Screw in lag bolt (½”) in bottom hole (first)  and top hole (second) with angle drill or impact driver (3/4” socket size). Then you can force the middle to align
+Align middle by first punching in a 1” centering pin
+Centering pin is 3” above center hole
+With centering pin in place (as needed - some panels may be completely straight) - lag bolt the center hole
+Lag bolt order is shown from 1-5 in green. Order 1-3 is critical, 4 and 5 can be interchanged
+Pre-drilled hole is 1/4” for lag bolt - allows up to ¼” misalignment - and aligns studs once it’s screwed in
+However, lag bolt does not have clamping strength unless the stud under the lag bolt head has a ½” diameter hole so lag bolt slips through
+This means that if we put in the bolt from the right side, the left stud of panel has  a ½” hole and the right stud has a ¼ hole
+
+Centering Pin Hole- 3” above center point
+1
+2
+3
+4
+5
+
+Interconnecting Wall Modules - Side Studs Detail 
+A Stud (typically right side of panel, looking from inside):
+¼” holes. Note: some right studs use the small holes (doors)
+Panel has Right and Left Studs
+We have a specific orientation for screwing Wall Modules together (looking from inside):
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Right stud has ¼” holes so that lag bolt sucks the left stud into right stud
+Left stud has ½” holes pre-drilled so the lag bolt slides through
+
+Right stud (looking from inside)
+Left stud (looking from inside)
+Screws in lag bolts from right to left direction (right hand convention)
+B Stud (typically left):
+½” holes
+1” centering hole
+A
+B
+B
+A
+
+Interconnecting Wall Modules - Special Studs
+A-Type Stud (typically right):
+¼” holes. 
+Door modules have special studs
+Because there is a header, right and left studs are shorter
+2x10 header - 9-¼” - means that the vertical stud is shorter by 9-¼”  (95-⅜” to be exact)
+This means that adjacent studs are B-type
+B-Type  Stud (typically left):
+½” holes
+1” centering hole with center 3” above mid
+A
+B
+C
+C-Type Stud 
+(9’ door module)
+(both right and left):
+¼” holes
+104-⅝”
+(9’ Precut stud)
+1” centering hole
+Cut from 8’ long 2x6 stud
+95-⅜”
+D
+D-Type Stud 
+(8’ door module)
+(both right and left):
+¼” holes
+Up-down orientation matters. Centering hole is above the mid-point
+Reason for C stud is that there is not enough space to screw from the panel, only into it.
+
+Interconnects: laser shoot sill plate and lag bolt as  locating pin 
+Problem Statement: how to align wall modules?
+Wall modules are 4’x9’ and sit on top of sill plate
+Sill plate must be laser aligned.
+Work with a laser
+Wall modules are located against back stop
+To align to backstop, push panel from outside  towards back stop block
+Once 2 panels are placed next to each other, auto alignment is useful
+This is where the lag bolts with pre-drilled holes come in, allowing for ¼” tolerance of bolt location, which should never cause a problem in locating holes for alignment
+That is - if the holes are pre-drilled accurately, wall alignment is as good as drilled hole accuracy - to within ⅛” is expected.
+wall
+Sill plate
+ins.
+Back stop
+
+Wall Procedure summary 
+Laser-align sill plate, ramset for straightness, and mudsill anchor for uplift.
+Add back-stop on inside (interior wall side) of sill plate - and use shims to get blocking to within ⅛” of the laser line over 32 feet to guarantee straightness of walls.
+Mount wall panels against blocking, pushing in the panel from the outside
+Screw in first panel to sill plate at 30 deg
+Lag bolt the verticals
+Lag Bolt Procedure
+Screw in bottom lag bolt
+Screw in top lag bolt. This evens the top and bottom, but panel may be warped.
+Use a centering bolt in the Centering Hole
+Screw in middle lag bolt, and finish the last remaining 2 lag bolts
+Centering Bolt
+1”x3.5” long
+
+Wall Procedure summary 
+Laser-align sill plate, ramset for straightness, and mudsill anchor for uplift.
+Add back-stop on inside (interior wall side) of sill plate - and use shims to get blocking to within ⅛” of the laser line over 32 feet to guarantee straightness of walls.
+Mount wall panels against blocking, pushing in the panel from the outside
+Screw in first panel to sill plate at 30 deg
+Lag bolt the verticals
+Lag Bolt Procedure
+Screw in bottom lag bolt
+Screw in top lag bolt. This evens the top and bottom, but panel may be warped.
+Use a centering bolt in the Centering Hole
+Screw in middle lag bolt, and finish the last remaining 2 lag bolts
+Centering Bolt
+1”x3.5” long
+
+Wall ModuLe 01 - Breaker Panel Wall module - CAD File
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+6’ to top of breaker panel
+16” sticking out above panel. Total Length of pipe - 52”
+36”
+Strap Pipe to top blocking
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left Stud Detail
+¾” holes
+Left Stud
+6” in OC
+
+Wall ModuLe 02 - Right wall module on 1st floor - CAD File
+MATERIALS
+(5) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - blocking
+(1) Exterior plywood panel
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 60.75” wide
+(3) R19 insulation batts for 16” centers, 96” long
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise. Repeat on a second stud.
+[1] 2x6 plates - 4 ft long, 2x
+[2] 2x4 blocking - 14” long, 6x
+[2] 2x4 blocking - 13.75” long, 4x
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill ½“ holes 24” from top and bottom, and at 52-5/16” - in left stud
+Drill ¼” holes 24” from top and bottom, and at 52-5/16” - in right stud
+Mark 15.5” from the left and right sides on top and bottom plate and draw a line for alignment
+Mark 10-7/8” from top on each stud
+Mark 11-½” from bottom on each stud
+Screw studs in through top and bottom plates to make frame - 3-⅛” screws
+Attach blocking in locations as shown
+Attach house wrap
+Attach exterior plywood panel with 2-1/2 “ screws
+Flip module over to face plywood down
+Attach exterior blocking, qty 3, at the top mark, flat side down
+Install R19 insulation batts between studs
+Attach interior blocking, qty 3, at the bottom mark, flat side up
+Attach sill seal
+
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 4 ft
+Left Stud Detail
+¾” holes
+Left Stud
+10-7/8”
+11-1/2”
+
+Wall ModuLe 03 - Door module - Cad file link
+CUT LIST
+[1] 2x6x48” top plate
+[2] 2x10x48” header
+[2] 2x6x4.5” bottom plate right and left
+[2] 2x6x95-⅜” king studs
+[1] 1x6x80-½” spacer
+[2] 2x6x95-⅜” jack studs - turned to C-Type studs
+[1] 2x6x39” top plate
+[2] 2x6x14-⅞” top cripple
+[3] 2x4x12” blocking
+Exterior Plywood cutout
+[2] 1x4x81.5” trim
+[1] 1x4x43” trim 
+[1] 9’ house wrap
+[3] 16” on-center insulation - 15” long
+
+BUILD PROCEDURE
+Attach bottom plate right and left to king and jack studs, keeping C-Type jack studs oriented correctly in the up-down direction. Use [2] 3-⅛” screws per bottom plate. Screw in from the bottom.
+Attach 1 header to king stud- with 1 screw on each side. 
+Attach 48” top plate to header with 4 screws
+Flip assembly over and attach second header
+Use the top cripples  as spacers and attach jack studs to header
+Fit 39” top plate, blocking, and top cripples, and screw in.
+Screw in 1x6 spacer on the right hand side, where blocking is on the bottom. This spacer is on hinge side of door - pay attention that the door is left Pay attention that the door is left inswing.
+Attach housewrap to the blocking side
+Attach exterior sheathing to the blocking side.
+Fill in 3 insulation pieces, staple them. Fill between jack and king studs with insulation scraps as well.
+Trim is attached after door is flashed and mounted in place.
+
+107-⅝”
+4.5” 2x6 
+Bottom Plate Right 
+Top Plate 48”
+[2] 2x10 header
+36”x80” door
+King Stud 7’11-⅜”
+4.5” 2x6 
+Bottom Plate Left 
+1x6x80-½” spacer
+2x6x95-⅜” jack studs
+2x6x39” top plate
+2x6x14-⅞” top cripple
+2x4x12” blocking
+6” sides
+96” 
+36” 
+14.5”
+Trim (other side)
+C
+C
+Uses [2] C-Type studs
+Verify rough opening. Ext ply is not same as rough opening - the exterior ply is smaller as the door is bigger.
+
+Wall ModuLe 04 - Right wall corner module on 1st floor- Cad file link  
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+Corner Update
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+
+Wall ModuLe 05 - BACK wall module on 1st floor- Cad file link  
+MATERIALS
+(6) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - blocking
+(1) 2x4 - 9 ft precut stud for nailing board
+(1) Exterior plywood panel
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 60.75” wide
+(3) R19 insulation batts for 16” centers, 96” long
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+Knife for cutting R19 insulation
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise. Repeat on a second stud.
+[1] 2x6 plates - 4 ft long, 2x
+[2] 2x4 blocking - 14” long, 4x
+[2] 2x4 blocking - 9” long, 2x
+[2] 2x4 blocking - 3.5”, 1x
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill ½” holes 24” from top and bottom, and at 52-5/16” - in left stud
+Drill ¼“ holes 24” from top and bottom, and at 52-5/16” - in nailing board
+Mark 15.5” from the left and right sides on top and bottom plate and draw a line for alignment
+Mark 10-7/8” from top on each stud
+Mark 11-½” from bottom on each stud
+Screw studs in through top and bottom plates to make frame - 3-⅛” screws
+Attach blocking in locations as shown
+Attach nailing board flush with inside studs where shown
+Attach house wrap
+Attach exterior plywood panel with 2-1/2 “ screws
+Flip module over to face plywood down
+Attach exterior blocking, qty 4, at the top mark, flat side down
+Install R19 insulation batts between studs. Cut one batt lengthwise to fit in the 9” space
+Attach interior blocking, qty 3, at the bottom mark, flat side up
+Attach nail board?
+Attach sill seal
+
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 4 ft
+Left Stud Detail
+¾” holes
+Left Stud
+10-7/8”
+11-1/2”
+Nailing Board
+
+Wall Module 06  Back Wall module on 1st floor- Cad file link  
+
+
+
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+CUT LIST
+[2] 2x6 plates - 4 ft long, 2x
+[4] 2x4 blocking - 13.75” long, 4x
+[2] 2x4 blocking - 14.5” long, 2x
+[4] 2x6 studs - 104 ⅝” long, 4x 
+[1] 3/4 exterior sheathing - 48” wide by 96” long, 1x
+Cut 105” length of Sill Gasket
+
+
+Wall ModuLe 07 - BACK wall module on 1st floor- Cad file link  
+
+
+
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+CUT LIST
+[2] 2x6 plates - 4 ft long, 2x
+[4] 2x4 blocking - 13.75” long, 4x
+[2] 2x4 blocking - 14.5” long, 2x
+[4] 2x6 studs - 104 ⅝” long, 4x 
+[1] 3/4 exterior sheathing - 48” wide by 96” long, 1x
+Cut 105” length of Sill Gasket
+
+
+Wall ModuLe 08 - BACK wall module on 1st floor- Cad file link  
+
+
+
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+CUT LIST
+[2] 2x6 plates - 4 ft long, 2x
+[4] 2x4 blocking - 13.75” long, 4x
+[2] 2x4 blocking - 14.5” long, 2x
+[4] 2x6 studs - 104 ⅝” long, 4x 
+[1] 3/4 exterior sheathing - 48” wide by 96” long, 1x
+Cut 105” length of Sill Gasket
+
+
+Wall ModuLe 09 - BACK wall module on 1st floor- Cad file link  
+
+
+
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+CUT LIST
+[2] 2x6 plates - 4 ft long, 2x
+[4] 2x4 blocking - 13.75” long, 4x
+[2] 2x4 blocking - 14.5” long, 2x
+[4] 2x6 studs - 104 ⅝” long, 4x 
+[1] 3/4 exterior sheathing - 48” wide by 96” long, 1x
+Cut 105” length of Sill Gasket
+
+
+Wall ModuLe 10 - back wall module on 1st floor- Cad file link  
+
+
+
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+CUT LIST
+[2] 2x6 plates - 4 ft long, 2x
+[4] 2x4 blocking - 13.75” long, 4x
+[2] 2x4 blocking - 14.5” long, 2x
+[4] 2x6 studs - 104 ⅝” long, 4x 
+[1] 3/4 exterior sheathing - 48” wide by 96” long, 1x
+Cut 105” length of Sill Gasket
+
+
+Wall ModuLe 11 - Back wall module on 1st floor- Cad file link  
+
+
+
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+CUT LIST
+[2] 2x6 plates - 4 ft long, 2x
+[4] 2x4 blocking - 13.75” long, 4x
+[2] 2x4 blocking - 14.5” long, 2x
+[4] 2x6 studs - 104 ⅝” long, 4x 
+[1] 3/4 exterior sheathing - 48” wide by 96” long, 1x
+Cut 105” length of Sill Gasket
+
+
+Wall ModuLe 12 - Back wall module on 1st floor- Cad file link  
+CUT LIST
+
+
+Generate Cut List
+Vertical studs
+Top plate
+Blocking
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+
+Wall ModuLe 13 - Left wall corner module on 1st floor- Cad file link  
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+¾” holes
+Left Stud Detail
+Left Stud
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+
+Wall ModuLe 14 - Left wall module on 1st floor- Cad file link  
+107-⅝”
+Bottom Plate 48”
+Left Stud
+Right Stud
+Top Plate 48”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+
+Wall ModuLe 15 - Left wall module on 1st floor- Cad file link  
+24”
+52-5/16”
+52-5/16”
+24”
+Left Stud Detail
+¾” holes
+10-3/8”
+13-1/2”
+107-⅝”
+Bottom Plate 48”
+Left Stud
+Right Stud
+Top Plate 48”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+
+Wall ModuLe 16 - Left Wall Corner module - CAD File
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(4) 2x6 - 9 ft precut studs
+(2) 2x4- 8ft long - top plates and blocking
+(1) Exterior plywood panel
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+6’ to top of breaker panel
+36”
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left Stud Detail
+¾” holes
+Left Stud
+
+Wall ModuLe Template 17- Universal Build Procedure
+Generate Cut List
+Vertical studs
+Top and Bottom
+Blocking
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+
+Wall ModuLe 18 - 1st Floor Window - CAD File
+SALIENT POINTS
+Has top hole for 1.5” conduit to continue electric service to 2nd floor
+MATERIALS
+(2) 2x12 - 48” Long
+(3) 2x6- 48” long
+(4) 2x6 - 91-⅞” Precut Studs
+(2) 2x6 - 42”
+(2) 2x6 - 39”
+(2) 2x6 - 10-⅜”
+(2) blocking - 2x2 11”
+(1) blocking - 2x2 14”
+(2) 2x6 - 36”
+1.5” PVC conduit 
+Sill Gasket, 5.5” wide
+Staples for house wrap
+House Wrap, 9’ tall, 55” wide
+Pipe strap
+R19 insulation batts for 16” centers
+3-⅛” construction screws, T25 Torx drive
+2-½” exterior deck screws, T25 Torx drive
+TOOLS
+Cordless Drill
+T25 Torx drive bit
+Hammer Stapler
+Sharp scissors for cutting housewrap
+¾” paddle bit
+CUT LIST
+Take [1] 9’ precut stud and mark 52-5/16” and 24” from top and bottom, centered widthwise Cut 6” of pipe strap to suspend PVC conduit
+[2] 42.5” top plates 
+[4] 2x4 blocking - 14” long
+[2] 2x4 blocking - 
+Cut 52” of 1.5” PVC conduit
+[2] 2x4 blocking - 8.5”
+Top and Bottom
+Cut 105” length of Sill Gasket
+BUILD PROCEDURE
+Drill 2” hole with spade bit at 6” from end of 42.5” top plate
+Drill 25” from top and bottom, and at 52-5/16” - in left stud
+Mark 15.5” from left side and 10” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal 
+
+24”
+52-5/16”
+52-5/16”
+24”
+Left Stud Detail
+¾” holes
+91-⅞”
+48”
+
+Wall ModuLe Template 19- Universal Build Procedure
+Generate Cut List
+Vertical studs
+Top and Bottom
+Blocking
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+
+Wall ModuLe Template 20- Universal Build Procedure
+
+
+
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Exterior Blocking
+Interior
+Blocking
+Exterior Blocking
+Interior
+Blocking
+Mid Studs
+CUT LIST
+[2] 2x6 plates - 4 ft long, 2x
+[4] 2x4 blocking - 13.75” long, 4x
+[2] 2x4 blocking - 14.5” long, 2x
+[4] 2x6 studs - 104 ⅝” long, 4x 
+[1] 3/4 exterior sheathing - 48” wide by 96” long, 1x
+Cut 105” length of Sill Gasket
+
+
+Wall ModuLe Template 21- Universal Build Procedure
+Generate Cut List
+Vertical studs
+Top and Bottom
+Blocking
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+
+Wall ModuLe 22 - Double Door module - Cad file link
+CUT LIST
+[1] 2x6x48” top plate
+[2] 2x10x48” header
+[2] 2x6x4.5” bottom plate right and left
+[2] 2x6x95-⅜” king studs
+[1] 1x6x80-½” spacer
+[2] 2x6x95-⅜” jack studs - turned to C-Type studs
+[1] 2x6x39” top plate
+[2] 2x6x14-⅞” top cripple
+[3] 2x4x12” blocking
+Exterior Plywood cutout
+[2] 1x4x81.5” trim
+[1] 1x4x43” trim 
+[1] 9’ house wrap
+[3] 16” on-center insulation - 15” long
+
+BUILD PROCEDURE
+Attach bottom plate right and left to king and jack studs, keeping C-Type jack studs oriented correctly in the up-down direction. Use [2] 3-⅛” screws per bottom plate. Screw in from the bottom.
+Attach 1 header to king stud- with 1 screw on each side. 
+Attach 48” top plate to header with 4 screws
+Flip assembly over and attach second header
+Use the top cripples  as spacers and attach jack studs to header
+Fit 39” top plate, blocking, and top cripples, and screw in.
+Screw in 1x6 spacer on the right hand side, where blocking is on the bottom. This spacer is on hinge side of door - pay attention that the door is left Pay attention that the door is left inswing.
+Attach housewrap to the blocking side
+Attach exterior sheathing to the blocking side.
+Fill in 3 insulation pieces, staple them. Fill between jack and king studs with insulation scraps as well.
+Trim is attached after door is flashed and mounted in place.
+
+107-⅝”
+Top Plate 96”
+C
+
+Wall ModuLe 23 - Universal Build Procedure
+CUT LIST
+
+
+Generate Cut List
+Vertical studs
+Top plate
+Blocking
+Exterior Plywood Cuts
+Interior Plywood Cuts
+Sill gasket and house wrap are already bulk  pre-cut
+Drill outer studs for bolt interconnect
+Drill 24” from top and bottom, and at 52-5/16” - in left stud
+Drill the same - in right stud
+Interconnect Cam Lock
+Drill and special provisions in the frame - any apertures for other things
+Marking Studs
+Mark 15.5” from left side and 15.5” from right side on top and bottom plate and draw a line for alignment 
+Screw studs in through top and bottom plates to make frame
+Attach blocking 
+Attach house wrap
+Attach sill seal F
+
+107-⅝”l
+24”
+52-5/16”
+52-5/16”
+24”
+Bottom Plate 42.5”
+Left/Right Stud Detail
+1” hole
+Left Stud
+Right Stud
+Top Plate 42.5”
+Back Blocking
+Front
+Blocking
+Back Blocking
+Front
+Blocking
+Mid Studs
+
+Wall ModuLe Wrap/Hole Detail
+8ft Panels
+Wrap module
+18” overhang on bottom
+6” overhang on top
+Drill .25” holes
+2’ from Top
+2’ from Bottom
+4’ from Bottom
+4’3 From Bottom(Centering Hole
+Attach Plywood
+.75” from Top of the Panel 
+9ft Panels

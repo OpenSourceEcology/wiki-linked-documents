@@ -1,0 +1,1070 @@
+Title: D3D 3D Printer Manual
+Source: https://docs.google.com/presentation/d/1zu8avL2BX5y8t5gSKfe3hCK_tybDGomL6Dh1S_NTlgU
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_3D_Printer_Manual
+
+Lead Contributors:
+Marcin Jakubowski
+Michel Dhoore
+Roberto Jeramillo
+Michael Altfield
+Stephen Kaiser
+Ruslan Krenzler
+Shane Oberloier
+E3D people
+Prusa Research 
+
+
+
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+D3D 3D Printer
+
+Open Source Ecology Manual
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Did you know that a large number of people collaborated to bring this work to you ? We continue to make new versions - join the Development Team to work with us.
+
+
+
+
+
+
+
+
+Other contributors: Polemidis + 2017 team
+Credits to Prusa Research, from whom we take the Prusa i3 MK2 extruder
+E3D - for discussion on extruder design
+Thank you to all the developers that this work builds upon.
+World map of contributors
+
+00 - 00
+5. Build Procedure
+5.1. Master review checklist for build
+5.5. List of tools, consumables, infrastructure
+5.2. Prototype Build Review
+5.4. Visual Bill of Materials
+5.5. Fabrication Diagram
+5.3. Fabrication Drawings & Videos
+5.4 Cut list
+5.5 Part Checklist
+5.6 Visual Part Checklist
+
+6. Assembly
+6.1. Compression Chamber frame
+6.1.1. Module description
+6.1.2. Tutorial summary
+6.2. Suppport Frame module
+6.2.1. Module description
+6.2.2. Tutorial summary
+6.3. Hopper module
+6.3.1. Module description
+6.3.2. Tutorial summary
+6.4. Control Console
+6.4.1. Module description
+6.4.2. Tutorial summary
+
+7. Build Procedure Summary
+7.1. Quality Control Checklist
+7.2. Build Time Data
+7.3. Build Time Lapse
+7.3. Build session pictures
+7.4. Build session video
+
+
+
+00
+00
+00
+00
+00
+00
+00
+
+
+00
+00
+00
+00
+
+00
+00
+
+00
+00
+
+00
+00
+00
+00
+00
+00
+00
+00
+
+Table of contents
+I. Preface
+i.  GVCS Introduction
+ii. Development Method
+iii. Distributive Enterprise
+
+1. Machine Introduction
+1.1. The liberator story 
+1.1. Design problem statement
+1.1.1. Range of Motion Design
+1.1.2. CAE analysis
+1.1.3. 3D CAD Review
+1.1.4. Functional Diagram
+
+2. Operating procedure
+2.1 Test procedures and data collection
+2.2 Trouble Shooting
+2.3 Suggestions and solutions...
+
+3. Crash Courses from Zero to Creator
+3.1. FreeCAD 
+3.2. Development Template
+3.3. Workshops
+
+4. Modules, Parts and Materials
+4.1. Module Diagram
+4.2. Explainer Video
+4.3. Exploded Parts Diagram
+4.4. Part list
+
+
+
+00
+00
+00
+
+00
+00
+00
+00
+00
+00 00
+
+00
+00
+00
+00
+
+00
+00
+00
+00
+
+
+00
+00
+00
+00
+00
+00
+
+00 - 00
+List of illustrations
+List of tables
+Acronyms and definitions
+1.1 GVCS
+1.2 Development Method
+1.3 Distributive Enterprise
+00
+00
+00
+9. Electronics
+9.1. blank
+9.2. blank
+9.3. blank
+9.4. blank
+9.5. blank
+00
+00
+00
+00
+00
+00
+
+The Global Village Construction Set: 3D Printer
+1
+i. GVCS
+ii. Development Method
+iii. Distributive Enterprise
+00
+00
+00
+
+1
+OSE intro
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+The Global Village Construction Set
+GVCS
+Development Method
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam a eros quis nisi sagittis cursus vitae sit amet felis. Nulla facilisi. Quisque varius varius sem, sit amet condimentum sem consequat in. Aliquam sed massa posuere, cursus arcu sed, tempor nibh. Ut eu varius enim. Cras ac leo eget enim ornare vehicula sed nec magna. Etiam lectus ipsum, varius sed tortor id, consectetur iaculis justo. Praesent blandit dapibus tortor, vita The Liberator has been fully designed and tested by the Open Source Ecology team.
+
+00 - 00
+The Global Village Construction Set
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Nullam rutrum lectus ac ipsum sagittis, ac interdum justo adipiscing. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Nullam sapien urna, fringilla et leo ut, tincidunt viverra erat. Nam arcu massa, dignissim nec eros nec, laoreet volutpat nulla. Integer a sem at sem porttitor accumsan in nec risus. Nullam id luctus metus. Maecenas et lobortis orci. Integer id gravida ipsum, non rhoncus felis.
+1.2 Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1.3 Bird´s eye view: semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+image placeholder
+image placeholder
+Distributive Enterprise
+Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium, libero tortor tristique nulla, vitae consectetur arcu est quis nisi. Nullam urna urna, vulputate sit amet dapibus rhoncus, vehicula sit amet justo. Cras sit amet dignissim nibh, at pellentesque augue. Morbi bibendum felis et laoreet fringilla. Nunc ut luctus mauris. Nam cursus posuere turpis sit amet suscipit. Ut id est convallis turpis ultrices tempus a non tellus. In hac habitasse platea dictumst.
+
+00 - 00
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam a eros quis nisi sagittis cursus vitae sit amet felis. Nulla facilisi. Quisque varius varius sem, sit amet condimentum sem consequat in. Aliquam sed massa posuere, cursus arcu sed, tempor nibh. Ut eu varius enim. Cras ac leo eget enim ornare vehicula sed nec magna. Etiam lectus ipsum, varius sed tortor id, consectetur iaculis justo. Praesent blandit dapibus tortor, vita
+
+The Liberator has been fully designed and tested by the Open Source Ecology team. Because the Liberator is an open source technology, you can freely download instructions to build your own from materials you can obtain yourself, or contact opensourceecology[at]gmail[dot]com to buy a kit or a finished machine.
+
+Building a machine yourself might seem intimidating, but every step of the process is fully documented and the OSE community is available on our discussion forum if you need help, advice, or a little hand-holding.
+
+Using the CEB Press, two people can build a 6 foot high (1.83m) round wall, 20 feet (6.1m) in diameter, 1 foot (30cm) thick, in one 8 hour day, though construction time will vary somewhat depending on preparation time, what equipment is available (tractor to prepare the ground and move the blocks where they need to go), the quality of the soil, and other factors. The bigger the block size, the faster a wall can be erected, but at the cost of heavier blocks that are more of a strain to work with. Blocks from The Liberator average 25 pounds (11.3kg).
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam a eros quis nisi sagittis cursus vitae sit amet felis. Nulla facilisi. Quisque varius varius sem, sit amet condimentum sem consequat in. Aliquam sed massa posuere, cursus arcu sed, tempor nibh. Ut eu varius enim. Cras ac leo eget enim ornare vehicula sed nec magna. Etiam lectus ipsum, varius sed tortor id, consectetur iaculis justo. Praesent blandit dapibus tortor, vita The Liberator has been fully designed and tested by the Open Source Ecology team.
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+The Global Village Construction Set
+
+1. 3D Printer  Introduction
+00 - 00
+1.1. The story 
+1.2. Design problem statement
+1.3. Overall Requirements
+1.4. Range of Motion Design
+1.5.1 CAE analysis
+1.5.2. 3D CAD 
+1.6. Functional Diagram
+1.7. CEB Specifications
+
+00
+00
+00
+00
+00
+00
+00
+00
+
+00 - 00
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1. Machine Introduction
+The "Liberator" Compressed Earth Block Press is a machine that makes compressed earth blocks (CEBs). The CEB Press takes earth/dirt/soil and compresses it tightly to make solid blocks useful for building. Compressed earth blocks have many advantages as a building material: by making the building materials from the readily available dirt on the building site, they eliminate the need to transport bricks from elsewhere, reducing the financial cost and environmental impact of transport.
+Compressed earth blocks are very strong and insulate well against both heat and sound, making for very energy-efficient building (especially combined with the energy savings from not needing to transport them from offsite). Best of all, the material they use is already on-site and does not need to be purchased -- quite literally, dirt-cheap!
+1.1 Note: We no longer consider this to be a Full Product Release because this is an older version of the machine. Further prototypes and improvements have been made, see update post of Sep. 24, 2012.
+The liberator Story
+
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+00 - 00
+1. Machine Introduction
+Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium mauris. 
+Product Ecology
+The Liberator has been fully designed and tested by the Open Source Ecology team. Because the Liberator is an open source technology, you can freely download instructions to build your own from materials you can obtain yourself, or contact opensourceecology[at]gmail[dot]com to buy a kit or a finished machine.
+Building a machine yourself might seem intimidating, but every step of the process is fully documented and the OSE community is available on our discussion forum if you need help, advice, or a little hand-holding.
+Using the CEB Press, two people can build a 6 foot high (1.83m) round wall, 20 feet (6.1m) in diameter, 1 foot (30cm) thick, in one 8 hour day, though construction time will vary somewhat depending on preparation time, what equipment is available (tractor to prepare the ground and move the blocks where they need to go), the quality of the soil, and other factors. The bigger the block size, the faster a wall can be erected, but at the cost of heavier blocks that are more of a strain to work with. Blocks from The Liberator average 25 pounds (11.3kg).
+Design Problem Statement
+http://opensourceecology.org/wiki/Product_Ecologies
+
+00 - 00
+Open source design
+Distributive enterprise
+
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1. Machine Introduction
+D3D 3D Printer Requirements
+http://opensourceecology.org/wiki/CEB_Press_6_-_Overall_Machine_-_Requirements
+
+00 - 00
+1. Machine Introduction
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Nullam rutrum lectus ac ipsum sagittis, ac interdum justo adipiscing. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Nullam sapien urna, fringilla et leo ut, tincidunt viverra erat. Nam arcu massa, dignissim nec eros nec, laoreet volutpat nulla. Integer a sem at sem porttitor accumsan in nec risus. Nullam id luctus metus. Maecenas et lobortis orci. Integer id gravida ipsum, non rhoncus felis.
+Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium, libero tortor tristique nulla, vitae consectetur arcu est quis nisi. Nullam urna urna, vulputate sit amet dapibus rhoncus, vehicula sit amet justo. Cras sit amet dignissim nibh, at pellentesque augue. Morbi bibendum felis et laoreet fringilla. Nunc ut luctus mauris. Nam cursus posuere turpis sit amet suscipit. Ut id est convallis turpis ultrices tempus a non tellus. In hac habitasse platea dictumst.
+1.2 Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1.3 Bird´s eye view: semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+Range of motion
+
+00 - 00
+The Liberator has been fully designed and tested by the Open Source Ecology team. Because the Liberator is an open source technology, you can freely download instructions to build your own from materials you can obtain yourself, or contact opensourceecology[at]gmail[dot]com to buy a kit or a finished machine.
+Building a machine yourself might seem intimidating, but every step of the process is fully documented and the OSE community is available on our discussion forum if you need help, advice, or a little hand-holding.
+Using the CEB Press, two people can build a 6 foot high (1.83m) round wall, 20 feet (6.1m) in diameter, 1 foot (30cm) thick, in one 8 hour day, though construction time will vary somewhat depending on preparation time, what equipment is available (tractor to prepare the ground and move the blocks where they need to go), the quality of the soil, and other factors. The bigger the block size, the faster a wall can be erected, but at the cost of heavier blocks that are more of a strain to work with. Blocks from The Liberator average 25 pounds (11.3kg).
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1. Machine Introduction
+CAE analysis
+The Liberator has been fully designed and tested by the Open Source Ecology team. Because the Liberator is an open source technology, you can freely download instructions to build your own from materials you can obtain yourself, or contact opensourceecology@gmail.com to buy a kit or a finished machine.
+Building a machine yourself might seem intimidating, but every step of the process is fully documented and the OSE community is available on our discussion forum if you need help, advice, or a little hand-holding.
+Using the CEB Press, two people can build a 6 foot high (1.83m) round wall, 20 feet (6.1m) in diameter, 1 foot (30cm) thick, in one 8 hour day, though construction time will vary somewhat depending on preparation time, what equipment is available (tractor to prepare the ground and move the blocks where they need to go), the quality of the soil, and other factors. The bigger the block size, the faster a wall can be erected, but at the cost of heavier blocks that are more of a strain to work with. Blocks from The Liberator average 25 pounds (11.3kg).
+3D CAD 
+
+00 - 00
+1. Machine Introduction
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Nullam rutrum lectus ac ipsum sagittis, ac interdum justo adipiscing. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. 
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1.3 Bird´s eye view: semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+Functional Diagram
+
+Bricks per minute output
+Brick size
+People operating machine
+Power source
+
+
+Machine mounting
+Hydraulic pressure
+Hydraulic cylinder
+Pressing cylinder pressure
+Controls
+Compressive strength of bricks
+
+Materials:
+Height:
+Machine lifetime goals:
+Fabrication time requirement for optimized production:
+Manual fabrication tooling requirements:
+Optimal fabrication tooling:
+Material costs:
+
+16
+12" x 6" x 4" to 6" (30.5x15.3x10.2 cm)
+1-2
+Tractor hydraulics or any hydraulic power source with 6 gallon per minute capacity (22.71 liters per minute)
+stand-alone foot
+2000psi / 137.90 bar
+5 inch diameter, 19.6 inch area; 2.5 inch rod
+39,250 lb pushing force (~18 tons)
+2 spool, manual, hydraulic valve; fully automatic
+795psi (54.81 bar) using plain earth. 
+1200psi (82.74 bar) with 10% Portland cement.
+Structural cold rolled steel construction throughout
+6 foot 11 inches/ 210.82 cm
+1 million bricks before repairs; liner may be replaced every 100,000 bricks
+3-5 days, about 20 hours of direct fabrication
+drill press, welder, acetylene torch
+XYZ table with torch, MIG welder, hoist
+$1000-1350
+
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+00 - 00
+1. Machine Introduction
+Specifications
+http://opensourceecology.org/wiki/CEB_Design
+
+00 - 00
+2.1 Section Overview
+2.1.1 Operation, Safety and Maintenance
+2.1.2 User Responsibilities
+2.2 Operation
+2.2.1 Procedures
+2.3 Safety Considerations
+2.3.1 Hydraulic Fluid Power
+2.3.2 Moving Party Safety Issues
+2.3.3 Heavy Weight Issues
+2.3.4 Electronics Safety
+2.3.5 Power Unit Safety
+2.3.6 Workflow Safety Issues
+2.3.7 Weather Issues
+2.3.8 Safety Features
+2.4 Maintenance
+2.4.1 Troubleshooting
+2.4.2 Test procedures and data collection
+2.4.3 Suggestions and solutions
+2. Operating Procedure
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+
+00 - 00
+2. Operating Procedure
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 120 words, 829 bytes of Lorem Ipsum
+The User should acknowledge first that the Machine is a heavy piece of powered equipment, and poses inherent risks of injury or death that may result from improper usage or accidents. If all operating, safety, and maintenance procedures are followed, these risks are minimized or nonexistent.
+Overview
+1.2 Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+image placeholder
+1.2 Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+image placeholder
+Bricks are made of 20%-30% clay, the rest being sand and silt. A combination of mechanical and electrostatic forces is responsible for the high strength of compressed earth blocks.
+Compression physically removes voids from the earth. As particles come closer, mechanical forces of rough particles touching each other lock particles into place. For microscopic particles of clay, which are less than 4 microns in size - electrostatic forces of intermolecular attraction begin to play a role.
+For stabilized bricks, chemical binding forces of the binder - such as cement - are responsible for the strength. Cement binders tend to bind larger particles of sand and aggregate, and lime binders tend to bind the finer particles of clay.
+It appears that the exact nature of the large compressive strength of pressed earth is not well understood.
+Physics:Why the CEB press works?
+Inherent risks for the Machine arise from several sources:
+This is a machine powered by hydra
+
+Data Collection
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean at pulvinar nisi, ac condimentum leo. Nullam interdum vitae massa id malesuada. Etiam non justo nisi.
+00 - 00
+2. Operating Procedure
+1.2 Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+image placeholder
+1.2 Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+image placeholder
+Results and Improvements Made
+The brick pressing rate: maximum of 16 thin bricks per minute with 54 hp, without using grate shaker
+The main addition to the CEB machine design since last year is the increase of machine height from an 8" to a 12" main pressing cylinder, so that the resulting bricks are (2"-6")x6"x12" as opposed to the (2"-4") bricks.
+This means the pressing rate is reduced but larger bricks are made
+Because it was late in the season and the soil was typically too wet, we had bridging problems and we could run the machine only at half its rated power, or 27 hp
+Brick pressing rate was 4 bricks per minute with 27 hp for full-size (6"x6"x12") bricks
+The compression chamber front and back u-channel was reinforced with a 1/2"x2" bar along its length to prevent it from bulging out; this failure was not observed in Prototype I and II because the width of the main chamber was 4" and 3" smaller
+
+Improvements needed
+The machine is currently moved into place by forks, but a trailer will be added to improve mobility.
+Sides will be added to the grate to prevent soil from falling off the grate
+Flat bar will be used instead of rebar as the grate to facilitate soil falling through the grate.
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+00 - 00
+On/Off:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. Quisque sit amet nisi velit. Etiam aliquet lacus in ligula nsequat facilisis. Vestibulum scelerisque vehicula lectus id 
+Soil Loading:Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam pulvinar magna vitae nisl malesuada dapibus. Nullam non pellentesque tellus. Aenean tempus diam dolor, eget eleifend turpis elementum vel. Donec blandit sit amet orci quis aliquet. Sed hendrerit, sapien tincidunt ornare blandit, diam urna bibendum turpis, nec luctus sem lectus lacinia massa. Praesent non felis arcu.
+Running the brick press:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. 
+2. Operating Procedure
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 120 words, 829 bytes of Lorem Ipsum
+Basic Operation
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+00 - 00
+2. Operating Procedure
+Problem #1:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. Quisque sit amet nisi velit. Etiam aliquet lacus in ligula nsequat facilisis. Vestibulum scelerisque vehicula lectus id 
+Problem #2:Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam pulvinar magna vitae nisl malesuada dapibus. Nullam non pellentesque tellus. Aenean tempus diam dolor, eget eleifend turpis elementum vel. Donec blandit sit amet orci quis aliquet. Sed hendrerit, sapien tincidunt ornare blandit, diam urna bibendum turpis, nec luctus sem lectus lacinia massa. Praesent non felis arcu.
+Problem #3:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. 
+Trouble Shooting
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+00 - 00
+3.1. Introduction
+3.2. OpenSCAD / Fritzing / Sketchup
+3.3. FreeCAD / LibreCAD / OpenShot
+3.4. Explainer Video Production / Houdini / RecordMyDesktop
+3.5. Dozuki+OSHW+oManual
+3. Crash Courses from
+Zero to Creator
+00
+00
+00
+00
+
+00
+
+00 - 00
+3. from zero to maker
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. 
+Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium mauris. 
+Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque ut elit tristique, consequat mi vitae, vulputate eros. Nunc tincidunt ullamcorper tincidunt. Nulla et sollicitudin elit. Aliquam erat volutpat. Vestibulum mollis, 
+mi ut sodales dictum, felis velit ultricies mauris, quis viverra sapien nunc vestibulum odio. Nulla sed tristique lacus.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium mauris. 
+Open Source Software
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 120 words, 829 bytes of Lorem Ipsum
+00 - 00
+3. from zero to maker
+Software we use
+
+00 - 00
+3. from zero to maker
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. 
+Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium mauris. 
+Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque ut elit tristique, consequat mi vitae, vulputate eros. Nunc tincidunt ullamcorper tincidunt. Nulla et sollicitudin elit. Aliquam erat volutpat. Vestibulum mollis, 
+mi ut sodales dictum, felis velit ultricies mauris, quis viverra sapien nunc vestibulum odio. Nulla sed tristique lacus.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium mauris. 
+Trouble Shooting
+FreeCAD is a 3D CAD/CAE parametric modeling application. It is primarily made for mechanical design, but also serves all other uses where you need to model 3D objects with precision and control over modeling history.
+FreeCAD is still in the early stages of development, so, although it already offers you a large (and growing) list of features, much is still missing, specially comparing it to commercial solutions, and you might not find it developed enough yet for use in production environment. Still, there is a fast-growing community of enthusiastic users, and you can already find many examples of quality projects developed with FreeCAD.
+Like all open-source projects, the FreeCAD project is not a one-way work delivered to you by its developers. It depends much on its community to grow, gain features, and stabilize (get bugs fixed). So don't forget this when starting to use FreeCAD, if you like it, you can directly influence and help the project!
+What is Free CAD?
+For more information...
+Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Morbi a tincidunt sem, non hendrerit velit. www.freecadweb.org
+http://www.freecadweb.org/
+
+
+FreeCAD:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. Quisque sit amet nisi velit. Etiam aliquet lacus in ligula consequat facilisis. Vestibulum scelerisque vehicula lectus id 
+LibreCAD:Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam pulvinar magna vitae nisl malesuada dapibus. Nullam non pellentesque tellus. Aenean tempus diam dolor, eget eleifend turpis elementum vel. Donec blandit sit amet orci quis aliquet. Sed hendrerit, sapien tincidunt ornare blandit, diam urna bibendum turpis, nec luctus sem lectus lacinia massa. Praesent non felis arcu. Donec vel placerat erat. Maecenas eu enim eget orci auctor auctor quis vel odio. Curabitur convallis porttitor turpis, a ultrices purus pulvinar in.
+
+Open SCAD:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. 
+00 - 00
+3. from zero to maker
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+Getting StartedLorem ipsum dolor sit amet, consectetur adipiscing elit. Duis blandit, magna nec lobortis hendrerit, mi metus luctus nulla, quis aliquam eros ipsum sed massa. 
+Installation Pellentesque imperdiet neque magna, ac consequat lacus euismod non. Duis posuere eu nisi vel pulvinar.
+Boolean Operations: Nulla nulla ligula, porta vel consectetur id, laoreet non mauris. Nulla facilisi. Vestibulum eu enim arcu. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Maecenas lorem turpis, condimentum sed vulputate ut, tempus condimentum lorem. Cras egestas lorem egestas, blandit enim eu, posuere lorem. Sed et elementum velit. Suspendisse potenti.
+Constraints: Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat. Phasellus non sapien in nisl blandit vestibulum at non erat. Etiam leo arcu, viverra in convallis sit amet, viverra in ante. Maecenas vel urna at neque consectetur volutpat. Nulla vel malesuada.
+Video tutorial series
+freeCAD tutorials: https://www.youtube.com/watch?v=siqXdX2iwm4 (part 3)
+https://www.youtube.com/watch?v=xs1mFiJBYIo (part 1)
+https://www.youtube.com/watch?v=h2srTKcmBEE (part 2)
+
+OpenSCAD:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. Quisque sit amet nisi velit. Etiam aliquet lacus in ligula consequat facilisis. Vestibulum scelerisque vehicula lectus id
+Read more...
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 120 words, 829 bytes of Lorem Ipsum
+Fritzing:Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam pulvinar magna vitae nisl malesuada dapibus. Nullam non pellentesque tellus. Aenean tempus diam dolor, eget eleifend turpis elementum vel. Donec blandit sit amet orci quis aliquet. Sed hendrerit, sapien tincidunt ornare blandit, diam urna bibendum turpis, nec luctus sem lectus lacinia massa. Praesent non felis arcu. Donec vel placerat erat. Maecenas eu enim eget orci auctor auctor quis vel odio. Curabitur convallis porttitor turpis, a ultrices purus pulvinar in.
+Read more...
+
+Sketchup:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. 
+Read more...
+00 - 00
+3. from zero to maker
+
+Explainer Video Production:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. Quisque sit amet nisi velit. Etiam aliquet lacus in ligula consequat facilisis. Vestibulum scelerisque vehicula lectus id 
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 120 words, 829 bytes of Lorem Ipsum
+Houdini:Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam pulvinar magna vitae nisl malesuada dapibus. Nullam non pellentesque tellus. Aenean tempus diam dolor, eget eleifend turpis elementum vel. Donec blandit sit amet orci quis aliquet. Sed hendrerit, sapien tincidunt ornare blandit, diam urna bibendum turpis, nec luctus sem lectus lacinia massa. Praesent non felis arcu. Donec vel placerat erat. Maecenas eu enim eget orci auctor auctor quis vel odio. Curabitur convallis porttitor turpis, a ultrices purus pulvinar in.
+
+RecordMyDesktop:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. 
+00 - 00
+3. from zero to maker
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean at pulvinar nisi, ac condimentum leo. Nullam interdum vitae massa id malesuada. Etiam non justo nisi.
+2) Cras lacinia odio risus, at mollis turpis consequat eu. Quisque eu aliquam augue. Vestibulum non mollis lacus. Quisque dolor sapien, feugiat vel vehicula vel, volutpat at quam. Nullam pellentesque, erat eu interdum ultrices, lectus ante suscipit massa, id cursus ipsum sapien at libero.
+3) Suspendisse erat dui, ornare ut enim et, aliquam facilisis ante. Duis et convallis nunc, eget fringilla nisi. Donec quis vestibulum justo. Nulla suscipit, massa a pharetra hendrerit, purus nulla dignissim augue, nec.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. 
+Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. 
+Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor.
+Lorem ipsum dolor sit amet, consectetur
+00 - 00
+3. from zero to maker
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+00 - 00
+3. from zero to maker
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Nullam rutrum lectus ac ipsum sagittis, ac interdum justo adipiscing. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Nullam sapien urna, fringilla et leo ut, tincidunt viverra erat. Nam arcu massa, dignissim nec eros nec, laoreet volutpat nulla. Integer a sem at sem porttitor accumsan in nec risus. Nullam id luctus metus. Maecenas et lobortis orci. Integer id gravida ipsum, non rhoncus felis.
+Morbi a tincidunt sem, non hendrerit velit. Integer tincidunt, justo ac dictum pretium, libero tortor tristique nulla, vitae consectetur arcu est quis nisi. Nullam urna urna, vulputate sit amet dapibus rhoncus, vehicula sit amet justo. Cras sit amet dignissim nibh, at pellentesque augue. Morbi bibendum felis et laoreet fringilla. Nunc ut luctus mauris. Nam cursus posuere turpis sit amet suscipit. Ut id est convallis turpis ultrices tempus a non tellus. In hac habitasse platea dictumst.
+Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque ut elit tristique, consequat mi vitae, vulputate eros. Nunc tincidunt ullamcorper tincidunt. Nulla et sollicitudin elit. Aliquam erat volutpat. Vestibulum mollis, mi ut sodales dictum, felis velit ultricies mauris, quis viverra sapien nunc vestibulum odio. Nulla sed tristique lacus.
+Nunc bibendum, purus a interdum sagittis, metus purus posuere nibh, eu iaculis elit justo et leo. Aenean in nunc lorem. Aliquam congue odio vitae orci condimentum, at vehicula libero venenatis. Nullam ac scelerisque enim. In tincidunt accumsan convallis. Sed viverra adipiscing vestibulum. Nam non sapien id risus pretium venenatis quis vel libero. Nam imperdiet felis tortor, eu pellentesque mauris commodo non. Duis risus ipsum, ullamcorper vitae mauris non, rutrum faucibus sem. Cras lorem est, dictum sed augue.
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 120 words, 829 bytes of Lorem Ipsum
+
+00 - 00
+Explainer Video Production:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. Quisque sit amet nisi velit. Etiam aliquet lacus in ligula consequat facilisis. Vestibulum scelerisque vehicula lectus id 
+Houdini:Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam pulvinar magna vitae nisl malesuada dapibus. Nullam non pellentesque tellus. Aenean tempus diam dolor, eget eleifend turpis elementum vel. Donec blandit sit amet orci quis aliquet. Sed hendrerit, sapien tincidunt ornare blandit, diam urna bibendum turpis, nec luctus sem lectus lacinia massa. Praesent non felis arcu. Donec vel placerat erat. Maecenas eu enim eget orci auctor auctor quis vel odio. Curabitur convallis porttitor turpis, a ultrices purus pulvinar in.
+
+RecordMyDesktop:Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor. 
+3. from zero to maker
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 120 words, 829 bytes of Lorem Ipsum
+
+00 - 00
+4.1. Module Diagram
+4.2. Explainer Video
+4.3. Exploded Parts Diagram
+4.4. Part list
+4.5. blank
+00
+00
+00
+00
+00
+
+4. Modules & Parts
+
+00 - 00
+4. Modules & Parts
+The Liberator has been fully designed and tested by the Open Source Ecology team. Because the Liberator is an open source technology, you can freely download instructions to build your own from materials you can obtain yourself, or contact opensourceecology[at]gmail[dot]com to buy a kit or a finished machine.
+Building a machine yourself might seem intimidating, but every step of the process is fully documented and the OSE community is available on our discussion forum if you need help, advice, or a little hand-holding.
+Using the CEB Press, two people can build a 6 foot high (1.83m) round wall, 20 feet (6.1m) in diameter, 1 foot (30cm) thick, in one 8 hour day, though construction time will vary somewhat depending on preparation time, what equipment is available (tractor to prepare the ground and move the blocks where they need to go), the quality of the soil, and other factors. The bigger the block size, the faster a wall can be erected, but at the cost of heavier blocks that are more of a strain to work with. Blocks from The Liberator average 25 pounds (11.3kg).
+Heading
+http://opensourceecology.org/wiki/CEB_Press_6_-_Overall_Machine_-_Modules
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean at pulvinar nisi, ac condimentum leo. Nullam interdum vitae massa id malesuada. Etiam non justo nisi.
+2) Cras lacinia odio risus, at mollis turpis consequat eu. Quisque eu aliquam augue. Vestibulum non mollis lacus. Quisque dolor sapien, feugiat vel vehicula vel, volutpat at quam. Nullam pellentesque, erat eu interdum ultrices, lectus ante suscipit massa, id cursus ipsum sapien at libero.
+3) Suspendisse erat dui, ornare ut enim et, aliquam facilisis ante. Duis et convallis nunc, eget fringilla nisi. Donec quis vestibulum justo. Nulla suscipit, massa a pharetra hendrerit, purus nulla dignissim augue, nec.
+00 - 00
+4. Modules & Parts
+http://opensourceecology.org/wiki/CEB_Press_6_-_Overall_Machine_-_Modules
+
+00 - 00
+1. Hopper
+2. Grate
+3. Hopper shaker
+4. Frame
+5. Compression chamber
+6. Hydraulic Cylinders
+7. Solenoid controller
+8. Soil Drawer
+9. Controller Box
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+Figure 00-00 CEB Brick Press
+4. Modules & Parts
+source of component list: http://opensourceecology.org/wiki/CEB_Press_4/Manufacturing_Instructions
+
+CEB Support Frame
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean at pulvinar nisi, ac condimentum leo. Nullam interdum vitae massa id malesuada. Etiam non justo nisi.
+2) Cras lacinia odio risus, at mollis turpis consequat eu. Quisque eu aliquam augue. Vestibulum non mollis lacus. Quisque dolor sapien, feugiat vel vehicula vel, volutpat at quam. Nullam pellentesque, erat eu interdum ultrices, lectus ante suscipit massa, id cursus ipsum sapien at libero.
+3) Suspendisse erat dui, ornare ut enim et, aliquam facilisis ante. Duis et convallis nunc, eget fringilla nisi. Donec quis vestibulum justo. Nulla suscipit, massa a pharetra hendrerit, purus nulla dignissim augue, nec.
+Foot::  ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, 000 x 000 x  000”
+Leg: Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, 000 x  000 x 000”
+Support: Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis,    000 x 000 x  000“
+Part list and dimensions
+00 - 00
+4. Modules & Parts
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+00 - 00
+Figure 00-00 CEB Brick Press
+4. Modules & Parts
+source of component list: http://opensourceecology.org/wiki/CEB_Press_4/Manufacturing_Instructions
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+00 - 00
+4. Modules & Parts
+http://opensourceecology.org/wiki/CEB_Press/Current_Downloads#CAD_Data
+
+- 100022
+- 100023
+- 100024
+- 100025
+- 100028
+- 100029
+- 100030
+- 100031
+00 - 00
+4. Modules & Parts
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean at pulvinar nisi, ac condimentum leo. Nullam interdum vitae massa id malesuada. Etiam non justo nisi.
+2) Cras lacinia odio risus, at mollis turpis consequat eu. Quisque eu aliquam augue. Vestibulum non mollis lacus. Quisque dolor sapien, feugiat vel vehicula vel, volutpat at quam. Nullam pellentesque, erat eu interdum ultrices, lectus ante suscipit massa, id cursus ipsum sapien at libero.
+3) Suspendisse erat dui, ornare ut enim et, aliquam facilisis ante. Duis et convallis nunc, eget fringilla nisi. Donec quis vestibulum justo. Nulla suscipit, massa a pharetra hendrerit, purus nulla dignissim augue, nec.
+Part list:  ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, 000 x 000 x  000”
+Dozuki: Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, 000 x  000 x 000”
+Quick Reference
+00 - 00
+4. Modules & Parts
+Hopper
+Documentation
+sources: 
+https://www.facebook.com/photo.php?fbid=10152739545951562&set=pcb.10152739549156562&type=1&theater
+http://opensourceecology.org/wiki/Shonda_Log
+
+Compression Chamber Frame
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean at pulvinar nisi, ac condimentum leo. Nullam interdum vitae massa id malesuada. Etiam non justo nisi.
+2) Cras lacinia odio risus, at mollis turpis consequat eu. Quisque eu aliquam augue. Vestibulum non mollis lacus. Quisque dolor sapien, feugiat vel vehicula vel, volutpat at quam. Nullam pellentesque, erat eu interdum ultrices, lectus ante suscipit massa, id cursus ipsum sapien at libero.
+3) Suspendisse erat dui, ornare ut enim et, aliquam facilisis ante. Duis et convallis nunc, eget fringilla nisi. Donec quis vestibulum justo. Nulla suscipit, massa a pharetra hendrerit, purus nulla dignissim augue, nec.
+Foot::  ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, 000 x 000 x  000”
+Leg: Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, 000 x  000 x 000”
+Support: Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis,    000 x 000 x  000“
+Part list and dimensions
+00 - 00
+4. Modules & Parts
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+00 - 00
+5.1. Master review checklist for build
+5.5. List of tools, consumables, infrastructure
+5.2. Prototype Build Review
+5.4. Visual Bill of Materials
+5.5. Fabrication Diagram
+5.3. Fabrication Drawings & Videos
+5.4. Cut list
+00
+00
+
+00
+00
+00
+00
+00
+
+5. Build Procedure
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+00 - 00
+4. Modules & Parts
+Master Review Checklist for build
+Power source for running printer
+4x4 foot minimum working area per team of 2
+This text needs to be replaced, it is just simulated. The Liberator has been fully designed and tested by the Open Source Ecology team. Because the Liberator is an open source technology, you can freely download instructions to build your own from materials you can obtain yourself, or contact opensourceecology[at]gmail[dot]com to buy a kit or a finished machine.
+Building a machine yourself might seem intimidating, but every step of the process is fully documented and the OSE community is available on our discussion forum if you need help, advice, or a little hand-holding.
+Comments and observations
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+00 - 00
+4. Modules & Parts
+A class room or workshop suffices to build printers - depending on the build option.
+If welding is allowed - it is easier to make the metal frames by welding. If welding is not allowed, JB Weld Kwik Weld is used.
+
+Infrastructure
+Masks picture: if you have access to welding, you can weld the frames
+Need 4x4 tables
+Build Overview
+The build consists of …..
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+00 - 00
+5. Build Preparations
+Visual Build  Diagram
+1) Build frames. Either weld or JB Weld.
+2) Assemble axes. All the axes are identical, so they can be produced best as a group.
+3) Assemble heat bed. This means the wiring, PEI surface, and mounting onto the support rods.
+4) Assemble electronics panel. This starts with plexiglass, drilling holes, and attaching compoments with cable ties. 
+
+5) Assemble the extruder head. The extruder is mounted, with quick wire disconnects for head interchange with other machines.
+3) Add cable guides. Once the machine has been tested, add the cable guides to clean up the wire routing.
+1.3 Bird´s eye view: The build starts by making the frames, assembling the axes, assembling the electronics panel, making the heat bed, making the extruder assembly, adding the electronics, and finally adding the cable guides.
+https://www.facebook.com/photo.php?fbid=10152737702161562&set=a.10151381815921562.574965.66469461561&type=1&theater
+
+00 - 00
+5. Build Preparations
+Printed Part Checklist
+[10] motor side 3D printed pieces
+[10] carriage side 3D printed pieces
+[14] idler short side 3D printed pieces
+[6] frame sides
+ 
+Consumables Checklist
+Solder
+Kapton tape
+Crazy glue
+
+
+00 - 00
+5. Build Preparations
+Tool List
+Philips head screwdriver, 3 mm
+5 mm allan key
+Cordless drill (for drilling holes in frame)
+
+00 - 00
+5. Build Preparations
+Cut List
+[24] 1”x12” metal
+[12] 8 mm rods - 13”, slightly under to fit frame
+[1] 8x8” sheet of PEI - use heavy scissors or paper cutter
+[2] wires from MOSFET to heat bed, 14 gauge
+[2] control wires from RAMPS to MOSFET
+[2] print cooling fan wires
+[2] fan wires
+
+ 
+Other Task  List
+Tin the ends of the heat bed wires
+Tin the heat bed pads
+Glue magnets to extruder mount
+ 
+Drill List
+¼” hole  - 13/16” from top and bottom, midway horizontally
+¼” hole - 1” down and ¾” from edge
+
+ 
+13/16” from edge
+2 pieces
+2 pieces
+1”
+¾”
+
+00 - 00
+5. Build Preparations
+Visual Part Checklist
+1
+2
+3
+12
+10
+11
+10
+Same as before but use pictures organized well
+
+00 - 00
+6.1. Compression Chamber
+6.2. Drawer
+6.3. Main support frame
+6.4. Hopper
+6.5. Controller
+6.6. Grate
+6.7. Shaker
+6.8. Arms and legs
+6.9. Supports and mounts
+6.10. Hydraulics
+
+00
+00
+00
+00
+00
+00
+00
+00
+00
+00
+6. Assembly Summary
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Nullam rutrum lectus ac ipsum sagittis, ac interdum justo adipiscing. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Nullam sapien urna, fringilla et leo ut, tincidunt viverra erat. Nam arcu massa, dignissim nec eros nec, laoreet volutpat nulla. Integer a sem at sem porttitor accumsan in nec risus. Nullam id luctus metus. Maecenas et lobortis orci. Integer id gravida ipsum, non rhoncus felis.
+Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque ut elit tristique, consequat mi vitae, vulputate eros. Nunc tincidunt ullamcorper tincidunt. Nulla et sollicitudin elit. Aliquam erat volutpat. Vestibulum mollis, mi ut sodales dictum, felis velit ultricies mauris, quis viverra sapien nunc vestibulum odio. Nulla sed tristique lacus.
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1
+2
+00 - 00
+6. Assembly Summary
+Compression Chamber
+
+Example: 1 Step process
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 100 words, 669 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean at pulvinar nisi, ac condimentum leo. Nullam interdum vitae massa id malesuada. Etiam non justo nisi.
+2) Cras lacinia odio risus, at mollis turpis consequat eu. Quisque eu aliquam augue. Vestibulum non mollis lacus. Quisque dolor sapien, feugiat vel vehicula vel, volutpat at quam. Nullam pellentesque, erat eu interdum ultrices, lectus ante suscipit massa, id cursus ipsum sapien at libero.
+3) Suspendisse erat dui, ornare ut enim et, aliquam facilisis ante. Duis et convallis nunc, eget fringilla nisi. Donec quis vestibulum justo. Nulla suscipit, massa a pharetra hendrerit, purus nulla dignissim augue, nec.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In diam mauris, porta id nisl non, fringilla congue est. 
+Morbi in vulputate sapien, vitae viverra elit. Integer nunc est, malesuada a viverra id, lobortis eget ipsum. 
+Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec posuere leo non nibh viverra, et lobortis mauris auctor.
+00 - 00
+Lorem ipsum dolor sit amet, consectetur
+Sample layout for simple process documentation (1-3 steps aprox.)
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 148 words, 997 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis blandit, magna nec lobortis hendrerit, mi metus luctus nulla, quis aliquam eros ipsum sed massa. 
+2) Pellentesque imperdiet neque magna, ac consequat lacus euismod non. Duis posuere eu nisi vel pulvinar.
+1) Nulla nulla ligula, porta vel consectetur id, laoreet non mauris. Nulla facilisi. Vestibulum eu enim arcu. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Maecenas lorem turpis, condimentum sed vulputate ut, tempus condimentum lorem. Cras egestas lorem egestas, blandit enim eu, posuere lorem. Sed et elementum velit. Suspendisse potenti.
+1) Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat. 
+2) Phasellus non sapien in nisl blandit vestibulum at non erat. Etiam leo arcu, viverra in convallis sit amet, viverra in ante. Maecenas vel urna at neque consectetur volutpat. Nulla vel malesuada.
+1
+2
+3
+00 - 00
+6. Assembly Summary
+Hopper
+Sample layout for a three step process documentation (allows for 4-7 instructions aprox.)
+
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Nullam rutrum lectus ac ipsum sagittis, ac interdum justo adipiscing. Phasellus quis dapibus orci. Vivamus consequat blandit orci, eu rutrum ipsum.
+2) Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Nullam sapien urna, fringilla et leo ut, tincidunt viverra erat. Nam arcu massa, dignissim nec eros nec, laoreet volutpat nulla. Integer a sem at sem porttitor accumsan in nec risus. Nullam id luctus metus. Maecenas et lobortis orci. Integer id gravida ipsum, non rhoncus felis.
+1) Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, semper nulla nec, lobortis velit.
+2) Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque ut elit tristique, consequat mi vitae, vulputate eros.
+3) Nunc tincidunt ullamcorper tincidunt. Nulla et sollicitudin elit. Aliquam erat volutpat. Vestibulum mollis, mi ut sodales dictum, felis velit ultricies mauris, quis viverra sapien nunc vestibulum odio. Nulla sed tristique lacus.
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1
+2
+00 - 00
+6. Assembly Summary
+Four step Process
+
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. Aliquam erat volutpat. Pellentesque condimentum consectetur volutpat. Nullam rutrum lectus ac ipsum sagittis, ac interdum justo adipiscing. Phasellus quis dapibus orci.
+2) Vivamus consequat blandit orci, eu rutrum ipsum. Duis mollis turpis eros, at vehicula magna posuere nec. Sed cursus erat ut tortor condimentum, in fermentum nisl laoreet. Praesent id lectus quis sem eleifend euismod eu quis augue. Nullam sapien urna, fringilla et leo ut, tincidunt viverra erat. Nam arcu massa, dignissim nec eros nec, laoreet volutpat nulla. Integer a sem at sem porttitor accumsan in nec risus. Nullam id luctus metus. Maecenas et lobortis orci. Integer id gravida ipsum, non rhoncus felis.
+1) Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, semper nulla nec, lobortis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque ut elit tristique, consequat mi vitae, vulputate eros. Nunc tincidunt ullamcorper tincidunt. Nulla et sollicitudin elit. 
+2) Aliquam erat volutpat. Vestibulum mollis, mi ut sodales dictum, felis velit ultricies mauris, quis viverra sapien nunc vestibulum odio. Nulla sed tristique lacus.
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+3
+4
+00 - 00
+6. Assembly Summary
+Four step Process
+
+00 - 00
+6. Assembly Summary
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 148 words, 997 bytes of Lorem Ipsum
+1) Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat. 
+2) Phasellus non sapien in nisl blandit vestibulum at non erat. Etiam leo arcu, viverra in convallis sit amet, viverra in ante. Maecenas vel urna at neque consectetur volutpat. Nulla vel malesuada.
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis blandit, magna nec lobortis hendrerit, mi metus luctus nulla, quis aliquam eros ipsum sed massa. 
+2) Pellentesque imperdiet neque magna, ac consequat lacus euismod non. Duis posuere eu nisi vel pulvinar.
+
+1
+2
+3
+Main Frame U Channel
+Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+Sample layout for a three step process documentation (allows for 4-7 instructions aprox.)
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 148 words, 997 bytes of Lorem Ipsum
+1) Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat. 
+2) Phasellus non sapien in nisl blandit vestibulum at non erat. Etiam leo arcu, viverra in convallis sit amet, viverra in ante. Maecenas vel urna at neque consectetur volutpat. Nulla vel malesuada.
+4
+5
+00 - 00
+6. Assembly Summary
+Above: Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. Fusce rhoncus nunc volutpat, 
+Sample layout for a three step process documentation (allows for 4-7 instructions aprox.)
+
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. 
+1) Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. 
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+1
+2
+3
+4
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. 
+1) Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. 
+00 - 00
+6. Assembly Summary
+
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. 
+1) Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. 
+Generated 4 paragraphs, single spaced, 10 pt Arial type size, 350 words, 2371 bytes of Lorem Ipsum
+5
+6
+7
+8
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris elit turpis, mattis eget nibh quis, euismod volutpat lacus. 
+1) Nulla tristique, neque ac consequat consectetur, sapien sapien elementum nibh, sit amet vestibulum ante quam quis leo. 
+00 - 00
+6. Assembly Summary
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 148 words, 997 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis blandit, magna nec lobortis hendrerit, mi metus luctus nulla, quis aliquam eros ipsum sed massa. 
+1) Nulla nulla ligula, porta vel consectetur id, laoreet non mauris. Nulla facilisi. Vestibulum eu enim arcu. 
+1) Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat.
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis blandit, magna nec lobortis hendrerit, mi metus luctus nulla, quis aliquam eros ipsum sed massa.
+1) Nulla nulla ligula, porta vel consectetur id, laoreet non mauris. Nulla facilisi. Vestibulum eu enim arcu. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+1) Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat.
+05 - 00
+6. Assembly Summary
+4
+5
+6
+10
+11
+12
+Sample layout for a three step process documentation (allows for 4-7 instructions aprox.)
+
+Generated 1-2 paragraphs in each column, single spaced, 10 pt Arial type size, 148 words, 997 bytes of Lorem Ipsum
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis blandit, magna nec lobortis hendrerit, mi metus luctus nulla, quis aliquam eros ipsum sed massa. 
+1) Nulla nulla ligula, porta vel consectetur id, laoreet non mauris. Nulla facilisi. Vestibulum eu enim arcu. 
+1) Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat.
+4
+5
+6
+10
+11
+12
+1) Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis blandit, magna nec lobortis hendrerit, mi metus luctus nulla, quis aliquam eros ipsum sed massa.
+1) Nulla nulla ligula, porta vel consectetur id, laoreet non mauris. Nulla facilisi. Vestibulum eu enim arcu. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+1) Praesent vitae sapien sed est laoreet semper. Nam urna dolor, pellentesque at nisi at, gravida elementum augue. Praesent ut tortor a purus consequat volutpat.
+05 - 00
+6. Assembly Summary
+Sample layout for a three step process documentation (allows for 4-7 instructions aprox.)
+
+Main Cylinder Circuit
+The A and B ports of the 4-way valve are routed directly to the bottom and top ports of the cylinder.
+Secondary Cylinder Circuit
+The secondary cylinder circuit includes a pressure-compensated flow control valve which limits the advance speed of the drawer. When valve port B is pressurized (cylinder advance), fluid flows through the flow control valve to the cylinder at the set flow rate, while excess fluid passes through the check valve and returns to the power unit.
+When valve port A is pressurized (cylinder retract), fluid flows directly to the front port of the cylinder. Fluid returns from the back port of the cylinder through the restriction in the flow control valve (not pressure compensated, so higher flow?) to the power unit.
+The flow control valve incorporates an internal relief valve which limits the force applied on the advance stroke.
+Shaker Motor Circuit
+Unlike the cylinder circuits, this is a unidirectional circuit. When valve port A is pressurized, fluid flows through the motor and returns through the needle valve, which sets the flow rate and therefore the rpm of the motor.
+Note that, unlike the cylinder circuits, this circuit uses a full-open-center valve which allows the motor to freewheel after the valve is de-energized; this limits pressure surges which might otherwise occur.
+The motor case drain port is tee'd into the return line going to valve port B.
+Design comments
+Shaker Motor Circuit
+The case drain connection is unnecessary, as the motor has internal check valves which route case drain to whichever main port is at lower pressure.
+Placing the needle valve in the return line causes the return pressure to be high during operation, which is stressful to the shaft seal. Consider moving the needle valve to the inlet side of the motor.
+Generated 2 paragraphs, single spaced, 10 pt Arial type size, 200 words, 1331 bytes of Lorem Ipsum
+05 - 00
+8. Hydraulics
+http://opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Controller_Box/Arduino_Control_of_CEB_Prototype_2#Control_Logic_Rationale
+
+00 - 00
+7.1. Quality Control Checklist
+7.2. Build Time Data
+7.3. Build Time Lapse
+7.3. Build session pictures
+7.4. Build session video
+00
+00
+00
+00
+00
+7. Build Procedure Summary
+
+00 - 00
+9.1. blank
+9.2. blank
+9.3. blank
+9.4. blank
+9.5. blank
+00
+00
+00
+00
+00
+9. Electronics
+
+- Straight Pattern Tin Snips
+- Wire Strippers Compatible with 18 and 22 Gauge
+- Crimpers
+- 2.3mm Flathead Screwdriver
+- Screwdriver with Number 2 Philips Bit
+- Needlenose Pliers
+- Measuring Tape
+Generated 2 paragraphs, single spaced, 10 pt Arial type size, 200 words, 1331 bytes of Lorem Ipsum
+00 - 00
+9. Electronics
+Tools
+Materials
+- Case
+- [2] Sensor Units
+- Solenoid Driver v2
+- 18 Gauge Red Wire
+- 18 Gauge Black Wire
+- Ring Insulated Connector with Small Hole for 10-12 Gauge
+- [14] Ring Insulated Connectors for 10-12 Gauge
+- [6] Ring Insulated Connectors for 14-16 Gauge
+
+00 - 00
+9. Electronics
+Refer to pressing diagram. Define the 'zero position' as the position where all soil or the brick is ejected from the machine. Start by zeroing all positions - ejecting any remaining brick or soil left in the pressing chamber. This action is done irrespective of cylinder positions, assuming they are in the farthest position off zero. This means 3 steps:
+Move C2 all the way to the right (allows ejection of brick via C1)
+Move C1 all the way to the top (brick ejection from compression chamber)
+Move C2 all the way to the left (brick ejection from the machine)
+Generated 2 paragraphs, single spaced, 10 pt Arial type size, 200 words, 1331 bytes of Lorem Ipsum
+https://github.com/OSE/ceb-controller/tree/v4.0
+Get the Control Code Here:
+Control Logic
+Diagram 6.3: To run the CEB machine, one should turn on the hydraulic power source first. Then, the electronics should be turned on. 
+Control logic involves the zeroing action upon startup at all times. This is done at the beginning of brick pressing:
+Under normal conditions
+After any power outage to the controller
+After CEB machine runs out of gas
+Any other contingency
+The zeroing action also fills the loading drawer with soil, assuming that the hopper is filled with soil.
+http://opensourceecology.org/wiki/File:Pressing_steps.jpg
+
+Mount the solenoid driver on top of the Arduino microcontroller.
+Using the tin snips, cut 6 pieces of 20cm black wire, 2 pieces of 20cm red wire, 5 pieces of 1.5m black wire, and 1 piece of 1.5m red wire.
+Using the wire strippers at 22 gauge, strip half a centimetre at one end of the 6 pieces of 20cm black wire and 1 piece of 20cm red wire.
+Using the wire strippers at 18 gauge, strip a centimetre at the other ends of the 6 pieces of 20cm black wire and the 1 piece of 20cm red wire, as well as both ends of the other 1 piece of 20cm red wire, the 5 pieces of 1.5m black wire, and the 1 piece of 1.5m red wire.
+Using the crimper, crimp the 10 to 12 gauge ring insulated connector at one of the 1 centimetre stripped ends of the 6 pieces of 20cm black wire, the 2 pieces of 20cm red wire, the 5 pieces of 1.5m black wire, and the 1 piece of 1.5m red wire.
+Also crimp the 10 to 12 gauge small hole ring insulated connector at the remaining 1cm end of the 20cm red wire and crimp the 14 to 16 gauge ring connector to the remaining 1cm ends of the 5 pieces of 1.5m black wire and 1 piece of 1.5m red wire.
+Using the screwdriver with the number 2 philips bit, connect the small ring end of the 20cm red wire to the remaining power switch terminal.
+Insert the large ring end of the 6 1.5m wires through the bottom-middle hole of the lug box.
+U
+Generated 2 paragraphs, single spaced, 10 pt Arial type size, 200 words, 1331 bytes of Lorem Ipsum
+00 - 00
+9. Electronics
+Build Procedure
+http://opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Controller_Box#Steps

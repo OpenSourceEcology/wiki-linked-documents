@@ -1,0 +1,164 @@
+Title: CEB Press Controls Build
+Source: https://docs.google.com/presentation/d/1T10bEJZG6I0Rlo8rbFQpf5rDuFQBssHSBFZ56fiFpmI
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v19.01; https://wiki.opensourceecology.org/wiki/CEB_Press_v17.08; https://wiki.opensourceecology.org/wiki/CEB_Press_v17.08_Build_Instructionals; https://wiki.opensourceecology.org/wiki/Marcin_Log_-_2017
+
+CEB Press Controls 2017
+
+Index
+Hydraulics Build
+Power Cube
+Solenoids
+Controller 
+Logic
+Build
+Code Logic 
+Code
+
+
+Hydraulics + Controls Procedure
+
+Put hydraulic fittings on the valves
+Assemble supply line hoses from Power Cube
+Assemble fittings on secondary cylinder
+Assemble fittings on main cylinder
+Attach Pressure Switch to controller
+Prepare CAT 5 wires for controller
+Mount Valves on a support plate. Support plate will be hung from a stake.
+Plate with Solenoid Valves
+Valve 1
+Valve 2
+2” pipe with welded top 
+2” pipe collar
+
+Alternate Layout: Vertical Orientation of Valves
+
+Return
+Power
+A
+B
+A
+B
+Power
+Return
+Sec
+Cyl 
+Main
+2’
+½” to ¾” swivel
+½” to ¾”
+½” to ¾”
+½” to ¾” Elbow swivel
+½” to ¾” swivel
+ ¾”
+Pressure Switch
+ ¾” elbow
+ ¾”
+Parts Rationale
+Spacing is tight because ¾: ISO 7241-1 A couplers are large
+Sure bet is ½” to ¾” swivel, with elbows used as needed
+Swivel is a good idea out of the valve as an elbow needs to be turned to a particular angle, which is difficult in certain cases
+Safe bet:
+[8] ½”to ¾” NPT swivels
+[4] ¾” NPT nips
+[4] ¾” NPT elbows
+¾” NPT MFF tee is useful for inlet
+¾” to ¼” NPT reducer for pressure switch
+¾”to ¼” reducer
+May be needed
+¼” mounting Plate
+
+Supply Lines to Hydraulic Solenoids
+
+10’ ¾” NPT hoses are used, with a 1500-3000 PSI bypass valve
+Power Cube 
+10’
+10’
+3’
+Power
+Return
+Sec
+Cyl 
+Main
+Hydraulic Solenoids
+
+Parts Names
+
+
+Cylinder Fittings
+
+SAE 12 to ¾” NPT Elbow Adapter. Elbows needed for fit.
+¾”x3’ Hose
+¾”x4’ Hose
+¾”x6’ Hose
+¾”x6’ Hose
+Fittings point down so they can’t be broken
+¾”x3’ Hose
+½” to ¾” 
+NPT Nip
+½” to ¾” 
+NPT Nip
+
+Hydraulics. Solenoids with ½” NPTF Fittings
+
+Power Cube - the power cube is designed with a 22 GPM log splitter pump for higher flow. See Working Doc.
+Plumbing Logic - first port (A) of valve powers extension (base port of cylinder)
+
+½” to ¾” 
+NPT Nips
+Return
+Power
+Power Cube
+A
+B
+A
+B
+Power
+Return
+Main Cylinder
+Solenoid Valve
+Secondary Cylinder
+Solenoid Valve
+
+Alternate Layout: Vertical Orientation of Valves
+
+Plumbing Logic - avoid bends and also leave a clear path so hoses do not rub against metal. This is doable via a bar that hangs from the primary arms of the machine.
+Connection between valves serves as carrying handle
+Return
+Power
+A
+B
+A
+B
+Power
+Return
+Sec
+Cyl 
+Main
+Power Cube 
+6’
+6’
+10’
+10’
+Secondary Cylinder
+4’
+4’
+2’
+3’
+
+Open Source 5” Cylinder
+
+See Design of Open Source Hydraulic Cylinder Working Doc
+For off-the-shelf option, use a longer cylinder and cut it down
+Issue - no stock cylinders have sufficient rod sticking out for making an adequate CEB Press foot
+Requirement is 3.5” of rod sticking out, no rod end
+
+Cylinder Modification
+
+Credits + License:
+Extend Cylinder
+Cut off base right above fitting with band saw
+Shorten cylinder by exactly 6 inches
+Re-weld
+Push rod back in all the way
+Mark 3.5” of rod sticking out
+Cut off rod

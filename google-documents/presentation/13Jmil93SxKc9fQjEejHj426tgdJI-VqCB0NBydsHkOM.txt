@@ -1,0 +1,81 @@
+Title: Heat Exchanger Concept
+Source: https://docs.google.com/presentation/d/13Jmil93SxKc9fQjEejHj426tgdJI-VqCB0NBydsHkOM
+Linked from: https://wiki.opensourceecology.org/wiki/Heat_Exchanger_Development
+
+Heat Exchanger for Gasifier Burner Fueled By Pelletized Biomass
+First prototype
+Burndown Concept
+Auger
+
+Heat Exchanger Prototype: Concept
+Application: hydronic in-floor house heating in winter combined with biochar production for agriculture and transportation
+Heat exchanger calculations:
+4” rectangular stack has 1.3 square feet of heat exchange area per foot of chimney
+8’ stack has 10 square feet of heat exchanger area
+Compare to 100k BTU, $5k Glenwood stove of 11 sf heat exchange area
+Heat exchange rate goes up linearly with  diameter
+Future work: TEG integration for combined heat, power, fuel, and soil
+4” tube
+3” auger
+3” pellet feed auger
+3” charcoal out auger
+heat Exchanger stack
+Cold Water In
+Hot Water Out
+
+Heat Exchanger Prototype 1: heat exchanger for 50,000 BTU Hot Water
+4” tube
+3” auger
+3” pellet feed auger
+3” charcoal out auger
+heat Exchanger stack
+
+Pellet Feed Containger
+Prototype 1: Tubular Heat Exchanger Using 4” Square Tubing - Motivation
+4” tube
+3” auger
+3” pellet feed auger
+heat Exchanger stack
+Traditional hydronic heating stoves cost $5k+ 
+We are aiming for a <$1k BOM cost system using ½” or ¾” helical coil tubing heat exchanger
+Development Point 1: open source controller for fuel feed
+Development Point 2: open source helical coil winder design
+Challenge: designing a burn chamber adequate for 20-50,000 BTU as a base unit (space heating of 500 sf or a 2 gpm hot water heater)
+Scope of Work:
+Hopper Design
+Feed auger design
+Automated controller
+Burn chamber design
+Heat exchanger design
+Shroud and chimney design
+Ash cleanout design
+Coil winder design
+
+Tubular Heat Exchanger Scalability and Future Work
+We will be using pelletized biomass from the OSE pelletizer
+Prototype 1 will explore a basic heat exchanger using pellets as the fuel source, and obtaining scalability data for this system. 
+Scalability of this system from passive air flow to forced air flow
+Extending the size of the burn chamber (length and width in units of 4”x4” tubes)
+Extending the length (height) of the helical heat exchanger
+Using multiple burners with multiple heat exchangers
+Future work:	
+Continuous charcoal production from pellets, with heat recovery
+Heat recovery at ambient pressure (household hydronics) and high pressure (combined heat and power applications)
+High heat rate applications extensible to continuous, mobile charcoal pellet production from pelletized biomass, with heat recovery for running a modern steam engine
+
+Burndown Concept for Charcoal Generation Using Biomass Fuel Pellets
+
+Continuous Char Production Prototype
+4” square tubing for gasifier body
+1” shaft and 1” washers as flighting
+Washer is slit and spread 1.5” high, then welded to shaft
+Air tight auger housing is needed
+4” tube
+3” auger
+3” auger
+secondary air holes
+4” tube
+pellet hopper
+Lock 
+Collar
+Crank (motorizable)

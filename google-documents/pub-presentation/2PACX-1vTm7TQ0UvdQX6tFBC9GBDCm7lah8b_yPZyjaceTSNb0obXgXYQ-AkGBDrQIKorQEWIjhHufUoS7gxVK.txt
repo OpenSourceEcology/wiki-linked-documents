@@ -1,0 +1,76 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTm7TQ0UvdQX6tFBC9GBDCm7lah8b_yPZyjaceTSNb0obXgXYQ-AkGBDrQIKorQEWIjhHufUoS7gxVK/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Kit_Certification
+
+## slide 1
+Motor
+
+Electronics Testing
+Measure time from beginning to end of entire procedure.
+
+Thermistor
+
+Thermistor
+
+MOSFET
+
+Fan
+
+Extruder
+Motor
+
+Time for testing all electronics:___________________________________________________
+Upload code to Arduino
+Connect cord and zip tie cord to the Power supply
+Picture 1 - Show power light on and cable tie for cord to power supply
+Solder the power connection on the Arduino.
+Picture 2 - show the solder joint on the back of Arduino
+Tin all wires to Power Supply and MOSFET, connect MOSFET to power. Connect Wire to Heated Bed.
+Picture 3 - MOSFET red light is on representing proper power connection
+Insert the jumpers on the RAMPS board
+Picture 4
+Mount the Stepper Drivers on RAMPS
+Picture 5
+Connect RAMPS shield to Arduino
+Connect arduino power wire to Power Supply. Connect second set of terminals on RAMPS to the Power Supply.
+Connect LCD Screen and 2 thermistors to controller. Tape thermistor temporarily to Heated bed. Connect MOSFET signal wire to controller. Set temperature of heated bed to 30 using LCD screen.
+Connect extruder heater block including thermistor. Heat to 210.
+Picture 6 - LCD with extruder temp showing 210 and bed temp 50.
+Wire everything to controller.  Start with wiring all motors - 6 total - and connect to ramps.
+Draw a vertical line on shaft end of motors to mark position of shaft
+Picture 7 - 6 motors connected in a line with vertical line visible
+Run x, y, z motors by 100 mm, and verify that they move properly by observing the shaft ends.
+Run the extruder motor to test it - with M302 S0(allows cold extrusion) via Cura
+Once all motors run successfully - reset and move shafts back so the lines are vertical. Move each motor a controlled amount - by 10 mm of distance.
+Picture 8 - 6 motor shafts moved by 10 mm of distance
+Connect the 2 endstops + probe. Put a metal object by the z probe to trigger it, and press down on the 2 endstop levers to trigger them.
+Connect fan to the Power Supply.
+Picture 9 - fan running, closeup, so blur of picture shows direction when taken in daylight. This verifies that the spin direction is correct.
+Picture 10 - RAMPS controller with all the 16 components connected, everything turned on via LCD,  and all indicator lights showing on components
+Heat bed + extruder heater are turned on to 60 and 210. Caution when hot.
+3 probes are triggered
+Extruder fan is running
+
+LCD Screen
+
+Endstop
+
+Endstop
+
+Z Probe
+
+RAMPS
+
+Power Supply
+
+Heater Block
+
+Motor
+
+Motor
+
+Motor
+
+Motor
+
+Heated Bed

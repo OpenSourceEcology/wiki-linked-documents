@@ -1,0 +1,217 @@
+Title: California 3D Printer BOM Inventory
+Source: https://docs.google.com/spreadsheets/d/13xlcwpE_tG0Q4b1glRe4apmjujSjTKmn80Ga5mkkcrk
+Linked from: https://wiki.opensourceecology.org/wiki/California_Shipping; https://wiki.opensourceecology.org/wiki/Inventory; https://wiki.opensourceecology.org/wiki/Sara_Bajor_Log; https://wiki.opensourceecology.org/wiki/Sara_Inventory; https://wiki.opensourceecology.org/wiki/Sara_Kit_Certification
+
+## sheet: Sara
+Module	Item	Inventory	Unit Notes	# Needed for 1 Printer	Good for # Printers
+Frame	Frame piece	10.0		5.0	2
+Assembly	Heat Shrink	100.0	[1] 100 foot roll	1.0	100
+Assembly	Zip Tie	350.0		35.0	10
+Assembly	Magnets	40.0	Donut shaped?	16.0	2.5
+Assembly	Spool holder rods - long			1.0
+Assembly	Spool holder rods - short			2.0
+Axes	Carriage Half Piece	21.0		10.0	2.1
+Axes	Motor Half Piece	9.0		10.0	0.9
+Axes	Idler Half Piece	10.0		14.0	0.7142857143
+Axes	Stepper Motor*	21.0		6.0	3.5
+Axes	Motor Pulley	14.0		5.0	2.8
+Axes	Belt	25.0	29in lengths plus 1 unopened roll	5.0	5
+Axes	Belt Peg	11.0		10.0	1.1
+Axes	Idler Bearing	9.0		10.0	0.9
+Axes	Plastic Bearing	13.0	also 8 metal	20.0	0.65
+Axes	8mm Rod	14.0	[14] 6' lengths	Varies
+Axes	M6x18 Bolts	60.0		45.0	1.333333333
+Axes	M6 Nuts	80.0		62.0	1.290322581
+Axes	M6x30 Bolts	34.0		17.0	2
+Axes	End Stop	0.0	With End Stop Cable	2.0	0
+Axes	Extra End Stop Wire	0.0
+Axes	End Stop Printed Piece	0.0
+Axes	M3x25 Screw	38.0		20.0	1.9
+Cable Chain	Link	12.0		Varies
+Cable Chain	Start Piece	0.0		2.0
+Cable Chain	End Piece	0.0		1.0
+Control Panel	Power Supply	2.0		1.0	2
+Control Panel	Power Cord	0.0	Additional short one...	1.0	0
+Control Panel	Arduino Kit	0.0		1.0	0
+Control Panel	MOSSFET	0.0		1.0	0
+Control Panel	Stepper Motor Cables	0.0		6.0	0
+Control Panel	Extension Wire	65.6	[1] 65.6 foot roll	-
+Control Panel	Cable Wire	100.0	[1] 100 foot roll	-
+Control Panel	Plexi	0.0	[1] 12"x12" sheets	1.0	0
+Extruder	Titan Aero Kit	0.0	12V; 2.85mm; Standard	1.0	0
+Extruder	Carriage Mount	2.0		1.0	2
+Extruder	Threaded Rod	6.0	Re-inventory with correct lengths	2.0	3
+Extruder	Lock Nut	92.0		2.0	46
+Extruder	M3x.5 Hex Nut	92.0		2.0	46
+Extruder	Lock Washer	92.0		2.0	46
+Extruder	Z/Height Sensor	18.0		1.0	18
+Extruder	Oversized Washer	92.0		2.0	46
+Heated Bed	Heated Bed	1.0		1.0	1
+Heated Bed	3M Tape	3.0	[3] 12x12 sheets	1.0	3
+Heated Bed	Thermister	1.0		1.0	1
+Heated Bed	Steel Hex Nut	84.0		4.0	21
+Heated Bed	PEI Sheet	0.0	[1] 12x24" sheets	1.0	0
+Heated Bed	Kapton Tape	10.0	[10] 36-yard rolls	1.0	10
+Misc	1.75 Filament	1.0	1.0
+Misc	2.85 Filament	0.0	1.0
+## sheet: Kit
+13" Frame
+Module	Item	# Needed for 1 Printer	Packed
+Frame	Frame piece	5.0	5.0
+Assembly	Heat Shrink	1.0	1.0
+Assembly	Zip Tie	35.0	35.0
+Assembly	Magnets	16.0	16.0
+Assembly	Spool holder rods - long	1.0	1.0
+Assembly	Spool holder rods - short	2.0	2.0
+Axes	Carriage Half Piece	10.0	-
+Axes	Motor Half Piece	10.0	-
+Axes	Idler Half Piece	14.0	-
+Axes	Stepper Motor*	6.0	6.0
+Axes	Motor Pulley	5.0	5.0	with allen
+Axes	Belt	5.0	5.0
+Axes	Belt Peg	10.0	-
+Axes	Idler Bearing	10.0	10.0
+Axes	Plastic Bearing	20.0	20.0
+Axes	8mm Rod	12.0	12.0
+Axes	M6x18 Bolts	45.0	45.0
+Axes	M6 Nuts	62.0	62.0
+Axes	M6x30 Bolts	17.0	17.0
+Axes	End Stop	2.0	2.0
+Axes	Extra End Stop Wire	1.0	1.0
+Axes	End Stop Printed Piece	2.0	-
+Axes	M3x25 Screw	20.0	20.0
+Cable Chain	Link	Varies	-
+Cable Chain	Start Piece	2.0	-
+Cable Chain	End Piece	1.0	-
+Control Panel	Power Supply	1.0	1.0
+Control Panel	Power Cord	1.0	0.0	We received 6 but 2 are super short?
+Control Panel	Arduino Kit	1.0	0.0
+Control Panel	MOSSFET	1.0	0.0	Used one for replacing blown MOSFET on my printer
+Control Panel	Stepper Motor Cables	6.0	0.0	Alex has 10 in stock
+Control Panel	Extension Wire	-	-
+Control Panel	7" Cable Wire	1.0	1.0
+Control Panel	8" Cable Wire	1.0	1.0
+Control Panel	9" Cable Wire	1.0	1.0
+Control Panel	30" Cable Wire	1.0	1.0
+Control Panel	Plexi	1.0	0.0	Alex has 2 in stock
+Extruder	Titan Aero Kit	1.0	1.0
+Extruder	Carriage Mount	1.0	-
+Extruder	Threaded Rod	2.0	-
+Extruder	Lock Nut	2.0	-
+Extruder	M3x.5 Hex Nut	2.0	-
+Extruder	Lock Washer	2.0	-
+Extruder	Z/Height Sensor	1.0	1.0
+Extruder	Oversized Washer	2.0	-
+Heated Bed	Heated Bed	1.0	1.0
+Heated Bed	3M Tape	1.0	1.0
+Heated Bed	Thermister	1.0	1.0
+Heated Bed	Steel Hex Nut	4.0	4.0
+Heated Bed	PEI Sheet	1.0	1.0
+Misc	1.75 or 2.85 Filament	1.0	1.75
+## sheet: Addition
+Module	Item	Inventory	Unit Notes	# Needed for 1 Printer	Good for # Printers	Module	Item	Inventory	Unit Notes	# Needed for 1 Printer	Good for # Printers
+Frame	Frame piece	10.0		5.0	2	Frame		5.0		5.0	1	15	3
+Assembly	Heat Shrink	100.0	[1] 100 foot roll	1.0	100	Assembly	Heat Shrink	2.0	[1] 100 foot roll	1.0	2	102	102
+Assembly	Zip Tie	500.0		35.0	14.28571429	Assembly	Zip Tie	77.0		35.0	2.2	577	16.48571429
+Assembly	Magnets	100.0	Donut shaped?	16.0	6.25	Assembly	Magnets	16.0	Donut shaped?	16.0	1	116	7.25
+Assembly	Spool holder rods - long			1.0		Assembly	Total Rod Length	6.0	feet	6.0	1	6	1
+Assembly	Spool holder rods - short			2.0		Assembly	Spool holder rods - long			1.0		0	0
+Assembly	Spool holder rods - short					Assembly	Spool holder rods - short			2.0		0	0
+Assembly	Spool holder printed joints					Assembly	Spool holder printed joints	2.0		2.0	1	2	1
+Axes	Carriage Half Piece	21.0		10.0	2.1	Axes	Carriage Half Piece	3.0		10.0	0.3	24	2.4
+Axes	Motor Half Piece	9.0		10.0	0.9	Axes	Motor Half Piece	11.0		10.0	1.1	20	2
+Axes	Idler Half Piece	10.0		14.0	0.7142857143	Axes	Idler Half Piece	5.0		14.0	0.3571428571	15	1.071428571
+Axes	Stepper Motor*	34.0		6.0	5.666666667	Axes	Stepper Motor*	8.0		6.0	1.333333333	42	7
+Axes	Motor Pulley	19.0		5.0	3.8	Axes	Motor Pulley	0.0		5.0	0	19	3.8
+Axes	Belt	25.0	29in lengths plus 1 unopened roll	5.0	5	Axes	Belt	5.0	29in lengths plus 1 unopened roll	5.0	1	30	6
+Axes	Belt Peg	11.0		10.0	1.1	Axes	Belt Peg	0.0		10.0	0	11	1.1
+Axes	Idler Bearing	19.0		10.0	1.9	Axes	Idler Bearing	10.0		10.0	1	29	2.9
+Axes	Plastic Bearing	62.0	16 metal included	20.0	3.1	Axes	Plastic Bearing	12.0	16 metal included	20.0	0.6	74	3.7
+Axes	8mm Rod	14.0	[14] 6' lengths	Varies		Axes	8mm Rod	0.33	[1] 6' lengths	0.25	1.32	14.33	57.32
+Axes	M6x18 Bolts	200.0		45.0	4.444444444	Axes	M6x18 Bolts	45.0		45.0	1	245	5.444444444
+Axes	M6 Nuts	300.0		62.0	4.838709677	Axes	M6 Nuts	62.0		62.0	1	362	5.838709677
+Axes	M6x30 Bolts	100.0		17.0	5.882352941	Axes	M6x30 Bolts	17.0		17.0	1	117	6.882352941
+Axes	End Stop	5.0	With End Stop Cable	2.0	2.5	Axes	End Stop	6.0	With End Stop Cable	2.0	3	11	5.5
+Axes	Extra End Stop Wire	0.0				Axes	Extra End Stop Wire	0.0				0
+Axes	End Stop Printed Piece	0.0				Axes	End Stop Printed Piece	2.0				2
+Axes	M3x25 Screw	100.0		20.0	5	Axes	M3x25 Screw	20.0		20.0	1	120	6
+Cable Chain	Link	12.0		Varies		Cable Chain	Link	45.0		40.0	1.125	57	1.425
+Cable Chain	Start Piece	0.0		2.0		Cable Chain	Start Piece	2.0		2.0	1	2	1
+Cable Chain	End Piece	0.0		1.0		Cable Chain	End Piece	1.0		1.0	1	1	1
+Control Panel	Power Supply	3.0		1.0	3	Control Panel	Power Supply	1.0		1.0	1	4	4
+Control Panel	Power Cord	1.0	Additional short one...	1.0	1	Control Panel	Power Cord	1.0	Additional short one...	1.0	1	2	2
+Control Panel	Arduino Kit	1.0		1.0	1	Control Panel	Arduino Kit	2.0		1.0	2	3	3
+Control Panel	MOSSFET	1.0		1.0	1	Control Panel	MOSSFET	2.0		1.0	2	3	3
+Control Panel	Stepper Motor Cables	0.0		6.0	0	Control Panel	Stepper Motor Cables	16.0		6.0	2.666666667	16	2.666666667
+Control Panel	Extension Wire	65.6	[1] 65.6 foot roll	-		Control Panel	Extension Wire	5.0	[1] 65.6 foot roll	-		70.6
+Control Panel	Cable Wire	100.0	[1] 100 foot roll	-		Control Panel	Cable Wire	0.0	[1] 100 foot roll	-		100
+Control Panel	Plexi	0.0	[1] 12"x12" sheets	1.0	0	Control Panel	Plexi	1.0	[1] 12"x12" sheets	1.0	1	1	1
+Extruder	Titan Aero Kit	1.0	12V; 2.85mm; Standard	1.0	1	Extruder	Titan Aero Kit	2.0	12V; 2.85mm; Standard	1.0	2	3	3
+Extruder	Carriage Mount	2.0		1.0	2	Extruder	Carriage Mount	2.0		1.0	2	4	4
+Extruder	Threaded Rod	6.0	Re-inventory with correct lengths	2.0	3	Extruder	Threaded Rod	2.0	Re-inventory with correct lengths	2.0	1	8	4
+Extruder	Lock Nut	96.0		2.0	48	Extruder	Lock Nut	8.0		2.0	4	104	52
+Extruder	M3x.5 Hex Nut	96.0		2.0	48	Extruder	M3x.5 Hex Nut	5.0		2.0	2.5	101	50.5
+Extruder	Lock Washer	96.0		2.0	48	Extruder	Lock Washer	9.0		2.0	4.5	105	52.5
+Extruder	Z/Height Sensor	19.0		1.0	19	Extruder	Z/Height Sensor	2.0		1.0	2	21	21
+Extruder	Oversized Washer	96.0		2.0	48	Extruder	Oversized Washer	10.0		2.0	5	106	53
+Heated Bed	Heated Bed	2.0		1.0	2	Heated Bed	Heated Bed	1.0		1.0	1	3	3
+Heated Bed	3M Tape	6.0	[3] 12x12 sheets	1.0	6	Heated Bed	3M Tape	2.33	[3] 12x12 sheets	1.0	2.33	8.33	8.33
+Heated Bed	Thermister	4.0		1.0	4	Heated Bed	Thermister	2.0		1.0	2	6	6
+Heated Bed	Steel Hex Nut	92.0		4.0	23	Heated Bed	Steel Hex Nut	4.0		4.0	1	96	24
+Heated Bed	PEI Sheet	2.0	[1] 12x24" sheets	1.0	2	Heated Bed	PEI Sheet	2.0	[1] 12x24" sheets	1.0	2	4	4
+Heated Bed	Kapton Tape	10.0	[10] 36-yard rolls	1.0	10	Heated Bed	Kapton Tape	1.0	[10] 36-yard rolls	0.05	20	11	220
+Misc	1.75 Filament	0.0	1.0		Misc	1.75 Filament	2.0		1.0	2	2	2
+Misc	2.85 Filament	0.0	1.0		Misc	2.85 Filament	1.0		1.0	1	1	1
+## sheet: Pallet
+Shipped	Inventory
+Filament Maker	Small Motors	4.0	4.0	"Gear box motors"
+Heater Bands	2.0
+24V Sm. Power Supply	2.0	2.0	Says 12V
+Temperature Controllers	2.0	2.0
+24V Power Supply	2.0	1.0
+Motors for Auger	2.0	2.0	24v 3000rpm?
+4mm Bearings	20.0	20.0
+Speed Controllers	6.0	6.0
+1/2" Auger	2.0
+1/2" Coupler	2.0
+1/2" Pipe Sections	2.0
+3-Bolt Pipe Flanges	2.0
+Brass Plugs	2.0	2.0
+5A Breakers (for shredder)	2.0
+DPDT Switches	2.0	2.0
+Limit Switches	5.0
+Rocker Switches	6.0
+Female Spade Termintors? Small	10.0
+1/2" Bushing	1.0
+Thermocoupler	2.0
+SS Relays	2.0
+Insultation Blanket	1.0
+Tools & Supplies	Grinder	2.0
+Grinder Cutoff Wheel	4.0	4.0
+5mm Allen Driver Bit	2.0
+3mm flathead screwdriver bit	2.0
+Philips screwdriver bit for stepper motor screws	2.0
+Philips screwdriver bit for 25mm bolts	2.0
+Heat Gun	1.0
+Soldering Iron	1.0
+Utility Blades	2.0
+Hacksaw blades	HF
+Vise Grips	HF
+Sm. Adjustable Wrench	HF
+Vise Grips	HF
+Wire stripper with cutter	1.0
+Heavy Scissors for PEI	HF
+1/4" Drill bit	2.0
+Cordless Drill	1.0
+1/4" Drill bit for frame	2.0
+Tape Measure	2.0
+Needle nose pliers	2.0
+Multimeter	1.0
+Grinder Wrench	2.0
+Welding Wire	4.0
+Grinder Handle	2.0
+5mm Allen Key	2.0
+Tape Measure Spacer	2.0
+Electrical Tape	2.0	2.0
+Safety Glasses	2.0	2.0
+Hole punch	2.0	2.0

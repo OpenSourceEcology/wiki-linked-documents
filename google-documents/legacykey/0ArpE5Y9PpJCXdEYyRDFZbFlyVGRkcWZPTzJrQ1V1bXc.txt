@@ -1,0 +1,1445 @@
+Title: 50 machines
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdEYyRDFZbFlyVGRkcWZPTzJrQ1V1bXc
+Linked from: https://wiki.opensourceecology.org/wiki/GVCS_Machines_and_Modules
+
+## sheet: Nodes
+MACHINE	USED FOR	BASIC DESCRIPTION	MAKES	COMMENTS
+3D Printer	fabrication	an additive manufacturing technology where a three dimensional object is printed by laying down successive layers of material, just like a printer except in 3D	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can make all of the machines, because every machine will have at least a small amount of plastic in it - such as a plastic case, spacer, etc.
+3D Scanner	fabrication	a device that can generate a 3D digital scan from a real-life object, where the file can be used to reproduce the object in 3D with a device such as the 3D printer or CNC Precision Multimachine	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can make all indirectly - by scanning parts
+50kW Wind Turbine	energy	a device that produces electrical power from wind energy, scalable in units of 50 kW	(it doesn't make any of the other machines, but it powers all of them (indirectly even if the electricity is used to start the Power Cube starter motor)
+Aluminum Extractor from Clay	materials	a device that produces aluminum from clay by dissolving the aluminum from aluminosilicate (clay), and then electrolyzing the resulting compound to form pure aluminum	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig
+Backhoe	construction	a piece of excavating equipment or digger consisting of a digging bucket on the end of a two-part articulated arm for digging trenches or large holes	Microhouse
+Bakery Oven	agriculture	device for heating various forms of dough into breads and other baked goods	none
+Baler	agriculture	a device that compresses hay and other light and dispersed materials into more compact bales	Microhouse
+Bioplastic Extruder	materials	An extruder takes a charge of plastic and extrudes a sheet or other profile of useful form, such as greenhouse glazing or water tubing	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	This machine makes plastic that can be a part of any machine.
+Bulldozer	construction	a high-traction, heavy earth-moving machine indispensible for building ponds, berms, and other permacultural earthforms, as well as for other tasks such as building roads or clearing land	Microhouse
+CEB Press	construction	a high performance machine for producing Compressed Earth Blocks (CEB) from onsite soil, at production rates of up to 16 bricks per minute	Microhouse
+Cement Mixer	construction	a device that homogeneously combines cement, aggregate such as sand or gravel, and water to form concrete	Microhouse, CNC Precision Multimachine, Tractor, Bulldozer, Solar Concentrator, 50kW wind turbine, Industrial Robot
+Chipper + Hammermill	agriculture	a machine used for reducing wood or other materials into smaller parts, such as chips or shreds	Microhouse (insulation)
+CNC Circuit Mill	fabrication	a machine used for reducing wood or other materials into smaller parts, such as chips or shreds	3D Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Bakery Oven, CEB Press, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Electric Motor + Generator, Gasifier Burner, Heat Exchanger, Induction Furnace, Industrial Robot, Laser Cutter, Microhouse, Microtractor, Tractor, Bulldozer, Rod and Wire Mill, Power Cube, Plasma Cutter, Open Source Welder, Open Source Truck, Open Source Automobile, Nickel Iron Batteries, Modern Steam Engine
+CNC Precision Multimachine	fabrication	a multipurpose, precision CNC machining and metal cutting device for milling, lathing, drilling to make precision parts; includes surface grinding and cold-cut metal sawing	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can make parts for any of the machines
+CNC Torch + Router Table	fabrication	a multipurpose, precision CNC machining and metal cutting device for milling, lathing, drilling to make precision parts; includes surface grinding and cold-cut metal sawing	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can cut metal for any of the machines
+Dairy Milker	agriculture	device which harvests milk automatically from milk-producing livestock	none
+Dimensional Sawmill	materials	a dimensional sawmill is a circular blade sawmill with 2 blades that is used for producing dimensional lumber in one pass	Microhouse, Trencher, Open Source Truck, Open Source Automobile, Microcombine
+Electric Motor + Generator	energy	a device that functions as a motor when energized with a voltage, which can also function as an electrical generator when it is spun	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Makes electricity that can make (via welding) any of the machines, or produce metal for any of the machines (via induction furnace)
+Gasifier Burner	energy	a clean and efficient burner that gasifies the material that is being burned prior to combustion	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	can be used to power fabrication machines
+Hay Cutter	agriculture	a device that cuts grass, hay, straw, or other light biomass for haying, baling, or combining	Microhouse
+Hay Rake	agriculture	a mechanical implement for a tractor that rakes hay or other light materials into windrows or other formations for drying or baling	Microhouse
+Heat Exchanger	energy	a device that transfers thermal energy from one medium to another, such as combustion heat to generate steam from water	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Part of modern steam power that is used to run welder
+Hydraulic Motors	transportation	a mechanical actuator that converts high-pressure fluid flow into rotation	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	indirectly these make all the machines, as hydraulic motors are part of our power source
+Induction Furnace	metallurgy	an electrical furnace in which the heat is applied by induction heating of metal, providing clean, versatile, compact, energy-efficient, and well-controlled melting compared to flame furnaces	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	makes metal for everything
+Industrial Robot	fabrication	a robotic arm which can perform certain human tasks – such as welding or milling – for performing tasks that are not better done by humans	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can be used to build any of the machines
+Ironworker Machine	fabrication	a device that can instantly cut steel and punch holes in metal thicknesses of 1"	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can be used to cut steel for any of the machines
+Laser Cutter	fabrication	an industrial machine that can make precision, finish cuts in a wide array of substrates, such as metal, wood, or plastic	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can be used to cut materials for any of the machines
+Metal Rolling	metallurgy	a metal forming process in which metal stock is passed through a pair of rolls to produce a desired shape, such as flat bar, angle, or u-channel	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	can be used to produce metal for any of the machines
+Microcombine	agriculture	a small-scale harvester-thresher for mechanical harvesting of any grain crops, with a cutting swath of about 3 feet in width	none
+Microhouse	construction	a small-scale dwelling for living or for other utility purposes	none
+Microtractor	agriculture	a small, 18 hp version of the full-sized tractor for powering a wide range of implements in agriculture and utility duties	microhouse
+Modern Steam Engine	energy	an engine where an external heat source is used to turn water into steam, and the steam in turn moves reciprocating pistons to provide shaft power	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	powers all production
+Nickel Iron Batteries	energy	long-life batteries that have a track record of lasting 50 or more years	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	Can be used to run welders to produce all of the machines
+Open Source Automobile	transportation	a wheeled motor vehicle for transporting people	none
+Open Source Truck	transportation	a larger version of an automobile with a bed for transporting loads	none
+Open Source Welder	fabrication	a device used to make strong, permanent bonds in metal by melting and fusing the metal	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	all machines can be made with welder
+Pelletizer	energy	a device that compresses shredded pieces of biomass or other substances to compact, flowable pellets	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	all if pelletizer produces biomass pellets that run modern steam for all the power for the welders and other production machines
+Plasma Cutter	fabrication	a device to cut metal using a plasma torch	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	can be used to cut the metal for any of the machines
+Power Cube	energy	a multipurpose, self-contained, hydraulic power unit that consists of an engine coupled to a hydraulic pump	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	used to power production of all of the machines
+Press Forge	fabrication	a device for shaping metal by the application of a shaping die and a continuous pressure or force	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	can be used to press parts for all of the machines
+Rod and Wire Mill	metallurgy	a subset of metal rolling, used to make shafts, rebar, thin rods, and down to wire	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	makes parts for all of machines
+Rototiller + Soil Pulverizer	agriculture	a tractor implement that tills soil with blades via rotary action	microhouse
+Solar Concentrator	energy	a device which concentrates solar radiation onto a target for generating heat or steam to produce electricity	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	can be used to power production
+Spader	agriculture	a set of mechanical shovels that prepare soil for planting without causing a hardpan typical of rototiller tilling	microhouse
+Tractor	agriculture	a versatile, 4-wheel drive, hydraulically-driven, skid-steering tractor with 18 to 200 horsepower capacity for agriculture, construction and other utility duties	microhouse
+Trencher	construction	a piece of construction equipment that uses a cutting wheel for digging trenches, laying pipe, cable, or drainage	microhouse
+Universal Power Supply (UPS)	energy	This is a combination power supply for applications from off-grid power to supplying power to welders, induction furnaces, and plasma cutters	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	all indirectly if it is used to power welders
+Universal Rotor	agriculture	a tractor-mounted rotor that can be fitted with a wide array of toolheads, such as string trimmer, posthole digger, tree planting auger, slurry mixer, and many others	3d Printer, 3D Scanner, 50kW Wind Turbine, Aluminum Extractor from Clay, Backhoe, Bakery Oven, Baler, Bioplastic Extruder, Bulldozer, CEB Press, Cement Mixer, Chipper + Hammermill, CNC Circuit Mill, CNC Precision Multimachine, CNC Torch + Router Table, Dairy Milker, Dimensional Sawmill, Electric Motor + Generator, Gasifier Burner, Hay Cutter, Hay Rake, Heat Exchanger, Hydraulic Motors, Induction Furnace, Industrial Robot, Ironworker Machine, Laser Cutter, Metal Rolling, Microcombine, Microhouse, Microtractor, Modern Steam Engine, Nickel Iron Batteries, Open Source Automobile, Open Source Truck, Open Source Welder, Pelletizer, Plasma Cutter, Power Cube, Press Forge, Rod and Wire Mill, Rototiller + Soil Pulverizer, Solar Concentrator, Spader, Tractor, Trencher, Universal Power Supply (UPS), Universal Rotor, Universal Seeder, Well-Drilling Rig	all because is part of fabrication machines
+Universal Seeder	agriculture	a tractor-pulled seeder than can plant any seed, from small seeds like clover to large seeds such as potatoes	Microhouse
+Well-Drilling Rig	construction	a device for digging deep water wells	Microhouse
+## sheet: Links
+Source	Target	Link Attributes (optional)
+3D Printer	3D Printer
+3D Printer	3D Scanner
+3D Printer	50KW Wind Turbine
+3D Printer	Aluminum Extractor from Clay
+3D Printer	Backhoe
+3D Printer	Bakery Oven
+3D Printer	Baler
+3D Printer	Bioplastic Extruder
+3D Printer	Bulldozer
+3D Printer	CEB Press
+3D Printer	Cement Mixer
+3D Printer	Chipper
+3D Printer	Hammermill
+3D Printer	CNC Circuit Mill
+3D Printer	CNC Precision Multimachine
+3D Printer	CNC Torch + Router
+3D Printer	Dairy Milder
+3D Printer	Dimensional Sawmill
+3D Printer	Electirc Motor + Generator
+3D Printer	Gassifier Burner
+3D Printer	Hay Cutter
+3D Printer	Hay Rake
+3D Printer	Heat Exchanger
+3D Printer	Hydraulic Motors
+3D Printer	Induction Furnace
+3D Printer	Industrial Robot
+3D Printer	Ironworker Machine
+3D Printer	Laser Cutter
+3D Printer	Metal Rolling
+3D Printer	Microcombine
+3D Printer	Microhouse
+3D Printer	Microtractor
+3D Printer	Modern Steam Engine
+3D Printer	Nickel Iron Batteries
+3D Printer	Open Source Automobile
+3D Printer	Open Source Truck
+3D Printer	Open Source Weler
+3D Printer	Pelletizer
+3D Printer	Plasma Cutter
+3D Printer	Power Cube
+3D Printer	Press Forge
+3D Printer	Rode and Wire Mill
+3D Printer	Rototiller+Soil Pluverizer
+3D Printer	Solar Concentrator
+3D Printer	Spader
+3D Printer	Tractor
+3D Printer	Trencher
+3D Printer	Universal Power Supply (UPS)
+3D Printer	Uiversal Rotor
+3D Printer	Universal Seeder
+3D Printer	Well-Drilling Rig
+3D Scanner	3D Printer
+3D Scanner	3D Scanner
+3D Scanner	50KW Wind Turbine
+3D Scanner	Aluminum Extractor from Clay
+3D Scanner	Backhoe
+3D Scanner	Bakery Oven
+3D Scanner	Baler
+3D Scanner	Bioplastic Extruder
+3D Scanner	Bulldozer
+3D Scanner	CEB Press
+3D Scanner	Cement Mixer
+3D Scanner	Chipper
+3D Scanner	Hammermill
+3D Scanner	CNC Circuit Mill
+3D Scanner	CNC Precision Multimachine
+3D Scanner	CNC Torch + Router
+3D Scanner	Dairy Milder
+3D Scanner	Dimensional Sawmill
+3D Scanner	Electirc Motor + Generator
+3D Scanner	Gassifier Burner
+3D Scanner	Hay Cutter
+3D Scanner	Hay Rake
+3D Scanner	Heat Exchanger
+3D Scanner	Hydraulic Motors
+3D Scanner	Induction Furnace
+3D Scanner	Industrial Robot
+3D Scanner	Ironworker Machine
+3D Scanner	Laser Cutter
+3D Scanner	Metal Rolling
+3D Scanner	Microcombine
+3D Scanner	Microhouse
+3D Scanner	Microtractor
+3D Scanner	Modern Steam Engine
+3D Scanner	Nickel Iron Batteries
+3D Scanner	Open Source Automobile
+3D Scanner	Open Source Truck
+3D Scanner	Open Source Weler
+3D Scanner	Pelletizer
+3D Scanner	Plasma Cutter
+3D Scanner	Power Cube
+3D Scanner	Press Forge
+3D Scanner	Rode and Wire Mill
+3D Scanner	Rototiller+Soil Pluverizer
+3D Scanner	Solar Concentrator
+3D Scanner	Spader
+3D Scanner	Tractor
+3D Scanner	Trencher
+3D Scanner	Universal Power Supply (UPS)
+3D Scanner	Uiversal Rotor
+3D Scanner	Universal Seeder
+3D Scanner	Well-Drilling Rig
+50kW Wind Turbine	-
+Aluminum Extractor from Clay	3D Printer
+Aluminum Extractor from Clay	3D Scanner
+Aluminum Extractor from Clay	50KW Wind Turbine
+Aluminum Extractor from Clay	Aluminum Extractor from Clay
+Aluminum Extractor from Clay	Backhoe
+Aluminum Extractor from Clay	Bakery Oven
+Aluminum Extractor from Clay	Baler
+Aluminum Extractor from Clay	Bioplastic Extruder
+Aluminum Extractor from Clay	Bulldozer
+Aluminum Extractor from Clay	CEB Press
+Aluminum Extractor from Clay	Cement Mixer
+Aluminum Extractor from Clay	Chipper
+Aluminum Extractor from Clay	Hammermill
+Aluminum Extractor from Clay	CNC Circuit Mill
+Aluminum Extractor from Clay	CNC Precision Multimachine
+Aluminum Extractor from Clay	CNC Torch + Router
+Aluminum Extractor from Clay	Dairy Milder
+Aluminum Extractor from Clay	Dimensional Sawmill
+Aluminum Extractor from Clay	Electirc Motor + Generator
+Aluminum Extractor from Clay	Gassifier Burner
+Aluminum Extractor from Clay	Hay Cutter
+Aluminum Extractor from Clay	Hay Rake
+Aluminum Extractor from Clay	Heat Exchanger
+Aluminum Extractor from Clay	Hydraulic Motors
+Aluminum Extractor from Clay	Induction Furnace
+Aluminum Extractor from Clay	Industrial Robot
+Aluminum Extractor from Clay	Ironworker Machine
+Aluminum Extractor from Clay	Laser Cutter
+Aluminum Extractor from Clay	Metal Rolling
+Aluminum Extractor from Clay	Microcombine
+Aluminum Extractor from Clay	Microhouse
+Aluminum Extractor from Clay	Microtractor
+Aluminum Extractor from Clay	Modern Steam Engine
+Aluminum Extractor from Clay	Nickel Iron Batteries
+Aluminum Extractor from Clay	Open Source Automobile
+Aluminum Extractor from Clay	Open Source Truck
+Aluminum Extractor from Clay	Open Source Weler
+Aluminum Extractor from Clay	Pelletizer
+Aluminum Extractor from Clay	Plasma Cutter
+Aluminum Extractor from Clay	Power Cube
+Aluminum Extractor from Clay	Press Forge
+Aluminum Extractor from Clay	Rode and Wire Mill
+Aluminum Extractor from Clay	Rototiller+Soil Pluverizer
+Aluminum Extractor from Clay	Solar Concentrator
+Aluminum Extractor from Clay	Spader
+Aluminum Extractor from Clay	Tractor
+Aluminum Extractor from Clay	Trencher
+Aluminum Extractor from Clay	Universal Power Supply (UPS)
+Aluminum Extractor from Clay	Uiversal Rotor
+Aluminum Extractor from Clay	Universal Seeder
+Aluminum Extractor from Clay	Well-Drilling Rig
+Backhoe	Microhouse
+Bakery Oven	-
+Baler	Microhouse
+Bioplastic Extruder	3D Printer
+Bioplastic Extruder	3D Scanner
+Bioplastic Extruder	50KW Wind Turbine
+Bioplastic Extruder	Aluminum Extractor from Clay
+Bioplastic Extruder	Backhoe
+Bioplastic Extruder	Bakery Oven
+Bioplastic Extruder	Baler
+Bioplastic Extruder	Bioplastic Extruder
+Bioplastic Extruder	Bulldozer
+Bioplastic Extruder	CEB Press
+Bioplastic Extruder	Cement Mixer
+Bioplastic Extruder	Chipper
+Bioplastic Extruder	Hammermill
+Bioplastic Extruder	CNC Circuit Mill
+Bioplastic Extruder	CNC Precision Multimachine
+Bioplastic Extruder	CNC Torch + Router
+Bioplastic Extruder	Dairy Milder
+Bioplastic Extruder	Dimensional Sawmill
+Bioplastic Extruder	Electirc Motor + Generator
+Bioplastic Extruder	Gassifier Burner
+Bioplastic Extruder	Hay Cutter
+Bioplastic Extruder	Hay Rake
+Bioplastic Extruder	Heat Exchanger
+Bioplastic Extruder	Hydraulic Motors
+Bioplastic Extruder	Induction Furnace
+Bioplastic Extruder	Industrial Robot
+Bioplastic Extruder	Ironworker Machine
+Bioplastic Extruder	Laser Cutter
+Bioplastic Extruder	Metal Rolling
+Bioplastic Extruder	Microcombine
+Bioplastic Extruder	Microhouse
+Bioplastic Extruder	Microtractor
+Bioplastic Extruder	Modern Steam Engine
+Bioplastic Extruder	Nickel Iron Batteries
+Bioplastic Extruder	Open Source Automobile
+Bioplastic Extruder	Open Source Truck
+Bioplastic Extruder	Open Source Weler
+Bioplastic Extruder	Pelletizer
+Bioplastic Extruder	Plasma Cutter
+Bioplastic Extruder	Power Cube
+Bioplastic Extruder	Press Forge
+Bioplastic Extruder	Rode and Wire Mill
+Bioplastic Extruder	Rototiller+Soil Pluverizer
+Bioplastic Extruder	Solar Concentrator
+Bioplastic Extruder	Spader
+Bioplastic Extruder	Tractor
+Bioplastic Extruder	Trencher
+Bioplastic Extruder	Universal Power Supply (UPS)
+Bioplastic Extruder	Uiversal Rotor
+Bioplastic Extruder	Universal Seeder
+Bioplastic Extruder	Well-Drilling Rig
+Bulldozer	Microhouse
+CEB Press	Microhouse
+Cement Mixer	Microhouse
+Cement Mixer	CNC Precision Multimachine
+Cement Mixer	Tractor
+Cement Mixer	Bulldozer
+Cement Mixer	Solar Concentrator
+Cement Mixer	50kW wind turbine
+Cement Mixer	Industrial Robot
+Chipper + Hammermill
+CNC Circuit Mill	3D Printer
+CNC Circuit Mill	3D Scanner
+CNC Circuit Mill	50kW Wind Turbine
+CNC Circuit Mill	Aluminum Extractor from Clay
+CNC Circuit Mill	Bakery Oven
+CNC Circuit Mill	CEB Press
+CNC Circuit Mill	CNC Circuit Mill
+CNC Circuit Mill	CNC Precision Multimachine
+CNC Circuit Mill	CNC Torch + Router Table
+CNC Circuit Mill	Dairy Milker
+CNC Circuit Mill	Electric Motor + Generator
+CNC Circuit Mill	Gasifier Burner
+CNC Circuit Mill	Heat Exchanger
+CNC Circuit Mill	Induction Furnace
+CNC Circuit Mill	Industrial Robot
+CNC Circuit Mill	Laser Cutter
+CNC Circuit Mill	Microhouse
+CNC Circuit Mill	Microtractor
+CNC Circuit Mill	Tractor
+CNC Circuit Mill	Bulldozer
+CNC Circuit Mill	Rod and Wire Mill
+CNC Circuit Mill	Power Cube
+CNC Circuit Mill	Plasma Cutter
+CNC Circuit Mill	Open Source Welder
+CNC Circuit Mill	Open Source Truck
+CNC Circuit Mill	Open Source Automobile
+CNC Circuit Mill	Nickel Iron Batteries
+CNC Circuit Mill	Modern Steam Engine
+CNC Precision Multimachine	3D Printer
+CNC Precision Multimachine	3D Scanner
+CNC Precision Multimachine	50KW Wind Turbine
+CNC Precision Multimachine	Aluminum Extractor from Clay
+CNC Precision Multimachine	Backhoe
+CNC Precision Multimachine	Bakery Oven
+CNC Precision Multimachine	Baler
+CNC Precision Multimachine	Bioplastic Extruder
+CNC Precision Multimachine	Bulldozer
+CNC Precision Multimachine	CEB Press
+CNC Precision Multimachine	Cement Mixer
+CNC Precision Multimachine	Chipper
+CNC Precision Multimachine	Hammermill
+CNC Precision Multimachine	CNC Circuit Mill
+CNC Precision Multimachine	CNC Precision Multimachine
+CNC Precision Multimachine	CNC Torch + Router
+CNC Precision Multimachine	Dairy Milder
+CNC Precision Multimachine	Dimensional Sawmill
+CNC Precision Multimachine	Electirc Motor + Generator
+CNC Precision Multimachine	Gassifier Burner
+CNC Precision Multimachine	Hay Cutter
+CNC Precision Multimachine	Hay Rake
+CNC Precision Multimachine	Heat Exchanger
+CNC Precision Multimachine	Hydraulic Motors
+CNC Precision Multimachine	Induction Furnace
+CNC Precision Multimachine	Industrial Robot
+CNC Precision Multimachine	Ironworker Machine
+CNC Precision Multimachine	Laser Cutter
+CNC Precision Multimachine	Metal Rolling
+CNC Precision Multimachine	Microcombine
+CNC Precision Multimachine	Microhouse
+CNC Precision Multimachine	Microtractor
+CNC Precision Multimachine	Modern Steam Engine
+CNC Precision Multimachine	Nickel Iron Batteries
+CNC Precision Multimachine	Open Source Automobile
+CNC Precision Multimachine	Open Source Truck
+CNC Precision Multimachine	Open Source Weler
+CNC Precision Multimachine	Pelletizer
+CNC Precision Multimachine	Plasma Cutter
+CNC Precision Multimachine	Power Cube
+CNC Precision Multimachine	Press Forge
+CNC Precision Multimachine	Rode and Wire Mill
+CNC Precision Multimachine	Rototiller+Soil Pluverizer
+CNC Precision Multimachine	Solar Concentrator
+CNC Precision Multimachine	Spader
+CNC Precision Multimachine	Tractor
+CNC Precision Multimachine	Trencher
+CNC Precision Multimachine	Universal Power Supply (UPS)
+CNC Precision Multimachine	Uiversal Rotor
+CNC Precision Multimachine	Universal Seeder
+CNC Precision Multimachine	Well-Drilling Rig
+CNC Torch + Router Table	3D Printer
+CNC Torch + Router Table	3D Scanner
+CNC Torch + Router Table	50KW Wind Turbine
+CNC Torch + Router Table	Aluminum Extractor from Clay
+CNC Torch + Router Table	Backhoe
+CNC Torch + Router Table	Bakery Oven
+CNC Torch + Router Table	Baler
+CNC Torch + Router Table	Bioplastic Extruder
+CNC Torch + Router Table	Bulldozer
+CNC Torch + Router Table	CEB Press
+CNC Torch + Router Table	Cement Mixer
+CNC Torch + Router Table	Chipper
+CNC Torch + Router Table	Hammermill
+CNC Torch + Router Table	CNC Circuit Mill
+CNC Torch + Router Table	CNC Precision Multimachine
+CNC Torch + Router Table	CNC Torch + Router
+CNC Torch + Router Table	Dairy Milder
+CNC Torch + Router Table	Dimensional Sawmill
+CNC Torch + Router Table	Electirc Motor + Generator
+CNC Torch + Router Table	Gassifier Burner
+CNC Torch + Router Table	Hay Cutter
+CNC Torch + Router Table	Hay Rake
+CNC Torch + Router Table	Heat Exchanger
+CNC Torch + Router Table	Hydraulic Motors
+CNC Torch + Router Table	Induction Furnace
+CNC Torch + Router Table	Industrial Robot
+CNC Torch + Router Table	Ironworker Machine
+CNC Torch + Router Table	Laser Cutter
+CNC Torch + Router Table	Metal Rolling
+CNC Torch + Router Table	Microcombine
+CNC Torch + Router Table	Microhouse
+CNC Torch + Router Table	Microtractor
+CNC Torch + Router Table	Modern Steam Engine
+CNC Torch + Router Table	Nickel Iron Batteries
+CNC Torch + Router Table	Open Source Automobile
+CNC Torch + Router Table	Open Source Truck
+CNC Torch + Router Table	Open Source Weler
+CNC Torch + Router Table	Pelletizer
+CNC Torch + Router Table	Plasma Cutter
+CNC Torch + Router Table	Power Cube
+CNC Torch + Router Table	Press Forge
+CNC Torch + Router Table	Rode and Wire Mill
+CNC Torch + Router Table	Rototiller+Soil Pluverizer
+CNC Torch + Router Table	Solar Concentrator
+CNC Torch + Router Table	Spader
+CNC Torch + Router Table	Tractor
+CNC Torch + Router Table	Trencher
+CNC Torch + Router Table	Universal Power Supply (UPS)
+CNC Torch + Router Table	Uiversal Rotor
+CNC Torch + Router Table	Universal Seeder
+CNC Torch + Router Table	Well-Drilling Rig
+Dairy Milker	-
+Dimensional Sawmill	Microhouse
+Dimensional Sawmill	Trencher
+Dimensional Sawmill	Open Source Truck
+Dimensional Sawmill	Open Source Automobile
+Dimensional Sawmill	Microcombine
+Electric Motor + Generator	3D Printer
+Electric Motor + Generator	3D Scanner
+Electric Motor + Generator	50KW Wind Turbine
+Electric Motor + Generator	Aluminum Extractor from Clay
+Electric Motor + Generator	Backhoe
+Electric Motor + Generator	Bakery Oven
+Electric Motor + Generator	Baler
+Electric Motor + Generator	Bioplastic Extruder
+Electric Motor + Generator	Bulldozer
+Electric Motor + Generator	CEB Press
+Electric Motor + Generator	Cement Mixer
+Electric Motor + Generator	Chipper
+Electric Motor + Generator	Hammermill
+Electric Motor + Generator	CNC Circuit Mill
+Electric Motor + Generator	CNC Precision Multimachine
+Electric Motor + Generator	CNC Torch + Router
+Electric Motor + Generator	Dairy Milder
+Electric Motor + Generator	Dimensional Sawmill
+Electric Motor + Generator	Electirc Motor + Generator
+Electric Motor + Generator	Gassifier Burner
+Electric Motor + Generator	Hay Cutter
+Electric Motor + Generator	Hay Rake
+Electric Motor + Generator	Heat Exchanger
+Electric Motor + Generator	Hydraulic Motors
+Electric Motor + Generator	Induction Furnace
+Electric Motor + Generator	Industrial Robot
+Electric Motor + Generator	Ironworker Machine
+Electric Motor + Generator	Laser Cutter
+Electric Motor + Generator	Metal Rolling
+Electric Motor + Generator	Microcombine
+Electric Motor + Generator	Microhouse
+Electric Motor + Generator	Microtractor
+Electric Motor + Generator	Modern Steam Engine
+Electric Motor + Generator	Nickel Iron Batteries
+Electric Motor + Generator	Open Source Automobile
+Electric Motor + Generator	Open Source Truck
+Electric Motor + Generator	Open Source Weler
+Electric Motor + Generator	Pelletizer
+Electric Motor + Generator	Plasma Cutter
+Electric Motor + Generator	Power Cube
+Electric Motor + Generator	Press Forge
+Electric Motor + Generator	Rode and Wire Mill
+Electric Motor + Generator	Rototiller+Soil Pluverizer
+Electric Motor + Generator	Solar Concentrator
+Electric Motor + Generator	Spader
+Electric Motor + Generator	Tractor
+Electric Motor + Generator	Trencher
+Electric Motor + Generator	Universal Power Supply (UPS)
+Electric Motor + Generator	Uiversal Rotor
+Electric Motor + Generator	Universal Seeder
+Electric Motor + Generator	Well-Drilling Rig
+Gasifier Burner	3D Printer
+Gasifier Burner	3D Scanner
+Gasifier Burner	50KW Wind Turbine
+Gasifier Burner	Aluminum Extractor from Clay
+Gasifier Burner	Backhoe
+Gasifier Burner	Bakery Oven
+Gasifier Burner	Baler
+Gasifier Burner	Bioplastic Extruder
+Gasifier Burner	Bulldozer
+Gasifier Burner	CEB Press
+Gasifier Burner	Cement Mixer
+Gasifier Burner	Chipper
+Gasifier Burner	Hammermill
+Gasifier Burner	CNC Circuit Mill
+Gasifier Burner	CNC Precision Multimachine
+Gasifier Burner	CNC Torch + Router
+Gasifier Burner	Dairy Milder
+Gasifier Burner	Dimensional Sawmill
+Gasifier Burner	Electirc Motor + Generator
+Gasifier Burner	Gassifier Burner
+Gasifier Burner	Hay Cutter
+Gasifier Burner	Hay Rake
+Gasifier Burner	Heat Exchanger
+Gasifier Burner	Hydraulic Motors
+Gasifier Burner	Induction Furnace
+Gasifier Burner	Industrial Robot
+Gasifier Burner	Ironworker Machine
+Gasifier Burner	Laser Cutter
+Gasifier Burner	Metal Rolling
+Gasifier Burner	Microcombine
+Gasifier Burner	Microhouse
+Gasifier Burner	Microtractor
+Gasifier Burner	Modern Steam Engine
+Gasifier Burner	Nickel Iron Batteries
+Gasifier Burner	Open Source Automobile
+Gasifier Burner	Open Source Truck
+Gasifier Burner	Open Source Weler
+Gasifier Burner	Pelletizer
+Gasifier Burner	Plasma Cutter
+Gasifier Burner	Power Cube
+Gasifier Burner	Press Forge
+Gasifier Burner	Rode and Wire Mill
+Gasifier Burner	Rototiller+Soil Pluverizer
+Gasifier Burner	Solar Concentrator
+Gasifier Burner	Spader
+Gasifier Burner	Tractor
+Gasifier Burner	Trencher
+Gasifier Burner	Universal Power Supply (UPS)
+Gasifier Burner	Uiversal Rotor
+Gasifier Burner	Universal Seeder
+Gasifier Burner	Well-Drilling Rig
+Hay Cutter	Microhouse
+Hay Rake	Microhouse
+Heat Exchanger	3D Printer
+Heat Exchanger	3D Scanner
+Heat Exchanger	50KW Wind Turbine
+Heat Exchanger	Aluminum Extractor from Clay
+Heat Exchanger	Backhoe
+Heat Exchanger	Bakery Oven
+Heat Exchanger	Baler
+Heat Exchanger	Bioplastic Extruder
+Heat Exchanger	Bulldozer
+Heat Exchanger	CEB Press
+Heat Exchanger	Cement Mixer
+Heat Exchanger	Chipper
+Heat Exchanger	Hammermill
+Heat Exchanger	CNC Circuit Mill
+Heat Exchanger	CNC Precision Multimachine
+Heat Exchanger	CNC Torch + Router
+Heat Exchanger	Dairy Milder
+Heat Exchanger	Dimensional Sawmill
+Heat Exchanger	Electirc Motor + Generator
+Heat Exchanger	Gassifier Burner
+Heat Exchanger	Hay Cutter
+Heat Exchanger	Hay Rake
+Heat Exchanger	Heat Exchanger
+Heat Exchanger	Hydraulic Motors
+Heat Exchanger	Induction Furnace
+Heat Exchanger	Industrial Robot
+Heat Exchanger	Ironworker Machine
+Heat Exchanger	Laser Cutter
+Heat Exchanger	Metal Rolling
+Heat Exchanger	Microcombine
+Heat Exchanger	Microhouse
+Heat Exchanger	Microtractor
+Heat Exchanger	Modern Steam Engine
+Heat Exchanger	Nickel Iron Batteries
+Heat Exchanger	Open Source Automobile
+Heat Exchanger	Open Source Truck
+Heat Exchanger	Open Source Weler
+Heat Exchanger	Pelletizer
+Heat Exchanger	Plasma Cutter
+Heat Exchanger	Power Cube
+Heat Exchanger	Press Forge
+Heat Exchanger	Rode and Wire Mill
+Heat Exchanger	Rototiller+Soil Pluverizer
+Heat Exchanger	Solar Concentrator
+Heat Exchanger	Spader
+Heat Exchanger	Tractor
+Heat Exchanger	Trencher
+Heat Exchanger	Universal Power Supply (UPS)
+Heat Exchanger	Uiversal Rotor
+Heat Exchanger	Universal Seeder
+Heat Exchanger	Well-Drilling Rig
+Hydraulic Motors	3D Printer
+Hydraulic Motors	3D Scanner
+Hydraulic Motors	50KW Wind Turbine
+Hydraulic Motors	Aluminum Extractor from Clay
+Hydraulic Motors	Backhoe
+Hydraulic Motors	Bakery Oven
+Hydraulic Motors	Baler
+Hydraulic Motors	Bioplastic Extruder
+Hydraulic Motors	Bulldozer
+Hydraulic Motors	CEB Press
+Hydraulic Motors	Cement Mixer
+Hydraulic Motors	Chipper
+Hydraulic Motors	Hammermill
+Hydraulic Motors	CNC Circuit Mill
+Hydraulic Motors	CNC Precision Multimachine
+Hydraulic Motors	CNC Torch + Router
+Hydraulic Motors	Dairy Milder
+Hydraulic Motors	Dimensional Sawmill
+Hydraulic Motors	Electirc Motor + Generator
+Hydraulic Motors	Gassifier Burner
+Hydraulic Motors	Hay Cutter
+Hydraulic Motors	Hay Rake
+Hydraulic Motors	Heat Exchanger
+Hydraulic Motors	Hydraulic Motors
+Hydraulic Motors	Induction Furnace
+Hydraulic Motors	Industrial Robot
+Hydraulic Motors	Ironworker Machine
+Hydraulic Motors	Laser Cutter
+Hydraulic Motors	Metal Rolling
+Hydraulic Motors	Microcombine
+Hydraulic Motors	Microhouse
+Hydraulic Motors	Microtractor
+Hydraulic Motors	Modern Steam Engine
+Hydraulic Motors	Nickel Iron Batteries
+Hydraulic Motors	Open Source Automobile
+Hydraulic Motors	Open Source Truck
+Hydraulic Motors	Open Source Weler
+Hydraulic Motors	Pelletizer
+Hydraulic Motors	Plasma Cutter
+Hydraulic Motors	Power Cube
+Hydraulic Motors	Press Forge
+Hydraulic Motors	Rode and Wire Mill
+Hydraulic Motors	Rototiller+Soil Pluverizer
+Hydraulic Motors	Solar Concentrator
+Hydraulic Motors	Spader
+Hydraulic Motors	Tractor
+Hydraulic Motors	Trencher
+Hydraulic Motors	Universal Power Supply (UPS)
+Hydraulic Motors	Uiversal Rotor
+Hydraulic Motors	Universal Seeder
+Hydraulic Motors	Well-Drilling Rig
+Induction Furnace	3D Printer
+Induction Furnace	3D Scanner
+Induction Furnace	50KW Wind Turbine
+Induction Furnace	Aluminum Extractor from Clay
+Induction Furnace	Backhoe
+Induction Furnace	Bakery Oven
+Induction Furnace	Baler
+Induction Furnace	Bioplastic Extruder
+Induction Furnace	Bulldozer
+Induction Furnace	CEB Press
+Induction Furnace	Cement Mixer
+Induction Furnace	Chipper
+Induction Furnace	Hammermill
+Induction Furnace	CNC Circuit Mill
+Induction Furnace	CNC Precision Multimachine
+Induction Furnace	CNC Torch + Router
+Induction Furnace	Dairy Milder
+Induction Furnace	Dimensional Sawmill
+Induction Furnace	Electirc Motor + Generator
+Induction Furnace	Gassifier Burner
+Induction Furnace	Hay Cutter
+Induction Furnace	Hay Rake
+Induction Furnace	Heat Exchanger
+Induction Furnace	Hydraulic Motors
+Induction Furnace	Induction Furnace
+Induction Furnace	Industrial Robot
+Induction Furnace	Ironworker Machine
+Induction Furnace	Laser Cutter
+Induction Furnace	Metal Rolling
+Induction Furnace	Microcombine
+Induction Furnace	Microhouse
+Induction Furnace	Microtractor
+Induction Furnace	Modern Steam Engine
+Induction Furnace	Nickel Iron Batteries
+Induction Furnace	Open Source Automobile
+Induction Furnace	Open Source Truck
+Induction Furnace	Open Source Weler
+Induction Furnace	Pelletizer
+Induction Furnace	Plasma Cutter
+Induction Furnace	Power Cube
+Induction Furnace	Press Forge
+Induction Furnace	Rode and Wire Mill
+Induction Furnace	Rototiller+Soil Pluverizer
+Induction Furnace	Solar Concentrator
+Induction Furnace	Spader
+Induction Furnace	Tractor
+Induction Furnace	Trencher
+Induction Furnace	Universal Power Supply (UPS)
+Induction Furnace	Uiversal Rotor
+Induction Furnace	Universal Seeder
+Induction Furnace	Well-Drilling Rig
+Inddustrial Robot	3D Printer
+Inddustrial Robot	3D Scanner
+Inddustrial Robot	50KW Wind Turbine
+Inddustrial Robot	Aluminum Extractor from Clay
+Inddustrial Robot	Backhoe
+Inddustrial Robot	Bakery Oven
+Inddustrial Robot	Baler
+Inddustrial Robot	Bioplastic Extruder
+Inddustrial Robot	Bulldozer
+Inddustrial Robot	CEB Press
+Inddustrial Robot	Cement Mixer
+Inddustrial Robot	Chipper
+Inddustrial Robot	Hammermill
+Inddustrial Robot	CNC Circuit Mill
+Inddustrial Robot	CNC Precision Multimachine
+Inddustrial Robot	CNC Torch + Router
+Inddustrial Robot	Dairy Milder
+Inddustrial Robot	Dimensional Sawmill
+Inddustrial Robot	Electirc Motor + Generator
+Inddustrial Robot	Gassifier Burner
+Inddustrial Robot	Hay Cutter
+Inddustrial Robot	Hay Rake
+Inddustrial Robot	Heat Exchanger
+Inddustrial Robot	Hydraulic Motors
+Inddustrial Robot	Induction Furnace
+Inddustrial Robot	Industrial Robot
+Inddustrial Robot	Ironworker Machine
+Inddustrial Robot	Laser Cutter
+Inddustrial Robot	Metal Rolling
+Inddustrial Robot	Microcombine
+Inddustrial Robot	Microhouse
+Inddustrial Robot	Microtractor
+Inddustrial Robot	Modern Steam Engine
+Inddustrial Robot	Nickel Iron Batteries
+Inddustrial Robot	Open Source Automobile
+Inddustrial Robot	Open Source Truck
+Inddustrial Robot	Open Source Weler
+Inddustrial Robot	Pelletizer
+Inddustrial Robot	Plasma Cutter
+Inddustrial Robot	Power Cube
+Inddustrial Robot	Press Forge
+Inddustrial Robot	Rode and Wire Mill
+Inddustrial Robot	Rototiller+Soil Pluverizer
+Inddustrial Robot	Solar Concentrator
+Inddustrial Robot	Spader
+Inddustrial Robot	Tractor
+Inddustrial Robot	Trencher
+Inddustrial Robot	Universal Power Supply (UPS)
+Inddustrial Robot	Uiversal Rotor
+Inddustrial Robot	Universal Seeder
+Inddustrial Robot	Well-Drilling Rig
+Ironworker Machine	3D Printer
+Ironworker Machine	3D Scanner
+Ironworker Machine	50KW Wind Turbine
+Ironworker Machine	Aluminum Extractor from Clay
+Ironworker Machine	Backhoe
+Ironworker Machine	Bakery Oven
+Ironworker Machine	Baler
+Ironworker Machine	Bioplastic Extruder
+Ironworker Machine	Bulldozer
+Ironworker Machine	CEB Press
+Ironworker Machine	Cement Mixer
+Ironworker Machine	Chipper
+Ironworker Machine	Hammermill
+Ironworker Machine	CNC Circuit Mill
+Ironworker Machine	CNC Precision Multimachine
+Ironworker Machine	CNC Torch + Router
+Ironworker Machine	Dairy Milder
+Ironworker Machine	Dimensional Sawmill
+Ironworker Machine	Electirc Motor + Generator
+Ironworker Machine	Gassifier Burner
+Ironworker Machine	Hay Cutter
+Ironworker Machine	Hay Rake
+Ironworker Machine	Heat Exchanger
+Ironworker Machine	Hydraulic Motors
+Ironworker Machine	Induction Furnace
+Ironworker Machine	Industrial Robot
+Ironworker Machine	Ironworker Machine
+Ironworker Machine	Laser Cutter
+Ironworker Machine	Metal Rolling
+Ironworker Machine	Microcombine
+Ironworker Machine	Microhouse
+Ironworker Machine	Microtractor
+Ironworker Machine	Modern Steam Engine
+Ironworker Machine	Nickel Iron Batteries
+Ironworker Machine	Open Source Automobile
+Ironworker Machine	Open Source Truck
+Ironworker Machine	Open Source Weler
+Ironworker Machine	Pelletizer
+Ironworker Machine	Plasma Cutter
+Ironworker Machine	Power Cube
+Ironworker Machine	Press Forge
+Ironworker Machine	Rode and Wire Mill
+Ironworker Machine	Rototiller+Soil Pluverizer
+Ironworker Machine	Solar Concentrator
+Ironworker Machine	Spader
+Ironworker Machine	Tractor
+Ironworker Machine	Trencher
+Ironworker Machine	Universal Power Supply (UPS)
+Ironworker Machine	Uiversal Rotor
+Ironworker Machine	Universal Seeder
+Ironworker Machine	Well-Drilling Rig
+Laser Cutter	3D Printer
+Laser Cutter	3D Scanner
+Laser Cutter	50KW Wind Turbine
+Laser Cutter	Aluminum Extractor from Clay
+Laser Cutter	Backhoe
+Laser Cutter	Bakery Oven
+Laser Cutter	Baler
+Laser Cutter	Bioplastic Extruder
+Laser Cutter	Bulldozer
+Laser Cutter	CEB Press
+Laser Cutter	Cement Mixer
+Laser Cutter	Chipper
+Laser Cutter	Hammermill
+Laser Cutter	CNC Circuit Mill
+Laser Cutter	CNC Precision Multimachine
+Laser Cutter	CNC Torch + Router
+Laser Cutter	Dairy Milder
+Laser Cutter	Dimensional Sawmill
+Laser Cutter	Electirc Motor + Generator
+Laser Cutter	Gassifier Burner
+Laser Cutter	Hay Cutter
+Laser Cutter	Hay Rake
+Laser Cutter	Heat Exchanger
+Laser Cutter	Hydraulic Motors
+Laser Cutter	Induction Furnace
+Laser Cutter	Industrial Robot
+Laser Cutter	Ironworker Machine
+Laser Cutter	Laser Cutter
+Laser Cutter	Metal Rolling
+Laser Cutter	Microcombine
+Laser Cutter	Microhouse
+Laser Cutter	Microtractor
+Laser Cutter	Modern Steam Engine
+Laser Cutter	Nickel Iron Batteries
+Laser Cutter	Open Source Automobile
+Laser Cutter	Open Source Truck
+Laser Cutter	Open Source Weler
+Laser Cutter	Pelletizer
+Laser Cutter	Plasma Cutter
+Laser Cutter	Power Cube
+Laser Cutter	Press Forge
+Laser Cutter	Rode and Wire Mill
+Laser Cutter	Rototiller+Soil Pluverizer
+Laser Cutter	Solar Concentrator
+Laser Cutter	Spader
+Laser Cutter	Tractor
+Laser Cutter	Trencher
+Laser Cutter	Universal Power Supply (UPS)
+Laser Cutter	Uiversal Rotor
+Laser Cutter	Universal Seeder
+Laser Cutter	Well-Drilling Rig
+Metal Rolling	3D Printer
+Metal Rolling	3D Scanner
+Metal Rolling	50KW Wind Turbine
+Metal Rolling	Aluminum Extractor from Clay
+Metal Rolling	Backhoe
+Metal Rolling	Bakery Oven
+Metal Rolling	Baler
+Metal Rolling	Bioplastic Extruder
+Metal Rolling	Bulldozer
+Metal Rolling	CEB Press
+Metal Rolling	Cement Mixer
+Metal Rolling	Chipper
+Metal Rolling	Hammermill
+Metal Rolling	CNC Circuit Mill
+Metal Rolling	CNC Precision Multimachine
+Metal Rolling	CNC Torch + Router
+Metal Rolling	Dairy Milder
+Metal Rolling	Dimensional Sawmill
+Metal Rolling	Electirc Motor + Generator
+Metal Rolling	Gassifier Burner
+Metal Rolling	Hay Cutter
+Metal Rolling	Hay Rake
+Metal Rolling	Heat Exchanger
+Metal Rolling	Hydraulic Motors
+Metal Rolling	Induction Furnace
+Metal Rolling	Industrial Robot
+Metal Rolling	Ironworker Machine
+Metal Rolling	Laser Cutter
+Metal Rolling	Metal Rolling
+Metal Rolling	Microcombine
+Metal Rolling	Microhouse
+Metal Rolling	Microtractor
+Metal Rolling	Modern Steam Engine
+Metal Rolling	Nickel Iron Batteries
+Metal Rolling	Open Source Automobile
+Metal Rolling	Open Source Truck
+Metal Rolling	Open Source Weler
+Metal Rolling	Pelletizer
+Metal Rolling	Plasma Cutter
+Metal Rolling	Power Cube
+Metal Rolling	Press Forge
+Metal Rolling	Rode and Wire Mill
+Metal Rolling	Rototiller+Soil Pluverizer
+Metal Rolling	Solar Concentrator
+Metal Rolling	Spader
+Metal Rolling	Tractor
+Metal Rolling	Trencher
+Metal Rolling	Universal Power Supply (UPS)
+Metal Rolling	Uiversal Rotor
+Metal Rolling	Universal Seeder
+Metal Rolling	Well-Drilling Rig
+Microcombine	-
+Microhouse	-
+Microtractor	Microhouse
+Modern Steam Engine	3D Printer
+Modern Steam Engine	3D Scanner
+Modern Steam Engine	50KW Wind Turbine
+Modern Steam Engine	Aluminum Extractor from Clay
+Modern Steam Engine	Backhoe
+Modern Steam Engine	Bakery Oven
+Modern Steam Engine	Baler
+Modern Steam Engine	Bioplastic Extruder
+Modern Steam Engine	Bulldozer
+Modern Steam Engine	CEB Press
+Modern Steam Engine	Cement Mixer
+Modern Steam Engine	Chipper
+Modern Steam Engine	Hammermill
+Modern Steam Engine	CNC Circuit Mill
+Modern Steam Engine	CNC Precision Multimachine
+Modern Steam Engine	CNC Torch + Router
+Modern Steam Engine	Dairy Milder
+Modern Steam Engine	Dimensional Sawmill
+Modern Steam Engine	Electirc Motor + Generator
+Modern Steam Engine	Gassifier Burner
+Modern Steam Engine	Hay Cutter
+Modern Steam Engine	Hay Rake
+Modern Steam Engine	Heat Exchanger
+Modern Steam Engine	Hydraulic Motors
+Modern Steam Engine	Induction Furnace
+Modern Steam Engine	Industrial Robot
+Modern Steam Engine	Ironworker Machine
+Modern Steam Engine	Laser Cutter
+Modern Steam Engine	Metal Rolling
+Modern Steam Engine	Microcombine
+Modern Steam Engine	Microhouse
+Modern Steam Engine	Microtractor
+Modern Steam Engine	Modern Steam Engine
+Modern Steam Engine	Nickel Iron Batteries
+Modern Steam Engine	Open Source Automobile
+Modern Steam Engine	Open Source Truck
+Modern Steam Engine	Open Source Weler
+Modern Steam Engine	Pelletizer
+Modern Steam Engine	Plasma Cutter
+Modern Steam Engine	Power Cube
+Modern Steam Engine	Press Forge
+Modern Steam Engine	Rode and Wire Mill
+Modern Steam Engine	Rototiller+Soil Pluverizer
+Modern Steam Engine	Solar Concentrator
+Modern Steam Engine	Spader
+Modern Steam Engine	Tractor
+Modern Steam Engine	Trencher
+Modern Steam Engine	Universal Power Supply (UPS)
+Modern Steam Engine	Uiversal Rotor
+Modern Steam Engine	Universal Seeder
+Modern Steam Engine	Well-Drilling Rig
+Nickel Iron Batteries	3D Printer
+Nickel Iron Batteries	3D Scanner
+Nickel Iron Batteries	50KW Wind Turbine
+Nickel Iron Batteries	Aluminum Extractor from Clay
+Nickel Iron Batteries	Backhoe
+Nickel Iron Batteries	Bakery Oven
+Nickel Iron Batteries	Baler
+Nickel Iron Batteries	Bioplastic Extruder
+Nickel Iron Batteries	Bulldozer
+Nickel Iron Batteries	CEB Press
+Nickel Iron Batteries	Cement Mixer
+Nickel Iron Batteries	Chipper
+Nickel Iron Batteries	Hammermill
+Nickel Iron Batteries	CNC Circuit Mill
+Nickel Iron Batteries	CNC Precision Multimachine
+Nickel Iron Batteries	CNC Torch + Router
+Nickel Iron Batteries	Dairy Milder
+Nickel Iron Batteries	Dimensional Sawmill
+Nickel Iron Batteries	Electirc Motor + Generator
+Nickel Iron Batteries	Gassifier Burner
+Nickel Iron Batteries	Hay Cutter
+Nickel Iron Batteries	Hay Rake
+Nickel Iron Batteries	Heat Exchanger
+Nickel Iron Batteries	Hydraulic Motors
+Nickel Iron Batteries	Induction Furnace
+Nickel Iron Batteries	Industrial Robot
+Nickel Iron Batteries	Ironworker Machine
+Nickel Iron Batteries	Laser Cutter
+Nickel Iron Batteries	Metal Rolling
+Nickel Iron Batteries	Microcombine
+Nickel Iron Batteries	Microhouse
+Nickel Iron Batteries	Microtractor
+Nickel Iron Batteries	Modern Steam Engine
+Nickel Iron Batteries	Nickel Iron Batteries
+Nickel Iron Batteries	Open Source Automobile
+Nickel Iron Batteries	Open Source Truck
+Nickel Iron Batteries	Open Source Weler
+Nickel Iron Batteries	Pelletizer
+Nickel Iron Batteries	Plasma Cutter
+Nickel Iron Batteries	Power Cube
+Nickel Iron Batteries	Press Forge
+Nickel Iron Batteries	Rode and Wire Mill
+Nickel Iron Batteries	Rototiller+Soil Pluverizer
+Nickel Iron Batteries	Solar Concentrator
+Nickel Iron Batteries	Spader
+Nickel Iron Batteries	Tractor
+Nickel Iron Batteries	Trencher
+Nickel Iron Batteries	Universal Power Supply (UPS)
+Nickel Iron Batteries	Uiversal Rotor
+Nickel Iron Batteries	Universal Seeder
+Nickel Iron Batteries	Well-Drilling Rig
+Open Source Automobile	-
+Open Source Truck	-
+Open Source Welder	3D Printer
+Open Source Welder	3D Scanner
+Open Source Welder	50KW Wind Turbine
+Open Source Welder	Aluminum Extractor from Clay
+Open Source Welder	Backhoe
+Open Source Welder	Bakery Oven
+Open Source Welder	Baler
+Open Source Welder	Bioplastic Extruder
+Open Source Welder	Bulldozer
+Open Source Welder	CEB Press
+Open Source Welder	Cement Mixer
+Open Source Welder	Chipper
+Open Source Welder	Hammermill
+Open Source Welder	CNC Circuit Mill
+Open Source Welder	CNC Precision Multimachine
+Open Source Welder	CNC Torch + Router
+Open Source Welder	Dairy Milder
+Open Source Welder	Dimensional Sawmill
+Open Source Welder	Electirc Motor + Generator
+Open Source Welder	Gassifier Burner
+Open Source Welder	Hay Cutter
+Open Source Welder	Hay Rake
+Open Source Welder	Heat Exchanger
+Open Source Welder	Hydraulic Motors
+Open Source Welder	Induction Furnace
+Open Source Welder	Industrial Robot
+Open Source Welder	Ironworker Machine
+Open Source Welder	Laser Cutter
+Open Source Welder	Metal Rolling
+Open Source Welder	Microcombine
+Open Source Welder	Microhouse
+Open Source Welder	Microtractor
+Open Source Welder	Modern Steam Engine
+Open Source Welder	Nickel Iron Batteries
+Open Source Welder	Open Source Automobile
+Open Source Welder	Open Source Truck
+Open Source Welder	Open Source Weler
+Open Source Welder	Pelletizer
+Open Source Welder	Plasma Cutter
+Open Source Welder	Power Cube
+Open Source Welder	Press Forge
+Open Source Welder	Rode and Wire Mill
+Open Source Welder	Rototiller+Soil Pluverizer
+Open Source Welder	Solar Concentrator
+Open Source Welder	Spader
+Open Source Welder	Tractor
+Open Source Welder	Trencher
+Open Source Welder	Universal Power Supply (UPS)
+Open Source Welder	Uiversal Rotor
+Open Source Welder	Universal Seeder
+Open Source Welder	Well-Drilling Rig
+Pelletizer	3D Printer
+Pelletizer	3D Scanner
+Pelletizer	50KW Wind Turbine
+Pelletizer	Aluminum Extractor from Clay
+Pelletizer	Backhoe
+Pelletizer	Bakery Oven
+Pelletizer	Baler
+Pelletizer	Bioplastic Extruder
+Pelletizer	Bulldozer
+Pelletizer	CEB Press
+Pelletizer	Cement Mixer
+Pelletizer	Chipper
+Pelletizer	Hammermill
+Pelletizer	CNC Circuit Mill
+Pelletizer	CNC Precision Multimachine
+Pelletizer	CNC Torch + Router
+Pelletizer	Dairy Milder
+Pelletizer	Dimensional Sawmill
+Pelletizer	Electirc Motor + Generator
+Pelletizer	Gassifier Burner
+Pelletizer	Hay Cutter
+Pelletizer	Hay Rake
+Pelletizer	Heat Exchanger
+Pelletizer	Hydraulic Motors
+Pelletizer	Induction Furnace
+Pelletizer	Industrial Robot
+Pelletizer	Ironworker Machine
+Pelletizer	Laser Cutter
+Pelletizer	Metal Rolling
+Pelletizer	Microcombine
+Pelletizer	Microhouse
+Pelletizer	Microtractor
+Pelletizer	Modern Steam Engine
+Pelletizer	Nickel Iron Batteries
+Pelletizer	Open Source Automobile
+Pelletizer	Open Source Truck
+Pelletizer	Open Source Weler
+Pelletizer	Pelletizer
+Pelletizer	Plasma Cutter
+Pelletizer	Power Cube
+Pelletizer	Press Forge
+Pelletizer	Rode and Wire Mill
+Pelletizer	Rototiller+Soil Pluverizer
+Pelletizer	Solar Concentrator
+Pelletizer	Spader
+Pelletizer	Tractor
+Pelletizer	Trencher
+Pelletizer	Universal Power Supply (UPS)
+Pelletizer	Uiversal Rotor
+Pelletizer	Universal Seeder
+Pelletizer	Well-Drilling Rig
+Plasma Cutter	3D Printer
+Plasma Cutter	3D Scanner
+Plasma Cutter	50KW Wind Turbine
+Plasma Cutter	Aluminum Extractor from Clay
+Plasma Cutter	Backhoe
+Plasma Cutter	Bakery Oven
+Plasma Cutter	Baler
+Plasma Cutter	Bioplastic Extruder
+Plasma Cutter	Bulldozer
+Plasma Cutter	CEB Press
+Plasma Cutter	Cement Mixer
+Plasma Cutter	Chipper
+Plasma Cutter	Hammermill
+Plasma Cutter	CNC Circuit Mill
+Plasma Cutter	CNC Precision Multimachine
+Plasma Cutter	CNC Torch + Router
+Plasma Cutter	Dairy Milder
+Plasma Cutter	Dimensional Sawmill
+Plasma Cutter	Electirc Motor + Generator
+Plasma Cutter	Gassifier Burner
+Plasma Cutter	Hay Cutter
+Plasma Cutter	Hay Rake
+Plasma Cutter	Heat Exchanger
+Plasma Cutter	Hydraulic Motors
+Plasma Cutter	Induction Furnace
+Plasma Cutter	Industrial Robot
+Plasma Cutter	Ironworker Machine
+Plasma Cutter	Laser Cutter
+Plasma Cutter	Metal Rolling
+Plasma Cutter	Microcombine
+Plasma Cutter	Microhouse
+Plasma Cutter	Microtractor
+Plasma Cutter	Modern Steam Engine
+Plasma Cutter	Nickel Iron Batteries
+Plasma Cutter	Open Source Automobile
+Plasma Cutter	Open Source Truck
+Plasma Cutter	Open Source Weler
+Plasma Cutter	Pelletizer
+Plasma Cutter	Plasma Cutter
+Plasma Cutter	Power Cube
+Plasma Cutter	Press Forge
+Plasma Cutter	Rode and Wire Mill
+Plasma Cutter	Rototiller+Soil Pluverizer
+Plasma Cutter	Solar Concentrator
+Plasma Cutter	Spader
+Plasma Cutter	Tractor
+Plasma Cutter	Trencher
+Plasma Cutter	Universal Power Supply (UPS)
+Plasma Cutter	Uiversal Rotor
+Plasma Cutter	Universal Seeder
+Plasma Cutter	Well-Drilling Rig
+Power Cube	3D Printer
+Power Cube	3D Scanner
+Power Cube	50KW Wind Turbine
+Power Cube	Aluminum Extractor from Clay
+Power Cube	Backhoe
+Power Cube	Bakery Oven
+Power Cube	Baler
+Power Cube	Bioplastic Extruder
+Power Cube	Bulldozer
+Power Cube	CEB Press
+Power Cube	Cement Mixer
+Power Cube	Chipper
+Power Cube	Hammermill
+Power Cube	CNC Circuit Mill
+Power Cube	CNC Precision Multimachine
+Power Cube	CNC Torch + Router
+Power Cube	Dairy Milder
+Power Cube	Dimensional Sawmill
+Power Cube	Electirc Motor + Generator
+Power Cube	Gassifier Burner
+Power Cube	Hay Cutter
+Power Cube	Hay Rake
+Power Cube	Heat Exchanger
+Power Cube	Hydraulic Motors
+Power Cube	Induction Furnace
+Power Cube	Industrial Robot
+Power Cube	Ironworker Machine
+Power Cube	Laser Cutter
+Power Cube	Metal Rolling
+Power Cube	Microcombine
+Power Cube	Microhouse
+Power Cube	Microtractor
+Power Cube	Modern Steam Engine
+Power Cube	Nickel Iron Batteries
+Power Cube	Open Source Automobile
+Power Cube	Open Source Truck
+Power Cube	Open Source Weler
+Power Cube	Pelletizer
+Power Cube	Plasma Cutter
+Power Cube	Power Cube
+Power Cube	Press Forge
+Power Cube	Rode and Wire Mill
+Power Cube	Rototiller+Soil Pluverizer
+Power Cube	Solar Concentrator
+Power Cube	Spader
+Power Cube	Tractor
+Power Cube	Trencher
+Power Cube	Universal Power Supply (UPS)
+Power Cube	Uiversal Rotor
+Power Cube	Universal Seeder
+Power Cube	Well-Drilling Rig
+Press Forge	3D Printer
+Press Forge	3D Scanner
+Press Forge	50KW Wind Turbine
+Press Forge	Aluminum Extractor from Clay
+Press Forge	Backhoe
+Press Forge	Bakery Oven
+Press Forge	Baler
+Press Forge	Bioplastic Extruder
+Press Forge	Bulldozer
+Press Forge	CEB Press
+Press Forge	Cement Mixer
+Press Forge	Chipper
+Press Forge	Hammermill
+Press Forge	CNC Circuit Mill
+Press Forge	CNC Precision Multimachine
+Press Forge	CNC Torch + Router
+Press Forge	Dairy Milder
+Press Forge	Dimensional Sawmill
+Press Forge	Electirc Motor + Generator
+Press Forge	Gassifier Burner
+Press Forge	Hay Cutter
+Press Forge	Hay Rake
+Press Forge	Heat Exchanger
+Press Forge	Hydraulic Motors
+Press Forge	Induction Furnace
+Press Forge	Industrial Robot
+Press Forge	Ironworker Machine
+Press Forge	Laser Cutter
+Press Forge	Metal Rolling
+Press Forge	Microcombine
+Press Forge	Microhouse
+Press Forge	Microtractor
+Press Forge	Modern Steam Engine
+Press Forge	Nickel Iron Batteries
+Press Forge	Open Source Automobile
+Press Forge	Open Source Truck
+Press Forge	Open Source Weler
+Press Forge	Pelletizer
+Press Forge	Plasma Cutter
+Press Forge	Power Cube
+Press Forge	Press Forge
+Press Forge	Rode and Wire Mill
+Press Forge	Rototiller+Soil Pluverizer
+Press Forge	Solar Concentrator
+Press Forge	Spader
+Press Forge	Tractor
+Press Forge	Trencher
+Press Forge	Universal Power Supply (UPS)
+Press Forge	Uiversal Rotor
+Press Forge	Universal Seeder
+Press Forge	Well-Drilling Rig
+Rod and Wire Mill	3D Printer
+Rod and Wire Mill	3D Scanner
+Rod and Wire Mill	50KW Wind Turbine
+Rod and Wire Mill	Aluminum Extractor from Clay
+Rod and Wire Mill	Backhoe
+Rod and Wire Mill	Bakery Oven
+Rod and Wire Mill	Baler
+Rod and Wire Mill	Bioplastic Extruder
+Rod and Wire Mill	Bulldozer
+Rod and Wire Mill	CEB Press
+Rod and Wire Mill	Cement Mixer
+Rod and Wire Mill	Chipper
+Rod and Wire Mill	Hammermill
+Rod and Wire Mill	CNC Circuit Mill
+Rod and Wire Mill	CNC Precision Multimachine
+Rod and Wire Mill	CNC Torch + Router
+Rod and Wire Mill	Dairy Milder
+Rod and Wire Mill	Dimensional Sawmill
+Rod and Wire Mill	Electirc Motor + Generator
+Rod and Wire Mill	Gassifier Burner
+Rod and Wire Mill	Hay Cutter
+Rod and Wire Mill	Hay Rake
+Rod and Wire Mill	Heat Exchanger
+Rod and Wire Mill	Hydraulic Motors
+Rod and Wire Mill	Induction Furnace
+Rod and Wire Mill	Industrial Robot
+Rod and Wire Mill	Ironworker Machine
+Rod and Wire Mill	Laser Cutter
+Rod and Wire Mill	Metal Rolling
+Rod and Wire Mill	Microcombine
+Rod and Wire Mill	Microhouse
+Rod and Wire Mill	Microtractor
+Rod and Wire Mill	Modern Steam Engine
+Rod and Wire Mill	Nickel Iron Batteries
+Rod and Wire Mill	Open Source Automobile
+Rod and Wire Mill	Open Source Truck
+Rod and Wire Mill	Open Source Weler
+Rod and Wire Mill	Pelletizer
+Rod and Wire Mill	Plasma Cutter
+Rod and Wire Mill	Power Cube
+Rod and Wire Mill	Press Forge
+Rod and Wire Mill	Rode and Wire Mill
+Rod and Wire Mill	Rototiller+Soil Pluverizer
+Rod and Wire Mill	Solar Concentrator
+Rod and Wire Mill	Spader
+Rod and Wire Mill	Tractor
+Rod and Wire Mill	Trencher
+Rod and Wire Mill	Universal Power Supply (UPS)
+Rod and Wire Mill	Uiversal Rotor
+Rod and Wire Mill	Universal Seeder
+Rod and Wire Mill	Well-Drilling Rig
+Rototiller + Soil Pulverizer	Microhouse
+Solar Concentrator	3D Printer
+Solar Concentrator	3D Scanner
+Solar Concentrator	50KW Wind Turbine
+Solar Concentrator	Aluminum Extractor from Clay
+Solar Concentrator	Backhoe
+Solar Concentrator	Bakery Oven
+Solar Concentrator	Baler
+Solar Concentrator	Bioplastic Extruder
+Solar Concentrator	Bulldozer
+Solar Concentrator	CEB Press
+Solar Concentrator	Cement Mixer
+Solar Concentrator	Chipper
+Solar Concentrator	Hammermill
+Solar Concentrator	CNC Circuit Mill
+Solar Concentrator	CNC Precision Multimachine
+Solar Concentrator	CNC Torch + Router
+Solar Concentrator	Dairy Milder
+Solar Concentrator	Dimensional Sawmill
+Solar Concentrator	Electirc Motor + Generator
+Solar Concentrator	Gassifier Burner
+Solar Concentrator	Hay Cutter
+Solar Concentrator	Hay Rake
+Solar Concentrator	Heat Exchanger
+Solar Concentrator	Hydraulic Motors
+Solar Concentrator	Induction Furnace
+Solar Concentrator	Industrial Robot
+Solar Concentrator	Ironworker Machine
+Solar Concentrator	Laser Cutter
+Solar Concentrator	Metal Rolling
+Solar Concentrator	Microcombine
+Solar Concentrator	Microhouse
+Solar Concentrator	Microtractor
+Solar Concentrator	Modern Steam Engine
+Solar Concentrator	Nickel Iron Batteries
+Solar Concentrator	Open Source Automobile
+Solar Concentrator	Open Source Truck
+Solar Concentrator	Open Source Weler
+Solar Concentrator	Pelletizer
+Solar Concentrator	Plasma Cutter
+Solar Concentrator	Power Cube
+Solar Concentrator	Press Forge
+Solar Concentrator	Rode and Wire Mill
+Solar Concentrator	Rototiller+Soil Pluverizer
+Solar Concentrator	Solar Concentrator
+Solar Concentrator	Spader
+Solar Concentrator	Tractor
+Solar Concentrator	Trencher
+Solar Concentrator	Universal Power Supply (UPS)
+Solar Concentrator	Uiversal Rotor
+Solar Concentrator	Universal Seeder
+Solar Concentrator	Well-Drilling Rig
+Spader	-
+Tractor	-
+Trencher	-
+Universal Power Supply (UPS)	3D Printer
+Universal Power Supply (UPS)	3D Scanner
+Universal Power Supply (UPS)	50KW Wind Turbine
+Universal Power Supply (UPS)	Aluminum Extractor from Clay
+Universal Power Supply (UPS)	Backhoe
+Universal Power Supply (UPS)	Bakery Oven
+Universal Power Supply (UPS)	Baler
+Universal Power Supply (UPS)	Bioplastic Extruder
+Universal Power Supply (UPS)	Bulldozer
+Universal Power Supply (UPS)	CEB Press
+Universal Power Supply (UPS)	Cement Mixer
+Universal Power Supply (UPS)	Chipper
+Universal Power Supply (UPS)	Hammermill
+Universal Power Supply (UPS)	CNC Circuit Mill
+Universal Power Supply (UPS)	CNC Precision Multimachine
+Universal Power Supply (UPS)	CNC Torch + Router
+Universal Power Supply (UPS)	Dairy Milder
+Universal Power Supply (UPS)	Dimensional Sawmill
+Universal Power Supply (UPS)	Electirc Motor + Generator
+Universal Power Supply (UPS)	Gassifier Burner
+Universal Power Supply (UPS)	Hay Cutter
+Universal Power Supply (UPS)	Hay Rake
+Universal Power Supply (UPS)	Heat Exchanger
+Universal Power Supply (UPS)	Hydraulic Motors
+Universal Power Supply (UPS)	Induction Furnace
+Universal Power Supply (UPS)	Industrial Robot
+Universal Power Supply (UPS)	Ironworker Machine
+Universal Power Supply (UPS)	Laser Cutter
+Universal Power Supply (UPS)	Metal Rolling
+Universal Power Supply (UPS)	Microcombine
+Universal Power Supply (UPS)	Microhouse
+Universal Power Supply (UPS)	Microtractor
+Universal Power Supply (UPS)	Modern Steam Engine
+Universal Power Supply (UPS)	Nickel Iron Batteries
+Universal Power Supply (UPS)	Open Source Automobile
+Universal Power Supply (UPS)	Open Source Truck
+Universal Power Supply (UPS)	Open Source Weler
+Universal Power Supply (UPS)	Pelletizer
+Universal Power Supply (UPS)	Plasma Cutter
+Universal Power Supply (UPS)	Power Cube
+Universal Power Supply (UPS)	Press Forge
+Universal Power Supply (UPS)	Rode and Wire Mill
+Universal Power Supply (UPS)	Rototiller+Soil Pluverizer
+Universal Power Supply (UPS)	Solar Concentrator
+Universal Power Supply (UPS)	Spader
+Universal Power Supply (UPS)	Tractor
+Universal Power Supply (UPS)	Trencher
+Universal Power Supply (UPS)	Universal Power Supply (UPS)
+Universal Power Supply (UPS)	Uiversal Rotor
+Universal Power Supply (UPS)	Universal Seeder
+Universal Power Supply (UPS)	Well-Drilling Rig
+Universal Rotor	3D Printer
+Universal Rotor	3D Scanner
+Universal Rotor	50KW Wind Turbine
+Universal Rotor	Aluminum Extractor from Clay
+Universal Rotor	Backhoe
+Universal Rotor	Bakery Oven
+Universal Rotor	Baler
+Universal Rotor	Bioplastic Extruder
+Universal Rotor	Bulldozer
+Universal Rotor	CEB Press
+Universal Rotor	Cement Mixer
+Universal Rotor	Chipper
+Universal Rotor	Hammermill
+Universal Rotor	CNC Circuit Mill
+Universal Rotor	CNC Precision Multimachine
+Universal Rotor	CNC Torch + Router
+Universal Rotor	Dairy Milder
+Universal Rotor	Dimensional Sawmill
+Universal Rotor	Electirc Motor + Generator
+Universal Rotor	Gassifier Burner
+Universal Rotor	Hay Cutter
+Universal Rotor	Hay Rake
+Universal Rotor	Heat Exchanger
+Universal Rotor	Hydraulic Motors
+Universal Rotor	Induction Furnace
+Universal Rotor	Industrial Robot
+Universal Rotor	Ironworker Machine
+Universal Rotor	Laser Cutter
+Universal Rotor	Metal Rolling
+Universal Rotor	Microcombine
+Universal Rotor	Microhouse
+Universal Rotor	Microtractor
+Universal Rotor	Modern Steam Engine
+Universal Rotor	Nickel Iron Batteries
+Universal Rotor	Open Source Automobile
+Universal Rotor	Open Source Truck
+Universal Rotor	Open Source Weler
+Universal Rotor	Pelletizer
+Universal Rotor	Plasma Cutter
+Universal Rotor	Power Cube
+Universal Rotor	Press Forge
+Universal Rotor	Rode and Wire Mill
+Universal Rotor	Rototiller+Soil Pluverizer
+Universal Rotor	Solar Concentrator
+Universal Rotor	Spader
+Universal Rotor	Tractor
+Universal Rotor	Trencher
+Universal Rotor	Universal Power Supply (UPS)
+Universal Rotor	Uiversal Rotor
+Universal Rotor	Universal Seeder
+Universal Rotor	Well-Drilling Rig
+Universal Seeder	Microhouse
+Well-Drilling Rig	Microhouse

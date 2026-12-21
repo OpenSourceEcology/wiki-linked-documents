@@ -1,0 +1,258 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTdw-QpW2Yl3HKXyqP1YpI-EdvIWVdk3wM4GjdUBUz2-fR_vDDDQ83EutBz-K_XHimocsmir4lilw3Z/pub
+Linked from: https://wiki.opensourceecology.org/wiki/120_Design_Lessons_-_Day_23; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_2_Carport
+
+## slide 1
+Carport Build
+
+For Zoom, make sure you use /join for  a given meeting - https://us02web.zoom.us/wc/89831548969/join
+2x12 joists + EPDM on stilts
+Carport File - Sweet Home 3D
+Carport File - Assembly in FreeCAD
+Dimensions FreeCAD file
+Footings for decks - code
+
+g
+
+## slide 2
+Landscape Detail
+
+g
+
+foundation
+
+House siding
+
+6” above gravel to siding
+
+Gravel layer 4” total  + 2” geogrid
+
+carport
+
+Soil
+
+Soil level 10” below house siding
+
+Insulation at least 2” below soil level, or 10-12” below siding
+
+## slide 3
+Critical  Dimenstions 1
+
+[12] 187.5 - most joists are full length 16 minus 3 2x widths
+[1] sMid joist at the 6x6 post is 185” long
+Deck itself is 16’x16’
+See Structural Engineering doc for more details
+Post Height: 14’ post is 168”, we need about 150” with 30” frost line
+Cant strip is made from 2x, so it’s 1.5” tall
+
+g
+
+¾” OSB decking
+
+150” post height
+
+6x6 posts
+
+2x12 joists 16” oc
+
+3 ½” cantilever
+
+16’
+
+## slide 4
+Sheathing Band is 24.25” To allow for EPDM
+FreeCAD File
+BOM
+
+g
+
+From sheathing
+
+## slide 5
+Post Dimensions - all 4x4 and 6x6 posts should be 150” total (12.5 feet)
+FreeCAD File
+BOM
+
+g
+
+From sheathing
+
+Note also that the 4x4 posts will go down 2” different depth, as the roof is slanted:
+
+## slide 6
+Ledger + Post Side Detail
+FreeCAD File
+BOM
+
+g
+
+From sheathing
+
+Ledger
+
+Post Side Detail
+
+Gap adds about 0.25” to overall distance of post from house. Note that it is not 0.25” twice.
+
+16’ ¼” overall lenth
+
+## slide 7
+Procedure
+
+g
+
+1. Grade site - Microtrac
+2. Cut posts
+a. [3] 6x6 - 150”
+b. [4] 4x4 - 150”
+c. [2] 2x4 - 106.5”
+3. Notch the posts
+a. [3] 3”x11.25” notch for the 6x6 posts
+b. [4] 1.5”x11.25” notch for the 4x4 posts
+4. Cut joists
+a. [3] 16’ exact (trim end)
+b. [12] 187.5 - most joists are full length (16’) minus 3 2x widths (192”-4.5”)
+c. [1] Mid joist at the 6x6 post is 185” long
+5. Cut 4 strips of Exterior Siding - 24” long x48” wide
+6. Cut 2 sheets of carport roof OSB in half
+7. Mark the joists every 16”
+a. Attach joist hanger down the middle of the mark
+8. Mark and auger postholes
+9. Put ½” stakes cross wise through posts - rebar
+
+1. [] 2x12 joist hangers
+2. EPDM glue
+3. EPDM patch kti
+4. [2] double joist hangers
+
+Parts - see BOM
+
+## slide 8
+Marking - Holes for 6x6 posts
+
+g
+
+1. Stick in 2 rebar stakes A and B in 16’¼” away from the siding and hang a string between A and B
+
+2. Cross measure line 1 to B and move stake until 1= 22’7-¾”
+3. Measure 2 to A and move stake until 2= 22’7-¾”
+4.  Verify that 3 is exactly 16’
+
+g
+
+1
+
+2
+
+3
+
+A
+
+B
+
+16’¼”
+
+16’¼”
+
+A
+
+B
+
+5. Mark C at 6.25” from A  - and move 2.75” towards the house .  Note the arrows.
+6. Mark D at 6.25” from B - and move 2.75” towards the house
+7. Mark E at exactly 8’ from A or B - and move 2.75” towards the house
+
+3.5” + ½ (5.5)=6.25”
+
+C
+
+D
+
+E
+
+## slide 9
+Marking - Holes for the 4x4 posts - Single Holes
+
+g
+
+7. Dig holes for the 4x4 posts - mark points F and G 4’ from A and B, and 1.75” in and in:
+
+A
+
+B
+
+F
+
+4’ to the left and 1.75” down + 1.75” to the right
+
+4’ to the left and 1.75” up + 1.75” to the right
+
+G
+
+8. Dig holes for the 4x4 posts - mark points H and I 4’ from siding of house, and 1.75” in:
+
+g
+
+A
+
+B
+
+F
+
+4’ from house siding  +1.75” down + 1.75” left
+
+4’ from house siding + 1.75” up + 1.75” left
+
+G
+
+H
+
+I
+
+## slide 10
+Augering 2 holes - for 6x6 posts. One hole for 4x4 posts
+
+g
+
+7. Auger 2 holes separated by 3”
+8. After these are fully dug (30”) then join the holes by reaming them out (tilt auger along line)
+a. Do not try to join holes while still digging down
+b. This is using 6” bit, it would work better to use 8”
+
+g
+
+C
+
+D
+
+## slide 11
+Note Rain Drainage Hole on North Side
+
+g
+
+From sheathing
+
+Rain hole for gutter drainage
+
+4’ wide sheathing
+
+2’10” wide sheathing
+
+## slide 12
+Marking - Try 1
+
+g
+
+1. Stick in 2 rebar stakes in 16’¼” away from the siding
+
+2. Cross measure line 1 and 2 and move stakes until 1=2
+a. After obtaining 1=2, measure 3
+b. Move stakes until 3=192”
+
+g
+
+1
+
+2
+
+3

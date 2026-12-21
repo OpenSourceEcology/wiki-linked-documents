@@ -1,0 +1,151 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vShKWYwI4DiAi-V7L6E3eeVx9xA0wUORqzoO0aj_xQr9U1lAXPTwbWMSHVGVYbBTCs85ciXggyISolf/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Mega_v23.05_Conceptual_Design
+
+## slide 1
+D3D Mega v23.05 Conceptual Design
+
+g
+
+## slide 2
+Contents
+
+g
+
+Narrative
+Design Rationale
+Universal Frame
+Universal Axis
+Universal Gearless Extruder
+Fast Heated Bed
+Universal Controller
+Heated Chamber
+
+## slide 3
+Narrative
+
+g
+
+This printer builds upon all of OSE’s prior work on 3D printers. This version is larger and includes a heated chamber to create larger artifacts from stronger plastics. This will enable many products in the Open Source Everything Store - from modular furniture to cat litter boxes, components for GVCS machines and Slow Solar drones, plumbing fittings and pipe, and all kinds of other construction materials.
+
+The scale of this printer was chosen to be the largest that could be reasonably used in my apartment (though I may be pushing that limit as the printer is slightly larger than a residential doorway.) Also, cost plays a factor in what I can choose to build. This printer is shaping up to be approx. $2,000 when all is said and done, which is not cheap, especially for the folks who live paycheck to paycheck like I do. The cost can be spread over time by starting with a cluster of smaller D3D Pro printers and then breaking them down for parts to make the large printer at a later time as business demands.
+
+## slide 4
+Design Rationale
+
+g
+
+High temperatures: The high temperature hotend, heated bed, and chamber can print any available filament. This contributes to lifetime design as you cannot outgrow the printer in the filaments that can be used.
+
+Size: This oversized printer can be used to manufacture much more than typical printers can due to the 24”x24”x24” print volume. This allows for bigger batch printing and larger single artifacts.
+
+Power Use: This printer should be able to run at 1500w or less to enable printing on a residential outlet.
+
+Print Accuracy: Aiming for industry standard +/- 0.2mm print accuracy. This will mean the printer is no worse than those on the market in this area.
+
+Simple Tools: This printer can be assembled using very few workshop tools. The only part that requires machining is the heat sink on the extruder, which can be manufactured using a drill press and a hand tap set. The remainder of the parts can either be hack sawed down to size (5/16” rod, angle iron) or bought cut to size (steel sheet for the bed).
+
+## slide 5
+Universal Frame
+
+g
+
+The angle iron based universal frame is used in this case to avoid welding together the frame. This is also useful for disassembly, which will be required when moving the machine through standard size residential doorways. (The machine is approx. a 3’ x 3’ x 3’ cube)
+The frame will need to support its own weight, the weight of the bed (~50lbs), the counterweights (~50lbs), all of the axes, and the weight of the 3D prints. Limit to strength will be the angle connector corners.
+
+## slide 6
+Universal Axis
+
+g
+
+The 8mm (5/16”) universal axis is used throughout this machine. These use fewer metal parts than the 1” universal axis and will therefore require less cutting/potential welding.
+The current bottleneck on D3D Mega printers is the bed lift capacity. 4 axes cannot lift a 50lb bed, but 8 would likely be able to.
+Limiting factor is belt tooth jump torque. If bed lift capacity isn’t there it’s possible to switch to 15mm belts with only minor adjustments to universal axis.
+Z Carriage needs to be modified to accommodate new Z axis orientation.
+
+## slide 7
+Universal Gearless Extruder
+
+g
+
+Supervolcano hotend: Required to reach the 500C temps specified in the requirements. A thermistor upgrade is also necessary as the stock thermistor is only rated up to 300C.
+Fan duct: The part cooling fan duct will need to be adjusted to accommodate the larger Supervolcano hotend. The part cooling fan must be able to be removed (or possibly not included at all) if the heated chamber will be used, as part cooling will not be required.
+Automatic Bed Leveling Probe: The position of the ABL probe will need to be redesigned to accommodate the new hotend. It will be too far away if the normal volcano hotend is swapped out for the supervolcano.
+See https://wiki.opensourceecology.org/wiki/Scalable_Heater_Block
+
+## slide 8
+Fast Heated Bed
+
+g
+
+The 200C wire called for in previous versions of the fast heated bed should be replaced in this version with 500C wire for a higher chamber temperature
+When will the solder melt on the wiring? At around 300C - Not ideal when the bed needs to maintain 300C max.
+Use non-insulated wire connectors/crimpers and wrap the connections in fiberglass/carbon fiber blanket to insulate - scales to 450C+ which is greater than required temp.
+Weight: Approximately 50lbs (20lbs for ⅛” plate, 10lbs for 16ga sheet, 10lbs for conduit, 10lbs for other components)
+
+## slide 9
+Universal Controller
+
+g
+
+The Z axes can be driven by a single TB6600 Stepper Motor Driver.
+Wiring will need to be created for the Z axis via this guide. (pg 26 of working doc)
+Adjustments will need to be made to Marlin firmware (size of axes, upper temp limits, etc.)
+Modify to accommodate for 80W heater cartridge in SuperVolcano hotend
+
+## slide 10
+Heated Chamber
+
+g
+
+Using the alternative heated chamber design with a few small adjustments (see final page of working doc for prior work: https://wiki.opensourceecology.org/wiki/High_Temperature_Heated_Enclosure).
+
+A fiberglass blanket will be attached to the extruder only, and small weights affixed to the ends of the blanket. This will keep a covering over the open top of the chamber to trap the heat. Two layers or more of blanket may be used for additional insulation at the cost of printing speed.
+
+There are slots in the heated chamber for the bed holder rods to slide through. On each side of the slots there are fiberglass blanket bags filled with loose rock wool/ceramic fiber insulation. This creates two fireproof pillows for the bed rods to slide through that will serve as gaskets for the heat in the chamber. The bags can be sewn with fireproof thread, or just use safety pins.
+
+
+This diagram is a side view of the extruder
+And heated chamber. The orange are the
+Fireproof bags. The fireproof blanket
+Is shown with weights.
+
+## slide 11
+Heated Chamber Cont.
+
+g
+
+Top view
+Orange sections are gasket made from fireproof blanket
+
+Bed
+
+Air gap
+
+Brackets
+
+## slide 12
+Heated Chamber Cont.
+
+The shell of the heated heated chamber is constructed of sheet metal, angle iron, and M6 bolts.
+The insulation inside can be rockwool, ceramic fiber, or other high temp insulation
+Gasketing and the top cover of the chamber are made from either fiberglass or carbon fiber blanket
+
+## slide 13
+Alternative top cover
+4 Universal axes, each with two idlers and a carriage on the inside of the frame,  in line with top of heated chamber
+No motors, belts, belt pegs, pulleys, etc.
+Idlers have magnets on them for quick placement and removal of axes
+Fireproof fabric (fiberglass or carbon fiber) is suspended between the rods of the opposing axes
+To keep the fabric from drooping, lower the axis slightly so the fabric drags across the top of the chamber.
+To access the chamber, remove the magnetically attached fabric from the carriage and slide the fabric open
+All heat sensitive parts are outside of the chamber
+Do not use any metal wires or fixtures in a way that would interfere with automatic bed leveling.
+
+Heated Chamber Cont.
+
+## slide 14
+Alternative top cover continued
+Top View
+
+Heated Chamber Cont.

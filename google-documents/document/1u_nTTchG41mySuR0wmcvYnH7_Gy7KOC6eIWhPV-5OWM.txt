@@ -1,0 +1,103 @@
+Title: Simplified Product Dev Cycle
+Source: https://docs.google.com/document/d/1u_nTTchG41mySuR0wmcvYnH7_Gy7KOC6eIWhPV-5OWM
+Linked from: https://wiki.opensourceecology.org/wiki/Aidan_Williamson_Log_2014
+
+﻿3/21 takeaways:
+* forget modules
+* return to needs/specifications distinction
+* Utilize concept matrix
+* Intro
+Sam’s thesis is, as I understand it, about developing a product development cycle for use on small scale farms to enable more robust tools. What is unclear to me is who is meant to utilize the dev cycle. Is it an engineer working with farmers or is it meant for a farmer to make tools for himself?[a][b][c] I share the opinion that socially and environmentally acceptable technologies for small scale farming should be primarily do-it-yourself where “yourself” could be replaced with “with your village”. More on that here and here. 
+With that in mind, I propose that we create a product development cycle specifically for neo-subsistence farmers (especially post-modern techno-philosofarmers) or those that wish to approach self-sufficiency. The goal of this project would be to enable these farmers (and/or farming communities) to transcend the barriers to self-sufficiency. Sam’s thesis shares this goal (I gather from reading page 1) but falls short in that the development cycle utilized does not appear to be readily digestible by non-academic minds[d]. A more appropriate process would have these features:
+1) Simple language
+2) Minimal steps
+3) Reverse-engineering oriented[e]
+
+
+                                   
+Proposed simplification: Stakeholder/Developer relationship. Make it clear that the stakeholder(s) is(are) the developer(s) – the team of people working on the farm.[f] The individual who can benefit most from this product development cycle is a small-scale farmer and craftsman that has a few modern tools to enable simple fabrication. Secondary-stakeholders are renamed: Advisors. Perhaps I am misunderstanding the definition of stakeholder. 
+
+
+Proposed Simplification: Concept-Driven Planning. Our rich agrarian history has caused the invention of every tool needed for small-scale farmers in our region to reduce work time to at least the modern standard of 40hrs/wk. These tools exist on the market but are usually too expensive to be worth the investment. What would be very useful to the average small-scale farmer is a way of developing their own versions of existing equipment. Therefore, we go with a concept-driven design process in which we can assume that a farmer already knows what product/function he requires. This is perhaps where this cycle differs from Sam’s. He proposes that “the continuing rise in popularity of small scale farms has significantly outpaced the development of appropriately designed tools” but I think that much of the tooling required for these farmers to achieve at least a modern standard of comfort has been invented/produced. Some links here:
+* http://www.hobbyfarms.com/farm-equipment-and-tools/tools-equipment-14995.aspx
+* http://www.woodwardcrossings.com/PDFs/Small%20Farm%20Equipment%20Catalog.pdf
+* http://www.aeromt.org/wordpress/wp-content/uploads/2012/05/Equipment-and-Tools-for-Small-Scale-Intensive-Crop-Productio.pdf
+I’m not trying to dismiss the possibility of awesome uninvented tools but I think that we should open-source the ones that are already tried’n’tested and have shown to improve working conditions. 
+
+
+Proposed Simplification: Combination of Needs/Specifications: In the Shepherd method the needs were listed before the product was conceived; meanwhile, specifications were technical translations of the needs that came after the concept was generated. In this method the concept is already present at the stage of needs identification so we just clump them together and call them “criteria” or “needs and specifications” on our decision matrix. I can't see why these two couldn't be merged in this context but my knowledge of these processes is only 2 days old. Thoughts[g]?
+
+
+Proposed Simplification: Module Driven Design. The only difference I can see from systems design and module design is the interface between systems/modules. The term module seems to imply (and perhaps this is just because of my work with OSE) separability. I.E. we don’t have to alter one system in order to access another. More on that here This might actually end up complicating the process. I have seen examples where modularizing a design has made it more difficult to fabricate and implement. Thoughts[h]?
+
+
+
+
+Outline of Process 
+
+
+1) Problem Statement
+1.1)Problem statement “Birds are in my orchard eating my fruit”
+1.2)Function of Machine: “I want something to scare them away”
+1.3)Product Development Timeline: “I need to make this in the next 3 weeks”
+
+
+2) Concept-Driven Planning (We don't want to re-invent the wheel)
+2.1)Identify a market solution[i] “There's that noise-making machine that scares them away.”
+2.1.1)If multiple solutions come to mind, go to the Decision Matrix. The Simplified Decision Matrix         has included criteria but more can/should be added like “It needs to be water-tight”. The         criteria is based on the tools in the workshop, the skills of the farmers. It also includes specific criteria like “It needs to produce X dB” or “Wheel diameter will be 16 inches” (which could be an example of a resource-constricted specification). One heavy criterion is whether or not the concept satisfies the OSE GVCS Specifications because that is formulated for essentially this product development enclave. The criteria on the decision matrix are your “needs” as referred to later on. Criteria on this list are evolving and can be completely removed if needed. They can be general or specific. 
+
+
+2.2) Identify tools and knowledge required to design and fabricate: “I will need some electronics and wood shop knowledge and equipment.”
+2.3) Identify Advisors: “The arduino forums could help me out with the electronics”
+
+
+
+
+3)Module[j] Driven Design (Modules detach from each other and can be utilized in other applications)
+3.1)Identify functions of modules: “I need an audio amplifier, a power unit, an enclosure, and an                                               audio transducer”
+3.2)Identify available resources: “I have pressure treated wood, a broken boom box, an arduino,                                             and $20 to spend on electronics.”
+3.3)Resource-constricted module concepts: “ I could make the enclosure from pressure treated                                                         wood, use the money to buy some op-amps for the                                                         audio amplifier board, it needs to charge from my                                                         solar panels. etc…”
+3.3.1)Here is where the Open Source Hardware Pattern Language can integrated into the design process. Use the pattern language to describe a module that achieves the function required of it. 
+3.3.2)If multiple concepts, return to the original decision matrix. Should we encourage discussion based on intuition here first?[k]
+3.4) Module Design: 
+3.4.1) Any design method is encouraged. Sketchup at least is encouraged.
+3.5) Review of module design (by advisors where applicable) based on decision matrix criteria:                                 “The         audio amplifier board might not work well in applications                                           requiring lower volumes. Let's add a volume control pot.”
+3[l].6)Documentation
+3.6.1)Step-by-step build diagrams & instructions are extremely useful in cutting down time in the shop building for complicated machines. These documents can be produced somewhat easily and quickly with simple CAD tools. For the bird machine example here it is probably not necessary. A good principle to keep in mind is design for replicability. 
+
+
+4) Downstream Development : I like this term
+4.1)Prototyping[m]
+4.2)Use it
+4.3)Review: “It runs out of battery too quickly”
+4.3.1) Identify problem statement: “At the rate I use the battery I can't have this on for the whole day”
+4.3.2) Identify module(s) at fault: “The battery is small and/or the amp draws too much power”
+4.3.3) Solution brainstorm “We could add a motion sensor to make noise only when birds are there”
+4.3.4)Return to module concept generation (3.3) or module design (3.4) depending on outcome of brainstorm
+4.4) Implement outcomes of review then return to use it (4.2)
+
+
+
+
+
+
+
+
+
+
+[a]I had intended to create a modified process that would be more applicable for execution by small scale farmers, but after working through U&E's process to identify areas for change...I didn't have any enough time. I see the process continuing to be refined down to a bare bones model through successive executions by other people (hopefully ACTUAL farmers!). Eventually all the jargon/technical mumbo jumbo will be cut out and what will remain will be something any small scale operation could implement as a development tactic.
+[b]Hi Sam,  This is a great conversation - do you think you might start a forum thread on Farmhack.net with it? You may have seen the tool Aiden Williamson started http://farmhack.net/tools/product-development-cycle-small-scale-farmers#wiki  Dorn Cox
+[c]Thanks for the link Dorn, I have been helping Aidan with this continued development but didn't know he had posted it up on Farm Hack yet. I've been meaning to make this conversation more public by putting it up on a couple of forums, but have been procrastinating doing it. As it seems people are expressing  increased interest in the process I'll put aside a little more time to making this happen. Thanks for the interest and I'll be looking forward to seeing what kind of insight you can provide in the ongoing development of this process.
+[d]I could not agree more. Unfortunately this is where the "wonderful" world of academics forced my thesis to go. I wanted to write in language anyone could/would want to understand, but Tangorra wasn't keen on giving me a master's for a document that was written in the academic dialect.
+[e]YES!
+[f]I think it's extremely important for the developed to reach out to the farmers in the surrounding area. These "stakeholders" would not only provide valuable second opinions but also a means for pooling resources/development tools.
+[g]I think this is fine to combine the needs and specs. Make sure that you hit these hard and BEFORE you do concept generation. While you may have a general idea of what the tool being developed will be used for, sussing out these criteria prior to concept generation ensures concepts will satisfy both major development concerns as well as the smaller more minute details (which in my opinion are almost more important than the main ones).
+[h]I agree that forcing modularity could lead to unnecessary complications and more likely, a product that will be too complicated and do the primary tasks well (see my second round of concept generation where I have all kinds of crazy attachments on the work cart).
+[i]If market solutions exist; identify why it isn't being implemented. Talk with people that already have it, or that have heard of it. Too expensive? Heavy? Doesn't work as well as advertised? Uncomfortable?
+[j]As I mentioned earlier, I'm not wild about the concept of modularity. I think re-naming this as "Sub-system design" might serve as a better bet. Basically look at each sub system that you identify as being crucial to your device (power storage, power transfer, human interface etc.) and then generate as many (it really is a numbers game, the more ideas the more likely you are to come with an optimal design) concepts as you can  for that particular sub-system. Don't even worry about how you'll combine them initially, that factor can be looked at once you run the sub-system concepts through some sort of decision making process.
+[k]I would first generate as many concepts as possible, then start narrowing them down. First use intuition then use decision matrices. I think it's extremely important to consider ALL possibilities initially no matter how ridiculous they are. As I mentioned on Friday, this inevitably brings up latent design needs that you may have overlooked before.
+[l]REPEAT!
+
+
+I think it's highly advisable to repeat the process. It's highly unlikely the first idea you come up with will be agreed upon as being the best. You don't have to repeat the concept generation process from scratch, but go back and re-evaluate where stakeholders had concerns.
+[m]Particularly sub-systems. Make sure gear ratios are going to output the correct speed, turning mechanisms will actually work, platform is actually comfortable, etc. THEN go back and combine them all together.

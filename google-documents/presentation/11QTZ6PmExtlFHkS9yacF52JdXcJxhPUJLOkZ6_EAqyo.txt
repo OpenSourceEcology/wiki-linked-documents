@@ -1,0 +1,85 @@
+Title: Precision Machining Construction Set
+Source: https://docs.google.com/presentation/d/11QTZ6PmExtlFHkS9yacF52JdXcJxhPUJLOkZ6_EAqyo
+Linked from: https://wiki.opensourceecology.org/wiki/Precision_Machining_Construction_Set
+
+Precision Machining Construction Set Pattern Language - 2013
+Is Extended for Use with the Universal Axis in 2018
+Precision Structure
+       Spindle
+Precision 
+Linear Motion
+Precision Rotary Table
+Tilting Table
+Right Angle
+Motor
+Tooling Plate/
+Structure Plate
+angle
+motor
+3 Axis Bed Mill - x, y, z motion structures are identical, 3"x12"x24"; light duty, 160 lb per plate, total ~ 1760 lb machine
+
+y motion
+y tooling plate
+x motion
+structure plate
+z motion
+z structure plate
+structure plate
+spindle
+Top View
+x tooling
+Concept to explore: scalability of machine to any size by layering more plates on top of one another, to create a production machine for toolroom machines.
+
+Space Frame Design for Heavy Duty Applications
+Note: instead of using gantry machines (X-YZ) - X long axis on bed, and YZ on the gantry -  or Bridgeport style motion (XY-Z) - or XY axis with Z lift of work table, OSE favors a space frame (rectangular) for robustness. 
+
+Y axis is connected to the frame as shown
+Long X axis is connected to Y
+Z axis is attached to the frame, or on tool
+If on tool, allows for more strength of Z as 
+z is more compact
+Tool moves, not workpiece (allows for larger 
+work-pieces if tool is smaller than workpiece)
+
+
+Tool
+Y1
+Y2
+X1
+X2
+Space Frame, 3’ cubic
+Low cost - the stability is provided by the space frame + shafts, not machined dovetail. This relies on oversize shafts for rigidity (robustification principle)
+Calculations show 10 micron rod deflection for 2’ work area
+Shafts could be stacked for yet higher precision
+This design is optimized for XY motion, not plunging in Z
+Workpiece is stationary
+Z
+Z
+Cost- 8 rods, 3’ each - - 32’ total - $640 for axes for 1016 CR steel
+$420 for A36 steel
+
+
+Cost Comparison of Structure + Drive for Space Frame vs Bridgeport Style
+Cost Comparison based on stiffness:
+
+Space frame - $1400 for 2x2x2 foot work area, 0.0005” (10 micron) deflection accuracy
+24 bushings - $240
+6 motors, nema 34 - for 500 lb of drive -  $500
+$420 for shafts
+Belts - 30 mm width per axis or 60 mm total - 500lb hold
+
+
+Considerations:
+Minor issue: interference of space frame makes it more difficult to mount work piece
+Stiffness of space frame allows a lower cost frame, no question about this point. This occurs at the cost of additional drive
+XX, YY, ZZ configuration requires 2x the drive
+Cost of drive is determined by lead screw/ball screw and nut
+angle
+y motion
+y tooling plate
+x motion
+structure plate
+z motion
+z structure plate
+structure plate
+x tooling

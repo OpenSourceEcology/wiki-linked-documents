@@ -1,0 +1,472 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQLGOs9xz0ujzbxtCXobfD3XFU-8hlIDrL3B_82IOC4Nf_3h45J7bNn2DRNqjIgcKRq39qe90s-uyHF/pub
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_6_Controller
+
+## slide 1
+Lead Contributors:
+Kliment Yanev
+Marcin Jakubowski
+Scott Mader
+James Slade
+Zach Dwiel
+
+Source File:
+OSE CEB Press Controller Files
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+CEB 6 Controller Board
+Kliment Edition, Revision 2 - June 2014
+
+Open Source Ecology Build Instructions
+
+## slide 2
+Components from Mouser
+See Bill of Materials for Ordering
+
+Overview: Electronic, automated controller for solenoids with pressure sensor. Capable of producing 10 full size bricks per minute.
+
+## slide 3
+Orientation
+
+Orientation: Left, Right, Up, Down viewed from silkscreened side (component side) of a professionally-made circuit board. All silk-screen images are viewed from this orientation.
+
+In a self-milled board: This is the hole pattern corresponding to the above image, without pads, that will be visible on the component side.
+
+Step 2c: Pullup Resistors for Potentiometer
+
+## slide 4
+Soldering Instructions
+
+Tools Needed:
+
+Process	:
+
+Finish:
+
+## slide 5
+Install Diodes and Resistors (1)
+
+Step 1: Install 5 diodes into D1 to D5. Diode band faces left. Solder into place. [Do not yet install the Phoenix 10 Pin Connector]
+
+
+
+
+Step 2a: install 5 220 ohm resistors in locations corresponding to the diodes - R1 to R5 (follow the traces to the diodes)
+Board Design Comment: resistor locations too close to other openings so that solder touches other parts of the board and potentially plugs up the holes.
+Step 2b: next slide
+
+Note: the side that DOES NOT SAY Open Source Ecology is the side which is populated with components
+
+R5
+
+R4
+
+R3
+
+R2
+
+R1
+
+## slide 6
+Install Diodes and Resistors (2)
+
+Step 2b: Install LED resistors 1K (R20-24)
+
+
+
+
+
+R24
+
+
+R23
+
+
+
+R22
+
+
+R21
+
+
+
+R20
+
+## slide 7
+Step 2c: Pullup Resistors for Potentiometer
+
+2x 100k resistors, below jumper near 2x3 header (R38, R39)
+Function so that the pot remains set at correct value even if disconnected; not critical unless in failure (disconnect) of pots
+Need to do this in software to make use of the pull-up resistor
+
+## slide 8
+Step 1: Install 3 Bridges from legs of 220 ohm resistors into R17, R18, R19 and solder.
+
+Bridge may be called Jumper
+
+Step 3. Install Bridges
+
+## slide 9
+Step 4. Install Headers
+
+Step 1: 20 Pin Header for Teensy++2.0Arduino
+
+
+
+
+
+Step 2: You may use breakaway headers to obtain proper spacing. It allows for easier soldering.
+Turn upside down and solder.
+
+
+
+
+This is the soldered Header. Front and rear view.
+
+## slide 10
+Step 5: Install Light Emitting Diodes
+
+The shorter lead goes to where arrow is pointing
+Shorter lead is minus
+Use green LED for LED 18 (power - pin 9 on Teensy or E1 on datasheet of processor )
+Use transparent LEDs for 6 others (they light red)
+5 solenoid LEDs (LED 1-5)
+1 pressure sensor (LED 17 - pin 8 or E0))
+
+Shorter Lead
+
+Green
+
+red
+
+shorter
+lead
+
+LED 5
+
+LED 4
+
+LED 3
+
+LED 2
+
+LED 1
+
+LED 17 (pressure sensor)
+
+LED 18
+
+## slide 11
+Step 1: with short side down, insert connectors as follows, and solder in place:
+
+2x3 connector - Pots A&B
+A is on top
+B is on bottom
+
+From top to bottom for the 2x8 connector:
+power
+auto
+up
+down
+left
+right
+shaker
+bottommost is free
+
+Step 6: Pin Connectors
+
+2 x 3 connector
+
+2 x 8 connector
+
+FYI: space for extra sensors - not needed yet.
+
+## slide 12
+Step 7. Capacitors
+
+Step 1: Capacitor to be inserted in C1 and C2, with the longer leg in the + hole, or said otherwise, the gray colored stripe away from the + hole. Solder.
+
+Long Leg
+
+
+Short Leg
+
+## slide 13
+Step 8. Voltage Regulator
+
+Step 1: Insert Voltage Regulator into spot IC1. Make sure that text (label) faces down. Solder.
+
+Note the text (label) on the voltage regulator pointing down…
+
+## slide 14
+Step 9. MOSFET
+
+Step 1: Insert MOSFETs into spots Q1 to Q5. Note that Q6 remains empty. Make sure that text (label) faces right. Solder.
+FYI: MOSFET stands for metal–oxide–semiconductor field-effect transistor
+
+## slide 15
+Step 10. Reverse Polarity Diode
+
+Step 1: Insert Reverse Polarity Diode into (what looks to be) spot B1. Make sure that text (label) faces up. Solder.
+
+## slide 16
+Step 11: 10 pin Connector
+See p. 28 - appears to be 2 different builds
+
+Fuse
+Holder
+
+From top
+
+Power in (2 pin):
+GND
++12V
+
+
+
+Solenoid (6 pin):
+COMMON+ ()
+SHAKE GND
+RIGHT GND
+LEFT GND
+DOWN GND
+UP GND
+
+
+
+Pressure sensor (2 pin):
+Sensor output
+GND
+
+Round Parts of 10 pin socket (phoenix connector) are facing to the right)
+
+From top to bottom for the 2x8 connector:
+power, auto, up, down, left, right, shaker, bottommost is free
+
+for 2x3:
+Pots A&B, A is on top, B is on bottom
+
+WTF? Labels don’t match on diagram vs picture.  How are bottom 5 UDLRS, if bottom 2 should be pressure sensor? The pin order must have been changed and the picture on the right looks like an outdated plug.
+
+[notes]
+This
+
+## slide 17
+Step 12. Fuse
+
+Step 1: Insert Fuse Holders into spot F1. Solder.
+Step 2: Insert Fuse
+
+## slide 18
+Step 1: Insert 2 “20 Pin” Teensy Headers in the 20 Pin Header (with the longer pins facing down)
+Put Teensy on
+Solder Teensy headers to Teensy
+Make sure USB on Teensy is pointing down
+
+Step 13: Teensy++2.0
+
+## slide 19
+Use 2 small screws per standoff
+Use 4 standoffs in corners + 3 in the middle of board
+Take Teensy off controller to expose a hidden hole (hole should not be hidden in future versions)
+Use nuts to tighten
+
+Step 14: Mount Controller on Standoffs
+
+## slide 20
+Step 1:
+Using 14 wires (2 of each differing color) and 7 black 2-hole connectors, create 7 cables.
+Each cable should have 2 wires of the same color.
+Only plug in one end into the connector, leave the other end unplugged, and strip it about ¼”.Don’t strip too much to avoid that wires touch and short.
+
+Step 15: Build Control Panel Wires (1)
+
+## slide 21
+Step 1:
+Using 6 wires (2 of each differing color) and 2 black 3-hole connectors, create 2 cables.
+Each cable should have 3 wires of differing colors.
+Only plug in one end into the connector, leave the other end unplugged, and strip it about ¼”. Don’t strip too much to avoid that wires touch and short.
+
+Step 15: Build Control Panel Wires (2)
+
+## slide 22
+Step 1: Gather
+5 Buttons (pic 1)
+2 Switches (pic 2)
+2 Potentiometers (pic 3)
+Mount buttons, switches, and pots so that they face exactly as in the picture (with the top being up)
+
+Step 15: Build Control Panel
+
+## slide 23
+Step 1: Solder the 7 (2 pin) cables to the buttons and switches
+Step 2: Solder the 2 (3 pin) cables to the Potentiometers
+
+Step 15: Complete Control Panel
+
+## slide 24
+Gather 2 Alligator Clips 1 one extension cord.
+Cut ends off extension cord.
+Strip a few inches to expose 3 wires.
+Cut away one wire. In our case, the green. We will not need it.
+Strip the black and white wire by ½” to expose copper wire.
+Prepare Black Wire:
+Insert the black wire into the black Alligator Clip
+Twist wire, crimp, and solder.
+Prepare White Wire:
+Insert the white wire into red Alligator Clip
+Twist wire, crimp, and solder.
+
+Step 16: Battery Cable (1)
+
+## slide 25
+Now turn to the other end of the extension cord
+Gather a 2 pin Phoenix Connector
+Place it so screws face up
+Insert cables considering that Polarity matters and wrong polarity will blow the fuse. Consider this:
+Black Wire is Ground
+White Wire is +12V
+The round parts of the connector face right upon insertion
+Note that in our pictures, cables are properly aligned so you can follow.
+Screw in the wires tightly.
+
+Step 16: Battery Cable (2)
+
+Power in (2 pin):
+
+GND (Black Wire)
+
++12V (White Wire)
+
+## slide 26
+Gather Solenoid
+Remove cover plates
+
+
+
+
+Remove white plugs
+
+
+
+
+
+Cut 2 wires 14 ga (5 inch)
+Solder pins to ends
+
+
+
+
+Connect as depicted and screw in place
+
+Step 17: Solenoid & Solenoid Connector (1)
+
+## slide 27
+Label the Solenoid as depicted (white marker)
+
+
+
+
+Assemble 6 pin Solenoid Connector using 5 black wires and 1 red wire. All wires to be 14 gauge and 4 feet in length.
+
+Connect wires from Solenoid Connector to the Solenoid, matching the letters, and tighten.
+
+D = Down
+U = Up
+L = Left
+R = Right
+S = Shaker
+12v = Power
+
+Step 17: Solenoid & Solenoid Connector (2)
+
+D = Down
+U = Up
+L = Left
+R = Right
+S = Shaker
+
+## slide 28
+Step 17: Solenoid & Solenoid Connector (3)
+
+Plug in the connector as depicted.
+
+## slide 29
+Gather a 2 pin Phoenix Connector
+Gather 2, 14 gage wires [how long should the wires be?]
+Gather 2 Spade Terminals (¼”)
+Preparing first end of wires:
+Strip the 2 wires, roughly ¼”, so they fit into Phoenix Connector
+Insert into Phoenix connector and screw tightly
+Preparing second end of wires:
+Strip the 2 wires, roughly ½”, so they fit into Spade Terminal
+Try to solder as crimping has proven difficult
+Cover with Plastic cap if possible
+Insert into Pressure Sensor
+
+Step 18: Pressure Sensor Connector (1)
+
+## slide 30
+Step 18: Pressure Sensor Connector (2)
+
+Plug in the connector as depicted:
+
+P+  Pressure sensor signal
+P-   Pressure sensor GND
+
+## slide 31
+Case 1 is when power light does not go on.
+Use File->Examples->Digital->BlinkWithoutDelay in Arduino 1.0.5 environment to test FET outputs
+Pin 9 is power light on the controller board - yes, blink code makes it light
+Use 26 as the test pin - replace pin 6 blink of Teensy++ with 26
+Do same for pins 26-22. Red light should blink.
+Measure V between left side of resistor and GND - it is switching the FET on, 4.3V on left side of resistor
+
+Troubleshooting Procedure
+
+21 - power
+22 - shaker
+23 - right
+24 - left
+25 - down
+26 - up
+
+Then use manual testing code
+
+## slide 32
+Code Logic:
+
+Understanding Pin-Out
+
+21 - power
+22 - shaker
+23 - right
+24 - left
+25 - down
+26 - up
+
+Power LED -
+Auto/Manual -
+
+Button Shaker -
+Button Right -
+Button Left -
+Button Down -
+ Button Up -
+Switch - Auto -
+Switch - Power -
+
+- Pressure Sensor
+- Potentiometer A
+- Potentiometer B
+
+- Solenoid Up
+- Solendoid Down
+- Solenoid Left
+- Solenoid Right
+- Solenoid Shaker

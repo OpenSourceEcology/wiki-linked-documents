@@ -1,0 +1,122 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQdsKs6ZDKBDtgfITjluwaLs0tXFhfaNzMh9noDdlUegUxRguXrit27UGBaqCJ7HhK62CYpMeEYGcMw/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Geardowns
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Geardowns
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Geardowns  - Table of Contents 1
+
+Summary  - The compact design of planetary gears. Online planetary gear generators. 3D printing. planetary, split ring planetary, as wheels large and small; from 3D printer extruder to split ring planetary for robotic arms. Stepper to planetary stacked gears. Compactness of planetary vs pulleys. Wear-resistance of belts vs planetary. Sprockets and chains for heavy duty applications.  Applications – depending on the project we build – we may need significant geardown. You will be able to design the geardown – print it with a 3D printer – and couple it to whatever you are moving. For example, you will be able to take even a small stepper motor – and gear it down enough to drive a plastic shredder. When we move to steel, we can gear down motors to drive heavy equipment for building infrastructure.
+
+1. About Geardowns
+1.1. Geardown - give me a lever long enough and I will move the world - like this
+1.2. What is a geardown or gear-up
+1.3. How geardowns work - animation
+1.4. Applications - 3D Printer Extruder, robotic arms, shredders and tractors
+1.5. Internal geardowns with hydraulics and pumps like this
+1.6. Geardown and gearup. Conservation of energy
+1.7. Selection criteria by required force -
+2. Design considerations
+2.1. Calculations = G=G1xG2xG3… Conserves power but not force
+2.1.1. ex. Shredder on a Nema 17 with geartrain
+2.1.2. Ex - rock crusher
+2.1.3. Case of a Nema 17 motor driving a rock crusher
+2.1.4. Industrial productivity can be achieved on a small scale
+2.2. Abrasion - rubber vs steel. Rubber drive for high force applications?
+2.3. Motor mounting - set screws to keyways and clamps and keyway clamps
+2.4. System design - start with engine or motor, and find out its force. Then determine the size of features you need. Rule of thumb:: ½” steel for 50 hp
+2.5. Stacking gears - via geartrain, belt train, or via planetary gear stages
+2.6. Spur, helical, herringbone , worm gears.
+2.6.1. Tooth profiles: involute gear.
+2.7. Planetary and split ring planetary gears
+2.7.1. Geardown for What? Lifting a person.
+
+## slide 3
+Motors  - Table of Contents 2
+
+3. Designing your own geardowns
+3.1. FreeCAD involute gear generator. FreeCAD  planetary gears.
+3.1.1. FreeCAD Planetary Gear Generator via scripting
+3.2. OpenSCAD gear generator and planetary gear generator
+3.3. OpenSCAD pulley generator
+3.4. FreeCAD Part Library - from pulleys to chairs.
+3.5. OpenSCAD sprocket generator - case of tractor
+3.6. Designing Belts - boolean operationfrom a linear GT2 profile
+3.7. Design checklist - bore, # teeth, pitch, size, tensioning mechanism from 3D printers to tractors
+4. Building gears
+4.1. 3D Printing considerations - overshoot of prints
+4.2. Materials: plastic, rubber, metal
+4.3. Fiberglass, steel, kevlar reinforcement of belts
+4.4. Hardened steel and steel on rubber; oil bath + steel
+4.5. 3D printing planetary and split ring planetary gears
+4.6. Case studies
+4.6.1. 3D printed plastic shredder with hex shaft would works
+4.6.2. rock crusher - chain drive
+4.7. Tools and materials
+4.8. Fabrication
+4.8.1. CNC cutting - sprockets, gears
+4.8.2. Machining + hardening
+4.8.3. Cut by hand and grind
+4.9. Overall cost
+4.10. Build checklist and quality control
+4.11. Testing and data collection
+5. System Integration
+5.1. Attachment of drive units
+5.2. Couplers
+5.3. Stacking in series or parallel
+5.4. Safety measures
+5.5. Measuring torque, speed, and power
+
+## slide 4
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org

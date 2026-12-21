@@ -1,0 +1,173 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vT8MLHbuWfQC8mMaS80vhEh_7h31VbmIPeeUpX5HG6LkX0ZARD-FIZXLleYVj2tCk9VZkxOHRYYDsvC/pub
+Linked from: https://wiki.opensourceecology.org/wiki/November_2017
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue Nov 21, 2017
+1 PM CST USA time
+
+1. Intro
+2. Product Demos
+a. OSEDev Workbench Progress
+b. MicroTrac Field Testing
+c. LifeTrac Geometry
+d. Saudi Arabia D3D
+3. Task Allocation
+a. Note taker
+
+## slide 2
+2018, get back to house building / OBI
+HeroX for 2018 to get more OSE Devs
+Starting immersion program Sept. 2018
+Need to balance new development with stabilizing products
+Costa Rica March 2018 build of tractor
+Need to provide more support to people to get things going
+Comments on OSEdev Workbench
+Disqus added to bottom of OSEDev Workbench
+MicroTrac
+Changing to smaller hydraulic pump on microtrac to get more torque
+Platform on microtrac is comfortable and stable
+D3D
+Saudi Arabia build progressing
+LifeTrac
+Abe & Roberto doing CAD work
+Loader arm changed to square tubing, see page 5
+PowerCube & Frame module for larger power cube
+Discussion:
+Arrangement of functions between “mother” powercube and small cubes
+Modularity
+Need to come up with rationale of various options.
+Internet connectivity at factory e farm.
+
+Notes
+
+## slide 3
+Role Division
+
+Lex
+
+Stephen
+
+Oliver
+
+PVC frame D3D
+
+Josh
+
+D3D WB
+
+MicroTrac Documentation
+
+Saudi Arabia D3d
+
+Chile D3D 8” - Prusa Extruder
+
+Ahmed
+
+Roberto
+
+Marcin
+
+12” Bed D3
+
+CNC Torch Table
+
+MicroTrac GPS
+
+Matt
+
+Abe
+
+MicroTrac CAD Cleanup
+
+LifeTrac
+
+Trencher
+
+Shopaid
+
+osedev.org
+OSEDev WB
+
+German
+
+Australia D3D
+
+CNC Circuit Mill
+
+Shane
+
+Lyman Extruder
+
+Tech for Trace PET Extruder
+
+Michel
+
+WebGL
+
+Jitsi Video Bridge
+
+Michael
+
+OSELinux
+
+Christian
+
+Robert
+
+Welder
+
+## slide 4
+Text input box to search for parts and machines.
+
+Results include current lock status of part (updated in real time as parts are locked/unlocked).
+
+Clicking on part shows Description, Properties, Preview (screenshot) and revision/version History of the part/machine.
+Double clicking will download part (if not already) and open the model in FreeCAD for editing / also lock it for you.
+
+User list in current room.
+
+Room List
+
+Message input box.
+
+OSEDev Workbench Progress
+
+## slide 5
+LifeTrac - Geometry
+
+## slide 6
+MicroTrac
+
+## slide 7
+Saudi Arabia D3D
+
+## slide 8
+MicroTrac: real build vs. CAD
+
+Bucket
+Quick attach sticking out
+Manually torched and ground sprocket, but center distance on shaft is diff
+Motor mount plate
+Tensioner
+Bucket hook for hoisting
+Big change moving loader arm supports into the center of the trac
+3.5 in mounting point for both hydraulic cylinder mounting to loader arms
+Loader arm cyl mounting point has 2x2in tub and small pin
+Teeth spacing on tooth bar
+9.5 in width of bobcat quick attach
+Collar in between two loader arm shafts
+
+Bolt underneath tensioner
+42in wide
+Cylinder lengths?
+
+Make new doc for CAD update, use this page
+
+## slide 9
+What is Kitty Log? It seems like entries with recent dates are referring to past as if it’s the future (eg. entries dated Nov. talk about things that will happen in Sept.) ?
+Watched some of the videos with the MicroTrac rolling out of the workshop a couple of weeks ago. Noticed that the RPMs of the engine drop a lot when hydraulics are activated to change direction. My car power steering pressure switch broke today and I learnt that “The power steering pressure switch feeds information about the demand on power steering to the engine control module.” How complex would be to have a feedback mechanism like this installed in the tractor? (Germán)
+I did some research a few weeks back after some internet and network discussion in the meeting related to the shop aid. I think the info on the wiki may be outdated, but if there hasn’t been recent research into available local ISP’s that would be good to do occasionally in case there is a competitive local provider to the expensive slow DSL that is currently limiting communications with the 0.5Mbps? Uploads. Considering OSE is a networking reliant organization it is critical to enabling more sharing of data and better quality communications. --Abe
+
+Questions/Comments

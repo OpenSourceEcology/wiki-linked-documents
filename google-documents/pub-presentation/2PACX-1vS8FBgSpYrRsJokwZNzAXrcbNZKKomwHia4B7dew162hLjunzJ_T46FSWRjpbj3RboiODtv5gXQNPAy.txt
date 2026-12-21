@@ -1,0 +1,279 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS8FBgSpYrRsJokwZNzAXrcbNZKKomwHia4B7dew162hLjunzJ_T46FSWRjpbj3RboiODtv5gXQNPAy/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_CNC_Torch_Table
+
+## slide 1
+Editor:  Marcin Jakubowski
+Contributors:  Oliver Schlüter, Lex Berezhny, Emmanouil Karamousadakis, Michel Dhoore
+
+CNC Torch Table v17.10 Build Instructions
+October 14, 2017
+
+## slide 2
+Working doc Oct
+Working doc - Ignition
+Working doc - August.
+
+## slide 3
+D3D CNC Torch Table Concept
+
+Double X axis
+
+Double Z axis
+
+Nema 17 motor + Belt Drive everywhere
+
+Uses 2-hose standard torch with 180 degree tip. Auto ignitor and gas control are automatic.
+
+1” rods
+
+Steel is inserted here
+
+¼”x2”x2” angle supports the 3D printed pieces
+
+Torch Handle Holder
+
+Y1 axis
+
+Y2 axis
+
+Carriage of Z mounts to carriage of X
+
+X
+
+Y
+
+Z
+
+Viewing direction
+
+Each y axis has a stepper motor on each side (4 stepper motors total drive the y axes)
+
+X1 axis
+
+X2 axis
+
+## slide 4
+D3D CNC Torch Table Concept
+
+Z axis
+
+5/16” Universal Axis
+
+## slide 5
+D3D CNC Torch Table Concept
+
++
+
+Torch is Mounted
+To Z Axis
+
+## slide 6
+Z Detail
+
+1” axis
+
+5/16”  axis
+
+## slide 7
+Use 3 Hose Torch
+
+Oxygen + Acetylene
+3rd hose is Cutting Oxygen
+Can cut to 7” thick steel
+
+## slide 8
+Universal Axis
+
+## slide 9
+
+
+## slide 10
+
+
+## slide 11
+Top View of Axes
+
+x=10’
+
+1” axis
+
+Adjustment for torch head spacing is here
+
+?
+
+X axis gets single belt
+
+Y1
+
+Y2
+
+X1
+
+X2
+
+5/16” axis
+
+y=5’
+
+## slide 12
+Modified Carriage for ¾” Steel NPT Pipe- See CAD for carriage
+
+Quarter section of 1” bushing fits in the plastic, and prevents the ¾” pipe from touching rest of carriage.
+
+Detail
+
+¾” NPT Pipe
+1.05” diameter
+
+1.1” diameter
+
+3D Printed Plastic
+
+¼” steeel has hole pattern for attaching to the motor and idler nut catcher
+
+Belt hole fits double pulley and we use 2 GT2, 6 mm widebelts
+
+Belt catcher hole can hold 2 belts
+
+## slide 13
+Carriage
+
++
+
++
+
+## slide 14
+Carriage + Motor: 3 Bolts Go Through Carriage into Nut atcher inside the Motor Piece
+
+Carriage
+
+Motor
+Piece
+
+Nut Catcher
+
+2-¾” Bolt
+
+## slide 15
+Gas System + Ignition
+
+RAMPS Controller for both motion and gas
+ 12V gas solenoid 1 - ½ A
+12v solenoid 2 - 1 A
+12v solenoid 3
+
+Cutting Oxygen
+
+Heating Oxygen
+
+Heating Acetylene
+
+Heating
+Shutoff
+
+Oxygen Lance
+
+Nichrome Ignitor - 20A
+
+120 AC
+
+12 VDC
+
+12 VDC
+
+12 VDC
+
+12 DC
+20A
+
+Hose Y Splitter
+
+## slide 16
+Electronics
+
+Hose Y Splitter
+
++
+
++
+
+## slide 17
+No drivers needed - we use an external driver
+
+## slide 18
+Torch Height Controller
+$150  Including Z axis for Capacitive Controller
+	See Wiki Page
+
+## slide 19
+
+
+## slide 20
+Cutting
+
+Cut 12 plates for the 6 carriages
+
+   [12] ¼”x6” flat
+
+?
+
+1
+
+Cutoff saw
+
+## slide 21
+Water Bed
+
+Clean off water bed
+
+2
+
+3
+
+Spray paint water bed
+
+## slide 22
+Drill Plates
+
+Use printed template for drilling
+
+4
+
+## slide 23
+Assemble Motor Pieces
+
+Use stepper motor + double pulley
+Line up pulley inside
+
+5
+
+## slide 24
+Assemble Carriages
+
+6
+
+## slide 25
+Assemble Carriages to Motor Pieces - to Make XY structure
+
+7
+
+Carriage piece
+
+motor
+
+Motor piece
+
+Nut Catcher
+
+Washer to get exact spacing if bolt isn’t the right length
+
+## slide 26
+Build Z Axis
+
+8
+
+## slide 27
+Build Wiring Harnesses and Test Them
+
+8

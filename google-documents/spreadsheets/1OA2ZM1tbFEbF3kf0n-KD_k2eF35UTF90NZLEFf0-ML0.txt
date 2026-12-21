@@ -1,0 +1,99 @@
+Title: D3D Pro - Kit Production Cheatsheet
+Source: https://docs.google.com/spreadsheets/d/1OA2ZM1tbFEbF3kf0n-KD_k2eF35UTF90NZLEFf0-ML0
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Production_Cheatsheet; https://wiki.opensourceecology.org/wiki/3D_Printer_Shipping_Followup; https://wiki.opensourceecology.org/wiki/D3D_Pro_v20.07_BOM; https://wiki.opensourceecology.org/wiki/D3D_Pro_v20.07_Production_Engineering
+
+## sheet: Cheatsheet
+			D3D Pro SHIPPING CHEAT SHEET						By/Date:
+	CUT		11 packs total	NOTES						NOTES
+	4.0	4	13" 8mm rod, smooth		1.0				HARDWARE AND TOOL BAG
+	6.0	6	17.5” 8 mm rod, smooth		1.0		27.0		m6x18 zinc plated socket screw
+	5.0	5	14” 8mm rod, can be any steel		1.0		12.0		m6x30 zinc plated socket screw
+	12.0	12	1/8"x1.5"x10" angle		1.0		1.0		m6x25 zinc plated socket screw
+	4.0	4	cut 4 strips, 1/16"x2"x7.5"		1.0		13.0		m6 zinc plated nut
+	2.0	2	pick steel plates, 1/8"& 1/16" by 8"		1.0		18.0		6mm x 10 mm set screws
+	1.0	1	Drill center of 1/16" plate, ¼” bit		1.0		15.0		m3x25 SS socket head screw
+	1.0	1	Weld on long-nut on the ⅛” plate		1.0		22.0		8 mm linear bearing
+	1.0	1	weld rest of heater box		1.0		15' 6"		GT2 belt, 6mm wide
+	1.0	1	Grind plates, angle, rods		1.0		5.0		GT2 pulley, 5mm bore, 6mm wide, 20 teeth, 2 set screws
+	19.0	19	paint frame members, 5 rods, box		1.0		10.0		m6x12x4 flanged bearing
+	1.0	1	14'4" belt	1-hardware bag	1.0		14'		nichrome
+	1.0	1	10' Fiberglass Sleeve	hardware bag	1.0		30.0		zip ties for wire management
+	1.0	1	cut 8”x8” PEI		1.0		10'		fiberglass sleeve
+	1.0	1	Double-sided adhesive, stick it on		1.0		32"		200C wire, 18 ga, with attached fence wire
+	1.0	1	14' 26 ga nichrome wire		1.0		1.0		SD card
+	1.0	1	Filament Sample	2-plastic bag	1.0				EXTRUDER (SEPARATE BAG INSIDE OF HARDWARE bag)
+	1.0	1	48" Split Wire Loom, ½"	plastic bag	1.0		2.0		0.4, 0.8 nozzles (1.0+ is already on heater block)
+	2.0	2	make 15 rod bundle 4+6+5 and pack	3-rods	1.0		1.0		608 ZZ skate bearing
+	3.0	3	make angle bundle and pack	4-angle	1.0		1.0		main aluminum heat sink
+	PICK				1.0		1.0		spring for extruder
+	1.0		RAMPS assembly + LCD + SD		1.0		1.0		mk7 drive gear
+	6.0		Stepper wires + Stepper motors		1.0		2.0		m3x30 cap head screw, heat sink
+	2.0		endstops		1.0		6.0		m3x18 cap head screw, idler + blower
+	1.0		Z probe		1.0		1.0		m3x8 cap head screw, main attachment of motor
+	1.0		GFCI + Plug + 5V plug + USB cable	plug up to nut	1.0		2.0		2.9x13mm self tapping screws for fan
+	1.0		SSR + Power Supply		1.0		1.0		fan heat sink
+	1.0		Heater Block assembly + extra thermistor		1.0		1.0		heater sock
+	1.0		Fan + blower assemblies		1.0		1.0		thin m6 nut
+	1.0		SSR signal + 5V signal + 24V power wires		1.0		1.0		thermal grease
+	TEST CONTROLLER: STEPS				1.0		PICK 3D PRINTED PARTS
+	1.0		[6] Stepper Motors to RAMPS.		1.0		4.0		Frame Corners, plain
+	2.0		[3] endstops (one is Z probe).		1.0		2.0		left hand corners
+	3.0		[3] extruder heater, blower, and SSR signal		1.0		2.0		right hand corners
+	4.0		[3] RAMPS Power Plug (3 wire sets)		1.0		2.0		Z axis base attachment
+	5.0		[2] thermistors		1.0		2.0		Z axis top attachment
+	6.0		LCD screen		1.0		5.0		One Piece Motor
+	7.0		Plug in 2 plugs into GFC and connect. Ready for power.		1.0		2.0		Bed Support Carriage
+	test		check fan, 2 temps. Bed heat, extruder heat, motors.		1.0		1.0		One Piece Carriage
+	test		Test blower. Extruder motor M302 S0. Set voltages.		1.0		1.0		Y1 New Carriage
+	PACK AFTER TEST				1.0		1.0		Y2 New Carriage
+	1.0		fill heat bed + pack with bed surface	5-heat bed	1.0		5.0		Carriage Closure
+	1.0		usb, plug assy, gfci, SSR	6-Power Bag	1.0		5.0		One Piece Idler
+	1.0		controller	7-controller	1.0		8.0		4 autopar / 2 end / 2 x hold
+	1.0		wires	8-wires	1.0		4.0		bedholder pieces
+	1.0		electronic components	9-components	1.0		1.0		1/4" spacer washer for bed
+	1.0		steppers	10-steppers	1.0		1.0		Control Panel
+	BOX, BAG, AND INCLUDE OSE LINUX WITH LOVE.				1.0		2.0		Wire Loom Clip
+	1.0		Extruder Idler		1.0		2.0		Spool Holders
+	5.0		Belt Cylinder		1.0		1.0		Extruder Main
+	5.0		Belt Clamp		1.0		1.0		Exturder Secondary
+## sheet: Packing List
+		D3D Pro SHIPPING CHEAT SHEET					By/Date:
+CUT		11 packs total	bundles
+4.0		13" 8mm rod, smooth					EXTRUDER (BAG INSIDE OF HARDWARE bag)
+6.0		17.5” 8 mm rod, smooth				2.0	0.4, 0.8 nozzles
+5.0		14” 8mm rod, can be any steel	1-rods			1.0	608 ZZ skate bearing
+12.0		1/8"x1.5"x10" angle	2-angle			1.0	main aluminum heat sink
+1.0		heater box with cover and insulation	3-heat bed			1.0	spring for extruder
+19.0		paint frame members, 5 rods, box				1.0	mk7 drive gear
+1.0		14'4" belt	4-hardware bag			2.0	m3x30 cap head screw, heat sink
+1.0		10' Fiberglass Sleeve	hardware bag			6.0	m3x18 cap head screw, idler + blower
+1.0		8”x8” PEI with double-sided adhesive				1.0	m3x8 cap head screw, main attach of motor
+1.0		14' 26 ga nichrome wire				2.0	2.9x13mm self tapping screws for fan
+1.0		Filament Sample	5-plastic bag			1.0	fan heat sink
+1.0		48" Split Wire Loom, ½"	plastic bag			1.0	heater sock
+PICK						1.0	thin m6 nut
+1.0		RAMPS assembly + LCD + SD	6-controller			1.0	thermal grease
+6.0		Stepper wires + Stepper motors	7-steppers			PICK 3D PRINTED PARTS
+2.0		endstops - M302 S0 + Set V				4.0	Frame Corners, plain
+1.0		Z probe				2.0	left hand corners
+1.0		GFCI + Plug + 5V plug + USB cable	8-Power Bag			2.0	right hand corners
+1.0		SSR + Power Supply				2.0	Z axis base attachment
+1.0		Heater Block assembly + extra thermistor				2.0	Z axis top attachment
+1.0		Fan + blower assemblies				5.0	One Piece Motor
+1.0		SSR signal + 5V signal + 24V power wires	9-wires + components			2.0	Bed Support Carriage
+HARDWARE AND TOOL BAG						1.0	One Piece Carriage
+27.0		m6x18 zinc plated socket screw	164 g			1.0	Y1 New Carriage
+12.0		m6x30 zinc plated socket screw	96 g			1.0	Y2 New Carriage
+1.0		m6x25 zinc plated socket screw	one			5.0	Carriage Closure
+13.0		m6 zinc plated nut	30 g			5.0	One Piece Idler
+18.0		6mm x 10 mm set screws	25 g			6.0	4 autoparallel / 2 endstop
+15.0		m3x25 SS socket head screw	22 g			4.0	bedholder pieces
+22.0		8 mm linear bearing				1.0	1/4" spacer washer for bed
+15' 6"		GT2 belt, 6mm wide				1.0	Control Panel
+5.0		GT2 pulley, 5mm bore, 6mm wide, 20 teeth, 2 set screws				2.0	Wire Loom Clip
+10.0		m6x12x4 flanged bearing				2.0	Spool Holders
+14'		nichrome			1.0	Extruder Main
+30.0		zip ties for wire management			1.0	Exturder Secondary
+10'		fiberglass sleeve		1.0	Extruder Idler
+32"		200C wire, 18 ga, with attached fence wire		5.0	Belt Cylinder
+BOX, BAG, AND INCLUDE OSE LINUX WITH LOVE.					5.0	Belt Clamp

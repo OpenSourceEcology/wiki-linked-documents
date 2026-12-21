@@ -1,0 +1,519 @@
+Title: D3D Universal Production Manual
+Source: https://docs.google.com/presentation/d/1l34r70OoiGgShX75qn6ervKlIvoOAaGkvHi6lDeqY18
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Cut_List; https://wiki.opensourceecology.org/wiki/D3D_Universal_Production_Manual
+
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck 
+
+
+
+
+Version:
+Date:
+D3D Universal 3D Printer Production Manual
+v1.0
+Jan 1, 2020
+Open Source Ecology Production Guide Series
+Need to remove
+White from xcf 
+file
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Table of contents
+Prelude: Notes on Using this Guide
+
+Introduction
+Bills  of Materials
+CAD
+Tools
+Cut List
+Detailed Procedure
+Quality Control Checklist 
+Production Time Data
+Packing List
+Completion Checklist
+Troubleshooting and Repair
+
+Appendix: Production Facility
+
+
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Chapter 5
+Chapter 6
+Chapter 7
+Chapter 8
+Chapter 9
+
+
+Notes On Using this Guide
+ABOUT: This manual -  the D3D Universal Production Guide - is part of a Production Series  for the  50 Global Village Construction Set machines. The intended audience is producers. If you want to see how to build the D3D Universal from a kit - as opposed to preparing the kit as in this manual - then see the D3D Universal Build Guide.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort in Distributive Enterprise. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. For other ways to get involved in OSE work, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org 
+
+TED Talk Lin
+
+The D3D Universal is an industrial education and production 3D printer.
+This manual focuses on distributed, collaborative, open source production. OSE trains and certifies producers to manufacture this machine either with Open Source Ecology, for Open  Source Ecology, or independently. 
+OSE can provide certification on 3 levels:
+Producer certification, under the OSE Brand
+Producer training and certification, not under the OSE brand, but with the possibility of producing for OSE as an independent contractor
+Producer certification for people who want to produce D3D Universal independent of OSE
+This guide provides training material that is included in OSE’s producer certification programs.
+If you’d like to get certified and produce these open source machines - we invite you to collaborate with us on continuing improvements.
+Introduction 
+This guide is for people who would
+Like to produce the D3D Universal in 
+A collaborative, flexible, open source microfactory.
+
+Link to Get Certified Page
+
+Introduction 
+Features
+
+
+Introduction 
+Diagram
+
+The D3D Universal is an industrial education and production 3D printer.
+With 
+
+Bill of Materials 
+Diagram
+
+Includes bulk and unit sourcing
+BOM Link
+Note: you can print out packing and production lists from here.
+
+CAD
+Full files available in FreeCAD
+
+Part libraries are complete. Producers need how to work with these FeeCAD files to produce documentation, modifications, and other assets.
+CAD Link
+
+Tools 
+Tools used to build
+
+Tools and jigs for effective production are listed here.
+
+5 mm hex key
+Philips head #2 bit
+4 mm flathead screwdriver
+Scissors
+Side cutters 
+Power from plug to power supply
+Power from power supply to RAMPS
+Power from RAMPS to fan
+Signal power to SSR signal
+5V power to Arduino
+SSR signal wire from RAMPS to SSR
+Blower wire from D9 to blower
+X stepper wire from RAMPS to stepper motor
+Y stepper wire from RAMPS to stepper motor
+Z stepper wire from RAMPS to stepper motor
+LCD Screen wires from RAMPS to screen
+Extruder thermistor wire from RAMPS to thermistor
+Z probe wire from RAMPS to Z probe
+Y endstop wire from RAMPS to endstop
+X endstop wire from RAMPS to endstop
+Heatbed power wires from plug to SSR/Heatbed
+Heater wire from D10 on RAMPS to heater
+Bed thermistor wire from RAMPS to bed thermistor
+Extruder stepper wire from RAMPS to stepper motor
+
+5. Cut List + Solder + Crimp (Universal)
+
+Cut
+Rods 
+[6] 12" long
+[1] 6” long - spool holder
+[1] Wood base - 2x12 lumber, 12.5” long 
+Wires (detail on next page)
+[1] Belt - one piece - 6.5’ long ([3] 2’2”)
+[11] Heat Shrink
+[30”] Split Wire Loom
+[28”] Black contact paper, 18” wide
+[8”x8”] Buildtak surface
+[12] pieces of ⅛” heatshrink
+[3] pieces of ¼” heatshrink
+
+
+Solder
+Tin:
+[3] Power cord ends
+[4] Ga 22 wires from plug into Power Supply
+Solder + heatshrink:
+[2] Blower extension
+[2] Fan extension
+[4] wires on 2 Endstops (solder + wrap)
+[3[ Z probe extension
+Ferrule Crimps
+[4] Ferrules on PS to RAMPS wire, 2 sides
+[2] Blower extension ends - grey ferrule
+[2] Fan ends - white ferrule
+
+
+1
+2
+3
+Blower
+Fan
+Tools and Supplies
+Thermal paste for heat break and under fan heat sink
+Soldering Iron
+Solder
+Wire strippers
+Heat shrink (for thermistor wires)
+Side cutters (zip wire cut)
+Scissors - cut off heat sock tip, belt
+Materials
+30” of split wire loom
+[4] 32” extension for fan + blower
+[1] zip tie - entering split loom
+
+5. Cut List + Solder + Crimp
+Diagram
+
+Cut
+Rods 
+[6] 12" long
+[1] 6” long - spool holder
+Wood -  12.5” from a 2x12 piece of lumber (11.25” wide)
+Wires (detail on next page)
+Belt - one piece of 
+[x] Heat Shrink
+[30”] Split Wire Loom
+[28”] Black contact paper
+[8”x8”] Buildtak surface
+
+
+Solder
+Tin:
+Power cord ends
+Ga 22 wires to Power Supply
+Blower extension wires
+SSR wires (2 sides)
+Solder:
+Plug connection - two wire ends
+Blower extension
+Endstops
+Z probe
+Ferrule Crimps
+2 wires - Ferrules on PS to RAMPS wire, 2 sides
+2 wires - MTA-100 on 5V power to D8
+2 wires - RAMPS to SSR
+2 wires - hybrid MTA 100 to crimp for 5V feed to SSR
+Blower extension ends - grey ferrule
+Fan ends
+
+
+1
+2
+3
+Blower
+Fan
+Tools and Supplies
+Thermal paste for heat break and under fan heat sink
+Soldering Iron
+Solder
+Wire strippers
+Heat shrink (for thermistor wires)
+Side cutters (zip wire cut)
+Scissors - cut off heat sock tip, belt
+Materials
+30” of split wire loom
+[4] 32” extension for fan + blower
+[1] zip tie - entering split loom
+
+5.1 Wire Cut List 
+Overall
+
+[1] Power Cord -- cut off end
+[6] wire leads on 2 endstops (cut off mid, trim outer)
+[3] sets of endstop wires
+Cut off white on on 2 long wires (or use 20 cm Dupont wires)
+Cut 1 short plug for Z probe
+[2] Power from plug to power supply, 6” long
+[2] Power from power supply to RAMPS - 10” long, 
+[4] Blower Extension from D9, Fan extension - 32” long. 
+Y endstop wire from RAMPS to endstop
+X endstop wire from RAMPS to endstop
+
+Not-Cut List: 
+5V USB cable power to Arduino
+[4] X, Y, Z, E  stepper wire from RAMPS to stepper motor
+LCD Screen wires from RAMPS to screen
+Extruder thermistor wire from RAMPS to thermistor
+Z probe wire from RAMPS to Z probe
+Heater wire from D10 on RAMPS to heater
+
+6. Production Instructions  
+Modules
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+There are 2 ways the machines are produced: as kits or as finished machines.
+Main difference is that the finished machine has additional quality control checkpoints, while the kit machine instructs the customer to perform the quality control.
+This manual shows the build of the Kit Machine
+
+Printed Parts
+See D3D Universal 3D Printed Parts Spreadsheet
+
+6. Production Instructions  
+Wiring
+
+GFCI Module - 1:10 hr for 11 GFCI (6.4)
+Cut-off power cord + open sleeve with x-acto knife
+Find out which matches each prong on the plug by testing for continuity 
+Tin the cutoff end of the ground wire
+Connect hot and neutral on the cable to hot and neutral on the GFCI outlet (it does not matter which is which). Connect the plug’s ground to the outlet’s ground.
+Plug Module - 1 hr for 12 plugs (5)
+Cut a 12” piece of 22 gauge CAT5 wire and pull the ripcord. Save the ground wire. 
+Fold the resulting wires in half and cut the bundle into two 6” halves. Pull out two wires (any color) and strip each end. Keep the remaining wires organized in a box.
+Tin the two wires and then connect them to the plug (as shown).
+Power Supply Wire to RAMPS - 45 minutes for 12 wire pairs (3.8)
+Cut a 10” piece of 22 gauge CAT5 wire and pull the ripcord. Save the ground wire.
+Pull out two wires - a hot and a cold color. Strip the ends. Then attach a red ferrule on one end and a white ferrule on the other.
+Height Sensor - 45 minutes for 6 height sensors (7.5)
+Remove label attached to cord and unscrew the nuts
+Open an end-stop baggie, put away the end-stop and get the wires. Cut 4” from the end with the black connector. Strip the exposed wires.
+Cut three 1” piece of ⅛” of heat-shrink and slide them onto the stripped wires.
+Cut one piece of ¼” heat-shrink and slide it onto height sensor cable.
+Solder the wires together as shown here (slide 5). Slide the ⅛” heat-shrink over the wires and heat it. Slide the ¼” heat-shrink over the 3 wires and shrink it.
+Fan + Blower Wire Extension - 1:35 hr for 6 fans + 6 blowers (8+8)
+Cut off ends of fan and blower and strip the wires
+Cut a 32” piece of 22 gauge CAT5 wire and pull the ripcord. Pull out two wires - a hot and a cold color. Strip both ends.
+Cut two 1” piece of ⅛” of heat-shrink and slide them onto the stripped wires.
+Solder the wires together (hot to hot, cold to cold). Slide the ⅛” heat-shrink over the wires and heat it. 
+Attach a white ferrule to each of the other ends of the fan wires. Do the same for the blower but using red ferrules.
+
+6. Production Instructions  
+Wiring (cont)
+
+Controller - 45 minutes for 6 controllers (7.5)
+Cut one leg of diode and lift up
+Install jumpers on locations shown.
+Install 4 stepper drivers in locations shown. Orientation matters. The dial faces away from the green power jack.
+Mount the shield on top of the arduino - with the shield's power jack on the same side as the arduino’s power jack. You may need to straighten some pins.
+End-Stops - 1:15 hr for 12 end-stops (6.3)
+Pull out two dupont wires - one in a hot color and one in a  cold color - and cut them in half. Strip the ends.
+Remove the switch from the end-stop by cutting off the middle pin at the top and the two edge pins at the bottom.
+Cut two 1” pieces of ⅛” heat-shrink and slide them on the wire.
+Wrap and solder one wire to the left pin and the other wire to the right pin. Slide the heat shrink over the connection and shrink it.  Slide a piece of ¼” heat shrink over the two wires and shrink it over the connection.
+Extruder Heat Sink - 2:53 for 21 heatsinks (8.2)
+Mark ½”x1” aluminum stock every 2”
+Cut the stock. 
+Smooth edges with grinder. 0:45 for 22 pieces
+Mark holes with hole marking jig 0:55 for 22 pieces
+Transfer punch holes
+Drill out with 5.2 mm drill bit on drill pressusing diesel cutting fluid
+Tap the nozzle hole with 6 mm tap with heavy duty 300 RPM drill
+Spring Steel - 0:13 for 11 squares (1.2)
+Cut with abrasive metal cutoff saw at 6” 0:05 for 11 pieces
+Grind edges to get rid of burrs. Burrs are very sharp, careful.
+
+55.6 minutes total part prep
+Not inc extruder + electronics test + pack
+4 hour realistic assembly + QC labor
+Extruder + elect test for workshops
+Elect test only for workshops
+$600 sales prince. 
+
+
+6.1 Build Instructions  
+General
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+See playlist from old version
+
+See LAIs 
+Study idler assembly
+Study assembly of carriage
+Study assembly of motor piece
+Study assembly of idler to rods. Nuts are needed inside for the Z axis, but not for the Extruder Axis.
+Study final assembly of one axis.
+
+6.3 Build Extruder
+From prepared pieces
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+Take material from wiki. Full detal at wiki - https://wiki.opensourceecology.org/wiki/D3D_Universal#Extruder_Build 
+Build the Heat Sink (see section 5.3.1)
+Clear out 3 mm holes on the main motor piece with a 3 mm drill: 2 for main piece, and 1 for idler
+Use a 2 mm drill to clear out the 2 forward holes on the side of the Main Extruder Piece. With 1.2 nozzle production engineering, these may be tight.
+Attach stepper motor with connector facing using upper right, 3x8 mm screw
+Clear out Idler with 3 mm bit, and its large hole with 6 mm bit
+
+Tools and Supplies
+Thermal paste for heat break and under fan heat sink
+2.5 mm hex key 
+2 mm hex key for MK7 set screw and heater cartridge screws
+1.5 mm hex key for thermistor set screw 
+Soldering Iron
+Solder
+Wire strippers
+Heat shrink (for thermistor wires)
+2 mm drill bit (cleaning out holes for threading
+6 mm drill bit - cleaning out large idler hole
+Thermal paste
+Pliers - tighten heat break and nut
+Side cutters (zip ties, wire cut)
+5 mm hex key  - attach extruder to axes
+Scissors - cut off heat sock tip
+Materials
+30” of split wire loom
+[4] 32” extention for fan + blower
+[4] 3x8 mm bolt - motor attach + side piece of extruder
+[3] 3x18 mm - idler + blower
+[1] zip tie - entering split loom
+
+6.3.1 Build Extruder Heat Sink
+See Fabrication Drawings
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+11.5 mm from the Stepper side 
+Green is stepper motor side
+11.5 mm
+15 mm
+Detailed Build:
+Cut 2” length from  6061 stock
+Mark 11.5 down and 15 right from corner for nozzle hole
+Mark 4 down, 5 over, and 31 more for the fan screws 
+Predrill with 3 mm bit for guide hole
+Drill with combo drill/tap on drill press
+Drill other holes with 5 mm bit
+Put this on the screw machine next time with auto lathe feed
+5 mm
+31 mm more
+4 mm down
+USE UPPER LEFT CORNER
+Of block as reference point for measuring
+Front holes:
+Top threaded hole:
+
+6.4 Test Control Panel
+Attach all wiring
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+Upload firmware using Arduino 1.6.8 with u8glib
+Attach Control Panel Components:
+Hotend Thermistor
+Heater
+Height Sensor
+Blower
+Fan
+4 stepper wires + motors
+2 endstops
+LCD screen
+Power to GFCI
+Power plug to power supply
+Power from power supply to Arduino
+Connect the Arduino to the 5V power supply USB cable
+Click reset on the GFCI and check that the screen turns on
+Observe that the fan turns on when power is plugged in
+Check that hotend temperature on LCD reflects the room temperature in C
+Turn on extruder heater with Control->Extruder, and observe it getting  hot to the touch immediately; turn it off as soon as you detect it getting hot
+Test 3 motors by going to Menu->Prepare->Home axes
+The proper sequence is
+Test Extruder motor by disabling cold extrusion in Cura with M302
+Turn on blower by printing any sample file, then going into Tune menu -> Print Cooling Fan -> 255
+
+
+6.5 Wire Everything Up
+From bent panel
+
+Base
+Bed 
+Z axis
+X axis
+Controller
+Extruder
+Wiring
+Attach extruder to Extruder Axis with one bolt
+Wind wires through split wire loom
+Attach bed first. Use wood screws.
+Attach Z axis to fit. Use screws.
+Attach Controller with 2 screws.
+Make wire connections
+Insert SD Card. 
+Print Box Cutter Holder or othe useful print.
+
+See playlist from old version
+
+See LAIs 
+
+9. Completion Checklist 
+From order to shipping
+
+Send out Thank You and Shipping Address Form - 3D Printer Orders
+Work from a Cut and Prep List for preliminary and heavy fabrication
+Pull parts according to Picking List, which optimizes the sequence
+Produce Main Kit
+Wiring
+Extruder
+Controller Test
+Print Out Packing List - Pack according to Packing List
+Ship
+Get feedback on assembly - Build Feedback Form
+Get feedback on usage after 1 year.

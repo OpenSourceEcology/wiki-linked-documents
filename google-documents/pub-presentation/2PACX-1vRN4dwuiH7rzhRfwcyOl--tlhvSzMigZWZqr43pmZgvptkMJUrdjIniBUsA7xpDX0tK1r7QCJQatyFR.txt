@@ -1,0 +1,121 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRN4dwuiH7rzhRfwcyOl--tlhvSzMigZWZqr43pmZgvptkMJUrdjIniBUsA7xpDX0tK1r7QCJQatyFR/pub
+Linked from: https://wiki.opensourceecology.org/wiki/March_2018
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue Mar 13, 2018
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. Marcin - OS Leadership Summit
+b. Marcin - Biodigester
+c. Jon - D3D
+d. Michael -
+e. Ruslan -
+f. Abe -
+2. Task Allocation
+a. Note taker
+b. Meeting Maintainer
+i. Embed meeting on Dev Team Log
+ii. Insert current Effort Graph
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 month
+v. Assign Roles and Introduce the meeting
+
+## slide 2
+http://opensourceecology.org/wiki/Biodigester#Build_Documentation
+
+Biodigester Work
+
+Got gas?
+
+Inlet
+
+FreeCAD
+
+## slide 3
+Enjoyed presenting on the Extreme Manufacturing Business Model
+Open source software is accepted, and now is the the norm in cloud,  Artificial Intelligence, and Machine Learning. Only a few years ago, Linux was struggling to compete with proprietary software
+But: open source hardware is not even on the radar anywhere
+Presentation
+
+Open Source Leadership Summit
+
+Got gas?
+
+Inlet
+
+FreeCAD
+
+## slide 4
+D3D OHIO - Takacs Log
+
+D3D parts ordered - waiting on 3d printer parts, home printer is over extruding and having multiple issues.
+Learning CAD layout - progress made on CAD drawing but need more work. About to the point where I “know my cuts”
+Current CAD drawing is focused on getting measurements, then I will render the PVC Frame
+
+## slide 5
+D3D-Printer-Workbench
+
+Install OSE piping workbench
+Install OSE 3D3 workbench
+
+$ mkdir ~/.FreeCAD/Mod $ cd ~/.FreeCAD/Mod $ git clone https://github.com/skaiser/D3D-Printer-Workbench.git
+$ git clone https://github.com/rkrenzler/ose-piping-workbench.git
+
+If you need a more recent D3D workbench, use
+$ git clone https://github.comkrenzer/D3D-Printer-Workbench.git
+
+Set dimensions, select pipe (drop-down list!), and select corners.
+Press OK.
+
+## slide 6
+Ruslan Log
+
+Currently I do a lot of programming and reading about programming. My goal is to add moving and rotation commands to pipes. This should make it easier to connect pipes and fittings. I exchanged some messages with developer of flamingo, I hope we can collaborate
+
+3D Printer status: I am still choosing between PVC-frame and T-Slot-profile frame. Costs 32.00 EUR (40 $)  /  51 EUR (63 $)
+Our system is not designed to mount into T-slop, but into regular bolt holes
+What are the advantages of particular PVC sizes?
+The larger the size - the stronger. We are determining if ¾” is good enough for the 8” print bed, and 1” for the 12” print bed
+What about environmental properties of PVC?
+They suck if you burn PVC, otherwise, it is fine. It can be recycled in 3D printing, there are PVC filaments.
+Reevaluate advantages of PVC frame
+Lowest entry barrier option based on cost and effort
+
+## slide 7
+PVC Macros OSE piping workbench
+
+Bug Report:
+¾” bushing
+⅜” bushing
+1½” to 1¼” bushing
+
+PVC Macros are obsolete -- use ose piping workbench instead
+From https://github.com/rkrenzler/ose-piping-workbench
+
+Installation on Linux
+$ mkdir ~/.FreeCAD/Mod $ cd ~/.FreeCAD/Mod $ git clone https://github.com/rkrenzler/ose-piping-workbench.git
+
+Solved!
+I confused inner and outer
+ dimension of the pipe
+
+I need this cool graphics in SVG format
+
+## slide 8
+Power Cube - Abe Log
+
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd
+
+http://opensourceecology.org/wiki/Power_Cube_v17.11
+
+## slide 9
+Michael Altfield Log
+
+osemain migration
+osemain post-migration varnish optimization
+mediawiki hardening & config cleanup
+failed cacti poc, successful munin install for great ootb time-based resource graphs
+ossec tuning & mediawiki rules

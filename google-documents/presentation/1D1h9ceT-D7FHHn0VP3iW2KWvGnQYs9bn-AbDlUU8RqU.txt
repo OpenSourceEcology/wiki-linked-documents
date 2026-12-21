@@ -1,0 +1,217 @@
+Title: OSE PLM presentation
+Source: https://docs.google.com/presentation/d/1D1h9ceT-D7FHHn0VP3iW2KWvGnQYs9bn-AbDlUU8RqU
+Linked from: https://wiki.opensourceecology.org/wiki/Home_made_PLM_project
+
+Open Source Ecology
+Product Data Management
+
+Expand the supply chain philosophy which deserves mostly profitability 
+
+Ultimate goal : 
+
+ Build a society where anyone can afford energy supply & industry self reliance with full respect to environment
+Our Open Source Ecology concept
+Environment
+Ecology
+Business
+market & economy
+Civilisation
+Society
+Sustainability
+Energy Self reliance
+
+Target is not to grow to earn more money
+
+But to identify 
+- Main Design centers
+- Main critical & unique suppliers
+- Strategy of deployment
+
+Design centers
+Critical Suppliers
+Operationnal Fablab
+
+Ose citizen
+Problem description : 
+OSE must anticipate complexity of  
+freigth & logistics impact on environment
+adjustment to international standard &  laws
+design change requests moderators
+after sales parts list, product integrity & consistency
+Every single OSE Citizen that may ask for kits delivery, design change requests and fablab ordering
+Our Open Source Ecology “integrated concept”
+Such intricate concept is requiring 
+ROBUST Product Lifecycle Management to monitor flexible but “unique” Parts List management as baseline
+Centralized unit(s) for Design, purchasing & logistics to organize, optimize and make things happening as planned with respect to OSE principles    
+2016
+
+Basic ITEM n° 1 : From design to Fablab
+Sector A
+Machine 1
+Machine 2
+….
+R&D
+Main Supply
+Lille
+Paris
+main steam generator 	ville 1
+Optical sensor			ville 2
+…. 
+Map of already equiped FabLab
+….Sector B
+a routing should clarify where a part ( final product / assembly part / sub component ) can go through the organisation… this standard is to basically identify the flow of a part
+
+A part that is used for several machines can undergo a design change but the impact of this change must be implemented with regards to other applicability. 
+Design moderator should take care of that
+besides, a Part Number must be unique and could not be used for different shapes,dimensions or specifications, a strict respect of Parts list codification should cope with that situation.
+
+Basic ITEM n° 2 : From design A to design B 
+Design Parts List
+Manufacturing  Parts List
+Time Scale
+Part A
+Part B
+Customers 
+In case of Part B is not interchangeable with Part A
+Past Model still in use… its components are either “carry over” or “all time built” ( ie no more produced ) 
+ECR should rigorously clarify interchangeability information and rule previous model strategy.
+As opensource citizen are making kaizen to simplify/correct/reduce cost and so on, a moderator should judge which Modification is worth implementing or not.
+This is a guarantee for after sales management 
+Part A
+Part B
+Part A
+Part B
+
+GVCS
+
+
+
+
+
+
+
+
+
+
+
+
+Machine A
+Module D
+Module C
+R&D
+R&D TEAM 1
+R&D TEAM 2
+FabLabs
+FabLab 5
+FabLab 6
+Supplier F3
+Supplier F4
+Supplier G3
+Supplier G4
+Numbers are world areas
+Letters are parts / modules
+
+Supplier F3 can provide part F in world area 3
+Supplier G4 can provide part G in world area 4
+
+Final product H
+Located in world area 1∩3∩5
+Designed by R&D team 1
+Raw material from supplier F3 and G3
+Product in FabLab 5
+Product H is machine A at time code t1
+World
+
+
+
+Area 1
+       Area 3
+       Area 5
+Machine B
+Module E
+Module C
+Theorical modelling of World OSE Product Data Management
+
+Key assumptions
+KEY ASSUMPTION A : More than a PDM
+
+1> Each machine has its own BOM in separate system because separate organization or legal entity
+		-> As a consequence Just forget the concept of common part usage !
+
+2> All the 50 BOM’s are registered in a common standardised format that will be applied by every future organization or legal entity that will join OSE concept either setup as warehouses in the same system.
+
+OSE design or invest in a kind of software tool that manage : organization, A&F, warehouses, BOM ( Still alive and Past Model BOM) , stocks & Inventory, order entry, Picking & Delivery from /to maintained list of operational Fablab, invoicing …. Kind of ERP according to how far OSE want to go in the control of whole concept management 
+
+ 
+
+ 
+			
+
+KEY ASSUMPTION B : Only a PDM ( Product Data Management ) 
+the Item codification rules are worldwide defined so that merge or extract are easily manageable by one or  another entity.
+
+OSE  just issue to citizen a maintained BOM ( Still alive and Past Model BOM) without considering stocks & sourcing of parts,  Fablab is just maintained as a updated lists in flat file…. Design tool with Advanced functionality may be enough but no support to citizen in kits procurement & no delivery control
+We can implement first assumption B & plan data structure to support assumption A just “in case of”
+
+Article structure definition 
+the best way to structure the BOM is to define a meaningfull article codification… for easier understanding of users ( as text description is not making sense to everybody…)
+
+ 
+3
+3DP stand for 3D Printer
+SOC stand for SOlar Concentrator
+….
+
+
+
+3 Digits to select for the final 
+product /machine
+D
+P
+-
+A
+X
+L
+separator
+3 digits to describe specifically 
+location or function
+1
+2
+3
+6 numeric incremental 
+
+4
+5
+6
+shape Wheel
+Left vs Rigth
+Software vs hardware
+technology 
+
+
+
+consistent with OSE design handbook 
+-
+separator
+defined by PDM system @ creation of an article 
+
+
+
+80 digits Parts description must be in upper case and should follow design handbook
+english description will  be used by default
+
+Rules for Part Number Change
+Minor Change								Rule proposal
+Before 				After 					From A to B, B to C and so on.
+SOC-ASB-000060		SOC-ASB-000060- A
+
+Major Change								+1 in last numerical digit
+Before 				After 					 11 first digit P/N no change
+SOC-ASB-000060		SOC-ASB-000061			
+
+1> Last numerical digit may be “0” in order to give flexibility for future design change : 9 changes  
+
+2> Indice change is not changing the Part Number itself.  It is still applicable & interchangeable with previous changes 
+
+
+Major change is related to Homologation, regulation, Fit Form & Function changes and minor change which are not interchangeable with previous parts

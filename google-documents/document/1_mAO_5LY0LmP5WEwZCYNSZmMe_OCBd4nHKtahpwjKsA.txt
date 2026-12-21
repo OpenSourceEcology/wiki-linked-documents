@@ -1,0 +1,25 @@
+Title: CNC Torch-Router Table Development Path
+Source: https://docs.google.com/document/d/1_mAO_5LY0LmP5WEwZCYNSZmMe_OCBd4nHKtahpwjKsA
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Torch-Router_Table_2_-_Status_and_Development_Path
+
+﻿CNC Torch Table Development Path
+
+
+1. Mechanical Development Frame Build        
+   1. Connect the oxyacetylene torch
+   2. Tractor loading from side
+   3. Manual turn-on of gas
+      1. Accuracy and precision of cut parts, overall: accuracy to within 1/16nth of an inch with oxy acetylene over 10 feet.   1/64th over 1 foot or so.
+      2. Accuracy of the xyz robot motion, torch head attached: 1/64th over the whole table.
+2. Add Lasersaur Controller
+   1. Condition of satisfaction: cutting semi-automatically with oxyacetylene
+3. Add z-height control
+   1. Make z height control an independent system
+4. Add automatic gas control for cutting
+   1. Simple on/off
+   2. Further iterations - full control of gas flow rates
+5. Future expansion:
+   1. Use 4”x4” tubing: 5’x10’ table, but scalable
+   2. Mount existing gantry on new frame
+   3. Use as a plasma torch table (requires rf shielding)
+   4. Universal tool holder (Acetylene torch, Plasma and Router)

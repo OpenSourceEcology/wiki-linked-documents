@@ -1,0 +1,211 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTxRUGC4bvqbKHv8qh67UpgXtVGhK2I1ux_NbVU1ZU50mZ0Vvk4QgBkLw6mfl0FGAvRCo2aYe5HnVC_/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v19.06; https://wiki.opensourceecology.org/wiki/D3D_v19.06/fr
+
+## slide 1
+D3D v19.06 Quality Control Checklist - Electrical
+
+Electrical - Connections and Power
+24V power to arduino is disconnected (diode is cut off)
+Capacitors for steppers are rated for 35V
+GFCI plug light turns on when connected to power
+GFCI shuts off when tested, and resets (turns back on) with the reset button
+Green light on power supply turns on when power is turned on
+Power out on Power Supply is 24V and 12V, respectively
+Power is 12 V on upper part of RAMPS plug, and and 24 V on bottom when connected to power supply.
+Power out of Voltage Stepdown is set to 5V +/- 0.3V
+Orange light on RAMPS blinks twice upon turn-on of main power
+Arduino is powered up when Power Supply is on - as seen by LED lights under the RAMPS board
+Thermistors are plugged in
+LCD Screen turns on, showing D3D v19.06 Ready.
+Thermistor readout on the LCD screen is between 10- 40 degrees C, and not 0 or higher than 40.
+6 stepper motor wires are plugged in
+When power is turned on, extruder cooling fan turns on automatically
+In LCD screen, turn on print cooling fan manually to test it
+Turn heat bed on for burnout at 178C Heat bed can be turned on under Control in LCD screen. Overshoot by 10C happens, then cycles around 178C without going more than 1 degree below 178.
+Power Supply is connected to 120V plug via small wires
+Heat Bed wires are connected to plug, and 120V exists across the outputs of the SSR (2 legs of the plug connect across the SSR)
+When USB cord is connected and code uploaded, LCD screen lights up with D3D v19.06 shown on the screen
+Moving X in positive direction works (+ on GUI)
+Homing X in Cura homes properly
+Moving Y in positive Direction works (+ on GUI)
+Homing Y in Cura homes properly
+Moving Z down(-) moves bed towards extruder
+Testing ft
+
+12V
+24V
+
++
+-
++
+-
+
+## slide 2
+D3D v19.06 Quality Control Data Sheet - Mechanical
+
+Mechanical Final Quality Control Checklist, Axes Build
+3D Printed Pieces:
+Idler bearing torque is at 5 in lb - ____________________
+Idler Rod bolts torque at 10 ft lb - _______________________
+Carriage bolts torque 5 ft lb - ______________________
+Motor Piece -  tightness of 3 mm bolts prior to final mounting of axes on frame (10 in lb)-  _______________ (Nm )or (in lb)
+Touch the 5 stepper motors to make sure they are attached firmly to the Motor Piece
+X axis connection to Y axes is tight on both sides
+Y axis connection to frame is tight at 4 places
+Z axis connection to frame is tight at 4 places
+Move each rod and make sure that it does not slide but  is clamped down between Idler and Motor Piece
+Move the x axis by hand to verify that it moves easily
+Move the  y axes to verify that it moves easily
+Move the z axes by hand to verify that it moves easily
+Pluck the belt to verify that it is tight
+Measure the belt tension by pinching 1 belt to other belt so that the tension T is 1 lb > T > 0.2 lb when the 2 belts touch
+Resulting value x axis: ________________________
+Resulting value y1 axis: ________________________
+Resulting value y2 axis: ________________________
+Resulting value z1 axis: ________________________
+Resulting value z2 axis: ________________________
+Move the X axis parallel mechanism to make sure the X rods slide in and out easily
+Lubricate the rods for all axes
+Move the X axis to verify the end stop triggers
+Move teh Y axis to verify the end stop triggers
+Move the bed up to make sure the bed reaches the nozzle
+Verify that Z probe tip is about 2 mm above the nozzle tip
+Verify that when you pull on a belt, a motor shaft spins
+
+## slide 3
+D3D v19.06 Quality Control Checklist - Electrical
+
+Electrical - Connections and Power
+24V power to arduino is disconnected (diode is cut off)
+Capacitors for steppers are rated for 35V
+GFCI plug light turns on when connected to power
+GFCI shuts off when tested, and resets (turns back on) with the reset button
+Green light on power supply turns on when power is turned on
+Power out on Power Supply is 24V and 12V, respectively
+Power is 12 V on upper part of RAMPS plug, and and 24 V on bottom when connected to power supply.
+Power out of Voltage Stepdown is set to 5V +/- 0.3V
+Orange light on RAMPS blinks twice upon turn-on of main power
+Arduino is powered up when Power Supply is on - as seen by LED lights under the RAMPS board
+Thermistors are plugged in
+LCD Screen turns on, showing D3D v19.06 Ready.
+Thermistor readout on the LCD screen is between 10- 40 degrees C, and not 0 or higher than 40.
+6 stepper motor wires are plugged in
+When power is turned on, extruder cooling fan turns on automatically
+In LCD screen, turn on print cooling fan manually to test it
+Turn heat bed on for burnout at 178C Heat bed can be turned on under Control in LCD screen. Overshoot by 10C happens, then cycles around 178C without going more than 1 degree below 178.
+Power Supply is connected to 120V plug via small wires
+Heat Bed wires are connected to plug, and 120V exists across the outputs of the SSR (2 legs of the plug connect across the SSR)
+When USB cord is connected and code uploaded, LCD screen lights up with D3D v19.06 shown on the screen
+Moving X in positive direction works (+ on GUI)
+Homing X in Cura homes properly
+Moving Y in positive Direction works (+ on GUI)
+Homing Y in Cura homes properly
+Moving Z down(-) moves bed towards extruder
+Testing ft
+
+12V
+24V
+
++
+-
++
+-
+
+## slide 4
+D3D v19.06 - Electrical Troubleshooting
+
+Axes do Not Move Correctly
+If motor just hums high pitch, check if microstepping jumpers are installed
+If motion is in the wrong direction Reverse stepper plugs
+If no motion but vibrating clicking occurs - Check for same order of plug wires - repin if necessary
+If no motion but vibrating clicking occurs - Check for proper connection of stepper plugs - they are tiny and may be connected on 2 or 3 pins only.
+If no motion but vibrating clicking occurs - it may also be a bad stepper driver or if driver is plugged in backwards. Replace stepper driver if needed.
+Verify that stepper shaft spins properly - mark it with a marker and observe smooth motion.
+Verify that set screw is tight if stepper shaft spins properly
+End Stops do Not Trigger
+Verify that the top 2 endstop connections are used on RAMPS on X and Y, with 3 wires of them on Z. Green is on top
+Verify that the signal wire (green) is under the lever joint of the end stop, not under the handle end.
+Bad RAMPS Board
+The way you know this is if the indicator LED (in upper left facing the Control Panel) does not blink twice upon turn-on
+Isolate the RAMPS with a RAMPS Test Jig
+LCD Does Not Work
+Lines Missing from LCD - could be a bad LCD, or screws tightened too hard causing a short.
+If LCD does not seem to work - test it with a working rig to verify. Replace if bad LCD.
+Test if it is cables by testing with an LCD Cable Jig
+Print Stops Mid-Job
+See Print Stops Midprint - the only electrical setting issue is possibility of over-current. Reduce current on stepper driver - 0.3V setting works.
+Power Supply Doesn’t Work
+If green light is not on, verify we have a 120V AC input by measuring the thin wires. Redo the plug if bad power connection
+Arduino Doesn’t Work
+Isolate Arduino, reupload code.
+If bootloader problem - see Fixing Arduino Bootloader Issue or reject the Arduino
+If it doesn’t work on a barrel jack, the Arduino may be ok, as we bypass the voltage regulator on D3D Pro v19.04 and later
+
+## slide 5
+Electrical Testing Jigs
+
+Full setup for Plug-and-Play Testing
+Have 3 setups :
+RAMPS with all connectors and components, so we can test questionable external components:
+LCD
+Thermistors
+Steppers
+Endstops
+Bare Arduino - for quick-connecting questionable RAMPS
+RAMPS with all connectors - but missing the power supplies
+Missing main power supply - for last-resort power supply testing
+Missing SSR - for last-resort SSR testing
+Missing Stepdown - for last resort Stepdown testing
+Connect a questionable component to this setup
+RAMPS Test Jig
+Bare Arduino for testing RAMPS
+Plug in RAMPS and observe if the RAMPS light blinks twice
+Then plug in:
+ 6 steppers as 3 blocks of 2 connectors (E,Y2), (X,Y1), (Z1,Z2)
+ themistor block (4 pins)
+D8-10 block - 6-header that plugs in all at once
+Power connector with power to stepdown
+Endstop Block (3 endstops + 5V power to Arduino)
+Stepper Motor Test Jig
+Consists of 6 good sets of stepper motors and cables
+Bare RAMPS with one stepper driver and cable for plugging in other Stepper Drivers or Other Motors for testing LCD screen - has working cables and LCD. Cables can be replaced with questionable cables to test cables in question.
+Good cables can be used with questionable screen to test screen.
+LCD Test Jig
+Bare RAMPS with working cables and LCD.
+Cables can be replaced with questionable cables to test cables in question.
+Good cables can be used with questionable screen to test screen.
+
+## slide 6
+D3D BOM Notes - Controller
+
+M6x18 screws
+
+M6x30 screws
+
+M6x18 screws
+
+SSR
+
+Power Supply
+
+GFCI
+
+RAMPS +
+Arduino
+
+Voltage Converter
+
+Plug
+
+## slide 7
+D3D BOM Notes - Controller
+
+12V at bottom (red-black-black-red from bottom)
+
+12V at top (alternating red-black from top)
+
+## slide 8
+Quality Control for Finished 3D Printers -  Preparation
+
+Measure the torque setting of cordless drill using a torque measuring lever and digital weight scale

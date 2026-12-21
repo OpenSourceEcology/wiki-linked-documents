@@ -1,0 +1,440 @@
+Title: Lyman Filament Extruder v6
+Source: https://docs.google.com/presentation/d/1kcEn6w5-6LOj8CaTewjwlmbjYgZwqZvZFs41FcPaXug
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_July; https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_June; https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_May; https://wiki.opensourceecology.org/wiki/Dixon_Log; https://wiki.opensourceecology.org/wiki/Lyman_Filament_Extruder; https://wiki.opensourceecology.org/wiki/Lyman_Filament_Extruder_Part_Library; https://wiki.opensourceecology.org/wiki/Roberto_Log
+
+Lyman Filament Extruder - Wiki Link
+Variable volt meter sets puller speed faster than extruder.
+Motor Relay DPDT runs the puller motor
+Temp set for 210 for ABS
+Fan cools filament out of extruder
+Winder motor simply turns on-off between two limit switches. Top switch turns winder motor off. Bottom switch turns winder motor on.
+On/off for puller
+ puller
+ winder
+ Gear motor drives rubber friction wheel against spool
+Rubber band +  pulley holds spool tight agains friction wheel
+Latex rubber pinch rollers feed filament
+
+System Modules Breakdown
+Spool Mechanism 
+Spooler Electronic PCBs + Power Supply 
+Extruder Barrel + Auger + Flange 
+Thermal Components
+Big Box Enclosure + Hopper
+Tension Mechanism (Rollers)
+Extruder Electronics 
+Roberto
+Ayo
+Abe
+Kassie
+Israel
+Dixon
+Will
+CREATE FULL CAD - see Roberto Log for final assembly example
+Look at the module ( see images & index list)
+Create a Presentation Doc with all part numbers like on the next page 
+Identify any single part (break down of module parts should spatial and make sense for the context of building them modular)
+Go into FreeCAD
+Download that part and convert into FreeCAD
+STL or STEP
+STEP - save as FreeCAD
+STL - redraw them
+Save the FreeCAD files on your Log
+Use a visual linked index
+Put a link to your file in the Master Index
+Simplify the part - 10-20k 
+See File simplification Doc
+Do that for every single part
+Create the entire module
+From each file - merge them into a final assembly
+
+
+July 11 Refined Process
+Breakdown into modules - 
+For each module - list the parts with arrows - the bulk structure
+Continue working on each module:
+Add a fasteners + small parts slide
+Add a wiring + electronics
+-> end up with ~2 slides for each module (14)
+Do the simplified CAD - think Placeholders
+Add links to VERY SPECIFIC PART ORDERING SOURCES
+Go back to Master Index - and fill in any missing parts
+For the Part Library - verify all the parts are there
+Both visual diagram and Part Library have the same links	
+Visual diagrams are used as “sensemaking documents”
+The final CAD assemblies are our Source for doing any further work on this 
+
+Process
+Take your module picture and copy to a new slide below
+Arrow + number so you cover all the parts - keep people on track
+For every part - you need a CAD file
+Except wires - link to part ordering
+Lookup supplier links to parts in BOM or Master Index (extruder) (spooler) to extract the dimension
+
+1
+2
+3
+4 wire
+5
+6
+7
+8 A 3D printed piece
+9
+10
+
+Extruder Electronics Module Visual Index
+1 PSU
+4 PID
+2 SSR
+5 Switches
+3 VRM
+6 Gear Motor
+Moved
+
+Extruder Electronics Module Visual Index of Wire
+1 Spade Wire Connectors 
+(for 22ga wire)
+2 AC Hot In (Black)
+4 AC Ground (Green)
+3 AC Neutral In (White)
+5 AC Hot to PSU
+6 AC Neutral to PSU
+7 24V+ from PSU
+8 GND from PSU
+10 6xScrews #2 ½”
+
+11 Case TR - STL
+12 H Hopper - STL
+1 Case TL - STL
+2 Knob - STL
+10 Case BR - STL
+8 Corner Panel + Hole - STL
+7 Bottom Panel - STL 
+6 Front Panel - STL
+5 Fan Bracket - STL
+9 Side Panel - STL
+2. Big Box Enclosure + Hopper
+Roberto Log
+3 Case BL - STL
+4 Corner Panel - STL
+After opening an STL file, I use the tool: "Create shape from mesh..." and "Refine shape", both in Part Wb.  For measure the circles I use the "Measure distance" tool in Tools menu, because I can't create circular dimensions in the Drawing Dimensioning Wb with the shapes I get from the STLs. To create shortcuts: Tools menu -> Customize -> Keyboard. To take the measurements it is very useful to change Draw style to Points or Wireframe in View menu. Finally used Part Library file links.
+
+2. 1 Fasteners + small parts
+4x Brass Heat Inserts - Buy (For Extruder Case)
+6x #2 x3/4” Screws - Buy (4)Hopper-Extruder case + (2)Hopper-tube
+
+8x M4x12mm SHCS - Buy (4)Extruder Case + 
+(4)Fan Bracket-Fan
+
+1x Shipping Tube - Buy 
+3”x10.24”
+
+6x M4-Washer - Buy
+
+1x Fan - Buy
+
+
+3. Extruder Barrel + Auger + Flange 
+6 Nipple - Buy
+1 Flange - Buy
+
+8 MDF Block - STL (keep in mind this STL is the template for drilling)
+
+2 Auger Bit - Buy
+
+
+4 Coupler - STL
+
+
+3 Extruder Motor - Buy
+
+
+5 Bronze Bushing - Buy
+
+7 Extruder Case - STL
+Coupler black iron
+
+3. 1. Fasteners + small parts
+1x Thrust Bearing half inch - Buy
+5x Stainless Steel Washers ½” - Buy
+M4x40mm socket head cap screws (4), Phenolic Washers M4 (4), M4 Washers (8), M4 nuts (4)
+M5 x 16mm socket head cap screws (4)
+M5 Washers (4)
+		
+M4 bolts 12mm, M4 Washers (Already counted on slide 8)
+
+Phenolic Washers 
+(4)
+M4 nuts (4)
+M4 washers (8) 
+M4 x 40mm socket head cap screws (4)
+				
+			
+		
+
+M5 x 16mm socket head cap screws (4)
+M5 Washers (4)
+				
+			
+		
+
+
+4 Thermal Components
+2 Brass Plug - Buy
+
+1 Heat Band - Buy
+
+3 Coupler Black Iron - Buy
+
+4 Thermocouple - Buy
+
+5 Welding Blanket- Buy
+
+
+5. Spooler Electronic PCBs + Power Supply
+12V power supply
+LTX Voltage Regulator
+Gearmotor 100RPM
+LTX Voltage Regulator
+Plastic Cover
+Toggle Switch
+Wire connectors
+Gear Motor xx RPM
+File:Voltage regulator module.FCStd
+
+6. Tension Mechanism (Rollers)
+1 Roller Bracket
+2 Motor Bracket
+
+1 4x Bearings
+
+7. Spool Mechanism
+1 Spool motor side
+2 Stand side 0
+4 Stand motor side
+3 Spool side 0
+5 top pulley
+5 bottom pulley
+
+
+Extruder Diagram + Visual BOM
+3x 15A 120V switches
+PID (switches SSR to vary heat band)
+SSR 25A (controls heat band)
+24V 15A 360W PSU
+40mm Fan 12V
+Power Cord
+Heat Band 1” 120VAC 1.25A 150W
+Gear Motor 60ZY105‐2430/563XJ168G
+24V 2.2A Nom. 10.8A stall = 260W Max Stall torque exceeds gear rating should be fused
+Electrical Tape
+4x M5 Bolts 16mm
+4x M5 Washers
+2x Screws #2 x ½”
+VRM (module option for motor speed control with pot) Only rated for 1.5A ?!
+Wire Connectors x 10
+
+Links embedded in images and text
+
+Extruder VBOM
+Brass Plug ½” NPT Hollow Core [Note: have not found documentation on boring this. Assuming hole size relative to desired filament diameter. Ease of swapping multiple bore sizes also desirable .]
+Coupler black iron 1/2”
+McM-C 4513K63
+Nipple Black Iron McM-C 44615K144 [Note: I think the 1/16” holes drilled in this are for air release.]
+Kapton Tape ½” ebay amazon
+
+Wire 22 ga (6 ft x 24 workshop students = 150ft +/- errors ) Amazon or CAT5
+Brass Plastic Heat Inserts 3mm
+McM-C 94180A351 https://www.mcmaster.com/#brass-inserts/=17logyc
+Thermocouple Type K
+ABS Solvent Cement
+Links embedded in images and text
+
+Extruder VBOM
+M4 Made from sheet 
+McM-C 91225A112 or  thin premade washers hot end ~210C / 410F
+Black Iron Flange ½” [Note: extra holes accommodate smaller M4 bolts. Other parts or redesign could eliminate the need for drilling these.]
+ 
+Auger Bit ⅝ x 17”
+M4 Washers
+Washers  1/2"
+Thrust Bearing ½”
+McM-C 2796T13
+5/8" ID Bronze Bushing
+McM-C 2938T18
+4x M4 x 40mm Bolts
+Welding Blanket piece FIber glass cloth roll ebay amazon
+Phenolic Insulator Block
+McM-C 8710K216 or more likely 8557K13 or bigger for bulk for DIY ⅛” thick Phenolic Washers
+8x Screws #2 x 3/4"
+Shipping Tube 3" ID x 12"
+MDF block (not listed in Lyman BOM)
+4x M4 Nuts
+6x M4 x 12mm Bolts (fan mounting options and drive assembly)
+Links embedded in images and text
+
+Filament Winder VBOM
+½ x 16 x 10” MDF for mounting system to Menards
+12V 5A PSU amazon amazon2
+VOLTAGE REGULATOR 12V ebay
+GEARMOTOR 30 RPM 12V MJPA 32204 MD
+GEARMOTOR 100 RPM 12V MJPA 32206 MD
+Limit Switches w/ wire ADAFRUIT 820
+ON/OFF Switch 110V amazon
+WOOD DOWEL BIRCH ⅜” x12” amazon
+Electrical Wire 22 ga amazon
+WIRE CONNECTORS (see extruder slide 2)
+Rubber Bands amazon
+
+LATEX RUBBER TUBE ebay
+RELAY DPDT 12V AZATRAX LARY-DC
+Considering low power use on extruder PSU it would be nice to add a power port (CAT5) to eliminate the need for another PSU for the winder, but a 24V motors are probably odd for the winder.
+
+Filament Winder VBOM
+M3 SHCS 8mm Fastenal 11103296 this must be line 13 duplicate
+via process of elimination
+M3 WASHER Fastenal
+M4 WASHER Fastenal 1140353
+M4 SHCS 65mm fastenal MS2530065A20000
+M4 SHCS 50mm Fastenal 11103319
+M4 NLOCK NUT 4mm 40147 position?? must go with M4 bolt? amazon
+M4 SHCS 30mm Fastenal 11103315
+M4 BRASS HEAT INSERT 3mm McM-C 94180A331
+BEARINGS 4x13x5mm VXB 
+
+Filament Winder VBOM
+14x SCREW #6 5/8”
+3x Cord Clamp
+4x SCREW #4 ½”
+
+
+Next Steps
+CAD
+Ask Hugh Lyman about existing CAD
+Fill in missing pieces - Dixon
+McMasterCarr
+Cad up from scratch whatever is missing
+Filament Extruder Part library
+Based on  D3D Part Library
+Do a Master Index which is BOM + links to CAD + simplfied 
+Do a Gallery
+Compile CAD for various off-shelf components - fram scratch
+Start STL files - we can start combining them - 
+redraw with Sketcher
+Import STEP (McMaster)
+Create entire assemblies
+People: 
+Dixon - set Filament Extruder Part Library + create entries for all remaining parts
+Extruder
+Jozef - Winder
+Kassie - Spooler
+Abe - vBOM - winder/spooler; feed part links to Master Index
+Build Procedure
+Select single path
+Detail out missing pieces
+Make any adaptations
+Verify BOM against vBOM
+Good for Extruder
+Working on Winder
+Priority Order
+Dixon - placeholders for every part
+Upload new files with LFX prefix “LFX_xxxxx.jpg LFX_xxxxx.fcstd” Then LFS_xxxxx.* for the Spooler
+Abe - Clear up Wiki Page - with clear distinction between BOM & Master Part Index & Master Assembly Index.
+Kassie - tracking down CAD files . File simplification.
+
+
+
+Filament Maker
+
+CAD File
+Reconcile CAD File with Master Index
+Reconcile some 2-piece prints with Part Libary
+Label all parts from CAD
+Logic out if we missed anything
+Put all sourcing links and part links into the Master Index
+
+
+
+
+
+Final Check List for CAD
+
+
+
+
+
+
+
+
+
+
+
+
+Final Check List for BOM
+
+
+
+
+
+
+
+
+
+
+
+
+Spooler BOM + CAD
+Kassie’s Assignment:
+
+Start with BOM from CONSTRUCTION_MAUAL_SW_V3.pdf  - convert it into a Google Spreadsheet for editability - embedded on Lyman Filament Extruder wiki page
+Draw up explicit parts. File for each part. Or download from internet.
+For McMaster - STEP file format - imports right into FreeCAD
+Upload CAD files corresponding to BOM spreadsheet - to [[Kassie Log]]
+Link to the files in the spreadsheet
+
+Filament Maker - File + Master Index
+
+14
+15
+16
+22
+24
+25
+27
+26
+28
+29a, 29b
+30
+2
+31
+57
+1
+4
+3
+37, 38
+34
+36
+33
+13 
+
+Filament Maker - File + Master Index
+
+Video to how these go together
+
+Filament Maker - File + Master Index
+
+17
+18
+20
+21
+23
+31
+32
+5
+56
+
+58
+14
+56
+15
+16

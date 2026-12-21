@@ -1,0 +1,133 @@
+Title: CNC Circuit Mill
+Source: https://spreadsheets.google.com/ccc?key=0AlpsBarfpPkzdFk5aDY3dHM0eEhfZHNkWVppdV9EelE
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Circuit_Mill_Prototype_I; https://wiki.opensourceecology.org/wiki/CNCCMV1
+
+## sheet: Sheet1
+	Name	Quantity	Unit Cost	Total Cost	Source	Code	Hyperlink	Notes
+				0
+	Tools			0
+				0
+	Vise	1.0		0
+	Bandsaw	1.0
+				0
+	Drill Press with 1/2" Chuck	1.0		0
+				0
+	Clamp	1.0		0
+				0
+	Metal File	1.0		0
+				0
+	Endmill	1.0		0
+				0
+	Micrograin carbide, 2mm mill dia, 2 Flute, 3mm shank dia, 38mm Lg	1.0	10.93	10.93	mcmaster.com	8940A23
+				0
+	Drill Bits			0
+				0
+	2.3mm, Cobalt Steel, 53mm Lg, 22.4 cut Lg, 135deg	1.0	2.41	2.41	mcmaster.com	29355A39
+	2.5mm, Cobalt Steel, 57mm Lg, 25mm cut Lg, 135deg	1.0	2.21	2.21	mcmaster.com	29355A44
+	3mm, Cobalt Steel, 61mm Lg, 27mm cut Lg, 135deg	1.0	2.9	2.9	mcmaster.com	29355A51
+	5mm, Cobalt Steel, 86mm Lg, 42mm cut Lg, 135deg	1.0	4.01	4.01	mcmaster.com	29355A77
+	10mm, Cobalt Steel, 133mm Lg, 67mm cut Lg, 135deg	1.0	12.7	12.7	mcmaster.com	29355A158
+	12mm, Cobalt Steel, 151mm Lg, 77mm cut Lg, 135 deg	1.0	18.06	18.06	mcmaster.com	29355A167
+	1/2"	1.0
+	18mm, High Speed Steel, Black Oxide Coat, 6" Lg, 2.1" cut Lg, 118deg, 0.5" shank dia	1.0	28.28	28.28	mcmaster.com	3091A39
+				0
+	Hex Keys			0
+	M3, Alloy Steel, Black Oxide Finish, High Torque, 3 15/16" Lg	1.0	0.34	0.34	mcmaster.com	71285A173
+				0
+	Taps			0
+				0
+	M6x1, Taper, D3 pd limit, 2 1/2" Lg, 1" Tap Lg, 4 Flute	1.0	12.76	12.76	mcmaster.com	26015A164
+				0
+	Materials			0
+				0
+	Structural Metal			0
+				0
+	0.125" x 1.5" x 1.5" x 10' Steel Angle	2.0	7.4	14.8
+	0.125" x 1.5" x 10' Steel Flat Bar	1.0	14.4	14.4
+	0.125" x 1.5" x 1.5" x 8' 6061 Aluminum Alloy Angle	1.0	28.45	28.45	mcmaster.com	8982K23
+				0
+	Leadscrew			0
+				0
+	Ultra-Smooth Threaded Rods 1/4"-20 Size, 2:1 Speed Ratio, 1/10" Travel/Turn	1.0	145.84	145.84	mcmaster.com	6350K128
+	1/4"-20 Size, 10 Tpi, Wear-Compensating Nut for Ultra-Smooth Threaded Rods	3.0	29.0	87	mcmaster.com	6350K204
+				0
+	Shafts			0
+				0
+				0
+	15mm OD, 6ft Lg, 6061 Aluminum Alloy	1.0	15.45	15.45	mcmaster.com	4634T19
+	25mm OD, 6ft Lg, 6061 Aluminum Alloy	1.0	43.01	43.01	mcmaster.com	4634T23
+	5mm dia, 200mm lg, 316 Stainless Steel	1.0	15.25	15.25	mcmaster.com	1265K44
+	12mm dia, 400mm lg, Precision SS	4.0	21.57	86.28	mcmaster.com	6459K24		400 Series Stainless Steel, C52-56 Rockwell Hardness, Beveled Ends
+	12mm dia, 200mm lg, Precision SS	2.0	10.82	21.64	mcmaster.com	6459K23		400 Series Stainless Steel, C52-56 Rockwell Hardness, Beveled Ends
+				0
+	Bearings			0
+				0
+	Flanged Sleeve			0
+				0
+	Bronze, 12mm ID, 18mm OD, 8mm Lg, Flange 24mm OD 3mm Thick	12.0	4.34	52.08	mcmaster.com	5448T14
+				0
+	Ball			0
+				0
+	Flanged, Double Shielded, 5mm ID, 10mm OD, 11.6mm flange OD, 0.8mm flange thk, 4mm wd, stainless steel	2.0	7.38	14.76	mcmaster.com	7804K136
+				0
+	Fasteners			0
+				0
+	Screws			0
+				0
+	M2.5x0.45, 316 Stainless Steel, Philips Pan, 6mm Lg, 100 pack	1.0	5.57	5.57	mcmaster.com	90116A110
+	M3x0.5, 10mm, 316 Stainless Steel, Hex Cap, 50 pack	1.0	11.18		mcmaster.com	93635A106
+	M5x0.8, 316 Stainless Steel, Hex Cap, 16mm Lg, 50 pack	2.0	11.88	23.76	mcmaster.com	93635A164
+				0
+	Nuts			0
+				0
+	M5x0.8, 8mm Wd, 4mm Ht, 316 Stainless Steel, 50 pack	2.0	4.12	8.24	mcmaster.com	94150A340
+				0
+	Washers			0
+				0
+	5.3mm ID, 10mm OD, 0.9-1.1mm Thk, 100 pack, 316 Stainless Steel	2.0	4.62	9.24	mcmaster.com	90965A160
+	5.3mm ID, 15mm OD, 1-1.4mm Thk, 50 pack, 316 Stainless Steel	1.0	10.0	10.0	mcmaster.com	95211A150
+				0
+	Set Screws			0
+				0
+	M6x1, 8mm, Cup End, 25 pack, 316 SS	1.0	7.23	7.23	mcmaster.com	92029A252
+				0
+	697.6			0
+				0
+	Electronics			0
+				0
+	Arduino Uno V3 Microcontroller	1.0	29.95	29.95	adafruit.com	50.0
+	A4988 Stepper Motor Driver Carrier	3.0	12.95	38.85	pololu.com	1182.0
+	Breadboard, 170 point, 47mm x 35mm	4.0	2.95	11.8	pololu.com	1490.0
+	Variable Power Supply	1.0	300.0	300	circuitspecialists.com		http://www.circuitspecialists.com/bench-power-supply-csi3020x.html
+				0
+	Connectors			0
+				0
+	2.54mm Breakaway Male Header, Straight, 40 strip	2.0	0.99	1.98	pololu.com	965.0
+	2.54mm Breakaway Female Header, 1x4 pin	3.0	0.195	0.585	pololu.com	1014.0
+				0
+	Wires			0
+				0
+	Red, 22AWG, 25ft Lg, Solid Core, Spool	1.0	2.5	2.5	adafruit.com	288.0
+	Black, 22AWG, 25ft Lg, Solid Core, Spool	1.0	2.5	2.5	adafruit.com	290.0
+	3-prong Extension Cord	1.0	16.0	16.0
+				0
+	Motors			0
+				0
+	Nema 17 stepper motor	3.0	10.95	32.85	circuitspecialists.com		http://www.circuitspecialists.com/nema_17_stepper_motor_42bygh4807.html
+				0
+	DC motor	1.0	2.95	2.95	jameco.com	232101.0
+				0
+	1137.565			0
+				0
+				0
+				0
+				0
+				0
+				0
+				0
+				0
+				0
+				0
+				0
+				0
+				0

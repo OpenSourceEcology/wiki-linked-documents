@@ -1,0 +1,865 @@
+Title: Hydronic Stove - 2016
+Source: https://docs.google.com/presentation/d/18XhQcyz91au33JVpSKAYFRB9KB8i-LeKYCylQsdbJeo
+Linked from: https://wiki.opensourceecology.org/wiki/Fireproof_Insulation; https://wiki.opensourceecology.org/wiki/Open_Source_Hydronic_Stove
+
+Open Source Hydronic Wood Stove
+Marcin Jakubowski, OSE
+Jan 2, 2017
+
+Building upon Hydronic Stove 2015 
+Table of Contents
+Requirements
+Design
+Weight Calculations
+Pellet Burner Modularity
+FreeCAD
+BOM
+Fab Cheatsheets
+Fab Procedure (in Fab Cheatsheets doc)
+Fab Data Collection
+Hydronic Control Panel
+Chimney
+
+
+Chimney
+Ceiling Thimble
+Class A Chimney Pipe
+
+Requirements
+100% Open Source Design
+Proprietary off-shelf components (pumps, gauges, and fittings) to be open-sourced once production revenue generates further resources
+Intented to become a marketable product, focusing on extreme manufacturing distributed manufacturing in open source microfactories
+Integrates an in-line thermoelectric-generator
+Integrated with open source hydronic control panel
+Allows for pellet or wood fuel
+Pellet fuel component uses pellet feed system as in standard consumer pellet stoves (small auger)	
+Wood fuel operation is achieved by removing pellet burn module and replacing with blower only
+Modular design: separate ash, combustion, and heat exchanger modules
+Pellet burner is replaced with blower module
+Lined with CEBs for added heat retention inside and on top of stove
+Direct placement on the ground (for placement on CEB floor)
+Integrated with hot water tank for winter hot water
+Fire chamber is 2’x2’x3’
+Modular door
+2”x2” angle frame with ⅛” steel sides, welded construction
+Creosote chimney fire proof 
+
+Structure: Ash Chamber
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Heat Exchanger
+Cut List:
+[12] 3’ angle
+Expanded
+Metal Mesh
+34”x22”
+¼”x2”x20” flat spans front + back, but no bottom
+¼”x2”x2” angle
+Flush face
+6”
+1
+3
+2
+4
+5
+6
+7
+8
+Back is ⅛”x6”x24”
+¼”x2”x2” 
+Angle
+35” long
+Ash Tray
+(placeholder)
+Sides: ¼”x6” 
+U-channel, 36” long
+9
+
+BOM 
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Heat Exchanger
+ITEMIZED - ASH CHAMBER
+[2] ¼”x6” U-channel, 36” long
+[1] ⅛”x6” flat, 24” long
+[1] 22”x34” expanded metal mesh
+[1] ¼”x2”x2” Angle, 35” long
+[2] ¼”x2”x2” Angle, 20” long
+[2] ¼”x2” flat, 20” long
+ASH TRAY 
+[1] ⅛”x2” flat, 23” long
+[2]  ⅛”x2” flat, 35” long
+[1] ⅛”x6” flat, 24” long
+[1] ⅛”x23”x35”
+BODY
+[2] ⅛”x6” flat, 36” long
+[2] ⅛”x2” flat, 36” long
+[4] ¼”x2” flat, 18” long
+[1] ⅛”x2’x2’ (or 12” strips)
+[2] ⅛”x12” flat, 36” long
+[4] ¼”x3”x3” angle, 36” long
+HEAT EXCHANGER
+[2] ¼”x6” U-channel, 36” long
+[2] ⅛”x6” flat, 2’ long
+[2] ⅛”x12 flat, 36” long
+[2] ⅛”x1” angle, 30” long
+[3] ⅛”x1” angle, 8” long
+[2] ⅛”x12 flat, 32” long
+[2] ¼”x2” flat, 20” long
+[2] ¼”x2” flat, 36” long
+1” DOM, ¾” long
+1” shaft, 2” long
+[1] ½” rebar, 4.5’ long
+[1] ⅛”x1” angle, 18” long
+DOOR
+[1] 6” grain spouting, 8” long
+[1] 1/4”x2” flat, 14” long
+[1] heavy duty hinge, 12” long
+[6] ¼”x2” flat, 15-¼” long
+[2] ¼”x2” flat, 16” long
+[2] ¼”x2”x2” angle, 16” long
+[4] ⅛”x1” angle, 14.5” long with 45 deg angle
+COMBINED
+ASH CHAMBER
+[1] ¼”x6” U-channel, 72” long
+[1] ⅛”x6” flat, 24” long
+[1] expanded metal mesh, 22”x34”
+[1] ¼”x2”x2” Angle, 78” long
+[1] ¼”x2” flat, 44” long 
+
+ASH TRAY
+[1] ⅛”x2” flat, 93” loong
+[1] ⅛”x6” flat, 24” long
+[1] ⅛”x12” flat, 70” long
+
+BODY
+[1] ⅛”x6” flat, 72” long
+[1] ⅛”x2” flat, 72” long
+[1] ¼”x2” flat, 72” long
+[1] ⅛”x12” flat, 7’ long
+[1] ¼”x3”x3” angle, 12’ long
+HEAT EXCHANGER
+
+[1] ¼”x6” U-channel, 72” long
+[1] ⅛”x6” flat, 4’ long
+[1] ⅛”x12 flat, 136” long
+[1] ⅛”x1” angle, 106” long
+[1] ¼”x2” flat, 112” long
+1” DOM, ¾” long
+1” shaft, 2” long
+[1] ½” rebar, 4.5’ long
+
+
+DOOR
+[1] 6” grain spouting, 8” long
+[1] ¼”x2” flat, 142” long
+[1] ¼”x2”x2” angle, 32” long
+[1] ⅛”x1” angle, 58”
+
+
+
+SUMMED
+
+FLATS
+[1] ⅛”x2” flat, 165” long  - 20’
+[1] ⅛”x6” flat, 180” long  - 20’
+[1] ⅛”x12” flat, 290” long  - 30’
+[1] ¼”x2” flat, 370” long  - 40’
+
+U CHANNEL
+[1] ¼”x6” U-channel, 144” long - 12’
+
+ANGLE
+[1] ¼”x2”x2” Angle, 110” long  - 10’
+[1] ¼”x3”x3” angle, 12’ long - 20’
+[1] ⅛”x1” angle, 164” long - 20’
+
+OTHER
+1” DOM, ¾” long
+1” shaft, 2” long
+[1] ½” rebar, 4’2” long
+[1] 6” grain spouting, 8” long
+[1] expanded metal mesh, 22”x34”
+
+
+
+
+NOTE: see Cut List in Fab Cheatsheets for actual metal used
+
+Structure: Ash Tray
+Front face
+⅛”x6”x24” steel plate
+
+Sides - 35” long
+¼”x2” flat
+Base (⅛”x23”x35”)
+Back
+⅛”x2”x23”
+Ash Chamber
+Angle shown for referencing Ash Tray to Ash chamber
+Ash Tray
+1
+2
+5
+3
+4
+
+Structure: Heat Exchanger
+U-Channel 
+
+6”
+1
+2
+3
+4
+5
+6
+7
+Front + Back Faces
+
+Top Plate with chimney hole
+⅛”x24”x36”
+
+Bottom Span
+¼”x2” flat, 20” long
+
+Approximate 16 hole pattern 
+
+8
+9
+⅛”x23”x32” baffle 
+
+10
+¼”x2” flat
+
+Cleaner Hole
+
+11
+12
+13
+14
+⅛”x1” angle
+[2] 32” long
+[3] 8” long
+15
+
+Heat Exchanger: Cleaning
+6”
+Top Cleaner Hole
+
+Heat Exchanger
+1” sch 40 pipe
+
+Cleaner
+1-¼” sch 40 pipe
+
+Cleaners are Connected
+by a Bar. Pipe cleaner is like top cleaner, except 16 tube sections are attached to it.
+
+
+2 handles move pipe cleaner back and forth
+
+Top Cleaner (3’ long) 
+1” shaft section - fits within 1” DOM Top Cleaner Hole
+½“ Rebar
+1” bar
+In tight spaces - move the cleaner by handles from inside the stove
+
+
+
+Heat Exchanger: Sealing
+Welded 2” tall Header Box stuffed with rock wool or ceramic insulation. Sealed on top with high temperature silicone.
+
+Structure: Burn Chamber
+Bottom + Top Tie
+¼”x2”x18” 
+
+⅛”x12”x36” 
+
+1
+¼”x3”x3” angle
+36” long 
+
+2
+3
+4
+7
+8
+9
+10
+11
+6
+5
+Rear Face
+⅛”x2’x2’
+
+18”
+⅛”x6”x36” 
+
+13
+14
+15
+16
+⅛”x2”x36” 
+
+
+8
+7
+6
+5
+Structure: Door
+Fiberglass Insulation
+(1100F)
+Rope 
+Gasket
+Hinge
+6” Tube
+Downward Blowing Attachment for blower
+Blower, Pellet Burner, or Flue Control Attachments
+1
+2
+3
+4
+¼”x2”x2” Angle, 16”
+9
+10
+Door Latch
+
+8
+7
+6
+5
+Structure: Light Door
+Fiberglass Insulation
+(1100F)
+Rope 
+Gasket
+Hinge
+6” Tube
+Downward Blowing Attachment for blower possible
+1
+2
+3
+4
+¼”x2” flat 16” long
+Blower, Pellet Burner, or Flue Control Attachments
+Door Latch
+¼”x2”x2” Angle, 16” long
+9
+10
+⅛”x1”  angle
+
+Weight: Ash Tray
+Front face
+⅛”x6”x36” steel plate
+
+Sides - 35” long
+1/8”x2”x2” angle
+Base (⅛”x23”x35”)
+Back ⅛”x2”x23”
+flat
+Ash Chamber
+Ash Tray
+1
+2
+5
+3
+4
+131 lb
+45lb
+8lb
+6lb
+10lb
+28lb
+2lb
+48lb
+10lb
+10lb
+12lb
+83lb
+
+chimney
+Weight Calculation: HeatX
+U-Channel 
+
+6”
+Front Faces
+
+Top Plate with chimney hole
+⅛”x24”x36”
+
+c
+Bottom Span
+¼”x2”x2”
+
+Pipe: 109 lb
+⅛”x23”x32” baffle 
+
+¼”x2” flat
+
+⅛”x1” angle
+
+Cleaner Hole
+
+30lb
+242 lb
+45lb
+15lb
+6lb
+26 lb
+7lb
+10lb
+4lb
+Pipe: 133 lb
+
+Weight Calculations
+Bottom + Top Tie
+¼”x2”x18” 
+
+⅛”x12”x36” 
+
+¼”x3”x3” angle
+36” long 
+
+Rear Face
+⅛”x18’x2’
+
+18”
+⅛”x8”x36” 
+
+15lb
+132 lb
+60lb
+30lb
+20lb
+Strap 
+Down
+7lb
+
+Weight Calculations
+Downward Blowing Attachment for blower possible
+20lb
+15lb
+2”flats
+7lb
+8lb
+2lb
+5lb
+2lb
+2lb
+61 lb
+
+Build Cheat Sheet
+
+From Ash Chamber, stand up front and back, and weld in intermediate angles and 3 side body panels.
+Cut Chimney hole
+Weld in fire brick holder from the bottom - ¼”x2 flat?
+Make door
+Make heat exchanger
+Once finished, add rope gasket between:
+Metal glows at 752F - 
+Front door assembly and burn chamber
+Rear door and burn chamber
+Build flue and add chimney
+ash chamber
+Side View
+BOM SUMMATION
+¼”x2”x2” angle - ironworker
+[12] 2’ long, flat frames 
+[4] 1’ long, legs
+[4] 14” long, door opening
+[4] 14.75” long, door lid
+⅛” Steel Sheet - exactly 1 sheet, 0 waste
+[6] 2’x2’
+[1] 23”x23”
+[3] 3-¼””x2’
+[3] 2-¾”x2’
+[1] 6”x2’
+[1] circle for flue, ½” bolts, ½” hole
+6” Grain Spouting
+16’ long
+Expanded Metal mesh, ¼”
+[1] 23”x23”+-¼”
+¾” Bolts
+[16] nuts
+[16] 1.5” or 2” bolts
+½” steel
+Latch
+Door Hinges
+0
+cut list
+14 long
+14.5” long
+14 long
+14 long
+14 long
+1
+1A
+1B
+2
+3
+ash
+Side View
+14.5” x 14.5”
+14” x 14”
+
+System Integration
+Assumptions:
+See Heat Exchanger Calculations
+Need to allocate 2 tubes to this, with expandability to 4 tubes for higher power
+Need 11 square feet of heat exchanger to get 100k BTU, or 33 feet of 1” steel pipe
+36’ of black pipe heat exchange length is used - over 100k BTU of heat exchange area
+Sections are 4’ long, so 6” of pipe is sticking out on each side.
+TEG must not be pressurized (2”x6” tubing will expand with pressure)
+Use 2 dedicated, unpressurized heat exchange pipes from Heat Exchanger
+Hot water tank can be pressurized - use a pressure tank
+PEX rating is 80 PSI at 200F
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Hot Water Heater - passive heating from stove
+Heat Exchanger
+TEG
+[12] 1” pipe, 4’ long
+[13] 1” black elbows
+[13] 1” street elbows
+Pressure Tank
+Convection to  TEG from Heat Exchanger
+Hydronic Control Panel
+Water to 
+house
+On-Demand Water Heater
+House Heating System
+Front Face of Heat Exchanger
+Bio-digester heating
+
+Assuming 3” separation between pipes:
+3*7 = 21”
+Pipes going in and out of this front face
+Geometry - 2 Rows
+24” wide
+12” high
+24” wide
+Leave Room for 1 more row
+
+CAD
+File Download in FreeCAD
+[12] 1” pipe, 4’ long
+[13] 1” black elbows
+[13] 1” street elbows
+
+Liberty Home Depot also has it
+
+Tightest Packing Geometry
+45 degree is acceptable
+15 degree off vertical is shown
+Issue with this is that thread tightening will vary, thus it is not easy to make a hole pattern in stove face without making holes 1 minimum of ⅜” oversized
+Welding up smoke holes is somewhat tight with pipes in the way
+Rubber Gasket is a solution for a high quality weld job
+Conclusion: to facilitate build, use PEX fittings instead of pipe! That is a breakthrough in fabrication.
+
+Gasketed Header Heat Exchanger
+Uses 1” pipe, but not fittings
+Gasketed header, filled with water, replaces fittings
+Allows for clean weld
+Allows for access to fix any pinholes
+Uses high temperature silicone seal for water tightness
+Slit ¾” PVC pipe in half
+To make gasket form
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+blower
+Heat Exchanger
+
+
+
+
+
+
+
+
+Heat Exchanger
+
+
+
+
+
+
+
+
+
+
+Like this but 
+not as large
+24” wide
+4” 
+
+
+
+
+
+
+
+
+TEG Integration
+
+
+
+
+
+
+
+
+Heat Exchanger
+
+
+
+
+
+
+
+
+
+
+4” 
+
+
+
+
+
+
+
+Low pressure
+refill water
+Integrate with low p pump to biodigester heating and second heat exchanger in stove. Need to keep low pressure.
+Use DC hotpump (boiling water capable) to pump water through biodigester circuit and possibly cooling water for TEG. Max head 7 psi. Pressure drop through 300 feet of ½” pex at 1GPM is 5.1 PSI. Marginal?
+
+
+
+
+
+
+
+
+
+
+
+PV Panel
+
+
+
+
+
+
+Bats: 24DC out
+
+
+
+Panels: 20DC out
+Chargers: 40DC in 
+Panel Tap: 120DC for dump and DC tools
+This is also possible: 15 PSI.
+Max 140F.
+
+TEG + Control Panel + Water Heater
+Use PEX fittings for connections! Then tube location is flexible. Spacing limited by crimp tool access only
+
+
+
+
+
+
+
+
+Heat Exchanger
+
+
+
+4” 
+
+
+
+
+
+
+
+
+
+
+
+PV Panel
+
+
+
+
+
+
+
+
+
+Bats: 24DC out
+
+
+
+
+Brick joint sand
+Stone sealer/clear epoxy/mortar stain
+Priming of hydronic system - needs to occur at design level
+Other Issues
+
+Assuming 3.5” separation between pipes:
+3.5*6 = 21”
+Front face:
+Heat Exchanger Geometry 1
+3 Rows
+TEG Pipes
+Hydronics Pipes
+24” wide
+12” high
+
+Pellet vs Wood Operation
+Front View
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Side View
+Stove Body
+Ash Chamber
+Pellet Burner
+Heat Exchanger
+Heat Exchanger
+Stove Body
+Ash Chamber
+Heat Exchanger
+Pellet Burning
+Wood Burning
+Blower
+Blower
+
+Pellet Burner Modularity
+Pellet Burner
+Blower Tube Goes Inside Pellet Burner Inlet Tube
+Pellet Burner
+Pellet Burner Exit Tube Goes Inside Stove Inlet
+Stove Inlet
+If running on FIREWOOD, pellet burner is taken off and blower goes directly inside stove inlet:
+If running on PELLETS:
+
+Other
+[13] Fire bricks, 4.5x9x1.25 - Stove + Door 
+Aluminum screen - tree guards
+Aluminum foil tape - 25’, greenhouse
+[4] 2x4, 8’
+[2] 1x8, 8’
+[10] 1x2 furring strips, 8’
+[2] power strip 2 pack $4
+[2] packs of 4, 3x ¾” corner braces
+5/32" x 50' Black Nylon Diamond-Braid Paracord
+Master BOM
+BOM:
+Heat Exchanger
+[2] 1”x2’ black pipe - $6
+[6] 1”x18” galvanized - $6
+[8] 1”x12” black - $4
+[8] 1”x6” black - $2
+[8] 1” couplings - $2
+[15] black elbows - $2
+[15] black street elbows - $2
+Hydronic Panel (does not include PEX tube)
+[3] ¾” brass cross - amazon
+[1] ¾” brass tee
+Taco 007 pump - amazon, $30 cheaper
+[2] 1” pipe union, galvanized - $6
+[1] 1”-¾” galv reducer bushing - $2
+[6] ¾”x1.5” brass nips- $4
+[1] ¾”x3” brass nip - $6 
+[2] ½” brass nips - $4
+[1] P+T relief valve - $12
+[2] Pressure/Temperature gauge
+[2] ¾” PEX-¾” NPT barbs
+[1] ¾” copper NPT to ¾” PEX manifold
+[1] 4-fold, ¾” manifold for ½” PEX
+[1] ¾” copper cap 
+[7] ½” PEX crimp rings
+[3] ¾” PEX crimp rings 
+[1] ¾” NPT brass plug 
+[4] ¾” - ½” reducers - $3.5
+[2] ¾” flanges
+[1] 3-port return PEX manifold
+[1] ½” plastic PEX plug
+[1] ½” PEX-½” NPT barb
+[1] ¾” brass check valve
+[2] ½” ball valve - $7
+[1] ¾” ball valve
+¾”
+¾”-½”
+¾-¾”
+¾-¾”
+¾”
+½”
+¾”
+
+¾”
+
+Galvanized pipe union - $6,
+ reducer bushing- $2; 
+galvanized pipe elbow - $2
+3’ pipe section, ¾” -  $9
+Reliev Valve - $13
+PEX adapter, ¾” - $2
+[7] ¾” brass nips - $4
+[2] ½” brass nips - 
+Minimum Hydronic Control Panel
+Has extra hydronic takeoff for Greenhouse
+Drain both for pressure and winter drain. Assumes ¾” outlet
+Has a Priming Drain
+Has circuit for hot water to house, which also purges air
+¾” NPT - ½” PEX to house hot water
+¾” NPT - ¾” PEX relief to daylight
+¾”
+½”
+Return
+Forward
+Winterizing Port or T Probe 
+Pump is at bottom of stove for priming
+Filler
+Has a check valve for open system priming
+Priming Port or T probe port 
+Sink Extension, via ¾”NPT-½” PEX elbow 
+Stove
+½”
+½”
+¾”
+¾-¾”
+¾”
+¾”
+¾”
+½”
+Unused.
+¾-½”
+¾-½”
+¾-½”
+¾-½”

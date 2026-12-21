@@ -1,0 +1,842 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRa5WpmVYyvLmuFAl7gaYKIhCvnEmRFr5TW3gs11X9F0GinmWa3NkqpFpgnSn9Rzm0JNORVAbSWLMNd/pub
+Linked from: https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_Calculations; https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_Conceptual_Design; https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_Industry_Standards; https://wiki.opensourceecology.org/wiki/LifeTrac_v20.12_Requirements_+_Value_Proposition; https://wiki.opensourceecology.org/wiki/Universal_Track_Unit_Conceptual_Design
+
+## slide 1
+Max 13 klb Traction Per Wheel
+
+9000 in lb motor - small form factor
+100 chain $50 8 tooth
+3x geardown is practical - 27k in lb
+At 4” drive sprocket -  6750 lb traction.
+2-motor drive - 13.5k lb drive per tracked wheel unit!
+
+## slide 2
+Requirements
+
+In non-dually configuration, track unit mount could go on opposite side of motor
+Tension mechanism for geardown?
+Idlers ride on track chain rollers
+Easily accessible motor coupler so that gear ratio is practically changeable
+Speed - 4x walking speed. Improves upon Industry standard 7-11 of wheeled vehicles with goal of  2 speed with 7-11 for tracked machines.  See Bobcat testing.
+Standard machines have chain drive. We have chain drive on each track unit.
+
+Track unit.
+
+Idler
+
+Idler
+
+Drive
+
+Motor
+
+## slide 3
+Standard Option: 10 klb Traction with 4 Wheels
+
+3000 in lb motor
+80-100 chain - decide which
+Tension mechanism for motor tension
+3x geardown makes it 9000 in lb, divided by 4” radius of drive for 2250 lb drive per wheel
+Idler-sprocket serves for both aligning track and preventing excessive tilt of tracks on uneven terrain
+
+
+Chain - see wiki
+24klb for 100 chain. 5k lb working strength
+14.5klb for 80 chain. 3k lb working strength
+
+40klb drawbar pull limit
+10klb per track. 76 hp
+TOP VIEW
+
+SIDE VIEW
+
+Linear Power Cube Assembly
+
+Idler-Sprocket
+
+Idler
+10” pipe
+
+Sprocket
+
+## slide 4
+Stacking: 120k Lb Drawbar pull
+
+2 stacked next to each other. Need to reduce external protrusions to make stackability to trually and more.
+Note that adding more motor drive as opposed to dually is more resource efficiuent
+Added motor drive (from 3k to 9k in lb) has a limit of 40000 lb drawbar traction with 10k lb per track in a 4-track vehicles. Standard track drive with 1” pins is limited by the 1” pins, shear minimum of 10k lb (double sided pin support)
+Thus, dually becomes useful only for extreme machines (80,000 lb drawbar pull)
+Another option, lower cost, is to increase motor from 3000 in lb to 9000 in lb (about the same cost for motor, but no extra wheel needed)
+Or, add a second motor to the assembly, a the cost of additional sprocket set + motor
+Cat D9 is 50 ton weight and 70 ton drawbar pull. Cat D7 is 25 ton weight.
+
+Mounting on tractor frame 4x4” tubing
+
+40klb drawbar pull limit
+10klb per track. 76 hp
+TOP VIEW
+
+SIDE VIEW
+
+80klb drawbar pull
+152 hp
+
+120klb drawbar pull
+190 hp
+
+Linear Power Cube Assembly
+
+Loader mount
+
+Loader
+
+Modular Cab
+
+## slide 5
+Power Cube Weight For Backup Replacement
+
+Design the system such that a single person can readily replace a failed Power Cube in the field.
+Eliminates down time in mission critical situations
+Weight of Poulan Pro 19hp - 80 lb
+Weight of hydraulic pump - 11 lb
+Coupler - 5 lb
+Gas -  0! No fuel tank.
+Oil - 1 lb
+Battery - 0!
+Frame - 2x2” angle, ⅛”. 4” per foot, 1.7 lb/ft. Cubic frame, 18’ = 30 lb + 2 lb handles
+
+TOTAL- 129 lb, easily carried by one person
+
+Note all power cubes use a common reservoir
+
+## slide 6
+Requirements - PTO/Shaft Module (WORK IN PROGRESS)
+
+Fixed to the tractor frame
+Power taken from tractor
+Uses same motor of Universal Track Unit.
+
+## slide 7
+Industry Standards -  Track (Main Idler Design)
+
+Idler on Cat D11 does not have a rim, but appears to have drive sprockets that align the track and prevent it from falling off the idler
+
+## slide 8
+3 Point Hitch connections
+
+Industry Standards - 3 Point Hitch Module
+
+## slide 9
+for the arms, 1st try using 2” square tubes
+
+Industry Standards - 3 Point Hitch Module
+
+## slide 10
+3PH can be taken off (ex by removing the bolts/fasteners). Need to define bolts thickness
+
+Industry Standards - 3 Point Hitch Module
+
+## slide 11
+Adjustable sleeves, used to adjust the position and angles of the triangle
+
+Industry Standards - 3 Point Hitch Module
+
+## slide 12
+Wheel Unit
+
+Concept:
+Scalable by stacking wheel units next to each other.
+3000 in lb, inexpensive motor is usable, for 2250 lb drive per unit
+Veritable Construction Set
+Hydraulic system - tank + filter + cooler mother unit
+
+Tractor Frame
+
+Reservoir Unit  - 4x4 11 ga
+10 feet make for 8.2 gallons
+
+Filter
+
+Fan
+
+Fan
+
+Starter Bat
+
+Engine
+
+Pump
+
+Wheels
+24” frame
+
+Wheels
+24” frame
+
+## slide 13
+742 rpm
+$190
+2560 in lb/3300 in lb
+3000 psi
+20/25 gpm
+Speed will be 924rpm*2.9’/3= 10 mph at full speed. 5/10 mph.
+Torque is 2000 in lb because our system pressure is lower
+3x reduction is 6000 in lb, - 1100 in lb per wheel. Not great.
+Do 4x reduction - 924 rpm+2.9’/4=670 fpm= 7.6 mph.
+
+6.1 Cu In Motor
+
+## slide 14
+Sprocket Sizes
+Link
+
+## slide 15
+3000 in lb Motor Limit
+
+Concept:
+3x geardown - 5” radius large gear.
+Start with 3000 in lb
+This makes it 9000 in lb
+At 4” sprocket - 2500 lb drive per 3000 in lb motor.
+Note LifeTrac 6 has only 1000 lb drive (15k in lb at 15” diameter) per wheel
+Thus, even 3000 in lb motors are workable.
+No case drain for simpler plumbing
+Available at under $200 price point
+But - it’s cheaper to get more traction with a 6000 in lb motors than adding a second track with 3000 in lb motors.
+Thus:
+Smallest tractors, stand-on, can use 3000 in lb motors for an excessive 5000 lb of traction (2x of microtrac 2017)
+Using shorter wheel base, 3000 in lb motors may be sufficient for direct drive.
+Note that wheel base of bobcat is 36” - same as microtrac, meaning base of microtrac is too long as it’s harder to turn.
+Bobcat duty tractors - use geardown with similar track size as MicroTrac?
+Largest Bobcats 2021 model is 92 hp and 4’ wheel base, 6’ width to outside of wheels.
+
+## slide 16
+Concept:
+Bottom line - 2500 lb traction per wheel
+Doubling the motors is the most effective way to double traction
+Use 2 tracks for modularity and simplicity, rather than 1 larger track - on each side.
+10,000 lb pull! Not bad, at $720 per wheel unit?
+$200 motor
+Coupler - $50
+$20 chain - if use 60 chain - 2500 lb working strength
+$20 sprocket. Large
+$10 small sprocket -
+Hub- $20
+$150 bearings
+Tracks and metal - $250
+Minimalist frame:
+Power Cube - $400x4=72 hp at $1600
+
+3000 in lb Motor Limit
+
+7’
+
+## slide 17
+Frame + Shafts
+Build up LifeTrac 6
+
+Frame is 5’ wide
+Allows 2-3 power cubes across
+
+Front
+
+18x18 in
+
+24” req for PC length
+
+## slide 18
+Wheels
+
+Front
+
+40” diameter wheels
+
+16”
+
+36”
+
+36”
+
+44”
+
+36”
+
+## slide 19
+Wheel  Base Calculations
+
+Front
+
+40” diameter wheels
+
+16”
+
+56”
+
+90”
+
+60”
+
+1.6 aspect ratio
+
+## slide 20
+Wheel  Base Calculations
+
+Front
+
+40” diameter wheels
+
+16”
+
+56”
+
+90”
+
+60”
+
+Bobcat ratio is 1.3
+
+## slide 21
+Bearing Plates
+Build up LifeTrac 6
+
+Wrap tape around ½” transfer punch to mark 4 hoes
+
+8x16 ½” steel plate
+
+## slide 22
+Radiator
+
+Concept:
+6x6 tube, 6’ long, houses 11 gal at $200 at metal by the foot
+4x4 tube 6’ long houses 5 gal of fluid.
+Use angle frame for light weight to house all components.
+6’ wide fits 4 engines across easily. Can stack another 4 with a crane, or
+
+6’
+
+Modular cab
+
+Loader mount
+
+Weight Rack
+
+Loader
+
+## slide 23
+Detail - Axial Thrust
+
+We can use 3” double split shaft collars to contain thrust
+
+Use double split shaft collars.
+
+￼
+
+## slide 24
+LifeTrac Genealogy
+Build up LifeTrac 6/ LifeTrac v20.12
+
+Mount the universal rotors
+Mount ½” plates with 4” hole pattern
+
+Side view of frame
+
+Side view of frame
+
+## slide 25
+Motor Selection Notes
+
+5600 lb drive with 6 cu in at 4 mph. Appears the best bet. Add 4 more motors for double the torque at half speed.
+Or add 2 motors for 8400 lb drive total.
+3 mph at 8000 lb if >3x geardown
+This one gives us the best power efficiency for the available flow
+Produces 15 hp
+4 mph at 5600 lb - can do 8400 lb with added 2 motors
+Added cost of 1 solenoid, 1 added valve spool + 1 motor = $400
+Worthwhile to spend <$1k for 3000 lb of added drive.
+
+Valve 1
+
+Motor 1
+
+Valve 2
+
+Motor 2
+
+PC 1
+
+PC 2
+
+Motor 3
+
+$65
+
+Valve 1
+
+Motor 1
+
+Valve 2
+
+Motor 2
+
+PC 1
+
+PC 2
+
+Motor 3
+
+Plan B: 2 Valves
+2x speed (2800 lb drive)  or 1.5x geardown (8400 lb drive).
+Exercise: explain how 2x speed and 1.5x geardown work.
+
+Plan A:
+1.5 torque. Shortcoming is loss of traction if one wheel comes off the ground
+
+NC
+
+Valve 1
+
+Motor 1
+
+Valve 2
+
+Motor 2
+
+PC 1
+
+PC 2
+
+Plan C: 1 Valve
+2x speed. This does not work well - traction lost when one wheel comes off ground
+
+## slide 26
+Idlers
+
+10” schedule 40 pipe
+
+## slide 27
+1.5x Speed Strategy
+
+2 speed system controls via series and parallel operation
+Design speed of 4-8 mph
+4 mph at 373rpm, with 3x geardown, at 12 gpm
+For dual speed 1.5x, must have a 560 rpm motor
+To activate 1.5 speed - use 3 Power Cubes for 75% the power
+Channel PC2 fluid power to Motor 1 and Motor 3 using a single solenoid shifter
+PC4 is unused for traction, can be used for other purposes
+This route can also be used for 1, 1.5, 2x the speed if a second solenoid diverter were used from PC4 to send fluid to motor 1 and 3.
+Using 1 and 1.5 the speed allows us to take advantage of higher torques at lower speed, by selecting a higher torque motor
+Thus, the sear is for a 560 max rpm motor
+
+PC 1
+
+Valve 1
+
+Motor 1
+
+PC 2
+
+Valve 2
+
+Motor 2
+
+Electric Solenoid Selector Valve shifts power to Motor 1 + 3
+
+PC 3
+
+Valve 3
+
+Motor 3
+
+PC 4
+
+Valve 4
+
+Motor 4
+
+Motor 2 and 4 are not used.
+
+m1
+
+m2
+
+m3
+
+m4
+
+## slide 28
+Hydraulic Controls Summary
+
+System must allow for 100% uptime regardless of engine failure
+Solution: 130lb spare power units are swappable in minutes. Cost of spare is $550 per 19 hp.
+2 speed system controls via series and parallel operation
+Design speed of 4-8 mph
+4 mph at 373rpm, with 3x geardown, at 12 gpm
+For dual speed, must have a 750 rpm motor
+But - another option is to use 1.5x the flow - see next
+One valve per motor per power cube.
+Series is achieved by switching so 2 power cubes feed 1 motor per side, at half torque
+Basic parameter - 5000 in lb, 3x geardown, 300 rpm - 3000 lb per wheel!
+100 rpm after geardown. Would be 3 mph
+Do 2x geardown, so we get 4.5 mph - 2000 lb per wheel, still acceptable for a total of 8k lb drive.
+
+PC 1
+
+Valve 1
+
+Motor 1
+
+PC 2
+
+Valve 2
+
+Motor 2
+
+Electric Solenoid Selector Valve shifts all power to Motor 1
+
+PC 1
+
+Valve 1
+
+Motor 1
+
+PC 2
+
+Valve 2
+
+Motor 2
+
+Electric Solenoid Selector Valve shifts all power to Motor 1
+
+## slide 29
+Hydraulic Control Strategy - Detail 1
+
+Ideal case is a simple open center hydraulic system with constant flow hydraulic pump in which there is  a basic operating speed, and 2x that speed for rapid travel using a simple strategy of parallel vs series valve control in a system with 2 drive units per side in skid steering operation. A single dual valve is able to accomplish this with multiple power units when the system is designed such that:
+Motor valves are free-wheeling in neutral - otherwise the sustem brakes2 hydraulic power units are combined into one flow
+A single dual valve is able to handle the entire flow on each side
+Each valve spool controls one hydraulic motor
+Only one motor is activated for fast motion at half the avaiable torque and 2x the speed
+Both motors are activated for full torque under normal operation
+The disadvantage here is that the valve must be a free-wheeling valve, meaning that the wheels do not lock in neutral position. This is a safety issue, and must be addressed by adding a braking circuit.
+This may be accomplished by adding free-wheeling to a non-free-wheeling design (such as using a valve with cylinder spools) when operating in series
+Alternately, this may be accomplished by removing free-wheeling from a free-wheeling design (such as using a valve with motor spools)  in order to brake
+However, since valves are normally parallel - traction will be lost if one wheel on each side loses contact with the ground.  This is not workable because loss of traction will be common and will frustrate the operator. The solution to this is 2 valves in series to guarantee continued traction.
+However, this halves the availalbe torque, and is unacceptable for high performance in pushing power
+Thus, the solution must be twofold:
+1 - a more complicated circuit that allows for power unit robustness (allowing motion at full torque (lower speed) even if up to 3 of the 4 Power Cubes go out)
+2 - a simpler circuit that also allows for power unit robustness
+
+## slide 30
+Hydraulic Control Strategy  - Detail 2
+
+A more complicated circuit involves 2 valves per side: a 2-spool and a 1-spool valve
+Double valve runs the 2 wheels in parallel, with flow from 2 power cubes - for normal opearation
+One spool on double valve + second valve runs the system in series for travel
+Must allow braking in neutral position
+However - there is still an issue here. If one wheel comes off the ground, loss of traction occurs as all oil flows to the wheel which lifted off the ground. The solution is going into series operation (at expense of torque) - which is not a workable solution as sometimes the machine will get stuck if the series torque is insufficient for breakout. Thus, we return to a simple solution:
+The simple solution is: each motor is driven by an independent power cube
+At least 1 valve is a cylinder valve - allowing for braking in neutral.
+In case of Power Cube outage, red selector valve switches flow from return line (blue) of one valve to the power line of other moto:
+
+PC 1
+
+Valve 1
+
+Motor 1
+
+PC 2
+
+Valve 2
+
+Motor 2
+
+If PC 1 goes out, SV 2 switches flow from return line to power Motor 1
+
+SV 1
+
+SV 2
+
+Note all power cubes use a common reservoir
+
+If PC 2 goes out, SV 1 switches flow from return line to power Motor 1
+
+But, this switching is not even necessary: just drive back on half power for repairs. The key here is that you can drive back safely (at half the torque), avoiding being stuck anywhere in the field. Further - the individual power units are portable! Only 129 lb, so field replacement is a standard option.
+
+## slide 31
+Power cube replacement is the simplest option
+3 power cube option: disconnect one redundant power cube, drive home
+May require reconnecting power units in series to address rough conditions. This applies on failed side - switching 2 selector valves SV1 or SV2, depending on which side fails:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2 manual selector valves and 2 additional hoses per side - are the only additional components required to implement this backup strategy.
+This switching must be done on each side so each side travels equally fast.
+2 power cube option: same as with 3 power cubes if one power cube fails on each side
+3 failed power cubes: can be implemented with additional plumbing such as in green dotted line above.
+Not a common use case, so plan on running on no less than 2 Power Cubes
+
+Hydraulic Control Strategy  - Detail 3
+
+PC 1
+
+Valve 1
+
+Motor 1
+
+PC 2
+
+Valve 2
+
+Motor 2
+
+If PC 1 goes out, SV 2 switches flow from return line to power Motor 1
+
+SV 1
+
+SV 2
+
+If PC 2 goes out, SV 1 switches flow from return line to power Motor 1
+
+Valve
+
+## slide 32
+How to implement 2x the speed? Go from 7 to 14 mph
+With full power it is sufficient to combine flow and use only one valve + motor per side
+Assumes motor can handle the double flow
+This may overload the motor, but should be fine for simple rapid travel with no other power usage
+Simple addition of an automatic selector valve (electric solenoid) will suffice
+Need automation as this is a common, not emergency, use case
+A further assumption is that loss of traction does not occur
+Rapids are done on smooth ground
+If traction is lost, button is pressed to go back to normal operation
+This is an effective shift from 2 to 4 wheel drive at the press of a button - doubling speed in the 2 wheel drive case.
+This effectively exceeds industry standards, where top speeds are 11 mph
+OSE can do 3 miles more of work per hour, which is 27% more productivity than industry standards
+
+Hydraulic Control Strategy  - Detail 4
+
+PC 1
+
+Valve 1
+
+Motor 1
+
+PC 2
+
+Valve 2
+
+Motor 2
+
+SV 1
+
+SV 2
+
+E- SV 2
+
+## slide 33
+Standard valves are 25 gpm, 3000 PSI
+Motor must be 3000 PSI
+Hydraulic valve must handle up to 2 Power Cubes combined into one flow
+This means 12.5 GPM per Power Cube
+HP to drive a pump - what can I do with 19 hp?
+12.5 gpm, at 2350 PSI. Perfect!
+Thus, need a 2350 PSI hydraulic motor to take advantage of available power while remaining within the requirement of a single valve handling 2 Power Cubes
+Decent candidate - 6k in lb. 24 gpm intermittent, slightly under the required 25.
+350 rpm intermittent -> 3.8 mph intermittent with 3300 lb drive per wheel. That is very good torque, but we’ll be 1.9 mph only because PC is 12 gpm.
+Decent candidate - 5k in lb, 22 gpm intermittent, 3000 PSI
+300 RPM - 3x geardown at 5.5” radius
+100 RPM, piD= 2.9’ -> speed of 290 feet/min-> 3.3 mph max
+At 18 gpm. At 1 power cube, only 0.8 mph.
+Compare to 45.6 at 130 rpm at 25 gpm - means 36 rpm at 7 gpm with 15” radius and pi*D = 7.9’  -> 283 fpm = 3.2 mph on fast speed and 1.6 mph at slow speed. 3.2 mph is walking speed.
+Need something more on the order of 700 RPM
+Can we achieve 3/6 mph with series/parallel operation?
+3 mph requires 270 fpm.
+Each revolution is 5.5” radius or 11” diameter for the tracks -> 2.9’/rev or:
+270 f/2.9 fpr=93 rpm after 3x geardown
+Motor RPM required is 280 rpm for 3 mph. 373 for 4 mph.
+
+Hydraulic Control Strategy  - Flows and Motor Selection
+
+## slide 34
+LifeTrac Frame
+(back)
+
+Attachment to Frame
+
+Hydraulic cylinder (example)
+
+Adjustable sleeves
+
+Ball joints
+
+Mount structure for fixed length link and vertical adjustable sleeve
+
+3 Point Hitch
+
+Conceptual Design - 3 Point Hitch Module (Side View)
+
+## slide 35
+LifeTrac Frame
+(back)
+
+Attachment to Frame
+
+Hydraulic cylinder
+
+Adjustable sleeves
+
+Fixed length link
+
+3 Point Hitch
+
+Conceptual Design - 3 Point Hitch Module (Top View)
+
+## slide 36
+3-1/6’
+
+2-1/4’
+
+LifeTrac Frame
+(back)
+
+Pin diameter: 1-¼”
+
+Pin diameter: 1-7/16”
+
+Dimensions source (Category 3)
+
+Conceptual Design - 3 Point Hitch Module (Back View)
+
+## slide 37
+Narrowing Down the Motor
+We have 2350 psi at 12.5 gpm for 19 hp
+
+373 RPM Continuous needed, if 3x geardown.
+Takeuchi comparison - 4 and 6 mph
+
+Motor of choice: 742 rpm 20/24
+Or,  9.75 gpm at 3000 PSI per wheel, 19 hp per wheel, 76 hp total.
+ This is 2564 in lb at 370 rpm
+Geardown of 3 yields 1400 lb per wheel at 5.5” effective radius or 5600 lb. Decent, but not 8klb.
+Speed - 5.5” effective radius - 123 rpm after geardown -
+4 mph with 4 wheel drive
+8 mph ‘inertial mode’ good for rapids and inertial digging in ‘Remote Cowboy Mode’
+LifeTrac 6 is 3.2 mph on high speed for comparison
+80 chain - 13 tooth  has 16 hp rating at 370 rpm
+Rating is for 15k hrs at full load
+3x geardown (21:7) OD for 100 chain is 9”, which is acceptable.
+Advantage of 100 chain over 80 chain - more scalable, longer lifetime.
+100 chain
+Link
+Chain
+
+## slide 38
+Calculations
+We have 2350 psi at 12.5 gpm for 19 hp
+
+17 teeth for second sprocket.
+17/7=2.42 ->2560*2.42/1.5=4130 lb
+18/7=2,57 = 4388 lb pull on chain. Acceptable, at 10% over working rating of chain.
+Next, drive force on wheels.
+2560*2.5*4.7/18=1670 lb. That would be 0k for 36”diameter wheels.
+6684 push force - acceptable.
+Cost - 18 sprocket  - $38
+Cost of 33 sprocket -  $100
+33/7=4.7
+
+## slide 39
+Narrowing Down the Motor
+We have 2350 psi at 12.5 gpm for 19 hp
+
+373 RPM Continuous needed, if 3x geardown.
+Ideally, 12 gpm and 18 gpm max, but could be a smaller motor with 12/24 gpm
+Smaller motor would have less torque
+With 3x geardown, 3000 in lb yields 6500 lb drive total, so more drive would be useful or we can gear down by 2.5x for 7800 lb drive, or 2x for 9750 drive force
+Takeuchi comparison - good speed. 8600 traction force. 7800 lb operating weight. 65 hp.
+Bobcat T870 - 99 hp - 12,650 operating weight.
+Motors:
+600 rpm 20/24. 360 rpm at 12. 3000 PSI, 3200 in lb. Gets 2500 in lb. Only 5500 lb drive.
+375 rpm 20/24
+Motor of choice: 742 rpm 20/24
+Or,  9.75 gpm at 3000 PSI
+ This is 2564 in lb at 360 rpm or nearly 4 mph.
+Geardown of 3 yields 1400 lb per wheel at 5.5” effective radius or 5600 lb. Decent, but not 8k.
+Speed - 5.5” effective radius - 120 rpm after geardown -
+3.9 mph
+LifeTrac 6 is 3.2 mph on high speed for comparison.
+We need - 380 RPM at 10 GPM and 4000 in lb. Just doesn’t exist. Best is about 2500 in lb.
+Not available
+
+## slide 40
+Narrowing Down the Motor 2
+
+Best in class - 9600 in lb, 20 gpm, 3000 PSI, 160 rpm. 28 cu in.
+With no geardown, would yield at 10 gpm - 145 rpm or 4.6 mph and 7000 lb drive
+Or 4.6/7 mph at 7000 lb. Or 4 mph 8000 in lb, no geardown. This does it! Not. Only 2.2 mph. Half the speed for the required torque.
+Again: 10 gpm gets 80 rpm = 2.6 mph with 7000 lb force
+Required force at 2.3 mph
+Produces 12.2 hp
+What about 12.4 cu in Bucher
+10 gpm gives 167 rpm or 5.5 mph. 1.4 geardown - 6720 in lb.  4900 lb drive. Shit.
+Required force at 2.5 mph.
+Produces 12.7 hp
+6000 lb drive with 6 cu in at 4 mph. Appears the best bet. Add 4 more motors for double the torque at half speed.
+3 mph at 8000 lb.
+This one gives us the best power efficiency for the available flow
+Produces 15 hp
+16 cu in -
+10 gpm gives 145 prm = 4.6 mph dhb
+14.4 hp
+
+## slide 41
+r=3.35
+
+Drive Considerations
+
+Concept:
+See Tractor Design Guide
+Scalable track drive using chain geardown with 6000 in lb hydraulic motor
+Minimum sprocket size on drive side.
+Curb weight about 10,000 as in Bobcat T76
+Want 5000 drive per wheel high torque low speed
+100 chain  - 3-4k lb continuous working strength. 5000 in lb makes it 2990 lb working strength for r=1.675
+
+D=3.35”. 7 teeth.
+r=1.675”
+
+r=1.675
+
+r=4 track sprocket
+
+Torque=12000 in lb. /4 for final force on 4” sprocket.
+-> 3000 lb force. For heavy digging bobcat want 5000 lb per wheel.
+
+## slide 42
+r=5
+
+5000 lb Drive per wheel
+
+Concept:
+4x geardown
+Little too big
+3x geardown - 9” OD
+Workable
+15k in lb/4 = 3750 lb drive
+2.5x geardown - 4.2”
+8.4” gear
+12500 lb/4= 3100 lb drive/wheel
+
+r=1.675

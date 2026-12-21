@@ -1,0 +1,812 @@
+Title: Master's Thesis - Benedikt Seidel - How to harness the digital transformation through a mission-oriented coalition?
+Source: https://docs.google.com/document/d/13obq9m1ydbaDS5oNjA_YSrWBBQW55UvKHXofc8oy4WQ
+Linked from: https://wiki.opensourceecology.org/wiki/Team_Meeting_Fri_Feb_14,_2020_Notes
+
+﻿TALLINN UNIVERSITY OF TECHNOLOGY
+School of Business and Governance
+Ragnar Nurkse Department of Innovation and Governance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Benedikt Seidel
+
+
+HOW TO HARNESS THE DIGITAL TRANSFORMATION
+THROUGH A MISSION-ORIENTED COALITION?
+-
+FIRST INSIGHTS FROM 
+THE CASE OF 
+FAB CITY HAMBURG
+Master’s thesis
+Technology Governance and Digital Transformation
+
+
+CC BY-NC-ND 4.0  
+Supervisor: Lucas B. Lemos, MA
+
+
+
+
+I hereby declare that I have compiled the thesis independently and all works, important standpoints and data by other authors have been properly referenced and the same thesis 
+has not been previously presented for grading. The document length is 14958 words from the introduction to the end of conclusion.
+
+
+
+
+                         02 January 2020
+Student code: 186157HAGM
+Student e-mail address: b.seidel@posteo.de
+
+
+
+
+Supervisor: Lucas Lemos, MA:
+The paper conforms to requirements in force
+
+
+……………………………………………
+(signature, date)
+
+
+
+
+
+
+
+
+
+
+Chairman of the Defence Committee:
+Permitted to the defence
+…………………………………
+(name, signature, date)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TABLE OF CONTENTS
+
+
+
+
+ABSTRACT        5
+1. INTRODUCTION        6
+2. METHODOLOGY        9
+3.  THEORY        11
+3.1. The Perezian’ Theory of Techno-Economic Paradigms as the analytical framework        11
+3.2. Commons-based peer production and the Information and Communication 
+      Technologies Paradigm        12
+3.3. The dynamics of networks and the economics of information        14
+3.4. Influencing the directionality of a socio-technical transformation with mission-
+      driven innovation and coalition building        16
+3.5. Synthesis - a toolkit for realising a golden age of the ICT-Paradigm        18
+3.5.1. Defining mission goals - towards a golden age of the ICT-Paradigm        19
+3.5.2. The toolkit        21
+4. PRACTISE - THE CASE OF MAKING HAMBURG A FAB CITY        23
+4.1. Hamburg’s current situation with regards to digital fabrication and commons-
+      based peer production        23
+4.2. Implementation of the toolkit - building a coalition and defining Fab City as the 
+      mission objective        28
+4.3. Strategic focus areas for Fab City Hamburg        29
+4.3.1. Sustainable intensification of agriculture and regeneration of soils        30
+4.3.2. Product design        36
+4.3.3. Education        36
+4.3.4. Distributed manufacturing infrastructure and (re-) generation of resources        38
+4.3.5. Fostering free and open source platforms        40
+4.3.6. Distributed energy production        40
+4.3.7. Digital infrastructure        41
+5. DISCUSSION - IS THE DEVELOPED STRATEGY APPROPRIATE TO HARNESS 
+   THE DIGITAL TRANSFORMATION?        42
+6. CONCLUSION        44
+LIST OF REFERENCES        47
+APPENDICES        52
+Appendix 1. Interviews        52
+Appendix 2. Letter of Fab City Commitment by Minister for Economics, Transport 
+and Innovation        53
+Appendix 3. Member Organisations of the Fab City Hamburg Consortium        53
+Appendix 4. SWOT-Analysis        56
+Appendix 5. Non-exclusive licence        58
+
+
+ABSTRACT
+This paper elaborates on how to harness the digital transformation. Theoretically, it derives a generic policy toolkit from selected literature that aims at influencing the direction of innovation, i.e. growth, towards a circular and commons-driven economy. Practically, it elaborates on the toolkit’s implementation in the case of Hamburg becoming a Fab City. It is argued that the first six months of the toolkit’s implementation in Hamburg have ignited a positive dynamic that proves the viability of the toolkit.
+
+
+Keywords: circular economy, governance, digital transformation, commons-based peer production, smart city
+
+
+1. INTRODUCTION
+The future is uncertain. However, if one looks at the past, there can be patterns from which one might learn for the present and the future. Perez (2002, 2010) has done so, her research deals with techno-economic paradigms (TEP). According to Perez, the 2000 and the 2009 “double bubble” marked the turning point of the information and communication technology (ICT) TEP from the frenzy to a possible golden or gilded age. Based on examples from history of the last 250 years’ industrialization, Perez states that governments and other forces of society facing similar turning points of previous TEPs had back then managed to give the transition a directionality and can, therefore, again manage to do so today. If the transition had been managed well, a golden age manifested, if not, a falling short of the potential gilded age did. Looking at the current situation however, the national and transnational policies in the aftermath of the crisis in 2000 and 2009 have apparently not lead to a golden age yet. This is where this study starts off from.
+
+
+In Hamburg, a coalition, initiated by actors of civil society and the local government, pushes for the manifestation of a golden age by joining forces to deploy a commons-oriented system both horizontally (synergies amongst each other) and vertically (integration in global networks and local citizenship). A simplified, but in this case sufficient, definition of commons is that it is a shared resource that is maintained by a community according to its own rules (see Ostrom 1990). The coalition consists of waste water scientists, research institutes, makerspaces, fab labs, repair cafés, schools, libraries and the municipality and has declared its intent to combine efforts with the Fab City Global Initiative to make Hamburg a city that manufactures almost everything it consumes by the year 2054. It is the goal to come from a product-in-trash-out model to a data-in-data-out model, which in other words would be a fully deployed circular economy. (see Fab City Global Initiative 2016) Given the unpredictability of circumstances over such a long period of time, all judgements whether this goal is realistic must be subject to arbitrariness. However, it can serve as a direction towards which the different actors can align their next steps and join forces. In this sense, the implementation of the goal to manufacture almost anything in Hamburg by 2054 is an analog adaption from the concept of mission oriented policy making (see Mazzucato 2018) and the concepts of movements with missions (see Leadbeater 2018). This adaption is elaborated in the theory part of this paper.
+
+
+Cornerstone of Hamburgs fab city strategy is enhancing commons-based initiatives (see Benkler 2006; Kostakis, Niaros and Giotitsas 2015; Fab City Global Initiative 2016) such as production sites across the virtual (e.g., Wikipidia, farm hack, Linux) and the physical realm (e.g. makerspaces, Fab Labs, Open Lab, open workshops). They are commons-based in the sense that they are run by productive communities according to their own rules. The ideal outcome is globally designed and locally manufactured and adaptable goods with eternal life cycles that are made out of recycled resources. The plan is to build upon existing and start new circular economic capacities in cooperation with like minded actors. Key of this endeavour will be the installment of a network of distributed manufacturing sites in the city, which is enabled by the decreased capital intensity of the basic means of production in the ICT Paradigm. If the coalition manages to implement this plan, it could serve as a blueprint for how the ICT Paradigm can be given a directionality towards sustainability. The research question of this paper is the following. Can a coalition of the federal city state of Hamburg and commons-oriented institutions (the toolkit developed in this paper) develop an appropriate strategy to harness the ICT-Paradigm through aiming for accomplishing the Fab City mission goal to achieve local manufacturing of all locally consumed physical goods by 2054?[a]
+
+
+To find an answer to the research question, the paper is structured into a theoretical and a practical part. Theoretically, a toolkit for strategy development is derived from selected literature referring to the concepts mentioned in the research question. Concretely, chapter 3.1. specifies the popular term “digital transformation” with the Perezian’ theory of techno-economic paradigms as the analytical framework of this paper and identifies the ICT-Paradigm as the current techno economic paradigm. According to the idea that each techno economic paradigm has a “mode of production” which synergises the forces at play, chapter 3.2. depicts commons-based peer production as the synergising mode of production of the ICT-Paradigm. Following up, chapter 3.3. takes a closer look at the inner dynamics of the ICT-Paradigm, namely networks and information to understand better why in the ICT-Paradigm commons-based peer production is superior to other modes of production. Sticking to the framework of techno-economic paradigms, the socio-technical transformation is not determined but can develop into a falling short of the potential gilded or a golden age that harnesses the ICT-Paradigm. Therefore, chapter 3.4. introduces the concepts of mission-driven innovation and coalition building as means for influencing the directionality of a socio-technical transformation. Chapter 3.5. synthesises the aforementioned concepts into a toolkit to formulate appropriate strategies for harnessing the ICT-Paradigm[b]. Practically, the toolkit is tested in a case study in the city of Hamburg. Chapter 4.1. reports on the outcomes of a study pursued in Hamburg with regards to the realm that is relevant for the toolkit, namely commons-based peer production and digital fabrication. Subsequently, informed by the study chapter 4.2. describes how the toolkit has been implemented in Hamburg by building a coalition behind the mission objective of Fab City. Hereupon, chapter 4.3. addresses a SWOT-Analysis that has been conducted by the author in cooperation with the coalition to prepare for the following strategy development. This strategy development is outlined in the following subchapter of chapter 4.3.. Chapter 5. discusses whether the strategy is appropriate to harness the digital transformation, i.e. the ICT-Paradigm. Finally, chapter 6. concludes the paper by summarising the outcomes and giving final remarks.
+________________
+2. METHODOLOGY
+The first step of the research consists of deriving a toolkit from theories from selected literature. Second, a case study is pursued in which the toolkit is tested. This way the theoretical findings of the selected literature will be checked deductively in the empirical study of the case. This is how the theoretical and empirical part of this research will be linked.
+
+
+The development of the toolkit will start off from the selected literature. For selecting the literature, the author used the following criteria of inclusion: relevance for research question, impact measured in citation or implementation in polity. After developing the toolkit, the case of Hamburg is presented in its initial stage before the implementation of the toolkit. This is done empirically by five interviews with six selected members of the coalition that was build in Hamburg. The interviews have been conducted by a research team in Hamburg that the author is part of. The author was not present at most of the interviews, but has co-developed the interview questions and also took part in conducting two of the interviews. The interviews are designed according to the business model canvas, because it leads to an understanding of the interviewed organisation as it covers among others aspects as key resources, challenges and its embeddedness in networks. However, the interviews are only partly relevant for the scientific findings of this paper, which is why their development, conduct and evaluation is not fully elaborated. In addition, the empirical basis of this study is provided by experiences from participatory action research (PAR) of the author as initiator and coordinator of the coalition, i.e. the Fab City Hamburg Konsortium. Together, this shall give an insight into the feasibility of the toolkit.
+
+
+PAR enables getting a deep insight into the discussions and decision making processes of the actors of this case. In other words PAR will give the chance to study the case from the inside. Ideally the research will also help to improve the purseument of the Fab City mission in Hamburg as well (see Vanderstoep & Johnson 2008, p. 9). Also, PAR helps to reduce misconceptions between the me as the researcher and the other actors as the observed. The pursued research plan is spiral, because subsequently planning, acting, observing, reflecting, re-planning, and acting and so on will be done (see Kemmis, McTaggart & Nixon 2013, p. 5; Reilly 2010). Also, PAR enables the observed actors to receive agency in research methodology to correct perspective and identify blind spots (see McTaggart 1991). In addition, PAR enables the observed and researchers to learn from each other (Hatch, Moss, Saran & Presley-Cantrell 1993). This mutual learning will actually be of high relevance for the success of the Fab City mission in the case of Hamburg, because doing this research has brought together actors with different political backgrounds in the first place, which is unusual. Therefore, the PAR in this case can be seen as a mediation between the different actors of the coalition for change that needs to be formed in order to achieve the Fab City Goal. Through PAR the author will be an observer and a peer within the Fab City community. Thereby, the research question can be addressed from the perspective of the ones that are affected by the implementation of the toolkit. PAR will also give additional insights to the case study. Another source is an expert presentation hold by Lars Zimmermann for members of the coalition as a request by the author of this paper.
+
+
+Epistemologically, this research has a realistic position, because in some aspects the author believes that things are to be viewed from a positivist perspective but in some cases an interpretivist perspective is necessary. 
+
+
+The research could become fragile in terms of internal validity of the research design, because if the findings from the case study state that some of the theoretic findings gave wrong predictions, the author will have to be very careful to inductively falsify the findings, because the observed outcome might have other causes than the theory holds accountable for such outcome. Another issue could be that because Fab Cities are a rather new phenomenon, there is not much research on the topic. This is why, to the current knowledge of the author, there is no theory that would match the studied case sufficiently yet. Therefore, the level of abstraction will be relatively high. Due to the lack of literature, the author will also have to pursue a high level of abstraction in the selection of the literature and the theory. Therefore the conceptual validity of the research design is in danger, which is why the author will have to be very careful also to observe what the theory actually gives predictions for and to what extent the case gives insights to the validity of these predictions. It naturally comes with this kind of research that the inside position as a researcher could be a threat to the overall objectivity. The author transparently mentions this; in the end what to take out of this study, remains to the reader.
+3.  THEORY
+This theoretical part of the paper will derive a method from selected literature that aims at harnessing the digital transformation. As a first step, the digital transformation needs to be understood to be able to analyse it. Therefor Carlota Perez’ theory of techno economic paradigm shifts (TEPS) will be introduced as the analytical framework of the thesis. Secondly, this perspective is used to present “Commons Based Peer Production” (CBPP) as a potential mode of production to realize the synergy phase of the ICT-Paradigm within the perezian framework. Following up, the author attempts to reason the dynamics of the ICT-Paradigm and why CBPP is so promising in it by giving a brief introduction to how information economics and the economics of networks perceive it. Chapter 3.5. elaborates on how a mission goal that requires joined action by many different branches of a society can be accomplished. The suggested tool for this is Mariana Mazzucato’s coalition building and mission oriented policy approach, which is supposed to steer brought techno-societal transformation. Concluding, chapter 3.6. synthesises the previous insights into a vision of a golden age of the ICT-Paradigm, a circular and commons-oriented economy, and a toolkit for building an appropriate strategy to realise the golden age, i.e. to harness the ICT-Paradigm.
+3.1. The Perezian’ theory of techno-economic paradigms as the analytical framework
+Following up on the evolutionary economists Kondratieff, Schumpeter and Perez, the theoretical premise of this paper is that economical and technological developments are in an interdependent and cyclical relation to each other, which Perez (2002, 2010) frames as TEPS. This theory aims at analyzing the direction and the potential of change. It is developed upon an understanding of the repeating crises of industrial capitalism, which Schumpeter (1943/2003, p. 83) identified as inherent creative destruction. According to Perez, there is a technological revolution at each starting point of a techno-economic paradigm shift. A technological revolution is a diffusion of a cluster of innovative technologies, products and industries. It affects the whole economy and therewith to a large extent of human life as well. There have been five technological revolutions during the last 200 years. The last one had been initiated by the invention of the microprocessor in 1971 and is called “the Age of Information and Telecommunication”. According to TEPS each technological revolution undergoes certain phases as it becomes more mature and the market is increasingly saturated. In the midst of this, the theory depicts a turning point at which the rate of change of market saturation over time becomes negative and manifests with an economic crisis. (see Perez 2002) The turning point of the Age of Information and Telecommunication was marked by the so-called double bubble. First, there was the burst of the dot.com-bubble, which peaked in the crash of the Nasdaq in the year 2000 and was based on technological innovation. This was followed by the second part of the double bubble, the global financial crisis in 2008, which centered around financial innovation. This turning point is when the techno-economic paradigm (TEP) switches from an installation period, which is motivated by testing the new technologies and short term profits of financial capital, to a deployment period, in which the new conditions the diffusion of new technologies and must be lead by long term interest of production capital. Only if the situation is governed appropriately, a golden age can manifest, in which the potential of the new conditions is utilized, otherwise a gilded age does, that falls short of the potential. Directing this transition into a golden age is the task of the state. (Perez 2009) After analyzing the current situation, the following section will elaborate on a mode of production that could foster a golden age of the ICT-Paradigm.
+3.2. Commons-based peer production and the Information and Communication Technologies Paradigm
+In the previous chapter the current situation has been analyzed as being at a turning point of the ICT-paradigm. According to the TEPS framework it is now the task to reach a synergy phase of the paradigm, which realizes a golden age by utilizing its potential. “A techno-economic paradigm is, then, a best-practice model made up of a set of all-pervasive generic technological and organizational principles, which represent the most effective way of applying a particular technological revolution and of using it for modernizing and rejuvenating the whole of the economy. When generally adopted, these principles become the common-sense basis for organizing any activity and for structuring any institution.” (Perez 2002, 15) . 
+
+
+Perez further states: “The ... principles … are not strictly limited to the organization of production but stretch to involve the structure of the firms, the forms of geographic propagation, the structure of the geo-political and social space and something which approaches the ‘ideals’ of the period. In fact, the logic of a paradigm reaches well beyond the economic sphere to become the general and shared organizational common sense of the period. It could then be called an organizational paradigm. Eventually the socio-institutional framework that will accommodate and enable the full deployment of that technological revolution will follow those basic principles. Thus the mental maps for efficiency guiding both economic and non-economic activities will be congruent.” (Perez 2002, 17).
+
+
+Kostakis (2013) argues that this new organisational common sense is a mode of production which is called commons-based peer production (CBPP). CBPP was first defined by Benkler (2006) to describe how internet-based productive communities use shared resources according to their own rules. Two lighthouses of CBPP are Wikipedia and Linux. Both of them are governed and produced by a community of peers, without or at the most a low level of hierarchy (peer production) and they are not capital-oriented but commons-oriented (see Kostakis and Bauwens 2014). In accordance with Benkler (2006) and Kostakis (2013) CBPP is assumed to be a well fitting social institution for economic activity in the ICT-Paradigm. The reason for that has to do with the characteristics of the ICT-Paradigm and information in specific. As will be argued in the following chapter, information production has low marginal and can have low transaction cost. CBPP utilizes these characteristics, because it premises on modularity (see Kostakis 2019). Therefore, the resource intensity, i.e. the threshold, to participate in value creation of CBPP lower than in casual modes of production. For example, contributing to Wikipedia only requires access to the internet, can range from small to big contributions and is evaluated by a decentralized system. So the strength of CBPP originates from enabling a large number of distributed actors to contribute. This is why Wikipedia outperformed Britannica, which has had a more centralised and capital-oriented system of information production. Applying CBPP in different realms of value creation promises to increase the number and balance the individual share of contributors on value creation, which also could have an impact on democratization of an economy. All together, chapter 3.2. has given reason to foster CBPP when making policy in the ICT-Paradigm, especially when attempting to realize the synergy phase, i.e. golden age, of the ICT-Paradigm. Following up, the author will take a closer look into what lies at the core of the potential of CBPP.
+3.3. The dynamics of networks and the economics of information
+In order for CBPP to flourish, it relies on the internet, because it enables remote cooperation of large numbers of people. The internet itself is nothing but a network of networks and is in principle a network. So, understanding the dynamics of networks is key for developing a strategy to enhance CBPP, because in fact it is network effects that make CBPP so strong. Network effects is a term for the phenomenon that one individual actor can only gain a limited amount of knowledge, but if he or she shares his or her knowledge with others and these others do share at least the same amount of knowledge, the individual’s net-gain is positive as soon as the network consists of more then two peers (see Weitzel & Wendt 2000).
+
+
+To illustrate this point, one can take the example of the development of the internet. One of the most important factors for its success was the implementation of common standards that enabled the different beforehand isolated networks to be compatible, i.e. to exchange information and become a network of networks. This process of making the networks compatible was enhanced by the US-Government by making it a requirement for funding of research on the internet. (see Leiner et al. 2009) The more networks became compatible with the internet, the more it grew and the more it became attractive to join and to contribute. The bigger the network, the higher the network effects.
+
+
+The type of CBPP in this paper however does not only touch the realm of software, but hardware also. Software is information and consists of binary digits (bits), but hardware consists of atoms. Information and hardware have different economic characteristics. Information is a non-rivalry good and it’s production has low marginal costs[1] and in the process of information production information is the main input and output. With hardware this usually is not the case. The amount of people making use of a piece of hardware is limited, which makes it a rivalry good. The inputs or outputs of hardware are often not hardware. To make it short, information has low marginal and transaction costs[2] and hardware often has high marginal costs. (see Benkler 2006, p. 35-57) The author will come back to this distinction in the end of this subchapter.
+
+
+The low marginal and transaction costs of information production are a key precondition for the success of lighthouse projects of CBPP in the virtual realm such as Wikipedia or Linux (Benkler 2006). But CBPP can also take place in the physical realm. Kostakis, Niaros and Giotitsas (2015) argue that makerspaces extend CBPP into the physical realm. Makerspaces, i.e. fab labs, are open production sites with machinery such as 3d-printers and laser cutters for costs of about 100.000 € in total within which almost anything can be made (see Mikhak et al. 2002). Hence, it is relevant to analyse the marginal and transaction cost of production in makerspaces to understand if and possibly how CBPP could impact production of physical goods. To understand the marginal cost of physical production in makerspaces, we must differentiate two categories of production in makerspaces: 1) the product is designed and manufactured in the makerspace and 2) an existing design is obtained and engineered. Assuming that makerspaces do not specialize, category 1) is subject to high marginal costs; every further product needs to be designed from scratch i.e. high effort for every further product. Production of category 2) has lower marginal cost, because the design exists and only needs to be executed. Currently, production of category 1) prevails. To make CBPP in the physical realm as much of a success as in the virtual, production of category 2) needs to be enhanced.  (see Osunyomi et al. 2016a; Osunyomi et al. 2016b; Buxbaum-Conradi et al. 2018)
+
+
+In terms of profit making, microeconomics teaches that a reduction of marginal costs and non-rivalry of goods restraints profits. As this chapter has elaborated, CBPP has low marginal costs in the virtual, but higher marginal costs in the physical realm. So, tendentially, with CBPP profits are to be made in the physical realm. The business case of Open Source Ecology (OSE) STEAM camps is exemplary for this. OSE STEAM camps are collaboratively held workshops where one can learn digital fabrication with a focus on the designs of OSE. Several STEAM camps are held at the same time and each of them covers a different part of the curriculum which it live-streams to the other sites where the camps are held. So, the designs of OSE are free and open source, because spreading them around the globe has low marginal cost, but in order to make use of these designs, certain skills are required. Learning these skills takes around nine days (length of a STEAM camp) and a site with a set of certain machinery, i.e. has higher marginal costs. Workshop participants pay fees that finance the local distributors and OSE. Initiatives like OSE proof the potential of CBPP and how the benefits of the ICT-Paradigm can be reaped, but what is not clear yet is how these benefits can be reaped at larger scales. Therefore, the following chapter 3.4. will present a method to steer a brought techno-economic transformation towards a certain goal.
+3.4. Influencing the directionality of a socio-technical transformation with mission-driven innovation and coalition building 
+The previous chapters have analyzed the current socio-technical situation and presented a mode of production (CBPP) that has enormous potential for realising a golden age of the ICT-Paradigm. Following up, this subchapter will present a method that can steer the direction of the socio-technical transformation. In the case of this paper, this method could potentially be able to diffuse CBPP to steer the directionality of the ICT-Paradigm towards a synergy phase, i.e. a golden age. It is argued that this must be initiated by a coalition of top-down and bottom-up players, i.e. the state and civil society.
+
+
+It is a popular myth that private venture capital provides seed money for high-risk investments, which will result in highly innovative businesses (see Zider 1998). But taking a closer look at what venture capital actually does, a different story prompts up. Because in fact, only startups which have already proven the viability of their business model, or have a business model that has proven to be successful elsewhere, receive funding from private capital. Innovation by definition however would not only be a new business but a successful commercialization of an invention (see Schumpeter 1949), which is why it must be concluded that in reality private venture capital does not enhance innovation in its actual meaning. In fact, it is mostly public venture capital that pursued such high-risk investments. If we additionally take into account that an economy’s potential to grow is defined by the rate and the direction of innovation, public authorities actually have significant power to steer an economy. Therefore, the question of how the rate and the direction of innovation can be determined arises. In this regards, states have a set of tools (e.g. taxation, regulation, subsidisation) to systematically funding a certain direction of an economy, which businesses are not able to do. When government takes the lead in the growth process, the private sector will follow as the new direction becomes more mature and the risk declines. This accommodation of the private sector should be supported directly through policies that make it more profitable for businesses to invest into the direction the government has set. (see Mazzucato 2015)
+
+
+Inspired by the success of setting the goal of putting a man on the moon, recently, it has become popular for governments to adopt the aforementioned understanding of a proactive economic innovation policy by pursuing a missions-oriented approach. For example, the next round of the biggest R&D program of the European Commission “Horizon Europe” with a budget of around 100 billion € will circle around five mission areas (or wicked problems): cancer, soil health, adaptation to climate change, clean oceans and climate-neutral cities. Hereby, innovation is directed towards the solution of these five issues. This is how the state can practically lead innovation and thereby growth into a certain direction of public interest. (see Mazzucato 2018)
+
+
+The missions-oriented approach described previously has a top-down character. This paper relies on the findings of Kostakis (2013), who states that civil society can also take on a role in giving the trajectory a directionality, when it organizes itself in CBPP (Benkler 2006), or/and when civil society works hand in hand with the state. In the context of CBPP, which is at the core of bottom-up economics (see Redlich 2011), it is important to add that the missions-oriented approach can also have a bottom-up aspect where civil society takes an active role in achieving the mission objective. Leadbeater (2018) frames this as “innovation movements”. 
+
+
+Innovation movements cover three different aspects in mission-driven innovation: First, innovation movements help to set the mission and define what its purpose is. It is just the overall goal that is set. The exact way to reach the goal is chosen by the individual actors. The second role innovation movements have is making up for the supply side of innovation by generating and circulating knowledge and technology. They also emulate existing innovations and are often embedded in scientific communities, where shared challenges are met with different solutions. This leads to high synergies amongst the different actors of the coalition. Third, innovation movements can also work on the demand side, i.e. “make markets”. These new markets establish when the innovation movements give blueprints of how consumer needs are met to a higher degree with the innovation brought about. Adding to this, movements easily spread the knowledge of how innovation is used in an effective way, which leads to fast diffusion of the innovation. (Leadbeater 2018) Another aspect is the challenge of collective action and coordination. Actors come together in a coalition when they can submit to the mission objective. Therefore members of a coalition probably have at least some similarity in their values and / or cultures. In this sense, the mission objective is “uniting” the different actors of the coalition and will more likely trust each other and hence more likely make complementary commitments and create synergies amongst each other. Leadbeater (2018) says that this is key for shifting from one system to another. It makes a coalition strong.
+
+
+Putting mission-orientation and innovation movements together, one explores the contours of a powerful method for influencing the direction of innovation, especially if applied to CBPP, which is what chapter 3.5. elaborates on.
+3.5. Synthesis - a toolkit for realising a golden age of the ICT-Paradigm
+Previously, it was elaborated on the current stage of the socio-technical transformation and how brought techno-societal change can be approached by governments in coalition with actors of civil society. The following subchapter 3.5.1. will derive where this brought socio-technical change should be steered to, i.e. what a golden age of the ICT-Paradigm would look like. Afterwards, subchapter 3.5.2. will develop the toolkit that is supposed to realise a golden age of the ICT-Paradigm.
+3.5.1. Defining mission goals - towards a golden age of the ICT-Paradigm
+According to Perez (2002, 124) a golden age is characterised by a dominance of production capital in the growth process, which leads to an equalisation in the overall income distribution. Perez (2002, 124) further elaborates that production capital “is mainly interested in further pursuing each technological trajectory, in order to profit fully from the investment already made, from the learning and experience acquired, from the externalities available, including the education of consumers and suppliers, and from the innovative paths well mastered.” As a result of the overall wealth increase, golden ages had enabled governments in previous techno-economic paradigms to take over risk from individuals, i.e. implement social welfare legislation (see Perez 2002, 130).
+
+
+Alongside such brought aspects, a golden age of the ICT-Paradigm would manifest in a change in the way products are made towards sustainability, i.e. the mode of production. Therefore, the process of production in general needs to be taken a look at first. Production starts with the design process. But even before that, a need for a product is identified. How is this done and who defines which products are needed? It is often done by marketing of capital-oriented businesses, which by definition focus on creation of exchange value and not use-value. This has created a linear economy, i.e. a trash producing system. For transitioning into a circular economy, innovation movements (previous chapter) should have a bigger say in the process of innovation, because they will rather focus on use-value, instead of exchange value. At this point, makerspaces are key, because they empower communities to invent technology to meet the needs that they themselves prioritise under their own terms. After defining a need for a product, the design process is initiated. Products need to be designed in a way that they can be repaired, recycled or adapted for other uses, i.e. lifetime design. Modularity is an important aspect in both the design process and the design itself (for a detailed discussion see Kostakis (2019)). Therefore, designs ideally are open, or at least their ingredients and instructions how they can be recycled (for a definition of open source hardware see Open Source Hardware Association 2019). Also, the design needs to be replicable in distributed manufacturing facilities. With 3D-printing this has already happened, since there is plenty of open construction manuals for 3D-printers that can reproduce themselves. Another factor that needs to be taken into account in this matter is that CBPP has a characteristic of openness and of being commons-driven instead of capital-driven. This makes the CBPP-design process naturally strive for a maximum of quality, sustainability, modularity and more, which in other words gives no incentive for planned obsolescence, but a high incentive for compatibility. (See Bauwens 2014) This means that these products will have longer life cycles and be adaptable to the changing needs of the users. In addition, the materials used for fabrication should be gained from recycling processes, which will gradually become more likely as more products are designed for recycling.
+
+
+From a more macroeconomic perspective, in a golden age the economy needs to stay within the boundaries planet earth sets (see Raworth 2017). Therefore, some think that “we have to abolish this damn growth imperativ”, as was said by the engineering professor Wulfsberg (2019) in a keynote at the interdisciplinary congress of the future of value creation. What he meant was the gross domestic product (GDP). However, what Wulfsberg (2019) should have meant is to put an end to the growth of the extraction of resources due to economic activity. This discussion is being done by social metabolism, the science of the flow of resources, which defines economics as a subsystem of the natural environment. Here, the question is, whether a credit based positive GDP-growth economy can have a negative growth in resource extraction thru circular design and practices. This opens up the discussion of value, because GDP-growth is the growth of things that humans put a price tag on. If one looks at the thinking of “small is beautiful” (Schumacher 1978) and how it evolved, then one gets an idea of how the problem might get solved. Because capitalism enclosed this worldview, i.e. you can pay a lot of money for a yoga session. This shows that value is relative. So what is needed is a shift in what is perceived as desirable, i.e. what is put a price tag on. If the overall mindset changes, then also markets and politics will follow. For example a student politicised in “Fridays for Future” is willing to pay more for oat-milk then cow-milk, because he internally prices in the negative externalities of cow-milk. While the oat-milk consumption leads to a higher GDP, compared with drinking cow-milk, the CO2-Emissions are reduced ceteris paribus. To sum up, the possibility to have a reduced flow of materials and positive GDP-growth at the same time rises as this reduced flow of materials itself is perceived as being more valuable. From a micro-economic perspective, negative externalities must taken into account internally by consumers, or by regulation. What also needs to be mentioned in this context is the Jevons-Paradox, which describes the phenomenon that increasing efficiency in the technology used overall still results in a higher flow of resources, because the growth of GDP-Wealth triggers feedback loops, i.e. many efficient machines still make more waste then fewer un-efficient ones (see Jevons 1866). Therefore, the opening of designs, which could to some degree be seen as the supply side, needs to be accompanied with a shift in the overall perception of value that takes into account externalities and is oriented more towards use value, which may be seen as the demand side, to sell the locally fabricated products.
+
+
+Keeping the aforementioned in mind, the crucial point is the sinking capital intensity of production.  The low capital-intensity could be an answer to the problem of the “race the bottom” caused by the weak stand national governments have when confronting globalised capital (see Olney 2013). The cooperation of globally distributed actors working on an abundance of the means of production creates a stream that enables coalitions of formerly weak actors to beam themselves up to the forefront of innovation. Therefore, the outlined golden age of the ICT-Paradigm would include positive answers to the social and the ecological question of our times. For engaged regions this would mean a subsidiarisation of value creation, i.e. good work for many people. The following subchapter will sketch a toolkit how regions can benefit from this aforementioned stream. 
+All together, in a golden age of the ICT-Paradigm the economy would be regenerative instead of extractive. Achieving that requires a multifaceted approach including e.g. fostering commons-oriented design and fabrication practices, actions for raising awareness and regulation.
+3.5.2. The toolkit
+A toolkit would be appropriate if the strategy it produces could realise a golden age of the ICT-Paradigm. In this paper the term “toolkit” describes a set of actions of a group of actors to steer the socio-technical transformation towards CBPP that can be applied in other places than Hamburg as well. The toolkit is derived from the insights of the selected literature. In the previous chapters the analytical framework TEPS has been used to show that we currently are at the turning point of the ICT-paradigm and that the cooperative approach of CBPP is a mode of production that has much potential in this situation, which is characterized by a means of production, information, that can lead to low marginal and low transaction costs. The missions-oriented policy approach was presented as a means to steer the direction and pace of innovation and growth. In this chapter these concepts will be synthesized into a joint toolkit to foster CBPP and harness its potential.
+As shown above, we currently are at the turning point of the ICT-paradigm. In order to reach the synergetic phase, i.e. the golden age, this paper argues that CBPP must be deployed on a large scale and in different areas of value creation. So far, CBPP has mostly been driven by bottom-up initiatives or big corporations like IBM as discussed in Tapscott and Williams (2008). Therefore, for a state to enhance CBPP systematically would mean entering relatively new terrain, i.e. uncertainty and risk. But as will be argued afterwards, the potential gain might legitimize the risk.
+
+
+The policy approach would start with identifying a wicked problem which could possibly be solved with positive effects CBPP has for making an economy more regenerative, as described in the previous chapters. This could be done by actors of civil society, especially the ones already engaged in CBPP like makerspaces for example, and / or the government itself.  Next, these actors would start building a coalition. This coalition could then set a mission to tackle the wicked problem by systematically enhancing CBPP. The overall policy approach would be to enhance the early grasps of CBPP by connecting its currently loose ends. As experienced in Hamburg, due to a lack of resources makerspaces can often only focus on the core of their activities, such as 3D-printing workshops, but not for networking, which leaves a lot of potential thru synergies unutilised. The hope is that the stronger the synergies and thereby economic power of CBPP actors become, the more casual businesses and finance will reconsider their business strategies and gradually apply to and integrate CBPP practices, i.e. invest in the commons. So in line with Carlota Perez (2002) approach, it is not the idea for the state to do the transformation completely alone and in opposition to casual businesses and finance. As has been argued in the chapter 3.3., the dynamics of networks and the economics of information, a network becomes more attractive the bigger and more dense it gets. The same goes for CBPP: the more actors participate in CBPP, the more attractive it will become for new actors to participate in it. Therefore, this paper argues that it is legitimate for the state to invest in CBPP in its initial stage, because the bigger it gets, the less investment it will need and CBPP is desirable for a society in general because it fosters circular economic and commons driven activities.
+4. PRACTISE - THE CASE OF MAKING HAMBURG A FAB CITY
+In June 2019 Hamburg joined the international network of Fab Cities. This had been the culmination of a process of connecting the loose ends of actors related to bottom-up digital fabrication to building a community. The following will present an analysis of Hamburgs state with regards to digital fabrication and CBPP in accordance with the toolkit from chapter 3.5.2.. Following up on that analysis, the author reports on the application of the toolkit in Hamburg (chapter 4.2.) and presents the strategy that has resulted from this application (chapter 4.3.).
+4.1. Hamburg’s current situation with regards to digital fabrication and commons-based peer production
+In order to analyze Hamburgs stand with regards to digital fabrication and CBPP, first a definition of what exactly is looked for must be given. In the context of this paper the interest lies rather in bottom-up initiatives, where civil society is empowered to participate in value creation thru digital means. Therefore, businesses or private actors that have no ambition to contribute to networks of online or offline communities are excluded from this screening. The research of the author and that of Schreiner (2019) shows that so far there is no systemic net of CBPP infrastructure but rather a loose conglomeration of different initiatives. The interviews can be accessed via a link in Appendix 1. Makerspaces would be the clearest manifestation of CBPP and digital fabrication, because according to Niaros, Kostakis and Drechsler (2017) makerspaces can be CBPP in the physical realm. Makerspaces are open workshops where almost anything can produced with comparably low capital intensity. Prominent tools in these shops are 3D-printers and laser-cutters. However, the most systemic one is the fab labs of which Hamburg currently has four (Fab Foundation 2019). Fab labs are makerspaces that belong to a global network of close to 2000 fab labs. In order to become a fab lab, a makerspace must have a minimum of a certain set of tools and subscribe to the fab lab charta. The fab charta guarantees easy access to the tools. However, there is 15 makerspaces that offer digital fabrication, but do not subscribe to the fab lab concept and also those that only have not the whole set of machinery that is required for being a fab lab (Verbund offener Werkstätten 2019). In addition to open workshops, Hamburg has eleven repair cafés, which are places where usually electronic gadgets can be repaired without charging fees. These places rather seldom use digital fabrication but the way knowledge and tools are shared is peer to peer and the mentality is in line with commons-oriented initiatives. As an experience of the research being done in Hamburg, the author has learned that the management of repair cafés would like to “upgrade” their sites to makerspaces. This is why repair cafés are listed in this screening. Other than these initiatives, Hamburg has research institutions that have been dealing with the topic of either CBPP, digital fabrication, or both in their research, such as the Laboratorium Fertigungstechnik at Helmut Schmidt University and the Institut für Technische Bildung und Hochschuldidaktik at the Technical University of Hamburg.
+
+
+In cooperation with Schreiner (2019) the author identified the following characteristics of makerspaces in Hamburg, that are structured according to the business model canvas:
+
+
+In terms of key resources, the study names facilities in which the users can work without interruption and that allow for interaction with other users. This space for interaction is quite relevant because it is necessary for learning processes that is at the core of commons-based peer production. Also, tools that can be used in sharing processes to better utilise capacities were mentioned as being important. Another key resource is digital fabrication technologies, such as laser cutters and 3D-printers. Adding to this, skilled personnel that is able to teach less skilled users is also important. The teaching is usually done thru learning by doing by assisting in realising certain project ideas.
+
+
+Among key partners are the users themselves. Three of the makerspaces in Hamburg see them as shareholders of their own organisation, because the users become members of the non-profit and pay member fees. Another key partner is the government, because it often funds makerspaces. However, only one makerspace receives non-project based funding by the government. Other than that, the government funding is project based and can therefore not secure the long term existence of the makerspaces. The funding for two of the makerspaces comes from the ministry for culture and media, which reflects that the government has so far rather seen a cultural value in makerspaces and not an economic one. A problem that arises due to funding by the government is that the political will to fund might change due to elections. In addition, sources of funding are for-profit businesses, private investors and philanthropic foundations.
+
+
+The interviewed makerspaces perceive the core of their value creation in education, innovation, social community building, sustainable thought patterns and in repairing and recycling.
+
+
+The study finds that users of makerspaces in Hamburg do not mainly belong to one group, but can be considered as diverse. Differentiated by their function, makerspaces in Hamburg are used by artists, businesses, hobbyists, self-employed, start-ups, university students, apprentices and school students. The users of the makerspaces in Hamburg are diverse but in terms of age, occupation and their distribution can be classified into the following groups:
+
+
+* 61 and older (10 %) - seniors.
+* 35-60 (40 %) - typically fully employed people that use makerspaces in their spare time.
+* 20-35 (30 %) - typically university students.
+* 19 and younger (20 %) - kids and teenagers.
+
+
+According to the study the relationship to users differentiates the makerspaces in Hamburg into two different groups. One is the group that gives access only to members and the other group consists of those makerspaces that gives access to users that are not members. Another criterion is the amount of opening hours per week and whether they open during late evening (afterwork) or rather during day time (casual business opening hours). However, the access that the general public has to the makerspaces is fairly limited and usually does not exceed 5 hours per week. For getting more access time, it is usually required to become a member of the organisation that organises the makerspace or being a member of the organisation that makerspace is embedded in (e.g. being a student of university that a makerspace is embedded in).
+
+
+In terms of marketing the makerspaces in Hamburg use flyers, workshops and social media for their active marketing. Passive marketing is pursued via cooperation with other initiatives. Also, new users are acquired via their need for help or tools for certain projects.  
+
+
+The main source of funding among makerspaces in Hamburg that are not embedded in bigger organisations like universities are membership fees. These makerspaces can only fund their bigger investments for machines such as laser cutters via private donations. Those makerspaces that are part of bigger organisations mainly receive funding from there organisations their are embedded in. The project-based application for funds is perceived as highly complex and takes much effort.
+
+
+The costs of makerspaces can be be categorized into the bigger investments into machinery and equipment on the one hand and running costs such as labor costs, lease rental charges, costs for materials or maintenance costs on the other hand. Also, makerspaces that are embedded in bigger organisations often receive funding and facilities from the institutions they are embedded in. Those makerspaces that are not embedded in bigger organisations, have to stem all costs on their own and increasingly face difficulties to find an affordable room within the city. A promising method that is emerging gradually is the replication of makerspaces in makerspaces themselves. This means that makerspaces can fabricate the tools they use with their own tools. For example, the RepRap 3D printer consists of many plastic parts that the printer itself can print. As open hardware repositories grow, the potential to self-replicate grows and brings down the cost of machinery decisively.
+
+
+The challenges facing the makerspaces in Hamburg are the following. A big issue that is mentioned by all makerspaces is the communication and cooperation with the government and politics. Concretely, the makerspaces do not really know whom to refer to in order to communicate with the government. This makes it inefficient to count on the help of the government in finding facilities. Yet another problem that makerspaces in Hamburg face is legal liability. Especially the fact that in makerspaces people handle dangerous tools makes the liability question very relevant. Legally, the matter of who owns the rights on innovation that takes place in makerspaces is relevant as well. This can be seen as a threshold for businesses to outsource inventions to makerspaces.
+
+
+There are some needs that makerspaces articulate. All makerspaces demand more financial support for their initiatives. Concretely, one makerspace mentioned the idea of listing all makerspaces on a Hamburg-wide platform differentiating among their location and services. This platform could not only serve as a tool for marketing, but also to communicate, cooperate and drive synergies among each other. But here again, the main obstacle for these cooperation is actually the lack of resources in time and money. “The makerspaces are busy with fighting for their own survival” (Interview with Welcome Werkstatt e.V. in appendix). A hope that is mentioned is that the application for bigger funds is pooled. The makerspaces that yet do not have a full time lab-manager wish to have one. The study shows that from a certain size on, a makerspace can only be managed with a full time manager. All makerspaces wish to complement their machinery and expand their services. The lack of paid staff also causes an underutilisation of existing machinery. Therefore, a platform that enables organising a shared use of these existing capacities seems very useful. In addition, the makerspaces find it useful to implement the question of facilities for makerspaces in construction policies in general.
+
+
+Finally, the interviews show some tangible opportunities. The federal state of Germany has passed legislation (Kultusministerkonferenz 2017) that requires every federal state to implement digitalisation in education curricula. However, there is a lack of specification what exactly is meant by digitalisation, teachers lack competencies in digitalisation and schools lack machinery to teach digitalisation. This is a chance for makerspaces, because they already have machinery to teach and also have the technical skills to do so. One way of organising this could be to open the makerspaces for schools during the day time and open them for conventional communities later on during evening time. Another opportunity is vocational training, which is a popular 2-3 year program that is offered in cooperation with mainly small to medium sized companies with the state. Typically, students spend part of the week in vocational school and part in companies. Digital fabrication could become a regular part of curricula of vocational training make great use of existing facilities.
+4.2. Implementation of the toolkit - building a coalition and defining Fab City as the mission objective
+Having the theory in mind and facing the findings of the study presented in subchapter 2.1., the author had started contacting individuals and institutions (actors) that could potentially join in setting a mission objective and cooperatively pursuing its accomplishment in a coalition. As some of the contacted had already been aware of Fab City, it was discussed and decided to make use of the Fab City concept to frame the mission objective. It is perceived as being an appropriate means away from an extractive economy, i.e. towards sustainable development. The idea of Fab City had originated in the Fab Lab movement. A Fab Lab is an open workshop in which anyone can make almost anything. Fab City aims at scaling the dynamics of a Fab Lab up to the city level in a combined top-down and bottom-up approach. The concrete objective that Fab Cities aim to achieve is manufacturing all physical products within the city by the year 2054. (Fab City Global Initiative 2016) Having started in 2004 with Barcelona, in 2019 already 32 cities around the globe have joined. In Hamburg within two months, 26 actors had joined the coalition, ranging from the Behörde für Wirtschaft, Verkehr und Innovation (BWVI) (Ministry of Economic, Transport and Innovation), research institutes and makerspaces to business accelerators (see Appendix 3.). Leadbeater (2018) says that a coalition ideally consists of actors with different political backgrounds. This enables a broader and more powerful coalition in the end, because potential actors can be contacted from a member of the coalition that fits its political background. It does not matter so much what the coalition is about, but more by whom and how it is presented.
+
+
+As part of the initial meeting of the Fab City Hamburg Consortium in the ministry of economic affairs a SWOT-Analysis for the strategy development of the Fab City Hamburg was conducted (Appendix 4.). The SWOT-Analysis has given important insights to the overall strategy building for the Fab City Hamburg Consortium. For example, it has been decided to only go online with an own website once there is more substance to the concept.
+
+
+One, if not the, most important aspect of the strategy is to enhance synergies among the members of the coalition. The experience of the Hamburg Fab City Consortium so far shows that actors often are so busy with their own activities that they do not pay enough attention to what the other actors do. Knowing of each others activities however is an important precondition for creating synergies. Therefore, naturally the different ends of the network do not work together so well. We have come to understand the alignment of forces to be a central part of coordinating the network. This not only includes making the activities of the different actors visible to each other, but also to actively encourage and nudge them to cooperate.
+4.3. Strategic focus areas for Fab City Hamburg
+As an outcome of the participatory action research, the findings from the study on Hamburg’s current situation regarding CBPP and digital fabrication and the application of the toolkit  is that the strategy to achieve the Fab City mission objective should focus on eight strategic areas. These areas have emerged from a set of workshops and meetings with different members of the coalition and are not ordered in chronologically. What combines them is that they utilise the potential that CBPP has in the ICT-Paradigm by aiming at achieving the Fab City objective. The fields represent areas of competence and / or necessity to achieve the Fab City mission objective. Also, the fields are not fixed, but can be complemented. The eight fields are explained subsequently. For practical reasons, distributed manufacturing infrastructure and (re-) generation of resources are subsumed under subchapter 4.3.4., which is why there is seven subchapters for eight strategic focus areas.
+4.3.1. Sustainable intensification of agriculture and regeneration of soils
+Open source hardware has strong potential for strengthening urban rural linkages by improving an even distribution of value creation along the urban-rural continuum. Currently the trend urbanization leads to dying rural areas and flourishing urban areas (see UN-Habitat 2017). In the case of Hamburg we see that the city's periphery increasingly becomes a ring of suburbs. Houses and property per person become bigger, prices go up and agriculture becomes unprofitable in such areas, which is why it has to distance itself from the city into rural areas. At the same time, according to members of the Fab City Hamburg consortium that are experts in agriculture, agriculture in general is under economic pressure, which is due to three interconnected factors: 1) the need to compete in global markets of agricultural produce due to liberalisation of trade policies, 2) increased automation thru technological progress and 3) the bias towards large scale farmers of subsidies provided by the European Union. 
+
+
+Liberalisation in trade policies has led to a growing share of imported agricultural products in domestic markets. Local farmers have to compete with farmers in North and South America that often face less regulation and/or have lower labor cost, i.e. have competitive advantages. EU-Agriculture reacts with an increasing automation, more usage of chemical fertilisers, pesticides and subsidies given by the EU-Commission. The way that these subsidies are given favors large scale farmers over small scale ones, because the amount of subsidies given is derived from the expanse of a farm. This all together makes many small scale farmers in the EU resign. Their land is then cultivated by other farms, so in total there is less farms and the average size of farms is increasing. This development has severe implications in the social, ecological and economic sphere. Because less people are able to participate in agricultural value creation, the country side can offer less jobs, young people move into cities, the soils are degraded and urbanisation is reinforced. The farmers that stay farmers become alienated from their work and their land. Ecologically, farming on large scale farms makes chemical fertilisers and monocultures necessary, which lead to degrading soils, decreasing water quality and collapsing ecosystems. Gibbs and Salmon (2015) depict degradation of soils as a worldwide phenomenon. Large scale agro-chemical monocultures are also less resilient towards climatic shocks like intensive rainfalls, heat and droughts, which in return makes incomes more volatile. Climate change makes climate shocks more likely. Therefore, economically, the future of large scale agro-chemical monoculture businesses seems not so bright.
+
+
+All together, this is the problem setting facing the rural-urban continuum and its dynamics. The following will elaborate on a recommendation that addresses these issues by making use of new technological opportunities, such as open source hardware and insights from development economics.
+
+
+Translating the Fab City idea to agriculture means to enhance local agricultural production thru a sustainable intensification that improves the quality of soils, water and the ecosystem. Open source hardware enables to increase the output per acre with comparably low cost (see Cox 2015). One may call this type of agriculture open source hardware agriculture (OSHA). This policy recommendation centers around creating an industrial park for OSHA. The state shall tender a special economic zone where early stage OSHA can flourish and different initiatives can drive synergies amongst each other until their development reaches a competitiveness that allows reduction of infant industry protection. This idea originates from innovative synergies early capitalist actors in italian cities drove amongst each other and the historically proven economic development strategy of subsidizing increasing returns industries. Reinert (2007, p. 73) depicts this development strategy as: “...the wealth of the cities was gradually perceived to be a result of synergies: people of many different trades sharing a community.” This was then also called a “common weal” (Brunetto Lattini c. 1220 - 1294; Niccoló Machiavelli 1469 - 1527)). In this tradition Reinert (2007) derives it to be the role of the state to make the common weal spinning. In line with this, the OSHA farmers will become economically successful when they drive synergies amongst each other, which they can do if they are situated near to each other in one special economic zone. This success will be visible to others and little by little the direction of growth in agriculture may change towards CBPP and sustainability.
+
+
+Taking a closer look at the economics behind OSHA, one becomes aware of the fact that open source hardware for small scale farms enables farming to increase its returns per acre. Increasing returns means that the ratio of output by input increases with extension of production. Usually agriculture is considered a typical decreasing returns economic activity, because the size of the land is limited. Once all land is cultivated, it becomes capital intensive to increase the ratio of output by input, not to mention the negative external costs conventional intensification result in. Open source hardware will not rise the returns to levels as the software industry for example, but it will at least increase returns per acre compared to agrochemical agriculture. The degree to which returns turn positive depends on three factors, which are 1) the skill of the farmer, 2) the quality of the soil and 3) the technology. The two former factors are not fix and can be upgraded over time, skills quicker than soil quality. The idea behind the economic zone is a mutual beneficial learning system as experienced in makerspaces with strong communities. The technology-factor however, has to be differentiated into two different paradigms: agrochemical monocultures on the one side and small scale and diverse farming on the other side. In the realm of agrochemical monocultures investments are higher, because the technology is simply more expensive. This is due to the trend of industrialisation agriculture faced over the last century, but also with the structure of the market of technology for agrochemical monocultures, which is dominated by closed source companies like John Deer for example that are specialised on large scale farming. So for investments in technology to pay out, farmers need big farms. The other paradigm is relatively new and can be understood as a counteraction to the aforementioned technological paradigm. The example of Farm Hack[3] shows that the farmers were upset with the closed source technology they were provided with. So they decided to start hacking it in order to be able to repair it themselves. They also started developing their own tools and sharing the designs online. Farm Hack is not the only community of farmers that does this, but there is also L’Atelier Paysan[4] from France, or Open Source Ecology for example. In addition, individual farmers contribute their designs to a database that can be accessed for free, a global knowledge commons. The way these designs are produced is CBPP. The agricultural technology produced with CBPP tends to meet the demand for small scale farmers. So the existence of the knowledge commons makes it cheaper for small scale farmers to increase their output by input ratio and therewith makes them achieve more increasing returns.
+
+
+Ecologically, it is relevant that OSHA farmers are able to intensify production without fertilisers. In addition, the way they produce has a high variety of plantage, in contrast to monocultures. Therefore, OSHA increase the quality of  the soil, result in higher bio-diversities and make the cultivated land more appealing to both humans and animals. Also, over time the increased soil quality increases the output. This all together opens up opportunities for OSHA areas also serving for  recreational purposes. The industrial area will allow for new and flexible ways of gaining income. The low threshold towards being a productive farmer enables doing farming as a part time job. A possible model could be working as farmer for two days a week and working in the IT-Industry from the local coworking space for the rest of the week. Agricultural solidarity coops proof that this division of labor with unskilled labor force is feasible (see Wellner & Theuvsen 2017).
+
+
+OSHA enables to farm without chemicals and not lose profitability. The Rodale Institute has pursued a long term farming systems trial in which it compares the performance of agro-chemical to organic farming. The outcome is that organic farming releases 40 % fewer carbon emissions, uses 45 % less energy, leach no toxic chemicals into waterways, improves the quality of the soil and has up to 40 % higher yields in times of drought (Rodale Institute 2019). 
+
+
+To sum up, the special economic zone has the potential to experimentally develop a solution to the aforementioned problem setting that faces the countryside. The value creation per acre is increased and more people can find work while the ecosystem improves. As argued above, open source hardware makes it possible to induce a paradigm in agriculture towards small scale and sustainable production that play a crucial role in the solution.
+
+
+How can this policy approach be implemented in Hamburg? While this is written, one actor of the Fab City Hamburg Consortium is pursuing a call for OSHA makers to join in a one week hackathon, where OSHA machines will be developed and built. Following up on this event, this paper recommends making a Fab City Consortium meeting with stakeholders for a OSHA special economic zone including OSHA makers, government officials (representatives from the ministries of economic affairs of Hamburg and the neighbouring state Schleswig-Holstein), early adopters of small scale and highly intensive farming thru technology methods and Fab City Hamburg consortium members that have skills related to the idea. This meeting shall discuss a road map to realize the special economic zone. Relevant aspects that should be discussed are which different economic activities should be subsidized and allowed to settle within the zone in addition to OSHA activities themselves to make the common weal spinning. A coworking space to attract services digital nomads usually provide could be an ideal part of a composition for the different economic activities driving synergies among each other. For example, web-space developers could help in marketing the agricultural produce. In addition, a makerspace specialized on OSHA could be quite useful. A franchise of Open Source Ecology (OSE) could be a good way to make the makerspace a success, because the business case of this model has been proven to be realistic by OSE itself. According to a case study on OSE by Moritz, Redlich, Grames and Wulfsberg (2016) it is a non-profit (hybrid) OSH organization, located in Missouri. It was founded in 2003 by Marcin Jakubowski and is a network of farmers, engineers and supporters. It is building the Global Village Construction Set (GVCS), which entails 50 modular, low-cost, high-performance machines that cover all relevant areas of living and cultivation. The idea of initiating the special economic zone with an OSE franchise is elaborated in the following.
+
+
+At the time this is written, OSE calls for collaboratively spreading its open source business model around the globe under the term STEAM Camp[5]. This is a perfect chance for the Fab City Hamburg consortium, especially in the aforementioned OSHA context. It plays into hand perfectly with the OSHA hackathon mentioned above. Several actors from the Fab City Hamburg Consortium can engage in the process and in the end of the nine-day curriculum, new initiatives with business models are born and can serve as first initiatives making use of the aforementioned special economic zone. From the perspective of the theoretic framework of this paper, the development of open source businesses is a creative destruction of closed source business models. The evolutionary character of capitalism is due to “the new consumers’ goods, the new methods of production or transportation, the new markets, the new forms of industrial organization that capitalist enterprise creates.” (Schumpeter 1943/2003, p. 83)
+4.3.2. Product design
+With reference to the elaboration on the relevance of product design in chapter 3.5.1., the Fab City Hamburg consortium will engage in product design. Alongside internal qualification, there will be exchange with casual manufacturing businesses, Hamburg’s cleansing department and others to increase the share of products that are design in a way that they can either be recycled, repaired or modulated. For doing so, common standards are required. With common standards comes interoperability, which is key for the success of networks. It brings down the marginal and transaction costs. The lack of it is a key reason why the open hardware movement in general (see Carrez 2019) and makerspaces in specific do not yet cooperate to their full potential. As the example of the of the Internet in chapter 3.3. shows, such standards can be enhanced by the state, the Fab City Hamburg Consortium and the global Fab City initiative in this case. This is what should happen in the network of digital fabrication as well. All state-funding that goes to makerspaces should require the documentation and publishing of designs under creative commons licenses. In addition to requirements for tenders, the state can spread commons standards via education in schools and universities, which is elaborated in the following chapter 3.3.3.
+4.3.3. Education
+When it  comes to education there have already been some initiatives in the realm of digital fabrication. Especially the “Initiative Naturwissenschaften und Technik” (Natural Science Initiative)[6] and the Faszination Technik Klub[7] have reached many students. However, the courses focus only on isolated technical aspects and do not mention their potential for sustainability. An other relevant initiative is the Digital Learning Lab[8], which is a platform for online lectures and materials school teacher can use to create or supplement their lectures. It is well addressed by schools in Hamburg and is supported by the government of Hamburg. 
+
+
+As part of the study for this paper, we have brought together relevant stakeholders in the realm of education in Hamburg, including the ones mentioned above. This culminated in the initiation of a process that first combines and develops existing initiatives to a qualitatively good model for lectures. This model will afterwards be tested. If it is ready it will be scaled up, which will be relatively easy, because the Digital Learning Lab is the number one tool in Hamburg to implement the federal digitalisation strategy that the states, which Hamburg is one of, have to implement. In other words, the Digital Learning Lab is accepted and supported by key stakeholders. 
+
+
+The paper recommends to bring together initiatives and develop it into a catalysator for CBPP and digital manufacturing. This has started off with a meeting of the Fab City Consortium Hamburg. In the beginning of the meeting there has been an expert presentation[9] by Lars Zimmermann that has deeply influenced the understanding of education of the Consortium. It showed how sustainability can be achieved thru modularity and digital fabrication. Afterwards, this meeting has discussed a road map for the aforementioned idea. The roadmap includes the attempt to implement and link different education platforms and initiatives that can be linked to the fab city idea. For example, the digital learning lab could be integrated into the fab.city webpage, so all fab cities could benefit from and contribute to the platform. In Hamburg there is specific funds for managing such online learning platforms. This management, which includes evaluating and translating different contributions, could then be done by one actor of the Fab City Hamburg Consortium. So far there is two actors that could do it. One is the “Institut für Technische Bildung und Didaktik” (Institute for technological education and didactics), which has developed and currently maintains the digital learning lab. The other possible actor is the “Institut für Abwasserwirtschaft und Gewässerschutz” (AWW) (Insitute of Wastewater Management and Water Protection). The AWW received for such funding and started the platform www.ruvival.de, which provides online lectures for reviving rural areas. The team behind www.ruvival.de develops these lectures itself. The skill sets that they have now could be used to develop online and maintain online lectures in other realms, such as CBPP and digital fabrication. The head of the team has already signaled support for this idea. It will be key to link this initiative to other ones. So a main emphasis should aim at engaging other fab cities with it.
+
+
+School education has the potential to reduce the marginal costs of CBPP, because it can be used to spread standards of digital fabrication to make the cooperation among makers more fluid and compatible.
+4.3.4. Distributed manufacturing infrastructure and (re-) generation of resources
+The more students have received education in CBPP and digital fabrication, the more makerspaces will be demanded and new ones will be founded. The former students that plan new makerspaces should not be left alone. There should be a program by the government of Hamburg to support them and guide them into an intended direction. The following will elaborate in this idea.
+
+
+The aim of the Hamburg Fab City Initiative is to have a makerspace in every neighborhood of Hamburg. These makerspaces shall not only produce new products but also modify, repair, and upcycle existing products and “trash”, i.e. close circles. For example, the precious plastic hardware enables makerspaces to make creative new products from plastic “waste”. There is 104 neighborhood in Hamburg. The government alone shall not do this, but it should rather be approached in a joint way by the government and the civil society together. The education in digital fabrication and CBPP that is elaborated above will lead to an increasing demand in makerspaces all over Hamburg. This demand should be aided with a government program for founding makerspaces. Thereby it can be made sure that standards are met and the growth of the maker movement in Hamburg is taking the direction that is desired. Part of the program is of course financially. The funding should however not be solely done by the government's main budget, but there should rather be administration assigned to help the potential founders to apply for funding by showing which opportunities exist and how application is done in the best way. The funding should be linked to  certain requirements. For example, the documentation and contribution of inventions is crucial for the overall success of CBPP and digital fabrication and should therefore be ensured by making it a necessary condition for funding a makerspace.
+
+
+Another aspect that should be paid attention to is that the management of the makerspaces needs to have professional skills. At least one person within the makerspace, ideally the manager, should have a minimum set of technical skills and should have some knowledge about the potential economic impact thru CBPP. As mentioned above, this could be ensured via only funding new makerspaces when they comply with certain requirements. In a later stage it could become useful to start a program for equipping potential makerspace managers with the desired skill-sets. This would not need to be a completely new university or organisation, but could be done in cooperation with one or more education institutions. The Fab Foundation has already started a similar program called “How to make almost anything” under the umbrella term “Fab Academy”. However, this course costs about 5.000,- € to 6.000,- € and endures six months and is considered to be a full time program. This is quite expensive and it can be assumed that because of the high price, some potential is lost. Therefore, ideally the education program for potential makerspace managers should be for free. If government funds for the program are not sufficient though, the price could be at least reduced for participants that are willing to agree to work for a lower wage as makerspace managers for some period of time. In order for this to work, there would need to be public makerspaces or at least publicly funded makerspace managers.
+
+
+The initiatives to bring school and university students into makerspaces mentioned above is an opportunity to let makerspaces create value that is obvious to casual stakeholders and therefore easier to monetise. The Fab City consortium Hamburg is applying for funding to scale up education in digital fabrication via the Digital Learning Lab initiative. A big part of the funding would be for education units held at makerspaces, which would open up a new revenue streams for makerspaces. This would address the financial issue that the makerspaces in Hamburg face, which was an outcome of the study by Schreiner (2019) described in chapter 2.1. There is several institutions that are part of the Fab City Consortium Hamburg, run open workshops, that do not yet include digital fabrication, but have the desire to upgrade their workshop to makerspaces with digital fabrication. The education units held at these open workshops would include building open source hardware such as laser cutters, cnc-mills and 3D-printers. The open workshops would be upgraded to makerspaces with digital fabrication. Also, the new revenue stream from schooling would reduce the risk of their potential investment in digital fabrication. In addition, the more school students will have attended the digital fabrication units in makerspaces, the higher the demand for makerspaces will become, which will encourage the open workshop that do not yet have digital fabrication to invest in it.
+4.3.5. Fostering free and open source platforms 
+An other tool to facilitate CBPP is funding free and open source platforms. These have appeared as bottom-up initiatives in Hamburg and are investments with potentially high multiplicative effects, because their knowledge is open to others. Open Source Platforms offer designs and products under creative commons or other open licenses. To understand the significance and nature of such investments one must become aware of an important characteristic of the digital transformation. It is the collision of two worlds of economics. One is the 20th century economics that is based on the premise of scarce resources and the other one is 21st century economics which, as the author believes, is and will be based on an abundance of virtual resources thru spreading information with low marginal costs. While artificially limiting access to knowledge is legitimate in the former, in the latter it is not. As argued in chapter 3.3., something that has low marginal cost should not be expensive. A high priced low marginal cost product brings about artificial wealth reduction. Therefore, it is because big tech companies have been allowed to gain and protect exclusive rights on resources and products that should be more open, we face enormous wealth accumulation in the realm of digital businesses and less distributed wealth in total.
+
+
+4.3.6. Distributed energy production
+The non-profit organisation Libre Solar, which is a free and open source platform, has developed modules for open source energy production. The goal should be to make use of the low marginal cost of spreading the design and improving it, in order to get solar panels on as many roofs Hamburg as reasonable. Herefore, the ministry of economic affairs should set up an agenda in partnership with Libre Solar and the public energy provider of Hamburg, that brings the manufacturing, assembling, installment and integration into the domestic energy circuit into energy tariffs. The modules could be produced in the local neighborhood makerspaces. Following up on Libre Solar, there should be a Start Up for distributing open source windmills that is integrated into energy tariffs as described with Libre Solar above. As of now, Libre Solar says that there is one missing module, called inverter, to realize this idea. A goal could be to help Libre Solar develop the inverter to make the distributed energy production system a reality.
+4.3.7. Digital infrastructure
+Part of the strategy of the Fab City Hamburg consortium is to create virtual infrastructure that is necessary to have a mode of production in which production works the way the design is done global and the manufacturing is done local. The virtual infrastructure is necessary for several aspects such as a global exchange of designs or for a prosumer (producing consumer) to know where it is possible to manufacture certain designs. The former aspect is harder to achieve for a local consortium, because it requires to cooperate with a fragmented global open hardware movement. The latter aspect however, is more realistic to achieve in the near future. It could become a feature of the webpage that is going to be released in spring 2020. The goal should be to link a map of the distributed manufacturing infrastructure in Hamburg with a list of designs that can be manufactured in each of these production sites. Ideally however, the coding should happen with as much cooperation with other fab cities in order for not to become an other island of a digital service (see Soe 2018).
+________________
+5. DISCUSSION - IS THE DEVELOPED STRATEGY APPROPRIATE TO HARNESS THE DIGITAL TRANSFORMATION?
+The strategy would be appropriate, if its implementation harnessed the digital transformation, i.e. steered the ICT-Paradigm towards a golden age. This chapter discusses the answer to this question in two parts. First: would the implementation of the strategy influence the directionality of the ICT-Paradigm? Second: If the directionality of the ICT-Paradigm could be influenced, would it be towards a realisation of a golden age of the ICT-Paradigm?
+
+
+The directionality of a techno-economic paradigm is steered by influencing the innovation process (see chapter 3.4.). Innovation is deployment of inventions. Due to the dynamics of the ICT-Paradigm (see chapter 3.3.) CBPP has strong potential to influence the innovation process. For utilising the potential the loose ends of CBPP have they must be tied together. Then, CBPP produces inventions that become innovations and therewith steer the directionality of the ICT-Paradigm. With regards to Hamburg, this study found that indeed there had been no systemic approach for enhancing CBPP (see chapter 2.1.). The application of the toolkit however has brought the political support that had made CBPP actors of the city come together for the first time and triggered them to develop a strategic approach around the concept of Fab City. So, the case shows, external support, especially by the government, can make CBPP actors create synergies amongst themselves. Hence, the toolkit has produced a strategy that, if implemented, will make CBPP more influential. Though, taking into account that the ICT-Paradigm is a global phenomenon, the CBPP actors of Hamburg alone will not be able to significantly steer the directionality of it. However, Hamburg is not the only Fab City, but one of currently 32 worldwide. Also, CBPP is not only enhanced by cities, but also by individuals (e.g. Wikipedia or thingiverse) and other institutions (e.g. IBM contributing to Linux). On the other hand, CBPP means at least partly turning away from what has been considered best practice since, and probably even before, the first industrial revolution, because the basic means of production (information) is not scarce anymore but abundant. In an ecosystem of abundance of resources, the casual business logics do not apply anymore, which not only requires a shift in the visible institutions but also in the mindsets of those involved in the economy. Nonetheless, the physical realm of CBPP is constrained with higher marginal cost (labor, resources) but is therefore also the realm for profit making. This being said, the ICT-Paradigm will bring about a more radical shift than previous industrial revolutions. This more fundamental change can also be indicated as part of the reason why the ICT-Paradigm takes longer to reach maturity than it had been in previous techno-economic paradigm shifts. Still, the growth of CBPP globally has a self-enforcing dynamic (see network effects in chapter 3.3.), which is why one can assume CBPP to become more relevant in the future and then also influence the directionality of the ICT-Paradigm. In sum, it can be affirmed, the implementation of the strategy does influence the directionality of the ICT-Paradigm.
+
+
+Having the first sub-question answered, the following will elaborate whether the implementation of the strategy steers the ICT-Paradigm towards a golden age? According to Perez (2002, 53) a golden age establishes institutions for increasing social cohesiveness, improving income distribution and general well being. Perez continues that these established institutions are closely connected with real production and find some means to expand demand. The implementation of the strategy establishes CBPP as an institution that leads to a subsidiarisation of value creation, i.e. it improves the income distribution (see chapter 3.5.1.). The expansion of knowledge (education) about and of infrastructure (digital and physical) the strategy enhances CBPP on both the demand and the supply side. However, the focus for the first two years is on qualitative growth and only afterwards on quantitative growth with the help of production capital. In the case of Hamburg becoming a Fab City, the government supports CBPP actors to attract production capital. For example, there will be a Fab City Innovation Summit in Hamburg in late 2021 to bring together production capital and actors of CBPP. This has been part of the internal strategy development with the government.
+        
+Summing up, the implementation of the strategy steers the directionality of the ICT-Paradigm towards a golden age by aiming for accomplishing the Fab City goal of locally manufacturing of all locally consumed physical goods by the year 2054. Therefore, it can be concluded that the developed toolkit is appropriate for formulating a strategy that, if implemented, harnesses the ICT-Paradigm, i.e. the digital transformation.
+6. CONCLUSION
+For pursuing a summary and giving a final answer to the research question, whether a coalition of the federal city state of Hamburg and commons-oriented institutions (the toolkit developed in this paper) develop an appropriate strategy to harness the ICT-Paradigm through aiming for accomplishing the Fab City mission goal to achieve local manufacturing of all locally consumed physical goods by 2054, the author briefly recaptures the findings of each chapter. In chapter 3.1., the author presented the TEPS framework to analyse the socio-technical transformation, i.e. the digital transformation, as being at the turning point of the ICT-Paradigm. Following up, chapter 3.2. introduced CBPP as the mode of production and institution with the potential to synergise the forces at play in the ICT-Paradigm. Afterwards, chapter 3.3. gave a brief insight into economics of information and networks and depicted the physical realm as the realm of profit making due to higher marginal cost. Afterwards, chapter 3.4. presented the mission-oriented policy approach as a generic tool to steer a socio-technical transformation towards a certain direction. Finally, chapter 3.5. synthesised the theoretical part into a toolkit to realise the envisioned goal of a golden age of the ICT-Paradigm.
+
+
+With the theoretical background, the current situation of Hamburg with regards to CBPP and digital fabrication was analysed in a study presented in chapter 4.1.. The main outcome was that there is different initiatives but no systemic approach to CBPP, i.e. a scattered field of bottom-up initiatives without coherent support by the state. Chapter 4.2. described how the situation from chapter 4.1. has been faced by the implementation of the toolkit from chapter 3.5.2. and the process of how the Fab City Hamburg consortium was founded as being the coalition in the mission oriented policy approach of the toolkit. Chapter 4.2. continued reporting on how the Fab City Hamburg consortium made use of a SWOT-Analysis as the basis for building the strategy. One main outcome of the SWOT-Analysis was that before starting to spread inventions and communication towards a broader audience there is a need to build more substance, because otherwise the concept is perceived as unrealistic.
+
+
+Finally, deriving from the analysis of the situation in Hamburg and with making use of the developed toolkit, the author presented the strategic focus area with concrete elaboration on how to further develop the progress of making Hamburg a Fab City. Here, the author started out with the recommendation to tender a special economic zone in which businesses related with open source hardware can flourish and drive synergies amongst each other. It is specified that this zone should start off with a STEAM-Camp in collaboration with Open Source Ecology and then successively train farmers to sustainably intensify production. Second, the author outlined the importance of setting and spreading common standards with the help of education. The state should support organisations that set standards and then spread these standards thru making them requirements to funding open source hardware projects and make them part of education curricula. Afterwards, the need to fund the establishment of new and expansion of existing makerspaces was elaborated on. When maker education becomes part of curricula, then physical infrastructure in terms of makerspaces needs to be available much more. In Hamburg the goal was set to have one makerspaces in everyone one of the 104 neighborhoods of the city. Next, the author showed the importance of supporting free and open source platforms that were defined as those organisations that produce or offer designs and products under creative commons licenses. Succeeding, it was suggested to develop the product line of Libre Solar into a full program in cooperation with an energy provider in Hamburg that enables households to install and run solar panels and windmills that are distributedly manufactured and maintained. As it looks now, key stakeholders are also willing to realise the ideas of the strategic focus areas developed as part of this thesis.
+
+
+To sum up, the developed toolkit is being used to make Hamburg a Fab City. So far, the toolkit enabled activating key stakeholders of the city for achieving the mission goal. The toolkit has also proved to be a good instrument to make these stakeholders align their forces. It has become possible to connect the several different initiatives and make them create synergies amongst each other, which has given CBPP a better stand on the city level already after the first 6 months of the process of Hamburg becoming a Fab City. Therefore, if the strategy is fully implemented, a golden age of the ICT-Paradigm is more likely to be realised (see chapter 5.). Concluding, a coalition of the federal city state of Hamburg and commons-oriented institutions (the toolkit developed in this paper) can develop an appropriate (see chapter 5.) strategy to harness the ICT-Paradigm through aiming for accomplishing the Fab City mission goal to achieve local manufacturing of all locally consumed physical goods by 2054. A possible future research question could be how Fab City Hamburg could create and benefit more from network effects of the Global Fab City Initiative.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LIST OF REFERENCES
+Bauwens, M. (2014). Commons based peer production: an introduction. Retrieved from https://www.boell.de/en/2014/07/08/commons-based-peer-production-introduction, 02 January 2020.
+
+
+Benkler, Y. (2006). The wealth of networks: How social production transforms markets and freedom. Connecticut: Yale University Press.
+
+
+Brown, M., & Hale, K. (2014). Applied research methods in public and nonprofit organizations. Hoboken: John Wiley & Sons.
+
+
+Buxbaum-Conradi, S.; Branding, J-H.; Basmer-Birkenfeld, S.; Osunyomi, B.D.; Redlich, T.; Langenfeld, M., & Wulfsberg, J.P. (2018): Lokale Einbettung und globale Kollaborationsprozesse offener Produktionswerkstätten: Ein Einblick in die deutsche und arabische Maker-Community. In: T. Redlich, ; M. Moritz, J.P. Wulfsberg (Eds.), Interdisziplinäre Perspektiven zur Zukunft der Wertschöpfung (pp. 79-92). Wiesbaden: Springer.
+
+
+Cox, D. (2015). A Physiocratic Systems Framework for Open Source Agricultural Research and Development. (Doctoral Dissertation) University of New Hampshire, Durham.
+
+
+Fab Foundation (2019). Fab City Global Initiative. Retrieved from https://fab.city/, 02 January 2020.
+
+
+Fab City Global Initiative (2016). Fab City Whitepaper - Locally productive, globally         connected self-sufficient cities. Retrieved from https://fab.city/, 27 November 2019.
+
+
+Fab Foundation (2019). Fab Labs https://fablabs.io/search?utf8=%E2%9C%93&query=hamburg, 14 November 2019. 
+
+
+Flyvbjerg, B. (2006). Five misunderstandings about case-study research. Qualitative inquiry, 12(2), 219-245.
+Gibbs, H. K., & Salmon, J. M. (2015). Mapping the world's degraded lands. Applied Geography, 57, 12-21.
+Hatch, J., Moss, N., Saran, A., & Presley-Cantrell, L. (1993). Community research: partnership in black communities. American Journal of Preventive Medicine, 9 (6), 27–31 
+Jevons, W. S. (1866). The coal question: an inquiry concerning the progress of the nation, and the probable exhaustion of our coal-mines. London: Macmillan.
+
+
+Kemmis, S., McTaggart, R., & Nixon, R. (2013). The action research planner: Doing critical participatory action research. Berlin: Springer Science & Business Media.
+
+
+Kostakis, V. (2013). At the turning point of the current techno-economic paradigm: commons-based peer production, desktop manufacturing and the role of civil society in the Perezian framework. tripleC: Communication, Capitalism & Critique. Open Access Journal for a Global Sustainable Information Society, 11 (1), 173-190.
+
+
+Kostakis, V., & Bauwens, M. (2014). Network society and future scenarios for a collaborative economy. Berlin: Springer.
+
+
+Kostakis, V., Niaros, V., & Giotitsas, C. (2015). Production and governance in hackerspaces: A manifestation of Commons-based peer production in the physical realm? International Journal of Cultural Studies, 18 (5), 555-573.
+
+
+Kostakis V. 2019. “How to Reap the Benefits of the “Digital Revolution”? Modularity and the Commons.“ Halduskultuur: The Estonian Journal of Administrative Culture and Digital Governance, 20(1), 4-19.
+
+
+Kultusministerkonferenz. 2017. Retrieved from    https://www.kmk.org/themen/bildung-in-der-digitalen-welt/strategie-bildung-in-der-digitalen-welt.html, 02 January 2020.
+
+
+Leadbeater, C. (2018). Postscript: movements with missions make markets. Industrial and Corporate Change, 27(5), 937-942.
+
+
+Leiner, B. M., Cerf, V. G., Clark, D. D., Kahn, R. E., Kleinrock, L., Lynch, D. C., ... & Wolff, S. (2009). A brief history of the Internet. ACM SIGCOMM Computer Communication Review, 39(5), 22-31.
+
+
+Mazzucato, M. (2015). The entrepreneurial state: Debunking public vs. private sector myths (Vol. 1). Anthem Press.
+
+
+Mazzucato, M. (2018). Mission-oriented innovation policies: challenges and opportunities. Industrial and Corporate Change, 27(5), 803-815.
+McTaggart, R. (1991). Principles for participatory action research. Adult education quarterly, 41(3), 168-187.
+Moritz, M., Redlich, T., Grames, P. P., & Wulfsberg, J. P. (2016, September). Value creation in open-source hardware communities: Case study of Open Source Ecology. In 2016 Portland International Co4 of Engineering and Technology (PICMET) (pp. 2368-2375).
+
+
+Niaros, V. (2016). Introducing a taxonomy of the “smart city”: Towards a commons-oriented approach?. tripleC: Communication, Capitalism & Critique. Open Access Journal for a Global Sustainable Information Society, 14(1), 51-61.
+
+
+Niaros, V., Kostakis, V., & Drechsler, W. (2017). Making (in) the smart city: The emergence of makerspaces. Telematics and Informatics, 34(7), 1143-1152.
+
+
+Olney, W. W. (2013). A race to the bottom? Employment protection and foreign direct investment. Journal of International Economics, 91(2), 191-203.
+
+
+Open Source Hardware Association (2019). Open Source Hardware Definition. Retrieved from https://www.oshwa.org/definition/, 14 December 2019.
+
+
+Ostrom, E. (1990). Governing the commons: The evolution of institutions for collective action. Cambridge: Cambridge University Press.
+
+
+Osunyomi, B. D., Redlich, T., Buxbaum-Conradi, S., Moritz, M., & Wulfsberg, J. P. (2016a). Impact of the Fablab Ecosystem in the Sustainable Value Creation Process. OIDA International Journal of Sustainable Development, 9(1), 21−36.
+
+
+Osunyomi, B. D., Redlich, T., & Wulfsberg, J. (2016b). Could Open Source Ecology and Open Source Appropriate Technology be used as a Roadmap from Technology colony? International Journal of Technological Learning, Innovation and Development, 8(3), 265−282.
+
+
+Perez, C. (2002). Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages. Cheltenham: Edward Elgar Pub.
+
+
+Perez, C. (2009). The double bubble at the turn of the Century: Technological roots and structural implications. Cambridge: Center for financial Analysis and Policy.
+
+
+Perez, C. (2010). Technological revolutions and techno-economic paradigms. Cambridge journal of economics, 34(1), 185-202.
+
+
+Raworth, K. (2017). Doughnut economics: seven ways to think like a 21st-century economist. Hartford: Chelsea Green Publishing.
+
+
+Redlich, T. (2011). Wertschöpfung in der Bottom-up-Ökonomie. Berlin: Springer-Verlag.
+
+
+Reifner, U. (2017). Das Geld. Berlin: Springer VS.
+
+
+Reilly, R., (2010). Participatory case study. In: Mills, A., Durepos, G., Wiebe, E. (Eds.), Encyclopedia of Case Study Research. Sage, Thousand Oaks, CA, pp. 658-661.
+
+
+Reinert, E. S., (2007). How Rich Countries Got Rich … and Why Poor Countries Stay Poor. London: Constable and Robinson Ltd.: London.
+
+
+Rodale Institute (2019). Farming Systems Trial. Retrieved from https://rodaleinstitute.org/science/farming-systems-trial/ 18 November 2019. 
+
+
+Schot, J., & Kanger, L. (2018). Deep transitions: Emergence, acceleration, stabilization and directionality. Research Policy, 47(6), 1045-1059.
+
+
+Schreiner, R. (2019). Qualitative Analyse der urbanen Wertschöpfung in Hamburg aus der Bottom-Up-Perspektive. (Master’s Thesis) Helmut-Schmidt-University, Hamburg.
+
+
+Schumacher, E. F. (1778). Small is beautiful: economics as if people mattered. London: Blond & Briggs.
+
+
+Schumpeter, J. A. (1942/2003). Capitalism, Socialism and Democracy, London and New York: Taylor & Francis e-Library, Routledge..
+
+
+Schumpeter, J. A. (1949). Change and the entrepreneur: Postulates and patterns for entrepreneurial history. Boston: Harvard University Press.
+
+
+Soe, Ralf-Martin. (2018). A Tale of Two Smart Cities. How Virtual Walls between Cities can Fall. TTÜ Press.
+
+
+Tapscott, D., & Williams, A. D. (2008). Wikinomics: How mass collaboration changes everything. Penguin.
+
+
+Thierry, C. (2019), Open source in 2019, Part 3/3. Retrieved from: https://ttx.re/open-source-2019-part3.html, 02 January 2020. 
+
+
+UN-Habitat - United Nations Human Settlement Programme. (2017). Implementing the New Urban Agenda by Strengthening Urban-Rural Linkages - Leave No One And No Space Behind. UN-Habitat: Nairobi.
+
+
+Vanderstoep, S. W., & Johnson, D. D. (2008). Research methods for everyday life: Blending qualitative and quantitative approaches (Vol. 32). San Francisco: John Wiley & Son.
+
+
+Verbund offener Werkstätten (2019). Werkstatt-Suche. Retrieved from: https://www.offene-werkstaetten.org/werkstatt-suche, 15 December 2019. 
+
+
+Weitzel, T., Wendt, O., & Westarp, F. V. (2000). Reconsidering network effect theory. ECIS 2000 Proceedings, 91.
+
+
+Wellner, M., & Theuvsen, L. (2017). Landwirtschaft von unten: Community Supported Agriculture als zivilgesellschaftliche Nachhaltigkeitsinitiative. In Nonprofit-Organisationen und Nachhaltigkeit (pp. 235-244). Wiesbaden: Springer Gabler.
+
+
+Wulfsberg, W. 2019. Keynote. Interdisciplinary Conference on the Future of Value Creation, 1 October, Hamburg.
+
+
+Zider, B. (1998). How venture capital works. Harvard business review, 76(6), 131-139.
+
+
+APPENDICES
+Appendix 1. Interviews
+Due to the length of the interviews, they have been made accessible in the following Google Docs-Link:
+https://docs.google.com/document/d/1KganqmHTSRHnb4CMFh_9wsZmAC5yndeOgkx0tq4lWig/edit?usp=sharing
+Appendix 2. Letter of Fab City Commitment by Minister for Economics, Transport and Innovation
+  
+
+
+
+Appendix 3. Member Organisations of the Fab City Hamburg Consortium
+
+
+Hamburg Fab City network
+	
+
+	Name, website
+	Type of Organization
+	1
+	OpenLab Hamburg
+http://openlab-hamburg.de
+	University
+
+
+
+
+	2
+	FABULOUS ST. PAULI
+www.fablab-hamburg.org
+	Other
+	3
+	Institute of Wastewater Management and Water Protection
+  TUHH Hamburg University of Technology, Germany
+http://www.tuhh.de/aww
+	University
+	3
+	digital.learning.lab 
+Institute of Technical Education and University Didactics, TUHH Hamburg University of Technology
+https://digitallearninglab.de
+	University
+	4
+	Repair Café Harburg 
+http://www.repaircafe-harburg.de/
+	Other
+
+
+	5
+	Digital Hub Logistics GmbH
+www.digitalhublogistics.hamburg 
+	For-profit-company
+	6
+	DI-Lab@HSBA, Hamburg School of Business Administration
+www.hsba.de
+	University
+	7
+	SQUARE - HSBA Innovation HUB, Hamburg School of Business Administration
+https://www.squareinnovationhub.de
+	University
+	8
+	HoFaLab Wilhelmsburg, digital workshop
+http://hofalab.de/about/
+	Other
+	9
+	Repair Café Wilhelmsburg
+https://www.reparatur-initiativen.de/repair-cafe-hamburg-wilhelmsburg
+	Other
+	10
+	Code for Hamburg
+CodeforHamburg.org
+	Other
+	11
+	Museum der Arbeit
+https://shmh.de/de/museum-der-arbeit
+	Not-for-Profit-Company
+	12
+	Gartenring Hamburg Initiative
+https://gartenring.org/netzwerk-gartenring/
+	Not-for-Profit-Company
+	13
+	Startup Dock, (TUHH Hamburg University of Technology)
+startupdock.de
+	Not-for-Profit Company
+	14
+	CityScience Lab
+Hafen City University Hamburg
+www.hcu-hamburg.de
+	University
+	15
+	Open Innovation Lab Bucerius Law School
+www.bucerius-education.de
+	University
+	16
+	Gut Karlshöhe, HAMBURGER KLIMASCHUTZSTIFTUNG
+www.gut-karlshoehe.de
+	Not-for-Profit-Company
+	17
+	Social Impact gGmbH
+www.socialimpact.eu
+	Not-For-profit-company
+	18
+	MOTTE, Verein für stadtteilbezogene Kultur- und Sozialarbeit e.V.
+www.diemotte.de
+	Other
+	19
+	CREATIVE SPACE FOR TECHNICAL INNOVATIONS, Hamburg University of Applied Sciences
+https://csti.haw-hamburg.de
+	University
+	20
+	Frauenhandwerkstatt
+https://www.frauenhandwerkstatt.de/
+	Other
+	21
+	Ahoi digital, Allianz Hamburger Hochschulen für Informatik
+http://ahoi.digital/
+	University
+	22
+	Hand+Werk e.V. Hamburg/Repair Café Sasel
+www.repaircafe-sasel.de 
+	Other
+	23
+	Hamburg Kreativ Gesellschaft (i.a. Cross Innovation Hub)
+www.kreativgesellschaft.org
+	Not-For-profit-company
+
+
+	24
+	basecamp
+https://basecamp.informatik.uni-hamburg.de/
+	University
+	25
+	Precious Plastic Hamburg, TUHH Hamburg University of Technology, precious-plastic-hamburg.de
+	Other
+	26
+	Behörde für Wirtschaft, Verkehr und Innovation
+https://www.hamburg.de/bwvi/
+	Other
+	27
+	Wichern-Schule
+https://www.wichern-schule.de/
+	Other
+	28
+	Initiative Naturwissenschaft & Technik NaT gGmbH
+https://www.initiative-nat.de/
+	Not-for-Profit
+	29
+	Hamburg Invest
+https://www.hamburg-invest.com/
+	Other
+	30
+	Libre Solar
+https://libre.solar/
+	Other
+	31
+	Welcome-Werkstatt
+	Not-For-Profit
+	Appendix 4. SWOT-Analysis
+Table 1. SWOT-Analysis 2019 (Illustration by the author)
+                           external
+
+
+
+
+               \
+
+
+
+
+internal
+	Opportunities
+* open-source hard- and software is a global trend → local manufacturing can build upon a growing knowledge commons that includes designs
+* public awareness of socio-ecological crises → potential for supporting radical approaches as solutions
+	Risks
+* some institutions and parts of the public have a lack of interest / are sceptical towards the chance of realising the Fab City idea
+* open source platforms have less opportunities to receive funding than casual businesses, because open source business models are not established
+	Strengths
+* high competencies and skills in actor-specific area of knowledge discipline
+* several manifestations of CBPP in the physical realm
+	Strategy: develop and present Fab City as a solution
+* select one lighthouse project and spread its success to proof concept
+* members of consortium contribute to product development
+* Fab City dashboard to coordinate the collaboration of Fab City actors
+	Strategy: communicate professionality and proof feasibility
+* professional public relations
+* only go into public when there is more substance
+
+
+	Weaknesses
+* low degree of cooperation among member actors of consortium
+* not much substance
+* few lighthouse projects
+* partly the cash flow is too flow
+	Strategy: networking and education
+* pool know-how and resources
+* use existing contacts to media
+* joint application for funds
+* establish working groups for different topics
+	Strategy: communicate realistic goals
+* “manufacturing and growing” all consumed products in Hamburg by 2054 is only a direction
+	Appendix 5. Non-exclusive licence
+A non-exclusive licence for reproduction and for granting public access to the graduation thesis1
+
+
+
+
+I Benedikt Seidel (author’s name)(date of birth:19 October 1991)
+
+
+
+
+1. Give Tallinn University of Technology a permission (non-exclusive licence) to use free of charge my creation
+How to harness the digital transformation through a mission-oriented coalition?
+-
+First insights from the case of Fab City Hamburg, (title of the graduation thesis)
+
+
+supervised by Lucas B. Lemos, (name of the supervisor)
+
+
+1.1. to reproduce with the purpose of keeping and publishing electronically, including for the purpose of supplementing the digital collection of TalTech library until the copyright expires;
+
+
+1.2. to make available to the public through the web environment of Tallinn University of Technology, including through the digital collection of TalTech library until the copyright expires.
+
+
+2. I am aware that the author will also retain the rights provided in Section 1.
+
+
+3. I confirm that by granting the non-exclusive licence no infringement is committed to the third persons’ intellectual property rights or to the rights arising from the personal data protection act and other legislation.
+
+
+
+
+1 The non-exclusive licence is not valid during the access restriction period with the exception of the right of the university to reproduce the graduation thesis only for the purposes of preservation.
+
+
+
+
+
+
+
+
+
+
+
+
+________________
+[1] Marginal costs are the costs that emerge by producing an additional unit of a given product.
+[2] Transaction costs in the context of this paper are the costs that emerge through the interaction of an individual contributor with a network while making a contribution to a commons.
+[3] https://farmhack.org/
+[4] https://www.latelierpaysan.org/
+[5] https://wiki.opensourceecology.org/wiki/The_Invitation 
+[6] https://www.faszination-fuer-technik.de/startseite.html
+[7] https://www.initiative-nat.de/
+[8] https://digitallearninglab.de/
+[9] https://opencircularity.info/fabcity-schule/ 
+[a]i think this is probably where the confusion originated with the defense. 
+
+
+boiling down the research question: can coalition of gov institutions harness current TEP by realizing the Fab City goal?  
+
+
+although i think the Fab City goal is great, i'm not sure the link is made how realizing the Fab City goal relates to realizing the TEP golden age. especially when a new TEP can be around by 2054
+[b]all the chapters up to this point have explained how/why CBPP dominates the TEP, needs the assistance of mission-oriented innovation to become fully realized.
+
+
+then, this chapter (3.5) is about a toolkit to fully take advantage of TEP. 
+ -- 
+the next chapters "tests" the toolkit in Hamburg, describes coalition building, SWOT analysis, and strategy dev, etc.
+
+
+the bridge from the text above and below -- is another major problem I think.... i think the set up is problematic because you are trying to validate a toolkit where the results are (as you say yourself) speculative. is following the toolkit the question of study or if following the toolkit leads to achieving coalition goals or if following the toolkit leads to harnessing ICT?

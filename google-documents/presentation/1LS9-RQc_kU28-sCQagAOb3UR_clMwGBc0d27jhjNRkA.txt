@@ -1,0 +1,224 @@
+Title: Admissible Part List - 3D Printer
+Source: https://docs.google.com/presentation/d/1LS9-RQc_kU28-sCQagAOb3UR_clMwGBc0d27jhjNRkA
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Admissible_Part_List
+
+Table of Contents
+Parts and Notes
+Extruder
+3D Printed Parts
+Future Work on Part substitution
+Machining parts - heat sink
+g
+
+Concepts
+MOQ - minimum order quantity.
+Lead time - time until receipt of product - may or may not include shipping time. Critical for determining delivery times to customers. If built in house, lead time is 0 - assuming on-demand production capacity.
+Shipping time - how long does it take to actually ship the product/part once it’s ready. Note that shipping time may be different if a part is not in stock - shipping time usually would not include stocking time - the time it takes for a company to get an item in stock.
+Source Evaluation - is the source reliable, how long has it been in business. What certifications and reviews does the source have?
+Shipping cost and distance - heavy object will cost a lot to ship. Tiny things can be shipped cheaply.  
+Cost to quality ratio - what features are you getting in a certain material in your BOM, and are those features justified in OSE Specifications? What is cheap and acceptable/unacceptable? What is expensive and acceptable/unacceptable? If it’s necessary,you can’t skip it. You have to know what is necessary.
+Cost Efficiency - ratio of cost to optimized cost. Scanning through this column in a BOM spreadsheet allows one to assess the BOM for cost efficiency for distributed production
+CAD-BOM reconciliation - You should be able to examine the CAD, and answer any geometrical questions in this publication. For example, where is the 25 mm bolt used, and how much longer/shorter can it be and still work? 
+Workable vs Admissible - some parts that work are not admissible. For example, black oxide screws will rust over time. They will work (for some time), but are not admissible as they do not meet quality control for lifetime design.
+g
+
+3D Printer Admissible Parts
+M8x18 Screw
+M8x25 Screw 
+Link to the Spreadsheet
+M6x18 screw. 29 rupees - 40 cents
+First question - look at the price - does it work
+Compare that first to existing BOMs - like USA.
+Q2 - what is the material? What are admissible materials? 
+No rust - stainless, zinc plated, other.
+Black oxide rust.
+Plastic is not good, too weak.
+Does it meet lifetime design considerations?
+For example, stainless will not rust, zinc plated - takes x years to rust
+ cost to performance ratio - Evaluatence for value engineering
+Calculations - Ex. Is plastic acceptable? Do back of the envelope calculations - consider compressive or tensile strenght. Ex, 50,000 psi for steel. Summary: do them, they give you insight on possibility of part substitution - and Technological Recursion
+Making parts in house - Yes, soon with the open source screw machine, using zinc-aluminum alloys would be easiest to cast/forge/machine.
+
+Test Questions:
+Does the screw need a round head? Will a hex head work?
+How well would this work if the bolt were 3 mm shorter? What if it were 7 mm longer?
+If the 25 mm screw is longer by 3 mm, what can you do?
+Where is the 25 mm screw used?
+Which of the screws to the right are admissible?
+Where can you substitute longer screws without compromising performance? Use the CAD model to answer this question.
+
+
+g
+M6x1 thread
+Round Head
+M18 length
+25 mm length
+
+Steel Angle for the Frame
+
+Used in frame
+Critical point - size doesn’t matter as long as it’s close to 3 mm or ⅛”. But you have to make sure than the angle fits in the 3d printed corner. The 3D printed corner may need to be scaled up or down in size accordingly. But if you scale the corner - note that the bolt hole spacing on the 3D printer corners may need to be modified. This is a case for learning FreeCAD - to modify any of the parts if necessary to make the part fit happen.
+Test Questions:
+If the angle is too large for the corner pieces, what can you do?
+If the angle is too small for the corner pieces, what can you do?
+If the angle piece is shorter than the specified length by ½”, what can you do?
+If the angle is much shorter than needed, what can you do?
+If the angle is too long, what can you do?
+If you are having a really hard time inserting the angle, what can you do?
+
+g
+FRONT 
+Z1
+
+Y1
+Y2
+Z2
+X
+Corner pieces must fit the angle
+
+Rods
+
+First question - look at the price - does it work
+Compare that first to existing BOMs - like USA.
+$6/m 
+Q2 - what is the material? What are admissible materials? 
+No rust - stainless, hard chrome.
+Steel will rust - not ideal. But, if it’s oiled, and in use, it will be fine.
+8 mm and 5/16” = 7.92 mm work. Ok. 
+Plastic is not good, too weak.
+There are probably other materials like ceramic 
+Does it meet lifetime design considerations?
+For example, stainless will not rust, zinc plated - takes x years to rust
+Cost to performance ratio - Evaluatence for value engineering
+Calculations - Can’t do 2’ runs with 8 mm rods. Do Beam Deflection calculation calculator
+Making parts in house - Yes once we get the induction furnace and hi
+
+g
+
+Bearings
+
+See notes about dimensions
+Which is correct of the 4 options to the right?
+Do all of the ones shown have an 8 mm ID?
+What is the OD of all the ones shown?
+What are 2 advantages of the plastic bearing? What is a disadvantage?
+How much would it cost to print the bushings in POM plastic?  
+What is the cost savings of printing in house? 
+Can we print this with OSE technology right now?
+How do you calculate the revenue per printer hour using COTS filament?
+What is the revenue per printer hour for a 3D printer printing these bushings? 
+What is the revenue per printer hour for printing these bushings for the 3” Universal Axis?
+g
+https://wiki.opensourceecology.org/wiki/Linear_Bearings
+
+Ferrules + Shrink
+
+Heat shrink should be 6 mm
+Ferrules need to be the round types, these probably won’t fit
+g
+heat shrink, 6 mm
+https://www.roboelements.com/product/1m-3mm-heat-shrink-tube-black/?gclid=Cj0KCQiAyJOBBhDCARIsAJG2h5fji1aEic_3_yZhO6jFeMcY_qzr_aYEEqJjo-lkaK01wFDePGgZARgaAqrfEALw_wcB
+solder
+https://www.ubuy.co.in/search/index/view/product/B004P4H9CE/s/canfield-60-40-solder-for-stained-glass/store/store
+ferrules
+https://www.ubuy.co.in/catalog/product/view/id/9361593/s/wire-crimping-tool-kit-handsease-ferrule-crimping-plier-tools-with?gclid=Cj0KCQiAyJOBBhDCARIsAJG2h5e91uRIQoutpTMIgkLxQwbTJN_4HAQFeFynHwJwK9-N5rlrZDABWr8aAgFJEALw_wcB
+
+Height Sensor
+
+Height sensor must be 5V, this one won’t work as is
+Blower - 24v, not 12
+Volcano - make sure it’s the larger Volvano, not the small one you have
+Nozzles - need to be the longer Volcano nozzles
+Sock- needs to be the larger one for volcano
+
+Admittedly - this is critical and you need to get very familiar with differences between V6 and Volcano style blocks. And the Volcano must be the one with the thermistor going inside, not  
+g
+height sensor- 5V PNP - LJ18A3-8-Z/BY-5V
+https://robu.in/product/orange-8mm-pnp-inductive-proximity-sensor-rm18-dc636v-unshielded/?gclid=Cj0KCQiAyJOBBhDCARIsAJG2h5fNZg9VCaZOmiKUOScunftWhoSexc9kVxGdLqm4nv1cPuI5LZUO9dgaAqjsEALw_wcB
+2 screws for fan attachment
+https://www.tanotis.com/products/genuine-sparkfun-screw-phillips-head-1-2-4-40-10-pack?gclid=Cj0KCQiAyJOBBhDCARIsAJG2h5fr5ZrTeondLIdbWhXUNSTaIJVQ2n11-tRkOQ1pz3vK41qevWr_2isaArogEALw_wcB
+24V 5015 print cooling blower
+https://robu.in/product/he3d-3d-printer-accessories-5015-vortex-cooling-fan-12v-dc/?gclid=Cj0KCQiAyJOBBhDCARIsAJG2h5dr738y8kMu2y2BsqKeEUfKSSB0NI0eVKjpV-YXlks5HjRimDLQ-mkaAsNNEALw_wcB
+volcano heater block
+https://robu.in/product/new-v6-heating-block-compatible-with-pt100-sensor/?gclid=Cj0KCQiAyJOBBhDCARIsAJG2h5dcGnbB5hECwzDkEUw7yV0kYmPVjufj1AhWCHiuNQaLI730a58ChYgaAtceEALw_wcB
+0.4, 0.8, and 1.2 mm volcano nozzles
+https://robu.in/product/v6-m6-thread-brass-nozzle-um-compatible-1-75mm-x-0-4mm/
+volcano heater block sock
+https://www.3dprintronics.com/E3D-V6-Socks-Pro-Pack-of-3-p109762059
+
+More
+
+Plate must be steel
+Fiberglass sleeve - must be 1000F rated
+Elongated nut must be steel, not brass
+M6 washers, not M8
+Lever nut - must be a through-connector, not one sided
+g
+1/8" steel bed plate, 8"x8"
+local hardware store
+16 ga steel base, 8"x8"
+heated bed - 16 ga steel - 2"x30.5" - bend it to a square or use 4 individual pieces for the sides
+nichrome wire, 26 ga
+https://www.amazon.in/Nichrome-80-Gauge-Resistance-0-40mm/dp/B014VAS3PI
+fiberglass sleeve
+https://www.digikey.in/product-detail/en/alpha-wire/AF1558%2520NA005/AF1558NA005-100-ND/3717830?cur=INR&lang=en
+PEI surface, 8"x8"
+https://www.ubuy.co.in/catalog/product/view/id/9724133/s/gizmo-dorks-pei-sheet-10-quot-x-10-quot-254mm-x-254mm-1mm
+2-sided tape (double sided tape)
+https://www.amazon.in/Gizmo-Dorks-Adhesive-Transfer-Sheets/dp/B01HP2CEG8
+elongated steel nut for holding bed plate - 1/4"
+https://www.tanotis.com/products/norcomp-160-000-006r032-coupling-nut-4-40-brass
+m6x50socket screw
+https://indialocalshop.com/allen-bolt-socket-head-cap-screw-m6-dia-6mm-50-mm.html
+1/4" washers, or m6
+https://indialocalshop.com/catalog/product/view/id/2627?gclid=Cj0KCQiApY6BBhCsARIsAOI_GjaqoMTLW9v5ozIrhq07pBv97A4D0CaldubaWfIHRufE47aA3cIGsP4aAvT_EALw_wcB
+200C wire, 18 ga
+https://robu.in/product/high-quality-18awg-silicone-wire-5m-black/
+rock wool
+https://www.aajjo.com/insulators-insulation-materials_rockwool-insulation?gclid=Cj0KCQiAvbiBBhD-ARIsAGM48byrYyLCftgh5P0fUGEV2QuTPx68ODW1U86h7b_EPjxyNTmbOrf_MI4aAoeBEALw_wcB
+lever nut
+https://in.rsdelivers.com/product/wago/222-412/wago-2-way-28-12-awg-polyamide-non-fused-terminal/7581650?gclid=Cj0KCQiApY6BBhCsARIsAOI_Gja_ykQuQ9iABRJ7RGLGvuhomU0LvSNCtjeS6gr2dCe-DAh5t8i4pZAaAuufEALw_wcB&gclsrc=aw.ds
+
+More
+
+Your RAMPS is different. You need the same one - can you find that?
+You also need LCD screen + stepper drivers + the actual MEGA board, with the USB cord
+You need exact same as in our links.
+Otherwise, you’ll pretty much have to redo the controller design
+GFCI - yours is 120V - but India voltage is 240?
+Power supply plug - needs to fit the GFCI. Same for power cord, 5v plug
+22 ga wire, not 28 ga
+Loom must be split, and black plastic preferred
+SD card must be regular, not micro, for the LCD screen
+g
+RAMPS + MEGA + drivers + USB + LCD
+https://robu.in/product/1-4-mks-gen-l-v1-0-mega2560-r3-ramps-3d-printer-controller-board/?gclid=Cj0KCQiApY6BBhCsARIsAOI_GjZg7y1zW0IvgkHVRznWgORAyx489hyvBZTDQBxdwabZG6da-lLLAqsaAs6pEALw_wcB
+stepper motor wires
+https://www.amazon.in/UEETEK-10pcs-Printer-Stepper-HX2-54/dp/B06XG9HDLG
+end stops + wires
+https://robu.in/product/cnc-3d-printer-mech-endstop-switch/?gclid=Cj0KCQiApY6BBhCsARIsAOI_GjZY34mINZRpfdbGw0O6V4Ec4yJSX2uup6y6XKZwAZqlcw9b8JaxmvAaAkmNEALw_wcB
+12/24V power supply
+https://robu.in/product/ac-dc-power-supply-module-24v-6a-switching-power-supply-board/?gclid=Cj0KCQiApY6BBhCsARIsAOI_GjbKEmLYo29ub1RHJzvewyV-qhVlgzWth8fKNM71g4yewARZssZj9FYaAvVnEALw_wcB
+GFCI outlet
+https://www.ubuy.co.in/catalog/product/view/id/16888659/s/gfci-outlet-receptacle-15-amp-weather-resistant-self-testing-tamper?gclid=Cj0KCQiAvbiBBhD-ARIsAGM48bykVxlnq3o6M4yf7OW1enAYK77s7Z6GjV2T5k5XozsSp0nNI3aIhyQaAptQEALw_wcB
+SSR
+https://robu.in/product/dc-to-ac-ssr-40da-solid-state-relay-module-3-32-vdc-24-380vac-25a/?gclid=Cj0KCQiApY6BBhCsARIsAOI_GjZZrSk1USo2fZsPbvOz-0dm--nUXFM4jNCrQjwbygOwjf-I8jOfyKoaAkY5EALw_wcB
+power supply plug
+https://www.amazon.in/Anchor-Panasonic-Plug-240V-White/dp/B07QYB58GS/ref=asc_df_B07QYB58GS/?tag=googleshopdes-21&linkCode=df0&hvadid=397251737730&hvpos=&hvnetw=g&hvrand=9645344140003532587&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9062167&hvtargid=pla-878807306606&psc=1&ext_vrnc=hi
+power cord
+https://www.amazon.in/WOLFANO-Monitor-Computer-Printer-Desktop/dp/B07P8P7Z5C/ref=asc_df_B07P8P7Z5C/?tag=googleshopdes-21&linkCode=df0&hvadid=397081911002&hvpos=&hvnetw=g&hvrand=15612309933015782067&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9062167&hvtargid=pla-922356615493&psc=1&ext_vrnc=hi
+SD card, 8 GB (not micro)
+https://www.amazon.in/Sandisk-Class-MicroSDHC-Memory-SDSDQM-008G-B35/dp/B001D0ROGO/ref=asc_df_B001D0ROGO/?tag=googleshopdes-21&linkCode=df0&hvadid=396988876275&hvpos=&hvnetw=g&hvrand=14520619085387471937&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9062167&hvtargid=pla-309497947842&psc=1&ext_vrnc=hi
+5V power supply
+https://www.amazon.in/Amp-USB-Power-Adapter-Charger/dp/B01N0VLNWA/ref=asc_df_B01N0VLNWA/?tag=googleshopdes-21&linkCode=df0&hvadid=451811213691&hvpos=&hvnetw=g&hvrand=13269221577927867905&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9062167&hvtargid=pla-937043096523&psc=1&ext_vrnc=hi
+split wire loom, 1/2" flame retardant
+https://www.amazon.in/Krisstop-Flexible-Electrical-19mm-Safeguard/dp/B08F456LSS/ref=asc_df_B08F456LSS/?tag=googleshopdes-21&linkCode=df0&hvadid=398257653831&hvpos=&hvnetw=g&hvrand=5852027693325556983&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9062167&hvtargid=pla-943098316240&psc=1&ext_vrnc=hi
+22 ga wire, 3' extension for fans
+https://robu.in/product/high-quality-28awg-silicone-wire-3m-red/?gclid=Cj0KCQiApY6BBhCsARIsAOI_GjYgCyeDqZ9G23Yr14R1fDLXEKUi8LisdwCSHcnZAL9gK6yu2X3QMbsaAsCsEALw_wcB
+
+Bearings
+
+Plastic or metal works. Your selection is not the same thing. 
+g
+8 mm linear bearing
+https://robu.in/product/lm8uu-8-mm-linear-bearings-linear-motion-bearing/

@@ -1,0 +1,177 @@
+Title: Aquaponic Greenhouse IOT
+Source: https://docs.google.com/presentation/d/1R53T4Q20qmECRlnM5jgyZy9zNYhWfWuzjP6wy15XBRg
+Linked from: https://wiki.opensourceecology.org/wiki/Aquaponics_IoT; https://wiki.opensourceecology.org/wiki/Water_Elf_IoT
+
+Aquaponic Greenhouse IOT
+Greenhouse Monitoring / Control System
+
+Overview
+Aquaponic Greenhouse performs many functions
+It also requires management, monitoring conditions and making adjustments.
+This document is an attempt to quantify Greenhouse requirements and recommend a design.
+Two sets of requirements are stated for the 2015 implementation and for ongoing flexible architecture.
+
+General Requirements
+The requirements are as follows:
+Low cost
+Scalable to monitor any number and type of sensors
+Automated data collection, storage and analysis
+Online interface for live sensor monitoring and historic data access
+Controllers adjust greenhouse environment (air, water, heat, light, etc)
+Extensible for adding sensors & controllers
+Web-based interface enables remote participation
+
+Requirements: Initial Implementation
+Sensors
+3 Atmospheric temperature & humidity (Outside, greenhouse, chicken coop)
+2 Water temperature (pond1, pond2)
+2 PH (pond1, pond2)
+2 Light (Outside, Inside)
+2 Dissolved Oxygen (pond1, pond2)
+1 Ammonia, nitrates, nitrites (pond1)
+
+Controllers
+1 Chicken coop lights
+1 Water pump for ponds
+1 Heating for ponds
+1 Fan
+
+Specific Requirements
+Monitoring
+Act with controllers
+Web-based access for remote collaborators
+Wide array of sensors inside and outside of house for comparison to outdoor/indoor environment
+Scalable to any number of sensors
+Online user interface for easy viewing
+Low cost
+Capable of being phased in in stages
+Infinitely scalable in the number of sensors
+Graph of data over time accessible online in realtime 
+Data collection and display is automatic
+Greenhouse
+House
+House
+Basic Sensing
+Advanced
+Pond 1
+Pond 2
+Pond 1 Sensors
+Temperature
+PH
+Dissolved Oxygen
+Ammonia, nitrate, nitrite
+Pond 2 Sensors
+Temperature
+PH
+Dissolved Oxygen
+Greenhouse Sensors
+Temperature
+Humidity
+Light
+Living Room Sensors
+Temperature
+Humidity
+Outdoor Sensors
+Temperature
+Humidity
+Hydronic Stove Sensors
+Hot Side Water Temperature
+Cold Side Water Temperature
+Controllers
+Fan On/Off
+Hydronic Heat On/Off
+Pumps On/Off
+Chicken Coop
+Light On/Off
+Temperature
+Humidity
+
+
+Current Implementation
+Current Implementation
+ESP8266 - V12
+Limited I/O capability (how many channels?)
+Prototype hardware
+No logging capability built in
+Advantages:
+Low cost
+Existing developer community (Aquaponics Lab)
+Cloud or local database connection
+Control of external devices is available
+Software is currently being developed
+Modular architecture allows scaling via multiple units being deployed
+
+
+Proposed Implementation
+One proposal suggests using an arduino as follows:
+Arduino Mega 2560 V3 with I/O Extension PCB and connectors & wiring
+SD Memory card slot for data logging
+SD memory  card port
+Network with ESP8266 WIFI tranceiver or ENC28J60 Ethernet module for wired networking
+
+
+Remote Participation
+Remote participation requires that users view sensor status and initiate controller actions. This can be set up in at least two ways:
+Access hardware directly for data and settings
+Access website, with up-to-date sensor data and controller buttons
+While the first means seems attractive, it presents challenges as it would require port forwarding and DDNS setup in the CenturyLink router. The limited ability of the network hardware may pose issues as well.
+
+Roadmap: Arduino Implementation
+List requirements (Sensors, controllers, networking, storage)
+Design controller, document schematic, BOM
+Build prototype in breadboard
+Test, adjust, finalize design
+Develop web interface
+Solder into proto board, test
+Deploy, test
+Deploy web interface, test, update if necessary
+
+Requirements: Sensors
+Pond 1
+Water Temperature
+PH
+Ammonia
+Nitrates
+Nitrites
+Dissolved oxygen
+Pond 2
+Water Temperature
+PH
+Greenhouse
+Temperature & Humidity
+Light
+Outdoor
+Temperature & Humidity
+Light
+Chicken Room
+Temperature & Humidity
+Living Room
+Temperature & Humidity
+
+
+DHT22: $3.12
+SEN-11194: $249.95
+TSL2561: $5.95
+PH0-14: $27.93
+DS18b20: $2.40
+
+Requirements: Controller
+Greenhouse
+Fan
+Hydronic Heat
+Pump
+Chicken Coop
+Light
+Electrical
+Circuit breaker (for separate circuit from breaker box)
+Outlets / boxes / plates (4 ea)*
+Relay board
+Wire
+4 Channel 5V Relay Module Board Shield For Arduino: $2.70
+http://www.ebay.com/itm/New-4-Channel-5V-Relay-Module-Board-Shield-For-PIC-AVR-DSP-ARM-MCU-Arduino-h-/111787743497
+Socket + box + plate: $2 ea
+Fan
+Heat
+Pump
+Light
+* Suggestion: Add two additional “always on” outlets to this circuit for general greenhouse use.

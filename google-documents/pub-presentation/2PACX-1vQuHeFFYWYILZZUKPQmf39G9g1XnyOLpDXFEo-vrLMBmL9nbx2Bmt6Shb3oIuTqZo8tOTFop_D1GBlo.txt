@@ -1,0 +1,851 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQuHeFFYWYILZZUKPQmf39G9g1XnyOLpDXFEo-vrLMBmL9nbx2Bmt6Shb3oIuTqZo8tOTFop_D1GBlo/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Collaboration_Protocol; https://wiki.opensourceecology.org/wiki/Open_Source_N95_Face_Mask; https://wiki.opensourceecology.org/wiki/STEAM_Camp_9_Day_Curriculum; https://wiki.opensourceecology.org/wiki/STEAM_Camp_Budget; https://wiki.opensourceecology.org/wiki/STEAM_Camp_Candidates; https://wiki.opensourceecology.org/wiki/STEAM_Camp_Product_Ecology
+
+## slide 1
+Collaboration Protocol
+
+Work Openly - this is critical for large scale collaboration
+Engage in modular, scalable design. Use ready-to-use Wiki templates to create a collaboration infrastructure that can be deployed readily for any project, and which can be used granularly to break modules and sub-modules. See Module Based Design.
+Start a Work Log on the wiki, and embed your time sheet. Use these!  See that others are doing by viewing their work logs.
+Coordinate peoples’ effort using a lightweight  Kanban board embedded on a working page
+Follow OSE Development Guidelines.
+Learn to use FreeCAD and to create part libraries. See Basic OSE Workflow. Learn how to add CAD design to our repository using the Part Library format- and use a visual history to help others see design progress and decisions.
+Upload FreeCAD files as soon as you have them with the 60 Second Rule. A FreeCAD file should be on the within 60 seconds of creating or editing it. This allows near real-time collaboration. This also serves as a backup for your files. Do not wait until the end of the day - upload after your first few minutes of work and keep uploading new versions. This allows a large number of people to work collaboratively, instead of locking down files in typical CAD workflows.
+Learn to embed Google Slides
+Follow summary of process on Rapid Prototyping Using the Second Toyota Paradox
+For Power Users:
+Learn the Wiki Taxonomy to find any of 240,000 content pages in seconds - using 2400 Development Templates.
+Learn how to start a development template for any module, and to fill its level of completion.
+Understand the 3 reasons for using open source software. We use FreeCAD, KiCad, Blender, GIMP, Inkscape, Cura, Marlin, Arduino Environment, OBS Studio, Kdenlive. Google Presentations are allowed because there is no equivalent alternative that we know of.
+Build Guide uses the OSE Manual Template
+Higher Power users: Learn to create WebGL explosions and Blender
+Super-power users: libre git-lovers with limited GUI needs
+
+## slide 2
+Collaboration Protocol Philosophy and Practice
+
+Economic Freedom
+
+Distributive Enterprise
+
+Induction Furnace
+3D Printer
+CNC Torch
+
+Self Determination
+
+Lifetime Design / Circular Economy
+
+Open Source Everything Store
+
+Abundance
+
+Production
+
+Open Source Economy
+
+End of Poverty, War, Ecocide
+
+A prerequisite for collaboration is self-esteem that values oneself and values others.
+This results in economic freedom via collaborative, open source design.
+Material abundance, economic freedom, and self-determination are closely related.
+Without economic freedom, one’s life will include conflict of interest between one’s goals and one’s reality.
+The solution is to collaborate openly to achieve mutually assured abundance.
+Humans begin to live fully once self-determination is achieved.
+
+## slide 3
+STEAM Camp Curriculum -  First 4 Days
+of Core Skills Training
+
+3D Printer
+
+Circuit Plotter
+
+CNC Mill
+
+Universal Controller
+
+Universal Axis
+
+3D Printed Motor
+
+Cordless Welder
+
+Scalable Battery Pack
+
+Arduino Uno
+
+Battery Charger
+
+DC Power Source
+
+Raspberry Pi Tablet
+
+## slide 4
+Curriculum Modules Overview
+
+3D Printer
+
+Circuit Plotter
+
+CNC Mill
+
+Universal Controller
+
+Universal Axis with External Drivers
+
+3D Printed Motor
+
+Cordless 24V Stick Welder Controller Software with LCD
+
+24V Stackable Battery Pack with SoC Indicator Light
+
+Arduino Uno + Display Programming
+
+Universal Controller 18650 Battery Charger Software and Power Board
+
+DC Power Source
+
+Raspberry Pi Tablet
+
+24VDC/120VAC Arduino Light Dimmer/Welder Controller Power Board
+
+RAMPS T Logger
+
+Adding Wifi to RAMPS for 3D Printer
+
+KiCad - FreeCAD - FlatCAM-Cura-Marlin Toolchain for Building an Arduino Uno
+
+Quick-Connect Mount
+
+Pen Tool
+
+Quick-Connect Wiring
+
+Inscape Toolchain for Drawing
+
+FlatCAM Toolchain for Circuits
+
+Circuit
+Etching
+
+Mini Drill
+
+OSE Linux Update
+
+FreeCAD 3D Printer Designer
+
+FreeCAD Motor Designer
+
+Geardown 3D Print for Practical Applications
+
+Motor Controller
+
+Mill Toolhead
+
+Milling Aluminum
+
+FreeCAD Battery Pack  Designer
+
+Scalable 18650 Charger based on RAMPS
+
+Series Stacking Module
+
+Forum
+
+Askbot
+
+## slide 5
+Required Assets
+
+1. Build Guide uses the OSE Manual Template
+2. WebGL explosions for each module
+3. BOM
+4. Pictures
+5. Curriculum Script
+
+Tools list
+
+Qualities:
+1. Scalability
+2. Modularity
+3. Construction Set
+4. Distributive enterprise
+
+## slide 6
+Modules
+
+Universal Axis Build
+
+Simple Extruder
+
+Universal Controller
+
+Quick Mount/Plug Extruder Head
+
+Wiring Harness
+
+Circuit Plotter Quick Attach for Tool Head
+
+CNC Mill Quick Attach Tool Head
+
+3D Printed Motor
+
+Cordless Welder Battery Stack
+
+Scalable Battery Pack
+
+Arduino Uno Etched Board
+
+DC Power Source
+
+Cordless Welder Power Controller Board
+
+Cordless Welder Software with LCD
+
+Cordless Welder Welding Clamps + Welding Rods
+
+3D Printed Motor Control Software
+
+Etching System
+
+Circuit Plotter Pen Tool
+
+Marlin Plotter Software
+
+Inkscape to Gcode (Drawing)
+
+3D Printer
+
+Circuit Plotter
+
+Commitments:
+
+Motor + CNC Mill
+
+Cordless Welder
+
+Arduino
+
+Uno Displaying  Hello World w/ Smart Controller
+
+FlatCAM File Generation
+
+KiCad DIY Arduino Uno Part Library
+
+Importing KiCad into FreeCAD
+
+RAMPS + LCD Temperature Logger
+
+2.4 kW Scalable AC Light Dimmer w/ Uni Controller
+
+2.4 kW  DC Noisy Power Supply w/ Uni Controller
+
+D3D Simple Universal
+
+3D Printed Hacksaw
+
+FreeCAD Axial Motor Designer Spreadsheet
+
+Motor Controller
+
+Coil Winding Jig
+
+Motor Disk CAM File
+
+Build Instructions
+
+Axis Build Instructions
+
+Build Instructions
+
+Build Instructions
+
+Circuit Milling  Software Instructions
+
+Circuit Milling  Marlin Software
+
+Workpiece Holder
+
+Charge Indicator Light
+
+RAMPS-based 18650 Scalable  Charger Circuit
+
+Arduino Charger Software
+
+Reprapdiscount Graphics Programming
+
+Wireless RAMPS in OSE Linux
+
+Michel
+
+Marcin
+
+Vasco
+
+Kevin Corbett Ferdi
+
+Chris, Abe, William
+
+Chris
+
+Matt Maier
+
+Israel
+
+Ferdi
+
+Flatcam to Gcode
+
+Michel
+
+Biz Dev
+
+Vasco
+
+Ferdi
+
+Ferdi
+
+Ferdi
+
+Ferdi
+
+Michel
+
+Mini Drill
+
+Emmanuel
+
+Demetrius?
+
+Cindy
+
+Emmanuel
+
+Emmanuel
+
+Emmanuel?
+
+Krisjanis
+
+Krisjanis
+
+Chris
+
+Saulo
+
+Saulo
+
+Saulo
+
+Ferdi
+
+Ritwik - Tablet?
+
+## slide 7
+Day 5-9 Modules
+
+Drone Body
+
+Drone Firmware
+
+Drone Hardware
+
+Drone Android App
+
+Drone
+
+Cell Phone for Camera
+
+Build Instructions
+
+Yale Fox
+
+3DP Body
+
+Software
+
+BOM
+
+Raspberry Pi Tablet
+
+Cell Phone Module
+
+Build Instructions
+
+3DP Body
+
+Software
+
+BOM
+
+Drone Android App
+
+Vacuum Robot
+
+Cell Phone for Camera
+
+Build Instructions
+
+Brushless Motor
+
+## slide 8
+RFPs
+
+Forum Install
+
+Askbot Install
+
+Simple Dev Template
+
+Hours Log for Contributor
+
+New OSE Linux
+
+Specific Requirements
+
+1. Fab requirements - tools
+2. Materials requirements
+3. Software
+4. Product ecology req
+5. Build time requirements
+
+RFPs Page
+
+RFPs Intro
+
+## slide 9
+Day 1
+
+Universal Controller Build Instructions
+
+Universal Controller + Universal Axis = 3D Printer
+All products in Camp are made with this printer for bootstrapping education and cost reduction
+
+3D Printed Hacksaw
+
+Marcin
+
+Marcin
+
+Chris Caswell
+
+Chris Caswell
+
+D3D Simple Build Instructions
+
+Universal Axis Build Instructions
+
+Simple Extruder Build Instructions
+
+Wiring Harness Build Instructions
+
+Quick Connect Wiring Plug
+
+Wiring harness connects electronics + toolhead
+
+Quick Connect Tool Mount
+
+## slide 10
+Day 1 Summary
+
+Universal Controller
+
+Universal Axis
+
++
+
+3D Printer
+
+=
+
+## slide 11
+Presenting the STEAM Camp
+
+Presenting the STEAM Camp
+
+## slide 12
+Day 1 Blender Animation
+
+3 axes make the D3D Simple
+
+14 Common off-the-shelf parts make up the Universal Axis
+
+6 Common off-the-shelf parts make up the Universal Controller
+
+Script: (This moves up to the 9 days. First paragraph only covers Day 1.
+On Day one, we build a 3D printer from scratch. We take 14 common off the shelf parts and 3D printed pieces to build the Universal Axis motion system. We take 6 common off the shelf electronics components and mount them on a 3D printed base to make the Universal Controller. We combine the Universal Controller with 3 Universal Axes to make a 3D printer. We use a quick connect tool head, so we can mount a circuit plotter or a milling head to make a 3-in-1 universal machine. Our first print - is a 3D printed hacksaw.
+The machine is then used to make an Arduino from scratch, a power controller, an electric motor, and a battery pack. These components are then used to make a CNC router, and a cordless welder.
+Thus we have bootstrapped to a powerful basic toolset that can be scaled up to make larger machines, and to prototype and build other products. In the STEAM Camps, we have a choice to build a Raspberry Pi tablet, an aerial drone, or a vacuum robot.
+
+## slide 13
+Day 1 To Do
+
+Universal Controller Build Instructions
+
+1. Add 5V power supply
+2. Change main power supply
+3. Adjust locations for new power supply
+4. Needs a hole for cable management and screwing down GFCI wire
+5. Build Instructions
+6. BOM  - broken by main components + vitamins
+7. Set up production line
+8. Set up wiring harness for TB6600 with MTA-100 connectors
+
+
+9. Fix the idler and motor piece for belt through-hole
+10. 3D Printer Construction Set in FreeCAD. Develop v1.0 for axes + frame.
+
+11. Simple Extruder Design
+12. Quick-connect mount
+13. Quick-connect wiring
+14. Performance data - 50-200 mm/sec for Universal Axis parts
+15. BOM
+16. Rework D3D Simple to fit Titan Aero
+
+
+17. Full CAD D3D Simple
+18. Full build of D3D Simple
+19. BOM of D3D Simple
+20. Full Kits of D3D Simple posted on website for the workshop
+
+Universal Axis Build Instructions
+
+3D Printer
+
+Simple Extruder
+
+All products are shipped to OSE for quality control.
+
+## slide 14
+Day 1 Extra
+
+1. 3D printed corners?
+2. Big ass D3D Simple?
+3. Work out quick connection of carriages to one another
+4. Work out corners for framed versions? FOr quick connection at any angle
+
+Showcase the scaling and modularity
+
+Simple Version
+(moving Y bed)
+
+Simple Version
+(moving Y bed)
+
+Z
+
+Z
+
+Z
+
+Z
+
+4 belted Z and
+Stationary bed.
+X axis between Ys. Ys move up on the Z.
+
+## slide 15
+Day 1 Missing Items
+
+Universal Controller Build Instructions
+
+Universal Controller + Universal Axis = 3D Printer
+All products in Camp are made with this printer for bootstrapping education and cost reduction
+
+Marcin
+
+D3D Simple Build Instructions
+
+Universal Axis Build Instructions
+
+Simple Extruder Build Instructions
+
+Wiring Harness Build Instructions
+
+Quick Connect Wiring Plug
+
+Quick Connect Tool Mount
+
+## slide 16
+Day 2
+
+Circuit Plotter
+
++
+
+=
+
+Circuit Plotter
+
+Universal Axis
+
+Circuit Fabrication
+
+## slide 17
+Day 3
+
+Summary: build a 3D printed motor and add it to the D3D Simple XYZ to make a small mill
+
++
+
+=
+
+3D Printed Motor
+
+Universal Axis
+
+CNC Mill
+
+## slide 18
+Day 4
+
+Summary: build a 3D printed motor and add it to the D3D Simple XYZ to make a small mill
+
++
+
+=
+
+Battery Packs
+
+Power Stage
+
+Cordless Welder
+
+Universal Controller
+
+## slide 19
+STEAM Camp Product Ecology - 9 Day Program
+
+Optimized Extruder
+
+3D Printer
+
+Plotter
+
+3D Printed Motor
+
+Battery Packs
+
+Drone
+
+Vacuum Robot
+
+Raspberry Pi Tablet
+
+Brushless Controller
+
+Arduino
+
+Pen
+
+Etching
+
+CNC Mill
+
+Geardown
+
+Universal Axis
+
+Cordless Welder
+
+Indexing Head
+
+Open Source Everything Store
+
+Simple Extruder
+
+Plastic Recycling to filament
+Tires
+Cars
+Cordless Drills
+CNC Torch Tables
+Tractors
+Aquaponic Greenhouses
+CNC Machines
+Biomedical Imaging
+
+Simple Extruder
+
+## slide 20
+1. Industrial grade 3D printed stationary electric motor
+2. Industrial grade EV motor, scalable to 10kW
+3. Rubber Extruder
+4. Industrial Grade Cordless Welder (plug-in or cordless)
+5. Industrial power supply (for charging, welder power suppy)
+6. Plasma cutter power supply
+7. 150C enclosure 3D printer
+8. Large 3D printer
+9. 1” universal Axis
+10. Rotary Universal Axis
+11. Encoders for rotary axis
+12. Geardown
+13. Induction furnace power supply, 10kW
+14. Filament width sensor
+
+STEAM Camps Product Roadmap and Milestones
+
+Shredder + Filament Maker
+
+Vacuum Robot
+
+Raspberry Pi Tablet
+
+Aerial Drone
+
+CNC Torch Table
+
+CNC Router Table
+
+Solar Golf Cart
+
+4 Day Boot Camp
+
+EV
+
+Tractor
+
+House
+
+Heavy Duty CNC Machine
+
+Microfactory
+
+Village
+
+1. Functional Tablet with phone, optional keyboard
+2. Vac bot with cell phone software
+3. Aerial drone with cell phone software, CV, AI, Camera capacity
+
+1. Water table
+2. Vacuum table
+3. Auto tool change for router
+4. Aluminum capacity for router
+5. Biomass - plastic - cement composites
+
+1. Engine making - Changfa diesel
+2. Rotary axis
+3. 20 filament roll per day capacity, tight quality control
+
+## slide 21
+1. What do we prioritize as products for the Open Source Microfactory STEAM Camps?
+
+Bigger Picture Community Roadmap
+
+Small Consumer Goods - the Open Source Amazon
+
+CNC Torch Multi
+Machining Center
+
+Desktop Microfactory Tools
+
+Open Source Diesel Engine
+
+Open Source Electric Vehicles
+
+Open Source Hydrogen Cars
+
+Open Source Hydrogen Production
+
+Farm, Construction, Utility Heavy Equipment
+
+Hybrid Electric Vehicles
+
+Solar Cars and Cargo Ships
+
+Open Building Institute v2
+
+Open Source PV from Sand
+
+$1T
+10M unjobs
+See trends.
+
+$10T
+100M-1B unjobs
+
+Open Source Micro-
+Processors
+
+## slide 22
+Collaborative Design for a Transparent and Inclusive Economy of Abundance
+
+Open Source Product Development Ecology
+
+Open Source Microfactory Dev Kit
+
+Local
+Meetups
+
+Open Source Everything Store
+
+Open Source Microfactory STEAM Camp
+
+Extreme Builds and Build Camps
+
+Incentive Challenges
+
+Open Source Microfactories
+
+Global Design Sprints
+
+Scalable collaborative development
+
+Large Scale Collaborative Product Development
+
+Annual Conference
+
+Open Source Hardware Startup Camps
+
+Basis Prototyping Kit that can bootstrap to production machines
+
+Building communities and doing good work
+
+The new engine of production
+
+The open source Amazon
+
+Real Infrastructure Builds and Workshops, Apprenticeships,
+Learning Communities
+
+Like Startup Weekend but for Open Source Circular  Economies
+
+Time to celebrate and inspire
+
+Virtual development team
+
+## slide 23
+Simple Mill that is Strong. Reconfigurable.
+
+Use Z servo, 11lb force. Not.
+Use Z axis
+8 mm rods
+4”x4” work area/ 2” Z travel
+
+Stepper: $8
+Pulley -  $1.5
+Belt - $0.7
+Linear Bearings - $6
+Pulley bearing - $1.4
+Rod - $2.5/ft - 1.3ft - $3.2
+Bolts - $3
+Wiring - $1.8
+$25 Cost Per Axis
+
+x
+
+z
+
+y
+
+z
+
+## slide 24
+Kit Strategy
+
+1. OSE ships printed parts.
+2. Kit can be combined with online class offering according to class schedule.
+3. Kit.com can handle self-buy option, with small affiliate option
+4. Provide the OSE Dev Kit as a whole package, so it’s easier to manage

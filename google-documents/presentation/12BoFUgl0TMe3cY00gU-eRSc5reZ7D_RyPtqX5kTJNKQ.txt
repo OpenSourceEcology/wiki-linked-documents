@@ -1,0 +1,435 @@
+Title: Power Electronics Construction Set
+Source: https://docs.google.com/presentation/d/12BoFUgl0TMe3cY00gU-eRSc5reZ7D_RyPtqX5kTJNKQ
+Linked from: https://wiki.opensourceecology.org/wiki/Power_Electronics_Construction_Set
+
+Power Electronics Construction Set
+Wiki Page
+with Paul Neelands. Designed welders (3), high frequency, for commercial applications. Power Supplies - switch mode. Microprocessors. Embedded microprocessors. Old OSE Work - plasma cutter/welder. 
+
+PFC Calculations Complete
+10/28/15
+
+Main change - 100W loss on MOSFET, making for 
+Compared to IGBTs - IGBT
+Higher frequency for MOSFETS, 100kHZ - faster f so smaller capacitors
+100kHZ is a balance between transformer size and switching losses
+Calculations indicate 90W loss in PFC transformer.
+Wire that tranformers are wound wire - litz wire
+Both inductor and modulator
+There is a phenomenon of inductor in a magnetic field - skin depth 
+Skin depth is .14 mm - so wire has to be thin.
+Each wire has to be insulated from surrounding wires, and evenly exposed. So it’s twisted and woven. For 1900 turns - totaling gauge 0. P. 23 in pfc document
+Primary of transformer in the phase modulator is 83 turns, gauge 10.
+Transformers revolve around the magnetic field
+Phase Mod - switching losses determined by capacitane. Conduction loss and switching losses. Switching losses are higher at 100kHz
+
+System Diagram of Welder (+ Plasma Cutter)
+AC 240
+64 page calculation file is for Power Factor Correction
+Equally long file for the Modulator (next week)
+Power Line Filter and Transient Supressor
+Circuit Breaker
+Power Factor Corrector
+Bridge Phase Modulator
+Output Rectifier and Filter
+MIG Gun
+Power For Gun Control
+Gas Control Solenoid
+Gas Cylinder
+Regulator
+Variable Speed Motor for Wire Feed
+MCU
+PFC Chip
+PFC keeps voltage and current in phase. Looks at what is being demanded of it and keeps current and voltage in phase.
+390V DC
+25A
+Operator
+Delay - keeps gas flowing for 20-30 seconds after. Difference in brittleness.
+Internal Power Supply
+12V DC
+100W
+MCU can be replaced by a Phase Modulator Chip ($15). Programming becomes much simpler. Then an Arduino controls on/off of PFC, Phase Modulator, Gun Feed, Gas. Disadvantage: MCU allows digital filtering. Phase Modulator Chip makes this harder. Switch Mode Power Supply Handbook, by Keith Billings (Paul knows him - lives ½ hour from Paul). Has 5 kW system.
+Current Sense
+32V DC
+400A
+Main cost factor is capacitors - needed for input of PFC and its outout (Modulator) About $500. FETs - 2 in PFC, 4 in Phase Modulator. About $200. Circuit board will be moderately expensive.
+70A peak, 50A RMS
+For Plasma Cutter, voltage will be higher - different transformer in Phase Modulator. Rectifier is there, but not filter. Use chopped DC for plasma cutter.
+Transformer
+Fan Cool
+Fan Cool
+Fan Cool
+
+PFC Calculations
+Efficiency calculations.
+Inductance of inductor
+Size of input + output filters
+Heat loss of various components
+Shape and size of ferrite core for the inductor- and whether it’s ferrite at all
+10 different shapes, 3 types of cores
+Ferrite, Metglas, Powdered Iron
+Feedback loops (2)
+2 feedback loops must be stable
+
+Power Factor Correction, Revising Power Transformers, 2 phase Power Factor Corrector
+Session 5
+Power Factor Corrector - power such that single MOSFET can handle each phase
+Halves the capacitor size - 3”x6” around, multiples of 1000 microfarad
+Capacitance  will be 10,00 microfarads
+Capacitors are a limited lifetime device.
+Difference between cheapo and good power supplies is usually in the capacitors
+Rating at how many hours they live
+This one is 8000 hours - at max V and T
+390V capacitors
+Question now is how to parallel them.
+The more parallel, the less stress 
+Lifetime goal is 10 years of on time
+#10 wire solders these on, 100W soldering iron
+Current state to a welder - one year of development time
+To get to the first blowup - about 6 months; then 1 month dev cycle
+Plasma cutter is 6-8 month
+Induction furnace - 8 months
+Paul would love to have someone look over his calculations
+Current challege: power factor correction
+
+Reference Design - 300W Power Factor Correction is available, but not 10kW like we Want
+We need a 10kW design
+There are also 5kw & 50kW designs, but somewhat different
+Reference- http://www.ti.com/lit/wp/slua746/slua746.pdf
+2-phase version is the current one
+300W power factor corrector - http://www.ti.com/lit/an/slua479b/slua479b.pdf
+Open sourcing a visual math program - open source version of Mathcad
+
+MOSFET vs IGBT - Session 4
+10 kW MOSFET, easier to drive, faster rise and fall time
+IGBTs are slow - turn on ok, turn off is slow (large loss) - thus requires a complex scheme to live with that. MOSFET on the other had can be driven by a simpler device
+Then the transformer is the next item
+E100 ferrite core transformer will work well at the 10kW level
+Ferroxcube - E100 ferrite core transformer
+80% of window space is used
+Turn ratio - secondary 3 turns; primary 29 turns
+We are switching 100kHz, 400V, at 25A
+From 240 line, we get 337V. Peak voltage is 339. 1.414*RMS Voltage is peak. Power factor is .55. Transformer will groan a lot. Power Factor corrector gives you a power factor of .99.
+
+Power Factor Correction - Modular
+240 VAC in - 390V DC out
+Power factor correction is a boost corrector. It boosts corrected value about 10% higher.
+Difficulty of rectifying an AC line is that V and I are out of phase. You end up drawing power at pulses. So you draw 50A instead of 25A in short pulses. There is heating as if there are 50A of current. Power factor corrector draws power over entire cycle.
+This information is found in switch mode power supply books:
+Fundamentals of Power Electronics, by Ericson
+Switching Power Supply Design, Pressman
+Switching Power Supply Design and Optimisation,  Maniktala
+
+
+Requirements
+Modular
+Multipurpose modular
+Units of 10kW
+Nice enclosure that can house multiple functions
+Application: variable speed electric motors, welder, plasma cutter, induction furnace, laser cutter power supply, double-fed induction generators, pumps.
+
+Logical Progression
+ Pulse Width Modulator
+Application Specific Board
+Issues: small leads
+As long as the PWM has sufficient number of output channels, then the same PWM can be used for multiple application. Ex. Inverter, double fed induction generator. For 3 phase power we need 6 channels. That can be done with a single PWM. But can’t do a PWM with hand soldering. A high frequency device, with high edge speed, must have 100 ns edge rise time for 100 khz switching for reasonable efficiency.
+Can be hand soldered. Such as inverter module.
+Inverter
+MIG Welder
+IGBTs. Doesn’t necessarily need a PWM. 
+High Power Robot Drives
+3 phase motor driver board. Could do something like a stepper motor with a 3 phase motor. It’s a variable freq. drive, so can control behavior closely.
+Plasma Cutter
+Induction Furnace
+Induction
+Motor
+
+Induction Furnace
+ Pulse Width Modulator
+Induction Furnace
+Master PWM. 100 Mhz edge frequencies. MOSFET switching transition must be rapidl.
+Slave PWM
+Slave PWM
+Slave PWM
+Twisted pair or coax cable synchronizes slaves. Master puts out a synchronization signal, in series.
+
+Pulse Width Modulator
+ Pulse Width Modulator
+Board about 2”x4”
+Connector for 6-8 gate drives
+2x30 pin connector for inputs and outputs. 8 pins would be ground.
+
+Power supply is 12-72 volts. Needs about one Watt of power.
+Reads analog signal from application-specific board. Inputs and outputs.
+Ex. for 3 phase drive - measure DC bus bar voltage, 3 phase voltages and current.
+Robot drive - Digital input for position.
+For inverter, want bus bar voltage, currents on each side of bridge, About 60 pins would do the job. 
+Max power point tracker. 
+Many microprocessors have PWMs, but few are designed for driving gate drive transformers.
+For a universal gate drive, need to prevent gate drive transformers from saturating.
+A suggested chip would be the C2000 series. 
+Arduino doesn’t have enough speed on analog inputs (5 microsec arduino vs 300 ns). For a stable feedback loop, want high speed. Feedback example: when you stick a welder, you cut power immediately with feedback.
+C2000 is  36 X faster being a 90 mhz 32 bit chip.
+8-10 analog inputs
+
+Ti C2000 Chip (Piccolo) General Power Electronic Controller
+ Pulse Width Modulator
+Has gate drive transformer saturation prevention. Needed at low speed - such as induction furnace at a few hundred Hz.
+An inverter is 100 kHz, whereas plasma cutter at about 10-100kHz
+Also, Power Factor Correction
+Current not in phase with voltage, so need to correct it
+Has flash memory, so you can use the same microcontroller, different applications. USB connection to your computer.
+Has JTAG port, so connection is made through this.
+Connect to this with USB, unplug when running your machine
+Under $100 cost for the circuit board with the Piccolo
+2-3 fold increase in design time for a general purpose controller cf. specific application. Price will be $20-30 more for the actual controller.
+
+Stacking - Replicate This H Bridge (4 Power Elements)
+ MCU Pulse Width Modulator
+40 wire interface connector
+Gate Drivers (2, 4 or 6)
+Gate Drive Transformers
+1kW-100KW Power Transistors
+Gate Drive Transformers
+Gate Drive Transformers
+1kW-100KW Power Transistors
+Gate Drivers (2, 4 or 6)
+Gate Drivers (2, 4 or 6)
+Gate Drivers (2, 4 or 6)
+Gate Drive Transformers
+1kW-100KW Power Transistors
+1kW-100KW Power Transistors
+ MCU Pulse Width Modulator
+ MCU Pulse Width Modulator
+etc
+1-10 kW- MOSFET
+>5kW - IGBT. Gate drive is different.
+Dedicated board must have spike and transient suppression. Can be expensive. Significant cost of dedicated board is transients suppression.  
+10kW MOSFETS - cost 50 cents a watt including support circuitry. 100 kW IGBT is $200-300
+Modulator Pinout
+1.	GND				2.	GND
+3.	GATE 1 HIGH			4.	GND
+4.	GATE 2 LOW			5.	GND
+5.	GATE 3 HIGH			6.	GND
+6.	GATE 4 LOW			7.	GND
+8.	GATE 5 HIGH			8.	GND
+9.	GATE 6 LOW			9.	GND
+11.	GATE 7 HIGH			12.	GND
+13.	GATE 8 LOW			14.	GND
+15.	VDC 1 SENSE			16.	GND
+17.	VDC 2 SENSE			18.	GND
+16.	VDC 3 SENSE			17.	GND
+19.	VDC 4 SENSE			20.	GND
+21.	I 1 SENSE			22.	GND
+23.	I 2 SENSE			24.	GND
+25.	I 3 SENSE			26.	GND
+27.	I 4 SENSE			28.	GND
+29.	DIGITAL 1			30.	SERIAL OUT
+31.	DIGITAL 2			32.	SERIAL IN
+33.	DIGITAL 3			34.	SERIAL CLK
+35.	DIGITAL 4			36.	GND
+37.	V+12				38.	GND
+39.	SPARE				40.	GND
+
+
+
+Modulator Brain 
+Welder is a priority
+Inverter welder has tighter control over current
+Ex: Stainless steel furniture - could get a weld that got a mirror finish by tight control of current using robotic welding.
+ESAB has feedback welders 
+
+MCU Power Supply
+10-90V
+Input to MCU
+Acccommodates a Wide Input Voltage
+95% efficient - as good as it gets
+large V in for ex. for solar cells 
+
+Noise Decoupling
+10-90V
+Input to MCU
+Takes care of noisy environment
+
+Sophisticated PWM on MCU 
+4 PWMs
+No spurious voltages when driving gates, regardless of load
+Gate drives have transformers on them - MCU chops the VS on transformer so they don’t saturate
+
+
+
+
+
+
+Internal logic is on VDD and VDDIO
+
+Current Limiting Concept for Synchronization
+Bad idea at high power levels, say 20kW
+If one board has high load vs low load, there could be a voltage difference
+Use current limiting so then we don’t need suchronization
+Case scenario: 2 power sources feeding into one induction furnace coil
+We are depending on feedback from the device to regulate
+It is a common to have multiple power units, such as a desktop that needs 150A at 1.5V - multiple power supplies are used . Aplications:
+Ex. computer power supplies
+Parallel power supplies for welding
+Induction motols 
+Rolling mills use induction motors - Alcan - 1000 hp induction motors on each roller	
+Initial roller is hardly moving and final roller is 60 mph
+DC motors are inefficient at this, AC motors are better
+Several power supplies were used in parallel
+1000A 600V IGBTs exist now
+
+
+
+Blowing Things Up
+Before the circuit works, it will blow up a few times
+Example: welder design failed by previous group; Paul took it on; it took 23 blowups for the welder to work
+First design should not be 10kW
+2-3kW design should be first, then expand 
+The power stage blows up; controller blew 4/27 in the above example
+Board itself is its best diagnostic
+
+
+
+
+Books
+The Power Electronics Handbook by Rashid - standard college level 
+SMPS with Spice 3 S - Spice 2.7 is open source, and NGSpice is based on it.  book on Simulation
+Open Source - QUCS, 
+NGSpice
+
+PWM LM 5116 Brain 
+Welder is a priority
+Inverter welder has tighter control over current
+Ex: Stainless steel furniture - could get a weld that got a mirror finish by tight control of current using robotic welding.
+ESAB has feedback welders 
+
+Modulator Pinout
+1.	GATE 1 A			2.	GND
+3.	GATE 1 B			4.	GND
+5.	GATE 2 A			6.	GND
+7	GATE 2 B			8.	GND
+9.	GATE 3 A			10.	GND
+11.	GATE 3 B			12.	GND
+13.	GATE 4 A			14.	GND
+15.	GATE 4 B			16.	GND
+17.	GATE 5 A			18.	GND
+19.	GATE 5 B			20.	GND
+21.	GATE 6 A			22.	GND
+23.	GATE 6 B			24.	GND
+25.	TYPE 1				26.	TYPE 2
+27.	TYPE 3				28.	SPARE 1
+29.	SPARE 2			30.	SPARE 3
+31.	SPARE 4			32	GND
+33.	VDC 1 SENSE			34.	GND
+35.	VDC 2 SENSE			36.	GND
+37.	VDC 3 SENSE			38.	GND
+39.	VDC 4 SENSE			40.	GND
+41.	I 1 SENSE			42.	GND
+43.	I 2 SENSE			44.	GND
+45.	I 3 SENSE			46.	GND
+47.	I 4 SENSE			48.	GND
+49.	DIGITAL 1			50.	SERIAL MSTR OUT
+51.	DIGITAL 2			52.	SERIAL MSTR IN
+53.	DIGITAL 3			54.	SERIAL MSTR CLK
+55.	DIGITAL 4			56.	SPARE 5
+57.	INTR				58.	SPARE 6
+59.	V+12				60.	GND
+
+
+
+Connector to F28069 pin mapping
+1 G1A - EPWM1A 69
+3 G1B - EPWM1B 68
+5 G2A - EPWM2A 67
+7 G2B - EPWM2B 66
+9 G3A - EPWM3A 7
+11 G3B - EPWM3B 8
+13 G4A - EPWM4A 46
+15 G4B - EPWM4B 45
+17 G5A - EPWM5A 43
+19 G5B - EPWM5B 39
+21 G6A - EPWM6A 60
+23 G6B - EPWM6B 59
+33 VS1 - ADCINA0 19
+35 VS2 - ADCINA1 18
+37 VS3 - ADCINA2 17
+39 VS4 - ADCINA4 16
+41 IS1 - ADCINB0 22
+43 IS2 - ADCINB1 23
+45 IS3 - ADCINB2 24
+47 IS4 - ADCINB4 25
+49 D1  - GPIO20 5
+50 SMO - SPISOMIB 75
+51 D2  - GPIO21 6
+52 SMI - SPISIMOB 77
+53 D3  - GPIO22 78
+54 SMCLK - SPICLKB 62
+55 D4  - GPIO23 1
+57 INTR - GPIO27 61
+
+
+
+
+Welder - Session 3 - 9/29/2015
+Any device needs auxiliary power. Here is an example for the welder, which will apply to everything but the inverter.
+Gate drive is the C2000 series circuit.
+There is another possibility. Inverter, welder, plasma cutter all use the same kind of power converter.
+Instead of having a common board, we could use a less powerful board like arduino, and have a dedicated chip do the switching. Advantage is easier debugging.
+Debugging - there will be issues in software and hardware. With specific driver chip, you only have to debug the hardware, because you simply turn the chip on. 
+Dedicated Power Device (welder, plasma cutter, induction furnace, DC-AC inverter) 
+Arduino as a plug-in chip + dedicated controller
+Computer
+USB
+Option 2
+Option 1
+Universal Power Device (welder, plasma cutter, induction furnace, except for the DC-AC inverter) 
+C2000 series board
+Computer
+aux power supply
+
+Dedicated vs. GP Power Supplies
+ 
+
+Dedicated Driver Board advantage - controller is easier to debug. 16 as opposed to 8 pin package?
+Disadvantage - if you plug in controller board to the wrong power supply, it will explode
+Universal power supply advantage - if you have, ex, a welder that is not in use, that power supply can be used as an induction furnace instead.
+Can change from welder to induction furnace via USB control of C2000 board
+If you 
+if the power board has  a code  that the controller reads to match type..
+Universal Power Supply: Welder
+C2000 series board
+Function of power stage is to match impedence of load to the power supply.
+power supply for welder
+
+Exploring Modularity
+ 
+
+We cannot really scale multiple drive/power stages. The maximum separation required. 
+Universal controller is $100, compared to a dedicated one for $80
+Welder - large IGBTs -such as 10kW - $200 a piece - need 4 of them.
+Need 4 gates
+Analog feedback - input v, output v, out current
+Universal Power Supply: Welder
+C2000 series board
+Function of power stage is to match impedence of load to the power supply.
+power supply for welder
+
+Welder Application
+4 gate drives - 100Mhz rise  time, through the 60 pin connector
+Impedance controlled - at these power levels, impedance is ~100-120 ohms. You want to maintain that from the source. Otherwise, you slow the rise time, or cause leading or trailing edge spikes. 
+10kW eventually - with first instance at 2.5 to 3. 150-200A at 25 volts.
+20-30 V are typical range
+You want enough voltage to get a decent arc distance
+IGBT - gate sensitivity. ST, IR, IXYS
+Trasnformer welders are about 60% efficient - IGBT welders are 80% efficient, as there are 2 rectification and 1 modulator stage
+MCU
+to IGBTs
+Feedback from output of transformers after rectifiers for DC welding. AC welding would be a problem in this hardware. DC welding is better, as AC is worse. AC is cheap.
+
+Other feedback is V on input of welder. 
+grid AC -> DC -> chop it in modulator to HF AC (20kHz) and then rectify that to DC with Schottky rectifiers. After rectifiers there is an inductor choke. 
+Display
+Power leads (3)
+Gun Motor
+Gas Solenoid

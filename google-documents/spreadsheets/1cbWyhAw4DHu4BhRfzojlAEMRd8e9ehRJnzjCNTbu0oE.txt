@@ -1,0 +1,35 @@
+Title: Master Index (Proposal, February 2015)
+Source: https://docs.google.com/spreadsheets/d/1cbWyhAw4DHu4BhRfzojlAEMRd8e9ehRJnzjCNTbu0oE
+Linked from: https://wiki.opensourceecology.org/wiki/Master_Index
+
+## sheet: Module Index
+Module ID	Name
+1.0	CEB Press
+2.0	HydraFabber
+3.0	3D Printer
+110.0	Core Assembly
+119.0	Grate
+121.0	Shaker
+555.0	CEB Press Fork
+## sheet: Version Index
+Module ID	Name	Version (v1, v2, ...)	Date (YYYY-MM-DD)	Person	Description
+Note: Only edit white cells, the yellow cells are inserted automatically from the Module/Version Index
+1.0	CEB Press	v3	41881.0	John
+1.0	CEB Press	v4	41880.0	John	...
+1.0	CEB Press	v5	41879.0	Marcin	Updated version with ready-made parts
+1.0	CEB Press	v6	41878.0	John	Version with CNC parts
+2.0	HydraFabber	v3	42034.0	Nate
+3.0	3D Printer	v5	41884.0	TAZ	TAZ-internal version is v3.0.1
+110.0	Core Assembly	v1	41882.0	Marcin
+119.0	Grate	v1	41888.0	John
+119.0	Grate	v2	41883.0	John
+121.0	Shaker	v1	41890.0	John
+121.0	Shaker	v3	41889.0	John
+121.0	Shaker	v4	41884.0	Tim
+555.0	CEB Press Fork	v1	42045.0	Peter	Let's do a CEB Press for snow to build igloos!
+## sheet: Dependency Index
+Module ID	Name	depends on Module ID	Name	Version	from Date	from Person	Description
+Note: Only edit white cells, the yellow cells are inserted automatically from the Module/Version Index
+1.0	CEB Press	119.0	Grate	v2	(TODO: Insert formula for double-parameter lookup)
+1.0	CEB Press	121.0	Shaker	v4
+1.0	CEB Press	110.0	Core Assembly	v1

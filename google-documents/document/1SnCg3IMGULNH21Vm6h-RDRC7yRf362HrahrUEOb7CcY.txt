@@ -1,0 +1,73 @@
+Title: Bootable USB Notes: 3.19.2017
+Source: https://docs.google.com/document/d/1SnCg3IMGULNH21Vm6h-RDRC7yRf362HrahrUEOb7CcY
+Linked from: https://wiki.opensourceecology.org/wiki/Jai_Log
+
+﻿1. Software Included: The ose0.3.iso includes FreeCAD w/ fasteners & assembly workbench, chromium (without Jitsi plugin), kdenlive, and vokoscreen. Attached are example pictures to show that FreeCAD and kdenlive software are installed (note: I tested it with Virtual Box).
+2. ISO to USB: Marcin, I troubleshoot why it was causing issues with creating a bootable usb and realized that genisoimage (what we used to create iso after customizing the original ubuntu installation) outputs the iso that is only bootable from the BIOS using CD/DVD, so we need to make  isohybrid to boot from USB. But, the process for creating isohybrid is pretty easy and I just uploaded the hybridized iso to the following link: 
+
+
+From now on, we will just release hybridized ISOs and avoid issues. But following are directions to hybridize the iso: 
+
+
+1) Determine if your ISO is non-hybridized, run:
+
+
+fdisk -l <your.iso>
+
+
+You will see output like (exact contents may differ):
+
+
+Disk your.iso: 709.3 MiB, 743718912 bytes, 1452576 sectors Units: sectors of 1 * 512 = 512 bytes Sector size (logical/physical): 512 bytes / 512 bytes I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+If you already have a hybridized ISO, you will see output like the following:
+Disk ubuntu-14.04.4-desktop-amd64.iso: 1020 MiB, 1069547520 bytes, 2088960 sectors Units: sectors of 1 * 512 = 512 bytes Sector size (logical/physical): 512 bytes / 512 bytes I/O size (minimum/optimal): 512 bytes / 512 bytes Disklabel type: dos Disk identifier: 0x1a447608
+
+
+Device Boot Start End Sectors Size Id Type ubuntu-14.04.4-desktop-amd64.iso1 * 0 2088959 2088960 1020M 0 Empty ubuntu-14.04.4-desktop-amd64.iso2 26268 30811 4544 2.2M ef EFI (FAT-12/16/32)
+
+
+2) If your ISO is already hybidized, just create bootable USB. If you have a non-hybridized ISO, install the appropriate packages as follows: In a Debian Linux distro, run as root (e.g with sudo):
+
+
+apt-get install syslinux isolinux syslinux-utils syslinux-efi
+
+
+3) Hybridization: If you would like to retain your original, un-hybridized ISO, first make a new copy, which we will call your.hybrid.iso. On the new copy, Run:
+
+
+isohybrid <your.hybrid.iso>
+
+
+Note: this will overwrite the contents of the existing ISO. If you don't need the original, simply operate on it.
+
+
+1. Directions to Bootable USB using dd: Identify your USB Drive 
+sudo fdisk -l 
+
+
+2. Unmount your USB 
+umount /dev/sdb 
+
+
+Note: sdb is my drive. That is assigned by linux system automatically while inserting USB drive into our system
+
+
+3. Format your drive after unmounting (that is a capital 'i' at the end)  
+mkfs.vfat /dev/sdb -I 
+
+
+4. Now use dd command to copy iso system into USB
+dd if=~/home/Buvanesh/iso/ose0.3isohybrid.iso of=/dev/sdb
+
+
+Here,
+* If stands for input file and specifies the location of the ISO file.
+* Of stands for output file and specifies where to write the ISO file. In my case, it’s /dev/sdb
+5. What the progress of your process:
+watch -n5 'sudo kill -USR1 $(pgrep ^dd)'
+
+
+6. You should be good to go.  Once the process is complete, you can unmount your drive 
+and test it a computer.

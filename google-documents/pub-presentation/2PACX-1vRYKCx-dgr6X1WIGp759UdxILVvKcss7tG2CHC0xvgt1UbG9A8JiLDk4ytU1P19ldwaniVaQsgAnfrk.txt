@@ -1,0 +1,47 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRYKCx-dgr6X1WIGp759UdxILVvKcss7tG2CHC0xvgt1UbG9A8JiLDk4ytU1P19ldwaniVaQsgAnfrk/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_AI_Documentation_+_Techniques
+
+## slide 1
+Iconic CAD AI Documentation + Techniques
+
+The following slides are documentation of AI behavior, tips, techniques, etc. This allows for broader study of behavior and best practices through logging.
+
+GitLab Repo GitHub Repo
+
+## slide 2
+Claude screenshots
+
+Claude can now take screenshots built off of capability that was already on my machine. Claude used a headless chromium version to render a screenshot to a PNG back through his own vision to see the result. It’s first capture came back with an empty library panel - but he diagnosed this himself figuring out this was caused due to the app’s fetch() call. He switched to serving over HTTP and successfully took the screenshot on this slide. The same trick can be used to render CAD models via freecadcmd - this is how the iso-thumbnails in the library were generated. Full transcript here.
+
+Real screenshot taken by claude		via this prompt
+
+## slide 3
+Claude wiki scraping: Part 1
+
+Can Claude reach OSE’s build sources directly? To flesh this out I ran a test targeting info on a small topic: roof gravel.
+
+View full claude transcript here
+
+The result is profound: claude was capable of scraping technical details from the OSE wiki, genuinely viewing photos from the google photo album, and learning from the slides as well. Claude output details on why roof gravel was used, how it was used in SEH4, and how this could be implemented into iconic cad.
+The cost is effectively free. Scraping is just bandwidth - the only real constraint is context causing bottlenecks at large quantities.
+
+## slide 4
+Claude wiki scraping: Part 2
+
+View full claude transcript here
+
+What does this unlock for us?
+Automates the ‘extract’ step when considering technical details or past projects
+Lifts documentation labor ceiling
+Acts as a consistency check over OSE’s already existing knowledge
+
+Claude’s TLDR from his findings
+
+## slide 5
+Claude/Codex Deep Audits
+
+AI Agents have become incredibly effective at reviewing/auditing code through the lens of a variety of metrics. The effect is doubled when using a secondary AI model for independent perspective.
+This can easily be used to audit code written for Iconic CAD. After a huge day of implementations yesterday (documented here) I ran this prompt with codex.
+
+Codex was able to find a variety of critical and high level issues with Opus’s recent efforts. These issues are documented in the repo at docs/audits/AUDIT/2026-06-08.md. The cool part: now I can use codex to generate a prompt that claude code can use to fix his own issues.

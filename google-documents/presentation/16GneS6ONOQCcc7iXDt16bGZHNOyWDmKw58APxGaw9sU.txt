@@ -1,0 +1,982 @@
+Title: Faculty House Development
+Source: https://docs.google.com/presentation/d/16GneS6ONOQCcc7iXDt16bGZHNOyWDmKw58APxGaw9sU
+Linked from: https://wiki.opensourceecology.org/wiki/Alec_Log; https://wiki.opensourceecology.org/wiki/Faculty_House_Development; https://wiki.opensourceecology.org/wiki/Faculty_House_Greenhouse_Development; https://wiki.opensourceecology.org/wiki/Faculty_House_Requirements; https://wiki.opensourceecology.org/wiki/MicroHouse_3_-_Concept
+
+Faculty House Development  Requirements and design decisions
+Finishing Document, Nov 26, 2015
+
+House Component Requirements
+Hydronic floor
+electricity (solar + grid)
+water
+Plumbing
+bathroom
+septic tank baffle
+straw it down + hardwood cuttings 
+access road or microtrac access
+Ceiling 
+walls
+Insulation
+kitchen
+PV Panels
+electrical design
+Inverter
+internet
+electrical exterior boxes
+
+greenhouse REquirements
+foundation
+opening panels for summer ventilation
+Pellet Stove running on pellets
+heat exchanger on pellet stove
+Cleanable heat exchanger
+Hydronic control panel
+dirt floor for now
+door
+Insulation
+
+Plan
+PHASE 1Complete when: All work under subfloor is complete, subfloor is in place, septic baffle is in.Due: Wed Sep 30
+✅ Buy PVC parts for P trap and laundry drain ✅ Install shower P trap ✅ Install laundry drain 
+✅ Buy parts for purge valve and pipe ✅ Bring main water pipe into house✅ Cement holes through foundation. ▢ Install purge valve.✅ Build box for purge valve, N side.✅ Put subfloor back in place.✅ Interior brickwork. 
+✅ Find model of septic tank (Infiltrator)
+PHASE 3Complete when:  Ceiling, walls and hydronic floor are in place. Due: Sun Oct 25
+▢ Buy breaker box and elec cable.▢ Install breaker and electric cables thru ceiling. ▢ Install toilet vent thru ceiling.▢ Cut hole in wall and install gas line. 
+▢ Install ceiling (interior and GH). ▢ Install exterior soffits. 
+▢ Framing on interior walls. ▢ Install insulation in walls and ceiling. ▢ Install ledges and plywood on walls. ✅ Install joists, utility channel and hydronic pipe. 
+✅ Install floor. 
+PHASE 2Complete when: Foundation, walls and door of greenhouse are in place.  Due: Sun Oct 11
+✅ Design greenhouse. ✅ Bill of Materials✅ Get gravel. ✅ Lay gravel.✅ Order panel material. ✅ Foundation formwork. ✅ Pour foundation. ▢ Build panels.▢ Install panels.▢ Install door. 
+
+Plan Cont.
+PHASE 4Complete when:  Electric circuits are complete and connected; shower, toilet, range, fridge and sinks are installed; plumbing is working; stove is installed and hydronic heat is working.  Internet is on.Due: Wed Nov 4
+
+Install bathroom/kitchen wall with electrics. 
+Install electric channel, wiring and fixtures. Connect to electric mains.
+Install toilet, shower, water heater and sinks. 
+Install stove. Connect to water mains. 
+Install fridge and range. 
+ 
+PHASE 5Complete when:  Cabinets are installed, curtains are in, interior is decorated, house is furnished.   Due: Sun Nov 22
+Finish painting. 
+Install kitchen cabinets. 
+Add curtains and other furnishings.
+Add furniture. 
+ 
+
+Materials, Wood
+Plywood
+http://www.menards.com/main/p-1444431324651-c-13337.htm?tid=1992884440684348532 
+Ceiling (inside)
+15
+Ceiling (greenhouse)
+5
+Walls and Ledges
+25
+Exterior Soffit 
+?
+Floor
+Joists
+2x4x10
+3
+2x4x8
+30
+2x2x8
+1
+Door box
+1x4x8
+2
+Utility Channel
+2x10x8
+3
+
+Materials, Electric
+Electric
+Breaker box
+1
+Cable 
+NM 14-2
+250’ (210’ required)
+NM 12-2
+3 x 50’ (131’ required)
+NM 10-3
+25’ (17’ required)
+
+materials, Water
+Hydronic Floor
+½” Pex Tubing
+2 x 300’
+
+FH Interior Dimensions	
+Approximately 24’ x 16’
+289 ½”
+191 ½”
+Door dimensions, plan view
+
+75”
+36”
+25 and two ½ extra bricks available. 
+Ceiling joists on 24” spacing. 
+
+Greenhouse layout
+8’
+19’ 3”
+Plan View
+
+Greenhouse Foundation 1
+15”
+8’ 11 ½”
+How high should the foundation be? 
+7.5”
+How wide should the it be? 5 ½” for a 2x6 bottom plate, or leave some extra?
+6”
+How much gravel do we need, how thick do we lay it?
+3’ wide, 4” high
+Gravel from APAC in Cameron?
+
+Greenhouse Foundation 2
+GH all the way to E and W edge, or leave some overhang?
+Plan View, SW Corner
+GH foundation continues line of existing foundation, or sticks out the extra 2” each side to line up with siding?
+Siding
+House foundation
+
+Greenhouse Foundation 3
+Profile, facing N at SW corner
+Line up foundation so polycarb panel is flush with vertical plywood above and overhangs foundation below?
+Option 1
+Profile, facing N at SW corner
+Line up foundation so polycarb panel is flush at top and bottom?
+Option 2
+X
+
+Greenhouse Basic Design, PLAN VIEW
+HOUSE FOUNDATION
+8’
+19’
+17’ 11”
+4’ 4”
+Odd panel is 1’ 11”
+Doors within 2” of lining up
+DOOR PANEL
+7 x WALL PANELS
+1 x DOOR PANEL
+1 x CUSTOM PANEL
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Greenhouse Modules
+Modules List
+
+(3) 48” x 9’ 3 ⅝” Glazed Wall w/ Sliding Vent 
+	Panels 3, 4, and 7
+(3) 48” x 9’ 3 ⅝” Glazed Roof w/Sliding Vent
+	Panels 1, 8, and 9
+(1) 48” x 9’ 3 ⅝” Door Frame
+(1) Glazed Door
+(1) 46 ⅝” x 9’ 3 ⅝” Glazed Roof w/Sliding Vent
+	Panel 2
+(1) 25 ¼” x 9’ 3 ⅝” Glazed Wall (no vent)
+	Panel 5
+
+48” x 9’ 3 ⅝” Glazed Wall w/ Sliding Vent
+Frame:
+(2) 2x6x9’ 3 ⅝” 
+(2) 2x6x45” 
+Glazing:
+(1) 2’x4’ glazing sheet
+(1) 7’ 3 ⅝” glazing sheet
+Attach glazing to frame:
+(2) 1x2x7’ 2 ⅛” 
+(1) 1x2x45”
+(1) 2x2x48”
+Screen:
+(2) 1x3x48”(2) 1x3x19”
+(1) 24x48” screen 
+Vent:(1) 1x2x45”
+(2) 1x2x43 ½”
+~ 110” weatherstrip
+(1) 2x2x43 ½” 
+(1)1x2x6” handle
+Cross Members:
+(3) 2x2x45”
+
+
+48” x 9’ 3 ⅝” Glazed Roof w/ Sliding Vent
+Frame:
+(2) 2x6x9’ 3 ⅝” 
+(2) 2x6x45” 
+Glazing:
+(1) 2’x4’ glazing sheet
+(1) 7’ 3 ⅝” glazing sheet
+(2) 2 ½” x 21 ½” strips
+(1) 2 ½” x 48” strip
+Attach glazing to frame:
+(2) 1x2x7’ 2 ⅛” 
+(2)1x2x24
+(2) 1x2x45”
+Cross Members:
+(4) 2x2x45”
+(2)2x6x45”
+Vent Frame:(1) 2x2x45”
+(2) 2x2x22 ½”
+Screen:
+(2) 1x3x43”(3) 1x3x39”
+(1) 1x3x10”
+(1) 24x48” screen 
+~ 110” weatherstrip
+(1)1x2x6” handle
+(1) Hook
+
+
+
+48” x 9’ 3 ⅝” Door Frame
+Frame:
+(2) 2x6x81” 
+(2) 2x6x48” 
+Front Face:
+(2)1x4x81”
+Inner Frame:
+(2) 3 ½” x 81” plywood strips
+(2) 2x6x81” 
+(2) 2x2x34” (select)
+
+
+
+Door
+(3) 1x4x8’
+(2) 2x2x8’ (select)
+(1) 2x2x6’
+(1) 2x4x3’
+
+
+Per wall panel:
+(2) 2x6x10
+(1) 2x6x8
+(2) 1x2x10
+(1) 1x2x8
+(2) 2x2x8
+(1) 2x4x8
+
+Greenhouse Basic Design, Height
+GRAVEL
+GREENHOUSE FOUNDATION
+PANELS CAN BE CUT FROM 10’ LUMBER
+9’ 10 ½”  
+windows = 26
+big part = h - 24
+
+New height = 9’ 6 ½” 
+
+
+Greenhouse Design, Details
+Foundation 
+no cut for door right, just build a step afterwards?
+Right, no cut for door on the foundation (CM)
+do we need a penetration for water/elec at NE corner of GH, or just put it through the panel? 
+That’s a good question, I’ve been thinking that we need a module designed specifically for these exterior/interior connections. But in the case of your greenhouse, aren’t all those connections coming from inside the house? (CM)
+run through gravel
+Is height of gravel the start of the foundation, or do we sink it into gravel a bit?
+Is size of polycarb panel the same as outside of frame or inside of frame? y
+vent is 26” 
+Brick mortar is just normal cement? mortar mix (sand and cement) 30 portland 70 sand
+how many cross-pieces in panels? 2x6? around every 2’ 
+[2] 2x2s and 1 2x4
++ [2] 24” 
+height of door part of door panel? 84’
+Plywood type for ceiling and walls (link)?
+Use 2x6s from existing structures in old WS? y
+what kind of string?
+formwork stakes? above baler
+thread seal tape?
+Box design? 4’x4’ at hablab?
+cement, gravel? truckload gravel
+door screws for hablab?j
+what fitting at bottom of hydrant?
+
+Bill of Materials, Greenhouse
+Foundation and Formwork:
+2”x8”x8’
+4
+2”x8”x10’
+4
+2”x4”x2’ stakes
+20
+String
+130’
+Cement
+?
+Sand
+?
+Gravel (for concrete)
+?
+Rebar
+39’
+Panels
+2”x6”x10’
+18
+2”x6”x8’
+8.5 for main horizontals
+Polycarb
+9’ 4” = 112”
+112x8=74.6
+4’x75’
+3” screws
+
+Greenhouse Build Process
+FOUNDATION
+
+Prepare materials
+Level gravel at ~4” above grade
+Drill ⅝” holes in 6” into FH foundation for rebar; 3” in from side, 3 ½” up from gravel. 
+Push 2’ rebar into holes. 
+Stretch string from foundation of West Wall of FH; at least 8’ at 7 ¾” height above gravel, following line of house foundation. Secure with to a rebar stake. 
+Repeat Step 3 for East side. 
+Drop plumb line from SW and SE corners of top plate; stretch a string running approximately E/W through the points where the plumb lines meet the two strings. String should be over 21’ long. 
+Stretch string from between East and West stakes. 
+Place a stake 6” W of the SE corner of FH foundation. Run a string parallel to E string (marking inside of formwork). 
+Repeat Step 7 for W side. 
+Stretch a string 6” inside of long string, marking inside of formwork on S wall of GH foundation. 
+Cut wood stakes from 2x4s to hold formwork. 
+Hammer wood stakes in: 3 on E and W sides, 5 on S side.
+Attach 2x8 formwork. Use scabs of 2x4s to hold adjacent forms in line. 
+Check that formwork is ½” below the string lines, and cavity is exactly 6” wide.
+Punch in the stakes all the way in and screw in
+To make sure the forms don’t shift or blow out, put gravel on the outside and inside of wood forms, and install rebar tension hangers fastened to 3” screws
+Drill a ¼” hole to support a metal wire, use screws, and bend wire around screws to tension wire. This helps prevent form from blowing out:
+Hang rebar on the wire. Attach to rebar sticking out of FH foundation using wire. 
+Mix and pour concrete. 
+
+walls
+Status: bottom ⅔ brick, top ⅓ framed from the outside
+
+Options:
+Frame interior with 2x4s and screw plywood sheets to the studs. Disadvantage: more wood and more work, takes up 2 inches per wall of interior space.
+Frame only top ⅓ and attach bottom plywood directly to bricks. Disadvantage: screwing plywood directly to bricks may crack them.
+Frame only top ⅓ and stucco bricks. Disadvantage: stucco is a lot more work. Question: which is cheaper?
+
+Dependency:
+Electrical wires - inside or outside?
+Outlets - inside or outside?
+
+North Wall	
+Level of West Wall on other side of window. Also level of outer North Wall.  
+Remove these 7 bricks above line. 
+North West Corner
+Window overhang is ½” to ¾”, no room for studs. 
+Plywood screwed straight into brick on this wall.
+On this wall, studs up to yellow line, then plywood. Brings level up without having to add bricks. 
+
+North Wall cont. 
+Cellulose
+Plywood
+Existing framing, to be filled with fiberglass insulation. 
+Brick walls
+
+Plywood screws directly into brick
+
+
+North 
+(Ext.)
+
+South 
+(Int.)
+
+Cross Section 
+Brick extends 1” past framing here, plywood can screw straight in to brick. 
+Super 3D View
+
+West Wall
+East Wall
+
+Remove these bricks. 
+North Wall
+Bathroom 
+Window
+Frame E Wall to window as well? 
+
+West Wall
+Add 2  rows of bricks here to bring up to yellow line (the level of the rest of the West Wall and the new level of the North Wall). 
+No overhang on window.
+
+Plywood screwed straight into bricks on whole wall. 
+
+
+
+Cellulose
+Fill in missing bricks to bring to same level
+Plywood
+Existing framing, to be filled with fiberglass insulation. 
+Inner brick wall
+
+Plywood screwed into brick
+Cross Section
+Outer brick wall
+
+
+West Wall cont.
+Elevation view, facing West from inside
+S.W. Corner
+N.W. Corner
+S.W. 
+Window
+Bathroom
+Window
+S. Bathroom Wall
+New level of North Wall
+Remove these bricks. 
+Add 2  rows of bricks here. 
+No overhang on window.
+
+Plywood screwed straight into bricks on whole wall. 
+
+79” (plywood subfloor to top of bricks)
+
+
+West Wall cont.		
+What to do where South Bathroom Wall meets West Wall?
+ 
+Continue bathroom wall framing over new ledge? 
+Assuming interior walls go on after plywood.
+Cross Section
+West 
+(Ext.)
+
+East 
+(Int.)
+
+ Plywood.
+
+Elevation view, facing East from inside
+East Wall
+N. E. Corner
+S.E. Corner
+Kitchen
+Window
+South East
+Window
+New level of North Wall
+½ to ¾”  overhang on window.
+c
+Plywood screwed straight into bricks on whole wall. 
+
+2”  overhang on window.
+
+Fill in gaps in this row of bricks. 
+Main part of E. Wall will be one row lower than N. Wall and W. Wall (and portion of E. Wall that is N. of Kitchen Window). 
+
+Elevation view, facing South from inside
+South Wall
+S. E. Corner
+S.W. Corner
+South 
+Window
+Door
+No overhang on window.
+Plywood screwed straight into bricks on whole wall. 
+
+(See Slides 9 & 10 for this corner)
+
+Framing for Bathroom Wall
+2x4x9’ 4 ¾” 
+2x4x18 ½”
+Spaced at 16” 
+
+Framing for Kitchen Wall
+2x4x9’ 10 ½” 
+2x4x18 ½”
+Spaced at 16” 
+N
+Double wall 
+S
+
+North Wall Framing
+E
+W
+
+6’ 6”
+
+5’ 10”
+
+17’ 10 ½” 
+8’
+9’ 10 ½” 
+Join frames just by screwing studs together, or do we need a top plate that spans the join?
+2x4x31 ½” 
+
+E
+W
+
+6’ 6”
+
+5’ 10”
+
+
+Ceiling
+Ceiling joists are on 24” centers. 
+End of ceiling to first joist on W: 17 ¾”
+End of ceiling to first joist on E: 4.75”
+Plywood subfloor to ceiling: 112”
+
+
+Options:
+Cover with plywood
+
+Requirements:
+2 people
+or: https://www.youtube.com/watch?v=gknTcoSjdpg 
+
+Dependency:
+Electrical wires?
+Light fixtures?
+
+Ceiling Joists Cross Section
+W
+E
+18”
+5 ½ ”
+24”
+215 ½” 
+
+Ceiling, Plan View 
+
+Cuts (from W to E)
+
+Green Pattern:
+18”, 8’, 8’, 5.5”
+
+Beige Pattern:
+90”, 8’, 29.5”
+
+Nine boards used uncut. 
+One cut lengthways down the middle (for northernmost green pattern).
+
+Three cut at 90”. The 6” cut-off from these can be used for the green pattern’s 5.5” pieces.
+
+One board gives the three 29.5” for the beige pattern (plus a 8.5” cut-off). 
+
+Another board gives the four 18” pieces, plus the remaining 5.5” piece. 
+
+Total: 15  4’x8’ boards 
+
+W
+S
+
+E
+N
+
+26’ 
+215.5” 
+Attic door
+2x4x6s, repeat for all rows.
+Total of 24. 
+2x2s along E and W walls.  
+Don’t forget hole for electric to GH. 
+
+Ceiling Task List		
+Cut scabs
+Select uncut boards
+Check measure for W side pieces
+Cut 18” and 90” W pieces
+Cover floor
+Install 2x2s
+Lower walls, put out of the way
+Set up platform - two ladders and boards, with step-up
+Make assist blocks
+Start at N end, measure and cut first row
+Add attic access box on second row - 2x8s? in a square
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DOOR
+CEILING JOISTS
+2X8s
+2X4s
+ 
+ 
+ 
+ 
+Or just use plywood?
+
+Ceiling
+
+Insulation
+Cellulose, calculations from this table, renting the Krendl 425 from Menards. 
+Ceiling: 20’ x 28’ = 680 sq ft (@ 12” depth)=> 42 bags
+Walls:N 9’ x 18’ = 162 sq ftE 7’ x 26’ = 182 sq ftW 7’ x 26’ = 182 (+ 8 sq ft for taller bits) = 190 sq ftN 4’ x 10’ = 40 sq ft574 sq ft (@ 6” depth)=> 16 bags
+Total: 58 bags (about 1000 lbs). 
+Cost: $6 x 60 bags or about $360.
+Suggestion: Get 70 bags, and use all the extra ones to build up the ceiling to R>40.
+	
+
+
+Floor
+Layers
+Plywood (already in place)
+2x4 rafters laid flat, 16’’ apart on center and about + water channel (probably 1x8)
+Pex laid between rafters: 2 sections of 250 ft each. Attach to plywood with Clip Gun.
+Both ends of each section of PEX must end at southeast corner of room (will connect to panel in greenhouse)
+Deck: 1x4s screwed (T-10, 2”) to rafters. Leave ¼ to ½ inch of space between deck boards and wall for wood expansion.
+Total height of floor (above plywood): 2 ¼
+
+Challenges:
+Deck must be built around exterior door sweep
+
+Dependencies:
+Sewage system - if we want to change the position of the shower
+Stove connection
+
+Reference: MH4 heated floor, MH4 Wood Floor
+
+20
+32
+34’ 4”
+21’ 4”
+248 + 12 return = 260
+248+12+24=284
+
+Floor
+(3) 2x4x10(30) 2x4x8(2) 1x4x8(26)1x4x10(99) 1x4x8(3) 1x10x8
+Process: 
+
+Drill Pex outlet holes ✅ 
+Get toilet drain upright ✅ 
+Screw in subfloor
+Lift wall segments off floor, remove showers ✅ 
+Lay out door box
+Lay out raftersb
+
+
+Next: 
+cement sealer
+move some stuff inside
+Install GH ceiling
+Install GH walls
+Install stove
+Connect water line
+
+Before cellulose insulation: 
+
+close gaps in ceiling
+frame up North wall
+Put in electric cables and conduit
+Heater Exhaust through N wall - check insulation of pipe.
+Make connection flexible, but stiff at beginning and end
+Panel N wall
+Blow cellulose
+
+Then:
+soffit (or plug with foam and leave till spring?)
+other insulation
+plywood on interior walls
+plumbing
+wiring
+
+
+
+Finalization Schedule
+
+Plumbing, Water Lines
+stove
+g sink
+k sink
+heater
+b sink
+toilet
+shower
+Purge valve
+Purge valve
+Purge valve
+
+Plumbing details	
+kitchen cabinets
+To Stove
+Shut-off valve to switch to stove system
+Pressure regulator
+Main shut-off valve
+To bathroom sink and shower
+To kitchen sink, with Ts to stove system
+Looks good. 
+Where is exhaust of heater?
+Heater needs air intake for air - the system enclosure needs to allow air to get in.
+
+Plumbing Detail	
+
+
+Hot water heater, side view facing East
+81”
+4”
+21.5”
+13.5”
+Exhaust pipe is not long enough to go through wall - can we extend it?
+
+Plumbing Components, Exterior
+1” tubing, 80 psi
+barb 
+Tee 
+barb 
+Nip
+Ball Valve
+1” tubing, 100psi
+Below-grade wooden box, on North ext. wall
+To pressure reducer
+North Wall
+already there
+
+Plumbing Components, Pressure Reducer
+1” tubing, 80 psi
+From exterior
+barb 
+1”-¾” reducer 
+¾” nip
+pressure reducer
+¾”-½” bushing
+1/2" PEX x 3/4" Male Thread Bronze Adapter
+½” Pex
+½” Pex
+Bathroom, Kitchen and Greenhouse
+Hot Water Heater
+1” hose clamps 
+½”crimp rings
+
+Plumbing Components, Laundry Drain
+4"x4"x2" Red Tee PVC Schedule 40
+2” PVC pipe
+24”
+6’
+Vent
+Drain
+90 Degree Elbow PVC Schedule 40 10-Pack 1/2"
+Ground level
+
+Bathroom		
+Dimensions:
+Sink: 24” w, 17” d, 33” hToilet: 16 ¼” w, 28 ¼” d, 31 ⅞” hHot Water Heater: 17” w, 8” d, 28” hShower: 36” w, 37” d
+
+N
+
+92”, brick to stud
+116 ½ “, brick to stud
+14”
+12 ½”
+17 ½ “
+
+SHOWER
+TOILET
+SINK
+V
+36”
+24”
+16 ¼ “
+
+Bathroom 
+Facing North
+
+W
+E
+Utility Box: hides Hot Water Heater and Vent
+Hot Water Heater
+Vent (bends like this in original sketchup model)
+Utility Channel
+Room for shut-off valve and pressure regulator
+Door (or simple opening) in Utility Box gives easy access to Hot Water Heater and valves
+Interior Wall
+Could be plumbed in freestanding, then build box later (2 sides of box are walls). 
+
+Shower	
+Shower fits where the drain is right now, without P trap. 
+
+Shower Cont.
+Can we install P trap under plywood subfloor without moving the position of the drain? May involve cutting a new hole in the big main drain, but that’s probably easier than moving the whole bathroom around. 
+12”
+10”
+4.5”
+
+Electrical Design	
+
+E
+W
+
+6’ 6”
+
+5’ 10”
+
+36”
+
+Light Placement
+
+
+Electrical channel (runs along the east and south walls): 5.5 high, 4.25 deep, made of 1x6 and 1x4.
+Lamp channel (must be mirrored on other side of window): 5.5 wide, 2.25 deep, made of 1x6 and 1x2.
+Outlet
+Wires inside electrical and lamp channels
+Self-adhesive raceway
+NOTES
+We only need to do this on two windows: the one by the kitchen and the one by door. We can then use floor and/or table lamps to illuminate the rest of the space.
+
+In the bathroom we can have the wires run inside the interior walls (no need for a channel) 
+
+On the north wall of the kitchen we can run the wires on top the ledge, then drop them down to channel level on the northeast corner (which will be concealed by the fridge)
+Holy shit, is this in Sweet Home?
+
+Electric Channel Locations
+Super 3D View
+
+West Wall
+East Wall
+
+North Wall
+Bathroom 
+Window
+Elec Channel on ledge. Drops to floor for outlets and Ts off to W Elec Channel..
+We’re planning on framing this up, so there will be no ledge and cabinets. Elec channel above cabinets?
+Thru ceiling next to East window at S. E. corner? 
+Existing gap in subfloor 
+Bring elec channel down by window. 
+
+Electric Circuits
+Fridge
+Lights/Sockets East
+Hot Water 
+Dryer
+Lights/Sockets West
+Greenhouse (ceiling)
+Stove
+Bathroom/Kitchen 
+Switch on entering GH from ext? Yes.
+Can laundry and hot water go on the same circuit? Shouldn’t.
+Or is laundry 240V? Dryer is 240.
+Can wiring and hydronics share penetration through south wall? No.
+Restricted circuits?
+Wall-mounted light
+Duplex receptacle
+WP
+Weatherproof receptacle
+WP
+GFCI
+GFCI
+GFCI
+240V receptacle
+WP
+WP
+Range
+Washing machine
+
+Cable Penetration	
+Where to bring electrical cables into the house?
+Option 1 means a penetration in the wall, potential water issues. 
+Option 2 means more cable, and a hole in the ceiling.  
+Option 1: a hole in through the siding
+Option 2: through the soffit, up and over this plywood. 
+
+Electric Circuits Detail
+Circuit
+Color
+Amps
+Volts
+Cable
+Main Cable Length (inches)
+Hot Water Heater
+15
+120
+14-2
+124 (10)
+Washing Machine
+20
+120
+12-2
+202 (17)
+Dryer
+30
+240
+10-3
+202 (17)
+Lights/Receptacles West
+15
+120
+14-2
+454 (38)
+Bathroom/Kitchen
+20
+120
+12-2
+358 (30)
+Range
+15
+120
+14-2
+166 (14)
+Fridge
+15
+115
+14-2
+214 (18)
+Lights/Receptacles East
+15
+120
+14-2
+682 (57)
+Greenhouse
+20
+120
+12-2
+1002 (84)
+Heating Stove
+15
+120
+14-2
+870 (73)
+
+Electrical Appliances
+Breaker box
+
+Water heater - got this
+
+Fridge
+
+Washing Machine 
+
+Dryer
+
+Gas Range/Oven
+
+Range Hood
+
+OSE Stove (pump)
+
+
+
+Breaker Box
+9’
+7’
+Holes thru wall
+What type of grounding?
+
+“The grounding electrode is the item that actually makes contact with the earth. There are several options for this in the NEC, but	really only two main ones you will use in house wiring. In most new	houses, when your foundation is framed and the re-bar installed, there will be a piece of re-bar stubbed up at or near the service location. This piece of re-bar is called a "concrete encased electrode" or informally a "ufer" (pronounced "you-fir") ground. If you do not have a ufer ground, you will need to drive ground rods. Check your local	codes, but in most areas you need two 8' long ground rods driven at	least 6' apart.”
+
+Critical path
+Feedback
+Stove
+2015                Sep 10           17             24              Oct 1              8            15             22         29        Nov 1
+Connect Power Line
+purple -   milestones
+green -   duties 
+blue -       ongoing
+Connect Power Line
+Faculty House Done
+Pressure Regulator
+Hydronic Floor Design
+MH4 Instructionals

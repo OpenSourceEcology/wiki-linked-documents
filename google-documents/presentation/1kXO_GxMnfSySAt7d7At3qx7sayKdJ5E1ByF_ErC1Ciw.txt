@@ -1,0 +1,112 @@
+Title: CNC Torch Table Design Sprint
+Source: https://docs.google.com/presentation/d/1kXO_GxMnfSySAt7d7At3qx7sayKdJ5E1ByF_ErC1Ciw
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_Design_Sprint; https://wiki.opensourceecology.org/wiki/Design_Sprint_Log; https://wiki.opensourceecology.org/wiki/Development_Status_and_Needs
+
+CNC Table:
+Mechanical
+
+Universal Tool Mount on y axis
+
+Stepper Gear Plate Mount Bolt
+
+CNC Table:
+Mechanical
+
+Stepper driver gear reduction - output shaft, ⅜” - $4 for 3’. Need 2” for each stepper.
+
+Implementation Route
+Oxyacetylene is first Implementation.
+See Height Controller.
+Run it. 
+Add z height control. Run it. 
+RF Shielding for Plasma Cutter
+Ultrasound Sensor. Discussion on Adafruit.
+Precision of Plasma vs. Oxyacetylene: http://www.millerwelds.com/resources/articles/plasma-cutter-oxyfuel/
+http://www.ampflame.com/oxy-fuel-flame-cutting-services.html
+
+Capacitive Sensor
+Circuit by Paul Neelands
+Seeedstudio.com for fab
+
+Subject Matter Experts and Resources
+Open source ultrasound analysis code - academic group, London, Ontario
+Youtube - watch a retrofit of ultrasound on Torch
+Cnccontrols 500$
+Precise distance measuring
+Adafruit
+Sparkfun has a sensor - 
+Regular sensors are 40kHz, but need 300kHz optimally
+300-KHz-Ultrasonic-10cm-50cm
+
+Electronic Interference from Plasma Cutter
+Shielding is required
+http://www.cnccookbook.com/CCCNCNoise.html
+http://www.cnccookbook.com/CCCNCNoise.html
+
+prospective shopping list may 8 order
+http://opensourceecology.org/w/index.php?title=CNC_Torch-Router_Table_2_-_Controller_module_-_Bill_of_Materials
+
+Controller - Lasersaur Controller
+
+
+
+
+Lasersaur Controller Driver Board
+AC in
+x steppers (both from one drive)
+y axis
+lasersaur controller - DriveBoard
+interlock defeat 1
+interlock defeat 2
+4 limit switches one at the end of each axis.
+ac
+
+dc
+ac
+dc
+stepper driver
+
+verify pinout of Gecko substitute. Gecko is used in Lasersaur at $100 more cost each ($300 more)
+System runs at 24
+Stepper X
+Stepper
+Y
+Stepper X
+End Stop X
+End Stop Y
+End Stop X
+End Stop Z
+Power Supply
+24V
+Current Requirement: 2.5A x3
+Get 24V Power Supply
+Gecko on Ebay
+Gecko  Substitute on Ebay - 5A. Manual.
+Gecko is 7 Amps
+door switch safety defeat widgeets
+Wireless Device Connection
+Wired Device Connection
+Power Supply
+5V
+Stepper Motor Driver
+
+Z Height Controller
+Ultrasound sensor - current route
+Good for Plasma and Oxyacetylene Cutting
+PWM Example
+specs page 3 show accuracy increases after 50 cm
+Independent module 
+Triggered to on state by Lasersaur Controller 
+Interoperability: usable with any other CNC controller system
+Lasersaur Controller 
+on/off to z-height controller
+Wireless Device (controls CNC table)
+
+Safety Logic
+Lasersaur has emergency stop (e-stop) button (cut path is not forgotten)
+For oxyacetylene, first safety measure is shutting of gas valves
+E-Stop
+
+Velocar Team - Yann + Julien Blaise
+Stepper controller off shelf
+Torch height controller

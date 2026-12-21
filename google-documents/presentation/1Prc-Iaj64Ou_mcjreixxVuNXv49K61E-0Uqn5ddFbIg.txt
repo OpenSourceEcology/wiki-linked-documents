@@ -1,0 +1,214 @@
+Title: Winder Finishing
+Source: https://docs.google.com/presentation/d/1Prc-Iaj64Ou_mcjreixxVuNXv49K61E-0Uqn5ddFbIg
+Linked from: https://wiki.opensourceecology.org/wiki/Lyman_Filament_Winder
+
+Design Sprint Preparation
+Sat Jul 29 , 2017
+Noon - 4 PM CST USA time
+
+
+Procedure basics:
+See Wiki Page
+Create CAD for every part of Master Index
+Use the Part Library as a starting point for measurements
+Name your file  LFW_ …
+Upload to your work log
+Download latest Master CAD file
+Insert each part from Master Index into LFW Master CAD File 
+Rename each part you insert in the Master CAD
+Finish the complete Master CAD
+Create a Visual BOM with all part links like 
+Overview: In this design sprint, we will collaborate on finishing the CAD for the Filament Winder. The goal is to (1) go through the entire Master Index of the Winder, (2) create individual CAD files, and (3)  then compose those CAD files into  a final assembly.
+
+Final Check List for CAD
+
+
+
+
+
+
+
+
+
+
+
+
+Final Check List for BOM
+
+
+
+
+
+
+
+
+
+
+
+
+Work Breakdown
+
+Marcin
+Roberto
+Abe
+Dixon
+Jozef
+Emmanouil
+Will
+Israel
+Jozef
+Christian
+Alejandro
+Antonio
+
+Design Sprint Preparation
+Sat Jul 2 , 2017
+Noon - 4 PM CST USA time
+
+
+Use these 2 columns to generate Simplified CAD File
+
+Lyman Filament Extruder - Wiki Link
+Variable volt meter sets puller speed faster than extruder.
+Motor Relay DPDT runs the puller motor
+Temp set for 210 for ABS
+Fan cools filament out of extruder
+Winder motor simply turns on-off between two limit switches. Top switch turns winder motor off. Bottom switch turns winder motor on.
+On/off for puller
+ puller
+ winder
+ Gear motor drives rubber friction wheel against spool
+Rubber band +  pulley holds spool tight agains friction wheel
+Latex rubber pinch rollers feed filament
+
+5. Spooler Electronic PCBs + Power Supply
+12V power supply
+LTX Voltage Regulator
+Gearmotor 100RPM
+LTX Voltage Regulator
+Plastic Cover
+Toggle Switch
+Wire connectors
+Gear Motor xx RPM
+
+6. Tension Mechanism (Rollers)
+1 Roller Bracket
+2 Motor Bracket
+
+25
+26
+27
+SA 1
+SA 2
+SA 3
+26
+34
+35
+27
+34
+35
+34
+25
+25
+35
+10
+11
+11
+16
+18
+34
+35
+16
+18
+
+4x Bearings
+26
+27
+29
+28
+SA 4
+SA 5
+32
+14
+13A
+15
+11
+31
+20
+Coupler?
+13
+31
+
+Filament Winder VBOM
+M3 SHCS 8mm Fastenal 11103296 this must be line 13 duplicate
+via process of elimination
+M3 WASHER Fastenal
+M4 WASHER Fastenal 1140353
+M4 SHCS 65mm fastenal MS2530065A20000
+M4 SHCS 50mm Fastenal 11103319
+M4 NLOCK NUT 4mm 40147 position?? must go with M4 bolt? amazon
+M4 SHCS 30mm Fastenal 11103315
+M4 BRASS HEAT INSERT 3mm McM-C 94180A331
+BEARINGS 4x13x5mm VXB 
+SA 7
+
+29
+Screw
+SA 6
+29
+
+7. Spool Mechanism
+1 Spool motor side
+2 Stand side 0
+4 Stand motor side
+3 Spool side 0
+5 top pulley
+5 bottom pulley
+
+Filament Winder VBOM
+½ x 16 x 10” MDF for mounting system to Menards
+12V 5A PSU amazon
+VOLTAGE REGULATOR 12V ebay
+GEARMOTOR 30 RPM 12V MJPA 32204 MD
+GEARMOTOR 100 RPM 12V MJPA 32206 MD
+Limit Switches w/ wire ADAFRUIT 820
+ON/OFF Switch 110V amazon
+WOOD DOWEL BIRCH ⅜” x12” amazon
+Electrical Wire 22 ga amazon
+WIRE CONNECTORS (see extruder slide 2)
+Rubber Bands amazon
+
+LATEX RUBBER TUBE ebay
+RELAY DPDT 12V AZATRAX LARY-DC
+Considering low power use on extruder PSU it would be nice to add a power port (CAT5) to eliminate the need for another PSU for the winder, but a 24V motors are probably odd for the winder.
+
+Filament Winder VBOM
+14x SCREW #6 5/8”
+3x Cord Clamp
+4x SCREW #4 ½”
+
+
+Filament Maker - File + Master Index
+
+14
+15
+16
+22
+24
+25
+27
+26
+28
+29a, 29b
+30
+2
+31
+57
+1
+4
+3
+37, 38
+34
+36
+33
+13

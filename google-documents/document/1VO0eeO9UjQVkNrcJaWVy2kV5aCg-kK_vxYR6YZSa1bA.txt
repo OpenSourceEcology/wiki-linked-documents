@@ -1,0 +1,336 @@
+Title: 100 kw freeze dried project
+Source: https://docs.google.com/document/d/1VO0eeO9UjQVkNrcJaWVy2kV5aCg-kK_vxYR6YZSa1bA
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Freeze_Dryer_Calculations
+
+﻿100 kw freeze dried 
+Scale 
+
+
+Below is a full engineering bill-of-systems, organized by phase of the freeze-drying process, so you can understand everything that must exist, be integrated, and controlled to build a real freeze dryer (industrial-grade thinking, not hobby).
+Think of this as “what subsystems must exist for physics to work”.
+________________
+
+
+FREEZE-DRYER PROCESS → COMPONENTS PER PHASE
+________________
+
+
+PHASE 0 — Raw material preparation (upstream, mandatory)
+Not part of the freeze dryer itself, but absolutely required for cost and throughput control.
+Mechanical components
+* Wash tanks / spray washers
+* Peelers (optional, product-dependent)
+* Cutters / slicers / dicers
+* Pulpers (if powder from puree)
+* Conveyors (belt or screw)
+* Drip tables / dewatering screens
+Control & utilities
+* Motors + VFDs
+* Stainless frames
+* Drainage
+* Water supply & wastewater handling
+📌 Why this phase matters
+Thickness and uniformity directly determine drying time → chamber count → CAPEX.
+________________
+
+
+PHASE 1 — Pre-freezing (liquid → solid)
+Freeze drying cannot start unless all water is solid.
+Core components
+* Industrial freezer
+   * Plate freezer OR
+   * Spiral freezer OR
+   * Blast freezer (lower efficiency)
+* Refrigeration compressors
+* Evaporators
+* Condensers
+* Expansion valves
+* Refrigerant (NH₃, CO₂, or HFC)
+Support components
+* Insulated enclosures
+* Stainless trays / carts
+* Temperature probes (product core)
+* Defrost system
+Control systems
+* PLC or freezer controller
+* Temperature setpoint logic
+* Safety interlocks
+📌 Critical concept
+Ice crystal structure controls pore network → affects sublimation speed later.
+________________
+
+
+PHASE 2 — Loading & vacuum chamber (system boundary)
+This is where freeze drying actually begins.
+Structural components
+* Vacuum chamber
+   * Thick stainless steel vessel
+   * Reinforced flanges
+   * Vacuum-rated welds
+* Vacuum doors
+* Silicone or PTFE gaskets
+* Observation windows (optional)
+Material handling
+* Shelf racks
+* Tray carriers
+* Loading carts / rails
+Sensors
+* Chamber pressure sensors (Pirani + capacitance manometer)
+* Product thermocouples
+* Shelf temperature sensors
+📌 Critical concept
+This chamber must hold deep vacuum continuously → steel + seals = cost.
+________________
+
+
+PHASE 3 — Primary drying (sublimation: ice → vapor)
+🔥 This is the heart of freeze drying
+Vacuum system (non-optional)
+* Primary vacuum pumps
+   * Oil-sealed rotary vane OR
+   * Dry screw pumps
+* Booster pumps (Roots blowers)
+* Vacuum valves
+* Vacuum manifolds
+* Oil separators (if oil pumps)
+Heat input system
+* Heated shelves OR plates
+* Heat transfer fluid (silicone oil, glycol, steam)
+* Circulation pumps
+* Heat exchangers
+* Temperature control valves
+Vapor capture system
+* Ice condenser
+   * Large cold surface (−40 to −70 °C)
+* Condenser refrigeration unit
+* Condenser defrost heaters
+* Ice thickness sensors
+Control systems
+* PLC / SCADA
+* Pressure ramp control
+* Shelf temperature ramps
+* Product temperature safety limits
+📌 Critical concept
+You must:
+* Add heat slowly
+* Remove vapor continuously
+* Prevent melting
+This phase sets time, energy, and capacity.
+________________
+
+
+PHASE 4 — Secondary drying (desorption: bound water removal)
+Finishing step that determines shelf life.
+Same hardware as Phase 3, but different control logic
+Additional requirements:
+* Higher shelf temperatures (+30 to +50 °C)
+* More precise pressure control
+* Moisture endpoint determination
+Measurement & verification
+* Pressure rise tests
+* Residual moisture sensors (optional)
+* Product temperature stabilization logic
+📌 Critical concept
+This phase removes water that is chemically bound, not frozen.
+________________
+
+
+PHASE 5 — Chamber recovery & unloading
+Mechanical systems
+* Vacuum break valves
+* Inert gas purge (N₂)
+* Door actuation systems
+* Tray unloading carts
+Safety systems
+* Overpressure protection
+* Interlocks
+* Emergency venting
+📌 Critical concept
+Oxygen exposure must be controlled to prevent oxidation.
+________________
+
+
+PHASE 6 — Post-processing (powder creation)
+Freeze drying ends here, but product value is finalized here.
+Size reduction
+* Hammer mill
+* Pin mill
+* Jet mill (for fine powder)
+* Screens / classifiers
+Environmental control
+* Dehumidified room
+* HEPA filtration
+* Antistatic grounding
+Packaging
+* Nitrogen flushing system
+* Bag fillers / drum fillers
+* Sealers
+* Labeling systems
+📌 Critical concept
+Freeze-dried material is hygroscopic → humidity control is mandatory.
+________________
+
+
+PHASE 7 — Utilities & plant-level systems (often forgotten)
+Electrical
+* High-power distribution
+* Transformers
+* Motor control centers
+* Backup power (recommended)
+Thermal
+* Cooling towers (if water-cooled)
+* Chillers
+* Heat recovery loops (optional)
+Cleaning
+* CIP system
+* Drainage
+* Wastewater handling
+Digital
+* PLCs
+* HMIs
+* Data logging
+* Alarm systems
+* Batch records
+📌 Critical concept
+Freeze drying plants are utility-heavy, not just machine-heavy.
+________________
+
+
+COMPLETE SYSTEM MAP (condensed)
+Product prep
+→ Freezer
+→ Vacuum chamber
+→ Heat input system
+→ Vacuum pumps
+→ Ice condenser
+→ Controls & sensors
+→ Unloading
+→ Milling
+→ Packaging
+
+________________
+REALITY CHECK (important)
+To build a freeze dryer you must integrate:
+* Pressure vessel engineering
+* Refrigeration engineering
+* Vacuum engineering
+* Heat transfer engineering
+* Control systems
+* Food-grade sanitation
+This is why:
+* Freeze dryers are expensive
+* DIY only works at lab scale
+* Industrial systems scale linearly, not exponentially
+________________
+
+
+If you want next
+I can:
+1. Turn this into a block diagram
+2. Define what can be open-sourced vs must be bought
+3. Design a modular freeze-dryer architecture
+4. Map failure modes per subsystem
+Tell me which one.
+
+
+
+
+
+
+Here’s a block diagram of a full freeze-drying line (powder), with modules + interfaces so you can see what must connect to what.
+________________
+
+
+Freeze-Drying Plant Block Diagram (Powder)
+[RAW ORANGES]
+     |
+     v
+┌──────────────────────────────┐
+│ 0) RAW PREP / SIZE REDUCTION │
+│ wash → peel (opt) → slice/pulp│
+│ dewater (opt)                 │
+└───────────────┬──────────────┘
+                |  (product)
+                v
+┌──────────────────────────────┐
+│ 1) PRE-FREEZE SYSTEM          │
+│ spiral/plate/blast freezer    │
+│ target: -35 to -45°C core     │
+└───────────────┬──────────────┘
+                |  (frozen product on trays)
+                v
+┌─────────────────────────────────────────────────────────────────┐
+│ 2) LYOPHILIZER (FREEZE DRYER CORE)                              │
+│                                                                 │
+│   ┌─────────────────────┐      vapor      ┌──────────────────┐ │
+│   │ 2A) VACUUM CHAMBER   │ ───────────────>│ 2D) ICE CONDENSER │ │
+│   │ shelves + trays      │                │ -40 to -70°C       │ │
+│   └──────────┬──────────┘                └──────────┬─────────┘ │
+│              │ heat in                               │ ice load  │
+│              v                                      v            │
+│   ┌─────────────────────┐                 ┌──────────────────┐  │
+│   │ 2B) HEAT INPUT LOOP  │                 │ 2E) CONDENSER     │  │
+│   │ shelves heated by    │                 │ REFRIGERATION     │  │
+│   │ oil/glycol/steam     │                 │ compressors etc.  │  │
+│   └──────────┬──────────┘                 └──────────────────┘  │
+│              │                                                   │
+│              v                                                   │
+│   ┌─────────────────────┐      gas removal  ┌──────────────────┐ │
+│   │ 2C) VACUUM PUMPING   │ <──────────────── │ vacuum manifold  │ │
+│   │ roughing + booster   │                   │ valves, traps    │ │
+│   └─────────────────────┘                   └──────────────────┘ │
+│                                                                 │
+│   ┌───────────────────────────────────────────────────────────┐ │
+│   │ 2F) CONTROLS & SENSORS                                    │ │
+│   │ PLC/SCADA, HMI, data log                                  │ │
+│   │ sensors: Pirani + capacitance pressure, shelf temp,        │ │
+│   │ product thermocouples, condenser temp, valve positions     │ │
+│   └───────────────────────────────────────────────────────────┘ │
+└───────────────┬─────────────────────────────────────────────────┘
+                |  (dry porous product)
+                v
+┌──────────────────────────────┐
+│ 3) UNLOAD + INERT HANDLING    │
+│ vacuum break + N₂ purge (opt) │
+│ dry room transfer             │
+└───────────────┬──────────────┘
+                |  (dry cake/flake)
+                v
+┌──────────────────────────────┐
+│ 4) MILLING / CLASSIFICATION   │
+│ hammer/pin/jet mill + sieve   │
+└───────────────┬──────────────┘
+                |  (powder)
+                v
+┌──────────────────────────────┐
+│ 5) PACKAGING                  │
+│ nitrogen flush (opt)          │
+│ bag/drum fill + seal + label  │
+└──────────────────────────────┘
+
+________________
+Utilities Block (what must feed the system)
+[ELECTRICAL POWER] ──> pumps, compressors, heaters, PLC/MCC
+[COOLING WATER]    ──> condenser compressors / oil cooler / chillers
+[HEAT SOURCE]      ──> shelf heat loop (steam/electric/thermal oil)
+[COMPRESSED AIR]   ──> pneumatic valves/actuators (if used)
+[NITROGEN]         ──> chamber break + packaging inerting (optional)
+[CIP / SANITATION] ──> washdown, drains, wastewater handling
+[DRY ROOM HVAC]    ──> milling + packing humidity control
+
+________________
+Critical Interfaces (where integration usually fails)
+Product interfaces
+* Prep output piece thickness / puree viscosity → determines cycle time.
+* Pre-freeze core temperature → must be consistent or cycles get unstable.
+* Post-dryer transfer → must be low humidity or powder rehydrates instantly.
+Process interfaces (controls)
+* Shelf heat ramp ↔ pressure setpoint ↔ condenser load
+(these three must be coordinated or you melt/collapse product).
+Hardware interfaces
+   * Vacuum pumps must be protected from water vapor by condenser + traps.
+   * Condenser must have defrost/drain plan (ice removal is a daily reality).
+________________
+
+
+If you want, I can make a second diagram that’s “freeze dryer only” (no prep/milling/packaging) and label open-source-buildable vs buy-only subsystems.

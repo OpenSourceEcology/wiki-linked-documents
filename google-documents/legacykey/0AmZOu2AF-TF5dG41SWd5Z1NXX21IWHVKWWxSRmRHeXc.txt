@@ -1,0 +1,658 @@
+Title: CEB Steel
+Source: https://spreadsheets.google.com/ccc?key=0AmZOu2AF-TF5dG41SWd5Z1NXX21IWHVKWWxSRmRHeXc
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press/Manufacturing_Instructions/Soil_loading_drawer
+
+## sheet: List 1 - WIP
+List 1 – Fabrication Procedure – Steel Parts List
+Length
+ID	Quantity	Name	Gauge	Type	D1	D2	X	Notes
+1.0	2.0	1/8"x1" Tube	1/8	Tube	1.0	1.0	6.0	Soil Loading Drawer
+2.0	2.0	3/16"x2.5" Flat	3/16	Flat	2.5	30.0		Roller Guides
+3.0	2.0	1/4"x2"x2" Angle	1/4	Angle	2.0	2.0	36.0	Soil Grate
+4.0	2.0	1/4"x2"x2" Angle	1/4	Angle	2.0	2.0	72.0	Soil Grate
+5.0	2.0	1/4"x2"x2" Angle	1/4	Angle	2.0	2.0	42.0	Hopper Supports
+6.0	2.0	1/4"x2"x2" Angle	1/4	Angle	2.0	2.0	12.0	Soil Loading Drawer
+7.0	2.0	1/4"x2"x4" Angle	1/4	Angle	2.0	4.0	20 ¾	Frame – Main Cylinder
+8.0	1.0	1/4"x2" Bar	1/4	Bar	2.0	-	71 ½	Soil Grate
+9.0	2.0	1/4"x6" Flat	1/4	Flat	6.0	-	14.0	Soil Loading Drawer
+10.0	1.0	1/4"x4" Tube	1/4	Tube	4.0	4.0	6.0	Soil Loading Drawer
+11.0	2.0	1/4"x-" Flat	1/4	Flat	-	-	-	Pattern – Grate Mounts
+12.0	2.0	1/4"x-" Flat	1/4	Flat	-	-	-	Pattern – Grate Mounts
+13.0	4.0	1/4"x-" Flat	1/4	Flat	-	-	-	Pattern – Hopper
+14.0	1.0	1/4"x8" Flat	1/4	Flat	8.0	12 ½	-	Soil Loading Drawer
+15.0	1.0	1/4"x8" Flat	1/4	Flat	8.0	12.0	-	Soil Loading Drawer
+16.0	1.0	1/4"x8" Flat	1/4	Flat	8.0	11.0	-	Soil Shaker
+17.0	4.0	1/4"x10" Flat	1/4	Flat	10.0	10.0	-	Feet
+18.0	1.0	1/4"x10" Flat	1/4	Flat	10.0	18.0	-	Frame – Main Cylinder
+19.0	2.0	1/4"x4" Tube	1/4	Tube	4.0	4.0	36.0	Arms – Secondary
+20.0	2.0	3/8"x2" Flat	3/8	Flat	2.0	8 ½	-	Roller Guides
+21.0	4.0	3/8"x4"x6" Angle	3/8	Angle	4.0	6.0	72.0	Arms – Primary
+22.0	33.0	3/8"x36" Rebar	3/8	Rebar	36.0	Soil Grate
+23.0	2.0	1/2"x2" Flat	1/2	Flat	2.0	3 ½	-	Roller Guides
+24.0	2.0	1/2"x2" Flat	1/2	Flat	2.0	4 ¾	-	Roller Guides
+25.0	2.0	1/2"x2" Flat	1/2	Flat	2.0	10.0	-	Hopper Mounting Plate
+26.0	2.0	1/2"x2" Flat	1/2	Flat	2.0	14.0	-	Hopper Mounting Plate
+27.0	2.0	1/2"x2" Flat	1/2	Flat	2.0	30.0	-	Roller Guides
+28.0	4.0	1/2"x7" Flat	1/2	Flat	7.0	12.0	-	Soil Loading Drawer
+29.0	2.0	7/16"x6" U-Channel	7/16	U-Channel	6.0	41 ½	-	Frame – Main Cylinder
+30.0	2.0	7/16"x6" U-Channel	7/16	U-Channel	6.0	28 ¾	-	Frame – Main Cylinder
+31.0	4.0	7/16"x6" U-Channel	7/16	U-Channel	6.0	20 ¾	-	Frame – Main Cylinder
+32.0	2.0	7/16"x6" U-Channel	7/16	U-Channel	6.0	9.0	-	Frame – Main Cylinder
+33.0	1.0	Eccentric	1	Eccentric	2.0	5.0	-	Soil Shaker
+34.0	1.0	1"x1" Bar	1	Bar	1.0	6 ½	-	Soil Shaker
+35.0	1.0	1/8"x2" Flat	1/8	Flat	2.0	156
+36.0	1.0	1/8"x3" Flat	1/8	Flat	3.0	156.0
+## sheet: Cleaned Breakdown List
+ID	Quantity	Item	Length	Total (inches)	CEB Assembly	Further Description
+S1	1	1.5'' Rod	5	5	Cylinder	Upper Pin
+S2	1	1.5'' Rod	10	10	Cylinder	Lower Pin
+S3	1	1/2''x3'' Flat	3	3	Cylinder	Secondary Cylinder mounting tongue
+S4	2	1/4''x3'' U-Channel	2	3	Cylinder	Adjuster holder, side
+S5	2	Special	1	3	Cylinder	Side Adjustor
+S6	2	3/4'' Threaded Rod	6	12	Cylinder	Side Adjustor
+S7	2	1/4''x2''x2'' Angle	6	12	Cylinder	Front adjustor
+S8	2	1.5'' DOM Tubing	1	2	Cylinder	Bottom Cylinder Mount
+S9	1	1''x6'' Flat	12	12	Press Foot	Upper plate
+S10	1	1''x4'' Flat	10	10	Press Foot	Lower plate
+S11	2	7/16''x6'' U-Channel	44	88	Frame	Vertical Beams
+S12	2	7/16''x6'' U-Channel	29	58	Frame	Arm holders
+S13	4	7/16''x6'' U-Channel	20.75	83	Frame	Upper and Lower Cross Beams
+S14	2	7/16''x6'' U-Channel	9	18	Frame	Spacers
+S15	2	1/4''x2''x3'' Angle	20.75	41.5	Frame	Chamber Closure
+S16	2	1/4''x2''x2'' Angle	6	12	Frame	Soil barrier
+S17	4	3/8''x4''x6'' Angle	72	288	Arms
+S18	8	3/16''x2.5''x2.5'' Tube	6	48	Legs	Upper Holders
+S19	4	1/4''x2''x2'' Tube	48	192	Legs
+S20	4	3/16''x2.5''x2.5'' Tube	6	24	Legs	Feet Holders
+S21	4	1/4''x10'' Flat	10	40	Feet
+S22	1	1/2''x4''x7'' Angle	12	12	Drawer	Back
+S23	1	1/2''x3'' Flat	3	3	Drawer	Tongue
+S24	1	1/2''x6''x6'' Tube	12	12	Drawer	1/2' gauge
+S25	1	1/4''x8'' Flat	12.5	12.5	Drawer	Roof
+S26	1	1''x7'' Flat	12	12	Drawer	Press Plate
+S27	2	1/2''x2'' Flat	31.5	63	Drawer	Inner Rails
+S28	2	1/4''x2.5'' Flat	31.5	63	Drawer	Outer Rails
+S29	2	1/4''x7'' Flat	13.5	27	Drawer	Sides
+S30	2	1/2''x3'' Flat	12	24	Drawer	Roller Guides
+S31	1	1/2''x4'' Flat	12	12	Drawer	Vertical Support
+S32	2	1/2''x2'' Flat	10	20	Hopper	mounting plate
+S33	2	1/2''x2'' Flat	14	28	Hopper	mounting plate
+S34	8	1/8''x4'' Flat	36	288	Hopper	seals
+S35	1	Special	120	120	Hopper	sheet metal
+S36	2	3/16''x2.5''x2.5'' Tube	6	12	Hopper	rear support holders
+S37	2	1/4''x4''x4'' Angle	40	80	Hopper	front supports
+S38	2	1/4''x2''x2'' Tube	48	96	Hopper	rear supports
+S39	2	1/4''x2''x2'' Angle	36	72	Soil Grate	frame
+S40	2	1/4''x2''x2'' Angle	72	144	Soil Grate	frame
+S41	1	1/4''x2'' Flat	71	71	Soil Grate	mid support bar
+S42	33	1/2'' Rebar	35	1155	Soil Grate	grating proper
+S43	1	1''x2'' Flat	8	8	Soil Shaker	eccentric
+S44	1	1'' Rod	6.5	6.5	Soil Shaker	shaft
+S45	1	1/4''x8'' Flat	4	4	Soil Shaker	Back Piece
+S46	1	1/4''x8'' Flat	4	4	Soil Shaker	Back Piece
+S47	1	1/4''x4''x4'' Angle	18	18	Soil Shaker	Mounting
+S48	1	1/4''x6'' Flat	16	16	Controller	mounting
+S49	4	1/4''x4'' Flat	12	48	Sensor	mounting
+S50	2	3/4'' Threaded Rod	2	4	Sensor	mounting
+S51	1	1/8''x10'' Flat	26	26	Tables	Back
+S52	1	1/8''x12'' Flat	26	26	Tables	Front
+S53	1	1/4''x6''x12'' Tube	44	44	Forms	Frame Form
+## sheet: List 4
+21.0	4.0	1/8''x4''x6'' Angle	40551.0	Angle	4.0	6.0	72.0	288.0	Arms – Primary
+19.0	2.0	1/8''x4'' Tube	40551.0	Tube	4.0	4.0	36.0	72.0	Arms – Secondary
+17.0	4.0	1/8''x10'' Flat	40551.0	Flat	10.0		10.0	40.0	Feet
+7.0	2.0	1/4''x2''x4'' Angle	40547.0	Angle	2.0	4.0	20.75	41.5	Frame
+18.0	1.0	1/8''x10'' Flat	40551.0	Flat	10.0		18.0	18.0	Frame
+29.0	2.0	1/8''x6'' U-Channel	7/16	U-Channel	6.0		41.5	83.0	Frame	44 inches - princ cylinder
+30.0	2.0	1/8''x6'' U-Channel	7/16	U-Channel	6.0		29.0	57.5	Frame
+31.0	4.0	1/8''x6'' U-Channel	7/16	U-Channel	6.0		21.0	83.0	Frame	21.0
+32.0	2.0	1/8''x6'' U-Channel	7/16	U-Channel	6.0		9.0	18.0	Frame
+25.0	2.0	1/8''x2'' Flat	40551.0	Flat	2.0		10.0	20.0	Hopper Mounting Plate
+26.0	2.0	1/8''x2'' Flat	40551.0	Flat	2.0		14.0	28.0	Hopper Mounting Plate
+5.0	2.0	1/4''x2''x2'' Angle	40547.0	Angle	2.0	2.0	42.0	84.0	Hopper Supports
+11.0	2.0	Special	40551.0	Flat	0.0	0.0	0.0	0.0	Pattern – Grate Mounts
+12.0	2.0	Special	40551.0	Flat	0.0	0.0	0.0	0.0	Pattern – Grate Mounts
+13.0	4.0	Special	40551.0	Flat	0.0	0.0	0.0	0.0	Pattern – Hopper
+2.0	2.0	3/16''x2.5'' Flat	40618.0	Flat	2.5		30.0	60.0	Roller Guides
+20.0	2.0	1/8''x2'' Flat	40551.0	Flat	2.0	8 ½	0.0	0.0	Roller Guides
+23.0	2.0	1/8''x2'' Flat	40551.0	Flat	2.0		3.5	7.0	Roller Guides
+24.0	2.0	1/8''x2'' Flat	40551.0	Flat	2.0		4.75	9.5	Roller Guides
+27.0	2.0	1/8''x2'' Flat	40551.0	Flat	2.0		30.0	60.0	Roller Guides
+3.0	2.0	1/4''x2''x2'' Angle	40547.0	Angle	2.0	2.0	36.0	72.0	Soil Grate
+4.0	2.0	1/4''x2''x2'' Angle	40547.0	Angle	2.0	2.0	72.0	144.0	Soil Grate
+8.0	1.0	1/4''x2'' Bar	40547.0	Bar	2.0	0.0	71.5	71.5	Soil Grate
+22.0	33.0	1/8''x36'' Rebar	40551.0	Rebar	36.0	0.0	Soil Grate
+1.0	2.0	1/8''x1'' Tube	40551.0	Tube	1.0	1.0	6.0	12.0	Soil Loading Drawer
+6.0	2.0	1/4''x2''x2'' Angle	40547.0	Angle	2.0	2.0	12.0	24.0	Soil Loading Drawer
+9.0	2.0	1/4''x6'' Flat	40547.0	Flat	6.0	0.0	14.0	28.0	Soil Loading Drawer
+10.0	1.0	1/4''x4'' Tube	40547.0	Tube	4.0	4.0	6.0	6.0	Soil Loading Drawer
+14.0	1.0	1/8''x8'' Flat	40551.0	Flat	8.0		12.5	12.5	Soil Loading Drawer
+15.0	1.0	1/8''x8'' Flat	40551.0	Flat	8.0		12.0	12.0	Soil Loading Drawer
+28.0	4.0	1/8''x7'' Flat	40551.0	Flat	7.0		12.0	48.0	Soil Loading Drawer
+16.0	1.0	1/8''x8'' Flat	40551.0	Flat	8.0		11.0	11.0	Soil Shaker
+33.0	1.0	Eccentric	40551.0	Eccentric	2.0		5.0	5.0	Soil Shaker
+34.0	1.0	1/8''x1'' Bar	40551.0	Bar	1.0		6.5	6.5	Soil Shaker
+ID	Quantity	Name	Gauge	Type	D1	D2	X	Total Inches	Notes
+## sheet: List 2
+List 2 - Cut List for Steel Vendor
+ID	Quantity	Item	Gauge	Type	X	Y	Length	Total Inches	Names	Further Description	Preparation			Link
+S1	1.0	Rod 1.5''	1.5	Rod			5.0	5	Cylinder	Upper Pin	1.0		2	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	6.0	12.0	Cylinder	Front adjustor
+S2	1.0	Rod 1.5''	1.5	Rod			10.0	10	Cylinder	Lower Pin	2	2.0	Angle 1/4''x2''x3"	1/4	Angle	2.0	3.0	20.75	41.5	Frame	Chamber Closure
+S3	1.0	Flat 1/2''x3"	1/2	Flat	3.0		3.0	3.0	Cylinder	Secondary Cylinder mounting tongue	1" Hole in Center	3		2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	6.0	12.0	Frame	Soil barrier
+S4	2.0	U-Channel 1/4''x3"	1/4	U-Channel	3.0		2.0	3.0	Cylinder	Adjuster holder, side	4		4.0	Angle 3/8''x4''x6"	3/8	Angle	4.0	6.0	72.0	288.0	Arms
+S5	2.0	Pipe 3/4''	3/4	Pipe			1.0	3.0	Cylinder	Side Adjustor	5		1.0	Angle 1/2''x4''x7"	1/2	Angle	4.0	7.0	12.0	12.0	Drawer	Back
+S6	2.0	Threaded Rod 3/4''	3/4	Threaded Rod	3/4		6.0	12.0	Cylinder	Side Adjustor	6		2.0	Angle 1/4''x4''x4"	1/4	Angle	4.0	4.0	40.0	80.0	Hopper	front supports
+S7	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	6.0	12.0	Cylinder	Front adjustor	7		2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	36.0	72.0	Soil Grate	frame
+S8	2.0	DOM Tubing 1.5''	1.5	DOM Tubing			1.0	2	Cylinder	Bottom Cylinder Mount	8	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	72.0	144.0	Soil Grate	frame
+S9	1.0	Flat 1''x6"	1	Flat	6.0		12.0	12	Press Foot	Upper plate	9		1.0	Angle 1/4''x4''x4"	1/4	Angle	4.0	4.0	18.0	18.0	Soil Shaker	Mounting
+S10	1.0	Flat 1''x4"	1	Flat	4.0		10.0	10	Press Foot	Lower plate	10		2.0	DOM Tubing 1.5''	1.5	DOM Tubing			1.0	2.0	Cylinder	Bottom Cylinder Mount
+S11	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		44.0	88	Frame	Vertical Beams	Changed for Super CEB	11		1.0	Flat 1/2''x3"	1/2	Flat	3.0		3.0	3.0	Cylinder	Secondary Cylinder mounting tongue
+S12	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		29.0	58	Frame	Arm holders	12		1.0	Flat 1''x6"	1	Flat	6.0		12.0	12.0	Press Foot	Upper plate
+S13	4.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		20.75	83	Frame	Upper and Lower Cross Beams	13		1.0	Flat 1''x4"	1	Flat	4.0		10.0	10.0	Press Foot	Lower plate
+S14	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		9.0	18	Frame	Spacers	14		4.0	Flat 1/4''x10"	1/4	Flat	10.0		10.0	40.0	Feet
+S15	2.0	Angle 1/4''x2''x3"	1/4	Angle	2.0	3.0	20.75	41.5	Frame	Chamber Closure	15		1.0	Flat 1/2''x3"	1/2	Flat	3.0		3.0	3.0	Drawer	Tongue
+S16	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	6.0	12	Frame	Soil barrier	16	1.0	Flat 1/4''x8"	1/4	Flat	8.0		12.5	12.5	Drawer	Roof
+S17	4.0	Angle 3/8''x4''x6"	3/8	Angle	4.0	6.0	72.0	288	Arms		2 Arms: Holes at 2, 15, 30, 37, 48, 53, 64, 70 inches; 2 Arms holes at 27, 45 inches	17		1.0	Flat 1''x7"	1	Flat	7.0		12.0	12.0	Drawer	Press Plate
+S18	8.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	48	Legs	Upper Holders	18		2.0	Flat 1/2''x2"	1/2	Flat	2.0		31.5	63.0	Drawer	Inner Rails
+S19	4.0	Tube 1/4''x2''x2"	1/4	Tube	2.0	2.0	48.0	192	Legs		19		2.0	Flat 1/4''x2.5"	1/4	Flat	2.5		31.5	63.0	Drawer	Outer Rails
+S20	4.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	24	Legs	Feet Holders	20		2.0	Flat 1/4''x7"	1/4	Flat	7.0		13.5	27.0	Drawer	Sides
+S21	4.0	Flat 1/4''x10"	1/4	Flat	10.0		10.0	40	Feet		21		2.0	Flat 1/2''x3"	1/2	Flat	3.0	12.0	12.0	24.0	Drawer	Roller Guides
+S22	1.0	Angle 1/2''x4''x7"	1/2	Angle	4.0	7.0	12.0	12	Drawer	Back	Changed for Super CEB	22	? does 3x5 exist	1.0	Flat 1/2''x4"	1/2	Flat	4.0	12.0	12.0	12.0	Drawer	Vertical Support
+S23	1.0	Flat 1/2''x3"	1/2	Flat	3.0		3.0	3	Drawer	Tongue	23	2.0	Flat 1/2''x2"	1/2	Flat	2.0		10.0	20.0	Hopper	mounting plate
+S24	1.0	Tube 1/2''x6''x6"	1/2	Tube	6.0	6.0	12.0	12	Drawer	1/2' gauge	Changed for Super CEB	24		2.0	Flat 1/2''x2"	1/2	Flat	2.0		14.0	28.0	Hopper	mounting plate
+S25	1.0	Flat 1/4''x8"	1/4	Flat	8.0		12.5	12.5	Drawer	Roof	25		8.0	Flat 1/8''x4"	1/8	Flat	4.0		36.0	288.0	Hopper	seals
+S26	1.0	Flat 1''x7"	1	Flat	7.0		12.0	12	Drawer	Press Plate	26	? does 1by7 exist	1.0	Flat 1/4''x2"	1/4	Flat	2.0	-	71.0	71.0	Soil Grate	mid support bar
+S27	2.0	Flat 1/2''x2"	1/2	Flat	2.0		31.5	63	Drawer	Inner Rails	27	1.0	Flat 1''x2"	1	Flat	2.0		8.0	8.0	Soil Shaker	eccentric
+S28	2.0	Flat 1/4''x2.5"	1/4	Flat	2.5		31.5	63	Drawer	Outer Rails	28	1.0	Flat 1/4''x8"	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S29	2.0	Flat 1/4''x7"	1/4	Flat	7.0		13.5	27	Drawer	Sides	Changed for Super CEB	29	1.0	Flat 1/4''x8"	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S30	2.0	Flat 1/2''x3"	1/2	Flat	3.0	12.0	12.0	24	Drawer	Roller Guides	30		1.0	Flat 1/4''x6"	1/4	Flat	6.0		16.0	16.0	Controller	mounting
+S31	1.0	Flat 1/2''x4"	1/2	Flat	4.0	12.0	12.0	12	Drawer	Vertical Support	31	4.0	Flat 1/4''x4"	1/4	Flat	4.0		12.0	48.0	Sensor	mounting
+S32	2.0	Flat 1/2''x2"	1/2	Flat	2.0		10.0	20	Hopper	mounting plate	32		1.0	Flat 1/8''x10"	1/8	Flat	10.0		26.0	26.0	Tables	Back
+S33	2.0	Flat 1/2''x2"	1/2	Flat	2.0		14.0	28	Hopper	mounting plate	33		1.0	Flat 1/8''x12"	1/8	Flat	12.0		26.0	26.0	Tables	Front
+S34	8.0	Flat 1/8''x4"	1/8	Flat	4.0		36.0	288	Hopper	seals	34		2.0	Pipe 3/4''	3/4	Pipe			1.0	3.0	Cylinder	Side Adjustor
+S35	1.0	Sheet 1/8''x60"	1/8	Sheet	60.0	-	120.0	120	Hopper	sheet metal	35		33.0	Rebar 1/2''	1/2	Rebar			35.0	1155.0	Soil Grate	grating proper
+S36	2.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	12	Hopper	rear support holders	36	1.0	Rod 1.5''	1.5	Rod			5.0	5.0	Cylinder	Upper Pin	8 ½	0.0	0	Roller Guides
+S37	2.0	Angle 1/4''x4''x4"	1/4	Angle	4.0	4.0	40.0	80	Hopper	front supports	37	1.0	Rod 1.5''	1.5	Rod			10.0	10.0	Cylinder	Lower Pin
+S38	2.0	Tube 1/4''x2''x2"	1/4	Tube	2.0	2.0	48.0	96	Hopper	rear supports	38	1.0	Rod 1''	1	Rod			6.5	6.5	Soil Shaker	shaft		3.5	#VALUE!	Roller Guides
+S39	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	36.0	72	Soil Grate	frame	39	1.0	Sheet 1/8''x60"	1/8	Sheet	60.0	-	120.0	120.0	Hopper	sheet metal		4.75	#VALUE!	Roller Guides
+S40	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	72.0	144	Soil Grate	frame	40	2.0	Threaded Rod 3/4''	3/4	Threaded Rod	3/4		6.0	12.0	Cylinder	Side Adjustor		30.0	0	Roller Guides
+S41	1.0	Flat 1/4''x2"	1/4	Flat	2.0	-	71.0	71.0	Soil Grate	mid support bar	41	2.0	Threaded Rod 3/4''	3/4	Threaded Rod			2.0	4.0	Sensor	mounting
+S42	33.0	Rebar 1/2''	1/2	Rebar			35.0	1155	Soil Grate	grating proper	42	8.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	48.0	Legs	Upper Holders
+S43	1.0	Flat 1''x2"	1	Flat	2.0		8.0	8	Soil Shaker	eccentric	43	4.0	Tube 1/4''x2''x2"	1/4	Tube	2.0	2.0	48.0	192.0	Legs
+S44	1.0	Rod 1''	1	Rod			6.5	6.5	Soil Shaker	shaft	44	4.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	24.0	Legs	Feet Holders
+S45	1.0	Flat 1/4''x8"	1/4	Flat	8.0		4.0	4	Soil Shaker	Back Piece	45	Measure real ones	1.0	Tube 1/2''x6''x6"	1/2	Tube	6.0	6.0	12.0	12.0	Drawer	1/2' gauge
+S46	1.0	Flat 1/4''x8"	1/4	Flat	8.0		4.0	4	Soil Shaker	Back Piece	46	2.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	12.0	Hopper	rear support holders
+S47	1.0	Angle 1/4''x4''x4"	1/4	Angle	4.0	4.0	18.0	18	Soil Shaker	Mounting	47	2.0	Tube 1/4''x2''x2"	1/4	Tube	2.0	2.0	48.0	96.0	Hopper	rear supports
+S48	1.0	Flat 1/4''x6"	1/4	Flat	6.0		16.0	16	Controller	mounting	48		Quantity	Item	Gauge	Type	X	Y	Length	Total Inches	Names	Further Description
+S49	4.0	Flat 1/4''x4"	1/4	Flat	4.0		12.0	48	Sensor	mounting	49	2.0	U-Channel 1/4''x3"	1/4	U-Channel	3.0		2.0	3.0	Cylinder	Adjuster holder, side
+S50	2.0	Threaded Rod 3/4''	3/4	Threaded Rod			2.0	4	Sensor	mounting	50	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		44.0	88.0	Frame	Vertical Beams
+S51	1.0	Flat 1/8''x10"	1/8	Flat	10.0		26.0	26	Tables	Back	51	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		29.0	58.0	Frame	Arm holders
+S52	1.0	Flat 1/8''x12"	1/8	Flat	12.0		26.0	26	Tables	Front	52	2 different shapes	4.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		20.75	83.0	Frame	Upper and Lower Cross Beams
+S53	1.0	Tube 1/4''x6''x12"	1/4	Tube	6.0	12.0	44.0	44	Forms	Frame Form	Changed for Super CEB	One-Time Order - Form	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		9.0	18.0	Frame	Spacers
+	sum			#VALUE!
+Angle 1/2''x4''x7"	12
+Angle 1/4''x2''x2"	240
+Angle 1/4''x2''x3"	41.5
+Angle 1/4''x4''x4"	98
+Angle 3/8''x4''x6"	288
+DOM Tubing 1.5''	2
+Flat 1''x2"	8
+Flat 1''x4"	10
+Flat 1''x6"	12
+Flat 1''x7"	12
+Flat 1/2''x2"	111
+Flat 1/2''x3"	30
+Flat 1/2''x4"	12
+Flat 1/4''x10"	40
+Flat 1/4''x2"	71
+Flat 1/4''x2.5"	63
+Flat 1/4''x4"	48
+Flat 1/4''x6"	16
+Flat 1/4''x7"	27
+Flat 1/4''x8"	20.5	Note: Get Scraps Where Possible - This may prevent having to purchase an additional 20' beam for a small piece	Note: This Compiled List Uses a Database Query of the Parts to Calculate the total footage required and, thereby, the number of 20' steel pieces to buy.	This database query might be used to sum steel purchases over multiple builds of numerous GVCS models, saving on steel purchase and transportation costs.	clevis cross check 2.5by14
+Flat 1/8''x10"	26
+Flat 1/8''x12"	26	2.166666667	1	Note: 15 feet is the cut off for whole pieces	Scrap Tolerance:
+Flat 1/8''x4"	288	24	2	15.0
+Pipe 3/4''	3	0.25	1	Order Form
+Rebar 1/2''	1155	96.25	5	Specification	Quantity
+Rod 1''	6.5	0.5416666667	1
+Rod 1.5''	15	1.25	1
+Sheet 1/8''x60"	120	10	1
+Threaded Rod 3/4''	16	1.333333333	1
+Tube 1/2''x6''x6"	12	1	1
+Tube 1/4''x2''x2"	288	24	2
+Tube 1/4''x6''x12"	44	3.666666667	1
+Tube 3/16''x2.5''x2.5"	84	7	1
+U-Channel 1/4''x3"	3	0.25	1
+U-Channel 7/16''x6"	247	20.58333333	2
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+## sheet: List 2 Super CEB
+List 2 - Cut List for Steel Vendor
+ID	Quantity	Item	Gauge	Type	X	Y	Length	Total Inches	Names	Further Description	Preparation			Link
+S17	4.0	Angle 3/8''x4''x6''	3/8	Angle	4.0	6.0	72.0	288	Arms		1.0		4	Angle 3/8''x4''x6''	3/8	Angle	4.0	6.0	72.0	288.0	Arms
+S48	1.0	Flat 1/4''x6''	1/4	Flat	6.0		16.0	16	Controller	Mounting	2	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	6.0	12.0	Cylinder	Front Adjustor
+S4	2.0	U-Channel 1/4''x3''	1/4	U-Channel	3.0		2.0	3.0	Cylinder	Adjuster Holder, side	1" Hole in Center	3		1.0	Angle 1/2''x4''x7''	1/2	Angle	4.0	7.0		12.0	Drawer	Back
+S8	2.0	DOM Tubing 1.5''	1.5	DOM Tubing			1.0	2	Cylinder	Bottom Cylinder Mount	4		2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	6.0	12.0	Frame	Soil barrier
+S7	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	6.0	12.0	Cylinder	Front Adjustor	5		2.0	Angle 1/4''x2''x3''	1/4	Angle	2.0	3.0	20.75	41.5	Frame	Chamber Closure
+S2	1.0	Rod 1.5''	1.5	Rod			10.0	10	Cylinder	Lower Pin	6		2.0	Angle 1/4''x4''x4''	1/4	Angle	4.0	4.0	40.0	80.0	Hopper	Front Supports
+S3	1.0	Flat 1/2''x3''	1/2	Flat	3.0		3.0	3.0	Cylinder	Secondary Cylinder Mounting Tongue	7		2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	36.0	72.0	Soil Grate	Frame
+S5	2.0	Pipe 3/4''	3/4	Pipe			1.0	3.0	Cylinder	Side Adjustor	8	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	72.0	144.0	Soil Grate	Frame
+S6	2.0	Threaded Rod 3/4''	3/4	Threaded Rod	3/4		6.0	12.0	Cylinder	Side Adjustor	9		1.0	Angle 1/4''x4''x4''	1/4	Angle	4.0	4.0	18.0	18.0	Soil Shaker	Mounting
+S1	1.0	Rod 1.5''	1.5	Rod			5.0	5	Cylinder	Upper Pin	10		2.0	DOM Tubing 1.5''	1.5	DOM Tubing			1.0	2.0	Cylinder	Bottom Cylinder Mount
+S24	1.0	Tube 1/2''x6''x6''	1/2	Tube	6.0	6.0	12.0	12	Drawer	1/2' gauge	11		1.0	Flat 1/4''x6''	1/4	Flat	6.0		16.0	16.0	Controller	Mounting
+S22	1.0	Angle 1/2''x4''x7''	1/2	Angle	4.0	7.0		12.0	Drawer	Back	12		1.0	Flat 1/2''x3''	1/2	Flat	3.0		3.0	3.0	Cylinder	Secondary Cylinder Mounting Tongue
+S27	2.0	Flat 1/2''x2''	1/2	Flat	2.0		31.5	63	Drawer	Inner Rails	13		2.0	Flat 1/2''x2''	1/2	Flat	2.0		31.5	63.0	Drawer	Inner Rails
+S28	2.0	Flat 1/4''x2.5''	1/4	Flat	2.5		31.5	63	Drawer	Outer Rails	14		2.0	Flat 1/4''x2.5''	1/4	Flat	2.5		31.5	63.0	Drawer	Outer Rails
+S26	1.0	Flat 1''x7''	1	Flat	7.0		12.0	12	Drawer	Press Plate	15		1.0	Flat 1''x7''	1	Flat	7.0		12.0	12.0	Drawer	Press Plate
+S30	2.0	Flat 1/2''x3''	1/2	Flat	3.0	12.0	12.0	24	Drawer	Roller Guides	16	2.0	Flat 1/2''x3''	1/2	Flat	3.0	12.0	12.0	24.0	Drawer	Roller Guides
+S25	1.0	Flat 1/4''x8''	1/4	Flat	8.0		12.5	12.5	Drawer	Roof	2 Arms: Holes at 2, 15, 30, 37, 48, 53, 64, 70 inches; 2 Arms holes at 27, 45 inches	17		1.0	Flat 1/4''x8''	1/4	Flat	8.0		12.5	12.5	Drawer	Roof
+S29	2.0	Flat 1/4''x7''	1/4	Flat	7.0		13.5	27	Drawer	Sides	18		2.0	Flat 1/4''x7''	1/4	Flat	7.0		13.5	27.0	Drawer	Sides
+S23	1.0	Flat 1/2''x3''	1/2	Flat	3.0		3.0	3	Drawer	Tongue	19		1.0	Flat 1/2''x3''	1/2	Flat	3.0		3.0	3.0	Drawer	Tongue
+S31	1.0	Flat 1/2''x4''	1/2	Flat	4.0	12.0	12.0	12	Drawer	Vertical Support	20		1.0	Flat 1/2''x4''	1/2	Flat	4.0	12.0	12.0	12.0	Drawer	Vertical Support
+S21	4.0	Flat 1/4''x10''	1/4	Flat	10.0		10.0	40	Feet		21		4.0	Flat 1/4''x10''	1/4	Flat	10.0		10.0	40.0	Feet
+S53	1.0	Tube 1/4''x6''x12''	1/4	Tube	6.0	12.0	52.0	52	Form	Frame Form	22	? does 3x5 exist	2.0	Flat 1/2''x3''	1/2	Flat	3.0		12.0	24.0	Hopper	Mounting Plate
+S12	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		29.0	58	Frame	Arm holders	23	2.0	Flat 1/2''x3''	1/2	Flat	3.0		16.0	32.0	Hopper	Mounting Plate
+S16	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	6.0	12	Frame	Soil barrier	24		8.0	Flat 1/8''x4''	1/8	Flat	4.0		36.0	288.0	Hopper	Seals
+S14	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		9.0	18	Frame	Spacers	25		1.0	Flat 1''x4''	1	Flat	4.0		10.0	10.0	Press Foot	Lower plate
+S13	4.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		20.75	83	Frame	Upper and Lower Cross Beams	26	? does 1by7 exist	1.0	Flat 1''x6''	1	Flat	6.0		12.0	12.0	Press Foot	Upper plate
+S11	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		52.0	104	Frame	Vertical Beams	27	4.0	Flat 1/4''x4''	1/4	Flat	4.0		12.0	48.0	Sensor	Mounting
+S15	2.0	Angle 1/4''x2''x3''	1/4	Angle	2.0	3.0	20.75	41.5	Frame	Chamber Closure	28	1.0	Flat 1/4''x2''	1/4	Flat	2.0	-	71.0	71.0	Soil Grate	Mid Support Bar
+S37	2.0	Angle 1/4''x4''x4''	1/4	Angle	4.0	4.0	40.0	80	Hopper	Front Supports	29	1.0	Flat 1/4''x8''	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S32	2.0	Flat 1/2''x3''	1/2	Flat	3.0		12.0	24	Hopper	Mounting Plate	30		1.0	Flat 1/4''x8''	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S33	2.0	Flat 1/2''x3''	1/2	Flat	3.0		16.0	32	Hopper	Mounting Plate	31	1.0	Flat 1''x2''	1	Flat	2.0		8.0	8.0	Soil Shaker	Eccentric
+S36	2.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	12	Hopper	Rear Support Holders	32		1.0	Flat 1/8''x10''	1/8	Flat	10.0		26.0	26.0	Tables	Back
+S38	2.0	Tube 1/4''x2''x2''	1/4	Tube	2.0	2.0	48.0	96	Hopper	Rear Supports	33		2.0	Pipe 3/4''	3/4	Pipe			1.0	3.0	Cylinder	Side Adjustor
+S34	8.0	Flat 1/8''x4''	1/8	Flat	4.0		36.0	288	Hopper	Seals	34		33.0	Rebar 1/2''	1/2	Rebar			35.0	1155.0	Soil Grate	Grating Proper
+S35	1.0	Sheet 1/8''x60''	1/8	Sheet	60.0	-	120.0	120	Hopper	Sheet Metal	35		1.0	Rod 1.5''	1.5	Rod			10.0	10.0	Cylinder	Lower Pin
+S20	4.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	24	Legs	Feet Holders	36	1.0	Rod 1.5''	1.5	Rod			5.0	5.0	Cylinder	Upper Pin	8 ½	0.0	0	Roller Guides
+S18	8.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	48	Legs	Upper Holders	37	1.0	Rod 1''	1	Rod			6.5	6.5	Soil Shaker	Shaft
+S19	4.0	Tube 1/4''x2''x2''	1/4	Tube	2.0	2.0	48.0	192	Legs		38	1.0	Sheet 1/8''x60''	1/8	Sheet	60.0	-	120.0	120.0	Hopper	Sheet Metal		3.5	#VALUE!	Roller Guides
+S10	1.0	Flat 1''x4''	1	Flat	4.0		10.0	10	Press Foot	Lower plate	39	2.0	Threaded Rod 3/4''	3/4	Threaded Rod	3/4		6.0	12.0	Cylinder	Side Adjustor		4.75	0	Roller Guides
+S9	1.0	Flat 1''x6''	1	Flat	6.0		12.0	12	Press Foot	Upper plate	40	2.0	Threaded Rod 3/4''	3/4	Threaded Rod			2.0	4.0	Sensor	Mounting		30.0	0	Roller Guides
+S49	4.0	Flat 1/4''x4''	1/4	Flat	4.0		12.0	48	Sensor	Mounting	41	1.0	Tube 1/2''x6''x6''	1/2	Tube	6.0	6.0	12.0	12.0	Drawer	1/2' gauge
+S50	2.0	Threaded Rod 3/4''	3/4	Threaded Rod			2.0	4	Sensor	Mounting	42	1.0	Tube 1/4''x6''x12''	1/4	Tube	6.0	12.0	52.0	52.0	Form	Frame Form
+S39	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	36.0	72	Soil Grate	Frame	43	2.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	12.0	Hopper	Rear Support Holders
+S40	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	72.0	144	Soil Grate	Frame	44	2.0	Tube 1/4''x2''x2''	1/4	Tube	2.0	2.0	48.0	96.0	Hopper	Rear Supports
+S42	33.0	Rebar 1/2''	1/2	Rebar			35.0	1155	Soil Grate	Grating Proper	45	Measure real ones	4.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	24.0	Legs	Feet Holders
+S41	1.0	Flat 1/4''x2''	1/4	Flat	2.0	-	71.0	71.0	Soil Grate	Mid Support Bar	46	8.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	48.0	Legs	Upper Holders
+S45	1.0	Flat 1/4''x8''	1/4	Flat	8.0		4.0	4	Soil Shaker	Back Piece	47	4.0	Tube 1/4''x2''x2''	1/4	Tube	2.0	2.0	48.0	192.0	Legs
+S46	1.0	Flat 1/4''x8''	1/4	Flat	8.0		4.0	4	Soil Shaker	Back Piece	48		Quantity	Item	Gauge	Type	X	Y	Length	Total Inches	Names	Further Description
+S43	1.0	Flat 1''x2''	1	Flat	2.0		8.0	8	Soil Shaker	Eccentric	49	2.0	U-Channel 1/4''x3''	1/4	U-Channel	3.0		2.0	3.0	Cylinder	Adjuster Holder, side
+S47	1.0	Angle 1/4''x4''x4''	1/4	Angle	4.0	4.0	18.0	18	Soil Shaker	Mounting	50	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		29.0	58.0	Frame	Arm holders
+S44	1.0	Rod 1''	1	Rod			6.5	6.5	Soil Shaker	Shaft	51	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		9.0	18.0	Frame	Spacers
+S51	1.0	Flat 1/8''x10''	1/8	Flat	10.0		26.0	26	Tables	Back	52	2 different shapes	4.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		20.75	83.0	Frame	Upper and Lower Cross Beams
+S52	1.0	Flat 1/8''x12''	1/8	Flat	12.0		26.0	26	Tables	Front	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		52.0	104.0	Frame	Vertical Beams
+S53	1.0	Tube 1/4''x6''x12''	1/4	Tube	6.0	12.0	52.0	52	Forms	Frame Form
+query(a1:i54,"SELECT C, SUM(I) GROUP BY C");
+	sum			#VALUE!
+Angle 1/2''x4''x7''	12
+Angle 1/4''x2''x2''	240
+Angle 1/4''x2''x3''	41.5
+Angle 1/4''x4''x4''	98
+Angle 3/8''x4''x6''	288
+DOM Tubing 1.5''	2
+Flat 1''x2''	8
+Flat 1''x4''	10
+Flat 1''x6''	12
+Flat 1''x7''	12
+Flat 1/2''x2''	63
+Flat 1/2''x3''	86
+Flat 1/2''x4''	12
+Flat 1/4''x10''	40
+Flat 1/4''x2''	71
+Flat 1/4''x2.5''	63
+Flat 1/4''x4''	48
+Flat 1/4''x6''	16
+Flat 1/4''x7''	27
+Flat 1/4''x8''	20.5	Note: Get Scraps Where Possible - This may prevent having to purchase an additional 20' beam for a small piece	Note: This Compiled List Uses a Database Query of the Parts to Calculate the total footage required and, thereby, the number of 20' steel pieces to buy.	This database query might be used to sum steel purchases over multiple builds of numerous GVCS models, saving on steel purchase and transportation costs.	clevis cross check 2.5by14
+Flat 1/8''x10''	26
+Flat 1/8''x12''	26	2.166666667	1	Note: 15 feet is the cut off for whole pieces	Scrap Tolerance:
+Flat 1/8''x4''	288	24	2	15.0
+Pipe 3/4''	3	0.25	1	Order Form
+Rebar 1/2''	1155	96.25	5	Specification	Quantity
+Rod 1''	6.5	0.5416666667	1
+Rod 1.5''	15	1.25	1
+Sheet 1/8''x60''	120	10	1
+Threaded Rod 3/4''	16	1.333333333	1
+Tube 1/2''x6''x6''	12	1	1
+Tube 1/4''x2''x2''	288	24	2
+Tube 1/4''x6''x12''	104	8.666666667	1
+Tube 3/16''x2.5''x2.5''	84	7	1
+U-Channel 1/4''x3''	3	0.25	1
+U-Channel 7/16''x6''	263	21.91666667	2
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+0	1
+## sheet: Order Prep - Super CEB
+S22	1.0	Angle 1/2''x4''x7''	1/2	Angle	4.0	7.0		12.0	Drawer	Back
+S7	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	6.0	12.0	Cylinder	Front Adjustor
+S16	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	6.0	12.0	Frame	Soil barrier
+S15	2.0	Angle 1/4''x2''x3''	1/4	Angle	2.0	3.0	20.75	41.5	Frame	Chamber Closure
+S37	2.0	Angle 1/4''x4''x4''	1/4	Angle	4.0	4.0	40.0	80.0	Hopper	Front Supports
+S39	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	36.0	72.0	Soil Grate	Frame
+S40	2.0	Angle 1/4''x2''x2''	1/4	Angle	2.0	2.0	72.0	144.0	Soil Grate	Frame
+S47	1.0	Angle 1/4''x4''x4''	1/4	Angle	4.0	4.0	18.0	18.0	Soil Shaker	Mounting
+S17	4.0	Angle 3/8''x4''x6''	3/8	Angle	4.0	6.0	72.0	288.0	Arms
+S8	2.0	DOM Tubing 1.5''	1.5	DOM Tubing			1.0	2.0	Cylinder	Bottom Cylinder Mount
+S26	1.0	Flat 1''x7''	1	Flat	7.0		12.0	12.0	Drawer	Press Plate
+S10	1.0	Flat 1''x4''	1	Flat	4.0		10.0	10.0	Press Foot	Lower plate
+S9	1.0	Flat 1''x6''	1	Flat	6.0		12.0	12.0	Press Foot	Upper plate
+S43	1.0	Flat 1''x2''	1	Flat	2.0		8.0	8.0	Soil Shaker	Eccentric
+S3	1.0	Flat 1/2''x3''	1/2	Flat	3.0		3.0	3.0	Cylinder	Secondary Cylinder Mounting Tongue
+S27	2.0	Flat 1/2''x2''	1/2	Flat	2.0		31.5	63.0	Drawer	Inner Rails
+S30	2.0	Flat 1/2''x3''	1/2	Flat	3.0	12.0	12.0	24.0	Drawer	Roller Guides
+S23	1.0	Flat 1/2''x3''	1/2	Flat	3.0		3.0	3.0	Drawer	Tongue
+S31	1.0	Flat 1/2''x4''	1/2	Flat	4.0	12.0	12.0	12.0	Drawer	Vertical Support
+S32	2.0	Flat 1/2''x3''	1/2	Flat	3.0		12.0	24.0	Hopper	Mounting Plate
+S33	2.0	Flat 1/2''x3''	1/2	Flat	3.0		16.0	32.0	Hopper	Mounting Plate
+S48	1.0	Flat 1/4''x6''	1/4	Flat	6.0		16.0	16.0	Controller	Mounting
+S28	2.0	Flat 1/4''x2.5''	1/4	Flat	2.5		31.5	63.0	Drawer	Outer Rails
+S25	1.0	Flat 1/4''x8''	1/4	Flat	8.0		12.5	12.5	Drawer	Roof
+S29	2.0	Flat 1/4''x7''	1/4	Flat	7.0		13.5	27.0	Drawer	Sides
+S21	4.0	Flat 1/4''x10''	1/4	Flat	10.0		10.0	40.0	Feet
+S49	4.0	Flat 1/4''x4''	1/4	Flat	4.0		12.0	48.0	Sensor	Mounting
+S41	1.0	Flat 1/4''x2''	1/4	Flat	2.0	-	71.0	71.0	Soil Grate	Mid Support Bar
+S45	1.0	Flat 1/4''x8''	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S46	1.0	Flat 1/4''x8''	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S34	8.0	Flat 1/8''x4''	1/8	Flat	4.0		36.0	288.0	Hopper	Seals
+S51	1.0	Flat 1/8''x10''	1/8	Flat	10.0		26.0	26.0	Tables	Back
+S52	1.0	Flat 1/8''x12''	1/8	Flat	12.0		26.0	26.0	Tables	Front
+S5	2.0	Pipe 3/4''	3/4	Pipe			1.0	3.0	Cylinder	Side Adjustor
+S42	33.0	Rebar 1/2''	1/2	Rebar			35.0	1155.0	Soil Grate	Grating Proper
+S44	1.0	Rod 1''	1	Rod			6.5	6.5	Soil Shaker	Shaft
+S2	1.0	Rod 1.5''	1.5	Rod			10.0	10.0	Cylinder	Lower Pin
+S1	1.0	Rod 1.5''	1.5	Rod			5.0	5.0	Cylinder	Upper Pin
+S35	1.0	Sheet 1/8''x60''	1/8	Sheet	60.0	-	120.0	120.0	Hopper	Sheet Metal
+S6	2.0	Threaded Rod 3/4''	3/4	Threaded Rod	3/4		6.0	12.0	Cylinder	Side Adjustor
+S50	2.0	Threaded Rod 3/4''	3/4	Threaded Rod			2.0	4.0	Sensor	Mounting
+S24	1.0	Tube 1/2''x6''x6''	1/2	Tube	6.0	6.0	12.0	12.0	Drawer	1/2' gauge
+S53	1.0	Tube 1/4''x6''x12''	1/4	Tube	6.0	12.0	52.0	52.0	Form	Frame Form
+S38	2.0	Tube 1/4''x2''x2''	1/4	Tube	2.0	2.0	48.0	96.0	Hopper	Rear Supports
+S19	4.0	Tube 1/4''x2''x2''	1/4	Tube	2.0	2.0	48.0	192.0	Legs
+S53	1.0	Tube 1/4''x6''x12''	1/4	Tube	6.0	12.0	52.0	52.0	Forms	Frame Form
+S36	2.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	12.0	Hopper	Rear Support Holders
+S20	4.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	24.0	Legs	Feet Holders
+S18	8.0	Tube 3/16''x2.5''x2.5''	3/16	Tube	2.5	2.5	6.0	48.0	Legs	Upper Holders
+S4	2.0	U-Channel 1/4''x3''	1/4	U-Channel	3.0		2.0	3.0	Cylinder	Adjuster Holder, side
+S12	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		29.0	58.0	Frame	Arm holders
+S14	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		9.0	18.0	Frame	Spacers
+S13	4.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		20.75	83.0	Frame	Upper and Lower Cross Beams
+S11	2.0	U-Channel 7/16''x6''	7/16	U-Channel	6.0		52.0	104.0	Frame	Vertical Beams
+	sum
+Angle 1/2''x4''x7''	12
+Angle 1/4''x2''x2''	240
+Angle 1/4''x2''x3''	41.5
+Angle 1/4''x4''x4''	98
+Angle 3/8''x4''x6''	288
+DOM Tubing 1.5''	2
+Flat 1''x2''	8
+Flat 1''x4''	10
+Flat 1''x6''	12
+Flat 1''x7''	12
+Flat 1/2''x2''	63
+Flat 1/2''x3''	86
+Flat 1/2''x4''	12
+Flat 1/4''x10''	40
+Flat 1/4''x2''	71
+Flat 1/4''x2.5''	63
+Flat 1/4''x4''	48
+Flat 1/4''x6''	16
+Flat 1/4''x7''	27
+Flat 1/4''x8''	20.5
+Flat 1/8''x10''	26
+Flat 1/8''x12''	26
+Flat 1/8''x4''	288
+Pipe 3/4''	3
+Rebar 1/2''	1155
+Rod 1''	6.5
+Rod 1.5''	15
+Sheet 1/8''x60''	120
+Threaded Rod 3/4''	16
+Tube 1/2''x6''x6''	12
+Tube 1/4''x2''x2''	288
+Tube 1/4''x6''x12''	104
+Tube 3/16''x2.5''x2.5''	84
+U-Channel 1/4''x3''	3
+U-Channel 7/16''x6''	263
+## sheet: Order Prep
+S22	1.0	Angle 1/2''x4''x7"	1/2	Angle	4.0	7.0	12.0	12.0	Drawer	Back
+S7	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	6.0	12.0	Cylinder	Front adjustor
+S15	2.0	Angle 1/4''x2''x3"	1/4	Angle	2.0	3.0	20.75	41.5	Frame	Chamber Closure
+S16	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	6.0	12.0	Frame	Soil barrier
+S37	2.0	Angle 1/4''x4''x4"	1/4	Angle	4.0	4.0	40.0	80.0	Hopper	front supports
+S39	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	36.0	72.0	Soil Grate	frame
+S40	2.0	Angle 1/4''x2''x2"	1/4	Angle	2.0	2.0	72.0	144.0	Soil Grate	frame
+S47	1.0	Angle 1/4''x4''x4"	1/4	Angle	4.0	4.0	18.0	18.0	Soil Shaker	Mounting
+S17	4.0	Angle 3/8''x4''x6"	3/8	Angle	4.0	6.0	72.0	288.0	Arms
+S8	2.0	DOM Tubing 1.5''	1.5	DOM Tubing			1.0	2.0	Cylinder	Bottom Cylinder Mount
+S9	1.0	Flat 1''x6"	1	Flat	6.0		12.0	12.0	Press Foot	Upper plate
+S10	1.0	Flat 1''x4"	1	Flat	4.0		10.0	10.0	Press Foot	Lower plate
+S26	1.0	Flat 1''x7"	1	Flat	7.0		12.0	12.0	Drawer	Press Plate
+S43	1.0	Flat 1''x2"	1	Flat	2.0		8.0	8.0	Soil Shaker	eccentric
+S3	1.0	Flat 1/2''x3"	1/2	Flat	3.0		3.0	3.0	Cylinder	Secondary Cylinder mounting tongue
+S23	1.0	Flat 1/2''x3"	1/2	Flat	3.0		3.0	3.0	Drawer	Tongue
+S27	2.0	Flat 1/2''x2"	1/2	Flat	2.0		31.5	63.0	Drawer	Inner Rails
+S30	2.0	Flat 1/2''x3"	1/2	Flat	3.0	12.0	12.0	24.0	Drawer	Roller Guides
+S31	1.0	Flat 1/2''x4"	1/2	Flat	4.0	12.0	12.0	12.0	Drawer	Vertical Support
+S32	2.0	Flat 1/2''x2"	1/2	Flat	2.0		10.0	20.0	Hopper	mounting plate
+S33	2.0	Flat 1/2''x2"	1/2	Flat	2.0		14.0	28.0	Hopper	mounting plate
+S21	4.0	Flat 1/4''x10"	1/4	Flat	10.0		10.0	40.0	Feet
+S25	1.0	Flat 1/4''x8"	1/4	Flat	8.0		12.5	12.5	Drawer	Roof
+S28	2.0	Flat 1/4''x2.5"	1/4	Flat	2.5		31.5	63.0	Drawer	Outer Rails
+S29	2.0	Flat 1/4''x7"	1/4	Flat	7.0		13.5	27.0	Drawer	Sides
+S41	1.0	Flat 1/4''x2"	1/4	Flat	2.0	-	71.0	71.0	Soil Grate	mid support bar
+S45	1.0	Flat 1/4''x8"	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S46	1.0	Flat 1/4''x8"	1/4	Flat	8.0		4.0	4.0	Soil Shaker	Back Piece
+S48	1.0	Flat 1/4''x6"	1/4	Flat	6.0		16.0	16.0	Controller	mounting
+S49	4.0	Flat 1/4''x4"	1/4	Flat	4.0		12.0	48.0	Sensor	mounting
+S34	8.0	Flat 1/8''x4"	1/8	Flat	4.0		36.0	288.0	Hopper	seals
+S51	1.0	Flat 1/8''x10"	1/8	Flat	10.0		26.0	26.0	Tables	Back
+S52	1.0	Flat 1/8''x12"	1/8	Flat	12.0		26.0	26.0	Tables	Front
+S5	2.0	Pipe 3/4''	3/4	Pipe			1.0	3.0	Cylinder	Side Adjustor
+S42	33.0	Rebar 1/2''	1/2	Rebar			35.0	1155.0	Soil Grate	grating proper
+S44	1.0	Rod 1''	1	Rod			6.5	6.5	Soil Shaker	shaft
+S1	1.0	Rod 1.5''	1.5	Rod			5.0	5.0	Cylinder	Upper Pin
+S2	1.0	Rod 1.5''	1.5	Rod			10.0	10.0	Cylinder	Lower Pin
+S35	1.0	Sheet 1/8''x60"	1/8	Sheet	60.0	-	120.0	120.0	Hopper	sheet metal
+S6	2.0	Threaded Rod 3/4''	3/4	Threaded Rod	3/4		6.0	12.0	Cylinder	Side Adjustor
+S50	2.0	Threaded Rod 3/4''	3/4	Threaded Rod			2.0	4.0	Sensor	mounting
+S24	1.0	Tube 1/2''x6''x6"	1/2	Tube	6.0	6.0	12.0	12.0	Drawer	1/2' gauge
+S19	4.0	Tube 1/4''x2''x2"	1/4	Tube	2.0	2.0	48.0	192.0	Legs
+S38	2.0	Tube 1/4''x2''x2"	1/4	Tube	2.0	2.0	48.0	96.0	Hopper	rear supports
+S18	8.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	48.0	Legs	Upper Holders
+S20	4.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	24.0	Legs	Feet Holders
+S36	2.0	Tube 3/16''x2.5''x2.5"	3/16	Tube	2.5	2.5	6.0	12.0	Hopper	rear support holders
+S4	2.0	U-Channel 1/4''x3"	1/4	U-Channel	3.0		2.0	3.0	Cylinder	Adjuster holder, side
+S11	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		44.0	88.0	Frame	Vertical Beams
+S12	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		29.0	58.0	Frame	Arm holders
+S13	4.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		20.75	83.0	Frame	Upper and Lower Cross Beams
+S14	2.0	U-Channel 7/16''x6"	7/16	U-Channel	6.0		9.0	18.0	Frame	Spacers
+S53	1	Tube 1/4''x6''x12"	1/4	Tube	6	12	44	44	Forms	Frame Form
+	sum
+Angle 1/2''x4''x7"	12
+Angle 1/4''x2''x2"	240
+Angle 1/4''x2''x3"	41.5
+Angle 1/4''x4''x4"	98
+Angle 3/8''x4''x6"	288
+DOM Tubing 1.5''	2
+Flat 1''x2"	8
+Flat 1''x4"	10
+Flat 1''x6"	12
+Flat 1''x7"	12
+Flat 1/2''x2"	111
+Flat 1/2''x3"	30
+Flat 1/2''x4"	12
+Flat 1/4''x10"	40
+Flat 1/4''x2"	71
+Flat 1/4''x2.5"	63
+Flat 1/4''x4"	48
+Flat 1/4''x6"	16
+Flat 1/4''x7"	27
+Flat 1/4''x8"	20.5
+Flat 1/8''x10"	26
+Flat 1/8''x12"	26
+Flat 1/8''x4"	288
+Pipe 3/4''	3
+Rebar 1/2''	1155
+Rod 1''	6.5
+Rod 1.5''	15
+Sheet 1/8''x60"	120
+Threaded Rod 3/4''	16
+Tube 1/2''x6''x6"	12
+Tube 1/4''x2''x2"	288
+Tube 1/4''x6''x12"	44
+Tube 3/16''x2.5''x2.5"	84
+U-Channel 1/4''x3"	3
+U-Channel 7/16''x6"	247
+## sheet: Order Sheet - Super CEB
+Order Form
+From:			Date: 7/21/2011
+Marcin Jakubowski
+Specification	Length		Note
+Angle 1/2''x4''x7''	1'
+Angle 1/4''x2''x2''	20'
+Angle 1/4''x2''x3''	3' 5.5"
+Angle 1/4''x4''x4''	8' 2"
+Angle 3/8''x4''x6''	24'
+DOM Tubing 1.5''	2"
+Flat 1''x2''	8"
+Flat 1''x4''	10"
+Flat 1''x6''	1'
+Flat 1''x7''	1'
+Flat 1/2''x2''	5' 3"
+Flat 1/2''x3''	7' 2"
+Flat 1/2''x4''	1'
+Flat 1/4''x10''	3' 4"
+Flat 1/4''x2''	5' 11"
+Flat 1/4''x2.5''	5' 3"
+Flat 1/4''x4''	4'
+Flat 1/4''x6''	1' 4"
+Flat 1/4''x7''	2' 3"
+Flat 1/4''x8''	1' 8.5"
+Flat 1/8''x10''	2' 2"
+Flat 1/8''x12''	2' 2"
+Flat 1/8''x4''	24'
+Pipe 3/4''	3"
+Rebar 1/2''	96' 3"
+Rod 1''	6.5"
+Rod 1.5''	1' 3"
+Sheet 1/8''x60''	10'
+Threaded Rod 3/4''	1' 4"
+Tube 1/2''x6''x6''	1'
+Tube 1/4''x2''x2''	24'
+Tube 1/4''x6''x12''	8' 8"
+Tube 3/16''x2.5''x2.5''	7'
+U-Channel 1/4''x3''	3"
+U-Channel 7/16''x6''	21' 11"
+## sheet: Order Sheet
+Order Form
+From:			Date:
+Marcin Jakubowski
+Specification	Length		Note
+Angle 1/4''x2''x2"	20'
+Angle 1/4''x2''x3"	3' 5.5"
+Angle 1/4''x4''x4"	8' 2"
+Angle 3/8''x4''x6"	24'
+DOM Tubing 1.5''	2"
+Flat 1''x2"	8"
+Flat 1''x4"	10"
+Flat 1''x6"	1'
+Flat 1''x7"	1'
+Flat 1/2''x2"	9' 3"
+Flat 1/2''x3"	2' 6"
+Flat 1/2''x4"	1'
+Flat 1/4''x10"	3' 4"
+Flat 1/4''x2"	5' 11"
+Flat 1/4''x2.5"	5' 3"
+Flat 1/4''x4"	4'
+Flat 1/4''x6"	1' 4"
+Flat 1/4''x7"	2' 3"
+Flat 1/4''x8"	1' 8.5"
+Flat 1/8''x10"	2' 2"
+Flat 1/8''x12"	2' 2"
+Flat 1/8''x4"	24'
+Pipe 3/4''	3"
+Rebar 1/2''	96' 3"
+Rod 1''	6.5"
+Rod 1.5''	1' 3"
+Sheet 1/8''x60"	10'
+Threaded Rod 3/4''	1' 4"
+Tube 1/2''x6''x6"	1'
+Tube 1/4''x2''x2"	24'
+Tube 1/4''x6''x12"	3' 8"
+Tube 3/16''x2.5''x2.5"	7'
+U-Channel 1/4''x3"	3"
+U-Channel 7/16''x6"	20' 7"
+## sheet: Super CEB Order Form
+Order Form
+From:			Date: 7/21/2011
+Marcin Jakubowski
+Specification	Length		Note
+Threaded Rod 3/4''	1' 4"
+U-Channel 1/4''x3''	3"
+Flat 1/4''x2''	5' 11"
+Angle 1/2''x4''x7''	1'
+Angle 1/4''x2''x2''	20'
+Angle 1/4''x2''x3''	3' 5.5"
+Angle 1/4''x4''x4''	8' 2"
+Angle 3/8''x4''x6''	24'
+DOM Tubing 1.5''	2"
+Flat 1''x2''	8"
+Flat 1''x4''	10"
+Flat 1''x6''	1'
+Flat 1''x7''	1'
+Flat 1/2''x2''	5' 3"
+Flat 1/2''x3''	7' 2"
+Flat 1/2''x4''	1'
+Flat 1/4''x10''	3' 4"
+Flat 1/4''x2.5''	5' 3"
+Flat 1/4''x4''	4'
+Flat 1/4''x6''	1' 4"
+Flat 1/4''x7''	2' 3"
+Flat 1/4''x8''	1' 8.5"
+Flat 1/8''x10''	2' 2"
+Flat 1/8''x12''	2' 2"
+Flat 1/8''x4''	24'
+Pipe 3/4''	3"
+Rebar 1/2''	96' 3"
+Rod 1''	6.5"
+Rod 1.5''	1' 3"
+Sheet 1/8''x60''	10'
+Tube 1/2''x6''x6''	1'
+Tube 1/4''x2''x2''	24'
+Tube 1/4''x6''x12''	8' 8"
+Tube 3/16''x2.5''x2.5''	7'
+## sheet: List 3
+List 3 - Steel Preparation
+ID	Diagram	Note	Note: Experimenting Here With an Automatic Part Name and Specification Lookup
+18.0		Bend 1/5” from edge along each long side	Frame – Main Cylinder	1/4"x10" Flat	****?Deprecated?
+28.0	4 Holes – 1”, 5”, 36.5”, 40.5”	Soil Loading Drawer	1/2"x7" Flat
+29.0	4 Holes - Centered Rectangle 19.4” by 4”	Frame – Main Cylinder	7/16"x6" U-Channel
+30.0	4 Holes - Centered Rectangle 19.4” by 4”	Frame – Main Cylinder	7/16"x6" U-Channel
+16.0	Bent at 4” the Short Way	Soil Shaker	1/4"x8" Flat
+11.0	Follow directions for hole punching	Pattern – Grate Mounts	1/4"x-" Flat
+12.0	Follow directions for hole punching	Pattern – Grate Mounts	1/4"x-" Flat
+13.0	Follow directions for hole punching and hinges	Pattern – Hopper	1/4"x-" Flat
+20.0	Two 1/2” holes 3” separation at center	Roller Guides	3/8"x2" Flat
+22.0	1/2” holes 1” off each end	Soil Grate	3/8"x36" Rebar
+23.0	1/2” holes 1” off each end	Roller Guides	1/2"x2" Flat
+9.0	Bent at 2” the long way	Soil Loading Drawer	1/4"x6" Flat
+15.0	Bent at 4.5” the short way	Soil Loading Drawer	1/4"x8" Flat

@@ -1,0 +1,45 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTUW1GVvV_T03DFaCsHrqpG7sj3QvQdU5frBK-87Oj7srENM8felfHJX_n1IybLQEZsWaUIB9VYbKA7/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Schema_Canon
+
+## slide 1
+1. Structure (schema ontology) is key to large-scale contribution
+2. Goal is thousands of people collaborating on Iconic CAD
+3. First goal is Village Construction Set, with scope of buildings and infrastructures for an open source R&D campus. The Seed Eco-Home is the basis for construction knowledge,  and the Global Village Construction Set provides the infrastructure-building machines.
+4. General structure for schemas is:
+
+Iconic CAD Schemas
+
+1
+
+2
+
+## slide 2
+1. Schemas define content for all generated documentation
+2. Schemas must include critical build knowledge:
+a. Instructions for generating fabrication drawings
+b. Cut lists
+c. Parts and materials lists, fasteners
+d. Fastener schedules
+e. Tools needed (contributes to  fabrication instructions)
+f. Overview of build process presented in an easy-to-understand way - possibly as Language-Agnostic Instructionals.
+g. Detailed build procedures - these can be specified from best practice knowhow for the specific module in question, and can be derived logically from the design based on build order requirements and other factors
+3. Other assets may be required based on the situation. These can include plan check documents, site plans, open source reference engineering docs, etc.
+
+Detailed Anatomy of an Entry
+
+1
+
+2
+
+Critical build knowledge. As complexity increases, it may be useful for the library to include multiple small schemas and compilers so that they are easier to debug and track, allowing for larger teams to collaborate using more granular work breakdown structures
+
+## slide 3
+1. Schema Ontology - defines levels of complexity from part to product ecosystem
+2. For housing, we consider the build system for easy comprehension of process.
+
+Iconic CAD Integration Schemas
+
+1
+
+2

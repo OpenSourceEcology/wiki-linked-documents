@@ -1,0 +1,180 @@
+Title: Dev team meeting Jan 29, 2019
+Source: https://docs.google.com/presentation/d/1kmYlmClGt8Dv56x9hT1Ouxf3Dn7wqm89JMk0cxPiQRY
+Linked from: https://wiki.opensourceecology.org/wiki/January_2019
+
+OSE Dev Team Meeting Agenda
+Tue  January 29,  2019
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - new Power Cube Modularity,Brick press, Solar Car, Golf Cart, Book
+Nathan update
+Eric - 3D printer troubleshooting
+Jen- Next Hackathon end of Jan
+Abe - d3d pvc mini assembly, 
+Miles - DC/DC Converter module update
+
+
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+   
+
+Notes
+
+Nathan - 3D printable OBI house models
+Nathan Log
+Small magnets as connectors
+Modules and connectors
+Eric -  troubleshooting on old Prusa i3 MK2 extruder
+Going to build volcano heater nozzle
+70C for bed adhesion
+Jen - homeschool programs to join project
+Open source hackathon in North Seattle Community College
+Abe
+D3D Mini PVC 
+Model to determine if axes are clear
+Bolt length and nut catchers
+Marcin
+Book - Solar Car
+Golfcart open source. Motors.
+Control Code
+
+Adjustment of clamps and assembly of D3D Mini PVC assembly
+Gitlab D3D Mini PVC Parts and Assembly
+Made more updates to CEB Press code
+github - OSE CEB Press v19.01 code
+Review of Power Cube state for further modularity
+Wiki Power Cube Modularity
+Next priorities
+Rework LT into sub assemblies
+Status of torch table? Important for LT, Shredder, etc.
+
+
+
+Abe
+https://wiki.opensourceecology.org/wiki/D3D_Mini_PVC 
+
+CEB Press Controller v19.01
+
+Brick pressing rate calculations - shows that with an 18 hp engine and 2400 PSI pressing pressure - we will get 7 bricks per minute
+Get arduino brain running- simplifying- current project
+
+
+
+Winter mint anyone?
+
+CEB Controller Electrical Components v19.01 vBOM
+
+
+
+Enclosure
+
+
+
+
+
+
+Solenoid 1
+
+
+
+
+
+
+Solenoid 2
+
+
+
+
+Hydraulic Valve Detail 
+Subplate Mounting
+Needs:
+Mount brackets. 5/16” holes
+Thread tape
+Motor Valves for Higher Flow
+
+OSE Clubs
+
+
+1 Year Online Curriculum for High Schools, Home chools, Universities 
+Many participants
+Used to recruit for OSE Clubs, Dev Team, Workshops
+Can we achieve 10% conversion to OSE Clubs?
+Market this actively to local high schools and beyond
+
+Ruslan
+*Added an important feature to OSE piping workbench. I used German OSE wiki for documentation (Link?) because OSE-USA wiki does not support mathematical formulas. 
+*Printed my first test object (cube or die) with 3D Printer from Germán.
+
+
+Expected:
+Actually got:
+
+Wiring Diagram
+Pinmode Explained
+Digital Pins Explained
+Analog Inputs
+Ground is linked at selector switch and P switch connects to ground on selector for solid connection.
+¼, ½, ¾, and full brick options from 1-4 on selector
+Solenoids
+Pressure Switch  + Brick Thickness Selector
+8 pin dupont connector
+Control Code v19.01
+
+Takacs
+Struggling to get out in the workshop with kid and work. 
+Hopefully will get D3D OH running [soon?].  It’s all built, I just have to go though the programing and startup side of things. 
+I like the modular attachments to the PVC frame! My ideas on that were to have a friction mount, two halves that would be secured by screws to the PVC. one of the halves would have a small magnetic uAxis hardpoint, so you could still magnetically snap on and off uAxis pieces. May make the frame a bit bigger, however. 
+How is the new extruder doing? 
+
+London International Academy - OSE Club
+
+
+
+https://www.facebook.com/marcin.jakubowski.378 
+
+DC/DC Converter Module
+● ~$35 for parts shown here
+● 5V - 60V input and output (can change 
+input by factor of ~3)
+● 30A max current
+
+Next steps:
+● order parts and build prototype
+● choose microcontroller and display
+ARM Cortex M0 with 7-segment display could work, cost ~$15
+● write code for sensing voltage and controlling potentiometer
+
+Instructable on Buck Boost Converter 
+
+Can we drive MOSFET with Arduino directly?
+- Maybe with P-channel FET, but they tend to be slower and have more resistance to current flow
+Can we measure here directly with Arduino?
+- yes but input resistance of Arduino would be in parallel
+
+https://wiki.opensourceecology.org/wiki/Adjustable_Power_Supply_v18.08#Buck-Boost_Converter
+Miles/ Marcin/Do we need that fast of a frequency? Can drive effectively w/Arduino Miles/Posted to use P channel/slower/a bit more resistance/
+Faster frequency smaller conductor can use
+Marcin- Scalability? Same driver? What all has to change.
+
+
+
+Abe/Greenhouse controllers/ now lf wireless/internet requires different controllers
+
+Lf people to do FreeCAD/always a challenge.
+
+Connecting libraries for open source projects
+Update wiki page with libraries
+Marlin reprap LCD kitMultiple versions of chips and boards
+Make software so it recognizes multiple chips and runs on different boards
+Organizing libraries and improving library interfaces-An API?
+
+CAD stuff would be greatAssemblies the hardest thing right now.
+
+https://wiki.opensourceecology.org/wiki/Getting_Involved

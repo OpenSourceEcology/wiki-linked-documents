@@ -1,0 +1,34 @@
+Title: modular vehicle load classification
+Source: https://spreadsheets.google.com/ccc?key=0AhxtAqPj-B8ndG5lNFpjcHk1QjJBY0VSa2VJbmpxU3c
+Linked from: https://wiki.opensourceecology.org/wiki/Modular_Vehicles
+
+## sheet: Sheet1
+Light	Medium	Heavy
+1 passenger	1 passenger & luggage	2 passengers
+P	185	255	370
+	2 passengers & luggage	4 passengers & luggage	2 passengers & small load
+P+	510	1020	1870
+	2 passengers & work load	4 passengers & luggage & work load	4 passengers & 2 work loads
+PC	3370	4020	6740
+each axle
+C	7000.0	12000.0	20000.0
+C+	>20000
+average weight person	185.0
+average weight luggage	70.0
+small load	1500.0
+work load	3000.0
+P-L	185
+P-M	255
+P-H	370
+P+-L	510
+P+-M	1020
+P+-H	1870
+PC-L	3370
+PC-M	4020
+PC-H	6740
+C-L	7000
+C-M	12000
+C-H	20000
+C+-L	30000.0
+C+-M	40000.0
+C+-H	50000.0

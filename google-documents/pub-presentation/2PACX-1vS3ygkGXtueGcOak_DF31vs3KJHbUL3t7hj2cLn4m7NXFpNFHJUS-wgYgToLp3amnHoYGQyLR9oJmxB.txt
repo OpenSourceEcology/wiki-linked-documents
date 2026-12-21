@@ -1,0 +1,158 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS3ygkGXtueGcOak_DF31vs3KJHbUL3t7hj2cLn4m7NXFpNFHJUS-wgYgToLp3amnHoYGQyLR9oJmxB/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Hydraulics_101; https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Hydraulics
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Hydraulics
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Hydraulics - Table of Contents 1
+
+Summary  – How to generate toolpath files for automation and manufacturing applications. Manual generation of simple files, 3D printer slicers, and other open source g-code generators. Applications – Do you want to convert design concepts into machine instructions so that your CNC machine builds something for you? You will learn how to create these machine instructions for various machine types.
+
+1. What are hydraulics?
+a. How it works
+b. Why it works
+c. Cost and performance vs  electrical and mechanical systems
+d. Basic components and circuit
+2. Principles
+a. Hydraulics 101
+b. Continuity of fluid
+c. Modularity
+d. Valve design - Hydraulic Valve Symbols
+e. Hydraulic Motor design
+f. Open Source Cylinder Design
+i. Universal Cylinder Builder
+ii. 3D Printed Seals
+g. Hydraulic diagrams
+h. Low pressure and high pressure hydraulics
+i. Working fluids - towards biohydraulics
+3. Calculations
+a. Power, pressure, engine drive, hose sizes
+b. Measuring pressure and flow rate
+4. Components and functional details
+a. Surpluscenter
+b. Gear pumps, multiple stage pumps
+c. Motor valve, cylinder valve - floating  vs locking
+d. Spools and springs
+e. Hoses
+
+## slide 3
+Hydraulics - Table of Contents 2
+
+4. Components and functional details (continued)
+e. Check valves, manual valves, diverter valves, case drain
+f. Shafts and couplers for hydraulic motors
+g. Pump mounting to engines
+h. Solenoid valves - CEB press, automated controls
+i. Arduino-based controller design - diagram + real
+j. Starting gas engines
+5. System integration
+e. Power Cubes - gas engine, charcoal engine, electric
+f. Power Cube scalability
+g. Heavy machinery
+h. CNC machines, lathes, punch/shear
+i. Off-grid solar hydraulics
+j. Slow hydraulics on solar power - autonomous tractors + shredders
+k. Light hydraulics - the solar hydraulic car with Battery Pack
+6. Designing a hydraulic system
+e. Hydraulics Construction Set
+i. Hydraulic Fitting Library
+ii. Hydraulics Visual Bill of Materials - parts and costs
+f. Design Diagrams
+i. Using an open source Circuit Symbol template
+ii. Drag and Drop
+iii. Using visual bills of materials for build transparency
+g. Open Source Hydraulic Design Software and Rendering
+i. Hydrology and fluids
+ii. Range of motion simulation
+iii. Ramge of motion in LibreCAD and in FreeCAD
+iv. Motion simulation in Blender
+v. OpenFOAM
+vi. Open Source Physics engine and  game engine
+h. Design Checklist
+
+## slide 4
+Hydraulics - Table of Contents 3
+
+7. Building a Hydraulic System
+e. 3D Printed, functional scale models
+f. Safety issues - hose protectors, bypasses, physical barriers,  protective clothing
+g. Types of hydraulics fittings - o-rings and without
+h. Tightening fittings and measuring tightening torque
+i. Cylinder and motor mounting
+j. Hydraulic spindles for CNC machines
+k. Hose routing + hose protectors
+l. Pump mounting
+m. Power Source connection and stacking
+n. Test-driven design
+o. Build Checklist
+p. Hydraulics testing and measurements, flow, T, and pressure
+
+## slide 5
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 6
+1. Hello
+Subtitle
+
+Time Estima
+
+Use magn
+
+[6] Frame
+
+[2] 14” Rod
+
+[4] Magnets
+
+[1] 16” Rod

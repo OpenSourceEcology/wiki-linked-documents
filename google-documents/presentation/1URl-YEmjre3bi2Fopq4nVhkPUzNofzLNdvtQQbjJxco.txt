@@ -1,0 +1,147 @@
+Title: OSE Design Guide - Couplers
+Source: https://docs.google.com/presentation/d/1URl-YEmjre3bi2Fopq4nVhkPUzNofzLNdvtQQbjJxco
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Couplers
+
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+
+
+
+Version:
+Date:
+Pulleys, Sprockets, and Screws
+v19.05
+First Edition
+Open Source Ecology Design Guide Series
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Couplers  - Table of Contents 1
+Summary – The critical link of transfering power from one object to another. Coupler strengths for set screws, geometrical couplers, and keyways. Solid, chain, and lovejoy couplers. 3D printed couplers. Drilled couplers. How to make couplers by welding and using a lathe. Plug inserts for making couplers. Applications – we will need to understand how to connect a motor to a moving shaft. Once a lot of force or long time is involved – this is the difference between a machine that works or breaks. By understanding couplers and their basic properties – we will keep our machines working. Connecting a shaft to a motor is one of the critical aspects of machine design.
+
+About Couplers
+Types of couplers - solid, chain, flexiible lovejoy, flexible metal, rubber 3D printed with clamp, u-joints, PTO shafts, printed couplers, rigid clamped
+Design rationale - strength, fit, play, flexibility, shape, size, materials, vibration, heat, fatigue, clearance vs press fit, cold pressed, kayways, tapers, splines, PTO shaft, locking PTO + shaft, hex, , clutches, chain coupler for Unviersal Rotor
+How couplers work - tight or loose
+Why couplers work
+Range of Applications - from 3D Printers to bulldozers
+Selection criteria - type of coupler and material to use
+Devices with integrated couplers
+Design considerations
+Couplers for modularity
+Couplers and set screws. Shaft shape. Tapered shaft. 3D Printed couplers - basic coupler  calculations
+Locking couplers in place - taper, spline, double herringbone
+Mounting to different devices
+Stepper motors, round, D
+Electric Motors and Generators - keyways
+PTO coupler - lock mechanism
+Mounting to hydraulic motors - spline, clamp, keyed clamp for 2 or 3” shaft
+Castille nuts
+Tapered shaft - 1” and 1.25”. Adapting from 1” shaft.
+Coupler as drive roller, conveyor belt, or track drive
+
+Printed rubber coupler McGyver Style
+3D Printed
+Rubber or a rubber hose
+Clamp
+
+Frame Build - No Grinding, Determine longest member first if up to ¼” off
+44 1/4”
+
+Couplers  - Table of Contents 2
+
+Design Considerations (continued)
+Solid vs flexible coupling: couplers, belts, chains, sprockets, clutches
+Shaft size adapters
+Joining 2 couplers - problem statement
+Welding couplers and their alignment - plug or lathe
+Lovejoy
+Stepped couplers
+3D printing couplers
+System integration - meshing, tightness, torque
+Scalability considerations - Case of a Nema 17 motor driving a rock crusher
+Designing your own couplers
+FreeCAD part library
+Admissible parts - vBOM
+Designing an open source coupler in plastic, rubber,  and metal
+Shaft and bearing integration with couplers
+System integration - heat, function, environment
+Simulation in FreeCAD
+Design checklist
+Building and Mounting couplers
+Sourcing couplers - Amazon, McMaster, Surpluscenter
+Tools and materials
+Fabrication
+Throughhole and a shaft + welded nut
+3D Printing and considerations
+Clamp-on heavy duty split couplers + 3” shaft
+Metal Casting with 3D printing forms
+External splines
+Internal splines and keyways
+CNC milling + hardening
+Open Source CNC lathing 
+Grinding
+Case studies: 3D printer, plastic shredder, rock crusher, track drive, conveyor belt
+
+
+Couplers  - Table of Contents 3
+
+Building and Mounting Couplers (continued)
+What to do when a coupler does not exist
+Outsourcing fabrication
+Lathe + indexing toolpost
+3D print + metal cast + grind
+Drill shaft + weld nut
+Coupler cost in different scenarios
+Build checklist and quality control
+Testing and data collection 
+System Integration
+Attachment of drive units
+Operating environment considerations
+Product Ecologies - minimum part set
+Safety measures
+Measuring torque, speed, and power
+Further Resources
+
+OSE work builds upon these great open source projects:
+Notes On Using this Guide
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org 
+
+
+8. Resources 
+Subtitle
+
+
+Coupling on wikipedia

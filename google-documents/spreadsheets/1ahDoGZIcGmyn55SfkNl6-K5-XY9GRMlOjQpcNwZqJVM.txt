@@ -1,0 +1,42 @@
+Title: Power Cube v17.08 Master CAD check list
+Source: https://docs.google.com/spreadsheets/d/1ahDoGZIcGmyn55SfkNl6-K5-XY9GRMlOjQpcNwZqJVM
+Linked from: https://wiki.opensourceecology.org/wiki/Jose_Urra_Log; https://wiki.opensourceecology.org/wiki/Jozef_Log; https://wiki.opensourceecology.org/wiki/Power_Cube_v17.08
+
+## sheet: Sheet1
+PART NAME	CAD File Link	CAD simplified	ASSIGNED TO	REQUIRED DETAILS	Import in Master CAD	Assembled in Master CAD?	Put into Part Library?
+MASTER CAD FILE -	http://opensourceecology.org/wiki/File:PC1708_Master.fcstd		Roberto
+frame	Initial upload is a 23" diameter - we need 12" diameter for Power Cube v17.08		ahmed			y
+DuroMax 16 Hp 1'' Shaft, Electric Start Engine	http://opensourceecology.org/wiki/File:Xp16hp.FCStd		Josh
+Engine Mounting Bolts		Michel	FC fastners M10x50mm
+7/16" x 2" bolts	detailed	simple	Michel
+7/16" flat washer	http://opensourceecology.org/wiki/File:Washer_7_16.fcstd		Michel
+7/16" nylon locknut	detailed	simple	Michel
+single stage 0.97Cu hydraulic pump	http://opensourceecology.org/wiki/File:Hydraulic_Pump.fcstd		Abe	SAE A 2 bolt pattern, extents, ports			Y
+12" fans	http://opensourceecology.org/wiki/File:PC_fan_12inch.fcstd		Michel
+Hayden 1240 cooler	http://opensourceecology.org/wiki/File:PC_1240_cooler.FCStd		Jose
+Mounting Kit for Fan			Jose
+fan mounting kit for Hayden cooler			Jose
+1/2" to 3/4" swivel	http://opensourceecology.org/wiki/File:1_2_to_3_4_swivel.FCStd		jose
+1/2" to 3/4" hex nip	http://opensourceecology.org/wiki/File:1_2_to_3_4_NPT_HexNipple.FCStd		jose
+3/4" quick coupler female	http://opensourceecology.org/wiki/File:3_4_quick_coupler_female.FCStd		jose
+3/4" quick coupler male	http://opensourceecology.org/wiki/File:3_4_quick_coupler_Male.FCStd		will
+3/4 NPT HEX NIPPLE	http://opensourceecology.org/wiki/File:3Quarter_NPT_Hex_Nipple.FCStd		Jose
+filler breather			Salam
+1" hose barb			will
+1" HYD SUCTION hose, 1.53" OD			Michel
+1.5" hose clamp			Alejandro
+3/4" return line filter	http://opensourceecology.org/wiki/File:PC_1708_oil_filter.fcstd		Israel
+Expanded Steel, 1/8" x 15" x 27"			German
+From doc: Power Cube Design Sprint - August 19, 2017
+Log Splitter Pump Mount	http://opensourceecology.org/wiki/File:G22_Hydraulic_Pump_coupler_sleeve.FCstd		Ayo/Jozef
+Engine Lovejoy Shaft Coupler	http://opensourceecology.org/wiki/File:G22_Hydraulic_Engine_Coupler.FCstd		Antonio/Jozef
+Pump Lovejoy Shaft Coupler	http://opensourceecology.org/wiki/File:G22_Hydraulic_Pump_Coupler.FCstd		Jozef
+Battery Bolts			Israel/German
+Battery Wires			Israel/Gem
+Finished Coupler	http://opensourceecology.org/wiki/File:Lovejoy_Coupler_Assembly.FCstd		Jozef
+ASSEMBLIES within Master Cad File - download
+engine - bolts, wire			Josh
+frame			Ahmed		y	y
+fan/cooler			Jose
+battery			Gereman
+pump assembly			Abe

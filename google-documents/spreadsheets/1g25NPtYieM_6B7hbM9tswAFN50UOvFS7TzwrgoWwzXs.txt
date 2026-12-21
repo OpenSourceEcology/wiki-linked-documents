@@ -1,0 +1,28 @@
+Title: OS Pontoon - Weight & Buoyancy
+Source: https://docs.google.com/spreadsheets/d/1g25NPtYieM_6B7hbM9tswAFN50UOvFS7TzwrgoWwzXs
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Pontoon_Calculations
+
+## sheet: Weight
+ITEM	SIZE	QTY	WEIGHT (each)	WEIGHT (all)
+			Wet	Dry	Wet	Dry
+Floats					180	180
+55 Gallon Drums	55 gl	9.0	20.0	20.0	180	180
+Framing & Deck					861.04	464.76
+2x6	10.0	8.0	47	23.6	376	188.8
+2x6	6.0	2.0	25.02	14.16	50.04	28.32
+2x6	8.0	2.0	33.36	18.88	66.72	37.76
+5/4 x6 Deck Boards	6.0	22.0	16.74	9.54	368.28	209.88
+Other Fixed Items					710.5	710.5
+Trailer		1.0	255.0	255.0	255.0	255.0
+Trailer Frame					325.0	325.0
+2 Seats + 1 Table (set)		1.0	98.5	98.5	98.5	98.5
+Solar Panel		2.0	16.0	16.0	32	32.0
+TOTAL WEIGHT					1751.54	1355.26
+TOWING WEIGHT					1496.54	1100.26
+## sheet: Buoyancy
+Float	Volume (gallons)	Buoyancy (each @ 50% submerged)	QTY	Buoyancy (total @ 50% submerged)	Boat Dead Load	Payload
+55 Gallon Drum	55.0	229.4875	9.0	2065.3875	1200.0	865.3875
+55 Gallon Drum	55.0	229.4875	12.0	2753.85	1200.0	1553.85
+55 Gallon Drum	55.0	229.4875	6.0	1376.925	1691.54	-314.615
+55 Gallon Drum	55.0	229.4875	9.0	2065.3875	1751.54	313.8475
+TOTAL

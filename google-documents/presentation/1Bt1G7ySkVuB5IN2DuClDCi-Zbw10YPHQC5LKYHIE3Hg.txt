@@ -1,0 +1,288 @@
+Title: Dev team - May 8, 2017
+Source: https://docs.google.com/presentation/d/1Bt1G7ySkVuB5IN2DuClDCi-Zbw10YPHQC5LKYHIE3Hg
+Linked from: https://wiki.opensourceecology.org/wiki/May_2017; https://wiki.opensourceecology.org/wiki/Mon_May_8,_2017
+
+D3D Team Meeting Agenda
+Monday, May 8 , 2017
+11 AM - Noon CST USA Time
+Checklist
+
+
+5 min - Recruiting Progress- 13/43=30% + Time Sheet + Welcome Ahmed  
+ 		+ Ayo
+2 min - One Star Veterans
+5 min - Developer Reputation
+3 min - Feedback Form
+5 min - D3D Definition of Done
+2 min - Review. Website + 3D printers for the Team
+1 min - Entertainment 
+10 min - Team Member Progress Updates - Scrum Standup
+20 min - Team Work Assignments
+5 min - Questions Page - List any questions to be covered during meeting
+5 min - Suggestions Page - what could be improved? Is this working for you?
+
+OSE Developer Reputation
+Each * is One Quarter of Experience
+
+
+
+* - OSE Dev - One Cycle
+** - Process Manager (PM) 
+*** - Chapter Formation
+**** - 1 year - Chapter Established, collaborating on Critical Path
+
+OSE Developer Mid-Course Feedback Questionnaire
+Please Fill It Out so we learn how to do better. 
+
+
+
+Feedback Questionnaire
+Responses
+
+Definition of Done - Distributive Enterprise
+Case of D3D
+
+
+
+CAD
+BOM
+Build 
+Data Collection
+Instructionals
+Exploded Part Animation Videos
+Language Agnostic Instructionals
+Workshop Build Manual + eBook - LAIs, Fab Drawings, Build Pix, BOM, Exploded Part Diagram
+Workshop Website 
+Part Library Finalized
+FreeCAD 3D Printer Construction Set Workbench
+
+Data Collection
+Case of D3D
+
+
+
+Auto Bed Leveling accuracy
+Temperature rise rate
+Minimum ambient temperature
+Leveling frequency requirement
+Material Deposition Rate
+Maximum nozzle size
+Print Speed
+Print Qaulity - dimensions, 
+Acceptable print angles
+Vertical size limits as a function of ambient temperature
+Size limits of 8mm, 5/16” rod version machine
+Size limits of 25mm, 1” rod version machine
+
+Priorities
+Case of D3D
+
+
+
+LAIs
+Extruder Upgrade
+Filament Maker
+CNC Torch - Structure - 1” bearings
+D3D Circuit Mill - Shane
+
+Exploded Part Animations Index
+
+Use D3D Part Library + D3D 2 Week BOM + D3D Integration for parts
+Or simply - take Overall Assembly and strip parts out from there
+Axis Sub-Assemblies:
+Axis Motor Side 
+Part 1 (see next slide) - Chas
+Part 2  - Chas
+Carriage Side - Jean Baptiste
+Idler Side - Roberto
+Axis Assemblies:
+X Axis 
+Part 1 - Abe
+Part 2 - Abe (+ Gregory)?
+Y + Z Axis
+Part 1 - Laszlo
+Part 2 - Michael
+Other Parts
+Heated Bed -  Roberto
+Frame - Jose/ Frank
+Extruder - Cedric?
+Cable chain 
+Spool Holder
+
+Other work:
+Jose - D3D 12”
+
+Initial Script Written
+Explosions done in FreeCAD
+Video done
+Kdenlive file, FreeCAD, video source+voice source to YouTube
+MORE:
+Magnet attachment
+Tool Mount
+Motor, Carriage, Idler
+Power Supply, Controller, Cable Chain
+Endstops
+Electronics Wiring
+Cable chain threading
+Power supply
+Controller connections
+Final assembly - Script
+Belt tightening
+Y Axes to Frame
+X Axis
+Z Axis
+Electronics Mounting
+Cable Chains
+Wiring
+Filament Holder and loading  the extruder
+
+Role Allocation
+
+
+Laszlo
+Roberto
+Emmanouil
+Jean-Baptiste
+Cedric
+Jose
+Chas
+Frank
+Ayo
+Ahmed
+Abe
+Michael
+Prusa i3 Extruder EPA Video
+Filament Extruder
+Website
+Universal Controller
+Language Agnostic Instructionals
+Leaf Eater CAD
+Marcin 
+Print Cluster
+Simple Frame for D3D
+Volcano Nozzle
+2 Heads
+New Extruder
+OSE Extruder
+Script:
+To download drawing dim WB….
+Then ,...
+Cut and paste...
+DIY Hot End 
+Note: 
+> In principle every OSE developer should develop at least the skill of replicating OSE machines at least the simple ones.
+> In principle every OSE developer should have the same common language and model of OSE processes at different level (Strategy, enterprise, design and development process (Agile, etc.)). This is the OSE literacy baseline that enables different fields of development expertise to work together towards a common project goal or work item.
+
+Language Agnostic Instructionals Protocol
+Extract isometric views (3D-like) of objects from the CAD file using the FreeCAD Drawing Dimensioning Workbench. Or draw by hand - but I think we can start with the FreeCAD isometric.
+Use arrows to show steps and how parts combine as in the picture to the right. It’s almost like an exploded part drawing.
+Label parts with Letter-Number (such as F for frame) so that a detail part drawing from the Drawing Dimensioning Workbench is included in an appendix to the LAI.
+Use ‘magnifying glass bubbles’ to show specific details.
+Use arrows to point to specific details
+Use Fab Tool Icons as needed
+Mark Quality Control Points with
+Color over starting steps with 
+             Green, and finished step with red (here
+             Green is shown, it shoudl be red)
+   9.       Save FreeCAD source files for Isometric    
+              views 
+
+Language Agnostic Instructionals Index
+See Working Instructional Scripts
+Pick a script that hasn’t been claimed below.
+See Exploded Part Instructional Videos for reference.
+Laszlo  - X, Y, Z axis
+Roberto - 
+Frank - Frame
+Michael -
+Jean Baptiste 
+Instructional Doc Started
+Isometric drawings extracted
+Instructional done, isometric view FreeCAD files uploaded
+Instructional Reviewed and Approved
+Completion Status:
+
+Entertainment
+
+
+20 lb of ABS costs $1300
+
+FAQ Questions
+LaszloLG: Whats are the challenges/difficulties of moulding the parts of D3D instead of printing them?
+LaszloLG: Could d3d be used to print out liquidized clay then apply some heat to harden that creating the moulding base?
+
+Richard: What are specific skills to target for documenters?
+
+
+Scrum Standup:  Marcin
+
+
+LAI protocol
+Review form
+D3D Circuit
+
+
+Marcin, your internet is down on google hangouts
+
+
+Scrum Standup :  Jose Carlos
+
+
+D3D webpage design documentation
+
+Successfull test for 3D visualization using an iframe online with Sketchfab - note that we want to go to an open source solution for that - using WebGL
+
+
+Next Steps/ Workitems:
+
+> Clean the model in Blender to take out visual dirt
+> Need access to wordpress to develop the page
+> First visual prototype to discuss how it meets requirements/ 
+
+
+
+Additional work items:
+
+I wanted to make some CADs from the Extruder, started studying the documentation.
+
+
+Scrum Standup:  Laszlo LG
+
+
+D3D printer Y axis assembly video Y1,Z (improvements to prev. versions: amplified voice with kdenlive's gain effect, perspective FreeCAD view, added motorblock to rods)
+parts to reuse in zip
+
+After uploading new video to youtube I removed the previous one. Then edited the workshop’s wiki to have the latest video in it. Then I added a process improvement suggestion related to this.
+
+textless assembly sheet
+zip, contains all the pictures which were used for textless assembly sheet
+
+
+
+
+Scrum Standup:  Chas
+
+
+Updated Universal Controller Log
+Ready to purchase parts for D3D Printer(wanting to double check if TB6600 is the correct part...had to change urls)
+About to launch kickstarter -building upon OBI and Wikihouse. Curious about future seed-eco-home builds
+Next step is to work on Universal Controller Prototype???
+
+Process Improvement, Assignments + Other Suggestions
+
+LaszloLG: Referenced obsolete google drive docs or youtube videos can break other pages. A workaround for this could be to use transclusion: 1. Create a wiki page for something which needs to be referenced, for example y axis assebmly video: http://opensourceecology.org/wiki/Link_to_d3d_y_axis_assebly_video This wiki contains embedded code of the video and can be versioned. 2. Then in the workshop page and everywhere else reference this wiki page with {{:Link_to_d3d_y_axis_assebly_video}} so its content will be included - example: http://opensourceecology.org/wiki/D3D_Instructional_videos_for_April,_29th,2017_Workshop What do you think?
+Jose: Education includes the team as well (as developers) right? Team capacity development, learning on basic Agile standards and philosophy is good, as well as Enterprise processes: Is  this related somehow to the roadmap of developer reputation?
+Color code plastic parts and Instructions. Explore coloring recycled plastic.
+Dedicated Sysadmins and IT support team to help with tech issues and explore resolutions to current collaboration software issues and new software.
+
+
+
+
+
+
+
+
+
+Scrum Standup:  Abe
+
+http://opensourceecology.org/wiki/AbeAnd_Log

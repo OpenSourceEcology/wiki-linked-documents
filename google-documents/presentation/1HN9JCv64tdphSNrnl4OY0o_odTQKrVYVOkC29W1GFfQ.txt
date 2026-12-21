@@ -1,0 +1,79 @@
+Title: Chris Caswell Working Doc 06OCT2019
+Source: https://docs.google.com/presentation/d/1HN9JCv64tdphSNrnl4OY0o_odTQKrVYVOkC29W1GFfQ
+Linked from: https://wiki.opensourceecology.org/wiki/Chris_Caswell_Log
+
+Chris Caswell Working Doc 06OCT2019
+
+Outlined the main changes needed for Simple Extruder to be minimally viable
+Changes I will make and commit in FreeCAD this week prior to the Thursday meeting - although the learning curve to the new software will take time
+Additional improvements to the Simple Extruder design that I think I will be able to develop over the next month
+Proposed mechanism for Universal Toolhead Attachment, to join Simple Extruder to Universal Axis -- perhaps swappable Print Beds as well
+FFC cable as option for signal and power to propagate down universal axis with greater longevity
+Idea for modular hacksaw 
+Additional questions and thoughts
+
+Simple Extruder: Immediate Next Steps
+
+
+Goldilocks fitting on idler block and spring catch, to fit all NEMA style steppers on hand (current iteration is partly incompatible)
+
+Iterate on carriage attachment
+Including universal attachment dev
+Wire control
+
+
+Simple Extruder: Augments
+
+Grooved idler bearing
+Idler spring swivel out of the way (img)
+Heater block with wrench grab surface for nozzle swap without damage to wires
+Airflow control from fan
+Fan to swivel 
+
+Universal Toolhead/Axis Attachment
+4 Slots cut into universal axis carriage in the given space. Two cylindrical cuts, to allow a spring-loaded washer-bound screw to insert through, and catch (img)
+Best functioning would work for both toolheads and toolbeds
+Screw/washer/spring/washer/nut assembly x4 into carriage, fit and lock through slots(img)
+Should work for vertical or horizontal carriage attachment
+Wires will converge on carriage and disconnect together as a unit
+
+Universal Axis: FFC cable
+Failure rates on cables I have observed across a dozen printer designs… even stranded cable is a paper clip that will eventually fail. By far the longest lifespan on repetitive stress like this has been an “FFC” cable like (img). 
+While it would add a layer of complexity, one option would be to run all power and signals along the U-Axis via an FFC cable, and converted with a converter board. Already we are talking about having the connections converge here for a quick disconnected, this would require an extra circuit board that can receive this sort of cable and convert it to the AWG
+The alternative would be separate bundle of AWG that would run along the axis, and with regular use one of these wires will fail and need to be teased out, or have the whole bundle replaced.
+
+15 terminal block w/ferrules
+Concept
+Extruder
+Interface to FFC cable
+FFC Cable
+22 gauge
+Interface to RAMPS
+What about the connection to RAMPS? Needs detailed resolution, but is doable with MTA-100 IDC directly from FFC, with separated cables from ribbon cable using ferrules. Could be elegant.
+After replacing several more FFC cables on printers today… it’s not a perfect solution either. Often shorts out right at the interface where there is still pressure. Best practice is to assume these cables will burn out and need to be replaced.
+Helpful to unplug and invert the cable at about the half life, so wear patterns will be reduced
+
+Break out individaul
+plug
+
+Hacksaw design
+Yes complex… but an original design constraint was to print on a small print bed. When I broke it into the parts, I figured if it could articulate well about these parts, it could double as its own sheath or even have multiple use stages
+
+Additional Questions
+Prefered list of vitamins? List of what springs, screws, nuts etc are preferred to use
+Stick with m6 as in Universal axis. I’m doing this for the frame connector. You can pulll the nut from FreeCAD Fasteners Workbench.
+What is your primary printer at the moment?
+19.06
+As far as 3DP goes, I am trying to engineer with PLA in mind.. But what other thermoplastics do we want to support in design? PETG and PP I am a fan of because of the properties as well as reclamation opportunity, and it makes for great parts
+PLA and TPU for rubber tires. This allows for large prints without heated chambers. Would like to do PVC if printable without enclosures but with ventillation - for larger construction items. How can you do PP, doesn’t that warp completely without high temp chamber?
+
+
+Additional Thoughts
+Dots versioning on parts
+As version control in rapid iteration, I often cycle through colors. But for longer term versioning, I have seen and used these “dots” to quickly identify most recent or compatible printed parts
+STEAM camp as a multi day, broken up across a month
+Could be more approachable to consumers than taking so much contiguous dedicated time -- perhaps a series of weekends followed by a long final weekend
+Value of “homework”, for folks to take the tech and skills home and think about them in the context of their daily lives
+The D3D will be a fairly slow printer -- giving people a chance to build with it over time and prepare for subsequent sessions
+Split up would allow for multiple simultaneous tracks, and allow smaller accommodations
+Any printing at all I can do to help, send me STLs and address..

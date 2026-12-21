@@ -1,0 +1,366 @@
+Title: Dev Team - Oct 17, 2017
+Source: https://docs.google.com/presentation/d/1w2jDRT7fow_NEe9BjqggABXYEWw1XVUA61nN9fi34R0
+Linked from: https://wiki.opensourceecology.org/wiki/Josh_Krokowski_Log; https://wiki.opensourceecology.org/wiki/October_2017
+
+OSE Dev Team Meeting Agenda
+Tue Oct 17, 2017
+1 PM CST USA time
+
+
+Intro
+Product Demos
+Annotation Macro
+CNC Torch Table
+MicroTrac
+Trencher
+Hydronic Stove
+WebGL
+Work Allocation
+Task Allocation
+Note taker
+Meeting Working Doc
+Burndown Master
+
+Notes
+
+Connie is working in background to get us more developers.
+Marcin will work on a plan to assign products to developers to be stake holders.
+CNS Torchtable Workshopw went well:
+Motion go
+Z manual control
+Ready to be filled with water
+Not cutting yet
+(X Axis) 10 - 20 lbs to move (resistance, measured with scale)
+60lbs of force available from motor
+Still skipping, why?
+Microstepping settings must be the same, needs good documentation.
+Possibly go with larger stepper motor NEMA 34 - 1.5 x single 
+Next Step: get it working
+Not available for microtrac workshop.
+MIcroTrac
+Re-use tracks from previous builds
+PowerCube, Solar PowerCube still a go
+ROS still a go
+Gasifier still a go
+Loader geometry ready
+Based specifications from surplus center
+300lbs lift
+Possibly increase to larger cylinder
+Trac tensioning started
+FreeCAD Annotation Macro
+Not easy to place notes (need exact positions)
+Draft workbench also has notes but Annotation Macro lets you change colors
+Part Exploding Plugin for Blender
+FreeCAD exports .obj file, imports into Blender, run script to generate JS.
+Standardize part naming using part numbers.
+Don’t associate project with part number to be able to re-use parts between projects.
+Filenames must start with letters to easy blender workflow.
+Needs further discussion.
+http://opensourceecology.org/wiki/OSEDev_Workbench
+http://opensourceecology.org/wiki/OSE_Part_Naming_Convention
+Maintainer: Michel
+Includes file naming convention.
+Trencher
+In progress
+Marcin will do some concept drawings based on previous work done.
+Hydronic Stove
+In progress
+KiCAD tutorial to be published soon
+MicroTrac CAD final touches still need to be done.
+Roberto
+Marcin
+Ahmed
+Abe
+German
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+Annotations in FreeCAD example file 
+Annotation Macro
+
+CNC Torch
+FB Link
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+MicroTrac
+Abe - clamps + detail + PTO Motor (see Surpluscenter)
+Update the track pad - export DXFs
+One sample link
+Try multiples in the Svgnest application
+DXF to Gcode Converter -  Inkscape 
+Run gcode in Marlin
+Add a second hydraulic suction to the Power Cube
+Nest it in the open source nesting application - 
+Quick screencast 
+DXF or SVG as long as we can go from SVG to DXF Inkscape
+Rollers - CAM file as well ; leave 3/16” space between disks
+Roberto  
+Attach the quick attach to the bucket - for MicroTrac
+Add the accurate QA plate to the current MicroTrac
+Shrink the quick attach to 41”
+Use same one for tractor as microtractor if possible
+Design the power cube without fan/cooler/hydraulic tank
+Josh -  Vibratory Plow Trencher
+Ahmed - CNC torch 
+Lex - CNC torch
+Oliver - consult on height controller
+
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+Hydronic Stove
+
+Vibratory plow
+Prior work
+Needs:
+Blade mount ideas?
+Eccentric weight
+5lb 
+Blade ideas?
+Rotate motor
+Bend tip
+
+
+Questions/Comments
+
+Df
+Asd
+Ad

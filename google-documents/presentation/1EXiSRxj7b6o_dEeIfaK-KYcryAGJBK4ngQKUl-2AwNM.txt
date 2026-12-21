@@ -1,0 +1,253 @@
+Title: D3D CNC Torch v19.06
+Source: https://docs.google.com/presentation/d/1EXiSRxj7b6o_dEeIfaK-KYcryAGJBK4ngQKUl-2AwNM
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_CNC_Torch_Table_v19.06
+
+D3D CNC Torch/Router  Table
+
+Double X axis
+Double Z axis
+Nema 17 motor + Belt Drive everywhere
+Carriage is stationary, torch + steppers move up and down
+Uses 2-hose standard torch with 180 degree tip. Auto ignitor and gas control are automatic.
+1” rods
+Steel is inserted here
+Torch Handle Holder
+Y1 axis
+Y2 axis
+Carriage of Z mounts to carriage of X
+X
+Y
+Z
+Viewing direction
+Each y axis has a stepper motor on each side (4 stepper motors total drive the y axes)
+
+D3D CNC Torch Table
+
+Y2 axis
+Design Concept = Modularity
+Applicable to Torch Table, Large Printer, CNC Router
+
+Use the Universal Frame System
+Use the Universal Axis - with 1” shafts
+Use the Universal Controller
++
++
+
+D3D CNC Torch Table
+
+Y2 axis
+Motor Side 1
+
+Use Nema 23 Motor - bolt pattern already accommodated
+1 hr 12 min print time per half with 0.8 mm nozzle
+Live prototyping:
+Swarm print with 10 print cluster for full 6 axis machine = 14 hrs/10 -> Under 2 hours
+Full machine prints in under 6 hours
+Total print cost for 12 pieces (6 axes) - $15 at $16/roll in bulk
+
+D3D CNC Torch Table
+
+Y2 axis
+Motor Side 2
+
+Latest version accepts both Nema 17 and 23 motors
+Accepts same Nema 17 motor screws as the 8 mm Universal Axis
+Main bolt pattern is compatible with the 30 mm spacing of 8 mm Universal Axis
+Compatible with 15 mm belt
+Belt hole is 24 mm wide
+30 mm
+
+
+D3D CNC Torch Table
+
+Y2 axis
+Motor Side Evolution
+
+Shortened for quicker printing
+Belt hole widened for 15 mm belt
+
+D3D CNC Torch Table
+
+Y2 axis
+Pulley and Belt
+
+15 mm belt
+8 mm bore pulley, 20 teeth GT2
+
+D3D CNC Torch Table
+
+Y2 axis
+Use Original 8 mm scaled  3 times?
+
+Not good use of materials - 5x longer print time
+Bolt pattern + details must be modified 
+Retaining 6 mm bolts allows for compatibility with 8 mm Universal Axis
+
+D3D CNC Torch Table
+
+Y2 axis
+Carriage Side
+
+Use a single unit with or without metal plate
+15 mm belt fits
+
+
+D3D CNC Torch Table
+
+Y2 axis
+Carriage Side 2 - Print Time
+
+Use a single unit with or without metal plate
+15 mm belt fits
+Use with or without metal plates
+
+
+D3D CNC Torch Table
+
+Y2 axis
+Motor Side Critical Details
+
+Shaft Size should be 8 mm to match pulleys for 15 mm belt
+Bolt pattern matches Universal Axis motor side
+Bolt length accounts for Universal Axis thickness
+Motor torque corresponds to maximum 25 lb/inch of belt tension
+
+D3D CNC Torch Table
+
+Y2 axis
+Parts needed
+
+Stepper Motors
+Pulleys - 15 mm 
+Belt - 15 mm
+Bolts for mounting stepper to motor piece - m4	
+Length of bolts is determined by the Universal Axis mounting.
+
+Torches
+
+Use a regular torch and bend it
+JB weld it back together 
+Use a 3 hose torch with auto ignition
+
+Gas Solenoids + Spark Ignitor
+
+
+Goals
+
+Test 1 Axis
+Electronics - wire up big drivers
+Start with Arduino RAMPS for initial axis
+Start with bushings 
+If doesn’t work - print out new adapter for the metal bushing
+
+Z Detail
+
+
+Carriage of X Axis mounts to carriage of Z axis
+1” Shaft
+Flame and spatter guard
+
+Gas delivery parts
+
+
+8
+Electronics
+
+
+
+Minebea Stepper Motor- http://www.eminebea.com/en/product/rotary/steppingmotor/hybrid/standard/data/17pm-k.pdf 
+
+In 6 pin mottors, omit the 2nd and the 5th pin from the 6pin connector (they are wired to the middle of the coil, which are useless to us
+If the motors have 4 pins, no modification is needed
+The colors are non-important, but I used them as a reference.For half of the Fem Cat5s connect:Blue from motor pin to #4 on Female Cat connectorRed from motor pin to #6 on Female Cat5 connector
+Green from pin to #8 on Cat5
+Black to #7For the other half, connect the opposite ones. So Blue to #5
+Red to #3
+Green to #1
+Black to #2
+
+Cat5 male ends are made IDENTICAL (no reverse in cables) as the T568-B color scheme. But the colors are not important as long as they terminate to the same pin at each end.
+Cat5 cables for 1 Y axis is cut to length:[2] 7’
+[2] 13’
+[3] 2’ 
+
+
+GT2 Belts, 6 mm wide Offer 8-9 In-Lb of Torque Capacity
+
+source
+
+Per Axis Cost (10’ Long)
+
+Stepper motor - $8
+GT2 6 mm Belt - $8
+Shaft - 20’ - cold rolled - $80
+Bushings - 3D printed
+
+1” Linear Bearings
+
+1” Bearing Part Name
+Bronze bushings
+
+
+
+
+
+
+
+
+
+
+3D Printed  
+
+3 Hose Machine Torch
+
+Cost of 3 hose machine torch is simply obscene
+-> time for DIY and 3D printing of parts
+cheap 3 hose
+2-hose is a bit better, but does not allow full automation
+Solution is simple - attach the cutting gas valve to a gas solenoid, and go arduino
+
+Steps: Motion Axis
+
+Mechanical Build - Goals - 
+1” rods, 4 printed bearings
+One side drive
+2 side drive
+Does ¾” black pipe work? Cheaper and lighter
+Print more parts if everything works 
+RAMPS 
+Cat 5 extender?
+RAMPS + TB6600
+Simple Z axis with 5/16” system
+Add gas solenoid
+Add z height system using simple parts
+Does ¾” Pipe Work?
+
+Freecad can be used for G-Code generation. A tutorial is needed and a test run on the operation of the solenoid with the G-code has to be made in advance. Initial software-hardware communication can be tested in the office with just a few motors hooked up to the Ramps. Path workbench seems to be the most efficient way at there is no need for exportation to .dfx. Nesting may be done also in Freecad by the Arch Workbench/Nest Tool!
+https://www.freecadweb.org/wiki/Path_Workbench
+The 1” shafts for Z axis are too heavy. Axial forces are ony the weight of the Z axis+the torch handle.
+Solution: using ¾” steel NPT pipe
+The X axis vibrates along the Y, when the Y changes direction or stops. The length of the vibration is about ¼”-½” and lasts about 8secs. 
+Solution: lighter X axis with steel NPT pipe.
+The metal bearings inside the carriages are not aligned so are causing too much friction
+Solution: 1/16” space between bushings and  bearing holder
+The stepper motor screws  have insufficient length. In order to remove the motor or the pulley 2 people are needed. One has to hold the X axis from falling while the other person is dismandling the motor carriage so he can reach the screw head which is sandwitched between the t motor plates
+
+ISSUES
+
+The new carriages- bushing housings work a lot better
+The motors look like they have enough power to move everything
+But by doubling the motors (one on each side) does not nessesary increases the transfered torque, as the belt is the limitng factor. The 2nd motor’s force is causing the belt to stress. It also vibrates a lot. 
+The belt’s teeth are so small that even a small restriction in the movement will cause them skip 
+The Motor side carriages need modifications. The nutcather has to go deeper -but not at the end as it is now. A hole has to be behind the nutcather so there is more room for the screw to grab the nut. Right now the screw has to be about ¼” in length. Washers can help but they may interfere with the shafts switch are right behind the 2 outer screws on the side of the motor interface
+Bigger belt, and pulleys can help a lot to the trouble free operation. Right now it works, but at the edge. 
+
+
+Next design has to use cheaper and lighter material than the rigid shafts. We do not need rigid shafts as there are no torsion forces on them. A rail system that just “sits” on top of a conduit-pipe-or even an angle steel  will work better. Maybe 2 set of bearings , each one of 2 bearigns that are 60-90degrees apart on top of the rail will be enough. In that case the regular belt/pulley will suffice 
+
+
+Newer design with regular bearings. The side and bottom plates are cut and drilled form flat steel.
+3” x3” x ⅛” square tube for the X axis rails.
+2” for the Y axis
+
+Fork by Emmanouil - not the Universal Axis system

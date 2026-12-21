@@ -1,0 +1,62 @@
+Title: Grinder
+Source: https://docs.google.com/presentation/d/1UxVAfJqlEX2potch_6enjbCotyaaDl6UhOFgwK0gonI
+Linked from: https://wiki.opensourceecology.org/wiki/Nmap:Alex_Au_Log::18.9_X_18.8_X_18.7
+
+I.Introduction
+Module
+
+The grinder chops plastic into small pieces like a food processor. It does so by rotating sharp blades connected to a motor that mash up plastic. This plastic can then be turned into filament for use in 3-D printing.
+
+II. Functional Knowledge
+Module
+
+The grinder has six modules:
+Motor, gearbox, coupler
+Shredder
+Feeder
+Housing
+The motor provides rotational power that turns the shredder. 
+The gearbox increases the power of the motor by using gears to transform a device that spins 700 rpm to only 30rpm.
+The coupler connects the gearbox shaft to the shredder shaft. When the motor turns the gearbox, the gearbox turns the shredder.
+The feeder guides plastic into the shredder.
+The housing encases dangerous parts of the shredder so that people do not get hurt
+
+III. Instructional
+Module
+
+
+
+
+
+IV. Troubleshooting
+Module
+
+Document all problems that any person runs into here. Provide a header describing the problem in 2-3 words, followed by a 140 character limit description of what occurred. Here is an example.
+Threshed Bearing SlotsPlastic is threshed such that a bearing won’t be able to slide. How to make it slide?
+Take a metal rod like a screwdriver, or even a long metal nail filer if you have one, and grind the plastic off. The bearing slot should be uniform. 
+
+How do you check that this component is successfully built?
+Add high-level descriptions of what to check at the top here
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Provide further detail, with pictures and diagrams if necessary, below. 
+V. Completed Checklist
+Module
+
+
+How could this be made differently?
+For example, in terms of:
+Design
+Materials 
+Function
+Reveal the design principles of this design. Illustrate trade-offs and choices. This preps folks to start thinking like an OSE developer.
+VI. Design Considerations
+Module

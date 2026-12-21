@@ -1,0 +1,100 @@
+Title: D3D Integration [Français]
+Source: https://docs.google.com/presentation/d/1SwOdae8nYhhBnGcqSlQQ7c3z0xXvOKoju9Co1CCmFic
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Integration/fr; https://wiki.opensourceecology.org/wiki/Jonathan_Quesnel_Log; https://wiki.opensourceecology.org/wiki/Jonathan_Quesnel_Log/de; https://wiki.opensourceecology.org/wiki/Jonathan_Quesnel_Log/es; https://wiki.opensourceecology.org/wiki/Jonathan_Quesnel_Log/fr
+
+Répartition des travaux de CAO
+Répartir le travail entre Emmanouil, Brian et Cédric. Il y a 13 points ici. Chacun doit être un fichier séparé. Une fois tous les dossiers établis, il faut créer un document d'assemblage final distinct. L'image ci-dessous n'est pas exacte, mais peut être utilisée pour noter les 13 éléments nécessaires. Veuillez télécharger un fichier ici pour que chacun puisse voir le statut et que d'autres puissent se joindre à vous.
+4
+Dossier global de l'Assemblage
+D3D Axe Y droit
+2
+Voir note ci-dessous : D3D Axe Y gauche
+D3D X Axis
+1
+3
+Extrudeuse D3D uniquement
+5
+D3D Z Axis
+6
+Lit chauffant D3D
+7
+Cadre D3D monobloc 16 pouces
+8
+D3D Cadre complet 16 pouces
+9
+D3D Extruder With Mount
+10
+D3D Axe Y droit simple
+11
+D3D Axe Y gauche simple
+12
+D3D Axe X simple
+
+
+13
+D3D Z Axis Simple 
+Note : Simple signifie qu'aucun boulon n'est inclus, sinon, les boulons sont inclus (ils prennent du temps et de la mémoire)
+BH
+CL
+EK
+EK
+CL
+EK
+CL
+EK
+EK
+
+
+
+Construire
+Axe X. Pignon - nécessité de résoudre la source de roulement 6mmx12mm
+Inclure une extrudeuse sur support magnétique, avec sonde z.
+
+
+
+
+Parties supplémentaires
+
+
+Vidéo sur le clonage de Prusa i3 + BOM
+Sélection D3D
+Notez qu'ils sont disponibles à des distances de détection différentes : 2mm, 4mm, etc.
+Ceux qui n'ont pas de circuit ne se trouvent pas sur Amazon Prime.
+Sélection D3D
+
+Note Câblage original de la sonde Prusa Z
+
+Sonde de nivellement automatique du lit
+Instructables
+Tom’s Guide
+
+Encadrement et montage des pièces imprimées en 3D
+Côté pendaison de crémaillère
+Côté moteur
+Côté chariot
+
+Faire en sorte que les emplacements des trous d'aimant du côté du ralenti et du moteur puissent se fixer sur la largeur de 2" (50,8 mm) du cadre
+
+
+
+Retirez peut-être ce trou d'aimant à gauche
+
+Peut-être partir
+Ceci, mais pas
+Travailler avec 2".
+Largeur du cadre.
+Pas d'autre option
+Existe, mais 6
+Les aimants sont
+assez.
+
+
+Vous voulez le déplacer vers la gauche?
+Pareil avec le trou du bas?
+
+
+
+Géométrie D3D - Configuration XYYZ
+Faites-le dans FreeCAD
+
+Faites-le dans FreeCAD

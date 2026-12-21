@@ -1,0 +1,61 @@
+Title: D3D v19.02
+Source: https://docs.google.com/presentation/d/1K2kA5FGW7x2iOsqGkuGOb9j-WnoRDWWtIQQ40nMo9rM
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v19.02
+
+D3D Extruder v19.02
+
+
+Main changes:
+Titan Aero with Volcano nozzle
+Auto parallel of Y axis
+Shrunk the end stops for smaller printer
+
+Build Instructions
+
+
+Printing
+1 Cable chain hanger
+2 Single carriage pieces
+2 endstop holders
+1 XY bracket with thru hole
+Cut List
+[2] 17” X rods (min 16”) 
+[4] 12-¼” Z rods +/- 0.25/0
+[4] 15” Y rods (min 14”)
+[2] 13-¾” Bed rods (min 13”)
+
+Nozzle and Sensor Clearance
+
+Final Design Before Testing
+
+Notes:
+10” space between frame members, so absolute max X of range  is 10”. That is impressive for a 12” frame
+Range of Motion Calculations
+
+Notes:
+Need 5” space to Y idler
+Need to move idler backwards 1.5”
+Need a spacer under Z1 axis
+
+Range of Motion Calculations
+Range of Motion Calculations
+3”
+More space needed
+
+Notes:
+Facing extruder to the front will allow for more +y space to be used, while extending -y only 1 inch for the -y idlers 
+Range of Motion Calculations
+Range of Motion Calculations
+
+Notes:
+Facing extruder to the front will allow for more +y space to be used, while extending -y only 1 inch for the -y idlers 
+Range of Motion Calculations
+Range of Motion Calculations
+Absolute Limit
+
+Carriage Modification
+Use 13.7 mm from each side - about  ¼ of 52 mm
+Cut out middle 1/2v
+49 length for 2 bearings
+24.5 needed for one bearing
+13.7 x 2 = 27.5 - 3 mm for retaining lips.

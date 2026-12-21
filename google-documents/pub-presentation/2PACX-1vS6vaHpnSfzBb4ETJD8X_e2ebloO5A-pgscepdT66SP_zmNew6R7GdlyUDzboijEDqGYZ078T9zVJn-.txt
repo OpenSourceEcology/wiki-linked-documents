@@ -1,0 +1,110 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS6vaHpnSfzBb4ETJD8X_e2ebloO5A-pgscepdT66SP_zmNew6R7GdlyUDzboijEDqGYZ078T9zVJn-/pub
+Linked from: https://wiki.opensourceecology.org/wiki/February_2018
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue Feb 13, 2018
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. Digester
+b. Roadmap doc needs permissions open
+c. PVC Pipe - D3D
+d. Template - wiki
+e. Filament runout sensor
+f. D3D Australia
+g.
+2. Task Allocation
+a. Note taker
+b. Meeting Maintainer
+i. Embed meeting on Dev Team Log
+ii. Insert current Effort Graph
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 month
+v. Assign Roles and Introduce the meeting
+
+## slide 2
+A lot of progress gamifying OSE work.
+Expecting much more hours recorded this year compared to last year.
+Project Template macro.
+Biodigester
+Critical Path
+D3D Printer
+Laser cutter can lead to selective laser sintering metal (titanium, stainless steel) - practical?
+Filament extruder
+Drone, Drill, Camera, Microscope, CNC Torch
+D3D FreeCAD Workbench
+Ruslans pipe workbench work will lead into this
+http://opensourceecology.org/wiki/How_piping_macros_are_made
+Flamingo - Ruslan will investigate and built upon
+Ruslan is investigating PVC pipe availability in Germany.
+Marcin is making progress on book.
+Will lead to more reach and members.
+Roberto investigating extruders.
+Moarstruder
+Aerostruder
+We need large nozzle and rubber.
+Abe Powercube fittings and logistics details for stacking powercubes
+Measurements on engine-pump module length and height
+German 3D Printing
+
+Notes
+
+Abe is working on PowerCube.
+
+## slide 3
+https://www.facebook.com/groups/398759490316633/permalink/781013478757897/
+BOM - sourcing parts
+
+Biodigester Work
+
+## slide 4
+PVC Pipe - D3D
+
+PVC Pipe D3D Frame
+
+## slide 5
+LulzBot Extruders
+
+Aerostruder
+
+Moarstruder
+
+Flexystruder
+
+## slide 6
+D3D - Filament Runout - Jon Takacs (TakacsLog)
+
+SOFTWARE
+Identified section of marlin configuration.h that enables filament runout feature. (UNCOMMENT LINE 827)
+The default code operation when this becomes de-energized is to execute the FILLAMENT_RUNOUT_SCRIPT, which is the M600 GCODE command.
+The basic procedure will move the print head away from the print, eject the filament, wait for new filament to be inserted and the user to confirm, load and prime the filament, and continue with the print.
+I’ve ordered a RAMPS and will test on my printer this week. I’m puzzling out what constitutes a “confirmation of filament load” still.
+
+Example print of a filament sensor from Thingiverse:
+
+HARDWARE
+-The sensor is a normally open spring limit whisker switch, like the endstops that is held closed by the presence of filament. You can see the hole for the filament below. This solution is simple and most easy to replicate.
+-For our RAMPS boards, this uses servopin3. Can also be redefined per notes in FW below.
+-Non-users will be required to Jump servo pin 3 if not using this feature to avoid triggering. Marcin points out maintaining a HW change is easier than maintaining a Software change.
+
+## slide 7
+Power Cube, Auxiliary (no Hydraulic Tank)
+
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd
+
+http://opensourceecology.org/wiki/Power_Cube_v17.11
+
+Coupler 2.5” thick, 3” long
+
+25GPM filter
+
+## slide 8
+D3D Australia
+
+Issues with bed leveling.
+Bilinear subdivision leveling is working with
+
+## slide 9
+Questions/Comments

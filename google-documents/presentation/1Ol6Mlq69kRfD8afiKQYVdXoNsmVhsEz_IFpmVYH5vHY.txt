@@ -1,0 +1,343 @@
+Title: MicroTrac v17.10 Concept
+Source: https://docs.google.com/presentation/d/1Ol6Mlq69kRfD8afiKQYVdXoNsmVhsEz_IFpmVYH5vHY
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_October; https://wiki.opensourceecology.org/wiki/MicroTrac_v17.10_Concept; https://wiki.opensourceecology.org/wiki/Roberto_Log; https://wiki.opensourceecology.org/wiki/Tractor_Construction_Set_2017
+
+Credits + License:
+Pin is 1”
+Geometry has to be such that the bucket tips vertically or near vertically down when bucket cylinder is extended
+Tighten down the geometry to 3” width of lower loader arm, and move the loader arm 2”-3” closer to the body for improved balance. Just don’t hit the tracks. Leave top mount of loader arm as it is.
+Try 12” cylinder (has ¾” pin hole) (link)
+
+Definitely want cylinder mounting higher on bucket, or there will be too much
+Stress on it when digging.
+
+Longer cylinder is fine - 
+
+Attachment point should be as high as possible on bucket
+
+Red attachment point should be as far back
+As possible but still allowing the cylinder
+Rod to not hit the bottom bucket 
+Mounting upon full dump of bucket.
+
+9,35 in
+File
+158 deg
+
+9,35 in
+Move motor from rear or loader arm vertical to side of verticalto allow more room for second power cube on the back of the platform
+Are these motor representations accurate enough relative to those existing motors? --Abe
+
+Shorten this vertical so that the fittings can be put in at a right angle facing to tractor
+Move sprocket closer to motor
+
+Motor Detail 15.9 cu in 
+Dimensions
+
+Little PC Pump Detail 0.98 cu in
+Dimensions (page 6)
+
+MicroTrac
+See pictures for reference
+Design Sprint Sep 2, 2017
+
+See Tractor Construction Set Presentations for general design considerations
+See prior art presentations at Bulldozer page on the wiki
+
+
+Credits + License:
+
+Frame Concept
+
+
+Credits + License:
+
+Frame
+
+
+Credits + License:
+1. Mount motor with sprocket in this hole, 
+One motor per side
+2. Add shafte + idlers
+3. Add track pieces
+idler
+idler
+
+Frame top frame
+
+Priority Parts
+Priority Parts List:
+Power Cube
+Motor
+Sprocket - put holes
+Hub - 5” disk
+Hub bolts
+Hub nuts
+Engine Mount Plate
+Frame - 32 + 12 + 8 = 52. See Frame Requirements.
+Small Idler
+Motor Mount Plate
+Track tension
+frame
+idler
+
+
+
+Credits + License:
+Part Library Creation - Platform
+Refer to 2015 Bulldozer Doc
+Power Cube 17.08 Pix
+Loader arm attachment
+Parts:
+
+Platform Requirements:  
+¼”x4” square hole tubing
+52” long. Long enough to hold power cube - Frame - 32 (power Cube) + 12 + 8 = 52. 
+20” wide. Wide enough for the power cube - 20”
+Overall width does not exceed Toro Dingo of 41”
+Leaves 10” for tracks on either side
+Safety margin on tracks: Make tracks 9” wide
+Holds the 2 drive motors
+On 12” space behind vertical loader arms
+Minimum width= length of hydraulic motor x2
+Attach the idlers to it
+Attach the tensioner to it
+Attach loader arms
+Person walks behind or rides on a platform
+Frame - 52”
+Frame - 20”
+
+Motor Detail
+Case
+Drain 
+fitting
+
+8.5”
+1.75”
+1.5”
+5.5”
+7”
+5.75”
+Sprocket (D= 9-¾”)
+Lug bolts
+
+Motor Mounting Plate
+Motor Mounting Plate - Requirements
+Needs proper bolt pattern
+Holds both motor and idler so we don’t need another plate for idler
+Frame - 52”
+½” space between motor and frame
+½” space
+Between idler shaft and frame 
+1” space 
+1” space 
+8” 
+
+Clamps
+C
+References
+Pipe and Couplers doc
+Bulldozer Modules
+
+From Tractor Construction Set Meeting 3: 
+
+Concept:
+
+Flat platform:
+Allows wheel mounting
+Allows tensioner mounting
+Allows Power Cube Mounting
+Can be enlarged (ex - 8’ wide tractor last year)
+Toro Dingo
+Credits + License:
+
+
+Credits + License:
+
+end
+Ahmed Tensioner
+gravity
+Credits + License:
+?
+Tensioner Design
+
+
+Width must accept Power Cube
+
+Loader Arm Mounting
+Credits + License:
+Loader Arm design
+
+Power Cube - how does it fit?
+24”
+6” wd
+20x20”x30 long
+
+Drive Sprockets
+non driven
+driven
+idler
+12” diameter
+12” diameter
+Drive Sprocket
+Designed with minimum number of teeth allowing for a 3” shaft coupler connecting to 3” shaft of Universal Rotor
+ 8 Tooth Sprocket (see DXF) used in scale model
+Coupler needs to fit
+4” OD Coupler
+½” wall
+
+Idlers
+Credits + License:
+
+
+Idler Requirements - replicate 2015 design:  
+3” shaft 
+12” pipe section idler
+Mounting is via a plate - ½”x8”x ~10”
+
+Tracks
+Credits + License:
+
+
+2 different pieces
+Cutount on bottom of link to prevent interference
+Roller is CNC cut from ½” plate
+Roller
+
+Hydraulics 1
+Credits + License:
+1, 2, and 4x speed by using motor valves 
+Motor valves so wheels don’t lock
+
+PC
+Parallel operation wth 1,2
+Series operation with 1, 3
+
+Check valve (so other line does not backfeed with motor valves
+1
+2
+3
+
+Hydraulics 2
+Credits + License:
+1, 2 speed with cylinder valves 
+PC
+Parallel operation wth 1,2 (half speed)
+Series operation with 1, 3 (full speed)
+BUT: BIDIRECTIONAL MOTORS DO NOT ALLOW FOR CHECK VALVES ON POWER LINES! MUST USE CYLINDER VALVES INSTEAD
+1
+2
+3
+Cylinder valve
+
+Cylinder valve
+
+
+Hydraulics 3
+Credits + License:
+PC
+1
+2
+1
+2
+3
+3
+4
+25 GPM
+1, 2, and 4x speed by using motor valves 
+Motor valves so wheels don’t lock
+4
+4
+1x speed from valve 1 and 2 (parallel valve)
+2x speed from valve 1 and 3 (series)
+4x speed from 1 and 3 by blocking 4 and opening up freewheeling on motors 3 and 4
+
+Hydraulics 4
+Credits + License:
+PC
+1
+2
+1
+2
+3
+3
+4
+25 GPM
+1, 2, and 4x speed by using motor valves 
+Motor valves so wheels don’t lock
+4
+4
+1x speed from valve 1 and 2 (parallel valve)
+2x speed from valve 1 and 3 (series)
+4x speed from 1 and 3 by blocking 4 and opening up freewheeling on motors 3 and 4
+
+Hydraulics 5
+Credits + License:
+PC
+1
+2
+1
+2
+3
+4
+45 GPM
+1, 2, and 4x speed by using motor valves 
+Motor valves so wheels don’t lock
+4
+1x speed from valve 1 and 2 (parallel valve)
+2x speed from blocking 4
+4x speed by continuing on to other tractor side. Harder to implement, but doable with solenoids.
+4
+
+Idler Tensioner
+Credits + License:
+
+
+Idler TensionerRequirements - evolve 2015 design:  
+Do the Ahmed Design from Tractor Session 3
+Make the shaft pivot 1-⅞”
+Create a tensioning mechanism
+Create 8” roller - 8” pipe with 2 bearings
+Essentially replicate an 8” idler
+8”
+12”
+This can be lifted for tensioning
+Power Cube
+
+Power Cube Mounting
+Credits + License:
+
+
+Power Cube Requirements
+Motors, tensioner, loader arms fit with it
+Mounts to the Platform - on 4” interval hole spacing
+When designing Power Cube, consider mounting to the platform
+Hose routing to control valve + motors has to be feasible
+Exhaust is not blowing on the operator
+Starter pull cord or switch is accessible
+
+Power Cube
+
+Loader Arms
+Credits + License:
+
+
+Loader Arm Requirements
+They are mounted as far back as possible
+Use 2.5” hydraulic cylinders
+Curl cylinders on quick attach plate
+Quick attach plate for rapid mounting of implements
+Bobcat standard -
+Standard hole plate like the Platform
+Minimum 500 lb load capacity (maybe 800)
+Carefully designed loader geometry
+
+Scaling
+Credits + License:
+
+
+How do you go from 16 hp to 64 hp tractor?
+Make the Power Cube with 4 hydraulic outlets to support 4 engines/pumps
+Try the articulated 2x 32hp each tractor
+Scale up the frame 
+Scale up the length of shafts

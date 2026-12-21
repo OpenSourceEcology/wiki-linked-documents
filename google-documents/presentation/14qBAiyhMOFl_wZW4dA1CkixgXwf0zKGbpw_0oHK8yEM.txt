@@ -1,0 +1,214 @@
+Title: YOLO9000
+Source: https://docs.google.com/presentation/d/14qBAiyhMOFl_wZW4dA1CkixgXwf0zKGbpw_0oHK8yEM
+Linked from: https://wiki.opensourceecology.org/wiki/Realtime_Object_Detection
+
+Pascal 2007 mAP
+Speed
+DPM v5
+33.7
+.07 FPS
+14 s/img
+R-CNN
+66.0
+.05 FPS
+20 s/img
+Fast R-CNN
+70.0
+.5 FPS
+2 s/img
+Faster R-CNN
+73.2
+7 FPS
+140 ms/img
+YOLO
+63.4
+45 FPS
+22 ms/img
+
+Pascal 2007 mAP
+Speed
+DPM v5
+33.7
+.07 FPS
+14 s/img
+R-CNN
+66.0
+.05 FPS
+20 s/img
+Fast R-CNN
+70.0
+.5 FPS
+2 s/img
+Faster R-CNN
+73.2
+7 FPS
+140 ms/img
+YOLO
+63.4
+45 FPS
+22 ms/img
+
+Pascal 2007 mAP
+Speed
+DPM v5
+33.7
+.07 FPS
+14 s/img
+R-CNN
+66.0
+.05 FPS
+20 s/img
+Fast R-CNN
+70.0
+.5 FPS
+2 s/img
+Faster R-CNN
+73.2
+7 FPS
+140 ms/img
+YOLO
+63.4
+45 FPS
+22 ms/img
+
+
+
+
+Train on ImageNet
+Fine-tune on detection
+Resize network
+
+Fine-tune 448x448 Classifier: +3.5% mAP
+Train on ImageNet
+Fine-tune on detection
+Resize, fine-tune
+on ImageNet
+
+Anchor boxes use static initialization
+
+We use k-means to find better initializations
+
+
+Dimension Clusters: +5% mAP
+
+Multi-scale training: +1.5% mAP
+
+YOLOv2: Fast, Accurate Detection
+
+Huang, Jonathan, et al. "Speed/accuracy trade-offs for modern convolutional object detectors." arXiv preprint arXiv:1611.10012 (2016).
+
+Huang, Jonathan, et al. "Speed/accuracy trade-offs for modern convolutional object detectors." arXiv preprint arXiv:1611.10012 (2016).
+
+Huang, Jonathan, et al. "Speed/accuracy trade-offs for modern convolutional object detectors." arXiv preprint arXiv:1611.10012 (2016).
+YOLOv2
+
+
+
+Speed is not just parameter counts or FLOPs
+Top 1
+Top 5
+FLOPs
+GPU Speed
+VGG-16
+70.5
+90.0
+30.95 Bn
+100 FPS
+Extraction (YOLOv1)
+72.5
+90.8
+8.52 Bn
+180 FPS
+Resnet50
+75.3
+92.2
+7.66 Bn
+90 FPS
+
+Darknet19: A good balance of speed and accuracy
+Top 1
+Top 5
+FLOPs
+GPU Speed
+VGG-16
+70.5
+90.0
+30.95 Bn
+100 FPS
+Extraction (YOLOv1)
+72.5
+90.8
+8.52 Bn
+180 FPS
+Resnet50
+75.3
+92.2
+7.66 Bn
+90 FPS
+Darknet19
+74.0
+91.8
+5.58 Bn
+200 FPS
+
+
+
+
+
+14 million images
+22k classes
+Classification labels
+
+100k images
+80 classes
+Detection labels
+
+Golden eagle
+
+Typically use softmax over all classes
+
+Can’t just mash classes together...
+
+Can’t just mash classes together...
+
+Can’t just mash classes together...
+
+Can’t just mash classes together...
+
+WordNet has structure but it’s messy
+
+
+
+...
+Each node is a conditional probability
+
+...
+Each node is a conditional probability
+P(Bedlington terrier) =
+	P(object) *
+	P (living thing | object) *
+	…..
+	P(canine | mammal) * 
+	P(dog | canine) * 
+	P(terrier | dog) * 
+	P(Bedlington terrier | terrier)
+
+
+
+
+
+
+
+
+
+
+
+
+So how many classes can 
+
+detect?
+
+
+
+Code, models, and updates:
+https://pjreddie.com/yolo/

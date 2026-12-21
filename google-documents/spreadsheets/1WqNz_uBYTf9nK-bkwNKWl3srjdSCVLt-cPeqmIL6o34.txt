@@ -1,0 +1,36 @@
+Title: Missouri 3DPCS 8mm BOM.ods
+Source: https://docs.google.com/spreadsheets/d/1WqNz_uBYTf9nK-bkwNKWl3srjdSCVLt-cPeqmIL6o34
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Lesson_-_Universal_Axis; https://wiki.opensourceecology.org/wiki/Universal_CNC_Axis
+
+## sheet: Blad1
+		1 axis	4 axis	link	package	pack/price	price/piece	price/4 axis
+Ball Bearing Flange_6x12x4	expensive	2.0	8	http://www.mcmaster.com/#7804k142/=14fwq49	1.0	7.49	7.49		or
+Ball Bearing Flange_4x10x4	expensive	2.0	8	http://www.mcmaster.com/#7804k129/=14fvw03	1.0	7.46	7.46		or
+Ball Bearing Flange_5x13x4	cheap	2.0	8	https://www.amazon.com/5x13x4-FLANGED-Shielded-Bearing-F695-ZZ/dp/B00LN4GTDO/ref=sr_1_26?s=industrial&ie=UTF8&qid=1475530972&sr=1-26&keywords=Metal+Flanged+Ball+Bearings	10.0	11.99	1.199	9.592		y - 6x10x3
+Flange bearing, 6x10x3	cheap, needs spacer	2.0	8.0	https://www.amazon.com/6x10x3mm-Flanged-Precision-Bearings-Shields/dp/B00X8TG85Q/ref=sr_1_2?ie=UTF8&qid=1488330024&sr=8-2&keywords=6x10x3+flanged+bearing	11.0		1.05	8.4
+Bolt Phillips_M2.5_6mm		1.0	4	http://www.mcmaster.com/#90116a110/=14gb7tk	100.0	5.76	0.0576	0.2304		y
+Bolt Phillips_M2.5_16mm		3.0	12	http://www.mcmaster.com/#90116a118/=14iqti2	100.0	10.28	0.1028	1.2336		y
+Bolt Phillips_M3_25mm		4.0	16	http://www.mcmaster.com/#90116a169/=14iyags	100.0	9.72	0.0972	1.5552		y
+Bolt Phillips_M4_20mm		1.0	4	http://www.mcmaster.com/#90116a217/=14gcc4s	50.0	9.68	0.1936	0.7744		y
+Bolt Socket_M6_18mm		8.0	32	http://www.mcmaster.com/#91292a136/=14fmz3y	50.0	10.07	0.2014	6.4448		y
+Bolt Hex_M6_40mm_1		4.0	16	http://www.mcmaster.com/#93635a229/=14fpam0	10.0	4.73	0.473	7.568		y
+carriage_8mm Rods		2.0	8	3D print
+endstop		1.0	3.0	https://www.amazon.com/BIQU-Endstop-Mechanical-Switch-Printer/dp/B01FX8SR8A/ref=sr_1_4?s=industrial&ie=UTF8&qid=1476142538&sr=1-4&keywords=endstop+3d+printer	5.0	7.99	1.598	4.794		y
+Endstop_Holder		1.0	4	3D print
+GT2_belt		0.9	3.6	https://www.amazon.com/HICTOP-Meters-pitch-Timing-printer/dp/B00YMM6IQW/ref=sr_1_4?s=industrial&ie=UTF8&qid=1476136072&sr=1-4&keywords=gt2+belt	5.0	7.99	1.598	5.7528		y
+GT2_motor_pulley		1.0	4	3D print
+idlerSide_8mm_Rods		2.0	8	3D print
+Lm8UU_linear_bearing		4.0	16	3D print
+stepper motor		1.0	4.0	ebay	5.0	45.0		45.0		y
+motorSide_8mm_Rods		2.0	8	3D print
+nut_M2.5		4.0	16	http://www.mcmaster.com/#91828a113/=14gbb3x	100.0	5.64	0.0564	0.9024		y
+nut_M4		1.0	4	http://www.mcmaster.com/#91828a231/=14gc7oh	100.0	6.45	0.0645	0.258		y
+nut_M6		20.0	80	http://www.mcmaster.com/#91828a251/=14fnh10	100.0	8.73	0.0873	6.984		y
+peg_8mmRods		2.0	8	3D print
+Rod_8mm_400mm		2.0	8	amazon	4.0	27.41	6.8525
+5/16" chrome rod		1.0	3.0	http://www.mcmaster.com/#8938k315/=14jgpjh	1.0	10.9		30.0		y
+washer_M4		4.0	16	http://www.mcmaster.com/#90965a150/=14fvsoc	100.0	3.37	0.0337	0.5392		y
+washer_M6		4.0	16	http://www.mcmaster.com/#90965a170/=14fut49	100.0	6.86	0.0686	1.0976		y
+RAMPS 1.4 + Mega			1.0	amazon	1.0	34.88	34.88	34.88		y
+power supply			1.0	amazon	1.0	17.96	17.96	17.96		y
+							total	183.9664

@@ -1,0 +1,61 @@
+Title: Vertical Axis Wind Turbine Design Calculations
+Source: https://docs.google.com/presentation/d/1eqUYS3YRUnvFp0-xfetVBrS7vzZsjrTjTA0VbuJpd6s
+Linked from: https://wiki.opensourceecology.org/wiki/Deka-kW_VAWT_Wind_Turbine
+
+Concept
+Universal 
+Rotor, 300 lb,
+$700 with 3” shaft + $300 mounting -
+(45 cu in motor (40 hp = 30 kW capacity) acting as pump - 120-150 rpm)
+3 Tension Wires -  ½”,  27,000 lb tensile strength with earth anchor
+$150
+30’ wood post, 12” diameter on concrete base
+7.4 m diameter (24’)
+4.6 m height (15’)
+Design allows winching up the side of pole on a rail, no heavy equipment needed
+Compressive strength of wood - 1000+ PSI parallel to grain
+8”x8” post can hold 64,000 lb of weight, so with 10x safety factor - 6400 lb
+No problem for < 2000 lb rotor weight
+Centrifugal force on one blade*3 = mv2/r = 3*220 kg*100 m2/s2/4 = 20000 N?
+Assumptions: blade travels at speed of wind.
+1N is 1/10 the force of a 1 kg mass acted upon by gravity
+20kN = force of a 2000 kg weight.
+Dynamic loading should be stated as 10x the ideal loading of 20kN
+Thus - 20 tons is the potential loading on the universal rotor shaft in the worst case scenario
+Because the rotor is symmetric, the offset should be only up to say 1’ of flex somewhere - maybe 10% of force - or about 2 tons - easy for a 3” steel shaft to handle at 1’-2’ from the bearing
+Thus, back of envelope calculations indicated that the Uinversal rotor  
+12’ radius
+¼”x4”x4” steel tubing
+(36’ total = 612 lb)
+Hydraulic 
+Line ($120)  to 3 cu in Pump for 1800 rpm ($343)
+
+15’ height
+(45’ total = 765 lb)
+Total weight of rotor + Univ Rotor ~ 2000 lb
+$2000
+24kW gen head
+1800 rpm
+$1000
+Coupling and Gen House - $500
+Total Material cost:
+$5570 + concrete + winch mechanism for install
+Comparable Source:
+ANew Institute (Poland)
+
+Cost
+3kW average output at 6 m/s average wind speed in Maysville, MO
+Equivalent to 12kW solar given the ¼ day duty cycle of PV
+Thus, VAWT at $6k would cost 50 cents per watt PV equivalent - so it’s very competitive in price with PV.
+The Universal Rotor is rated 30 kW max continuous - thus, the rotor can potentially be increased in size - CAE would have to be done to determine whether rotor can hold structurally
+Axial loads on bearings  - 7500 lb - should be fine - and bearings could be doubled up at $50/bearing.
+Generator would have to be sized up to 30kW, $200 more
+More weight on tri-rotor - 400lb - $400 more
+Thus, adding $1k in cost to $7k gets us 1.5x the power - or 18 kW solar equivalent
+About 40 cent per watt solar equivalent cost - looks great on paper!
+
+Vertical Axis Wind Turbine Design Calculations
+Design of a deka-kW scale, scalable wind turbine around the OSE Universal Rotor. 
+
+How it Works
+(source)

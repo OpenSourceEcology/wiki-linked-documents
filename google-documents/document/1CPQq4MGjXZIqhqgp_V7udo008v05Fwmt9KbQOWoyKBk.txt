@@ -1,0 +1,194 @@
+Title: BF CNC Overview
+Source: https://docs.google.com/document/d/1CPQq4MGjXZIqhqgp_V7udo008v05Fwmt9KbQOWoyKBk
+Linked from: https://wiki.opensourceecology.org/wiki/Aidan_Williamson_Log_2014
+
+﻿Brad Fab Industries
+ CNC Plasma Table 
+Project Proposal
+ http://upload.wikimedia.org/wikipedia/commons/5/56/Cnc_plasma_cutting.jpg 
+
+Initial Draft 8/29/2014
+Aidan Williamson
+
+
+
+
+
+
+Table of Contents
+
+
+Introduction
+Sub-Systems
+Table
+Plasma source & accessories
+Power Transmission
+Motors
+Step Signal Generation and Transmission
+Techniques
+Grounding
+Torch Height Control (THC)
+Initial Height Sensing
+G-Code
+Preliminary Budget
+6x12 Table
+Introduction
+A CNC plasma table consists of several systems. To make the most of these systems there are some techniques such as torch height control and grounding.
+1. Table
+   1. Standard sizes: 4x4, 4x8, 5x10, 6x12
+   2. Sacrificial Slats
+   3. Waterbed
+   4. Endstops
+2. Plasma source & accessories 
+   1. air dryer
+   2. compressed air source
+   3. machine torch
+3. Power Transmission
+   1. rack & pinion
+   2. gears & belts
+4. Motors
+5. Step Signal Generation and Transmission
+   1. Control Software
+   2. Host PC
+   3. Encoder
+   4. Stepper Driver
+Sub-Systems  
+Table
+The table should be simple, inexpensive. I propose we make it out of steel and follow the design that I studied at Open Source Ecology. The OSE model uses a 4x8 piece of 11ga as the bottom plate with a bung welded in one corner for water drainage. The 2x6 tube stands on end around the perimeter. 9 adjustable legs are welded to a 2” tube undercarriage. 
+Cold-rolled 3/8” by 4” flats span the length of the table (x-axis) on either side and are mounted on stacked pieces of tube. The gantry (structure on which the torch is mounted) is composed of the same 4” flat bolted vertically to 2” tube with some plates on either side for mounting bearings and motor mounts.  The drive rack is mounted to the 2” tube and the Z-axis structure rides on bearings against the 4” flat.
+  
+
+The x-axis has the same size rack which is attached to the underside of the 4” flat along the lengths of the table. 
+←----------- Image of the underside of the 4” flats for the x axis. 
+
+
+ A motor mount which consists of a motor plate, gear reduction, and a tensioning spring is bolted to the sides of the gantry 
+  
+
+The Z-Axis consists of a linear motion system which we can buy off-shelf for under $200 and a torch mount that we could fabricate in our sleep.
+
+
+“Sacrificial Slats” made of 4”  ~11ga run across the bed and are bent using offset mounts. The work piece is laid on these. The slats are made to be destroyed during use.-------------------->
+
+
+The table is filled with water up to the top of the slats for absorption of smoke and slag during the cutting process. Some tables use an underdraft instead of water. Water is more effective. 
+
+
+
+
+Endstops are switches that tell the machine where it is. Usually they are placed at either end of an axis’s travel. They protect the machine from over-extending itself and they also let you set a zero-point relative to which most measurements are made. Endstops are cheap so it’s better to use more rather than less.  http://www.a2aprinter.ca/image/cache/data/48-600x450.jpg 
+
+
+
+
+Plasma source & accessories 
+Your machine is a Thermal Dynamics CutMaster 52. There are several accessories needed/suggested to make this CNC-ready.
+1. air compressor
+2. air dryer to extend life of consumables
+3. machine torch (optional)
+4. CNC interface kit (optional)
+The machine torch is like a hand torch except it is straight and it has no on/off button. They are friggin expensive (link) so I suggest we avoid them. It’s possible to use a hand torch for a CNC machine. Depending on the size of the table you want to build, we may need a longer torch cable than you have. 
+The CNC interface kit is sold by Thermal Dynamics to give easy access to arc voltage, on/off switch and “ok to move” signals. We don’t necessarily need it. I have put it in this document because if we don’t use it then we may void the warranty on your unit. 
+
+
+Hand Torch vs Machine Torch
+
+
+  
+                        
+
+
+Power Transmission
+A rack and pinion drive system is used for the x and y axes. You can buy 6’ of the rack for around $30. OSE uses ½” wide, 20 pitch rack. A spur gear pinion is coupled to the gear-reduced output of the motor. 3 are needed from McMaster
+
+
+The stepper motors are geared down 3:1 using a belt-driven pulley system. Pulleys are 30 tooth and 15 tooth.
+
+
+The parts for the gantry are CNC cut and I have access to those files. Below is picture showing the parts that comprise the X and Y motor mounts and power transmission. Alternatively, we can buy them for $89
+  
+
+
+
+The Z-Axis uses a leadscrew directly coupled to a motor. It all slides along the X-axis on an assembly that rolls using ball bearings. I don’t have a good parts or image list for this yet.
+
+
+
+
+Motors
+There are 2 motors for the Y-axis, and 1 each for the X and Z axes. The OSE torch table uses these motors: 425oz.-in. Nema 23 
+Stepper motors are the cheapest type of motor for digital motion control. They are rated in North America by the Nema scale. This refers to the size of their faceplates in tenths of inches. So a NEMA 23 has a 2.3” x 2.3” faceplate.  
+
+
+The in-oz in the name refers to the Inch-Ounce rating of the motor. This is the amount of holding torque the motor can produce - how much can it hold without failing. This image describes that well ------------------------>
+
+
+Step Signal Generation and Transmission
+At first glance the behind-the-scenes process of translating a drawing into motion can seem complex. I will try to break it down into a basic description here.
+
+
+Chronologically, this is what happens:
+1. You draw something you want to cut
+2. G-code generation software looks at that drawing and your desired settings for machine speed, kerf offsets, start position, etc. and creates G-code. We will probably use SheetCam - I have a copy.
+3. A host computer which is connected to the motors and sensors sends the g-code file piece by piece to a stepper motor encoder through host software.
+   1. typical host softwares are Mach3 (proprietary, expensive) and LinuxCNC(open source, free).
+   2. in LinuxCNC it’s a bit different as the PC does the step generation itself - no encoder needed
+4. The stepper motor encoder (sometimes called an interpreter) receives the g-code and translates that into electrical pulses for the motors. This is called step generation
+5. The Encoder sends these pulses (steps) to stepper motor drivers
+   1. Stepper motor drivers are needed because the motors need more current than the encoder can produce. It’s as if the encoder whispers an instruction to the stepper driver which then yells that instruction to the motor
+6. The stepper drivers send a high-current version of that pulse to the motors.
+
+
+One option is to forego the external encoder and use an expansion card within a desktop computer that will accomplish the function of the encoder with enhanced performance. This can be a component within a budget build ie it doesn’t cost that much. 
+
+
+Best option AFAIK for electronics
+1. PC with LinuxCNC and FPGA step generator
+   1. ~$200 PC
+   2. $89 FPGA Encoder for PCI-E bus - this takes the processing load off the system so we can buy a cheaper PC
+   3. $45 shield/breakout card
+   4. $69 THC ADC
+2. Gecko g540 Stepper Driver
+   1. this puts 4 stepper drivers into one package. we need 4 for my proposed system.
+The other option is to buy a kit with all the software/electronics we should need. The best one on the market (and maybe the only one) is the CandCNC Dragon Runner. It’s $1700 - so almost twice what I propose and it doesn’t come with the host computer. It should require less set-up though
+Techniques
+Grounding
+Plasma arcs are “electrically noisy”. This means that they create changing magnetic fields in the area where they are operating. Have you ever heard that you’re not supposed to let anyone with a pacemaker near your plasma cutter? It’s because this electromagnetic radiation can creep its way into electronic devices and wires and cause them to operate erratically. In this proposed system (like almost all cnc plasma systems i’ve seen) we will have a computer, stepper drivers, motor wires all near the torch so they will all be susceptible to this interference. The way to solve this is by using a grounding stake. Here is the way one manufacturer suggests doing it:
+  
+
+
+
+Torch Height Control (THC)
+You’ve probably heard people talk about THC and you were curious about what they were talking about but maybe too shy to ask. Well, they were talking about automatic torch height control during cutting operations for cnc plasma systems. THC is important for several reasons:
+1. The metal you are cutting may warp if it’s thin and you should account for this
+2. The work may become slightly out of level and as you move down an axis you might come closer/farther from the it.
+3. It’s a pain in the ass to jog the machine to the right height before cutting
+There are several ways THC is done in the industry. Ultrasonic sensing, Capacitive sensing, Arc Voltage Monitoring, Optical sensing are all standard practices. The cheapest and most reliable method (and accurate) is Arc Voltage Monitoring. The voltage of the electrical arc varies with distance to the work. You’ve tig welded a lot so you probably have an intrinsic understanding of this. Some torches have an output in the back that lets you monitor this. On the CutMaster 52 we would have to manually splice it ourselves and drop the signal down with a high voltage resistor. Piece of cake. We feed this signal into a microprocessor which transforms it from a voltage signal to a series of pulses whose frequency corresponds to the voltage it reads. This is called analog to digital conversion  and the uProcessor is called an analog to digital converter(ADC). The signal is sent to our host computer which interprets it and moves the torch up/down depending on the data.The ADC we will use is sold specifically for this purpose so it has noise protection and a knowledgebase online. 
+
+
+Initial Height Sensing
+Initial height sensing is exactly what it sounds like. During cutting you can monitor height with arc voltage but there is no arc when you begin. One way to sense initial height is to have a “floating head” setup where you drop the torch into the table and it rides up its mount and closes a switch. I don’t like this. Another method is to attach a cable to the nozzle and drop the torch until it touches the metal at which point you know you are at a zero reference. This is called “ohmic sensing”. Ohmic refers to Ohm who was a big head in electricity way back when. After you know your zero point you can move the torch up a known amount and then begin cutting and monitor height using arc voltage.
+
+
+
+
+
+
+G-Code
+G-code is the standard language for CNC machine tools. Mill, Plasma, Laser, Lathe, and more all use g-code to communicate from computer to machine. It is essentially a list of codes that you can send to a machine to solicit some type of response. Here is a list of g-codes used by LinuxCNC. An example: If you wanted to move the torch head ten inches to the left and ten inches forwards and maybe 2 inches down towards the work piece you would send the command:
+G0 X10.0 Y10.0 Z2.0
+Where G0 is “rapid travel” which means travel at your fastest to this xyz coordinate. G-code files are just line after line of movements with some on/off of torch commands thrown in there depending on where you are.
+
+
+
+
+
+
+
+
+Preliminary Budget
+6x12 Table
+link to spreadsheet
+  
+
+This is by no means a full BOM. It’s mainly just a reference for me right now. 2300 is quite low for a system like this so we have plenty of room for enhancement depending on your budget.

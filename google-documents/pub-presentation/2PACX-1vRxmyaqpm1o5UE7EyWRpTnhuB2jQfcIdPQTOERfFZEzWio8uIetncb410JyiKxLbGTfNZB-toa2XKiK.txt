@@ -1,0 +1,225 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRxmyaqpm1o5UE7EyWRpTnhuB2jQfcIdPQTOERfFZEzWio8uIetncb410JyiKxLbGTfNZB-toa2XKiK/pub
+Linked from: https://wiki.opensourceecology.org/wiki/High_Temperature_Heated_Enclosure; https://wiki.opensourceecology.org/wiki/Open_Source_High_Temperature_3D_Printer_Build_Instructions; https://wiki.opensourceecology.org/wiki/Open_Source_High_Temperature_3D_Printer_Conceptual_Design; https://wiki.opensourceecology.org/wiki/Open_Source_High_Temperature_3D_Printer_Requirements_+_Value_Proposition
+
+## slide 1
+Z Probe
+
+Heated enclosure
+(stationary - only
+heat shield plate
+is moving with
+extruder)
+
+High Temperature Heated Enclosure
+
+This solves the common problem statement of heated build chambers or chambers otherwise protected from sensitive robot parts - such as in welding-additive-manufacturing  (WAM) 3D printers.
+Ready access to 100C, 200, and 300C heated enclosures involving a robotic 3 axis manipulator
+May have hot wire welding applications
+Concept:
+
+Extruder
+
+Nozzle
+
+Build Plate
+
+Carriage X
+
+idler
+
+Y Axis
+
+Y Axis
+
+Motor Piece
+
+Heat shield plate is attached to carriage and blocks heat from escaping the heated enclosure while allowing free motion of the nozzle inside the heated chamber
+
+Enclosure can be inserted from under the printer because enclosure has no top.
+
+Enclosure slit
+
+Enclosure slit
+
+Slits in enclosure accommodate rods that support the build plate. Slits are thermally insulated with wiper
+
+Probe can go through non-conducting material such as PEI or glass.
+
+May need a hole for a cooling fan.
+
+Heated enclosure has an insulating wiper on top surface to block heat loss around Heat Shield Plate
+
+Heat Shield Plate moves & keeps contact with
+Heated enclosure
+
+Overall - heated enclosure can be as hot as needed as all sensitive components remain outside the enclosure
+
+## slide 2
+Requirements
+
+Start with 4”x8” insulated print bed (12x24)* heat shield
+1.5”-2”  of insulation for heat retention - loose rock wool id good
+Top only is visible
+Must have an opening side
+Must have allowance for bed raise
+Slits for bed raise must be insulated
+Top must be insulated - high T gasket
+Bottom is insulated as well
+Modular design of insulated chamber for scalability
+3-piece design - base + sides + opening
+Heating is produced by the insulated bed
+Auxiliary heater may be used as well
+Chamber temp is measured
+Bed temp is measured as normal
+
+base
+
+Bottom of heat shield has no protrusions outside of nozzle
+
+side
+
+opening
+
+## slide 3
+Chamber + Frame
+
+6x6” print area
+12x12 shroud
+18”x18” frame
+
+Vertical bed holder? Simplifies heat shield.
+For 6” bed, has 6” of free float on each side.
+
+Printer 18”x18”
+
+Cover 12”x12” or larger
+
+Enclosure - 10”x10”
+
+Bed 6”x6”
+
+¼” clearance on sides of bed, making area 6.5x6.5”
+
+9” motion in Y directon - opens up top fully when retracted. No door needed. Print removal from top.
+
+## slide 4
+Practicality
+
+In this geometry, Y direction is unobstructed, heat shield can be 12x24”
+Allows 6x12” print bed
+18”x18” frame
+Can be as tall as needed for practical printing
+Using the same technology (an extruder-mounted cover sheet) - we can likely scale the printer to about 12” of unsupported cover, possibly stiffened by light reinforcement
+
+Printer 18”x18”
+
+Cover 12”x24” or larger
+
+Enclosure -    10”x16”
+
+No Z rods for larger range of motion of cover
+
+Y direction
+
+Shield rides on top of frame and is thus stable
+
+Bed 6”x12”
+
+Frame size in the X direction must be 3x the X size of print bed
+
+Frame size in the Y direction must be 1.5 the Y size of print bed
+
+Cover is 2x the bed size
+
+## slide 5
+Modular Heat Enclosure
+
+Needs door
+Needs slot for vertical motion
+
+base
+
+base
+
+base
+
+box
+
+base
+
+## slide 6
+Jacket
+
+1. Needs slot for vertical motion
+2. Needs gasket allowance
+3. Needs base
+4. Needs opening from top
+
+Side has slot on top.
+
+Box in box design with flat base is the easiest way to do it. Side has slot on top
+
+Block is harder to implement if we use double steel jacket, which can use loose insulation fill and have better thermal performance without seams.
+
+## slide 7
+Heat Gasket
+
+Loose insulation
+
+Outside of heat chamber
+
+Inside of heat chamber
+
+1” pipe
+Gasket
+lock
+
+Carbon fiber blanket soft insulattion wrapped around a 2” flat steel bar
+
+PEI Heat shield
+
+Heat seal
+
+## slide 8
+Z Probe
+
+Heated enclosure
+
+High Temperature Heated Enclosure - Variant 1
+
+Extruder
+
+Nozzle
+
+Build Plate
+
+Carriage X
+
+idler
+
+Y Axis
+
+Y Axis
+
+Motor Piece
+
+Alternative to heat shield plate is a fiberglass / carbon fiber blanket (OK up to 600°C) attached to carriage and enclosure.
+As it’s flexible there’s no need to build the printer much bigger than the chamber
+
+Enclosure slit
+
+Enclosure slit
+
+Also slits can be closed with fiberglass / carbon fiber blanket allowing the build plate rods to move and keeping insulation
+
+## slide 9
+Heat Shield Mounting
+
+PEI Heat shield
+
+Integrate extruder holder with carriage to gain clearance over nozzle so shield doesn’t hit prints.
+
+
+
+Cut PEI with hole saw? Or hot knife?

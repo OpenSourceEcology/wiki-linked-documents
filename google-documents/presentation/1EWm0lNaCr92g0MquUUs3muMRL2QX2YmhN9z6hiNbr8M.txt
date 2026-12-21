@@ -1,0 +1,55 @@
+Title: Cable Chain
+Source: https://docs.google.com/presentation/d/1EWm0lNaCr92g0MquUUs3muMRL2QX2YmhN9z6hiNbr8M
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Cable_Chain
+
+Magnetic attachment to metal rod through plastic
+D3D Cable Chain 
+Mounting
+
+Bolt attachment through plastic piece
+Clamp onto rod
+Magnetic to side
+of controller
+
+[2] Start Piece
+[1] End Piece
+[44] Link
+[10] Closing Spring
+Note: quantities in brackets show number of pieces needed
+
+Download FreeCAD Chain Link file
+Take measurements with ruler
+Re-create the link natively in FreeCAD with Sketcher and Part.
+Because the object is symmetric, create one side, and then use Mirror Tool to create the other side
+
+
+
+Which Details are important?
+Original File: 239k. Final File Goal: <50k
+
+Get rid of the circle indentation and circle protrusion
+Get rid of small notch
+Get rid of the chamfer
+Make the curved part go straight up and down (won’t see it after the links are assembled).
+File Simplification
+
+Draw a Polyline in Sketcher for the shape of the Cable Chain
+FreeCAD 0.17 has curves built into Sketcher - so that is the more advanced option
+Use the Draft Path Array to link a bunch of links together along a path.
+If the Polyline remains editable, then the shape of the cable chain can be changed as needed
+You can vary the number of links used along the path array.
+Set the Align=True to have angle of cable chain follow the line.
+
+To Build the Cable Chain
+
+19k start
+Size Reduction Example
+15k without sketch
+Scaled - 12k
+Original file from Emmanouil after Convertint To Solid - 229k
+
+
+Mesh file once saved in FreeCAD - 17 k
+
+Does this mean that a solid file should also be around 17k?
+Original STL from Thingiverse- 229k

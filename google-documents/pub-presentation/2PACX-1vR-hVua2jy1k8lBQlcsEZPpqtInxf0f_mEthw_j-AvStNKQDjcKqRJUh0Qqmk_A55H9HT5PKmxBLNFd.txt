@@ -1,0 +1,132 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR-hVua2jy1k8lBQlcsEZPpqtInxf0f_mEthw_j-AvStNKQDjcKqRJUh0Qqmk_A55H9HT5PKmxBLNFd/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Sara_Bajor_Log
+
+## slide 1
+Motor
+
+Electronics Testing
+Measure time from beginning to end of entire procedure.
+
+Thermistor
+
+Thermistor
+
+MOSFET
+
+Heated Bed
+
+Fan
+
+Extruder
+Motor
+
+LCD Screen
+
+Endstop
+
+Endstop
+
+Z Probe
+
+RAMPS
+
+Heater Block
+
+Motor
+
+Motor
+
+Motor
+
+Motor
+
+Power Supply
+
+Total time for electronics testing:
+
+## slide 2
+7-inch cable 4.25min
+8-inch cable 2.75min
+9-inch cable 4.15min
+30-inch cable  4.15min
+Power cable 3.3min
+Z probe - connected to end stop plug 2min
+MOSFET signal cable .75min
+30-inch cable to heat bed 6.75min
+Heat cartridge cable 2min
+Fan wire  1min
+Z probe - 1.25min heat gun to finish wire connections
+9-inch cable to back of RAMPs shield -5min
+
+Soldering
+
+53min
+Total time so far: 68min
+
+Strip & twist ends
+
+15min
+Total time so far: 15min
+
+## slide 3
+Upload code to Arduino  3min
+Connect cord and zip tie cord to the Power supply
+Picture 1 - 8.5min
+Connect MOSFET to power with 7in cable. Connect Wire to Heated Bed.
+Picture 2 - 4.5 minutes  - MOSFET red light is on representing proper power connection
+
+Component Prepping
+
+16min
+Total time so far: 84min
+
+## slide 4
+Insert 15 jumpers on the RAMPS board
+Picture 3 - 1.75 min
+Mount the Stepper Drivers on RAMPS
+Picture 4 - 3.5 min
+Connect RAMPS shield to Arduino. .25min
+Connect arduino power wire to Power Supply - Connect second set of terminals on RAMPS to the Power Supply with 8-in cable. These supply the heat bed signal. 5min
+
+Component Prepping
+
+10.5min
+Total time so far: 94.5min
+
+## slide 5
+Connect LCD Screen and 2 thermistors to controller. Tape thermistor temporarily to Heated bed. Connect MOSFET signal wire to controller. Tape MOSFET down to plexiglas. Set temperature of heated bed to 50 using LCD screen. 8min
+Connect extruder heater block including thermistor. Heat to 210.10min
+Heat tighten extruder nozzle with socket wrench
+Run the extruder motor to test it - with M302 S0(allows cold extrusion) via Cura
+Picture 5 - LCD with extruder temp showing 210 and bed temp 60.
+Wire everything to controller.  Start with wiring all motors - 6 total - and connect to ramps.
+
+Component Testing
+
+min
+Total time so far: min
+
+## slide 6
+Draw a vertical line on shaft flat end of motors to mark position of shaft (from the top)
+Picture 6 - 6 motors connected in a line with vertical line visible 10min
+Run x, y, z motors by 100 mm, and verify that they move properly by observing the shaft ends.
+Once all motors run successfully - reset and move shafts back so the lines are vertical. Move each motor a controlled amount - by 10 mm of distance. min
+Picture 7 - 5 motor shafts moved by 10 mm of distance + 6th motor shaft also moved by ? amount
+
+Motor/RAMPS Testing
+
+min
+Total time so far: min
+
+## slide 7
+Connect the 2 endstops + probe. Put a metal object by the z probe to trigger it, and press down on the 2 endstop levers to trigger them. min
+Picture 9 - RAMPS controller with all the 16 components connected, everything turned on via LCD,  and all indicator lights showing on components
+Heat bed + extruder heater are turned on to 60 and 210. Caution when hot.
+3 probes are triggered
+Extruder fan is running
+
+Component Testing
+
+min
+Total time so far: min

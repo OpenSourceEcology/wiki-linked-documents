@@ -1,0 +1,163 @@
+Title: Interior walls
+Source: https://docs.google.com/presentation/d/1IlFKPJ7JPKsOfZ9Vtd_5CefZa9wA-v_vj4iuQ2Lbdd0
+Linked from: https://wiki.opensourceecology.org/wiki/MicroHouse_Interior_Walls
+
+Framed Wall Panels
+Universal panel system and interface with masonry for interior and exterior surfaces
+
+
+Link to Sweet Home 3D File
+
+Wall Requirement and Implementation
+Interface requirement indicates that wall panels can be used as exterior walls if insulation is included, and that they can be integrated with windows and doors if they are thickened. As such, they are closely allied with the window and wall unit, and are in fact a variation of the window and wall unit
+These also integrate as in-set bookshelves and window seats
+Flat interface allows for ready addition of modules to the house. Exterior walls are also flat for ready additions to the house
+For radical modularity, integrate shelf module with fold-down desk module
+Numbers to the right indicate all the different wall sections
+1 - bookshelf wall module
+2 - interior door
+3 - slant 1
+4 - slant 2
+5 - slant 3
+5’ - slant 3’
+6 - stem wall
+7 - mid-stem wall
+8 - window/bookshelf
+2
+1
+3
+4
+5
+6
+7
+double bookshelf
+bookshelf
+soundproof board (1) or (2) + linoleum brick
+
+Parallel Development Strategy of Sketchup Modules
+Meta: to design a house collaboratively, OSE needs to parallel the effort of a number of contributors. A central deliverable of collaborative is 3D design in Sketchup - a widely accessible tool. However, we cannot assume that the contributors understand architecture design, therefore, we must spell out the requirements explicitly such that an individual who possesses only Sketchup skills can produce meaningful design. 
+The critical feature in this process is a set of detailed requirements for the construction system based on whole systems design that optimizes for a Construction Set approach. The detailed requirements have modularity built into them. The Sketchup draftsperson is not required to understand the rationale of the modularity Requirements if the Requirements are well-defined. In the absence of well-defined requirements, understanding of modularity and systems design is essential. For scalability to non-specialist draftspeople, it is essential that the requirements are made explicit.
+Once Requirements are defined, Sketchup CAD can be produced. With the availability of Sketchup CAD, a number of further collaborative design steps can be taken. These include: (1) making step-by-step instructions; (2) labeling parts and making exploded part diagrams; (3) producing screencasts for explaining the design and animated assembly via layers; (4) adding these parts to our MicroHouse library to begin a construction set; (5) producing scale physical models via digital fabrication and lifesize part prototypes.
+This process starts with Test-Driven Contract-First Requirements (see Extreme Manufacturing).
+
+Meta: Main interfaces include:
+Below: floor, foundation -> screw-in for brick, ramset/drill for concrete
+Sides - adjacent panels, masonry. Screws, prior to closure of panel.
+Top - Roof, ceiling, more carpentry panels. Screw-in from below prior to panel closure
+Seams: to the side or top - shimsseam tape + paint for smooth joints, or 3” trim; when laying brick walls, involve a smooth edge (simple 2x6 will do as straight edge at points where wall meets
+Functions include:
+Wall - Interior or exterior
+Interior shelf or bookshelf
+Roof
+Ceiling
+Door - interior or exterior
+Sealing - for sound, water, 
+Scalability includes:
+Thickness by stacking 6” wide sections horizontally
+Vertically - stacking sections 
+Modifying width and height -4’x8’ is standard, but any other sizes can be used; for complete modularity, design for 4’x8’ sections
+Space design should be +1.5” to assure fit
+Functional sheathing options:
+Roofing metal
+Linoleum bathroom wall
+Soundboard for thin walls
+Painted exterior/interior; joint tape for smoothing edges + paint
+
+Design Principles for Interior and Exterior Walls:
+Interfaces, Functions, Material Requirements
+Internal Fill of Panels:
+Fiberglass insulation
+Empty
+Hammer Milled biomass + borax or blown cellulose
+
+Meta: Material Requirements
+Construction technique uses only
+2x6 lumber 
+⅜” plywood
+½” soundboard
+3” screws
+8” screws
+Double paint for bathroom soundboard panel
+
+Principles for Making Joints:
+Test Driven Interface Requirement - must address:
+Floor mounting
+Effective ‘Bond Beam’ at height - made from panels above if joints do not align
+4” trim for ceiling to hide any gaps
+Interface to successive panels
+Mounting to side walls - use straight edge when building the wall
+Closing of Spaces to side walls - trim if needed
+Closing of Spaces to ceiling - both flat and slanted 
+
+Wall Thickness Variation Concept
+Thickness of wall module can be varied:
+Single thickness wall - edge-on, 6” wide
+Fill in shelves
+double + spaced thickness wall - plywood on edge - 15” wide
+View from Top of vertical side
+plywood
+plywood
+Vertical Side
+
+1
+7’ high
+4’ wide
+bookshelf module
+7’ high
+Conference Room Side
+1’ spacing
+Utility Room
+Side
+7’ high
+4’ wide
+1.5’ spacing
+2.5’ spacing
+2 Shelf Units Back to Back,
+2 side-to-side
+
+Back to Back
+Shelf Module Concept
+2 types: 1 is for standard rooms, another is sound-insulating board
+
+
+7’ high (note: ends up 1” below bond beam as floor is 1” down)
+4’ wide
+24” space
+Shelf Modules 2:
+2
+1
+2
+1
+12” space
+12” space
+13” space
+12” space
+29” high for desk space; 12” platform unfolds at hinges
+4’ wide
+12” space
+12” space
+12” space
+13” space
+12” space
+12” space
+2
+Sound board on back
+2
+
+Wall and Interior Door Modules
+1
+2
+Sound board on faces of framed modules
+Use interior doors
+Use 2x6 lumber
+Module is 4’ wide for convenience
+2 module types: door or wall
+Total 12’ wide for 3 modules - width of addition is 15’ - so 3 feet can be infill module
+Should pre-frame a 34” module - so there is 2” roof for error, and rest can be sheathed.
+Joints should be tight - build panels around stock 4x8 soundboard panelsfor squareness.
+1
+1
+2
+2
+2
+2

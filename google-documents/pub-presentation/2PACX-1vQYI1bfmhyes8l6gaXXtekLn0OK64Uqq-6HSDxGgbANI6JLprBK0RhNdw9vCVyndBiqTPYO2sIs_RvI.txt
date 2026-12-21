@@ -1,0 +1,147 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQYI1bfmhyes8l6gaXXtekLn0OK64Uqq-6HSDxGgbANI6JLprBK0RhNdw9vCVyndBiqTPYO2sIs_RvI/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Village_Infrastructure_and_Swarm_Builds
+
+## slide 1
+Scalable Steel Structure
+Design Requirements
+See Reference Doc
+
+1. A structure made of rebar-based trusses
+2. Trusses are designed for extensive and intensive scalability.
+a. Up to multistory buildings and skyscrapers.
+b. Vertical expansion is practical
+c. Welded joints are acceptable, designed for easy removal (no hard to reach welds)
+3. Skeletal structure lends itself to any type of skin.
+4. When engineered, can be used for 60’ buildings
+5. Structure serves as its own scaffolding via various means
+6. Structure lends itself to building platforms that free-float on the ground on blocks
+7. Columns can be bolted to concrete bases
+8. With 2 solid posts available, a single person can walk a truss up the structure
+9. Interface design allows for building right on top of the roof structure to allow additional floors
+10. Base module is 12”x12”, sufficient for joists, beams, columns
+a. Base is single rebar, ½”  - with single edge or double edge - - double edge being easy to fabricate manually due to 4 self-contained trusses
+
+g
+
+End View
+Single edge
+
+End View
+Double Edge
+
+## slide 2
+Basic Structure
+Design Requirements
+
+1. Vertical columns can be attached to concrete via angles on base
+a. Titen HD ¾” pullout - only up to 6-7000 lb per
+b. Column design pullout with 8 bolts - 50k lb
+2. Double edge truss weight - 13.4 lb * 14 = 190 lb. Rebar $140.
+a. Single Edge Truss weight - 13.4 lb *10=134 lb. Rebar $100.
+3. Double edge design - has 3 square inches of steel per column
+a. Compressive force of 75,000 lb per column  (2.6 sq in of rebar) at 2 safety factor
+i. Nominal 3x4 bay (each bay 20x20 feet)  - 20 columns
+ii. 3M lb total weight bearing capacity
+b. 1 bay - 300 klb weight bearing capacity on columns
+i. For CEB walls (4x8’ wall section = 4000 lb) - 1 bay is 20 wall sections of 1’ thick CEB  total 80,000 lb of block
+ii. Yes, easily supports a tractor per bay - 8000 lb tractor
+iii. 3” concrete slab - 15,000 lb. About 4000 lb/yd.
+1. 3.7 yards per bay
+iv. Trusses on 2’ centers - need 11 - 2000 lb
+4. Cost: 60x80 structure, 10’ tall, 20’ centers. About
+[57 Trusses] - [31] 20’ trusses + [20] 10’ trusses - 41 Double Edge  trusses total equivalent - $140/truss Total: $5740 for frame.  Add a column for the joist-support side- 16 + Double Edge columns $2240.
+[132 Trusses] more single edge: For stackable floor - use 2’ on center trusses. - 11 per bay, 132 more total. 11,000 lb capacity per bay for ¼” flex.
+Total $13,200 for roof trusses, and $5740 for columns.Total $21180 rebar for one flat structure. (14*57 + 10*132)*$10/rebar. 2110 sticks of rebar.
+IF we used 2x lumber for floor - 80 lb per 20’. Weight of wood floor - 1735 lb per bay.  53 8 footers @$25 each. $1330 for floor per bay.
+Total $16k per wood floor
+Feasibility: 189 trusses needed. Weld time: 189 hours for ‘joist’, 189 hour for ‘truss’. 380 hours - 12 people welding means 32 hours of work. 24 people welding means 16 hours of work. 380*50=$19K if welded at $50/hr.
+
+g
+
+Front view
+
+3”
+
+12”
+
+Top view
+Option 1
+
+Top view
+Option 2
+
+Top view
+Option 2
+
+End View
+Double Edge Version
+(4 trusses welded)
+
+End View
+Single edge
+
+## slide 3
+Multi Floor Considerations
+
+g
+
+11,000 total capacity per bay roof (standard truss)
+1. 1750 lb wood floor - ferrocement panels would be useful here. More labor, until open source ferrocement panels are developed.
+2. CEB walls - only ground floor allowed (80,000 lb)
+3. 4 walls - 20 standard SEH modules, <150 lb - 3000 lb
+4. 6000 lb live load allowed. No heavy machines above ground floor.
+
+Structure per floor:
+$37k for 5000 sf.
+Each floor is has load bearing roof that becomes floor of next level.
+
+12” per 50’ slope
+
+1. $37k structure cost per floor: $21k per story in rebar cost + $16k wood floor.
+a. Each roof section will be similar to the wood floor, with only ⅓ the lumber, and steel at $1.5/sf - for a total of $12.5k for any roof. This is where it makes sense to go flat with landfill liner + gravel
+b. Flat roof -
+2. Single bay has 300k lb weight bearing capacity for 4 columns
+3. Limit is the 11,000 lb per bay - based on truss span.
+a. Should be able to do 13 stories based on another 2x safety factor, for 4x safety factor design.
+4. Roof slope options:
+a. Make it a separate structure
+b. Roofless roof concept
+c. Do not raise the planks: allow only for raising of roof, not floor, when adding floors.
+d. Attachment easy with screws, but a whole roof job is a bit of work
+e. How about water barrier + gravel?
+
+## slide 4
+Flat Roof - Detail
+
+g
+
+1. 40x100 is easy to get, 6 mil $350. $250
+a. 50x100 is also obtainable, more expensive though
+b. To go up  -  we just remove gravel and keep building.
+2. Otherwise, there is landfill liner - 73 cents/sf
+a. Patio block is 25 cents per brick - $125 for the edge
+b. Otherwise, full roof of brick would be - 4.5 lb per block or 4.6 block/sf = 21 lb/sf. (Our bearing capacity is 55 psf)  For every bay, this is 8.4k lb. This is well within the 22k lb per bay capacity at 2x safety factor, allowing 4’ of snow cover (5lb/ft) on top.
+
+Ballast block only on edge
+
+Termination bar that extends above roof line to hold ballast block
+
+Slits in termination bar for drainage
+
+Whole interior is filled with gravel
+
+## slide 5
+Reinforced Structure Floor + Structural Considerations
+
+1. Ferrocement is a good option - steel + Cement
+2. L/180 deflection is standard - 1.3” for 20’
+3. We had 0.25”. So we can safely say 2x the load bearing capacity is within this, by a margin or safety of another 2x.
+4. Thus, 22,000 load is allowed on our floor: 55 PSF total loads. For 50 psf, that is 10’ of snow load.
+a. This is quite good.
+5. With 22,000 lb, and Multi Story Considerations - we have a 17,000 lb acceptable live load per bay. Enough to build heavy machines above ground level.
+6. The 22,000 lb is conservative, as it assumes limit is set by deflection (middle of bay). When loads are closer to columns, load capacity is greater.
+
+g
+
+1. Narrative:

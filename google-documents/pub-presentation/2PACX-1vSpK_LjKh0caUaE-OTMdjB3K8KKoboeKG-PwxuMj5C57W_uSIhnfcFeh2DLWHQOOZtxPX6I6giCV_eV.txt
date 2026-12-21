@@ -1,0 +1,78 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSpK_LjKh0caUaE-OTMdjB3K8KKoboeKG-PwxuMj5C57W_uSIhnfcFeh2DLWHQOOZtxPX6I6giCV_eV/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Scalability
+
+## slide 1
+2-Sided Drive
+
+Issues to Address:
+1. What is the advantage of using 2-sided drive on the Universal Axis?
+Each 425 oz in motor with 15 mm GT2 belt has 100 lb drive at the ¼” radius of a ½” GT2 drive pulley
+100 lb is more than rating of belt (50 lb max)
+Get data here.
+Steel belted belts appear to be even higher performance (tension) than the plastic-belted belts
+Does drive on the second side increase the load capacity of a single circular belt?
+Considerations
+1. Double sided drive does not appear as a significant improvement IF belt is the limiting factor. Would want to use 2 belts. But also -  IF belt slipping is the limiting factor - then double sided drive is a solution. Does belt slip occur before tension limit? Likely not for homogenous material, possibly if there is fiber reinforcement.
+
+Drive Side 1
+
+Drive Side 2
+
+Slightly less force, but significant (50% or more)  or not?
+
+## slide 2
+4 Ways to Scale a 3D Printer Heated Bed
+
+Issues to Address:
+1. heavy build surface - both weight of heated bed and the print (say a 50 lb print). Stepper motors with belts have only so much lift power
+2. Ability to use a heated build chamber
+3. Simplicity, cost, minimum part count must be considered
+6 Solutions:
+1. Use larger stepper motors - such as Nema 23, with 1” rods
+a. Advantages: simplest design, no new design considerations
+b. Disadvantages: more cost than Nema 17
+2. Use geardown on Nema 17
+a. Advantages: low cost, decent force scalability (3-5 times)
+b. Disadvantages: more complexity, gets away from the basic Universal Axis
+3. Use more motors, such as going from 2 to 4 Z motors
+a. Advantages: simplicity of design (extensive scalability)
+b. Disadvantages: higher part count, limited scalability
+4. Gantry moves in z direction
+a. Advantages: unlimited weight holding ability (platform doesn’t move)
+b. Disadvantages: completely different design of Z motion; does not allow simple heated enclosure design
+5. Use screws instead of belts:
+a. Advantages: large weight holding capacity
+b. Disadvantages: completely different axis design paradigm, no longer the standard Universal Axis.
+6. Use counterweight:
+a. Advantages: simple, low cost
+b. Disadvantages: adds some complexity to design
+
+## slide 3
+Geardown Concept
+
+Notes:
+1. GT2 belt to retain accuracy and no backlash
+Can be printed
+2. Planetary reducer is possible, but may have too much backlash
+Rubber planetary geardown may be a 0-backlash solution
+
+motor
+
+New Motor Piece
+
+Geardown 3D Printed Belt or COTS
+
+Original Pulley
+
+Geardown
+Pulley 3:1
+D=1.5”
+
+½“ pulley
+
+Idler pulley
+
+FRONT VIEW
+
+SIDE VIEW

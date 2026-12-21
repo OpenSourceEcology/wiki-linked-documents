@@ -1,0 +1,678 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSj2QRIcmJDnAz3DvoOg3AILdrfiDrgY6ywEvZcEY55Wvn1bgaei1obAcIrDFdsJf2MMAW7e371glr0/pub
+Linked from: https://wiki.opensourceecology.org/wiki/FreeCAD_BOM_Generator; https://wiki.opensourceecology.org/wiki/Lumber_Cut_List_Calculator; https://wiki.opensourceecology.org/wiki/Scaling_Objects_in_Blender; https://wiki.opensourceecology.org/wiki/Seed_Home_v2_3D_CAD
+
+## slide 1
+Exterior Trim - Cut List Calculator
+Note: This is automated lumber list generation based on required lumber cuts.
+Note: lots of waste due to long lengths
+
+## slide 2
+2x12s - Cut List Calculator
+
+Nesting
+Cut List Calculator - gets you a cut list based on available stock, using as many different stock pieces as needed, and as many different resulting lengths as needed. Result is simple:
+
+2x6 Board Count:
+1. 10x 96" (8')
+2. 37x 104.625" (standard 9' stud)
+
+Gold right here:
+
+14inch2x6: 102
+
+2x6x39inch: 14
+
+2x6x11-7/8inch: 16
+
+2x6x38.5: 12
+
+2x6x42inch: 12
+
+2x6x93.375inch: 8
+
+2x6x12.875inch: 5
+
+2x6x90.375inch: 5
+
+2x6x64inch: 2
+
+2x6x74.5inch: 1
+
+## slide 3
+2x4 cutlist
+Cut List Calculator - gets you a cut list based on available stock, using as many different stock pieces as needed, and as many different resulting lengths as needed.
+
+Gold right here:
+
+## slide 4
+Final Count:
+1. Roof
+2. Ceiling
+3. [2] Top Plate (post-correction)
+4. [4] large windows, 8’
+5. Doubledoor
+6. Doubledoor placeholder
+7. [19] walls, 8’
+8. [2] medium windows, 9’
+9. [2] singledoors, 9’
+10. [17] walls, 9’
+
+BOM:
+
+1. 14inch2x6: 102
+2. half2x6: 88
+3. precut2x6x9: 80
+4. 8foot2x6precutstud: 76
+5. r19fiberglass93inch: 57
+6. r19fiberglass105inch: 51
+7. interiorpanel4x8: 44
+8. 2x12x16: 40
+9. exteriorplywood: 36
+10. 2x6x95-3/8inch: 32
+11. rigidinsulation: 28
+12. 10foothousewrap62inches: 27
+13. 4x8x3/4osb: 26
+14. r2115inchby12inchinsulation: 24
+15. 9footbatten: 23
+16. 8footbatten: 23
+17. 4inchsawp96inch: 23
+18. sillgasket9foot: 23
+19. 4inchsawp108inch: 21
+20. 2x12x10: 20
+21. zflashing4foot: 19
+22. sillgasket95625inch: 19
+23. zflashing48inch: 19
+24. r2115inchby39inchinsulation: 18
+25. 2x4x12inch: 18
+
+Gold right here:
+
+26. 2x6x11-7/8inch: 16
+27. 8footby6inchexteriorplywood: 16
+28. flashingcorner: 16
+29. 2x6x39inch: 14
+30. 1x4exteriortrim43inch: 14
+31. 2x6x385: 12
+32. windowmolding42inch: 12
+33. 2x6x42inch: 12
+34. 1x4exteriortrim60inch: 12
+35. 4inchsawp50inch: 12
+36. 1x4interiortrim42inch: 12
+37. 1x4interiortrim44inch: 12
+38. windowmolding36inch: 12
+39. 4x8osbhalfsheet: 8
+40. rigidinsulationhalfsheet: 8
+41. dripcap37inch: 8
+42. 3footby115inchexteriorplywood: 8
+43. 2x6x93375inch: 8
+44. 2x10x4footheader: 8
+45. 1x4exteriortrim36inch: 6
+46. 3footby425inchexteriorplywood: 6
+47. 2x12x805header: 6
+48. 6inchsawp44inch: 6
+49. 4inchsawp44inch: 6
+50. 2x4x325inch: 6
+
+51. r19fiberglass93375inch: 5
+51. 2x6x12875inch: 5
+52. 2x6x90375inch: 5
+53. 2x6x10: 4
+54. largewindow: 4
+55. 2x12z16: 4
+56. 2x12x12: 4
+57. sillgasket8foot: 4
+58. 2x6x8: 4
+59. 2x4x145inch: 4
+60. 2x4x1425inch: 4
+61. 1x4exteriortrim845inch: 4
+62. 4inchsawp82inch: 4
+63. singleexteriordoor: 2
+64. 2x6x16: 2
+65. zflashing96inch: 2
+66. 2x6x12: 2
+67. 1x4exteriortrim81inch: 2
+68. 2x4x45inch: 2
+69. 12inchby8footexteriorply: 2
+70. 4inchsawp107625inch: 2
+71. interiorpanel12inchby685inch: 2
+72. 1x4interiortrim81inch: 2
+73. 2x6x64inch: 2
+74. 4x8exteriorplywood: 2
+75. mediumwindow: 2
+76. interiorpanel11625inchby4feet: 2
+77. 1x6x82inch: 2
+78. housewraptape39inch: 2
+79. 4inchsawp46inch: 2
+80. 6inchsawp46inch: 2
+81. interiorpanel8footx27inch: 1
+82. epdm: 1
+83. 4x8osb3/4sheet: 1
+84. doubledoor: 1
+85. 2x6x745inch: 1
+86. 1x4exteriortrim79inch: 1
+87. 145inchby6footexteriorply: 1
+88. 1x4interiortrim79inch: 1
+89. r19fiberglass96inch: 1
+90. 10foothousewrap110inch: 1
+
+Special Orders
+
+## slide 5
+Distance to Ceiling for Interior Walls
+
+First floor: 9’ + sill plate + top plate
+
+2nd floor: 8’
++ top plate
+
+9’3”
+
+8’1-½”
+
+If we use a full 9’ stud, we end up at 9’3” - likely too tall because that is exactly the space we have. Using a precut stud is 3” within the top.
+
+If we use a full 8’ stud, we end up at 8’3” - too tall. Using a precut stud gets us to 1.5” within the top. Good.
+
+## slide 6
+BOM Summation Spreadsheet
+
+Interior Walls - 2x4s:
+1. Top Floor - 8’ 2x4s
+a. 5.5+7.5+2+3+15+9.5+5+12
+b. Total about 60’ - 2nd floor
+c. 15 panels - 75 sticks
+i. ⅘ are precut - 60
+ii. ⅕ not precut - 15
+2. First floor:
+a. 24’ of wall, 9’ - 6 panels - 30 sticks
+i. 24 precut 9’
+ii. 6 not precut 8’
+3. Assume modular panel construction, so 2x4s 16” on center
+4. 5 sticks of lumber per panel
+5. Note  that second floor is 13.5” shorter than first, which is 9’, and first floor also has a sill plate, which second floor does not.
+
+First floor: 9’ + sill plate + top plate
+
+2nd floor: 8’
++ top plate
+
+9’3”
+
+8’1-½”
+
+## slide 7
+BOM Summation Spreadsheet
+
+Gold right here:
+
+Note: FreeCAD file takes 63 seconds to open.
+Debugging:
+1. 2x6x38.5 2 - appears as 2x6x385
+2. 2x6x93.375inch - also
+3. 2x12x80.5 - also
+4. 2x4x3.25
+5. 2x6x12.875
+6. 2x6x90.375
+7. 2x6x74.5inch
+8. 14.5inchby6footexteriorply
+9. 2x12z16: 4
+10. 2x4x145
+11. 2x2x1425
+12. 4x8osb3/4sheet vs 4x8x3/4osb: 27
+
+Insulation names:
+
+r2115inchby12inchinsulation: 24
+r2115inchby39inchinsulation: 18
+r19fiberglass93inch: 57
+r19fiberglass105inch: 51
+r19fiberglass93375inch: 5
+r19fiberglass96inch: 1
+
+More:
+
+4inchsawp107625inch: 2
+sillgasket95625inch: 19
+
+Missed sill gasket on top floor.
+
+Zflashing4foot vs zflashing48inch. Only 19?
+
+## slide 8
+Redundancy Removal from Windows and Doors
+
+Get rid of one on each side. Space should be ok as there is exterior sheathing for buckling.
+Extend header. 2 jack studs, remove king stud.
+
+## slide 9
+Double Door Placeholder
+
+39”
+Fixed to 14.25 spacing between studs
+
+## slide 10
+Medium Window
+
+39”
+
+38.5”
+
+Can we redesign to make them the same?
+
+Nothing supports edge of ply
+
+## slide 11
+Addition of Door
+
+Expected results:
+
+14inch2x6: 78
+precut2x6x9: 54
+r19fiberglass105inch: 39
+half2x6: 28
+exteriorplywood: 13
+interiorsheething: 13
+9footpanel: 13
+2x6x95-3/8inch: 4
+2x4x12inch: 3
+1x4trim845inch: 2
+2x10header45inch: 2
+8footby6inchexteriorplywood: 2
+2x6x11-7/8inch: 2
+3footby115inchexteriorplywood: 1
+foundation: 1
+2x6x39inch: 1
+1x4trim43inch: 1
+1x6x82inch: 1
+
+## slide 12
+Door - Example Process of Producing a FreeCAD Technical Part for BOM Purposes
+
+2 panels - one on first to garage, and one to patio
+From sweetHome3d, must scale by 10x but it turns out to be memory-inefficient in FreeCAD, as FreeCAD does not scale STL files directly
+Export OBJ
+Import to FreeCAD
+Converting from mesh to shape in Part workbench
+Clone parts in Mesh Workbench. Do not erase the mesh or shape objects in the Part Tree
+Scale by changing the scale 10x in the Draft Workbench
+Only then you can erase the meshes and shapes, leaving the final clones.
+In Part Workbench, do a Union (boolean operation)
+Then clone again in Draft - and you have a single shape for the door.
+Notes: original OBJ was 200k. Final scaled FreeCAD shape was 1MB.
+Does it increase memory upon scaling or converting to shape?
+Memory considerations:
+OBJ export saved as FreeCAD is only 37k!
+Goes up to 1.1M for shape
+Goes up to 1.8M for clones
+Scaled clone version does not change memory size.
+Erasing meshes and shapes, leaving only clones, goes down to 850k
+For which reason, we must use Blender to scale the file.
+Note that OBJ from SweetHome was natively 212k. Once saves as FreeCAD, went down to 37k.
+Note that scaled and original Blender STLs have same memory. OBJs orig and scaled are slightly higher (130k vs 170k)
+
+## slide 13
+Scaling in FreeCAD and Blender
+
+There can be 2 approaches: for detail files in mesh format, such as door details - there is no compelling reason to convert them to FreeCAD shapes.
+Do not convert to shape - the mesh file is lower in memory.
+Ex. window frame - 27k as shape, 3.7k as mesh for identical FreeCAD files.
+It is useful to scale and convert in general. Scaling is done better in Blender for meshes, and FreeCAD for shapes
+Use FreeCAD to convert OBJ from SweetHome3D, and scale at the end.
+Use Blender to convert complex geometries that are not to be converted to shapes
+In FreeCAD, convert mesh to shape in Part workbench
+
+## slide 14
+Material count
+
+up
+
+Living/Dining
+
+Bath
+
+Vent
+
+5A
+
+5B
+
+DW Vent 2nd fl
+
+Kitchen
+
+DW
+
+W/D
+
+Ref
+
+2
+
+3
+
+4
+
+5
+
+6c
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12c
+
+16
+
+15
+
+14
+
+13
+
+1c
+
+22
+
+21
+
+20
+
+19
+
+18
+
+17c
+
+Split air unit panel
+
+Garage Door
+
+Power Breaker panel, connection to Utility Channel. Outlet.
+
+Power Meter
+Connection to Fat Pipe
+
+Battery Connection to Roof PV, inverter, charger
+
+Dryer
+Vent
+
+Kitchen
+Vent
+
+Medium Window .
+
+Double Door .
+
+Corner Panel
+
+Hidden double door
+
+46 panels
+Start by Summing Materials of wall panels
+13 of the regular wall panels (black)
+
+## slide 15
+Process Scalability - 200 panels - 4000 SF House Equivalent
+
+1. 3600 parts - 200 of the 9’ wall panels
+a. 8.3 MB, No problem. BOM macro takes about 10 seconds.
+b. Download to benchmark
+c. Takes maybe 1 minute or so to open file on Ryzen 3600.
+d. FreeCAD forum thread
+
+14inch2x6: 1200
+precut2x6x9: 800
+r19fiberglass105inch: 600
+half2x6: 400
+interiorsheething: 200
+exteriorplywood: 200
+9footwallpanel: 200
+
+## slide 16
+Process Scalability
+
+1. 1800 parts - 100 of the 9’ wall panels
+a. 4.3 MB, No problem. BOM macro takes about 10 seconds.
+b. Download to benchmark yourself.
+c. Artifacts - half the panels are hidden, so make them appear in tree view.
+d. How about visualization?
+i. Not much problem.
+ii. But there are errors in parts - red exclamations
+
+14inch2x6: 600
+precut2x6x9: 400
+r19fiberglass105inch: 300
+half2x6: 200
+9footwallpanel: 100
+interiorsheething: 100
+exteriorplywood: 100
+
+## slide 17
+Automated BOM Generation in FreeCAD
+
+We are using modular design - such that the overall build can be broken down effectively into smaller, well-defined parts
+Each part has a very granular and well-defined part list - which is embodied in the Part Tree of a FreeCAD document.
+Modules can be assembled rapidly as building bloicks in FreeCAD
+Parts list are extracted by parsing the part tree - which includes a granular breakdown of all parts and is thus the ultimate key to successful BOM generation
+Thus, the problem statement revolves around clear definition of parts of each module that appears in the part tree - and around the ability to parse this information automatically to sum the number of parts in the part tree.
+This follows a simple principle: part organization is what allows for effective, automated BOM generation. It is not about some magical AI feature of software - it’s about the simple due diligence of part accounting. This does start with a full CAD model - one that has all the parts itemized.
+Cheating in this process is acceptable for BOM generation, but not so much for detailed build procedures. For example, one could avoid individual screws and nails, but could insert one object into a module named, eg., ‘’52-stardrivescrews’’. This will extract a correct number of screws (52), and it can be summed properly with other screw quantities. This will, however, not allow the for an animation showing how these screws go in during the build.
+We are aiming for full animations, so the final detail is needed.
+
+## slide 18
+Generating BOM 1
+
+1. Expand all modules to make parts visible.
+2. Select All
+3. Execute BOM macro.
+4. Double click on resulting BOM spreadsheet.
+
+## slide 19
+Generating BOM 2
+
+1. Go to Spreadsheet workbench.
+2. Click on Export CSV
+3. Open CSV, copy and paste all the parts into a  word counter
+4. Check out resulting file - 13panels.csv and replicate this exercise to obtain the identical CSV file from a single 9’ wall panel file. Hint: make sure all the modules are expanded in the tree view, and that you select all.
+5. Result after word count:
+
+14inch2x6: 78
+precut2x6x9: 52
+r19fiberglass105inch: 39
+half2x6: 26
+9footwallpanel: 13
+interiorsheething: 13
+exteriorplywood: 13
+
+## slide 20
+Multiplying Panels
+
+Copy with dependencies. Click yes.
+
+Panel is selected
+
+Paste into document (9footwallpanel).
+Do not copy into module folder, as all panels should be in top level in the part tree.
+
+Final collapsed part tree with superposed panels:
+
+## slide 21
+Final Correct Mater Panel
+
+Module is Numbered - facilitates part count later
+
+Each part is numbered
+
+Each name is a single word
+
+Parts of which there is only 1 instance are also numbered. This also helps final count.
+
+## slide 22
+12 Panel Part Count
+
+Copy with dependencies. Click yes.
+It is easy to copy. But don’t copy iside the old folder.
+Multiple copies are made readily with Ctrl-V
+12 Panels
+Outcome
+Simplified:
+
+14inch2x6: 72
+precut2x6x9: 48
+r19fiberglass105inch: 36
+half2x6: 24
+9footwallpanel: 12
+1: 5
+2: 5
+025: 4
+013: 4
+022: 4
+023: 4
+021: 4
+011: 4
+009: 4
+014: 4
+016: 4
+015: 4
+012: 4
+024: 4
+020: 4
+019: 4
+017: 4
+018: 4
+010: 4
+026: 4
+3: 3
+008: 3
+007: 3
+027: 3
+028: 3
+029: 3
+030: 3
+031: 3
+032: 3
+033: 3
+034: 3
+035: 3
+036: 3
+037: 3
+038: 3
+039: 3
+4: 2
+005: 2
+006: 2
+040: 2
+041: 2
+042: 2
+043: 2
+044: 2
+045: 2
+046: 2
+047: 2
+048: 2
+049: 2
+050: 2
+051: 2
+052: 2
+5: 1
+6: 1
+exteriorplywood: 1
+003: 1
+exteriorplywood004: 1
+055: 1
+exteriorplywood002: 1
+interiorsheething002: 1
+interiorsheething003: 1
+exteriorplywood003: 1
+interiorsheething: 1
+004: 1
+interiorsheething004: 1
+exteriorplywood005: 1
+interiorsheething005: 1
+exteriorplywood006: 1
+interiorsheething006: 1
+exteriorplywood007: 1
+interiorsheething007: 1
+exteriorplywood008: 1
+053: 1
+054: 1
+interiorsheething008: 1
+exteriorplywood009: 1
+056: 1
+057: 1
+058: 1
+059: 1
+060: 1
+interiorsheething009: 1
+exteriorplywood010: 1
+061: 1
+062: 1
+063: 1
+064: 1
+065: 1
+066: 1
+interiorsheething010: 1
+exteriorplywood012: 1
+073: 1
+exteriorplywood011: 1
+067: 1
+068: 1
+069: 1
+070: 1
+071: 1
+072: 1
+interiorsheething011: 1
+074: 1
+075: 1
+076: 1
+077: 1
+078: 1
+interiorsheething012: 1
+
+14inch2x6: 78
+precut2x6x9: 52
+r19fiberglass105inch: 39
+half2x6: 26
+exteriorplywood: 13
+9footwallpanel: 13
+interiorsheething: 13
+
+## slide 23
+Design With Insulation and Sheeting - Count
+
+File download - use the version from  18:43, 2 January 2021
+Run the protocol. Use word as opposed to phrase counter:
+Word frequency works better, as opposed to phrase frequency, as more phrases may be created unintentionally during counting
+For word frequency - use a single word identifier, such as precut2x6x9
+Result: comes out to 17 parts, plus trivial numbers, to be deleted:
+
+14inch2x6: 6
+1: 4
+2: 4
+precut2x6x9: 4
+3: 3
+r19fiberglass105inch: 3
+4: 2
+half2x6: 2
+5: 1
+6: 1
+exteriorplywood: 1
+interiorsheething: 1
+
+## slide 24
+Part Tree Details
+
+If you delete and undo in part tree - the deleted part ends up at the end of the part tree
+This is a way to organize parts in the sequence that you like
+Note that precut2x6x9 appears twice. Normally FreeCAD doesn’t allow 2 identical names. Is this a bug?
+Note that 14inch2x6, if I try to name nother one, it changes the name to 14inxh2x007 automatically.
+Convention - use name with number if a part appears more than once per module.

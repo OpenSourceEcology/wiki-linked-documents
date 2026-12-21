@@ -1,0 +1,317 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS1KtE7aUQg63wf3qcxkUf0IKj5MDXgSXoP6hZCEhD-eaPpthkfi7JikytX7X_vZeCxoaC-ft11pKy2/pub
+Linked from: https://wiki.opensourceecology.org/wiki/2"_Universal_Axis
+
+## slide 1
+Swarm Design of 2” Universal Axis
+
+Based on the Universal Axis
+Main features:
+2” steel cold rolled rods - 40’ feet total
+Belt - scaled to 3x 15 mm belts (per each axis)
+Pulleys - 8mm x 15mm
+Carriage - houses bushings
+Motor Piece - 3x7x3
+Have nut catchers
+Internal nut catchers in Carriage and motor piece
+Idler  bearing
+Idler shafts
+Stepper mounting bolts
+15 mm Pulley x3
+2” Rods
+Endstops  - limit switches?
+Belt Pegs
+Standard ½” bolts - clamping
+Counter
+NEMA 23 Motor - actual purchase
+Motor shaft Couplers - 8-10 mm
+
+2 inches
+
+NEMA 23 Stepper motor
+
+15mm GT2 Belt
+
+Carriage
+
+Belt pegs.
+
+[notes]
+Sizing motors -
+
+## slide 2
+D3D CNC Torch Table
+
+Y2 axis
+
+Design Concept = Modularity
+Applicable to Torch Table, Large Printer, CNC Router, CNC Mill
+
+Use the Universal Frame System
+Use the Universal Axis - with 2” shafts for Heavy Duty CNC Mill
+Use the Universal Controller
+
++
+
++
+
+## slide 3
+Design Concept - Requirements
+
+Requirements:
+1. 2” rod holes
+2. Rods are 40’/12 = 3’4
+3. 2.25” bushing hole length for carriage piece
+4. Carriage - Holes for transverse attachment of X axis to Y axis in the overall system
+5. Accepts 3 15 mm GT2 belts
+6. Nema 23 motor bolt pattern with 4 holes
+7. Pulley shaft must be 8 mm
+8. 2 minimum bolt holes for attaching motor piece and idler piece to frame
+9. Use ½” bolts
+10. Use 4 bolts to attach idler piece and motor piece to frame
+11. Use 4 nut catchers per piece
+12. Second bearing support for pulley shaft
+12.1. Top side of motor clam shell must hold a bearing
+13. 7.25” height max constrained by 3D printer bed
+14. 3 pulleys are mounted on a pulley shaft direct coupled
+15. Coupler between motor and pulley shaft is 10 mm to 8 mm
+16. Manageable print time -
+16.1. Balance print time with infill
+
+Stepper motor
+
+10 mm shaft
+
+8 mm shaft
+
+10 to 8 mm shaft coupler
+
+8 mm Second support bearing
+
+[notes]
+Sizing motors -
+
+## slide 4
+Li
+
+Tiffany
+2” rod freecad file
+Idler freecad file
+
+Eammon
+
+Devin
+
+William
+
+Michael
+
+Marcin
+
+Justin
+
+Part Library
+
+1. Add to a part library - Each person Google Folder: https://drive.google.com/drive/folders/1nLsoIly9ROUV909yEOKn2sUOtMEBq0Ak?usp=sharing
+2. Upload parts to Wiki Part Library during the process.
+
+FreeCAD file
+STL FIle
+
+FreeCAD file
+STL FIle
+
+2” axis motor piece
+STL FIle
+
+Aidan Updated motor
+Pulley
+Bearing
+Coupler
+8mm Shaft
+Motor Mount Clamshell
+Motor Mount Bearing Clamshell
+Assembly With all the Above
+
+Carriage Clamshell
+
+## slide 5
+Requirements - continued
+
+Requirements:
+1. Belt peg holds belts on carriage
+2. Use 1 belt peg per belt
+3. Carriage fits bushings
+4. Belt peg hole has ribs
+5. Second belt hole in carriage allows belt to come through
+6. Idler 3dp piece holds idler bearings for free motion belt
+7. Idler bearings have 8 mm shaft
+8. Idler bearing must have a lip or flange which prevents belt from slipping
+9. Lock collar to hold idler bearings
+10. Need nut catchers on ends of the idler piece and motor piece
+
+8 mm shaft
+
+10 to 8 mm shaft coupler
+
+[notes]
+Sizing motors -
+
+## slide 6
+Print Time - 3x3x7.25” Motor Piece
+
+[notes]
+Sizing motors -
+
+## slide 7
+Steps for the Design Process
+
+1. Requirements doc
+2. Specification doc
+a. Breakdown of parts (module based design)
+3. Role allocation - each person takes one part
+4. Add to a part library - Google Folder:
+
+## slide 8
+Task List
+
+Motor Mount
+Bolt layout for NEMA 23
+Diameter of axis shaft
+Additional thickness (say 1.26 mm)
+Carriage
+Idler Bracket+mount for limit switch?
+Belt Clips
+Entire Assembly in FreeCAD
+Convert all Units to Imperial (Eammon)
+
+## slide 9
+Concept
+
+Based on the Universal Axis
+Main features:
+Belt - scaled to 3x 15 mm belts
+Carriage
+Motor Piece
+Double-sided drive - no Idler Piece
+Internal nut catchers in Carriage and motor piece
+Linear Bearings
+Idler bearing
+15 mm Pulley x3
+2” Rods
+Endstops
+Belt Pegs
+4+1 bolt pattern
+
+2” Rods
+
+## slide 10
+Considerations
+
+1. Scaling to 3 belts - how to do pulley?
+2. Calculations - how to size motor based on pulley size?
+3. Sequencing-
+4. Redundancy
+
+## slide 11
+Practicalities: Printing Time
+
+1. 2” axis pieces can take one spool of filament each! Need to optimize design
+2. 7 hours - 12” bar that fits rods with 7” of space between them - 0.8 mm nozzle, 20% infill, 326 grams (double sandwich). $1/hr basic print cost.
+a. Metal plate over this is desirable
+3. 13 hours - 12” bar, 50%, 631 grams.
+4. For 6 axis system - need 4x this per axis - 24x this
+a. 168 hours of printing
+b. Take overnight=12 hours for the printing requirement -> needs 14 printers!
+c. We will have 10 printers, with 7 at 0.8 mm
+5. Conclusions: 7 printers @0.8 mm are sufficient, but part would have to be more like 7”, not 12”
+a. With 5 days for the design part of the workshop - we give ourselves redundancy
+
+## slide 12
+3D Printed Pulleys
+
+1. OpenSCAD Pulley Generator
+
+## slide 13
+Critical Force Calculations
+
+1. Use a stronger motor - Nema 34 or 23
+2. If We want 200 lb tool force:
+a. Use 2 axis drive
+b. Start with 100 lb axis for iterative design
+c. Use 2 motors. Belt pegs must be robust.
+d. Each motor needs 50 lb pull
+i. considering the pulley diameter used.
+ii. Suitable candidates
+1. 425 oz in 27 in lb Nema 23 is good at D=1” pulley  = 54 lb
+2. Geared Nema 23 -
+3. Belts need to hold 50 lb
+
+## slide 14
+Belt Holding Calculations
+
+1. Breaking - 62 lbf per 3 mm of belt
+a. (500 lbf per 25 mm of belt)
+2. Working - 25 lbf per 25 mm of belt
+3. Belt length - 2.5 meter per strand - 18 strands for 3 axes - or 9 rolls
+4. For 1” axis single belt drive - need 6 strands - or 3 more rolls.
+
+Question: does double sided drive make effectively for double the strength of a belt to take advantage of a double strand of looped belt?
+
+## slide 15
+2” Universal Axis General  Concept
+
+Simple 3 Axis Gantry Mill for milling aluminum, making, hydraulic pumps, honing cylinders, and making small engine blocks such as for modern steam power, or making hydrogen compressors.
+Can add rotary heads as heavy duty components at a later time
+Rotary head probably  doable with 3D printed planetary gears - especially with availability of metal 3D printer and CNC milling
+Basic implementation - measuring practical limits of belt-driven precision at $1/foot of 15mm GT2 belt
+This tests the limits of Nema 17 motors for a 2x2 foot machine.
+Clear application needs to be selected for machine, such as CNC drilling, etc.
+It will be a tradeoff between geardown ratio - speed - accuracy.
+We can achieve geardown with planetary gears to 5x4x3 = 60x or 240 lb force per Nema 17
+500 RPM for good torque - to about 10 rpm at 60 geardown or 15 inches per minute
+Careful analysis of cutting and travel speeds is necessary
+GVCS Ecosystem Requirements
+Print large axis parts with 3D printer , 4” thick, 8x8
+Develop geardown, probably use Nema 23 motors
+Use $10 bearings, later to be 3D printed with metal filament, 1.5 mil tolerance
+CNC cut cover plates
+3D Printed belt systems; use toothed ones for peg-based locking
+
+## slide 16
+Printing - 1.2 mm nozzle
+
+## slide 17
+Motor 3D Printed Clamshells Justin and Eammon
+
+Idler 3D Printed Clamshells - Tiffany
+
+Carriage 3D Printed Clamshells - Li and Devin
+
+Motor + Shaft Coupler - 10mm to 8mm + 3 GT2 Pulleys - 8mm radius; 15mm belt + 8mm bearing
+Aiden
+
+Motor
+
+## slide 18
+2” rods are $20/foot - $640
+½”x4” steel bar for frame, small 3’ cubic  frames - $500 - 3
+Bushings - Double axis on each for 6 axes - 4 bushings each - $240 total
+Belt and Pulleys - 3D printed. This is where we test the limits of accuracy.
+Get this to a science.
+Gantry style system allows for larger workpieces by reducing work table space requirement (workpiece doesn’t move, the head does)
+GVCS Ecosystem Requirements
+Print large axis parts with 3D printer , 4” thick, 8x8
+Develop geardown, probably use Nema 23 motors
+Use $10 bearings, later to be 3D printed with metal filament, 1.5 mil tolerance
+CNC cut cover plates with CNC torch table
+Develop [[3D Printed Belt]] technology
+
+Cost
+
+## slide 19
+Important Links
+
+1. Test-Driven Development
+2. OpenSCAD Pulley Generator
+a. Didn’t have preset for proper pulley geometry

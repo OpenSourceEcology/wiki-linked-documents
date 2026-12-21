@@ -1,0 +1,156 @@
+Title: Build from Kit - 18.11 -- first pass w/ sara
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vQl0H07YTzKxgq9ZNca44-TS-vg4Yryjc7-4sBQAdGqiNjLETTloeGIpYHK5bnigphuzeGPuuBIEXRm/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_3D_Printer_Manual_v18.11
+
+## sheet: Kit Building Manual
+User Input		** Spreadsheet Output ** Spreadsheet Output ** Spreadsheet Output ** Spreadsheet Output ** Spreadsheet Output **
+Text Types	Pictures	Notes		** Auto Markdown ** Auto Markdown ** Auto Markdown ** Auto Markdown ** Auto Markdown **
+Build Step	Mini-step	Bullet Points	Picture	Picture Caption	Notes	Diff Build?	Per Line	Save as .md file and upload to https://www.markdowntopdf.com/ for .pdf	Per Line	Paste into https://hackmd.io/B2I2v_oGRpyeY1lPkx1w0w for WYSIWYG editor
+Prep for Build Certification: Items					There's several documents with info: 1. https://wiki.opensourceecology.org/wiki/Sara_Kit_Build 2. https://wiki.opensourceecology.org/wiki/Build_Certification 3. https://wiki.opensourceecology.org/wiki/Sara_Kit_Certification 4. https://wiki.opensourceecology.org/wiki/3D_Printer_Manual	cert	# Prep for Build Certification: Items	# Prep for Build Certification: Items Setup Open Camera Timer with laps like " ". Notebook to note step title and lap series, like 1 - JB Weld | 2 - Axis 2 | 3 - Axis 2 # Prep the Workspace Get a 3"x2" table or larger to work on as you build the printer. Consider putting a towels or other material on top of your table if you are working indoors on a kitchen table or desk to prevent scratches to the table. Put the 3d printer kit box close by. Get out the 5 tools you will need to build this printer. Consider getting a glass of water, snacks, and putting this manual in an easy to see place as you build. # Frame: Orientation # Frame: JB Weld # Axes: Build Introduction You will build 5 axes with 2 identical pairs,1 unique axis, and 1 bed holder. # Axes: First 2 Axes Make carriage. Lay rods into idler piece. Secure with 3 m6x18 bolts because no long bolt is needed. Slide carriage onto idler piece. Thread belt through larger of the belt holes of the carriage. Thread belt through motor piece. Build the motor piece. Put in a long bolt Start with motor piece - put long bolt and nuts under motor Mount 2 halves WITH BELT INSERTED ALREADY Put in the 7 bolts and screws on other side. Keep loose. Insert 2 rods Insert carriage (don't worry about bolt correctness. Keep loose. Idler - put on 2 bearings halves Put belt on Close the sandwich for idler Tighten bolts (bolts have to be on the correct side) Insert idler on rods - TIGHTEN IDLER SIDE HERE TO THE FINAL TIGHTNESS # Axes: Second 2 Axes # Axes: 1 X-Axis Make carriage. Lay rods into idler piece. Secure with 3 m6x18 bolts because no long bolt is needed. Slide carriage onto idler piece. Thread belt through larger of the belt holes of the carriage. Thread belt through motor piece. Build the motor piece. Orientation: when motor is facing you, and the motor piece is on the left and idler is on the right with rods going from left to right. Put in a long bolt through the top left hole and fasten with a nut behind it. Motor plug facing top right. # Axes: Bed Holder # Extruder Secure the heater cartridge and thermister wires first using the black dome screw and grub screw. Use the next smallest screw to secure the black plastic piece to the motor through the sensor mount. </br> * The hole is the deep hole. * Use the next smallest screw </br> </br> When putting bearing into case, you might need vice grips or pliers to push the in if they are having trouble going in by hand.</br> </br> Screw that they mark with blue dot that goes through bearing piece... </br> </br> Use one of the longer screws instead of the blue dot. But still tighten it carefully.</br> </br> Secured the fan on.</br> </br> Put on the zprobe.</br> </br> Take off the washers if they're already on.</br> </br> Screw in from both sides.</br> # Heated Bed Handle kapton tape of thermister: pull off This was needed for shipping safely, but now you will remove it. Use the special technique to cut into tape and pull from the center of the heated bed towards the edges. # Control Panel Fasten power supply to pexiglass. Use this technique to make it easier: </br> * Put zip tie through pexiglass * Angle zip tie starting on the bottom corner of the grill. * Pass upwards along the grill to the opposite corner. * Grab the tip of the zip tie and pull out (use a thin screwdriver if necessary to flip the tip of the zip tie) * Pull the zip tie through the pexiglass * Complete and tighten the zip tie</br> Add a 3rd zip tie. Picture of LED screen should be further to the right of power supply. Attach the Ramps board Attach the tension-relieving zip ties above the RAMPS board. Attach the MOSFET Screw in the white MOSFET cables into the leftmost sockets of the blue RAMPS board. # Assembly: Mounting Axes Put idler in with long bolt. Move motor piece up or down until it fits into frame. Fasten idler into place with nut. Pop out motor piece, pivot axis and tighten screws in the motor piece. Return motor piece into the frame. Fasten the motor piece onto the frame with a nut on the back. # Assembly: Glue End Stops Gluing Technique: </br> * Avoid letting glue drip down into bolt cracks, which will stuck up the motor * Hold end piece onto the motor piece after being super glued for 15-20 seconds * Do not perform sudden movements or extra weight onto the end piece for 10-15 minutes * Put enough glue for it to stick well, but not so much glue that it takes a long time to dry</br> Y End Stop X End Stop # Assembly: Mount Extruder </br> ![](Add pic.) </br> Glue on the extruder with super glue. # Assembly: Heated Bed Push extruder to touch both end stops. Mark the heated bed. Slather JB Weld and press down with heavy object. # Assembly: Mount Control Panel # Assembly: Label Cables Plug in the stepper motor cables to their respective motors: </br> * X * Y-left * Y-right * Z-back * Z-front</br> Label all cables: </br> Takea a piece of tape</br> # Assembly: Cable Chain Glue a cable chain link onto the carrriage. </br> * Wings are attached pointing to motor on the carriage side neartest to the motor. * Should be glued so that the wings are flush with the carriage or 1/16" jutting out.</br> Make a cable chain that is 20 pieces long. Thread the extruder wires through the first super glued piece. Connect the 20 piece-long cable chain to the super glued link such that its belly is facing down and bends in the shape of a hill. Make a cable chain that is 24 pieces long. # Assembly: Plug In Cables Plug in the following (and more): </br> * End Stops * MOSFET * Small Fan * Print Cooling Fan * Heatbed into MOSFET</br> This is how the small fan plugs into the cable. Some cables need to be pulled out of the cable chain where it meets the power supply. Take these out of [3] wires: </br> * Heat Cartridge * X End Stop * Extruder Motor Cable</br> # Printing: Power On Plug the printer in. Check the following: </br> * Small fan is on * MOSFET light is blue * </br> # Printing: Motion Test X-axis movement. </br> * Navigate onto LCD Screen * </br> Test Y-axis movement. Here is the testing procedure: </br> * Move the axis 1mm * If it's smooth, then great, move to the next axis * If it's not smooth, then you've eliminated 1 of 4 possibilities * Of the remaining 3 scenarios, becuase there's 2 cables with 2 different orientations, you can try flipping both cables, flipping one cable, or flipping the other cable * If it's smooth, but going in the wrong direction, then you need to flip both cables * If tt's juttery, then try flipping the leftmost cable of the two cables on the RAMPS board * If that doesn't work then flip the leftmost cable back, and then flip the rightmost cable</br> Test Z-axis movement. # Printing: Extrusion Move on the LCD screen within 1mm to the extruder and it will move. # Printing: Test X-home # Printing: Test Y-home # Printing :Test Z-home Estimate the distance at the height. </br> * 1mm is about a length of a well trimmed fingernail * You need to be accurate within 0.4mm * Make your best guess and then adjust it in the next step * Set it to memory with the LCD screen </br> # Printing: Baby Stepping Print a cube at 33% speed and adjust the LCD screen: </br> * Look at the heated bed, filament, and nozzle * the nozzle should print filament onto the heated bed so it's squishing the filament onto the bed * the nozzle should not be touching the heated bed -- if you see a light scratch on the bed, then the nozzle is too close to the bed</br>
+	Setup Open Camera					cert	Setup Open Camera
+	Timer with laps like " ".					cert	Timer with laps like " ".
+	Notebook to note step title and lap series, like 1 - JB Weld | 2 - Axis 2 | 3 - Axis 2					cert	Notebook to note step title and lap series, like 1 - JB Weld | 2 - Axis 2 | 3 - Axis 2
+Prep the Workspace							# Prep the Workspace
+	Get a 3"x2" table or larger to work on as you build the printer.						Get a 3"x2" table or larger to work on as you build the printer.
+	Consider putting a towels or other material on top of your table if you are working indoors on a kitchen table or desk to prevent scratches to the table.						Consider putting a towels or other material on top of your table if you are working indoors on a kitchen table or desk to prevent scratches to the table.
+	Put the 3d printer kit box close by.						Put the 3d printer kit box close by.
+	Get out the 5 tools you will need to build this printer.						Get out the 5 tools you will need to build this printer.
+	Consider getting a glass of water, snacks, and putting this manual in an easy to see place as you build.						Consider getting a glass of water, snacks, and putting this manual in an easy to see place as you build.
+Frame: Orientation						# Frame: Orientation
+				Add a procedure in the kit build so that during the build, frame is correctly oriented so that ppl don't JB Weld things in the wrong order, and then need to drill a hole.
+Frame: JB Weld						# Frame: JB Weld
+Axes: Build Introduction						# Axes: Build Introduction
+You will build 5 axes with 2 identical pairs,1 unique axis, and 1 bed holder.				Notes on: https://wiki.opensourceecology.org/wiki/Sara_Kit_Certification		You will build 5 axes with 2 identical pairs,1 unique axis, and 1 bed holder.
+Axes: First 2 Axes							# Axes: First 2 Axes
+	Make carriage.						Make carriage.
+	Lay rods into idler piece.						Lay rods into idler piece.
+	Secure with 3 m6x18 bolts because no long bolt is needed.						Secure with 3 m6x18 bolts because no long bolt is needed.
+	Slide carriage onto idler piece.						Slide carriage onto idler piece.
+	Thread belt through larger of the belt holes of the carriage.						Thread belt through larger of the belt holes of the carriage.
+	Thread belt through motor piece.						Thread belt through motor piece.
+	Build the motor piece.						Build the motor piece.
+	Put in a long bolt						Put in a long bolt
+Start with motor piece - put long bolt and nuts under motor				Expert build speed is 7-10 minutes. Expect 30 minutes for your first build and expect to build if as fast as 10-15 minutes per axis.		Start with motor piece - put long bolt and nuts under motor
+Mount 2 halves WITH BELT INSERTED ALREADY						Mount 2 halves WITH BELT INSERTED ALREADY
+Put in the 7 bolts and screws on other side. Keep loose.						Put in the 7 bolts and screws on other side. Keep loose.
+Insert 2 rods						Insert 2 rods
+Insert carriage (don't worry about bolt correctness. Keep loose.						Insert carriage (don't worry about bolt correctness. Keep loose.
+Idler - put on 2 bearings halves						Idler - put on 2 bearings halves
+Put belt on				add details here.		Put belt on
+Close the sandwich for idler						Close the sandwich for idler
+Tighten bolts (bolts have to be on the correct side)						Tighten bolts (bolts have to be on the correct side)
+Insert idler on rods - TIGHTEN IDLER SIDE HERE TO THE FINAL TIGHTNESS						Insert idler on rods - TIGHTEN IDLER SIDE HERE TO THE FINAL TIGHTNESS
+Axes: Second 2 Axes						# Axes: Second 2 Axes
+Axes: 1 X-Axis						# Axes: 1 X-Axis
+	Make carriage.						Make carriage.
+	Lay rods into idler piece.						Lay rods into idler piece.
+	Secure with 3 m6x18 bolts because no long bolt is needed.						Secure with 3 m6x18 bolts because no long bolt is needed.
+	Slide carriage onto idler piece.						Slide carriage onto idler piece.
+	Thread belt through larger of the belt holes of the carriage.						Thread belt through larger of the belt holes of the carriage.
+	Thread belt through motor piece.						Thread belt through motor piece.
+	Build the motor piece.						Build the motor piece.
+	Orientation: when motor is facing you, and the motor piece is on the left and idler is on the right with rods going from left to right.						Orientation: when motor is facing you, and the motor piece is on the left and idler is on the right with rods going from left to right.
+	Put in a long bolt through the top left hole and fasten with a nut behind it.						Put in a long bolt through the top left hole and fasten with a nut behind it.
+	Motor plug facing top right.						Motor plug facing top right.
+					Ask questions about: * did you tighten bolts onto the rods * did you do the idler first, and then the motor piece? (vs. doing the idler first)
+Axes: Bed Holder							# Axes: Bed Holder
+Extruder					Extruder mounting... over the course of the build, the motor angled funny, and it needed to be re-adjusted. Is this a design flaw, where the motor is not being held well by the extruder motor holder, or is it that there's a special technique for fastening it. Also, Sara's printer had an extruder fall off completely because "it wasn't bolted tight enough" even though it seems like the bolts only hold the motor by the friction of being tightened along the bottom, and not actually screwing through it?		# Extruder
+Secure the heater cartridge and thermister wires first using the black dome screw and grub screw.				Nozzle is tightened. Motor pulley already on.		Secure the heater cartridge and thermister wires first using the black dome screw and grub screw.
+Use the next smallest screw to secure the black plastic piece to the motor through the sensor mount.				Needs picture of orientation		Use the next smallest screw to secure the black plastic piece to the motor through the sensor mount.
+	* The hole is the deep hole. * Use the next smallest screw			Needs picture of all screws, which screw goes where.		</br> * The hole is the deep hole. * Use the next smallest screw </br>
+				Document which screws you will not use at all.
+	When putting bearing into case, you might need vice grips or pliers to push the in if they are having trouble going in by hand.			Explain how		</br> When putting bearing into case, you might need vice grips or pliers to push the in if they are having trouble going in by hand.</br>
+				Add somewhere: sensor holder needs to use two pliers to tighten it so that the sensor holder doesn't shift around.
+	Screw that they mark with blue dot that goes through bearing piece...					</br> Screw that they mark with blue dot that goes through bearing piece... </br>
+	Use one of the longer screws instead of the blue dot. But still tighten it carefully.					</br> Use one of the longer screws instead of the blue dot. But still tighten it carefully.</br>
+	Secured the fan on.					</br> Secured the fan on.</br>
+	Put on the zprobe.					</br> Put on the zprobe.</br>
+	Take off the washers if they're already on.					</br> Take off the washers if they're already on.</br>
+	Screw in from both sides.					</br> Screw in from both sides.</br>
+Heated Bed							# Heated Bed
+	Handle kapton tape of thermister: pull off					Handle kapton tape of thermister: pull off
+	This was needed for shipping safely, but now you will remove it.					This was needed for shipping safely, but now you will remove it.
+	Use the special technique to cut into tape and pull from the center of the heated bed towards the edges.				Ask Sara to add more detail here as the person who's done it.		Use the special technique to cut into tape and pull from the center of the heated bed towards the edges.
+					Needs scissors or razor blade, not included in toolkit, add note to top of manual AND heated bed build to have this tool ready.
+					Move to Kit build: Wrap the thermister around the cable wire. The thermister is very long, it only needs to be 6" longer than the cable wire. This has to be wrapped very tight to achieve this length. Use a zip tie to make it stable so it doesn't slip off.
+Control Panel							# Control Panel
+	Fasten power supply to pexiglass.				Suggestion: Add inscription for 3d printed control panel board.		Fasten power supply to pexiglass.
+	Use this technique to make it easier:						Use this technique to make it easier:
+		* Put zip tie through pexiglass * Angle zip tie starting on the bottom corner of the grill. * Pass upwards along the grill to the opposite corner. * Grab the tip of the zip tie and pull out (use a thin screwdriver if necessary to flip the tip of the zip tie) * Pull the zip tie through the pexiglass * Complete and tighten the zip tie					</br> * Put zip tie through pexiglass * Angle zip tie starting on the bottom corner of the grill. * Pass upwards along the grill to the opposite corner. * Grab the tip of the zip tie and pull out (use a thin screwdriver if necessary to flip the tip of the zip tie) * Pull the zip tie through the pexiglass * Complete and tighten the zip tie</br>
+	Add a 3rd zip tie.						Add a 3rd zip tie.
+	Picture of LED screen should be further to the right of power supply.				Suggestion: move MOSFET so that it's in line with the power supply edge, roughly two inches. This will be a cleaner look and create room for the USB plugin out of the RAMPS board.		Picture of LED screen should be further to the right of power supply.
+	Attach the Ramps board						Attach the Ramps board
+	Attach the tension-relieving zip ties above the RAMPS board.						Attach the tension-relieving zip ties above the RAMPS board.
+	Attach the MOSFET						Attach the MOSFET
+	Screw in the white MOSFET cables into the leftmost sockets of the blue RAMPS board.						Screw in the white MOSFET cables into the leftmost sockets of the blue RAMPS board.
+Assembly: Mounting Axes							# Assembly: Mounting Axes
+	Put idler in with long bolt.						Put idler in with long bolt.
+	Move motor piece up or down until it fits into frame.						Move motor piece up or down until it fits into frame.
+	Fasten idler into place with nut.						Fasten idler into place with nut.
+	Pop out motor piece, pivot axis and tighten screws in the motor piece.						Pop out motor piece, pivot axis and tighten screws in the motor piece.
+	Return motor piece into the frame.						Return motor piece into the frame.
+	Fasten the motor piece onto the frame with a nut on the back.						Fasten the motor piece onto the frame with a nut on the back.
+Assembly: Glue End Stops						# Assembly: Glue End Stops
+	Gluing Technique:						Gluing Technique:
+* Avoid letting glue drip down into bolt cracks, which will stuck up the motor * Hold end piece onto the motor piece after being super glued for 15-20 seconds * Do not perform sudden movements or extra weight onto the end piece for 10-15 minutes * Put enough glue for it to stick well, but not so much glue that it takes a long time to dry					</br> * Avoid letting glue drip down into bolt cracks, which will stuck up the motor * Hold end piece onto the motor piece after being super glued for 15-20 seconds * Do not perform sudden movements or extra weight onto the end piece for 10-15 minutes * Put enough glue for it to stick well, but not so much glue that it takes a long time to dry</br>
+	Y End Stop						Y End Stop
+	X End Stop						X End Stop
+Assembly: Mount Extruder					This has several outstanding issues: 1. nozzle rests outside of the frame, so print volume is reduced by 1/2". 2. If it's a y-home, and you want to move it to x-home, then it cannot perform this movement because it runs into the rods 3. This occurs because we are using the big motor, which makes the extruder big enough to run into all of these things. If you use the pancake motor, then it won't be powerful enough for 2.85 filament.		# Assembly: Mount Extruder
+		Add pic.				</br> ![](Add pic.) </br>
+	Glue on the extruder with super glue.						Glue on the extruder with super glue.
+Assembly: Heated Bed							# Assembly: Heated Bed
+	Push extruder to touch both end stops.				New nuts are too small, so this has 2 issues: 1. May not provide enough clearnance for wires on heated bed to be glued to the back. 2. When putting nuts on rods, it's a super tight fit that may not work at all.		Push extruder to touch both end stops.
+	Mark the heated bed.						Mark the heated bed.
+	Slather JB Weld and press down with heavy object.						Slather JB Weld and press down with heavy object.
+Assembly: Mount Control Panel							# Assembly: Mount Control Panel
+Assembly: Label Cables					# Assembly: Label Cables
+	Plug in the stepper motor cables to their respective motors:					Plug in the stepper motor cables to their respective motors:
+* X * Y-left * Y-right * Z-back * Z-front					</br> * X * Y-left * Y-right * Z-back * Z-front</br>
+Label all cables:	Label all cables:
+Takea a piece of tape	Need tape, not included.	</br> Takea a piece of tape</br>
+Assembly: Cable Chain					# Assembly: Cable Chain
+	Glue a cable chain link onto the carrriage.						Glue a cable chain link onto the carrriage.
+	* Wings are attached pointing to motor on the carriage side neartest to the motor. * Should be glued so that the wings are flush with the carriage or 1/16" jutting out.					</br> * Wings are attached pointing to motor on the carriage side neartest to the motor. * Should be glued so that the wings are flush with the carriage or 1/16" jutting out.</br>
+	Make a cable chain that is 20 pieces long.						Make a cable chain that is 20 pieces long.
+	Thread the extruder wires through the first super glued piece.						Thread the extruder wires through the first super glued piece.
+	Connect the 20 piece-long cable chain to the super glued link such that its belly is facing down and bends in the shape of a hill.						Connect the 20 piece-long cable chain to the super glued link such that its belly is facing down and bends in the shape of a hill.
+	Make a cable chain that is 24 pieces long.						Make a cable chain that is 24 pieces long.
+					Check: that end stops plug in easily, because Sara has seen that they need to be adjusted by hand sometimes.
+Assembly: Plug In Cables							# Assembly: Plug In Cables
+	Plug in the following (and more):						Plug in the following (and more):
+		* End Stops * MOSFET * Small Fan * Print Cooling Fan * Heatbed into MOSFET					</br> * End Stops * MOSFET * Small Fan * Print Cooling Fan * Heatbed into MOSFET</br>
+	This is how the small fan plugs into the cable.					This is how the small fan plugs into the cable.
+	Some cables need to be pulled out of the cable chain where it meets the power supply.						Some cables need to be pulled out of the cable chain where it meets the power supply.
+	Take these out of [3] wires:						Take these out of [3] wires:
+		* Heat Cartridge * X End Stop * Extruder Motor Cable					</br> * Heat Cartridge * X End Stop * Extruder Motor Cable</br>
+Printing: Power On					Drivers are the weak point. Consider including in the manual troubleshooting, a place to order extras, and to suggest this first if something goes wrong. And actually include 1 extra in a build at first. In general, just try replacing all the drivers. Because there can be somewhat high risk.		# Printing: Power On
+	Plug the printer in.					Plug the printer in.
+	Check the following:						Check the following:
+		* Small fan is on * MOSFET light is blue *			Software: is it insufficient right now?		</br> * Small fan is on * MOSFET light is blue * </br>
+Printing: Motion							# Printing: Motion
+	Test X-axis movement.						Test X-axis movement.
+	* Navigate onto LCD Screen *					</br> * Navigate onto LCD Screen * </br>
+	Test Y-axis movement.						Test Y-axis movement.
+	Here is the testing procedure:						Here is the testing procedure:
+		* Move the axis 1mm * If it's smooth, then great, move to the next axis * If it's not smooth, then you've eliminated 1 of 4 possibilities * Of the remaining 3 scenarios, becuase there's 2 cables with 2 different orientations, you can try flipping both cables, flipping one cable, or flipping the other cable * If it's smooth, but going in the wrong direction, then you need to flip both cables * If tt's juttery, then try flipping the leftmost cable of the two cables on the RAMPS board * If that doesn't work then flip the leftmost cable back, and then flip the rightmost cable					</br> * Move the axis 1mm * If it's smooth, then great, move to the next axis * If it's not smooth, then you've eliminated 1 of 4 possibilities * Of the remaining 3 scenarios, becuase there's 2 cables with 2 different orientations, you can try flipping both cables, flipping one cable, or flipping the other cable * If it's smooth, but going in the wrong direction, then you need to flip both cables * If tt's juttery, then try flipping the leftmost cable of the two cables on the RAMPS board * If that doesn't work then flip the leftmost cable back, and then flip the rightmost cable</br>
+	Test Z-axis movement.						Test Z-axis movement.
+Printing: Extrusion							# Printing: Extrusion
+	Move on the LCD screen within 1mm to the extruder and it will move.						Move on the LCD screen within 1mm to the extruder and it will move.
+Printing: Test X-home						Make sure that this squares with the manual testing procedure.	# Printing: Test X-home
+Printing: Test Y-home							# Printing: Test Y-home
+Printing :Test Z-home							# Printing :Test Z-home
+	Estimate the distance at the height.						Estimate the distance at the height.
+		* 1mm is about a length of a well trimmed fingernail * You need to be accurate within 0.4mm * Make your best guess and then adjust it in the next step * Set it to memory with the LCD screen					</br> * 1mm is about a length of a well trimmed fingernail * You need to be accurate within 0.4mm * Make your best guess and then adjust it in the next step * Set it to memory with the LCD screen </br>
+Printing: Baby Stepping							# Printing: Baby Stepping
+	Print a cube at 33% speed and adjust the LCD screen:						Print a cube at 33% speed and adjust the LCD screen:
+		* Look at the heated bed, filament, and nozzle * the nozzle should print filament onto the heated bed so it's squishing the filament onto the bed * the nozzle should not be touching the heated bed -- if you see a light scratch on the bed, then the nozzle is too close to the bed					</br> * Look at the heated bed, filament, and nozzle * the nozzle should print filament onto the heated bed so it's squishing the filament onto the bed * the nozzle should not be touching the heated bed -- if you see a light scratch on the bed, then the nozzle is too close to the bed</br>
+## sheet: Commentary
+Working Code:
+=IF(ISBLANK(A3), IF(ISBLANK(B3), IF(ISBLANK(D3), IF(ISBLANK(C3), " ", Concatenate("</br> ", C3, "</br> ")), Concatenate("</br> ![](", IF(LEFT(D3,18)="https://imgur.com/",Concatenate("https://i.imgur.com/",right(D3, 7), ".jpg?1000"),D3), ") ",Concatenate("</br> ",E3, " "), " ")), Concatenate("", B3, " ")), Concatenate(" # ", A3, " "))
+Conventions:
+Add a !Noted! highlighted section.
+Add H1 and H2, maybe the standard is to add "a little extra" as a column for a special modifier to keep the main usage the same.
+Alternatively, you could ADD an H1, to make it an H1, and at that point, override it and let it be an H1. Else it's an H2.
+Weakpoint: adding links in using markdown convention ![http://somelink.com](This is some link.)
+Should there be a differentiation between "high-level instruction" and "low-level instruction" so this can be simplified easily for more experienced kit builders and printer builders? (That way you could just print instructions with only high-level instructions).
+Alternatively, create an override section "off screen" on the excel sheet, that changes things into H1, add highlights across multiple lines, and anything else that comes up.

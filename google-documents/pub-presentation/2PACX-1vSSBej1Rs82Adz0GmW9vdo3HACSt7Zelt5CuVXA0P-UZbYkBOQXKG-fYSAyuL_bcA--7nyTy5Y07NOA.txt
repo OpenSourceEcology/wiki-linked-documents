@@ -1,0 +1,43 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSSBej1Rs82Adz0GmW9vdo3HACSt7Zelt5CuVXA0P-UZbYkBOQXKG-fYSAyuL_bcA--7nyTy5Y07NOA/pub
+Linked from: https://wiki.opensourceecology.org/wiki/12V_Relay
+
+## slide 1
+12V Relay
+(do not use 5v relay, it will fry)
+
+12V Power Supply
+
+NO terminal
+
+Heatbed
+
+COM
+
+From heat bed output + on RAMPS
+
+Description appears to say that this can be triggered with 12V  or  5V depending on jumper set to high or low. Leave jumper set to High.
+2 channels
++ and - DC is power to the relay from Power Supply
+In1 and IN2 are the signals
+For D3D, this is the heatbed output on RAMPS
+For a 200W, 8” heat bed, need to use both channels
+12V will draw up to 17 Amps
+Each relay is rated for 10 amps
+One would work, but 2 will last longer.
+Connect bed + to COM on both relays
+Connect bed negative to power supply DC-
+Split the heat bed output + and connect to IN1 and IN2
+
+DC+
+
+DC-
+
+Can I just use the RAMPS +/- here:
+
+## slide 2
+5V Relay
+(do not use 5v relay, it will fry)
+
+In 5V relay, jumpers are related to optoisolation vs not?
+Crappy documentation

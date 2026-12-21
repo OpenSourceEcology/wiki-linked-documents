@@ -1,0 +1,36 @@
+Title: Shopaid - Stage 1
+Source: https://docs.google.com/presentation/d/1bdWk0jmqKMhXo7FgzlDLpAjCziZVlygbC0k4J-Iv8gs
+Linked from: https://wiki.opensourceecology.org/wiki/Shopaid
+
+Wiki
+Start with something that can’t fail:
+Non-robotic (dumb) video record stations. 
+Raspberry pi
+platform
+Iterate:
++robot arm
++wheels
++robotic welding
++etc
+Parallel work:
+More people can relate to and find it interesting to work on a Homeaid. Therefore, it makes sense to work in parallel on the Shopaid for manufacturing and on the Homeaid. Many things will be the same:
+Raspberry pi / more powerful cpu
+Moving around
+Using robot arm
+Recognizing people / safety
+ShopAid
+Stage 1:
+Video/Instructionals Recording Station
+
+Monitor - replace original housing with metal frame and plexi glass cover to protect from sparks and other shop hazards.
+Articulating Arm - assembled from 5/16” Universal Axis parts, eventually to be replaced with robot arm.
+Raspberry Pi + Camera + Microphone - enclosed in metal frame to protect from shop hazards.
+Small Toolbox - measuring tape, marking tools, hearing / eye protection, pliers, basic set of screw drivers and wrenches. Welder accessories.
+“car” battery - to power raspberry pi and monitor
+Input / Controls - start / stop video recording, scroll / orbit based mouse input to move around in FreeCAD.
+
+5/16" Universal Axis - Idlers on both ends, attached to hinges.
+Hinge
+Bolts
+5/16” Idlers
+Pipe

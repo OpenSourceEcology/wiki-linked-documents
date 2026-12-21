@@ -1,0 +1,64 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTkgWORSnHUWIXtTExtAMKtXpmAg6e44OxK-HSRbOVmu14ErDpn59Cf1x4tdk7b77lHYsVApkNINswy/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Build_Manual; https://wiki.opensourceecology.org/wiki/D3D_Universal_v20.07_Build_Instructions
+
+## slide 1
+D3D Universal Startup Procedure
+
+1. Plug in all the wires
+a. Plug in 4 stepper motors
+b. Plug is 3 endstops
+c. Plug in thermistor
+d. Connecte 5V to RAMPS
+e. Connect 120V to power supply
+f. Connect 24V to RAMPS
+g. Connect blower, fan, and heater
+h. Connect LCD
+i. Connect power to GFCI
+2. Reset the GFCI - and this powers the system on
+a. Check that LCD turns on and thermistor is reading room temperature
+b. Check whether the fan turns on
+c. Check whether Z probe light turns on when a metal object is placed by the probe
+i. With all this done - you have verified that Z probe, fan, and thermistor are functioning
+3. Go into Menu and Control and turn on the extruder heater
+a. Observe if temperature of extruder rises. Set temp to 230C.
+b. Observe if Move Axis -> extruder is working, such that extruder extrudes (not retracts) when positive extrusion is selected.
+4. Go into menu, and do Prepare-> Home Axes. This tests motion and endstops
+a. Keep hand on reset button, and observer for correct motion. Correct motion means motion towards endstops
+b. If motion is reversed, click reset and reverse Dupont connector. Try again. Shake down the X, Y, and Z in this manner
+c. After motion is correct, you are ready for the first print.
+5. Upload a file to the SD card, and do a test print
+a. Upon first print, go to Menu->Tune->Babystepping correction
+b. Correct the first layer height. Touch the print, and observe whether it is more or less flat with the surface. You can do a tactile test or visual inspection for layer height
+6. You’re done! Finish print and observe result - such as flatness of first layer (no lines visible, it’s smooth against the print bed)
+
++
+
+-
+
+## slide 2
+D3D Universal Troubleshooting
+
+1. General
+a. For wiring, check power first. Then check plug, wire, and last, the component that is not working. The first issue is most common.
+2. Motors chattering
+a. Check plug so all 4 wires are plugged in
+b. Check if wires are crossed, repin if needed
+c. Check cable - replace a cable with a working one
+d. Check motor - replace motor with a working one
+3. Axis not moving when motor is spinning
+a. Loose pulley
+b. Belt loose
+4. Endstops not triggering
+a. Check that signal wire is on top when plugged in
+b. Check endstops are plugged in to the correct location
+c. Check that there is no mechanical obstruction preventing lever from triggering
+d. Probe not triggering - check it with metal object for light coming on
+5. Thermistor not reading correct temperature
+a. If 0 - plug it in or check wire
+b. If max temp  - it’s got a short, replace it
+6. Power supply not lighting up
+a. Check wire
+b. Check supply - plug power wires into a working power supply
+7. LCD not lighting up
+a. Check that plug 1 and 2 are not reversed

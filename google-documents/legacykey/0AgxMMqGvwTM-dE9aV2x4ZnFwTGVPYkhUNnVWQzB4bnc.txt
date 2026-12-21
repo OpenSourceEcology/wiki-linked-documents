@@ -1,0 +1,35 @@
+Title: OSE Calculations and Thoughts
+Source: https://spreadsheets.google.com/ccc?key=0AgxMMqGvwTM-dE9aV2x4ZnFwTGVPYkhUNnVWQzB4bnc
+Linked from: https://wiki.opensourceecology.org/wiki/Graham_Microtrac
+
+## sheet: Microtrac
+flow
+PCube pump
+wheel motor
+cylinders
+brake
+max flow?
+proportional valve
+arduino pwm
+arduino Input
+## sheet: dronetrac
+max flow	gal/rev
+PCube pump	7.93 GPM at 2000 RPM	0.004
+wheel motor	25.0	0.195
+cylinders
+brake
+max flow?
+proportional valve	15.0	https://docs.google.com/open?id=0BwxMMqGvwTM-UVFkZzlLYVF0M1k
+arduino pwm	2.5 amps max
+arduino Input
+Q:	how many rpm does the briggs and staton turn	gpm	http://www.briggsandstratton.com/engines/riding-mower/detail/?series=Professional+Series%26%238482%3B+(V-Twin)&id=%7B300519DE-5742-4D8C-B6EA-F7208438B398%7D
+28 hp engine	http://bsintek.basco.com/BriggsDocumentDisplay/jkposNDvrS8lFix2.pdf
+15 HP (idle?)	2000.0	8
+28 HP	3600.0	14.4
+(above engine cap)	4000.0	16	(max pump spec)
+wheel dia.	15.0
+in/rev	47.1
+max ground speed	3.293706294	mph
+manual valves
+25.0	https://www.surpluscenter.com/item.asp?catname=hydraulic&qty=1&item=9-6761
+ceb press valve	http://stores.daltonhydraulic.com/-strse-674/Solenoid-Directional-Control-Valve%2C/Detail.bok?category=Control+Valves+-+Solenoid%3AD05+40GPM+Directional+Valves+-+DC

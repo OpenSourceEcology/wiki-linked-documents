@@ -1,0 +1,725 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTjA5oufhCVDtlebbLDcVzHYXjabb56mMYfM5OlMWeaUBk5P-f2EZvP1fIXRbBscxMI0ZddwO3Hpu_1/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Troubleshooting_Guide
+
+## slide 1
+Step 26.1: Connect the X-Axis endstop to the RAMPS board Use the 3-wire endstop cables. These have a white plug on one end and a thin black plug on the other end.
+Connect the white end of the wire to the X Axis endstop, which is mounted on the X Axis  motor piece.
+Connect the black end to the RAMPS board on the top-most of the 3-set pins. The green wire must be on the right.
+
+III. Instructional
+Final Assembly - Wiring
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 2
+Step 26.2: Connect the Y-Axis endstop to the RAMPS board
+Connect one end of the wire to the Y-Axis endstop, which is on the carriage.
+Connect the other end to the RAMPS board on the fourth set of the 3-set pins. The green wire must be on the right.
+
+III. Instructional
+Final Assembly - Wiring
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 3
+Step 27.1: Plug in the X-Axis stepper motor  The stepper motor wires have 4 colored strands.
+Plug one end into the X-Axis motor.
+Plug the other end into the RAMPS board between the top two Pololu drivers.
+
+
+
+
+We have connected only the X motor at this point - and we start testing motion next.
+
+III. Instructional
+Final Assembly - Wiring
+
+The plugs are small. Make sure that all 4 pins are connected.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 4
+Step 27.2: Quality Control Wiring  Plug in the power cable to a power outlet.
+Plug a computer to the RAMPS board with a USB.
+Once the control panel is connected to electricity and your computer, you should see the following things:
+Green light on power supply
+Red light on MOSFET
+Green or orange or red  light on Microcontroller.
+Control screen is on and displays OSE D3D Printer.
+
+III. Instructional
+Final Assembly - Wiring
+
+Green power supply light.
+
+Green light on microcontroller visible from top
+
+Red end stop light on X-Axis
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 5
+Sub-module Introduction 3D Printer Testing To test the 3d printer, we test each part separately, starting from simplest to test to more complex. This makes it easier to fix anything that might not be working.
+Sub-module Functional Knowledge 3D Printer Testing Each component of the 3d printer should be tested before attempting a 3d print.
+The conceptual testing steps, which are outlined in detail in the next pages, are:
+Test the x-axis motor with x-axis movement
+Test the y-axes motors with y-axis movement
+Test the z-axes motors with z-axis movement
+Test the thermistor
+Test the extruder motor
+
+III. Instructional
+Final Assembly - Motion Testing
+
+The next steps test each part of the printer step by step. Whenever unplugging or re-plugging cables on the RAMPS board it is critical that the power cable is UNPLUGGED. Disregarding this step can result in fire and damage to yourself or the printer.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 6
+Step 28.1: Test drive the X-Axis Motor Open Lulzbot Cura on your computer.
+Download a Test Cube - you must use a print file for the control panel to appear. Drag and drop the cube STL file into Cura. Click on the Control Button at the top of the screen. Then you will be taken to the Control Panel:
+
+
+
+
+
+
+
+
+
+Move the X carriage by hand, and verify that it can trigger the X end stop. You will see the end stop light up when triggered.
+Identify the reset button on the Arduino. It is a small button on the upper left hand side of the Arduino. Test press the button to ensure that your Arduino resets.
+With your finger on the reset button, hit the Home X button on the control panel. The X carriage should move either to the end stop and trigger the end stop - or away from the end stop. If the end stop triggers properly, you know the X motion works. If the motion is opposite of the end stop, you need to reverse the stepper motor direction.
+
+III. Instructional
+Final Assembly - Motion Testing - X
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 7
+Step 28.2: Confirm the direction of the X-axis motor
+
+
+
+
+If the extruder moves incorrectly, unplug the power, flip the plug on the RAMPS board 180 degrees, plug in the power again, and then repeat the movement test.
+Step 28.3: Press X Home You should see the extruder travel to the left side, hit the end stop, move back slightly, and then retrigger. This is the desired and proper behavior. Do not move on unless you observe this behavior.
+The end stop will click and light up when it is hit.
+
+
+The x-axis is now correctly configured. You can press the right and left motion buttons on the Control Panel in Cura - and the X axis will move accordingly. Note that prior to homing, you would not be able to move the axis fully.
+Step 28.4: Label the motor cable  Label the X-Axis motor cable with the following information:
+“X” for X axis
+The color at the top of the cable plugged into the RAMPS board so you know the correct orientation. Or if the plug is white, color the top edge of the plug black with a sharpie to denote the correct plug orientation.
+
+III. Instructional
+Final Assembly - Motion Testing - X
+
+Whenever unplugging or re-plugging cables on the RAMPS board it is critical that the power cable is UNPLUGGED. Disregarding this step can result in fire and damage to yourself or the printer.
+
+Make sure the end stops are plugged in, with the green wire to the right.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 8
+Step 29: Testing the Y Axis Motors
+Do only one Y motor at a time to eliminate any ambiguity regarding which motor is working. When working on one Y motor at a time - note that using one motor to move both axes puts additional mechanical stress on the XY axis assembly.
+Thus, hold one finger on the reset button, press the Y Home button in Cura - and as soon as you observe the motion, hit the reset button. Correct the motion as needed, and then label the cable before moving onto the second Y motor.
+
+III. Instructional
+Final Assembly - Motion Testing - Y
+
+Note that for the X and Y homing operation - the expected behavior is:
+Carriage moves towards endstop
+Carriage hits the endstop and bounces off
+After bouncing off, the carriage hits the endstop again
+If the bounce motion does not happen, something is wrong
+Check wiring or replace the stepper driver
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 9
+Step 29.1: Plug in the Y-Left stepper motor  Plug one end of a stepper motor wire into the Y-Left motor. Remember that power must be off before you do this.
+Plug the other end into the RAMPS board below the X-Axis stepper motor wire.
+Step 29.2: Test the Y-Left motor Follow a similar procedure as for the X Axis  motor - where you hit the Y homing button.
+
+III. Instructional
+Motion Testing - Y
+
+Y-Homing
+
+Z-Homing
+
+Home all axes
+
+X-Homing
+
+Y-L
+
+Y-R
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 10
+Black, Red extruder power cable
+
+
+			                   	Extruder large fan, heater cables
+
+				Heated Bed from MOSFET
+
+
+
+
+
+
+
+ 			 x-motor     extruder-motor
+
+
+
+     			  y-left		         y-right
+
+
+
+
+            z-front, z-back
+
+					       Extruder-
+                                           thermister
+
+						Thermister-
+Heated bed
+
+
+   	   Exp2-cable               Exp1-cable
+
+Relevant RAMPS Board Pins
+
+X-axis endstop
+
+
+
+ Y-axis
+-endstop
+
+Z-probe
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 11
+Step 30.1: Unplug the Y-Left stepper motor from the RAMPS board  We want to test the two Y-motors independently so unplug the Y-Left motor for now while we test the Y-Right motor just like the Y-Left motor. Remember to unplug power when disconnecting stepper wires.
+Step 30.2: Plug in the Y-Right stepper motor  Plug one end of a stepper motor wire into the Y-Right motor.
+Plug the other end into the RAMPS board into the set of plugs to the right of where you had the Y-Left motor plugged into.
+Step 30.3: Test the Y-Right motor  Test and correct the Y-right  motor just like you did for the Y-Left motor.
+Step 30.4: Label the motor cable
+Label the Y-Right Axis motor cable with the following information:
+“Y-Right”
+The color at the top of the cable plugged into the RAMPS board so you know the correct orientation
+
+III. Instructional
+Final Assembly - Motion Testing -Y
+
+Y-L
+
+X
+
+Y-L
+
+Y-R
+
+Y-R
+
+Y-L
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 12
+Step 31.1: Re-plug the Y-Left stepper motor  After testing each Y-motor independently, go ahead and plug the Y-Left motor in to the RAMPS board again.
+Press Y-Home in CURA to now test both motors at the same time.
+
+III. Instructional
+Final Assembly - Motion Testing - Y
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 13
+Step 33.1: Plug in the Z-Front stepper motor and test
+Follow the same procedure as the Y axes, testing one Z
+motor at a time. See notes on next page.
+
+Step 33.2: Unplug the Z-Front stepper motor and label the
+Z-front Wire. Test the Z-Back motor by itself and label when
+done.
+
+Step 33.3: Home the Z Axes
+Reconnect both Z motors. Plug in the Z probe, with green wire to the right. Home the Z axes to make sure that they move up towards the extruder. Reset the controller when you see the axes moving as they should.
+
+Step 32: Connect the Extruder (E)  Motor Connect one end of a stepper motor wire to the Extruder motor and the other end to the RAMPS board, across from the X-Axis motor plug.
+
+III. Instructional
+Motion Testing - Z + E
+
+Y-R
+
+Z Probe
+
+Z Motor Plug
+
+Note that the 2 z motor plugs are next to each other. It does not matter which motor is connected to which plug as long as the plug has the right orientation.
+
+2 Z Plugs
+
+Z
+
+Z
+
+E
+
+Y-L
+
+Y-L
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 14
+III. Instructional
+Z axis motion testing notes
+
+1. Plug in the Z probe 3-wire connector to RAMPS  with the green wire facing right.
+2. Note that Z Up in cura means the bed is moving down. This is an artefact of Lulzbot Cura assuming a printer with the Z axis lifting the print head. In the OSE case, the Z axis lifts the print bed - not the print head. Thus, Z Up refers to the bed moving down
+3. Note that the axes should drop for 1-2 seconds before beginning to move up. This is an artifact of the motion algorithm.
+4. Verify that the bottom of the Z probe blue tip is approximately 4 mm above the tip of the nozzle.
+5. Trigger the Z probe with a metal object to verify that it triggers properly - red light on top of it will light up when triggered
+6. Once both Z axes are verified for correct motion one at a time and their plugs labeled for correct orientation - home the Z axis. Make sure you move the axes so the probe is over the print bed. Once the Z homes properly, move on to the heating portion.
+
+Note about the inductive sensor: The z-probe sensor is an inductive sensor that uses a wire to detect a change in its own electromagnetic field when it gets close to metal. The range of this z-probe is set to send a signal when there is steel 8 mm away from it. Since the inductive sensor is less sensitive to aluminum, the aluminum sensing distance is more like 4 mm.
+
+What is 1mm? 1mm is the thickness of a penny, or of 10 sheets of paper.
+2mm is the width of a nickel.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 15
+Step 34.1: Connect the small (heat sink) fan  Connect the exposed ends of the small fan into the power supply. Exactly where doesn’t matter except that the fan’s red wire must go into a positive terminal and the black wire must go into a negative terminal.
+Since the terminals are already all filled up, we will be doubling up on a pair of terminals by doing this (as pictured).
+
+
+
+Step 34.2: Test small fan  Plug in the printer and confirm the fan is blowing in the correct direction, towards the heat sink.
+Since the fan is connected directly to the power supply, it should always be running whenever the printer is plugged in.
+
+III. Instructional
+Final Assembly - Small Fan
+
+It is convenient to connect the fan wires to the top-most and bottom-most terminals, where there is most space.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 16
+Step 35.1: Connect the Extruder thermistor  Make sure the printer is unplugged.   The extruder thermistor is a pair of thin red and black wires. Plug it in to the RAMPS board on the top pair of yellow pins.
+
+III. Instructional
+Extruder Connection
+
+Step 35.2: Connect the Extruder heater
+Plug the blue wires in to the last pair of terminals on the blue plug area of RAMPS board, labeled “Heat 1”.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 17
+Step 36: Connect large fan
+Connect the red and black pair of large fan wires to the middle pair of terminals on the blue block labeled “Heat 2”. The red wire on the left and the black wire on the right.
+This fan cools down the area around the nozzle so that the heated plastic quickly turns into solid after it comes out of the nozzle.
+
+III. Instructional
+Final Assembly - Heat Bed
+
+Step 35: Connect MOSFET signal wires  to the  RAMPS board The MOSFET cables are small white cables that come out of the MOSFET.
+These cables go into the left-most pair of terminals on the blue block of the RAMPS board, labeled “Heat Bed”. The left wire from the MOSFET should go into the left-most terminal on RAMPS.
+Step 36: Connect  heatbed wires to MOSFET
+Connect the red and black pair of cables from the heatbed to the MOSFET. This is how the heat bed will receive its power.
+Insert the red wire to the top terminal and the black wire to the terminal directly below.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 18
+Step 37.1: Connect heatbed thermistor  Plug in the heatbed thermistor directly below the extruder thermistor - on the next pair of pins on the RAMPS board.
+
+Step 37.2: Confirm temperature is being read on Extruder  The Control Screen should show the room temperature, probably around 25 degrees (Celsius).
+
+III. Instructional
+Final Assembly - Heat Bed
+
+Nozzle Temperature
+
+Heat Bed Temperature
+
+Extrude filament
+
+Retract filament
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 19
+Step 37.3: Set the temperature to 200 degrees This tests that the extruder temperature can be increased.
+Step 37.4: Prepare to extrude when the temperature is around 200 degrees When the temperature is close 200 degrees, the program will allow you to test extrusion of filament through the nozzle.
+
+III. Instructional
+Final Assembly - Extrusion
+
+Step 38: Feed the filament into the extruder Press extruder button in Cura while putting the filament in. It should be grabbed and you can feel the filament moving in.
+If extruder is not grabbing the filament, then press the extruder button in Cura in the other direction (retract). If the filament pulls in while pressing the Retract button - then you need to reverse the stepper motor plug.
+If the filament isn’t feeding and the direction of the extruder motor is correct - then there may be a mechanical issue.  Try inserting filament again after straightening the filament or cutting a narrow point on the filament.
+
+
+
+Once filament is loaded, you are ready to test extrusion and printing.
+
+In our experience, the Prusa i3 MK2 had persistent clogging issues - so we upgraded to the Titan Aero extruder.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 20
+Step 44.1: First Print Setup Checklist
+
+At this point the entire machine has been built to a functional state. Now we itemize all the requirements for printing to achieve a successful first print.
+Check that stepper motor cables are correctly pinned - order of wires is same on one end as the other.
+In case the order of the wires on the extruder motor is not visible - test wire pairs and then follow trial and error to determine the proper order. In this picture, the order turned out to be Red-Blue-Green-Black for this specific motor:
+
+
+
+
+
+
+
+Look at the cables you’re using to connect the components of your 3d printer. Are they all plugged in? Are 4 wire plugs plugged in correctly with all pins connecting?
+Make sure that each cable has colored wires that are ordered in the same way for both ends of the wire. This means that if one cable end has 4 wires in the order of red, black, green, blue then the other end should be the same and not red, green, black, blue.
+There might be a mistake from the original manufacturer where the wires are crossed incorrectly. The wires must be in the same order so that a wire connects to where it should. Printer will not move properly if this is not the case.
+Verify that the extruder small heat sink fan is on permanently connected to power supply -- for the Titan Aero extruder, you can put your finger along the edge of the heat sink, and you should feel blowing out of the edge.
+Verify that the print cooling fan is connected to D9
+Connect the white heat bed signal wires to D8
+Connect the extruder heater to D10
+Cut excess belt lengths for all axes, leaving about 1.5  inch sticking out of the peg
+
+III. Instructional
+Final Assembly - First Print Checklist
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 21
+Check that you have the correct .ini file for Cura (see the last manual  section, Software)
+Verify that the extruder small heat sink fan is on permanently connected to power supply
+When you plug in wires, first plug in those wires that are less frequently disconnected, so the wires that may need disconnecting are more accessible
+Check the nuts under the heated bed to see that they’re all perfectly flat, otherwise the bed will be crooked
+Move bed all the way to the bottom
+Make sure bottom pegs are inserted equally deep, or the bed platform will be higher on one side than the other
+Use stacked magnets or other shims to get the level of the bed equal on both sides
+ In this bed-at-the-bottom position, check if it’s level.\
+See if the  edge of the bed and the edge of the frame  are parallel. This is a test for whether the bed is horizontal.
+Do this for the front, back, left, and right sides
+If everything is parallel, then the bed is level
+Acceptable slant is 2 mm
+Set up the filament spool holder so the printing filament doesn’t tangle
+Determine the Z Probe Offset From Extruder
+Heat bed to 50 and extruder to 210
+Press the z-home button in Cura
+Theated bed should move down initially for about half an inch, then starting moving towards the nozzle until it reaches the point at which it will generally print
+Note the distance between the heated bed at its highest level and the extruder nozzle tip. This should be somewhere around 1-3 mm
+If it is not in this range, adjust the z-probe in the sensor holder so that it’s closer or farther away from the heated bed. Make sure that the blue tip is ABOVE the level of the extruder nozzle tip
+Based on your best approximation, enter the distance - as a negative number - into the control panel by clicking: Control -> Motion -> Z-Offset
+Based on this adjustment, the the printer will move closer to the bed when it actually prints. This calibration is important for getting a good first layer print. A good first layer is important because it ensures that the 3d printer is printing objects on a stable foundation.
+You only need to do this initial offset ONCE. You will fine tune this in your first test print.
+
+III. Instructional
+Final Assembly - First Print Checklist
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 22
+Once all motion has been verified and a rough Z Offset was determined, it's time for plastic extrusion.
+1. Plug in the extruder motor. Try to push the filament through the extruder with your hand. For the Titan Aero, use the thumb wheel to press filament through.
+a. Filament should extrude nicely through the nozzle
+b. Set proper tension on the filament with the Tensioning Thumb Screw
+i. This allows the filament to be grabbed by the motor pulley
+ii. This should not be too tight, or the filament will require a lot of force to push through
+iii. This should not be too loose, or the drive gear will slip on the filament
+iv. You should compress the spring in the tensioner  such that the space between each winding of the spring  is about the same width as the diameter of the spring wire
+v. Check that you can still turn the extrusion thumb wheel because if it’s too tight, then filament won’t be able to pass through
+2. Continue to test extrusion in 3 ways:
+a. Manual feed: push the filament through the nozzle with your hand
+i. Press down on the tensioner so that you release the filament - otherwise you will be fighting against the drive gear
+ii. You can still rotate  the drive gear if the motor is not engaged
+iii. If the motor is engaged - you won’t be able to make the drive gear rotate, so the only way to push filament through manually is by releasing the drive gear tension by pressing down on the tensioner
+b. Thumb wheel feed: use the black thumb wheel to pass filament through the extruder.
+i. Turning the thumb wheel in one direction extrudes filament, and turning it the other direction retracts the filament
+c. Use Cura to press the extrude button and watch the filament flow out
+i. You can extrude and retract via Cura
+
+III. Instructional
+Final Procedure for First Print - 1
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 23
+Once proper extrusion is tested, you can do your first test print.
+1. Test direction of extrusion in Cura. Hold the filament with your hands above its entrypoint and see which direction it goes in when you hit the Extrude button in Cura.  If the extruder is extruding in the wrong direction, reverse the plug and try again.
+2. Run Cube test print. During this step - you will obtain a final Z Probe Offset value, which allows you to print reliably from there onwards
+a. Plug the USB cable to the 3D printer
+b. Open Cura, and drag-and-drop the Cube into the Cura window
+c. When preparing the print in Cura - use 20 lines of Brim (see Software section of Manual)
+d. Press Control ->  Print in Cura and let the cube print
+e. The printer will go through its bed leveling procedure and start the print
+f. Once the print starts - you can do real-time adjustment of the first layer:
+i. In the Tune menu of the LCD screen - select Babystepping for the Z axis
+ii. Adjust up or down until the print is clearly adhering to the print surface
+1. Note that we selected 20 lines of brim so you have ample time to adjust the initial layer height until you see it is correct
+iii. Observe the Babystepping value that you ended up using
+iv. Go back to the Control menu on the LCD and add the Babystepping value to your Control-> Motion->  Z Offset value as the Test Print goes to completion
+v. Go back to the Control menu and hit Store Memory to save your new Z offset value while the print runs
+3. Now your printer has a fine-tuned Z Probe Offset - and you can print reliably from here on.
+4. Observe the first finished print. If print is satisfactory - the bottom layer will be smooth after print is finished. That marks the correct Z probe offset.
+a. If you are not satisfied with the result - redo the Cube test print. Adjust Babystepping and add the new Babystepping value to your Control-> Motion->  Z Offset  just like before.
+5. If the cube tests successfully, move on to cable routing  -- your printer is not complete until the wires are out the way because they can jam proper motion and eventually they’ll get worn down from abrasion during long prints. For cable routing, we need the cable chain - the next section.
+
+III. Instructional
+Final Procedure for First Print - 2
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 24
+This procedure applies to any tightness of motion - with specific emphasis on the Y axis where tight motion is especially problematic.
+One of the  most common issues is Y motion tightening up because the X axis wasn’t fit correctly. This will be an issue most likely near the ends of the rods. In the middle of the rods - the rods can bend and allow motion to happen. But towards the end of the rods - the frame constrains them and prevents them from flexing. If your Y axes bind up - go back and redo the X axis fitting procedure carefully. Also loosen the screws going into the X axis nut-catchers to determine if the X axis is pulling excessively on the Y axes. Here are 5 issues and their solutions:
+1. Y axes are not parallel - The worst case scenario is where the right and left sides of the frame are not parallel - because the frame was not built correctly.  You can measure distances between the sides to verify this point. You need to be within about 1-2 millimeters of parallel for smooth motion to occur. The good news that you can correct completely for an un-parallel frame either by shimming or by allowing one side to remain slightly loose. To shim the frame - put a washer or spacer under the motor or idler piece such that the Y axes attain parallel orientation to one another. One shim should suffice. You can also make one side loose. Note that for perfect Y motion to occur - only one of the Y axes is sufficient to provide perfectly constrained linear motion. You can keep the other side loose - by either loosening the M30 bolts going into the nut catchers - or loosening the  linear bearings. We put tape around the linear bearings to make them tight - and this tape can be removed - but on one Y side only so that the other Y side provides the perfect linear motion.
+2. Obstructions on rods - rods may get rusty, or get weld spatter, solder, or other damage on them. Inspect them and sand or grind them if needed, then apply lubricant. Diesel works well as a lubricant.
+3. Other obstructions, such as cables pulling - make sure that cables, plugs, cable ties,  or other artifacts are not interfering with axis motion
+4. Overtightened bolts - Note that idler plastic can deform and pinch the idler bearing or belt if overtightened. Note also that if the carriage is overtightened, the plastic linear bearings can deform inside the deformed carriage. It is also possible that over-tightening the motor piece can cause similar damage. All of these cases can bind up the motion and cause skipped steps.
+5. Linear bearings are tight or broken - Balls can fall out of metal linear bearings, and plastic bearings can deform by overtightening. Bearings can get dirty or damaged, and can lock up if something falls inside of them and jams them. Check that your bearings are in good condition and that they slide smoothly on your rods.
+
+IV. Troubleshooting
+Tight Motion - Explanation
+
+## slide 25
+If motor chatters instead of moving, verify that all 4 pins of the stepper motor Dupont connector are inserted onto the motor headers
+If motor chatters instead of moving, verify that the wiring order is the same on the stepper and the RAMPS connection
+Trim off excess belts tod 1” sticking out of belt peg
+If x motor doesn’t move, check the following:
+Shut down and restart CURA
+Check that power supply is working, use a voltmeter
+Check that power to RAMPS board is working w/ voltmeter
+Check that cable is correctly set by unplugging and replugging
+Check if x-driver is broken by using the Y driver for X motion
+Home Y and move the X motor
+If this works, then the X driver is probably broken
+To do a reality check, switch x and y drivers and see if the x-motor moves in the x-position with what was previously the y-driver.
+Check that cables are correctly pinned
+Eliminate the possibility of broken cables
+Test 2 wire ends for continuity using a voltmeter
+Check for shorts by testing one wire at a time on one side and all wires individually on the other side
+Or simply check that wires are working by using wires on a working printer
+If x motor is moving but doesn’t bounce against endstop.
+Consider whether it’s a bad driver. Get a new driver and try again.
+
+In this process, what enables motor movement is electricity and signal. The power supply provides electricity. That provides power to the RAMPS board. Through diagnosis, isolate the specific  issue and fix the issue.
+
+IV. Troubleshooting
+Motion Testing Troubleshooting
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 26
+If your axis motion is  tight, there are several things you can do:
+Take the tape off the bearings.
+That will loosen up the bearing in its carriage, releasing tightness
+Remove tape on one side only - as the other side is still required to constrain the motion tightly for accuracy
+Liekly to be tight on the ends - where the rods can bend less
+Open up the y-right carriage and remove the tape.
+You can loosen just one side because the other side will keep it exatly parallel.
+Test for axis freedom:
+The ultimate test for freedom of motion isIf you can print at 400% of 50 mm/s (or 200 mm/s)  without skipping steps.
+This is a high speed - if attained - then you know that your axes can move freely
+Turn the knob on the LCD to 400% on a sample print and observe if motion skips steps
+If  Y axes do not move freely over their entire length - then they are not parallel. You will need to shim them.
+Put a shim under one side where the Y axis separation is lower.
+IF motors do not have enough force, get too hot, or make a humming noise:
+Measure the voltage setting of the stepper drivers.
+Put the black probe on the leftmost power terminal of the RAMPS, and the other probe on the adjustable screw on the Pololu drivers
+Adjust the screw up or down until you get a voltage of about 0.7V
+If Belt is Too Short and you cannot tension it
+Remove the belt and use a longer one
+Use masking tape or another kind of tape to connect the 2 belts together for easy threading through the axes.
+Tape 2 belts prior to removing the belt that is too short
+Pull the belt through the motor half piece and the idler piece
+Remove the old belt, and tension the longer belt as needed
+
+IV. Troubleshooting
+Belts, Motors, and Axis Motion
+
+## slide 27
+IV. Troubleshooting
+Fixing Bed Mounting
+
+If the heated bed is not JB-welded on properly, it can come off or be uneven. Unevenness can occur when the supporting rods are slanted or uneven in the idler pieces, so they must first be loosened from the idler pieces.
+Step 1: Loosen the bed rods from the Z axis by loosening the idler bolts
+Note: this method only works when there’s 1-2 nuts that are unattached or not 100% flat on one rod. If you have nut(s) that are incorrectly attached on both rods, then you need to use sandpaper to detach the heated bed completely and start from scratch.
+Turn the frame on its side, so you can see the heated bed facing you
+Turn the frame around so you can use a drill . At this point, the  the heated bed perpendicular to the ground. Loosen the rods with a power drill so that there’s enough flexibility to even out the bed rods
+Turn the frame upside down. You can get a good look at the bed, which you will be using clamps to connect the bed to the nut. By using clamps, you don’t have to take apart the 3d printed bed.
+Step 2: Prepare for JB KwikWeld.
+Buff the underside of the bed with sandpaper so that the glue will stick.
+Use vice grips to hold bed to the nuts by clamping over the PEI surface on one ide and over the rod on the other side
+Prep the JB weld.
+Put on as much goop as the nut the will hold, so that it’s secure.
+Wait until the JB KwikWeld dries for 5-10 minutes.
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 28
+Filament Feeding Clogs always happen when using small nozzle sizes (0.5 mm or lower). It’s not a question of if, but how often. There are 4 basic steps for unclogging that you can do rapidly:
+Take the extruder to working temperature, and pull out the filament. Observe the filament and its tip to verify  if it does not have a visible bump preventing proper feeding. Snip off the end until you reach virgin filament, and re-feed through the extruder until you can see manual extrusion. If you have trouble getting to manual extrusion - straighten the filament or cut a point on it and re-feed.
+Use a stiff wire, such as welding wire, to poke through obstructions. Possibly increase the temperature and turn off the extruder cooling fan - but note that you can melt the extruder if you disable the extruder cooling fan. Thus, disable the cooling fan only if you know what you are doing. The purpose of increasing temperature is that if solidified plastic is giving trouble above the melt zone - then adding more heat may melt or soften that plastic and allow it to be extruded.
+If you can feed all the way up to the nozzle but no further, then your nozzle may be clogged. Use an acupuncture needle - 0.4 mm for a 0.4 mm nozzle - and insert it through the hot nozzle aperture to give it an enema. Try feeding manually again. You can tell how far you are able to reach with a filament by comparing the inserted length to the length of the extruder pathway.
+If you cannot poke the needle through the nozzle - try a cold pull. For a cold pull - heat up to working temperature and melt plastic up to the nozzle - then turn off extruder heat. When temperature drops to 120C for PLA - pull out the filament. This will hopefully pull out any debris or stuckage together with the semi-melted filament. Test if extrusion happens, then try again.
+That’s it for easy steps. Next you will need to use vice grips and a wrench to take off the nozzle. Stuckage may occur anywhere - so in the worst case, you may need to take the entire extruder apart.
+First, remove nozzle and see if plastic feeds easily with the nozzle removed. Clear or replace nozzle.
+If you need to go deeper - disassemble the extruder. Look for where there might be stuck plastic. Poke out with welding wire or drill out with small drill bit.
+Use a heat gun to heat up the heat sink, neck, or nozzle  where the plastic is stuck. But be careful of caramelizing the plastic, as a heat gun doesn’t have temperature control.
+Ideally, you can heat up the nozzle with a heat gun - then you can test manually that you can feed plastic through the nozzle to test that the nozzle is unclogged.
+If you still can’t feed through the nozzle when hot and when  extruder is taken apart, then replace the nozzle.
+You can submerge the nozzle in acetone in an attempt to unclog and reuse the nozzle
+
+IV. Troubleshooting
+Clogs
+
+[notes]
+2 terminals
+Direction current flows
+It flows from poositive to negative.
+It’s a potential that compares with being uphill to downhill.
+
+## slide 29
+Snip-off excess belts so that no more than 1.5” is sticking out
+All axes move smoothly
+All end-stops and the Z probe trigger
+Z probe offset is set
+Both bed and nozzle temperature show the correct value on the LCD screen
+Bed and nozzle are heating properly
+Printer works with SD card inserted, without connecting to computer
+Extruder cooling fan is on whenever the printer is turned on
+All wires are labeled for their respective axis and for correct orientatio
+Z offset has been set and adjusted through Babystepping.
+Correct Z offset was saved
+Printer prints test cube reliably every time
+
+V. Completion Checklist
+Final Assembly
+
+## slide 30
+VI. Design Considerations
+Final Assembly
+
+Design of 3D Printer
+The 3d printer has a stationary bed (moves only in Z) as opposed to the bed moving in the Y direction like most hobby printers. A bed that is moving in the Y direction cannot support tall, thin prints, which would break off the printplatform during printing. To achieve industrial performance, the OSE stationary bed allows tall and thin geometries to be printed at high speed - for example, panels of glazing printed in the vertical orientation on the print bed.
+Power supply size The 3d printer only needs 12 Volts to operate, so why is power supply so big?
+Because of its safety features - as a lot of the circuitry revolves around safety features.  Complexity could be reduced by using a breaker instead of advanced safety features. 360W for the current power supply is 3 Amps of 120 AC. You can be safe, avoid complexity, and mill a version with the circuit mill if you simply include a breaker instead of all the safety circuitry. It’s $20 so not expensive but it’s large in size.

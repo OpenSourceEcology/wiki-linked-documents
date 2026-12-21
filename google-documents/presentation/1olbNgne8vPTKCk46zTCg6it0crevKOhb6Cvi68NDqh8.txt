@@ -1,0 +1,309 @@
+Title: Water System
+Source: https://docs.google.com/presentation/d/1olbNgne8vPTKCk46zTCg6it0crevKOhb6Cvi68NDqh8
+Linked from: https://wiki.opensourceecology.org/wiki/Kyle_Log; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_Water_Purification
+
+Index
+Water Purification Panel
+Pond pumping
+
+Water Systems Requirements
+The Most Integrated Water System in the World
+Oxyhydrogen, oxygen, and hydrogen production for agriculture, energy,  and manufacturing. Mycoremediation.
+Greywater recycling to potable.
+Later Phases
+Provides all water needs of a household and site agriculture operations
+Can perform in freezing weather
+Includes rooftop collection + first flush
+Requires zero maintenance for up to one month.
+Maintenance schedule is 1 hour per month including biogas generation
+Potable water meets or exceeds industry standards
+Adequate pressure is provided for household purposes
+Meets or exceeds the water component of the Living Building Challenge.
+Outgoing water quality is better than the incoming water (runoff, rain).
+Blackwater from sink and toilet is processed into cooking fuel 
+Provides water for aquaponics
+Includes freeze-proof hydrant for fire protection and garden watering
+Utilizes 100% direct solar electric (PV) energy (no battery power except for pressure tank)
+Charging input offsets battery drain during daytime
+Open source + IoT data collection for water quality and purity.
+Urine collection for fertilizer
+Greywater infiltration to landscape
+
+Water System Engineering Breakdown
+The Most Integrated Water System in the World
+Aquaponic Pond
+Cistern
+Household Plumbing
+Gravity Energy Storage
+Rooftop Catchment
+Greywater Soak Pit
+Urine System
+Surface Water Pond
+House
+Oxyhydrogen Storage
+Summer Outdoor Fish Pond
+PV Water Pump
+Separating Toilet
+Biodigester
+Plumbing Plan: rooftop, cistern, fish pond, pond, greywater,  plumbing, filter, p-tank, hydronics, hot water, gravity tank, hot water integ with stove, biodigester outlet, automation, solar pumping on pond?, Sep Toilet juice
+Water Purification Panel
+Gross Filtering
+Potable Water
+Hydronic Heating
+Garden Hose
+Surface Water Pond
+First Flush Filter
+
+Water System Stages and Purity Levels
+The Most Integrated Water System in the World
+Bulk Surface Water
+Outdoor Catchment Pond
+- Window screen strainer for hydrant water
+- 50 mesh filter
+- Garden watering hydrant
+- Aquaponic Pond Filling
+Roof Catchment
+Raw Usage + Bulk Filter
+Sources
+Cistern
+Sand Filter
+Filter Bank
+Storage
+Ozonator
+- Toilet flushing after sediment filter
+- Drinking water
+Purification
+Filter Bank
+Chemical + Ceramic
+- Kitchen
+- Bathroom
+
+Utility Pump
+DC Pump Backup
+Pond Pumping
+Cistern
+Strainer
+Hydrant
+Pressure Switch
+Electrical Panel
+Priming
+Access via Hose
+Pond
+100 mesh filter
+120 AC
+24 DC
+Electrical Switch on Hydrant
+NC Greenhouse Pond Fill via Hose
+Normal Operation:
+Low signal on Cistern starts utility pump to fill cistern
+Overflow goes into aquaponics pond
+Pumping termination occurs via aquaponic float switch
+If float switch shows not full condition after a set time, pumping continues until float switch shows full
+Pumping stops after 
+Hydrant can also be turned on manually - and water is diverted automatically to hydrant because cisterns are higher than hydrant
+Float switch in Pond Logic Signal
+= manual switch, water or electric
+= electrical lines
+RC Switch
+Sand Filter
+Manual Timed Pond Fill Trigger via Arduino Logic
+Check Valve allows full fill of suction line for priming
+
+Mesh sizesSand filter - 20-100 micron filter
+Zeolite sand- down to 5 micron
+20 grade silica - down to 20 microns
+Glass sand filters chloramine due to glass charge, can go down to 9-3 microns
+1” $54
+1000 Mesh
+13 microns
+3x5x15 inch
+Sand Filter. Gets water crystal cl
+1” $54
+500 mesh
+25 microns
+3x5x15 inch
+Main Question: frequency of washing out ceramic filter depends on the purity of incoming water. May have to put this in final sink filter. Likely will be good with rain water, more questionable with pond water.
+
+Proposed Concept
+Sand Filter
+Roof Catchment Cistern
+Shower
+Pressure Tank
+12V
+Water Pump
+20 gallon gravity (2nd floor) pressure tank for backup if pumps go out
+Is pressure tank necessary if we have on-demand pumps?
+Is this needed? Can we retain prime if cistern and pond are below the house?
+Pressure Tank
+Outdoor Pond
+24V
+Lift Pump
+Activated Carbon (eats heavy metal) + 
+Filter Housing
+
+
+Ozone generator - PDF says 10 minutes for 5 gallons of water; but diffuser can’t be more than 4” under water:
+0.6 grams/hour - but rating is in pure oxygen, so .1g/hr on air
+Ozonated water is safe to drink
+Much better: pump not included., $17: just the generator, needs air pump: 
+Ozonation
+
+Types of large-flow filters and backwashing of sand filter - https://www.youtube.com/watch?v=uEn7QiTktPg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Backwashing a sand filter - https://www.youtube.com/watch?v=21oPUwgMsQE
+Filter Notes + Parts
+
+Pressure Rating of IBC Totes
+
+60 PSI does not work 
+Totes apear to be rated for 5 PSI 
+8’ of head - or a stack of 2 totes - is 8/33 of 15 psi, or 4 PSI.
+
+Water System Overview 
+16’
+48’
+16’
+32’
+bath
+Utility
+4’x6’x20’ tilapia pond
+3600 gallon
+30,000 Gallon pond
+Grey water
+Drain
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12’
+N
+Digester Bag
+Bio-Digester
+Stove
+Water Catchment
+12’
+12’
+Urine
+Line
+Greywater Line
+Blackwater Line (from kitchen sink and toilet)
+Water Supply Line from Pond
+Water Supply from Roof Catchment
+Overflow to Natural Pool
+Hydronic Heating of Pond
+TEG Cooling from Pond
+Water Supply Line to Aquaponics
+Hillbilly Heater
+
+Earthship Style Filter
+Priming in case 
+of air lock
+
+
+
+Video explaining this system including part links:
+1000 mesh 
+filter
+500 mesh 
+filter
+Filter Housing
+100 Mesh Filter
+Toilet + Washing Machine Water
+
+Filter Bank 1
+Buy 10” Canisters (3), with ¼” Ports
+Wrench for 10” Canisters
+¼” Male to ¼” Quick Connect Fittings (2)
+Also need Teflon Tape
+Also need O-Ring Lube
+Can’t tell what kind of philips screws we need for the Z-Bracket
+
+Filter Bank 2
+Buy 10” Canisters (3), with ¼” Ports
+Wrench for 10” Canisters
+¼” Male to ¼” Quick Connect Fittings (2)
+Also need Teflon Tape
+Also need O-Ring Lube
+Can’t tell what kind of screws we need for the Z-Bracket
+
+Module               Overview
+Critical Part of System
+Full List of Filter Bank Parts Here:
+
+Sand Filter
+PVC screw-on cap
+20 holes, ⅜”
+PVC Cap
+Epoxy
+Sediment filter
+PVC cap
+¾” PVC
+6” version - 8 gallons per 6’ length
+Pool filter sand - one bag ~2.5 gallons
+Make it modular in bags of 
+Aquaculture filter charcoal
+House sediment filter
+10” whole house filter
+6” PVC pipe
+1” PVC Union 
+
+Mohammed
+
+Mohammed
+What I have is going to be the typical water organizing module for an earthship. It has 50,500,1000 mesh filters with a drinking water filter (we use a ceramic filter here). The 1000 mesh and drinking filters are just for drinkable water. This is all in addition to a 30/50 water pump and a pressure switch, pressure tank. Now You can add these instead of the drinking water filter (sand, charcoal, ozonator, etc.)
+
+A couple of comments on the off-the-shelf design:
+1) The overall cost is ~ $1000. A chunk of the cost is the pump and the ceramic filter.
+2) I don't know how sand and charcoal do filtering sediments. I can put more research into it to see how they compare to simple mesh filters.
+
+
+
+
+Kyle
+I pulled these out of the Earthship book, looks pretty similar to the picture, at least at first glance.
+Not sure what the proper substitutions would be for 50 / 500 / 5000 mesh vs using sand / charcoal / etc., but I'll do some digging.
+http://designedbyinstinct.com/waterfilters/
+I found an excellent video on this system as an FYI:
+https://www.youtube.com/watch?v=WCC4TOYYGF8
+
+The Supervillains
+Purification Theory - Kyle
+
+Filter Bank 2
+Wrench for 10” Canisters
+This particular system might be better suited for desalination than pathogen removal, will need to confirm
+
+Filter Bank 1
+Buy 10” Canisters (3), with ¼” Ports
+Wrench for 10” Canisters
+¼” Male to ¼” Quick Connect Fittings (2)
+Also need Teflon Tape
+Also need O-Ring Lube
+Can’t tell what kind of philips screws we need for the Z-Bracket
+AMAZON
+amazon

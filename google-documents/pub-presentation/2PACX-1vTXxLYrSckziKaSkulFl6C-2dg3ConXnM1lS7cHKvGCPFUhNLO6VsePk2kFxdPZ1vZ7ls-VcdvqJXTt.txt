@@ -1,0 +1,273 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTXxLYrSckziKaSkulFl6C-2dg3ConXnM1lS7cHKvGCPFUhNLO6VsePk2kFxdPZ1vZ7ls-VcdvqJXTt/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Universal_Axis
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+Contributors:
+
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Universal Axis
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Open Source Ecology Universal Axis Table of Contents 1
+
+Summary – – How to build and design the Universal Axis – based motion or system for any CNC drive or automation application. Symmetric vs unsymmetric axes. Scaling in size and power. Universal drive system. Adding a rotary axis. How to attain 10 micron precision with 180 lb drive force, and 1000 lb of drive force with 1000 micron precision. Focus here is the mechanical system. Further  details on the controller and software, and the design ofspecific machines isfound in other lessons.
+Applications – by understanding principles here, you will be able to design a Universal Axis-based precision motion system for any project – and you will be able to understand whether it will hold structurally, and combined with another design session – whether it will have the correct speed and torque.
+
+1. Introduction to the Universal Axis, precision motion, linear and rotary motion
+1.1. Position and feedback
+1.2. Force and backlash
+1.3. Range of applications - possible toolheads, geometries, any sizes
+1.4. Extension to rotary motion - planetary gears + split ring planetary gears and their range of applications in thermoplastics
+2. Understanding the Universal Axis Parts
+2.1. Design Requirements and Design Rationale
+2.2. How it works - straighness, strength, accuracy
+2.3. Why it works
+2.4. Universal Axis Diagram (14 parts)
+2.4.1. Function of each part
+2.4.2. Materials and properties of each part
+2.4.3. Specifications and back-of-the envelope calculations for each part
+2.5. Universal Axis Configurations
+2.6. Assembling a Universal Axis
+2.7. Belt tensioning
+2.8. Tightness mediation mechanism for axes
+2.9. Using load-bearing springs
+2.10. Lubrication
+3. Understanding the Control System
+3.1. Control system requirements
+3.2. How it works
+3.3. Why it works
+3.4. RAMPS + Marlin Implementation and scalability
+
+## slide 3
+4. Quality Control
+4.1. 3D printed part quality control
+4.2. Assessing the quality  of components
+4.3. Belt tension measurement - sound spectrum app + force measurement
+4.4. Performance measurements - force, speed
+4.5. Checklist for proper functioning of a single Universal Axis
+4.6. Checklist for proper functioning of multiple axes
+5. Admissible Parts, Materials, and Designs - Axis + Controller
+5.1. Admissible part specifications
+5.2. Material choices for each component
+5.3. Assessing the quality of a design
+5.3.1. Working area, force+speed
+5.3.2. structural stability,
+5.3.3. Workflow ergonomics, mounting and accessing the  workpiece,  part harvesting
+5.3.4. Safety - operator and facility considerations
+5.3.5. Maintenance + accessibility of components
+5.3.6. Wiring
+6. Performance and design limits
+6.1. Size
+6.2. Accuracy - step size, air bearings
+6.3. Force - friction
+6.4. Materials - all plastic design; metal
+6.5. Materials cost baseline and reduction by recursion
+7. System integration
+7.1. Overall Workflow with the Universal Axis system
+7.2. Software and toolpath generation
+7.3. Power Sources - off-grid and on-grid operation
+
+Universal Axis Table of Contents 2
+
+## slide 4
+8. Machine design with the Universal Axis
+8.1. Connection to frame
+8.2. How to Mount Toolheads
+8.2.1. Using symmetry in support of axes and toolheads
+8.3. Different geometry options and choosing the best one for a given application
+8.3.1. Machine application and force considerations
+8.3.2. Workpiece weight considerations
+8.3.3. Toolhead speed and acceleration considerations
+8.3.4. Tool torque considerations
+8.3.5. Geometry consideration for enclosures
+8.3.6. Ambient temperature and max temperature tolerance of parts
+8.3.7. Choosing the best geometry based on workflow
+8.3.8. Material use efficiency considerations
+8.4. Tolerances and Accuracy - understanding critical and non-critical considerations for motion
+8.4.1. Frame accuracy considerations
+8.4.2. Axis straightness
+8.4.3. Using single Axes in each direction for added degrees of freedom - advantages and disadvantages
+8.4.4. Parallel axes and maintaining parallelism of axes
+8.4.5. Perpendicularity Considerations
+9. Connecting, Stacking, Multiplying Axes
+9.1. Transverse connection options
+9.2. Horizontal vs vertical axis orientation - 4 options
+9.3. Stacking and superposing
+9.4. Multiple units on the same rail
+
+Universal Axis Table of Contents 3
+
+## slide 5
+10. Scaling
+10.1. Extensive - possible lengths, beam deflections
+10.2. Intensive - increasing size and considerations
+10.3. Metal-plastic composites
+10.4. Controller scaling
+10.5. Space requirements
+10.6. Wiring considerations
+11. Machine Classes
+11.1. Non-contact CNC  with 10 micron accuracy
+11.2. Medium-Heavy CNC machining with 180 lb tool force and 10 micron accuracy
+11.3. Extreme Duty CNC Machining with 1000 lb tool force and 1 mm accuracy
+12. Designing Your Own CNC Machine
+12.1. Choosing performance requirements and parameters
+12.2. Evaluating the tree of technological choices
+12.3. Performance to cost ratio and calculation of key performance parameters
+12.4. Determining axis geometry for the particular application
+12.5. Verification of structural integrity
+12.6. Integrating the tool head
+12.7. Adding functional support systems
+12.8. Good design practices - 6 factor design and top OSE Specifications checklist
+12.9. Design considerations for controller integration
+12.10. Final Design Checklist
+12.11. Using Part Libraries in FreeCAD
+12.12. Collaborative design process
+
+Universal Axis Table of Contents 4
+
+## slide 6
+10. Building Your Own CNC Machine
+10.1. Keeping low parts count and simplicity of design
+10.2. Collaborative vs solo build process
+10.3. Test-driven design
+10.4. Frame build procedure
+10.5. Axis build procedure
+10.6. Best practices for attachment of axis to frame
+10.7. Controller Build
+10.8. Wiring management
+10.9. Adding enclosures
+10.10. Testing Procedures and data collection
+11. Evaluation
+
+Universal Axis Table of Contents 5
+
+## slide 7
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 8
+2.4 Universal Axis Diagram - Motor Piece
+Critical Design Elements
+
+1. Rod hole
+2. 2 piece sandwich
+3. Motor Hole
+4. Exterior nutcatcher
+5. Belt hole
+6. Motor mounting screws
+7. Motor Screws
+Optional:
+1. Magnet Holes
+Useful:
+1. 2-sided belt hole
+
+Motor Piece
+
+Rod Hole
+
+Belt hole
+
+nutcatcher
+
+Main Bolt Holes
+
+Motor Holes
+
+## slide 9
+2.5 Universal Axis Configurations
+Connectability Options to Itself and to Other Things
+
+1. Bolting to Itself via Bolt Holes: The Universal Axis can connect to itself through bolt holes in the 3 Universal Axis pieces. Either normal bolting can be used, or the internal nut catchers can be used.
+
+Motor Piece
+
+Carriage
+
+Idler
+
+Side View
+
+Motor Piece
+
+Carriage
+
+Idler
+
+Top View
+
+## slide 10
+2.5 Universal Axis Configurations - 2
+Connectability Options to Itself and to Other Things
+
+Examples:
+
+XY
+
+X,Y
+
+X
+
+X
+
+2D motion
+
+1D motion
+
+## slide 11
+11 Peer Evaluation
+
+Distributed Evaluation Process:
+1. Answer questions in this Peer Evaluation section. The questions probe your conceptual understanding - and require integrated insight regardin a certain lesson.
+2. Pair up with another person who has taken the same lesson at Design Guide Students and evaluate as proposed on that page.
+Evaluation Questions:
+1. Propose a method/process whereby 24 people produce a complete conceptual design of  a complete Universal Axis unit for a different rod size in 1 hour. Hint: this is an application of Module Based Swarm Design.
+2. Propose a method for designing a technically accurate, 3D Printable axis piece in 1 hour with 24 people. Comment on the workflow and requirements for this to succeed.

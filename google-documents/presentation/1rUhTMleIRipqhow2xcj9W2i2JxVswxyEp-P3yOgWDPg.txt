@@ -1,0 +1,138 @@
+Title: Quality Control Lists - D3D v18.10
+Source: https://docs.google.com/presentation/d/1rUhTMleIRipqhow2xcj9W2i2JxVswxyEp-P3yOgWDPg
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Workshop_Quality_Control_List; https://wiki.opensourceecology.org/wiki/D3D_v18.10_Quality_Control_Checklist; https://wiki.opensourceecology.org/wiki/Nmap:Alex_Au_Log::18.10; https://wiki.opensourceecology.org/wiki/P:Documentation_Standards::Iterative_Documentation_Flow; https://wiki.opensourceecology.org/wiki/Quality_Control_Checklist_Protocol
+
+Axes Quality Control
+Belt moves smoothly along axis rods 
+Rods are flush with the idler bottom 
+The idler and carriage bolt heads are on the same side 
+Toothed side of belt is facing inwards 
+Carriage moves smoothly along axis rods 
+Belt peg holes line up
+Belt pegs are in the correct belt through-hole
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Build Phase 3: Linear Motion w the Belt* check the following:  * motor half piece bolts facing the right way  * correct motor plug orientation  * belt teeth facing the right way  * belt is looped around the motor  * screws are somewhat tight, but not too tightDo-together Transition: Connect the Axis* put the axis together* check the following  * all 3 pieces of axis are oriented correctly  * rods are flushBuild Phase 4: Complete the Belt* show folks the pull-apart-the-idler-trick-to-loop-the-belt* show folks the wisdom of developing intuition: try putting in the belt peg first, then pulling out* explain how belt attaches to the carriage* check the following:  * pegs facing the right way  * belt threaded through pegs correctly  * belt pegs plopped into small holeOptional Do-together Transition: Setup Positioning Feedback to 3D Printer* super glue end stop holder piece to motor piece
+Theme: First listen to your intuition. If something doesn't seem right, STOP, and get information. If you don't know, STOP, and get information. If you need clarification, STOP, and get information.In this phase, we're combatting the need to look smart and not rely on others. The most important thing is to ask for information when you need it. Nobody knows everything. But togehter we do. It's the wise person who seeks out the information they need, rather than just accepting not knowing and guessing.Build Phase 1: Preparing for Axis Movement* have a demonstration carriage for sliding things: aim for 1 per build* check the following:  * holes cut  * carriage slidesBuild Phase 2: Setting up the 3 Major Axis Components* check the following:  * carriage belt holes lined up correctly after fastened together  * idler bolt is in correct location  * motor height is OK  * test that allen wrench cannot be further tightened* bearing put together correctly* all bolts facing same direction* orientation of bolts is correct for idler, carriage
+Axes Teacher’s Guide
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+Rod ends are flush with the ends of the idler pieces
+Two nuts are present on each rod 
+Bolts are tightened through the idler pieces
+Nuts are  inside nut catchers 
+Bed Holder Quality Control
+
+
+
+Power wires are tinned on all ends
+Power wires are fixed to bed as shown and power wires are not bending sharply 
+Thermistor head touches PEI surface and is attached firmly with kapton tape
+Top of power wires are secured at or below the “CAUTION” text on the heatbed with kapton tape  
+PEI surface attached to heatbed with double-sided tape 
+Heated Bed Quality Control
+
+
+
+Theme: Use the Right Tool for the Job. The expectations of life depend upon diligence; to achieve perfect work, you must first choose the right tool. In this phase, we’re making sure to go into each task with the right tool. There are often several ways to get a job done, but using the right tools ensures ease and quality. Build Phase 1: Attach the PEI Surface with double-sided tape 
+provide a straight edge to smooth the tape flat as the backing is pulled off
+provide a razor to pop any air bubbles 
+check the following
+¼” space between edge of bed and PEI surface 
+Build Phase 2: Attach cables to back of Heatbed 
+introduction to soldering
+provide kapton tape for securing cables and mention the importance of the heat-resistance of the tape 
+check the following 
+soldering is complete
+no excess tension on cables 
+Heated Bed Teacher’s Guide
+Make 4 carriages all at once.Step 8: Build Y2 (right)(As above) Notes… put carriage, wiggle. Add tape. Test rods.Add note to top: rub the rods through to make it smoother.Put bolts in, so they’re vertical. Bolt heads must all be facing the same side, for ease of use when adjusting carriage in the future. “Socket heads”...
+
+All jumpers are attached on RAMPS board
+The RAMPS and Arduino are fully connected, with no space between and no pins sticking out  
+Solder globs on back of microcontroller are not touching each other
+All components are snugly secured
+Heat sinks are NOT touching other components on the POLOLU driver
+All 5 POLOLU drivers connected fully to the pins on the board so that the small driver screw is on the bottom 
+Screen adapter is fully connected to the bottom pins on the board
+The yellow square capacitors are vertically straight
+USB Plug is available on top left of board 
+Reset button on the RAMPS board can be pushed in 
+Nothing is accidentally lodged between the Arduino and RAMPS 
+A  9 inch red-black cable is soldered securely to the RAMPS controller
+
+Arduino+Ramps Quality Control
+
+
+
+Theme: The Struggle is Real. “If there is no struggle there is no progress” - Frederick Douglass In this phase, we recognize that accomplishment is made sweeter when it is reached by overcoming difficulty! Build Phase 1: Solder the power cable
+Introduction to soldering 
+Black end soldered to top-left-most pin 
+Red end soldered next to black 
+Solder is flat as possible and not touching each other 
+Build Phase 2: Assemble the Arduino & RAMPS
+Connect Arduino & Ramps: start from the bottom up and make sure all pins connect snugly
+Don’t be too gentle! This step takes a certain amount of aggression 
+Attach Pololu drivers 
+Check orientation - small screw on the bottom 
+Heat sinks aligned vertically 
+Check pins are fully connected 
+Attach screen connector
+Check pins are fully connected 
+Arduino+RAMPS Teacher’s Guide
+
+Make sure you can get an SD card onto the SD card slot.
+Check the arrangement and orientation of each component 
+ Arduino+Ramps
+ MOSFET
+ LED Screen
+ Power Supply 
+Corner holes line up with the frame for easy attachment with zip ties 
+Zip tie tails are cut short 
+MOSFET cable is connected and ends are soldered 
+Screen cables not reversed
+Power supply is set to 110V (check toggle switch) 
+MOSFET does not interfere with the USB plug on the Arduino
+Control screen knob can be pushed in and rotated with ease 
+Zip ties going through only back layer holes of the control screen
+Zip ties going through only back layer holes of the Arduino 
+Control Panel Quality Control
+
+
+
+Control Panel Teacher’s Guide
+
+
+Theme: Measure Twice… Drill Once. Build Phase 1: Align corners to frame for mounting
+Check that the plexiglass will be easy to mount to the frame, considering where the holes are 
+Build Phase 2: Lay out the components
+Provide a template for drilling holes through the plexiglass 
+Build Phase 3: Attach Components with Zip Ties
+Attach Power Supply
+Tip: attach upper zip ties FIRST, then bottom zip ties for greater ease 
+Tip: slide the zip tie down through the slot until it is reachable out the other side  
+Attach MOSFET
+Attach LED Screen
+Zip ties go only through holes of the bottom board
+Attach Arduino
+Zip ties go only through holes of the bottom board
+
+Theme: ?
+Build Phase 1: Heat Block Assembly
+* Nozzle unscrewed ¼ turn before tightening heat break?* Heat break is flush* Thermister ⅛ turn tightened (just a bit)* Has washer on dome screw* Bent clamp on heat block side* Heater cartridge tug doesn’t moveBuild Phase 2: Heat Block Assembly
+Extruder Quality Control
+
+Extruder Teacher’s Guide
+
+
+Theme:  Build Phase 1:  
+
+...
+Cable Chain Quality Control
+
+
+
+Cable Chain Teacher’s Guide
+
+
+Theme:  Be Creative!Build Phase 1:

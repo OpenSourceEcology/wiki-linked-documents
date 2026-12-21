@@ -1,0 +1,455 @@
+Title: OSE Internet
+Source: https://docs.google.com/presentation/d/1DkW8vWvtUWWCLe7rb1LnvKB-DyR8jWQ9DOva3jfAie8
+Linked from: https://wiki.opensourceecology.org/wiki/Factor_e_Farm_Utilities; https://wiki.opensourceecology.org/wiki/OSE_Internet; https://wiki.opensourceecology.org/wiki/Tom_Log
+
+OSE Network
+WAN/LAN 
+
+Location of Main Breaker Panel on dividing wall in mid of Hangar
+2025 Upgrades - to Hangar
+Power, air, ethernet in Bay 12 on East Side dividing wall
+1
+2
+3
+4
+ Bay 1
+ Bay 2
+ Bay 8
+1
+2
+Bay 12
+4
+
+Ok, we need the internet for Monday Dec 1, 2025 to broadcast. 
+
+Tom's buried the ethernet cable already from workshop to hangar.
+
+If you come, you can probably upgrade.
+
+This is already in HabLab - https://www.amazon.com/dp/B0DX71WNZP?ref=fed_asin_title&th=1 working.
+
+So from here, if I upgrade router in existing workshop, we should get good speed in the Hangar. 
+
+For now, we would just need to terminate the ethernet cable.
+
+Maybe send me a link for a router link for replacement for existing workshop router? Then we just plug in the ethernet cable and expect 1 Gig in hangar?
+
+https://photos.app.goo.gl/LH1k3kpMtYwyXGNGA is the media converter in Microhouse, and https://www.amazon.com/dp/B0DX71WNZP?ref=fed_asin_title&th=1 is in Hablab. So the weak link appears to be the workshop for fast speed in Hangar.
+
+Link for router in Workshop please - can you select one so I can buy it today?
+
+OR: should we be doing a ethernet to fiber?
+2025 Upgrades - Design Notes
+Yes, Hablab is Ok, so speed up to workshop should be ok. But what about the router in the workshop? That's where we are plugging in for internet. So that we should be getting 1 gig in the Hangar. 
+
+Also - we need to find the the ethernet crimp tool and connectors? It may be in one of the 3 red rolling toolboxes. If not, we should get another.
+
+For the Hangar router - can you source that? Is this one cheapo from Menards acceptable?. If we hang it in the middle on the roof - would that suffice? Should we add a bunch of wired connections?
+
+Marcin
+That switch in the hablab is described as:
+
+2.5G Ethernet Switch
+8 x 2.5G RJ-45 Ports - This means each of the 8 ports can do 2.5 GHz
+2 x 10G SFP+ Ports - These are for fiber, but I just buried the cables, so best to stick with copper
+Ports Speed Auto-Negotiation-100/1000/2500Mbps
+
+2.5 GHz should have plenty of throughput for your needs.
+
+When getting another switch, make sure it can do 2.5 GHz. Some will do 1 or 10 GHz, but (maybe?) not 2.5.
+
+The auto-negotiate is good, but best to check that when connected, it goes to the higher (2.5 GHz) speed.
+
+Seed Eco-
+Home
+Hablab
+MH4
+Workshop
+MH3
+Hangar
+2025 Upgrades
+
+Options
+
+
+Item
+Qty
+Cost Each
+Subtotal
+CRS309 core
+1
+~$230
+$230
+CRS305 switches
+4
+~$120
+$480
+10G LR SFP+
+10
+~$40
+$400
+Total Estimated Cost
+$1,110
+
+
+Seed Eco-
+Home
+Hablab
+MH4
+Workshop
+MH3
+Hanger
+
+Coverage Strategy
+
+Run 950’ direct burial armored single mode fiber to Microhouse 4.
+Terminate at Media Converter
+Run second spool from Microhouse 4 to Hablab
+Terminate at Media Converter
+Run direct burial ethernet Cat 6 from Microhouse 4 to Faculty House
+Run direct burial ethernet from Microhouse 4 to Faculty House
+Rationale: can use same trench  for 4-0 power line and ethernet from Microhouse 4 to Faculty house
+Extend to toware
+Seed Eco-Home
+Microhouse 4
+Faculty 
+House
+(Micro- house 3)
+HabLab
+Workshop
+Steps/Roller = 377/159 = 942/1051 feet 
+Steps/Roller = 236/107 = 590/707 feet 
+
+Actual Order from Anixter
+Lanexa, Kansas, USA
+
+2000’ of 12 core, direct burial - $400
+Prices vary significantly from different suppliers
+This at 20 cents per foot is great
+$100 or so shipping
+Website for this cable - 
+Berk-Tek appears to be mfg. Specs	
+Steel armor. Should be detectable with metal detector.
+
+Internet 2019
+
+Design
+Requirement
+Distribution Strategy
+Hardware Components
+Router Software
+Design for extension
+Hardware
+Electronics
+Fiber
+Tools
+Tower
+Trenching
+Budget
+Installation Procedure
+Sourcing
+Building
+
+
+
+Single Mode 9/125 Direct Burial Armored 12 Strand Fiber
+Bulk Cable no Term - 2000 feet
+
+Savannah United Electric Coop - 816.324.3155 - Border States supplier -  of Commscope 810-8199-DB
+Note it is not armored? But it’s what was used from utility to Seed Eco-Home
+SC and LC connector
+MC connector - multimode
+AC -
+Corning fiber optic cable types
+
+Other Sourcing:
+Armored direct burial -  12 fiber - Corning 52c
+$180 for outdoor cable 9/125 single mode 1000’, 6 strand or more for 12 strand. ‘Riser rated’ is not direct burial.
+Armored 6 strand OSP Amazon no rigid support? $440
+ShowMe Cables Missouri - Direct burial. $1350 quote.
+Fiber Optic Cable shop - California. $2800 quote.
+Superior Essex - see Missouri distributors
+Moberly - 2 hrs away
+Crescent Electric - KC
+Falcon - STL
+SMC Electric - Chilicothe 1 hr - Superior Essex $325/1000 Superior Essex - Chillicothe
+120123101  Superior Essex - 34c, free ground ship (check availability)
+Also -  
+Anixter in Lanexa KS has Superior Essex.- Jordan.Bellomy@anixter.com
+Wire Express - Illinois
+Van Meter in Georgia
+
+Commscope Fiber - 4 Fiber - Used to Seed Eco-Home 
+
+Tracer wire
+Unarmored
+Link to cable selector
+Link to product 
+Commscope
+Buried
+Central Loose Tube
+4 strand (comes in many variations)
+Non-armored
+Accu-Tech also has it - so does Anixter locally.
+8 strand version
+760135426   |   O-004-CN-8W-M04NS
+TeraSPEED® Single Jacket All-Dielectric, Gel-Filled, Outdoor Central Tube Cable
+
+Berktek 12 Fiber Single Mode Direct Burial
+From Anixter branch in Lanexa, KS
+2 day ground ship from IL
+
+How to Fiber a Village 101
+
+Starting from a Modem with 1 gig service
+Email Digger’s Hotline . 800-344-7483
+Get 4 core direct burial cable from Border States - 816-232-8478
+2000 feet+ of 4-strand direct burial fiber optic cable
+They also carry fiber jumper cables
+They have fiber optic tools
+Fiber Optic Cable
+Get an outdoor junction box, PVC conduit, and stakes/tiedowns for box
+Need caulk, fiber splicer, and tools
+Get outdoor fiber jumper
+Wire jumper to the inside of building
+Connect to media converter
+Connect media converter to router
+Can daisychain routers for additional service extension over miles of distance
+
+Seed Eco-Home
+Microhouse 4
+Faculty 
+House
+HabLab
+Workshop
+
+Wiring Diagram
+
+Fiber to panel
+Panel to patch cable
+Patch cable to Media Converter
+Media converter to router
+Link?
+
+Where to coil excess direct burial cable?
+SC connector to enclosure
+
+
+Steps
+
+Measure distance
+
+Use armored cable slitter -
+
+Termination
+
+Get basic kit for $100
+Leave extra fiber spooled at the distribution panel  for rework/additions
+Connect!
+Seed Eco-Home
+Microhouse 4
+Faculty 
+House
+(Micro- house 3)
+HabLab
+Workshop
+
+Patch Cable to SFP
+
+Type of connector?
+SFP LC Connectors
+Depends on handoff/termination
+
+Seed Eco-Home
+Microhouse 4
+Faculty 
+House
+(Micro- house 3)
+HabLab
+Workshop
+Link?
+Link?
+
+Seed Eco-
+Home
+Hablab
+MH4
+Workshop
+MH3
+Hanger
+
+Distances and Notes
+
+200’ stretches shown in picture (see scale at bottom)
+Seed Eco Home to Microhouse 4:
+~ 950’
+Microhouse 4 to HabLab:
+~ 650’
+Notes - Depending on your costs and how your are going to splice and terminate your fiber you could save costs with the fiber from Amazon. Ideally getting a homerun would be ideal if it is less than 1000ft. Not sure if you can source a 2000ft roll of fiber.
+So you would suggest 1000 foot run to Microhouse 4, and then media converter for another run to the Hablab? So we break the distance up into 2 with two 1000 foot runs?
+Yes. The media converter I found on Amazon should be able to go in and out with two SFP fiber connections. I placed them respectfully on the map but you may need more depending on what you want to do. I haven’t used those before but they work the same and cheap comparatively to other ones.
+It is not necessary to run fiber to Microhouse 4 as Cat 6 can run 1Gbps
+
+Terminology
+
+Outdoor fiber jumper cable or patch cable - fiber cable with plug-in terminals connecting outdoor infrastructure fiber to indoor devices. Can have LC, SC, MTRJ, or MC connectors
+Small Factor Pluggable - (SFP) - connector from fiber to switch
+Direct Burial Cat 6 - yes, it can be buried directly for up to 328 feet at 1 gig in low crosstalk environment
+Crosstalk - electromagnetic  interference from other cables
+Measuring Wheel - You could get a measuring wheel to get a close estimate. Komelon MK4512 Meter-Man 14-Inch Measuring Wheel 
+Ethernet Extender - 1000 Mbps for 800 feet over Cat 6
+Cat 6 cable
+9/125 fiber - dimensions of fiber and cladding
+SC Connector - connector from burial fiber to utility box (distribution panel)(termination box)
+Termination Box - whwere buried fiber connects to house
+FTTH Drop Cable - (Fiber to the House) the fiber that goes to the house 
+Armored fiber - good for rodent-proofing in direct burial  - and armored cable slitter - 
+
+
+
+Versatile Protocol & Features Support
+Supports Jumbo Ethernet Frames up to 9000 bytes;
+Supports QinQ and VLAN's - MTU size big enough to pass them through;
+Provides 2 slots for SFP miniGbic (Gigabit Type Only) modules, all major SFP brands are supported (SFP modules not included in set)
+Standards: IEEE802.3z/ab 100/1000/1000Base-T 1000Base-LX/SX (depends on SFP module used)
+Compliant with IEEE 10/100/1000Base-T and 1000Base-SX/LX/ZX
+UTP Port - Connect it to Gigabit or Fast Ethernet ports, it's autosensing
+
+Considerations & Recommendations:
+MPOE - Minimum point of entry
+What is a dmarc or MPOE?
+Demarcation point is sometimes abbreviated as demarc, DMARC, or similar. The term MPOE (minimum or main point of entry) is synonymous, with the added implication that it occurs as soon as possible upon entering the customer premises. A network interface device often serves as the demarcation point.
+Easement -
+Cost of Materials - Single mode vs. Multimode 
+Fiber - Cost per linear foot
+
+Redundancy- Repair of the fiber
+Power - Seed EcoHome and Microhouse 3 have solar PV so you will be good for keeping power to your equipment.
+Grounding of all equipment
+
+
+Questions
+How much does it cost to trench fiber?
+The average cost to dig 100 linear feet of trench is $800. Less expensive projects can run as little as $400 while more expensive ones are about $1,200. The payout per linear foot can range between $4 and $12.
+
+The price to install conduit for utilities costs an average of $8 per foot, which includes equipment, labor, trenching and installation of the utility. There are different kinds of conduit, but PVC is generally the cheapest. Half-inch non-metallic PVC pipe adds about $0.25 per foot.
+Total Per Linear Foot: $4-$12
+Labor*: $2.25-$9.50
+Equipment (Trencher): $1.75-$2.50
+
+
+
+Ethernet to Fiber Converter
+
+Modem + Routers + Media Converter
+Open Source Firmware - OpenWRT
+
+
+Antenna
+
+802.11n - up to 300 Mbps speed. Improved over b and g.
+
+
+Modem + Router + Media Converter
+
+Modem
+
+
+Micro Trencher 
+
+$100 per day at Home Depot
+Sunbelt rentals KC - 
+General $1/foot for MaxiSneaker, 10-18”, Keith 816.244.1327
+Trying:
+United Rentals - 17.5 hp Ditch Witch model DW1820
+3-3.5” wide
+Not. But they have DW RT20, $211 + $30 trailer
+3:05-3:21 appears to cover 2 feet distance - or 8 feet per minute 
+Weekend by 1 pm Friday-Sun - small single axis trailer - $211 for the weekend 9 AM Monday - $40/day for trailer
+Is it tracked?
+Smaller 11-15 hp trencher is also available
+Sutherlands - 225/day - someone bought it
+Cameron Lumber - small trencher - Groundhog T4h 
+$104/24hr rental - $25/hr
+Up to 2”x18” trench - 5.5 hp, Honda 160 GX
+Trenching rate to 12” - 26 feet in 18 minutes
+1.44 feet per minute
+For 2000 feet, that would be 23 hours of trenching
+Earley Tractor - $271 for bobcat, $180 for trencher, $500+ for bobcat + trencher, 5” wide, up to, 4’ Earley
+
+Micro Trencher Take 2 
+
+Baretto TK 2024
+Honda GH630 = 20 hp engine
+6” width at Cameron Lumber
+They come in 4” or 6” widths
+Less speed with 6” - adding 50% more work
+
+Hanger Utilities
+Provisions for each of the hangar bays
+The Hanger bays have the following utilities provided:
+
+Compressed Air
+Electric Power
+Internet - wired and WiFi
+Water
+
+
+Hanger Water Supply
+https://docs.google.com/drawings/d/1wjxGIjrPrauD6WXDQDzhPROTERjsG2QVbqAmIHBiAfQ/edit?usp=sharing
+Hablab Supply ¾”
+Hangar Delivery
+1" CTS x 1" MNPT
+1” Stop and Waste Valve
+1” Elbow
+Water Trap (sand / gravel)
+3/4” Hose Barb -> 1” NTPM
+1” Sharkbite -> 1” NTPF
+5‘ Curb Key (drill and connect with bolt)
+4’ x 1 ½” PVC pipe
+Hose Clamp
+1” Elbow
+1" CTS x 1" MNPT
+Coupling
+
+Hangar Water Supply Parts
+Qty
+Description
+Link
+Cost
+Total
+1
+2 Pack Brass Hose Fitting, Adapter, 3/4" Barb x 1" NPT Male Pipe
+https://www.amazon.com/Fitting-Barb-NPT-Male-Pipe/dp/B0C74RK8VQ?th=1
+$9.99
+$9.99
+1
+Reducing Coupling 3/4" Female x 1" Female Threaded Brass Construction NPT
+https://www.amazon.com/s?k=brass+female+3%2F4%22+1%22+npt&i=tools
+$8.95
+$8.95
+3
+Legend Valve™ 1" CTS Pack Joint x 1" MIP Brass Fitting
+https://www.menards.com/main/plumbing/pipe-fittings/polypipe-fittings/legend-valve-trade-cts-pack-joint-x-mip-brass-fitting/313-205nlr/p-1444437605612-c-8570.htm
+$32.99
+$98.97
+1
+1 in. FIP x 1 in. FIP Bronze Ground Key Stop and Waste Valve
+https://www.homedepot.com/p/HOMEWERKS-1-in-FIP-x-1-in-FIP-Bronze-Ground-Key-Stop-and-Waste-Valve-225-2-1-1/206091396
+$66.68
+$66.68
+2
+1 in. Push-to-Connect Brass 90-Degree Elbow Fitting
+https://www.homedepot.com/p/SharkBite-1-in-Push-to-Connect-Brass-90-Degree-Elbow-Fitting-U260LFA/202270512
+$5.19
+$10.38
+1
+5' Curb Key
+https://www.menards.com/main/plumbing/plumbing-tools/pipe-wrenches-plumbing-tools/5-8-x-60-metal-curb-key/6944120/p-1557124412144-c-8615.htm
+$32.98
+$32.98
+10 lb
+Sand / Gravel
+0
+Total
+$227.95

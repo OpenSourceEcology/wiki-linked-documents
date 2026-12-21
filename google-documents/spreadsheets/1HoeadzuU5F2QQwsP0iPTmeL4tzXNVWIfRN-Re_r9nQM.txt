@@ -1,0 +1,13 @@
+Title: 3D Printer Log - Marcin (Responses)
+Source: https://docs.google.com/spreadsheets/d/1HoeadzuU5F2QQwsP0iPTmeL4tzXNVWIfRN-Re_r9nQM
+Linked from: https://wiki.opensourceecology.org/wiki/Marcin_Printer_Log
+
+## sheet: Form Responses 1
+Timestamp	Print job description (link or description)	# parts printed	# parts failed in print job	Print Time Prediction in Cura	Printer Number	Actual Print Time	Comments
+43409.65737479167	none	1.0	Installed Marlin v18.10 - https://wiki.opensourceecology.org/wiki/File:Marlin_v1810.zip
+43409.672928217595	none	1.0	Prusa i3 MK2 still has magnets. Must remove before proceeding. Moved to 2.
+43409.673226747684	none	2.0	Flashed Marlin v18.10
+43409.687363923615	none	2.0	note M92 E161.3 should be the extruder setting
+43409.694329756945	https://wiki.opensourceecology.org/wiki/File:Titanaeromarcin.stl	2.0	Note need to move over on bed as sensor is on left side
+43409.70036157407	None	2.0	Note Marlin needs correction. Bed probing comes off bed on right hand side. Need go back to old version of Marlin - or just move the head over more in Start G code. Moving in start G code doesn't appear to work.
+43409.70275803241	none	2.0	#define LEFT_PROBE_BED_POSITION 70 //changed from 20 #define RIGHT_PROBE_BED_POSITION 170 //changed from 140

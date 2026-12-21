@@ -1,0 +1,137 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSIIrJOx1Oz8sS3md2kDE0Rp4FgLiuCBIlQgfqun-H1KG5dQZvt6wX5Zpw1uHB8c6vM7bMqd7ZxRbrU/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Hydraulic_Truck_Design_Guide; https://wiki.opensourceecology.org/wiki/Self-Starting_Engine
+
+## slide 1
+Sample Design Guide  - Example of Electronic Ignition Reciprocating Hydraulic Engine
+
+g
+
+1.
+
+Purpose and Meaning
+Requirements
+Industry Standards
+How it works
+Why it works
+Basic physics and formulas
+Calculations - culminating with cost calculations
+Pattern Language - parts and their icons for CAD-BOM-Build
+Experimental MVP showing a working device with at least one element of its design including industrial-grade specifications
+Test - for students
+
+## slide 2
+Experimental MVP
+
+g
+
+1. EFI injector - fuel only
+2. 2 independent pistons can be located opposite of one another
+
+DI EFI
+
+Working Oil
+
+Hi P Oil out 2000 PSI
+
+Oil in
+
+Exhaust port ring
+
+Fuel Pump
+
+Solenoid
+
+Solenoid
+
+Oil in 150 PSI forangle control
+
+Self-balancing Free  piston
+
+## slide 3
+Experimental MVP - Opposed
+
+g
+
+Hi P Oil out 2000 PSI
+
+## slide 4
+Calculations
+
+g
+
+1. Mean effective pressure - on the order of 10 bar
+2. Peak Pressure - 150 bar
+3. Friction torque - considering incompressible fluid flow at high pressure
+4. Vibration force - change in inertia
+
+## slide 5
+Purpose and Meaning
+
+g
+
+1. Here we develop a multipurpose, modular, simple, lifetime design, scalable with extensive scalability favored, multifuel engine that anyone with a CNC machine can build from COTS parts
+2. Allowance to infinite scalability involves possibility of rapid infrastructure deployment and eradication of artificial scarcity in the provision of power.
+3. Multifuel capacity helps to eradicate resource conflicts around energy reserves (as with micro-scale pyrolysis oil, hydrogen, biogas, etc)
+4. Simple engine allows for simple repairs and maintenance for life, with minimum moving parts and simple replacements
+5. Electronic control simplified design
+6. Gravity fall piston determines location
+7. All cylinders operate independently in an assembly
+8. Provides ample horsepower for anyone who needs it
+
+## slide 6
+Basic Physics and Formulas
+
+g
+
+1. Compressed gases are injected into a negligible volume
+a. Detonation ignition engine
+b. Direct ignition engines can do it. It’s experimental. Could save a lot of gas.
+c. Start-stop systems do it already in hybrids
+d. Combustion start is the word - Mazda uses it
+e. Coasting stop start exists
+f. Gasoline direct injection compression ignition exists, not sure if this was made self-starting
+2. Energy of  combustion expands cylinder according to PV=nRT
+
+Spark plug above a jar of gasoline will not ignite it. It will ignite when the right conditions are met.
+
+## slide 7
+How It Works
+
+g
+
+1. Electronically-timed fuel is injected at low pressure via an electronic valve
+2. Fuel-air mixture ignites
+3. Expanding gases move a piston
+4. Piston pushes hydraulic fluid on other side directly
+
+## slide 8
+Why It Works
+
+g
+
+1. Fuels mixed with air explode
+2. This exposive energy can be harnessed
+3. Materials exist that can create airtight and fluid-tight seals to harness pressurized gases and fluids, thus converting unruly explosions into controlled motion
+
+## slide 9
+Requirements
+
+g
+
+1. On-demand operation
+2. Minimal moving parts
+3. Self-starting (no external starter required)
+4. Not compression ignition, but may operate in compression ignition mode when running
+5. Design allows for modification for any fuel based on different fuel delivery modules, including compression ignition fuels
+6. Electronic timing
+7. Exhaust downstream of piston (like a steam engine, exhaust port is uncovered upon motion of cylinder
+8. Load matching occurs via number of cylinders active  and throttle
+
+## slide 10
+Industry Standards
+
+g
+
+1. German patent
+2. US 1985

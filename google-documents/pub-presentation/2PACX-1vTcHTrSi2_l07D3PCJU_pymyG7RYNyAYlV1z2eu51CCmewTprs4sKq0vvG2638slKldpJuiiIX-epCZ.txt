@@ -1,0 +1,366 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTcHTrSi2_l07D3PCJU_pymyG7RYNyAYlV1z2eu51CCmewTprs4sKq0vvG2638slKldpJuiiIX-epCZ/pub
+Linked from: https://wiki.opensourceecology.org/wiki/German_Log
+
+## slide 1
+D3D Printer Build
+Twelve week plan
+
+Tue Oct 24, 2017 - Mon Jan 15, 2018
+
+## slide 2
+Objective
+
+Main objective is to produce one working 3D printer and CBM (Complete Build Manual) in Australia using OSE design and guidelines. Add local providers to BOM. Proof of concept.
+A secondary goal will be to add providers from Argentina to the BOM and purchase the parts for a future build in that country.
+
+## slide 3
+Oct 24 - Nov 13
+
+Week 1 to 3. Familiarization with concepts and model. Order materials. Update BOM for local vendors. Work on a Complete Build Manual.
+
+Nov 14 - Dec 04
+
+Week 4 to 6. Building the printer and completing CBM (Complete Build Manual).
+
+Dec 05 - Dec 25
+
+Week 7 to 9. Familiarization with operation and testing. Improvements?
+
+Dec 26 - Jan 15
+
+Week 10 to 12. Fine tuning.
+
+One working prototype in Australia and another ready to be assembled in Argentina.
+
+Working printer
+
+## slide 4
+Week 1 to 3 (Oct 24 - Nov 13)
+
+Links I have been visiting:
+D3D
+D3D BOM
+D3D Part library
+D3D Performance Log
+D3D integration
+3D printer construction set workshop
+Instructional videos (Step by step instructions here)
+More up to date instructions, here.
+D3D Controller (RAMPS wiring, code, machine control)
+Design sprint from August 2017.
+Language agnostic instructionals (Incomplete)
+OSE Serial numbers
+BOM template
+Reprap [Important information about heated bed (Heated Build Platform)]
+
+Week 1 to 3. Familiarization with concepts and model. Order materials. Update BOM for local vendors. Work on a Complete Build Manual.
+
+## slide 5
+Relevant questions. First three weeks. (Oct 24 - Nov 13)
+
+Q: How do I use the BOM to order the parts? As in: how do I keep track of what I have already ordered?
+A: I have added a couple of columns to the BOM spreadsheet with conditional formatting (change of color depending on contents of cells) that allow me to do this. Columns are Ordered/Purchased, Shipped and Received.
+
+Q:Where is all the information related to this project stored?
+A: At the present time, all the relevant information is found spread through the OSE Wiki platform and OSE .org website. All links are listed above (previous slide). In the current distribution of data associated with this project, important links and instructions can be easily overlooked.
+
+Q: How do I make sure that the information I refer to is the most up to date?
+A: The information displayed in each one of OSE Wiki pages is generally organized “newest on top”. Files are flagged “current” and log entries are always organized by date, again “latest on top”.
+
+Q:How do I rank all these links? Which one gathers the most relevant information for the final build?
+A:
+
+Q:
+
+## slide 6
+Topics that might be relevant for the CBM
+
+Note: taking in consideration that OSE intents for people to not only be able to reproduce a model but also to become technologically literate, this CBM should contain in its pages some sort of primers. As in, elements of knowledge that give enough information but that also foster the reader to go beyond what is written. There’s a lot out there to learn, why don’t you go out there and keep looking if that is what motivates/drive/interest you?
+
+Strength grade of neodymium magnets (Nd2Fe14B): Nx (N35, N42, N50, N52)
+Hot bed details.
+Glossary
+Alignment of main frame for maximum adherence of epoxy.
+Importance of squareness. Accumulated error.
+Power supply insulation. Danger of electrocution. You can chose to peel the wires and press them with the screws in the power supply or you can crimp terminals to the wires so they are tidier and better secured. Either way, remember that there's no physical separation between the 110/220+ V terminals and the 12V ones when you are connecting the wires so make triple sure that the power is off while you work on it. Once the unit is powered up, take steps to reduce the chance of any element from the assembly falling on top of the power supply and touching the terminal.
+Auto bed levelling. This machine has been design to work with an inductive sensor to automatically level the HBP during the printing process. This means that the Z-axis will be in constant movement during the printing process in order to compensate for inclination and large irregularities on the bed surface. More details here.
+
+## slide 7
+Week 4 to 6 (Nov 14 - Dec 04).
+
+Week 4 to 6. Building and completing CBM (Complete Build Manual).
+
+So, week four started yesterday. Most parts are still to arrive, but they are on the way.
+CBM. What format? I am thinking of a .pdf file for organization and easy print of the contents. Some people might not have access to the internet directly and a printed version could be handy.
+Sections could be:
+Introduction (Basic working principles of a 3D printer)
+List of parts. Visual + names + brief description.
+Important notes
+Stages of assembly
+Software and calibration
+
+## slide 8
+Week 7 to 9 (Nov 05 - Dec 25 ).
+
+Week 7 to 9. Familiarization with operation and testing. Improvements?
+
+## slide 9
+Week 10 to 12 (Dec 26 to Jan 15).
+
+Week 10 to 12. Fine tuning.
+
+## slide 10
+Notes
+
+Troubleshooting: heated bed HBP. Uneven heat produces warping of the printed parts. Problems also with adhesion.
+
+https://www.applied-motion.com/news/2015/10/what-do-nema-sizes-mean
+
+Pay attention to orientation of parts during assembly of printer in order to save time and avoid having to modify software to
+
+Squareness. Shafts, frame, carriages assembly.
+
+## slide 11
+CBM Draft
+
+01
+
+
+02
+
+03
+
+04
+
+
+05
+
+06
+
+07
+
+08
+
+09
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+## slide 12
+CBM Draft
+
+16
+
+
+
+18
+
+19
+
+20
+
+
+
+
+22
+
+23
+
+
+
+
+
+
+
+
+
+
+
+29
+
+## slide 13
+CBM Draft List of items. Text.
+
+List of items and quantity required.
+
+Mechanical
+1. Screw, M6x18 zinc plated socket screw [53]
+2. Nut, M6 zinc plated nut [56]
+3. Screw, M6x30 ss socket screw
+4. Screw, M3x25 phillips pan head screw
+5. Rods, 5/16" or 8mm chrome rods
+6. (See “Heat” section)
+7. Stepper motors NEMA 17, 72oz/in (0.5 Nm)
+8. Bearing, linear 8 mm
+9. Belt, GT2 6mm wide
+10. Pulley, GT2 5mm bore, 6mm wide, 20 teeth
+11. Bearing, flanged. MF126ZZ (6 x 12 x 4)mm
+12. Magnets 3x12mm N52
+13. Frame
+30. Screwdriver, ceramic.
+
+3D Printed
+14.	Complete set of 3D printed parts
+
+Heat
+6. PEI surface, 8" x 8" (203.2 x 203.2)mm
+15. Heated bed
+16. Bed thermistor - if not with bed
+17. Wires, 14 ga bed  - if not with bed
+18. Extruder assembly
+
+Electronics
+19. Inductive sensor
+20. Rnd stops + wires
+21. Wires, stepper motor
+22. Power supply, 30A 12V
+23. Power cord
+24. RAMPS + MEGA + drivers + USB
+25. Heat shrink 1/8in or 3mm
+26. Tin lead resin core solder 63/37in or 0.8mm
+27. Epoxy weld, 10 oz (Loctite, JB, Selleys, etc)
+28. Superglue, 60oz or 18g
+29. Kapton (polyimide) tape
+
+## slide 14
+CBM Draft Items: Specifications, descriptions and notes.
+
+1. Hexagonal (Allen) key type of socket.
+5. A total of 10 of these rods/shafts are needed. Six of them, measuring 394mm, are needed for the Y and Z axes. Two of them, measuring 337mm are need for the X axis. Another two, measuring 203 mm, are needed for the HBP (heated bed). It is important that these rods are as straight as possible in order to avoid unwanted distortion in the printed parts. The total length of all the rods put together is 3444mm (3.5m).
+6. PEI (Polyetherimide) build surface: see RepRap.
+7. A stepper motor is an electric motor with an inbuilt capability of moving in steps. The length of the steps is determined mechanically and is measured in degrees. NEMA stands for National Electrical Manufacturers Association. The main characteristic of a NEMA 17 motor is that it has a faceplate measuring 1.7in x 1.7in (42x42mm). Other specifications vary. For this project you are looking for a stepper motor with a holding torque of not less than 72 in/oz or 0.5 Nm, a shaft diameter of 5mm and a separation of 1.8 degrees per step. That is 200 steps per revolution (360 degrees). For a general overview, watch the first half of this video. More detailed information, here.
+8. These are cylindric ball bearings that do not spin but instead slide along a shaft.
+9. GT is a standard for timing belts and pulleys characterized by a curvilinear profile of the teeth. The number 2 indicates that the pitch, space between two consecutive teeth, is 2mm. These belts are made of rubber and are reinforced with fiberglass tensile cords. For this project, a total length of 3150mm (124in) is needed. The X axis takes one length of 640mm (25in). Another three lengths, each one of 740mm (29in), are needed for the Y and Z axes. 300mm (12in) extra must be considered to cover for possible wastage.
+
+## slide 15
+CBM Draft Items: Specifications, descriptions and notes.
+
+10. 20 teeth at 2mm spacing give us a circumference of approximately 40mm. These values will influence from the torque transference from the motor to the belt, to the speed at which the carriages move along the axes. Think about the sprockets of a bicycle with several speeds.
+11. This is a standard ball bearing that has a flange on one of its sides. Two of these bearings put together, with the flanges facing out, create an idler with a track width of 8mm around which the belts of the axes’ assemblies can slide freely.
+12. Neodimium (Nd2Fe14B).
+13. The cubic frame is assembled out of six equal square frames cut from a 3mm thick sheet of mild steel. The dimensions are specified in this file:
+14.
+15. Heatet Build Platform (HBP or heated bed). Among all the pieces of the puzzle, this is a critical one for several reasons. 3D printing is done by adding/depositing consecutive layers of material to the part being printed. These layers could be very fine, in our case, this is FFF (FDM), anywhere between 0.10mm to 0.33mm (1/10 to ⅓ of a millimeter!). To 3D print any part, an almost perfectly flat surface has to be provided so as to allow an even deposition of these layers across the width of each piece. The alignment of the HBP has to be relative to the extruder nozzle and the closer the tolerance, the better the adherence of the piece and the lesser the chances of it becoming unstuck or warped during the adition process. Different materials with distinct physical properties present different degrees of adhesion to itself and to other materials. This properties are also affected by external factors, like temperature. In the process of deposition of plastics the heated bed, when heated up to the correct temperature, offers increased adhesion to the parts being
+
+## slide 16
+CBM Draft Items: Specifications, descriptions and notes.
+
+printed. The bed you are looking for for this project works on 12V at 15A or more, presents a resistance of between 1 and 1.2 Ohms but no more than 1.2 Ohms and heats up to 110 deg Centigrade at 120 Watts of power. Read more specifics about the HBP here.
+
+## slide 17
+Glossary
+
+AM
+
+Additive Manufacturing
+
+Angular Resolution
+
+Smallest angular value that can be achieved by a given stepper motor.
+
+CAM
+
+Computer Aided Manufacturing
+
+FFF (FDM)
+
+Fused Filament Fabrication (Fused Deposition Modeling)
+
+File .dxf
+
+Drawing Exchange Format
+
+File .stl
+
+STereoLithography format.STL files describe only the surface geometry of a three-dimensional object without any representation of color, texture or other common CAD model attributes.
+
+HBP
+
+Heated Build Platform
+
+NEMA
+
+National Electrical Manufacturers Association
+
+RAMPS
+
+RepRap Arduino Mega Pololu Shield
+
+Turn Key
+
+Ready to go / Ready to be used
+
+## slide 18
+Glossary
+
+Firmware
+
+A program which resides on the printer’s motherboard. The firmware is the link between software and hardware, it interprets commands from the G code file and controls the motion accordingly. The firmware configuration is unique to your printer. It knows the properties of the 3D printer, like the dimensions or heating settings. It plays a major role in the quality of the print. (from Solid Utopia: Marlin firmware user guide for beginners).
+
+## slide 19
+2018/01/01
+Cable color sequence extruder motor
+Dupont connectors for loose wires
+
+## slide 20
+
+
+## slide 21
+12V Relay
+
+12V Power Supply
+
+NO terminal
+
+Heatbed
+
+COM
+
+From heat bed output + on RAMPS
+
+Description appears to say that this can be triggered with 12V  or  5V depending on jumper set to high or low. Leave jumper set to High.
+2 channels
++ and - DC is power to the relay from Power Supply
+In1 and IN2 are the signals
+For D3D, this is the heatbed output on RAMPS
+For a 200W, 8” heat bed, need to use both channels
+12V will draw up to 17 Amps
+Each relay is rated for 10 amps
+One would work, but 2 will last longer.
+Connect bed + to COM on both relays
+Connect bed negative to power supply DC-
+Split the heat bed output + and connect to IN1 and IN2
+
+DC+
+
+DC-
+
+## slide 22
+Power to relay module
+
+Heated Bed
+
+There are three sets of terminals with a 12V output available on the PSU.
+
+Two sets of terminals are currently being used:
+
+1- Heated Bed
+2- Relay Module
+
+There are two power inputs on the RAMPS. 11A and 5A.
+
+But there is only one free set of terminals on the PSU.
+
+PSU to RAMPS
+
+Fan

@@ -1,0 +1,183 @@
+Title: COVID-19  - OS Ventilator lists
+Source: https://docs.google.com/spreadsheets/d/1jM9d7G_8WaNrWRbd5JHQ-LR8Dx8YSGEayJU0f1-QnqY
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Ventilator_Industry_Standards
+
+## sheet: Ventilator Models
+	OPEN FORM				PLEASE TAG, CLASIFY, CLUSTER MODELS/DESIGNS		Alternative project list
+Timestamp	Your name	Name of this model	Development stage	Repository URL	Name of the creator	Social media URL	Other information about the creator	Mechanical characteristics	Electronic characteristics	Software characteristics	Whole system characteristics	Your comments	Caterogy	Type of ventilation	License	Ease of Use	Ease Produce	Effective	Materials	Current?	Cost	Manufacter	Manufact. Capacity	Contact
+43913.719441608795	Tibi	Caue's model	design	https://coronavirus.geo.space/cauesventilator/	Cauê Stocchi Somensi	https://www.facebook.com/groups/opensourcecovid19medicalsupplies/permalink/678407039636358/	From Brasil https://www.facebook.com/csomensi	2 pistons, DIY valves, PVC pipes	not yet designed	not yet designed		non	piston	Positive-Pressure
+43913.741848888894	Tibi	GO2VENT	product	https://www.vortran.com/go2vent		https://www.facebook.com/groups/opensourcecovid19medicalsupplies/permalink/675174533292942/	Vortran Medical	Pressured gas-powered ventilator	No electronics required	No software required	Device can be operated on a compressor, oxygen or air with a minimum of 10 Liters per minute flow rates. Does not require the use of electricity or batteries. Adjustable volume and rate. Passive exhalation.	Interesting concept. This is a product.	pressured gass	Positive-Pressure
+43913.93045349537	Tibi	Cuirass Ventilator	prototype	https://www.youtube.com/watch?v=pvrUQCMa3a8&feature=youtu.be	Alan Bell	https://www.youtube.com/watch?v=pvrUQCMa3a8&feature=youtu.be	https://www.youtube.com/user/alanbelltolc/videos	external box, suction, vacuum, pneumatic chamber	vacuum cleaner, relay, 12V motor, fan	Simple, arduino	Non-invasive, vacuum, external	Discovered here https://docs.google.com/document/d/1RDihfZIOEYs60kPEIVDe7gmsxdYgUosF9sr45mgFxY8/edit#	negative pressure	Negative Pressure Ventilation
+43913.940415439814	Tibi	OxyGEN	working prototype	https://www.oxygen.protofy.xyz/	protofy.xyz	https://www.oxygen.protofy.xyz/	https://www.protofy.xyz/	Lever, shaped wheel, constant motor speed	single motor, constant speed, simple, on-off	no need	Customizable by changing the shaped transmission wheel, not a lot of moving parts, quite, portable.	Original, simple. Does not require motor reversal	bag	Positive-Pressure
+43913.95061006944	Tibi	MIT design	working prototype	https://www.fastcompany.com/1661942/mit-students-invent-100-ventilator-for-disaster-zones	MIT students	https://www.fastcompany.com/1661942/mit-students-invent-100-ventilator-for-disaster-zones	https://www.fastcompany.com/1661942/mit-students-invent-100-ventilator-for-disaster-zones	chain, bag	microcontroller, front panel, batterym DC motor	Arduino	portable	low cost. Requires motor reversal	bag	Positive-Pressure
+43913.954671423606	Tibi	Rice	working prototype	https://www.youtube.com/watch?v=1t2t8d8xtD0	Rice University students	https://www.youtube.com/watch?v=1t2t8d8xtD0	https://www.youtube.com/watch?v=1t2t8d8xtD0	linear motion, stepper motors, bag, valve, mask, rails, cogwheels	microcontroller, stepper motor	Arduino	3D printable, portable	simple, few moving parts. Requires motor reversal	Positive-Pressure
+43913.963179872684	Tibi	Johnny's Blower	prototype	https://github.com/jcl5m1/ventilator/wiki/Notes-from-chatting-with-a-pulmonologist	Johnny Lee	https://www.youtube.com/watch?v=n57u1NvXBgw	https://www.youtube.com/channel/UCTW58h2zg8r9O0bGmMt2L5Q	air blower	simple, possible microcontroller	simple, Arduino	simple, portable	simple, portable, noisy	Positive-Pressure
+43914.03642256944	Tibi	Leitat 1	product		Consortium	https://www.3dnatives.com/un-appareil-respiratoire-imprime-en-3d-230320203/	Consortium réunissant le Consorci de la Zona Franca (CZFB), HP, Leitat, SEAT, le Consorci Sanitari de Terrassa (CST) et l’hôpital Parc Taulí de Sabadell,	stepper motors, gears, rigid compression, bag	microcontroller, stepper motors	motion control, microsontroller	portable, 3D printed parts, low cost	Most probably inspired from other open source designs. Similar to the MIT design. This has been medicaly approved, apparently.		Positive-Pressure
+43914.071873113426	Tibi	OpenLung BVM	prototype		https://opensourceventilator.ie/	https://www.facebook.com/OSVentilator/	https://opensourceventilator.ie/	lever, motors, string, pulleys, bag	motor	probably simple, microcontroller	Complex	lots of moving parts	Positive-Pressure
+43914.132264837965	Tibi	Pandemic Ventilator	prototype	https://docs.google.com/document/d/1Dz7eMgXowFBtBA_0PKzfAXweHnNMbGlIAXPshCbI2Vk/edit#	Ethan Chaleff	https://www.gofundme.com/f/open-source-pandemic-ventilator	https://www.instructables.com/id/The-Pandemic-Ventilator/	valve, vacuum cleaner motor	DC motor	not known	few moving pats, simple	Seams interesting, early stage.	Positive-Pressure
+43914.14264636574	Tibi	Rotary Valve Pressure Control Ventilator	prototype	https://docs.google.com/document/d/1Eh4hzx9dsYT1KKSls_KfbRvJPo6x_lQigL4hTLJ2XuY/edit#heading=h.w0pi73oc9e8d	Max Witt		Graduating Medical Student, University of Michigan	rotary valve, DC motor	DC motor, valves	probably software not needed	Easy to fabricate from 2D components.	...	Positive-Pressure
+43914.19680356482	Tibi	Roo ventilator	design	https://drive.google.com/drive/folders/1EeAeJ6CcFru1p1DMHx5h09Veunq-QS8g	mekanizmalar	https://www.youtube.com/watch?v=fVcZmZXEFhY	?	piston	electrical motor	simple	valves, motor, piston	...	Positive-Pressure
+43914.19982443287	Tibi	MIT e-Vent	product	https://e-vent.mit.edu/	MIT e-Vent	https://e-vent.mit.edu/	MIT	DC motor, gear, lever, bag	Arduino, DC motor	Arduino	low cost portable	Similar to the earlier version of the MIT ventilator.		Positive-Pressure
+43914.20217329861	Tibi	Eric's ventilator	prototype	https://github.com/ermtl/Open-Source-Ventilator	Eric	https://www.youtube.com/watch?v=izh4YnG1fPI&feature=youtu.be	https://www.facebook.com/eric.lefrancais	stepper motor	stepper motor, Arduino	Arduino	only controller is made	early stage. simple
+43915.20217592592	Tbi	https://www.facebook.com/groups/opensourcecovid19medicalsupplies/permalink/679361656207563/?sfnsn=mo&d=n&vh=e
+43916.20217592592	Tibi	Pert's ventilator	prototype	Petr Čermák	https://www.facebook.com/groups/opensourcecovid19medicalsupplies/permalink/677667059710356/?sfnsn=mo&d=n&vh=i	Petr Čermák	Car wiper motor, lever	Car wiper motor	non, simple
+43917.20217592592	Tibi	https://www.facebook.com/groups/opensourcecovid19medicalsupplies/permalink/680477722762623/?sfnsn=mo
+43918.20217592592	Tibi	https://www.facebook.com/groups/opensourcecovid19medicalsupplies/permalink/678494832960912/?sfnsn=mo&d=n&vh=i
+43918.20217592592	Tibi	VentilAid	working prototype	https://gitlab.com/Urbicum/ventilaid/	https://m.facebook.com/story.php?story_fbid=115367873429653&id=113367330296374?sfnsn=mo&d=n&vh=e
+43920.0	Pierce	Splitter (not entire ventilator)	print-ready design	https://drive.google.com/drive/folders/1RzIo8JwFqDmvmRFYWCN5hONOx--tV0So	https://pubmed.ncbi.nlm.nih.gov/16885402/	https://www.facebook.com/photo.php?fbid=2803283106419911&set=p.2803283106419911&type=1&theater	simple Y splitter, effective	-	-	compatible with (any?) ventilator tube	probably halves pressure to each user	CC-BY
+43921.0	Jamie	Liberty Ventilator	Working Prototype	https://www.reddit.com/r/MechanicalEngineering/comments/fn545y/liberty_ventilator_project_needs_your_help/
+43915.0	Marcin Jakubowski	Universal Ventilator	concept + partial prototype	https://wiki.opensourceecology.org/wiki/Open_Source_Ventilator	OSE	https://www.facebook.com/groups/398759490316633/permalink/1316403081885598/	bellows of Ventilaid + Universal Axis drive	RAMPS 1.4-based stepper controller	Marlin derivative on Arduino Mega	non-invasive, invasive, portable, modular, construction set appraoch, focusing on distributed manufacturing, seeking regulatory approval	long-term development	bellows	positive pressure, invasive or non-invasive, modular	CC-BY-SA 4.0 International, GPL for code
+https://www.newagebd.net/article/103174/industry-races-to-meet-demand-for-ventilators
+https://www.facebook.com/groups/opensourcecovid19medicalsupplies/permalink/685699562240439/?sfnsn=mo&d=n&vh=i		screw compressor	electrical motor	novel concept	screw	positive pressure
+43921.0	Tim	simple open source mechanical ventilator	Apparent Hiatus	https://docs.google.com/document/d/1FNPwrQjB1qW1330s5-S_-VB0vDHajMWKieJRjINCNeE/edit?fbclid=IwAR3ugu1SGMsacwKi6ycAKJFOMduInSO4WVM8rgmC4CgMJY6cKaGBNR14mpM
+Medtronic	http://newsroom.medtronic.com/news-releases/news-release-details/medtronic-shares-ventilation-design-specifications-accelerate		Medtronic is a major manufacturer. Release appears to be detailed and complete. Open license is time-limited but good for the pandemic. May be hard to build outside of major manufacturing. Costs of bill of materials and supply chain currently unknown. Thanks to Medtronic for doing this!
+Ambovent	https://1nn0v8ter.rocks/AmboVent-1690-108		https://tinyurl.com/t2rp2y8 : Made open source on April 2nd. Extremely impressive documentation shown privately. Github org (no repos yet): https://github.com/AmboVent/AmboVent. No license by normal by US legal approach, but clearly dedicated to public domain in verbiage. Thanks to the AmboVent team and Isreal!	dreliram@gmail.com
+Low-Cost Open Source	https://github.com/jcl5m1/ventilator		Has a good repo and community behind it with active projects	https://github.com/jcl5m1/ventilator/issues, raise an issue
+VentilAid	https://www.ventilaid.org/		Great open source project that has amazing documentation that could be built to completion	media@urbicum.com
+Open Source Ventilator Project	https://simulation.health.ufl.edu/technology-development/open-source-ventilator-project/		Best evidence of reliability. Seems very open, but has no license. Requires close watching!	https://simulation.health.ufl.edu/technology-development/open-source-ventilator-project/contact-us/
+OpenVentilator (PopSolutions)	https://www.popsolutions.co/en_US/openventilator		Great, well documented project; current test status hard to ascertian, but plans very good. Seems to use very widely available parts.	contact@openventilator.io
+DIY-Beatmungsgerät [Respirator]	https://devpost.com/software/diy-beatmungsgerat		In German, may be misreading. May not have PEEP, but mentions good alarm monitoring, so 3.5 on functional tests.	https://docs.google.com/forms/d/e/1FAIpQLScmOmF4pyQQUXM5NEUqx-cSPIST0ftLQsrXMesnWElfhT6UqA/viewform
+Rice OEDK Design: ApolloBVM	http://oedk.rice.edu/apollobvm/		2020 effort informed by older effert, POC is E. D. of OEDK	amy.k@rice.edu
+Rice OEDK Design: (2019) ApolloBVM	https://docs.google.com/document/d/1-DRXnVkJOlDCmvTzh-DgWDxeLSrZTiBYyH0ypzv8tNA/edit		Good documented solution from 2019 created for sneior design in university.	amy.k@rice.edu
+Jeff Ebin's Prototpye	https://www.ebcore.io/?fbclid=IwAR3_SOqqJsohJ4rmR3tQVYS26_RNqx6A1nakRvklNlPNpJ4KS44iOL_a0RU		Created by MD, Worth a look	amy.k@rice.edu
+A low oxygen consumption pneumatic ventilator for emergency construction during a respiratory failure pandemic	https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2044.2009.06207.x		Very good research topic with layed out plans for pressure controls	amy.k@rice.edu
+CITI-OpenLung	https://github.com/emersonmoretto/CITI-OpenLung		Developed a prototype that has undergone testign at a local university. They seem to provide updates daily, and are working on instructions for assembly. In Portuguese.	https://docs.google.com/forms/d/e/1FAIpQLSfJmSH-XnRPcUmkUvS9ZdUzZxjUVUDR-olO96t6SzpphNBRpQ/viewform
+MUR - Minimal	mur-project.org		Have a functioning prototype with a videod demonstrating its function.	contact@mur-project.org
+Protofy Team OxyGEN	https://oxygen.protofy.xyz/		Easy mechanical build	https://www.oxygen.protofy.xyz/contact
+Electric Blower Based Portable Emergency Ventilator	https://digitalcommons.usu.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1016&context=spacegrant&fbclid=IwAR1EtJVcxXm82PjGWFCA0t7H_MxNVjuseAePRfxNORr9h4ZQLQ9sNdQjXhc
+The Open Ventilator	en.theopenventilator.com		Provides a video of the functioning prototype on a lung, along with controls.	info@theopenventilator.com
+MIT 2010 (Husseini et al)	https://web.mit.edu/2.75/projects/DMD_2010_Al_Husseini.pdf
+MIT E-Vent	https://e-vent.mit.edu/		Apparently tested on a live porcine model
+Saving Babies' Lives Starts With Aquarium Pumps And Ingenuity	https://www.npr.org/sections/health-shots/2014/01/03/259436844/saving-babies-lives-starts-with-aquarium-pumps-and-ingenuity		CPAP for infants
+RespiraWorks	https://docs.google.com/document/d/1Dz7eMgXowFBtBA_0PKzfAXweHnNMbGlIAXPshCbI2Vk/edit?usp=sharing		Good document for design, not finished, a work in progress	ethan@respira.works
+Gtech Ventilator	https://www.gtech.co.uk/ventilators		They provide design files and instructions as well as assembly and calibration videos. Not sure if entirely open.	ventilator@gtech.co.uk
+VentilatorPAL	https://freebreathing.org/		Pre-orderable. Large but somewhat opaque team, little test information.	https://freebreathing.org/
+Open source ventilator Pakistan	https://docs.google.com/spreadsheets/d/1PfxblJfeVo9WGIUSiz_yQkhYF2OCvRRPal1zllWFMHY/edit#gid=1040995025		Well documented, large community, but in design phase	https://docs.google.com/spreadsheets/d/1PfxblJfeVo9WGIUSiz_yQkhYF2OCvRRPal1zllWFMHY/edit#gid=1746079259
+CoronavirusMakers	https://gitlab.com/coronavirusmakers		In Spanish, can only read a little, may have more	https://www.coronavirusmakers.org/index.php/es/54-telegram-3
+The Pandemic Ventilator (older)	https://www.instructables.com/id/The-Pandemic-Ventilator/
+Open Source Ventilator - OpenLung BVM Ventilator	https://gitlab.com/open-source-ventilator/OpenLung		https://opensourceventilator.ie/register
+Cuirass-Ventilator	https://github.com/jps2000/Cuirass-Ventilator		Cuirass type ventilator, clinical suitability unevaluatable	https://github.com/jps2000/Cuirass-Ventilator/issues
+YACoVV - Yet Another (SARS-)CoV(-2)Ventilator	https://github.com/auenkind/YACoVV		Fluid pressure based solution
+IMPROV: Inexpensive Maker-Made Piston-Respiratory Open-Source Ventilator	https://www.izutadesign.com/		Most of the documents they provide describe the design rather than specify it. They performed some functional tests on a piston system rather than a lung or lung simulation.	Design@izutadesign.com
+MIT Low Cost Ventilator	https://github.com/RuairiSpain/openVentilator
+Dr. Mujeeb ur Rahman design	http://www.technologyreview.pk/pakistani-engineer-braves-tragedy-to-develop-low-cost-ventilator/
+Hackaday Rex Ventilator V1	https://github.com/hackadayrex/ventilator		Great photos and video but no reproducible plans.	hackadayrex@gmail.com
+Automatic ambu ventilator	https://github.com/SebaGaggino/rees31
+Pandemic Ventilator	https://www.cbc.ca/news/canada/london/pandemic-ventilator-coronvirus-hospitals-1.5493830		Inventor says may open source
+Open Ventilator Project	https://docs.google.com/document/u/1/d/e/2PACX-1vSrCNygk8LHYIgvpu8tXlVVZrSniwSC7HSBAhMUoOsnFckagZwPCVyNStLS7wBVwR9K0gvYXtRynPKx/pub
+Simple device from www.POMO.cl	https://www.facebook.com/groups/670932227050506/permalink/675264606617268/?app=fbl		Mserey@pomo.cl
+Acute-19	https://valenciaplaza.com/desarrollan-ventilador-turbina-impresion-3d		Reports testing for 48 hours on various lung models. Does not specify parameters or provide details. Will be tested on sheep in the nearby future. Provided website rather empty acute19.com/blog/	info@acute19.com
+COVID19 Respirador (Vaccarini)	https://github.com/vaccarini/covid19respirador			martin.vaccarini@gmail.com
+The Breathing Project	https://www.uni-marburg.de/de/fb13/halbleiterphotonik/the-breathing-project/the-breathing-project-1		Provide videos of prototype testing. Controls are visible, but function not demonstrated. State an eventual goal of having the design be public, but have not published any open designs or instructions yet.	breathing.project@physik.uni-marburg.de
+Ad Hoc Ventilator	https://20100.be/ad-hoc-ventilator/		Provides a video of the working device. Essentially an automatic ambu-bag pump	https://20100.be/contact-2/
+Cuirass Ventilator the DIY way	https://www.youtube.com/watch?v=pvrUQCMa3a8&feature=youtu.be
+1M Ventilators	https://1mventilators.com/		Repo: https://github.com/1M-Ventilators, just beginning	https://1mventilators.com/community/
+MVP	https://drive.google.com/drive/folders/1XTNc5_pEWI1ATr-WRFbC4TW5NCqKutzC?usp=sharing		yoram@scope5.com
+Open Source Ventilator Ireland	https://opensourceventilator.ie/		opensourceventilatorireland@gmail.com
+Breating Aid	https://www.breathing-aid.org/homeen		Seems to be CPAP for multiple patients; could be useful as relief for equipment shortage for non-ARDS patients?	covid@nemos.org
+Pandemic Ventilator Project	https://panvent.blogspot.com/2008/02/test-of-pandemic-ventilator-with.html
+Mechanical Ventilator Milano (MVM)	https://arxiv.org/pdf/2003.10405.pdf
+OxVent	https://oxvent.org/		Could be great, but almost no information	https://oxvent.org/contact/
+Illinois RapidVent	https://rapidvent.grainger.illinois.edu/		Recently added, does not appear to be open, non-Ambubag design
+Automatic Rescucitator	https://www.thingiverse.com/thing:4239988/files		Contact through form on https://www.frax3d.com/contactar. No specifications, mostly just provides 3D models of parts.	https://www.frax3d.com/contactar
+Open Source Covid-19 Ventilator Canada	https://open-source-covid-19-ventilator-canada.mn.co/
+Vortran-Type Pneumatic Ventilator	https://docs.google.com/document/d/1R25O2mKT3TfSjXTmheGEevIk6rTJ49o-sGCJU3QqP3M/edit#		Based off of a commercial design
+Low-Cost Automated Emergency Ventilator	https://gitlab.com/PerAsperaAdAstra/lcaev		Only understandable by view design log: https://gitlab.com/PerAsperaAdAstra/lcaev/-/wikis/Design%20Log
+Low-Cost Ventilator Wins Sloan Health Care Prize	https://www.medicaldesignandoutsourcing.com/low-cost-ventilator-wins-sloan-health-care-prize/		Very little information
+Open Breath Italy	https://www.openbreath.it/en/		Not enough information to evaluate well	info@openbreath.it
+Projecto EAR Celso	https://github.com/RespiradorHacker/Projeto-EAR-Celso		https://github.com/RespiradorHacker/Projeto-EAR-Celso
+Project Open Air	https://www.projectopenair.org/		openair@lift.com.pt
+LEITAT1 Respirator	https://www.3dnatives.com/en/3d-printed-respirator-230320205/			lluis.lopez@zfbarcelona.es
+Respirador RESP19	https://www.gofundme.com/f/respirador-resp19?utm_medium=chat&utm_source=whatsapp-visit&utm_campaign=p_lico+share-sheet		Thus far it's just an idea	https://www.gofundme.com/f/respirador-resp19?utm_medium=chat&utm_source=whatsapp-visit&utm_campaign=p_lico+share-sheet
+OperationAIR	https://www.tudelft.nl/onderwijs/opleidingen/masters/technical-medicine/msc-technical-medicine/operationair/		State that the design and information will be published open source	info@operationair.org
+Ventilador Foscal y Unab	https://www.vanguardia.com/area-metropolitana/bucaramanga/esta-listo-el-primer-ventilador-mecanico-fabricado-100-en-santander-BG2181982		Very little information, provides a video showing the device pumping
+Army-Type Pneumatic Ventilator	https://docs.google.com/document/d/1hRfHGBVZNBeAJTYrPazY6ElMNkyrgIt9aFnz_eUzQG0/edit#heading=h.zd4mdan4zmci		In proposal phase
+## sheet: Other lists
+Open Source ventilators lists and mode
+Another list of ventilator models
+Open Source Ventilator projects and their comparison
+https://sites.google.com/view/coronavirus-openkit/open-hardware
+## sheet: OS COVID-19 Facebook groups
+Easier to contribute to this list by using the form	OPEN FORM	Open project page
+Timestamp	Your name	URL of Online Group	Name of Online Group	Your comments?	Platform
+43916.034583229164	RespiraPerú.Covid19	Starting up	Facebook
+43913.719441608795	Tibi	Open Source COVID19 Medical Supplies	heavely moderated	Facebook
+43914.71944444445	Tibi	Open Source COVID19 Medical Supplies - Chicago	Facebook
+43915.71944444445	Tibi	Open Source COVID19 Medical Supplies (Tunisia)	Facebook
+43916.71944444445	Tibi	Open source covid-19 medical supplies - Egypt	Facebook
+43917.71944444445	Tibi	Open Source Medical COVID19 Medical Supplies - NYC	Facebook
+43918.71944444445	Tibi	Open Source COVID19 Medical Supplies MICHIGAN	Facebook
+43919.71944444445	Tibi	Open Source COVID19 Medical Supplies Colombia	Facebook
+43920.71944444445	Tibi	Open Source COVID19 Medical Supplies Texas	Facebook
+43921.71944444445	Tibi	Open Source COVID19 Medical Supplies - Hawaii	Facebook
+43922.71944444445	Tibi	Open Source COVID19 Medical Supplies	Facebook
+43923.71944444445	Tibi	Open Source COVID19 Medical Supplies - Bangladesh	Facebook
+43924.71944444445	Tibi	Open Source COVID-19 Medical Supplies UA	Facebook
+43925.71944444445	Tibi	Open Source COVID19 Medical Supplies - Germany	Facebook
+43926.71944444445	Tibi	Open Source COVID19 Medical Supplies Victoria BC	Facebook
+43927.71944444445	Tibi	Open Source COVID19 Medical Supplies - Hyderabad Area	Facebook
+43928.71944444445	Tibi	Oklahoma Open Source COVID19 Medical Supplies	Facebook
+43929.71944444445	Tibi	Open Source COVID19 Medical Supplies Vancouver Area, Canada	Facebook
+43930.71944444445	Tibi	Open Source COVID19 Medical Supplies (Tampa Bay)	Facebook
+43931.71944444445	Tibi	Walczymy z covid-19 /// open source covid-19 medical supplies Poland	Facebook
+43932.71944444445	Tibi	Open Source COVID19 Djerba Medical Supplies	Facebook
+43933.71944444445	Tibi	Open Source COVID19 Bolivia	Facebook
+43934.71944444445	Tibi	UK COVID-19 Open Source & DIY Medical Supplies	Facebook
+43935.71944444445	Tibi	open source covid-19 medical supplies pakistan	Facebook
+43936.71944444445	Tibi	PNW - Open Source COVID19 Medical Supplies	Facebook
+43937.71944444445	Tibi	West Michigan OSMS - COVID-19 Open Source Medical Supplies	Facebook
+43938.71944444445	Tibi	Open Source COVID19 Medical Supplies (Jordan)	Facebook
+43939.71944444445	Tibi	New Orleans Open Source COVID19 Medical Supplies	Facebook
+43940.71944444445	Tibi	Open Source COVID19 Medical Supplies Maui	Facebook
+43941.71944444445	Tibi	Open Source COVID19 Medical Supplies - Sri Lanka	Facebook
+43942.71944444445	Tibi	Open Source COVID-19 Medical Supplies Nigeria.	Facebook
+43943.71944444445	Tibi	Open Source COVID19 Medical Supplies Central Ohio	Facebook
+43944.71944444445	Tibi	Open Source COVID19 Medical Supplies Slovenia	Facebook
+43945.71944444445	Tibi	Open Source COVID19 Medical Supplies (AUSTRALIA)	Facebook
+43946.71944444445	Tibi	Open-Source COVID-19 Medical Supplies (Australia)	Facebook
+43947.71944444445	Tibi	Greater Detroit Area OSMS - COVID -19 Open Source Medical Supplies	Facebook
+43948.71944444445	Tibi	MD/DC/NoVA Open Source COVID-19 Medical Supplies	Facebook
+43949.71944444445	Tibi	Open Source COVID-19 Dispositivos médicos CDMX- Área metropolitana	Facebook
+43950.71944444445	Tibi	NL COVID19 Open Source & DIY Medical Supplies	Facebook
+43951.71944444445	Tibi	open source covid19 medical supplies South africa	Facebook
+43952.71944444445	Tibi	Open Source COVID19 Medical Supplies - GREECE	Facebook
+43953.71944444445	Tibi	SOURCE MEDICAL SUPPLIES - COVID-19	Facebook
+43954.71944444445	Tibi	Open Source COVID19 Medical Supplies of Southeast Michigan & Northwest Ohio	Facebook
+43955.71944444445	Tibi	Appropriate Open Source Tech COVID-19	Facebook
+43956.71944444445	Tibi	Open Source COVID 19 medical supplies (UK)	Facebook
+43957.71944444445	Tibi	Open Source COVID19 México Dispositivos Medicos	Facebook
+43958.71944444445	Tibi	Open Source COVID Medical Supplies:Kerala	Facebook
+43959.71944444445	Tibi	Open Source COVID19 Hidalgo Dispositivos Medicos	Facebook
+43960.71944444445	Tibi	COVID19 Argentina - Open Source	Facebook
+43961.71944444445	Tibi	Open Source COVID 19 DURANGO	Facebook
+43962.71944444445	Tibi	Open Source COVID19 Nuevo León Dispositivos Medicos	Facebook
+43963.71944444445	Tibi	Open Source COVID19 Baltic States	Facebook
+43964.71944444445	Tibi	COVID19 LATAM OPEN SOURCE DISPOSITIVOS MÉDICOS	Facebook
+43965.71944444445	Tibi	COVID19-Open Source-México	Facebook
+43966.71944444445	Tibi	Open Source- COVID-19- Bantu Suplai Medis COVID19 Indonesia	Facebook
+43967.71944444445	Tibi	Open Source COVID 19 LATAM	Facebook
+43968.71944444445	Tibi	Open Source COVID19 España	Facebook
+43969.71944444445	Tibi	Open Source COVID19 Palestine	Facebook
+43970.71944444445	Tibi	Open Source COVID19 BAJA CALIFORNIA	Facebook
+43971.71944444445	Tibi	Open Source COVID19 Israel	Facebook
+43972.71944444445	Tibi	NYC COVID-19 Mask Makers and Open Source PPE	Facebook
+43973.71944444445	Tibi	Open Source Covid-19 Nicaragua	Facebook
+43979.833333333336	Caue	https://sejaadiferenca.org	website
+## sheet: COVID-related hackathons
+Open spreadsheet
+Visuals to share	Go to Google sheets
+Host	Open Village
+	A Geneva Health Forum / Open Geneva collaboration to explore how open hardware can improve access to health.
+	The Open Village will take place from November 16 to 18, 2020 at the Geneva international conference centre.
+Legal entity	Breathing Games Association
+	A member of the Open Source Initiative, and the Global Alliance against chronic Respiratory Diseases.
+Contact	fabio.balli@opengeneva.org
+Availability	Goal is to have a permanently available document.
+Ethics Review	A protocol for scientific research (full open access publication) is being prepared. Contact us to join.
+Sources	Garage48
+	Devpost
+	Direct searches
+Pushed via	Geneva Health Forum	ongoing
+	Open Geneva	ongoing
+	Open Source Initiative	ongoing
+	Global alliance against chronic respiratory diseases	requested

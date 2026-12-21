@@ -1,0 +1,24 @@
+Title: OSEPSBoM
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vRuPxZK24d7GdTwqzsNq4B9LgWyOsCs7YT73sC7Tw-9Zj6UBEbbaalxfD7FPRa9jBx9acQkj_Dh0Ln1/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Adjustable_Power_Supply_v18.08
+
+## sheet: Sheet1
+Item	Description	Code	Quantity	Unit Cost (USD)	Cost (USD)	Link
+IN/OUT capacitors	CAP CER 15UF 100V X7S SMD	C1	2.0	4.92	9.84	https://www.digikey.com/short/j075p3
+555 capacitor	CAP CER 3.8PF 25V C0G/NP0 01005	C5	1.0	0.1	0.1	https://www.digikey.com/short/pc5wnr
+555 CV capacitor	CAP CER 0.1UF 16V Y5V 0402	C6	3.0	0.1	0.3	https://www.digikey.com/short/pcrnj4
+Gate driver diode	DIODE GEN PURP 100V 200MA SOD80	D1	1.0	0.1	0.1	https://www.digikey.com/short/jv75jm
+555 diodes	DIODE SCHOTTKY 250V 40A TO220AB	D2	2.0	0.23	0.46	https://www.digikey.com/short/pc5w1h
+Main rect diode	DIODE SCHOTTKY 250V 40A TO220AB	D3	1.0	1.78	1.78	https://www.digikey.com/short/jwt9dh
+Inductor	FIXED IND 33UH 30A 1.9MOHM SMD	H1	1.0	6.19	6.19	https://www.digikey.ca/short/jnjh8c
+SW transistor	MOSFET N-CH 60V 100A POWERDI5060	Q1	1.0	2.73	2.73	https://www.digikey.ca/short/jnjmwq
+PWM digi resistors	RES SMD 16K OHM 0.5% 1/16W 0402	R1	2.0	0.1	0.2	https://www.digikey.com/short/pcrnb1
+555 top resistor	RES SMD 1K OHM 0.5% 1/16W 0402	R2	1.0	0.1	0.1	https://www.digikey.com/short/pcrn5p
+Vsense resistor 1	RES SMD 442K OHM 1% 1/16W 0402	R4	1.0	0.15	0.15	https://www.digikey.ca/short/jvt1rm
+Vsense resistor 2	RES SMD 4.99M OHM 1% 1/16W 0402	R5	1.0	0.15	0.15	https://www.digikey.ca/short/jvt1rw
+High-side gate driver	IC HIGH-SIDE DVR HS HV 8-MSOP	U1	1.0	3.59	3.59	https://www.digikey.com/short/jv7b44
+555 digipot	IC DGTL POT 100K SPI 16-TSSOP	U2	1.0	5.38	5.38	https://www.digikey.com/short/pcqbwv
+555 Timer	IC OSC SINGLE TIMER 3MHZ 8-SOIC	U3	1.0	1.11	1.11	https://www.digikey.com/short/pc3r5z
+Vbuf op amp	IC OPAMP GP 1MHZ RRO SOT23-5	U4	1.0	0.26	0.26	https://www.digikey.com/short/jvt1cd
+Vreg	IC REG BUCK 12V 1A TO263	U5	1.0	3.25	3.25	https://www.digikey.com/short/pcrd35
+				Total Cost:	35.69

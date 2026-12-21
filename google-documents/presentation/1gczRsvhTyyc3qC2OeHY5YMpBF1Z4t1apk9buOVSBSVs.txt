@@ -1,0 +1,397 @@
+Title: Separating Toilet 2016
+Source: https://docs.google.com/presentation/d/1gczRsvhTyyc3qC2OeHY5YMpBF1Z4t1apk9buOVSBSVs
+Linked from: https://wiki.opensourceecology.org/wiki/Separating_Toilet
+
+Index
+Separating Toilet vBOM
+Pedestal Design
+Water supply line
+Urine Catcher
+Flush Button
+Microcontroller
+Bathroom Electrical Plan
+Integration with Biodigester
+Toilet Installation
+CAD
+
+Kitchen Sink, Cistern Overflow, Biodigester Integration
+Tee from Kitchen sink and Toilet feed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tuscany® Michigan Dual Flush Complete Toilet
+Toilet  Panel
+4’ wide
+Separating Toilet Concept: Convert Regular Toilet into a Separating Toilet
+Pumped Toilet outlet to Utility Room
+12V 16A
+Macerating Pump (PDF manual)
+Openable Panel in toilet pedestal
+Commercial Diverter Valve - Version 2.5 slip in or 3” slip over. Can’t be used because it’s L-Port, not T-Port. 
+Toilet STEP
+Sweep Elbow, 3”
+Flexible pipe can be diverted to blackwater drain in pump failure condition.
+Backwash tee + valve + hose fitting
+CAD file (not actual)
+(credits)
+
+Macerator Lift Pump with ¾” feed line to Digester
+
+
+
+
+Cistern
+Separating Toilet vBOM + BOM
+          
+8.5”
+ 4’-½”
+1x4 Planks
+Cover 
+2x8 lumber
+Toilet Offset 7.5” to the right
+Pedestal Front View
+Wax Ring
+(note that black plastic is 3”, goes inside 3” PVC)
+3” Flange
+7.5”
+CAD+
+Install
+Pipe Goes Inside Flange
+Digester
+3x3x1-1/2 Tee 
+Cleanout
+1”
+¾”
+¾”
+Tee
+Interface to Shower
+Interface to Backup Drainage
+Digester Overflow
+Digester Loading
+1-5/8” exterior deck screw star drive (see other specific hardware at Toilet Install Slide)
+
+[4]
+Kitchen
+Input
+Winter Shutdown Overflow
+Interface to Water Supply
+Interface to Digester
+3” to backup drain
+12”
+1-1-¾”
+1”
+1”
+¾”
+Transition:
+¾” to 1”
+1-½”
+3-1.5”
+
+Toilet Pedestal Interface Design
+Pedestal
+Toilet Flange
+Water Supply Stub with valve
+Water Inlet Stub
+Hole on top
+Hole on back
+Ledge for 1x8 trim to close off utility channel area
+Notch for 3” exit pipe
+Controller
+Relay
+12 V Pump
+120VAC
+Electrical Hole on top
+Needs to run from AC since we have 12V available for small loads only.
+20A Fuse
+20A PS
+12GA wire
+Controller Service Latch
+(on top of pedestal)
+Pump service latch
+(on top of pedestal)
+Limit Switch
+Pedestal East Side 
+Pedestal West Side 
+valve
+P Hole
+½” poly tubing
+Microflush
+
+Pedestal Water Section
+Water Supply Stub with valve
+P/Microflush hole through top of pedestal
+Microflush line
+¼” irrigation tubing
+Pump
+    Toilet      Flange
+Water Supply to Tank
+Secondary Water enters from top of 3” pipe
+Water in - hole through back of pedestal
+exit
+Electrical
+Hole through top of pedestal
+1x4 lumber  top
+Urine line
+3” PVC waste pipe
+Use 13/64” predrill size for tapping hole in cap
+Heat PEX to slip over barb
+
+Pedestal Structure
+12” to back wall
+2x8 lumber
+28”  
+20”  
+6”  
+26”  
+5.6”  
+6”  
+6”  
+12.8” to mid of toilet  
+26”  
+48”  
+14.4”  
+Issues: geometry is pretty tight for the valves- 10” valve is lengthy.
+Service Panel
+Planks run E-W
+Valve length = 9.75"
+
+Separating Toilet Geometry Issues
+Floor line
+Must have enough height to go from elbow in pedestal to tee of utility channel line
+Ball valve and Tee must fit in width of pedestal looking from the front
+Pedestal
+Other:
+Pump latch door is directly in front of toilet
+Height of pedestal must be sufficient to fit components
+Appropriate placement of ports for controller and pump service
+Biodigester feed line must not conflict with rest of plumbing and must be attached firmly to pedestal, such as with flange or pipe hanger
+
+Toilet Water Supply Lines
+Pedestal
+½” PEX Inlet at back 
+PEX is pulled out of back vertical panel of Pedestal through slot in wall Panels to make PEX crimp connection to supply line in wall panels
+½” PEX outlet on top of pedestal
+PEX stubbed out 2” 
+⅝” hole drilled through planks
+PEX is pipe-strapped to pedestal rear frame member
+Supply is in plank to left of the toilet base for easy service
+Wall panel plywood overlaps pedestals 2”
+Slot in wall panels is 6.5” tall. No need to cut plywood - it is offset to the top of wall panel to make a clean top connection towards ceiling framing
+
+Flush Toilet Urine Catcher
+For conversion of off-shelf flush toilet to a separating toilet:
+To obtain proper fit in flush toilet - Best route would be to 3D scan the toilet
+Otherwise, use a profile gauge to get the shape of toilet
+Industry standard geometry is 50% area front and 50% back
+Height sufficient in so far as toilet flush does not spill into urine catcher
+10” across
+6”
+4”
+Threaded fitting - 3D printed
+½” thread + hose barb, same size 
+as ½” cpvc = 0.84” OD
+Catcher epoxied to bowl on 2 sides
+Hole through  toilet is drilled with ½”
+ceramic drill bit
+PVC pipe on 
+other side
+Example of nonflush toilet geometry:
+
+Microflush Integration
+Second Button Should be added for microflush - ⅛ gallon or 1 pint, sprayed using ¼” misting  nozzle
+3D printed nozzle option 
+3D Printed Adapter, ½” thread + barb
+Hollow Center Spray angle
+¼” tubing is pushed into the 3D Printed Adapter 
+Spray nozzle
+Internal barb for seal
+
+Flush Button Detail
+Concept: buttons are pressed down ¾” deep, so how to make physical flush also trigger an electronic connection? Use a 3D printed trigger.
+Remove the small flush - only do an electronic microflush instead
+To do so, remove the mechanical connector under small flush
+2-¼”
+1.5”
+3-¼” 
+12x3 mm neodymium magnet attachment to tank cover
+1.5” diameter circle, ovals fit inside of it
+1.5” 
+
+Flush Buttons Detail 2
+Top View
+Side View
+3.5” the long way
+1.5”
+12 mm Magnet is attached at underside
+Cavity for limit switch
+Magnetic connection of limit switch, 12x3 mm magnets
+Locator bumps go in these holes
+Notch for triggering the limit switch
+1”
+0.1”
+Notch only on side with the limit switches 
+0.2” 
+0.1”
+0.7”
+0.8”
+0.6”
+0.6”
+1”
+1”
+1.5”
+1.2”
+1”
+.25”
+0.7”
+0.8”
+
+Limit Switch Hole Detail
+Top View
+0.3”
+0.4”
+0.5”
+12mmx3mm magnet
+12mmx3mm magnet
+
+Specs + Data Sheet
+
+
+Microcontroller Overview
+Microcontroller is used instead of a float switch because a float switch would be difficult to activate when available space is only 9.25” tall when pedestal is made of 2x10s.  See industry standards.
+Mechanical flush is activated mechanically
+Mechanical Flush Button is connected to a limit switch which activates the controller
+Start of macerator pump is timed for the moment the flush passes water trap at ~2.5 seconds 
+Flush is complete in 5 seconds
+Macerator pumps for 8 seconds
+8 seconds pump 1.6 gallons at 12 gpm at 8’ head
+Additional 1-2 seconds should be added to make sure there no septage left - total pump time is 10 seconds
+Specific timing needs to be tested during test phase
+Microcontroller
+Power On, LED on
+Read Button 
+Flash LED
+Delay
+ActivatePump
+Pump Off
+
+Controller Logic
+Internal volume of 3” PVC pipe after bend isafter flush before pump is ~¾ gallon
+Not enough to hold a 1.6 gallon flush
+This means we need to activate the macerator lift pump as soon as flush passes the toilet water trap
+To make sure that pump does not run dry, another water source should be used - solenoid-controlled fill water
+Additional cleanout water is good for reasons of pump self-cleaning and dry-run prevention
+This is a good idea to assure that pumping is never done dry
+Leaves some extra water in system to prevent pump impeller from being stuck.
+Good idea !
+Power On, LED on
+Read Button 
+Flash LED
+Delay
+ActivatePump
+Pump Off
+Activate Secondary Water 
+Secondary Water Off
+
+Controller Logic with Microflush
+Read big button to activate pump and secondary water
+Pump is activated, with proper timing
+Secondary water is used, with proper timing
+Read small button to activate microflush
+Microflush timing is independent from main flushing
+Power On, LED on
+Read Big Button 
+Flash LED
+Delay
+ActivatePump
+Pump Off
+Activate Secondary Water 
+Secondary Water Off
+Read Small Button 
+Activate Microflush
+Microflush
+Off
+
+Controller vBOM
+Pedestal
+Pump
+12GA wires
+LED-Lit Momentary Flat Pushbutton Switch
+12V 30A PS
+
+2.1 mm barrel plug
+Read a digital pin. When contact broken, activate that pin with LED flashing to show activity
+http://www.yourduino.com/sunshop/index.php?l=product_detail&p=194
+How to make arduino cables
+Microflush 
+System
+Secondary  
+Water
+Water Source
+(note that valves is operated in reverse)
+
+Toilet Install
+Install Link
+
+Pushbutton
+Lid
+
+CAD
+Drill hole location for conversion to separating toilet
+www.dolphinhomeware.com
+dolphinplumbingam@me.com
+Hi Dolphin,
+
+My name is Marcin - please see my Global Village Construction Set TED Talk.
+
+Do you have CAD files for your toilet? Just got the Tuscany Michigan - and we are modifying it to function as a separating toilet. For that, we are doing some CAD work, and a CAD file would be useful. The benefit for you could be added interest in the Michigan upon others replicating what we are doing for our popular Seed Ec0-Home.
+
+Thanks,
+Marcin
+
+
+3” Sweep Elbow
+Too Long
+Source + STEP File
+
+Height:
+5-9/16+(3.5/2)+.21
+= 7-¼” = too tall for 2x8 lumber
+Height:
+1.5+4-1/16+(3.5/2)+.21
+= 7-¼”
+
+3” Elbow
+Source + STEP File
+
+Height:
+4.5+(3.5/2)+.21
+= 6-3/16”=good
+
+3” Pipe
+Source + STEP File
+(correct dimensions, but this is clear for drinking water)
+
+3” wax ring, plastic goes inside 3” PVC pipe
+
+Biodigester Toilet Flush + Backwash Calculations
+Backwash from biodigester feed tube using ¾” ID tube
+Straight up: 8’ x 0.44 cubic inch/inch = 42 cubic inches = 0.2 gallon backwash
+Allow for .3 gallon backwash volume prior to water trap
+2’ of 3” pipe hold 170 cubic inches - so if pump sucks all liquids, there should be ample space for backwash prior to toilet backing up.
+About ¾ gallon flush volume within the 3” exit pipe - so need to start the macerator pump before the flush finishes in order to prevent toilet backing up
+
+FreeCAD Needs
+Construction Workbench - which has common lumber, plumbing, and fasteners - fully parametric - so the bathroom design and other details could be really fast
+Specification for this workbench should be clearly defined

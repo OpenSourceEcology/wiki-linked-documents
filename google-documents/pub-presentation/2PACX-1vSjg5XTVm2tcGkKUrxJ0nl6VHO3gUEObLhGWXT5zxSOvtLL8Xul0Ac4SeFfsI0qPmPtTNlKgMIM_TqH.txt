@@ -1,0 +1,178 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSjg5XTVm2tcGkKUrxJ0nl6VHO3gUEObLhGWXT5zxSOvtLL8Xul0Ac4SeFfsI0qPmPtTNlKgMIM_TqH/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Structural_Calculations
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Structural Calculations
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Structural Calculations  - Table of Contents 1
+
+Summary –Structural Calculations 101 – compression, tension, elongation; PSI of materials and back-of-envelope strength calculations; beam bending calculators; FEA in FreeCAD; flats, angle and i-beam; gussets; space frames. Isotropic and non-isotropic materials. Hardness and Brittleness. Applications – How do you know that the frame you built will hold up to what you are trying to do – or that a structure will hold under a given force or weight? Being fluent in back-of-the-envelope calculation on this helps you gain great insight so that you are doing less rework.
+
+1. What are structural calculations?
+1.1. How structures work. First principles and electrons
+1.2. Why structures work
+2. Principles - Understanding the Problem Statement and common cases
+2.1. Chemical and mechanical bonds - metallic/ionic/compounds vs mechanical
+2.2. Melting - loss of strength
+2.3. Flat wobbly things
+2.4. Right angles and gussets
+2.5. Trusses
+2.6. Foundations and wall weight loads
+2.7. Wind loads; wind power as v cubed
+2.8. Beam deflection calculator
+2.9. Creep/Fatigue
+2.10. Isotropic and non-isotropic materials
+2.11. Grain structure and inclusions
+2.12. Crystalline structure and vs long chains
+2.13. Wetting - CEBs melt. Steel doesn’t/
+2.14. Concretes -  3-5 ksi
+2.15. Rebar
+2.16. Solid vs hollow long things . Which is stronger. Which has greater specific strength. Question: if a hollow shaft doesn’t bend, does it mean that it’s stronger?
+
+## slide 3
+Structural Calculations  - Table of Contents 2
+
+2. Principles - Continued
+1.1. Large vs small molecules
+1.2. Safety factor
+1.3. Deflection by inherent weight vs. external load
+1.4. static vs dynamic loads
+3. Materials
+3.1. Compressive and Tensile Strength of Materials
+3.2. Elongation of Materials
+3.3. Elasticity and Bending of Materials
+3.4. Metals
+3.5. Plastic and rubber
+3.6. Rock and granite
+3.7. Glass and ceramics. Glass block.
+3.8. Wire/fiber-plastic composites
+3.9. Wood-plastic composites
+3.10. Wood and cellulose
+3.11. fiberglass and carbon fiber.
+4. Structural calculations relevant to the GVCS
+4.1. Beam deflection - Universal Axis and shafts
+4.2. 3D printer frame deflection from extruder inertia
+4.3. Choosing distance of holes from edges
+4.4. How to choose material thickness. ⅛, ¼, ½” standards.
+4.5. Tractor frames - box beam sourcebook
+4.6. Box beam analysis - 1/4 and 1/2" walls. Effect of perforations. Heuristic vs FEA.
+4.7. Pressure required to hot roll steel based on structural strength of steel as a function of temperature
+4.8. Loads on a windmill tower and calculated tower thickness for a 200kW turbine.
+4.9. 2x12 lumber - bridge/ramp strength vs truss strength
+4.10. Building a structure around 16' posts
+4.11. Building 16 foot span living roof structures
+4.12. Design of an Earth dam
+
+## slide 4
+Structural Calculations  - Table of Contents 3
+
+4. Structural calculations relevant to the GVCS (continued)
+4.11. Wood framed ponds
+4.12. Backhoe beam design
+4.13. Frames for heavy duty machining
+4.14. Frames for grinding applications
+4.15. Blanchard grinder frames
+4.16. Air bearing machine structure
+4.17. Airless rubber tire calculations
+4.18. Frames of PVC with rebar concrete
+4.19. Concrete bed CNC machines
+5. Environmental considerations
+5.11. Heat
+5.12. Pressure
+5.13. Wind
+5.14. Impulses in motion
+5.15. Decay, reaction, oxidation
+6. Analysis tools
+6.11. Online calculators
+6.12. FreeCAD FEA
+6.13. Tables. House framing tables. Pipe tables for pressures.
+7. Other structures
+7.11. Bolt clamp strength
+7.12. Tension wire structures
+7.13. Foundation forms with cross rods
+7.14. Double basket CEB construction
+8. Exercises
+8.11. How much tension can a fiberglass rebar hold? Force required to pull a rebar out of concrete.
+8.12. How much will a tire flatten under the weight of a car?
+8.13. How much weight can a foundation with rebar hold?
+
+## slide 5
+Structural Calculations  - Table of Contents 4
+
+8. FreeCAD
+8.14. FEM workbench
+8.15. Gmsh. Netgen.
+8.16. Z88. Calculix. Elmer.
+8.17. Paraview. Website.
+9. Exercises (continued)
+9.14. How much weight can a 4x4 lumber post support?
+9.15. How much pressure can a 1/4" wall pipe hold?
+9.16. How much pressure can a 1/8" rubber hose hold (tpu)
+9.17. How fast will a table saw cut wood?
+9.18. How much force is required for a mill to cut .01" chips in steel?
+9.19. What is the force of wind on turbine blades in a windmill?
+9.20. What is the maximum size of a telescoping PV panel array for a solar tractor? For a solar car? Wind vs. center of balance vs structural hold of panels + sail + breaking of structure due to sail vs available space to move. Ie, are solar cars and tractors feasible?
+9.21. Are solar ships feasible?
+9.22. How much will 10 feet of the 1" universal Axis bend under its own weight?
+9.23. How much will 10 " of 3/4" pipe bend? What about the 2" Axis?
+9.24. Perform FreeCAD FEA to show deflection of the 2" universal Axis CNC mill.
+
+## slide 6
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 7
+8. Resources
+Subtitle
+
+Coupling on wikipedia

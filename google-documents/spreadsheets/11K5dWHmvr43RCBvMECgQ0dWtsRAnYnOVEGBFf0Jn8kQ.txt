@@ -1,0 +1,22 @@
+Title: Sample Tractor BOM
+Source: https://docs.google.com/spreadsheets/d/11K5dWHmvr43RCBvMECgQ0dWtsRAnYnOVEGBFf0Jn8kQ
+Linked from: https://wiki.opensourceecology.org/wiki/Electric_Tractor_Drive
+
+## sheet: electric tractor bom
+Item	Category	Description	Qty	Unit Price (USD)	Total Price (USD)	Notes	Product Link
+Battery	Energy Storage	ECO-WORTHY 48V 600Ah LiFePO₄ Server Rack Battery	1.0	7000.0	7000.0	Includes internal BMS (verify specs)	https://www.amazon.com/dp/B0DRV6W6HG
+Motor	Drivetrain	Golden Motor HPM10KW (48V BLDC, Air-Cooled)	1.0	1075.99	1075.99	10–15kW suitable for mid-size tractors	https://goldenmotor.bike/products/48-volt-10kw-bldc-motor-air-cooled
+Controller	Drivetrain	Kelly KLS7245N (48V, 270A Sinusoidal Controller)	1.0	700.0	700.0	Compatible with selected motor	https://kellycontroller.com/
+Main Fuse	Protection	Class T 300A Fuse with Holder	1.0	40.0	40.0	Protects from short circuit and overload	https://www.donrowe.com/TFB2-300-300A-Class-T-Fuse-Kit-p/tfb2-300.htm
+DC Contactor	Protection	Gigavac GX14CAC (150–300A)	1.0	120.0	120.0	Main power disconnect relay	https://dc-components.com/product/gigavac-gx14cac-dc-contactor/
+Emergency Stop	Protection	Emergency Disconnect Switch (300A, 48V rated)	1.0	30.0	30.0	Panic button for shutdown	https://www.amazon.com/dp/B07ZK5QZ5P
+Battery Cables	Cabling	2/0 AWG Copper Cable (6 ft)	1.0	90.0	90.0	Heavy duty for high current (price varies by length)	https://www.amazon.com/dp/B07ZK5QZ5P
+Cable Lugs & Heat Shrink	Connectors	Crimp lugs and heat shrink kit	1.0	30.0	30.0	For cable termination and safety	https://www.amazon.com/dp/B07ZK5QZ5P
+Battery Charger	Charging	48V 60A LiFePO₄ Smart Charger	1.0	500.0	500.0	AC input	https://www.amazon.com/dp/B07ZK5QZ5P	https://www.amazon.com/dp/B07ZK5QZ5P
+Battery Monitor	Monitoring	Victron SmartShunt 500A	1.0	125.0	125.0	Tracks SoC, voltage, current	https://www.victronenergy.com/battery-monitors/smartshunt
+Digital Display (optional)	Monitoring	Panel Mount Voltmeter/Ammeter	1.0	30.0	30.0	Optional dashboard display	https://www.amazon.com/dp/B07ZK5QZ5P
+Battery Enclosure	Mechanical	IP65-rated Weatherproof Steel or ABS Box	1.0	250.0	250.0	Protects battery from vibration/weather	https://www.amazon.com/dp/B07ZK5QZ5P
+Vibration Isolation	Mechanical	Rubber Mounts and Padding Kit	1.0	75.0	75.0	Prevents damage from shocks/vibration	https://www.amazon.com/dp/B07ZK5QZ5P
+Cooling/Heating (optional)	Thermal Management	Small fan or heat pad	1.0	60.0	60.0	Climate control depending on environment	https://www.amazon.com/dp/B07ZK5QZ5P
+Quick Disconnects (optional)	Connectors	Anderson SB350 or similar high-current	2.0	30.0	60.0	Ease of maintenance and safety	https://www.amazon.com/dp/B07ZK5QZ5P
+Total Estimated Cost	10110.0

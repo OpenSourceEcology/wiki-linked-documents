@@ -1,0 +1,66 @@
+Title: Mixer Controller
+Source: https://docs.google.com/presentation/d/1ScpptOBN8ljrSdcZd_iyKdNUiskhitRu5VUAuOlNQTg
+Linked from: https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019/Controller
+
+Mixer Controller
+CEB Press Controller v19.01 Variant
+
+Hydraulic Valve Detail (CEB Controller v19.01) 
+Subplate Mounting
+Needs:
+Mount brackets. 5/16” holes
+Thread tape
+Notes:
+Testing the Vickers 2009 solenoid - polarity on a solenoid doesn’t matter - +12 or -12 V works and activates solenoid in the same direction
+Motor Valves for Higher Flow
+
+System Components
+Hydraulic Pump: 
+1.02 cu in / rev
+15.6 gpm max flow rate as configured
+Hydraulic Cylinder
+2.5x14x1.25 
+Hydraulic Motor
+1.00 cu in / rev
+Cylinder Valve
+10GPM open center valve nominal
+Page 9
+P-T at 13.5GPM gives 80PSI drop (valve center position)
+P-B, A->T at 13.5gpm gives sum of ~270 PSI (valve right envelope)
+P-A, B-T at 13.5gpm gives sum of ~270 PSI  (valve left envelope)
+Pressure Bypass Valve
+Set to ~2500 PSI
+
+
+1 cu in/rev motor means flow rate in cu in / min is equal to RPM.
+
+1.02 cu in / rev pump * 3000RPMmotor = 3060 cu in / minute = 13.24GPM
+
+3060 cu in / min / 1 cu in /rev = 3060 rpm motor speed
+
+
+For 10GPM to match valve specs, (2310 cu in / min), pump must spin at  2310 cu in / min / 1.02 cu in / rev = 2265RPM, below the power band for the engine
+
+
+
+
+
+
+
+
+Series Circuit - general idea
+
+Series  Valve Circuit Detail 
+Valve: Standard cylinder valve tandem center
+
+Draft of a Hydraulic Sequence Valve Circuit Detail for Mixer
+Solenoid Valve Datasheet
+Model: DG4V-3-8C-VM-U-G7-61
+All ports blocked at center
+Sequence Valve Valve Info
+Model: RD1075SH
+DO WE WANT MEDIUM OR HIGH SETPOINT?
+
+Motor Lines can be 3/4"
+
+Sequence Valve with Cushion Valve on Motor

@@ -1,0 +1,69 @@
+Title: Sara: Kit Certification - Steps, Time, and Quality Control
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vR7K7CefG6LAmShbwLOlvlG5xHOSviB_XPR4mWMVWcmmugvVgesLRXXH601GS-rYJbB9eyQSsDvAvN8/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Sara_Bajor_Log; https://wiki.opensourceecology.org/wiki/Sara_Kit_Certification
+
+## sheet: Sheet1
+NAME	Step	Time (minutes)	Picture #	Picture	Quality Control	Check	Check Notes	Notes
+	Frame and Axes
+	Cut 12 rods + 2 rods + 1 rod (for spool holder)	33.0						Includes grinding down; 22 minutes cutting and 11 min grinding
+	Cut 5 belts	3.5
+Frame			1.0	https://www.facebook.com/photo.php?fbid=130829867900019&set=a.124873365162336&type=3&theater	spread on table and take a picture so all 6 frame pieces are clear along with 5 belts and 15 rods so that comparative size indicates clearly that the cuts are correct	4.0	put rods right on the frame so it's visible that the rods are slightly smaller than the frame when referenced to the frame. Put 2 frames right next to each other and stretch belt lengthwise so that the belt is 3 inches longer than the 2 frames next to each other.	Clean frame pieces; 6 pieces or 5?
+	Pack 16 Neodymium magnets	0.5
+	Pack zip ties
+Box	Put belts and magnets inside ziploc bag and place frame + rods + belts + magnets + JB Weld Kwik Weld in a 14"x14" cardboard box.	3.0	2.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45414328_130835474566125_4103047945098625024_n.jpg?_nc_cat=111&_nc_ht=scontent.fsac1-2.fna&oh=a801e7b063f3ea6ec8c57996e6a7064f&oe=5C45A463	Take a picture so all content of box is visible.	3.0	JB weld was missing. Could have been a corner of the box having opened. need to tape corners of box
+	Axes + 3D Printed Pieces
+Motors	Attach 5 pulleys onto 5 motors.
+Bearings	Pack 10 idler bearings, and 20 plastic bearings.	2.0	3.0	https://scontent.fsac1-1.fna.fbcdn.net/v/t1.0-9/45453423_130836111232728_2904963124207550464_n.jpg?_nc_cat=104&_nc_ht=scontent.fsac1-1.fna&oh=be275e9eb47b9ae9bc049c8c77702164&oe=5C3E1938	Take picture on ziploc bag - put all in ziploc bag.	4.0	On bag, not in	put pylleys on
+Bolts	count and pack 3 screw and 2 nut types	4.0	4.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45519663_130836361232703_9074929265501274112_n.jpg?_nc_cat=105&_nc_ht=scontent.fsac1-2.fna&oh=ee4e4181f17950c98a799d9e10f201a9&oe=5C7FE521	Take picture on ziploc bag (arranged in a way that they can be counted) - put all in ziploc bag.	4.0	Bolts - not easily countable. Picture on bag, not in bag.	62 axes nuts; 4 bed holder nuts; 17 M6x30; 45M6x18; 20 motor screws
+Plastic	Lay out 10 belt pegs, 2 endstop holders, 1 sensor holder, 14 idler pieces, 10 motor pieces, 10 carriage pieces, 51 cable chain, 2 cable chain ends, and 1 cable chain start. 2 rod holder prints. Clean all parts so that bolts can be inserted easily. Clean up parts so that all printed pieces are ready for use.	7.0	5.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45393129_130839134565759_521339288055447552_n.jpg?_nc_cat=100&_nc_ht=scontent.fsac1-2.fna&oh=eb62bb61707de83e24bae654b4fdaa6d&oe=5C80AFAD	Take picture on ziploc bag - put all in ziploc bag. WOULD NEED A CLOSEUP PICTURE OF EACH PART TYPE TO DETERMINE QUALITY	2.0	Not countable or quality controllable. Belt pegs did not fit (effectively missing)	Add 2 spool rod holders; 45 cable chain links for 13" frame.
+	Belt pegs fit: test ALL belt pegs by fitting in a single carriage.				PICTURE OF BELT PEGS in one sample carriage with belt inserted. 5x. Add 2 extra pegs in case they break.
+	Put these 3 ziploc bags in the packing box.	0.0
+	Heated Bed
+	Cut power wires - [1] 30", [3] total of 7", 8", 9"	1.0
+	Cut PEI	5.0						High quality scissors work - scour with box cutter on both sides first
+	Cut double sided adhesive tape	0.75						1 8x8 or 2 4x8 pieces
+	Extruder
+Nozzle	Screw in nozzle and heat break and heat tighten using controller. (note - this is done in the first heating of the electronics testing)	7.0	6.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45583908_131510897831916_7921994601114632192_n.jpg?_nc_cat=103&_nc_ht=scontent.fsac1-2.fna&oh=741d8d1e4bdbed9a2a681a7e60d542a1&oe=5C89A9AA	Take picture showing an ever small or nonexistent gap between nozzle and heater block	5.0	- tiny gap visible.	heated through control panel to 260
+	Attach gear to motor							Use measuring tape doubled over to get correct spacing
+	Make all wire extensions, 7 heat shrinks, and tin them - fan wire, heater element wire, z probe, stepper extension for extruder so it's 4" longer than the heater element wire	included in next step's time						skipped extruder motor extension; 5 heat shrinks; fan motor extension length? Missing from https://wiki.opensourceecology.org/wiki/D3D_Cut_List
+	While you are on soldering - get out the heat bed - and solder everything that needs to be soldered at one time. Tin all remaining wires (power cord, 12V red/black power, MOSFET); solder the power wire to arduino; solder heat bed power wire.	50.0
+	Pack extruder mounting pieces							2 lock nuts, 2 m3 nuts, 2 threaded rods, 2 m3 washers, 2 m3 lock washers
+Heat Bed			7.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45588455_131514191164920_2614914984752185344_n.jpg?_nc_cat=107&_nc_ht=scontent.fsac1-2.fna&oh=4285e66ec60efbcf1e2f2591f08b3be8&oe=5C840211	Show back of the heat bed with the wire attached, and thermistor in place. Show PEI and adhesive cut to size.	3.0	thermistor was sticking out the other side.
+	Closeup picture of thermistor head under tape, from bottom side				Shop underside of heatbed to make sure it's visible that thermistor is not poking out onto the hot side, or it will be crushed by the PEI.
+			8.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45745320_131516127831393_3984730469496258560_n.jpg?_nc_cat=103&_nc_ht=scontent.fsac1-2.fna&oh=ebac68a8ca0c00618e5a338ae17ba5fb&oe=5C7696AD	Take picture of soldered power wire on RAMPS - with closeup of ends of 3 more wires to show proper tinning - heater element wire, fan wire, and MOSFET signal wire . 14 ga and solid.	2.0	Should show back of RAMPS, not front. Wires broke.	https://smile.amazon.com/Southwire-28827423-SIMpull-residential-electrical/dp/B000BQKBXY/ref=sr_1_4?s=hi&ie=UTF8&qid=1542648577&sr=1-4&keywords=14+gauge+house+wire
+	Control Panel + Electronics
+	Cut plexiglass and drill holes	8.25	9.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45488876_131517271164612_269792545406451712_n.jpg?_nc_cat=102&_nc_ht=scontent.fsac1-2.fna&oh=6bab39ed2a1f7cd4313d2613c8785f98&oe=5C751EFD		4.0	Not pretty, but works, though it took excessive time due to harder to reach corners.	Scour plexi then break; use hole drilling template. 7 minutes for first holes includes marking holes and drilling them. + 1:15 for last holes.
+	Repin stepper motors	4.5						added this step
+	Do Electronics Testing	75.0	16-25	https://scontent.fsac1-1.fna.fbcdn.net/v/t1.0-9/45420171_130881764561496_816049240848465920_o.jpg?_nc_cat=104&_nc_ht=scontent.fsac1-1.fna&oh=aed247f5e155e9f270b1991223a68bf3&oe=5C85A5C3
+	Final Packing
+Extruder	After testing all electronics, re-pack the extruder in its original box.	3.0	10.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45548052_131517851164554_6255559298995191808_n.jpg?_nc_cat=102&_nc_ht=scontent.fsac1-2.fna&oh=7c8fd39d8728bfefee31e49e1c742c8a&oe=5C851B12	with components showing as much as possible	5.0		disconnect fan, thermister
+Electronics	Pack RAMPS, LCD, MOSFET, Z-probe, and Endstops in the original cardboard box that the controller came in.	2.0	11.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45464790_131521634497509_7717486645234106368_n.jpg?_nc_cat=103&_nc_ht=scontent.fsac1-2.fna&oh=45cb3daeb40c01991e428ad4d619de09&oe=5C799B68	with insides of box showing	5.0	All visible	disconnect mosfet, end stops, stepper cables
+Motors	Pack all motors with their stepper wires and pulleys in their original boxes.	2.0	12.0	https://scontent.fsac1-1.fna.fbcdn.net/v/t1.0-9/45506156_131523494497323_1113771413119959040_n.jpg?_nc_cat=108&_nc_ht=scontent.fsac1-1.fna&oh=0bcb591be729e49fe7dbc7238afff001&oe=5C409879	Picture, showing motor face plate, pulley, and wire.	5.0	Cable and face plate	PUT pulleys on for kit
+	Secure heat bed cables and thermister with kapton tape	2.0	13.0
+	Pack the heat bed, plexiglass, PEI, and double-sided tape in bubble wrap	1.0	14.0	https://scontent.fsac1-2.fna.fbcdn.net/v/t1.0-9/45593357_131523917830614_7362049995224121344_n.jpg?_nc_cat=105&_nc_ht=scontent.fsac1-2.fna&oh=3ba1b8e0e43edec510549aa964a49bf5&oe=5C3E6A7B	Show hint of each part sticking out just so it can be verified as present for customers	4.0
+			15.0	https://scontent.fsac1-1.fna.fbcdn.net/v/t1.0-9/45616764_131559451160394_6325702205202497536_n.jpg?_nc_cat=101&_nc_ht=scontent.fsac1-1.fna&oh=477a9e4c37318c2e0efd3b131851253d&oe=5C780A98	Inside of shipping box with all components. Picture 7 and 24 should make it transparent that everything is in teh shipping box.	0.0
+	Ready to ship.	N/A		N/A	Add the tool pack: 5 mm Allen, #2 phillps, and 3 mm flathead, side cutters, pliers, 0.4 mm needle, welding wire for clogs		do this next time
+	TOTAL TIME:	214.5				50
+	Notes on improvements/suggestions:					50/75=67
+## sheet: Sheet2
+Cutting Rods	# Cuts	13" Rod Count	14" Rod Count	10" Rod Count
+Cut [3] 6' rods into [2] rods so you have [3] 39" and [3] 33" rods	3.0
+Cut [1] 39" into [3] 13" rods	2.0	43171.0
+Cut [1] 39" into [3] 13" rods	2.0	43263.0
+Cut [1] 39" into [1] 13", [1] 14", and [1] 10"	3.0	43293.0	43101.0	43102.0
+Cut [1] 33" into [2] 13"	2.0	43355.0	43101.0	43102.0
+Cut [1] 33" into [2] 13"	2.0	43416.0	43101.0	43102.0
+Cut [1] 33" into [1] 13" and [1] 10"	3.0	43446.0	43101.0	43133.0
+17
+Time per cut: ~20s
+Total time: 22 min
+Finishing Rods
+15 rods in 11 minutes
+Time for one rod: ~15s
+repin stepper motor cables: 4.5m
+## sheet: Sheet3
+Item	Number	Weight (g)	Specificity +/-
+Axis nuts	62.0	130.0	2 nuts
+Motor screw	20.0	29.0	2 screws
+M6x30 bolt	17.0	134.0	-
+M6x18 bolt	45.0	259.0	-

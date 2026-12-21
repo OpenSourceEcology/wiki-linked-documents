@@ -1,0 +1,456 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQCJ-DaSEhAAbyKSfrdLuh3Z3XUkxOgGNwC-P6gViiACcZpf6ttQLI7VIyDIx6aLKaqHniFr4RgMqO1/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Hydronic_Stove
+
+## slide 1
+Seed Eco-Home Hydronic System
+
+Nov 9, 2017
+Building upon Hydronic Stove 2015
+
+Table of Contents
+1. Design Rationale
+2. Part Library
+3. Requirements
+4. Design
+5. Build Pictures - slight modifications were made
+6. vBOM
+7. Heat Shield
+
+## slide 2
+Heat Shield for Stove
+
+Stove
+(Side  View)
+
+Heat Exchanger
+
+Rationale
+Prevents hydronic tubing from melting
+
+2’
+
+18”
+
+2’2”
+
+Ash Chamber
+
+## slide 3
+Design Rationale
+
+Fill-purge (priming) system addresses Digester, Floor, Hillbilly, and Pressure Tank Circuit filling
+Priming system consists of a purge, forward check valve, and fill port - in that order - with no other components in between
+This guarantees minimum air volume remaining in system upon priming
+Fill is downstream of check valve so flow is only in one direction  - preventing formation of trapped air pockets
+Second reason for check valve is to not mix cold water from fill upstream of fill port - only downstream
+Pump is located in a position where fill water flows through it freely - such that the pump is never pumping dry
+Top-most location in system must be the air purge
+Trapped air floats upwards.
+Trapped air volume should be sufficient to never reach any working circuit (and blocking that circuit)
+If we want hot water usage - the fill port should be located before the heater element - such that cold make-up water is never cooling off the intended hot water
+In other words, water usage tap should be RIGHT AFTER heat exchange
+This allows makeup water to be heated via a heating element prior to the water being used - not allowing the makeup water to cool the usage water
+In other words, priming ports must be located downstream of usage ports - and before the heating element (stove or hillbilly heater)
+
+## slide 4
+Hydronics  Part Library
+
+¾-¾-½ CPVC tee 78c
+
+1” CPVC tee $2.84
+
+1” CPVC pipe
+10’, $8
+
+1” cap
+87c
+
+½” Ball Valve 10pc - $4
+
+10-manifold
+$47
+
+1”
+
+Ball and Waste
+
+½”
+
+## slide 5
+Final Design - Forward
+
+Manifold return
+
+Manifold forward
+
+Valve
+
+Pump
+
+Check Valve
+
+P/T Gauge
+
+Relief
+
+Stove
+
+Pressure Tank
+
+Pressure Tank
+
+Hillbilly
+
+Hillbilly
+
+Fill
+
+Purge
+
+Floor
+
+Digester
+
+House Hot Water
+
+Hillbilly Summer Loop
+
+Air Purge
+
+Notes:
+Fill-purge system addresses Digester, Floor, Hillbilly, and Pressure Tank Circuit filling
+2 more circuits for aquaponic heating can be added by adding more manifold sections
+
+Descaling
+
+Aquaponic Heating
+
+Hillbilly 2
+
+Hillbilly 2
+
+## slide 6
+Final Design - Forward
+
+Manifold return
+
+Manifold forward
+
+Valve
+
+Pump
+
+Check Valve
+
+P/T Gauge
+
+Relief
+
+Stove
+
+Pressure Tank
+
+Pressure Tank
+
+Hillbilly 1
+
+Hillbilly 1
+
+Fill
+
+Purge
+
+Floor
+
+Digester
+
+Air Purge
+
+Descaling
+
+Hillbilly 2
+
+Hillbilly 2
+
+Hillbilly 2
+
+Or if former doesn’t fit:
+
+Descaling
+
+Purge
+
+Fill
+
+Floor
+
+Floor
+
+Floor
+
+Floor
+
+Digester
+
+Digester
+
+Hillbilly
+
+Hillbilly
+
+Need corresponding hillbilly connections here
+
+## slide 7
+Final Design - Return
+
+Manifold return
+
+Manifold forward
+
+Valve
+
+Pump
+
+Check Valve
+
+P/T Gauge
+
+Relief
+
+Stove
+
+Floor
+
+Digester
+
+Descaling
+
+Descaling
+
+## slide 8
+Hydronic Control Panel
+vBOM Total- $595
+
+[2] 1” - $20
+1” pex tubing - $6
+[8] 1” crimp rings - $3
+[2] 1” elbows - $8
+[2] 1” to NPT barbs - $10
+[1] relief valve - $14
+[3] 1” tees - $45
+[8] 1” nips - $64
+[1] pump + fittings- $97
+[5] 1” ball valves - $60
+[1] NPTm to PEX valve - $13
+[2] ½” crimp ring - $0.2
+[2] P&T gauges - $40
+[2] ½” NTPf to barb - $5
+[1] 1” plug - $6
+[1] 1” check valve - $15
+[1] 1”-¾” reducer- $7
+[2] PEX to GHT - $15
+[1] 7 loop manifold $90
+[1] Expansion tank - $45
+[1] Pressure Reducer - $32
+
+Descaling
+
+Purge
+
+Fill
+
+Floor
+
+Floor
+
+Floor
+
+Floor
+
+Digester
+
+Digester
+
+Hillbilly
+
+Hillbilly
+
+Descaling
+
+## slide 9
+System Integration: Evolution
+
+Design Rationale:
+Stove or Hillbilly feed hydronic panel via circulator or high P pump
+
+Hillbilly Heater
+
+Stove
+
+Control Panel
+
+Biodigester heating
+
+Hot Water Tank
+
+House Hot Water
+
+On Demand Heater
+
+In Ground Heat
+
+High Pressure Pump from Hillbilly
+
+Fish Ponds
+
+## slide 10
+Simple Prototype System
+
+Stove
+(Side  View)
+
+Heat Exchanger
+
+Filler Port
+
+In-Ground Heat
+
+We should be able to prime through the circulator pump
+
+Priming Port
+
+Requirements
+Filler
+Priming vent
+Pressure relief to drain
+Circulator pump
+Pressure gauges
+One way motion upon priming to avoid trapping air
+Air vent (later)
+Procedure
+Fill one line at a time to make sure all air is taken out of the system
+
+Ai vent on very top of system to purge trapped air, which should float to the surface.
+
+## slide 11
+¾”
+
+Minimum Hydronic Control Panel - 2016 Version
+
+Drain both for pressure and winter drain. Assumes ¾” outlet
+
+¾” NPT - ½” PEX to house hot water
+
+¾” NPT - ¾” PEX relief to daylight
+
+¾”
+
+½”
+
+Return
+
+Forward
+
+Winterizing Port (antifreeze) or T Probe
+
+Filler
+
+Priming Port or T probe port
+
+Sink Extension, via ¾”NPT-½” PEX elbow
+
+Stove
+
+½”
+
+½”
+
+¾”
+
+¾-¾”
+
+¾”
+
+¾”
+
+¾”
+
+½”
+
+Unused.
+
+¾-½”
+
+¾-½”
+
+¾-½”
+
+¾-½”
+
+Notes:
+1. Expansion tank or expansion weep is required
+
+## slide 12
+Other
+[13] Fire bricks, 4.5x9x1.25 - Stove + Door
+Aluminum screen - tree guards
+Aluminum foil tape - 25’, greenhouse
+[4] 2x4, 8’
+[2] 1x8, 8’
+[10] 1x2 furring strips, 8’
+[2] power strip 2 pack $4
+[2] packs of 4, 3x ¾” corner braces
+5/32" x 50' Black Nylon Diamond-Braid Paracord
+
+Master BOM
+
+BOM:
+Heat Exchanger
+[2] 1”x2’ black pipe - $6
+[6] 1”x18” galvanized - $6
+[8] 1”x12” black - $4
+[8] 1”x6” black - $2
+[8] 1” couplings - $2
+[15] black elbows - $2
+[15] black street elbows - $2
+Hydronic Panel (does not include PEX tube)
+[3] ¾” brass cross - amazon
+[1] ¾” brass tee
+Taco 007 pump - amazon, $30 cheaper
+[2] 1” pipe union, galvanized - $6
+[1] 1”-¾” galv reducer bushing - $2
+[6] ¾”x1.5” brass nips- $4
+[1] ¾”x3” brass nip - $6
+[2] ½” brass nips - $4
+[1] P+T relief valve - $12
+[2] Pressure/Temperature gauge
+[2] ¾” PEX-¾” NPT barbs
+[1] ¾” copper NPT to ¾” PEX manifold
+[1] 4-fold, ¾” manifold for ½” PEX
+[1] ¾” copper cap
+[7] ½” PEX crimp rings
+[3] ¾” PEX crimp rings
+[1] ¾” NPT brass plug
+[4] ¾” - ½” reducers - $3.5
+[2] ¾” flanges
+[1] 3-port return PEX manifold
+[1] ½” plastic PEX plug
+[1] ½” PEX-½” NPT barb
+[1] ¾” brass check valve
+[2] ½” ball valve - $7
+[1] ¾” ball valve
+
+¾”
+
+¾”-½”
+
+¾-¾”
+
+¾-¾”
+
+¾”
+
+½”
+
+¾”

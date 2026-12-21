@@ -1,0 +1,82 @@
+Title: FreeCAD Interactive Tips
+Source: https://docs.google.com/presentation/d/1ocE8xZnJeRBSup3BfamcUucgjZqCgKWY3sLkm-SRAL0
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_2018
+
+Unconstrained revolved sketch demo
+Torus
+Square
+Constrain Circle to axis
+Constrain Fully away from origin for revolve
+Note how position about local origin results effects translations in global such as rotation
+Add meta data for documentation
+Add radius constraint as diameter /2 to show math
+
+
+
+FreeCAD Legacy v0.16 General Tutorial for Open Source Ecology
+
+Constrained square frame
+Demo symmetry constraints about origin
+delete outer square
+Show pad change
+Redo outer square with equal sides
+Discuss possible shapes and varied geometry with symmetry
+Importance of symmetry in design and throughout freecad
+
+
+
+Pad and Pockets settings
+Demo with multiple pads and pockets
+
+
+
+
+
+
+
+
+Multi parts demo
+Change sketch to break features
+Restore sketch
+Observe free sketch rotation
+move free sketch for keyhole position
+Adjust pad for depth
+Reorient sketch
+Remap sketch to same plane
+Reorient sketch
+Move sketch to same plane (defaults to origin- Note offset from plane only)
+Note cube position x,y,z
+Move sketch to cube origin @ x,y,z
+Demo pad adjacent to cube
+Move sketch off cube face
+Reverse pad to demo pad opposite side adjacent to cube
+Show all 3 folders and note created groups for folder organization
+Review all and close
+
+Applicable Logic to use Assembly 2 WB (PC v18.01 case study)
+Parts/Modules with permanent fixed spatial relationships where potential scaling & changes are allowed by assembly constraints such that files update automatically through assemblies for faster editing and multiple part options.
+
+Demonstrate how this logic can be used on simple frame assemblies
+
+
+
+
+
+
+
+
+Image tracing in FreeCAD
+The GC motor file is a good example for demoing a variety of concepts in freecad. https://wiki.opensourceecology.org/wiki/File:GC_Wheel_Motor.fcstd
+The 2D CAD images for parts are output from CAD and convey the basic info to recreate rough dimensions of parts, which is ideal for minimal part/file size and major dimensions needed for using the parts in larger machine design. Details like chamfers and fillets just add excess.
+The more literally the 2D CAD drawings are interpreted the quicker and more easily it can be drawn.
+Scaling and moving the image can be done in FreeCAD directly, but other apps may be ideal as well if more precision is needed.
+Tracing sketches over the image is a good start and check for scale, but in the end the sketches likely need to be constrained to the origin.
+The image can be moved or simply rotated for view the sketch started over the needed portion of the image and then constrained elsewhere after dimensions are verified.
+
+
+Typically I have started sketching these types of hydraulic parts starting by sketching the bolt mount pattern (left) and then adding more pads on each side of that. But, after looking closer at the drawing and thinking about the fastest process I think starting with the round front parts (right) would be faster due to fewer steps.
+
+This is because the fastest way to draw it in 3D it is by tracing a profile of the 2D directly using the given dimensions and with some construction lines to eliminate the need to calculate the numerical values left out. Then that half profile can be revolved making a single feature instead of many pads. The shaft dimensions are not shown in this image, but it could be included in the revolved sketch as well. Other features can be added as pads later.
+
+After the revolve the bolt pattern feature can easily be added as a pad to the back of the revolve. To continue using the reference image it will need to be rotated. The image could be moved to the axis origin for direct tracing, but this is time consuming and unneeded.
+The 2D drawing dimensions give the best clues as to how to quickly draw and constrain the sketches. The diagonal dimension is key.

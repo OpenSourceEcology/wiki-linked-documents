@@ -1,0 +1,137 @@
+Title: Pellet Burner
+Source: https://docs.google.com/presentation/d/1HbVyQn_e01Th9yCs9GBPj-sRJ9h3fJOL-K2e8HevQa4
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Pellet_Burner
+
+Pellet Burner Systems Engineering Breakdown
+Double Wall Burn Chamber
+Body               
+Controller
+Auger
+Feeder Chute
+Auger Motor
+Feed tube
+Blower
+Igniter
+Flame Sensor
+Overfed, horizontal, underfed burner types
+
+Visual BOM (not our imlementation)
+http://www.sunsystem.bg/en/otoplenie/details.php?id=153
+
+
+Link
+
+Technical Design -  Beginning
+Ignitor Tube
+Blower
+Grate
+Tube with air holes
+Peforated steel
+Loading Chute
+hole
+PVC Pipe, 3”
+Slow Auger motor
+Motor Mount Plate
+Auger to motor coupler
+Stop
+Tube in a Tube
+Flame Sensor
+PVC Tee
+Burner
+Feed Auger
+Controller
+Cat 5 Connector
+Cat 5 Connector
+On/off
+Fan Speed Knob
+Auger Speed Knob
+120 AC Power
+Flex Auger 1
+Flex auger 2
+Overheat sensor
+To auger
+
+Design Rationale
+Blower
+Grate
+Back of combustion chamber is closed except for air holes
+Flexible auger does not get stuck
+Hole in tube allows easier feeding
+PVC flange mounts motor to PVC
+If 240V, may need transformer
+Single Cat 5 interface to controllr
+Air holes in inner tube deliver combustion air from the bottom 
+Slanted grate directs air towards exit
+Stop grate prevents pellets from falling out
+Flame sensor detects when pellets are lit upon startup
+Hot air blown by blower through the ignitor lights pellets
+Single Cat 5 interface to controller
+Blower speed determines combustion power together with auger feed rate
+2.5”x7” with 120 holes, 0.1” diameter (about 1” sq of hole area)
+10 more holes around end of tube, ⅙” each
+
+Controller Algorithm Concept 
+Blower
+Flame Sensor
+Ignitor
+Controller
+On/off
+Fan Speed Knob
+Auger Speed Knob
+120 AC Power
+Startup
+User turns power on
+Ignitor turns on 
+Fan turns on
+Auger starts feeding
+When flame sensor detects flame, ignitor turns off
+If a time threshold is reached and ignition does not occur, machine is shut down
+Once flame is detected, motor speed goes from preset value to that set by the fan and auger speed knobs
+Operation
+Stove power is adjusted by user with fan and auger speed knobs
+Flame detection continues, and if flame dies, machine is shut down
+If flame dies, there is an issue, and issue must be addressed
+
+Air Delivery Pattern
+Front View
+Side View
+Air goes up through holes in bottom
+20% of air goes straight through, most air goes into space between 2 tubes
+80% of air goes inside space between inner and outer tube
+129 mm= 5”
+Ignitor holes below grate
+Secondary air goes out at end of tubes
+6” tube
+154 mm=
+
+Most of the air is sent below the grate
+
+Technical Design - Controller Logic and Phases
+Phases
+Phase 1 - manual control - for testing, shakedown, etc.
+Phase 2 - automatic control. See reference controller - Ebay $150. Video and manual are informative.
+Controller includes both manual and automatic control options
+Phase 1 - discrete elements with minimal microcontroller control
+	
+Question - is minimal microconrol allowable, or is the system unstable and goes out from time to time? Goal would be to make a system that never goes out unintentionally, which would mean sufficient thermal mass in the burner barrel
+ User turns on the igniter. Igniter is on a 30 second timer.
+
+Technical Design - Controller Full Logic Specification
+Startup
+User turns power on. Power engages Arduino
+Ignitor turns on - 20 seconds
+Fan turns on - at same time as ignitor, and stays on
+Knob on fan sets fan speed. Modular design makes logic as simple as possible
+Auger starts feeding
+Knob on Arduino controls feed rate
+When flame sensor detects flame, ignitor turns off
+If a time threshold is reached and ignition does not occur, machine is shut down
+Once flame is detected, motor speed goes from preset value to that set by the fan and auger speed knobs
+Operation
+Stove power is adjusted by user with fan and auger speed knobs
+Flame detection continues, and if flame dies, machine is shut down
+If flame dies, there is an issue, and issue must be addressed
+Kill - shuts of auger and blower at the same time
+Shut-Down
+Auger motor stops
+Blower continues for 5 minutes to burn remaining pellets and cool the device off

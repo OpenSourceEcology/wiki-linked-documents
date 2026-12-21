@@ -1,0 +1,97 @@
+Title: Dev Team - Mar 27, 2018
+Source: https://docs.google.com/presentation/d/134xFD3eljx9aJFvDXVgHTN0wBtPUEBZLU4AgVxF3FLI
+Linked from: https://wiki.opensourceecology.org/wiki/March_2018
+
+OSE Dev Team Meeting Agenda
+Tue Mar 27, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+15 Min - OSPD
+Midwest RepRap Festival; FIRST Robotics Oklahoma
+Jon - D3D Ohio 
+Ruslan - 
+Abe - Power Cube
+Task Allocation
+Note taker
+Meeting Maintainer
+Embed meeting on Dev Team Log
+Insert current Effort Graph
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+Notes
+Open source development process
+Github for issue tracking?
+Wiki - Github Issue Tracker
+One pager finding all tools of dev process
+Landing pages and genealogies will be important
+Communication issues exist if project is fragmented
+Forums - to be established 
+Psychological support
+Team building - retention
+Student loans - $1k student loans, $800 mortgage. Would need $4k/month
+OSE - full time job - $4k min for Lex, Jon
+2 routes - independent business, or under OSE
+Jon - biggest thing is housing 
+Failure rate. 
+Thinking Fast and Slow, chapter 24, The engine of capitalism, section”Entrepreneurial delusions”. “..The chances that a small business will survive for five years in the United States are about 35%”
+Rep Rap festival of business models
+Not independent, maybe core personal will be hired.
+I build 3D $2000 (per printer)  for a 2 day workshop, 5 hrs each day
+Annotations
+LAIs for later 
+Abe- Power cube
+Burn down concerns
+Need all requirements?
+Be wary of the algrothm - looks for # of rows, if not filled out correctly, gives wrong burn results.
+When to version a new tractor
+Make sure only most recent is edited.
+Open Source Photogrammetry 
+Generates point cloud from a few cellphone pics, no stepper needed.
+P cloud goes to mesh through another tool.
+Flamingo integration to OSE piping workbench - great work 
+3rd angle projection for transulating 2d object to 3d
+https://www.intrinsys.com/blog/3rd-angle-projection 
+
+Development Process Roadmap
+We need fast response on learning etc
+Email list for Devs
+OSE Slack Channel - on wiki
+Github Issue Tracker - needed
+
+Midwest RepRap Festival
+FB post link
+
+
+D3D OHIO - Takacs Log
+Made a new CAD drawing using simplified Models
+I’ve worked today to get my calcs done. So far, I have my x axis figured out so the extruder can cover the whole bed.
+
+Parts arrived from steven.
+Been having crazy week - teething baby, Pneumonia and new high performance HMI deployment at work.
+Issues:
+Z and Y will need some tinkering- I need some supports out of the Z to hold up the Bed so the x does not collide. I think for this, I want a larger aluminum base.
+Can you paste image of issue?-MJ
+http://opensourceecology.org/wiki/D3D_Ohio_18.20_Calculations 
+How do move dimension text
+Use dim workbench or part dimensions do later as will need to do 2d docs anyway
+Move y to z vertical
+Rotate x-axis 180 with respect to x
+
+Y needs to be attached to z vertical of frame
+Back
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+Can be CNC cut
+
+OSE-piping workbench
+Flamingo integration almost finished. Freecadweb.com, https://github.com/rkrenzler/ose-piping-workbench
+Development is time consuming. Good GUI seems to be hard to make.
+Improving of the workbench documentation. Keeping text short.
+Disqus is 💩 - here is an embed on the OSE Piping Page
+Translate “3d engle

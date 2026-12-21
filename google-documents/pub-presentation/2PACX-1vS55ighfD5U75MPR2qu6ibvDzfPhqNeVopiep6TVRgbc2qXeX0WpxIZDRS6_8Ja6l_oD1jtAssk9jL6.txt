@@ -1,0 +1,54 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS55ighfD5U75MPR2qu6ibvDzfPhqNeVopiep6TVRgbc2qXeX0WpxIZDRS6_8Ja6l_oD1jtAssk9jL6/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Workflow_Example_cdesantis_Replication
+
+## slide 1
+Iconic CAD Workflow Proof of Concept
+
+Claude Conversation
+
+Collin DeSantis OSE 3-18-2026
+
+## slide 2
+Goals & Setup
+
+Setup:
+1. Ensured install of freecad, python, python-yaml packages
+2. Pulled files from wiki (Iconic_cad_icons.zip, project.zip)
+3. Pulled files from AI w/ tar (generation and validation test files)
+
+Goals:
+Run a quick proof of concept test of the Iconic CAD workflow to get up to speed with Marcin
+Understand the premise of the compiler & Inkscape SVG layout
+Find any possible improvements
+
+## slide 3
+Test 1: Part Library Generation & Validation Test
+
+The goal is to generate your own cad_library folder in a contained test separate from the actual house generation test. The test went well, aside from the AI’s script having a unit mismatch. I viewed the generated CAD files in FreeCAD to verify their correctness.
+
+## slide 4
+Test 2, Step 1: SVG Layout in Inkscape
+
+The goal is to layout wall modules in an SVG grid that the compiler can read and translate into 3D CAD files. This requires pasting in images that represent wall modules and adding metadata to them. I attempted to generate a CAD file with only one wall - then realized the compiler in its current state required walls facing all four directions - it scans the building in a loop. Thus discovering the ‘ports’ dilemma. Ports would be actual connection points on the CAD files so that this loop method could be bypassed. Think legos. I quickly realized this could be tedious - so I had claude generate me a simple proof of concept SVG image with metadata added in - this way I could test the loop method.
+
+I believe that ports will be a superior method - and I will attempt to achieve this with claude code in a following test.
+
+* Ensure snap by bounding box is on
+
+## slide 5
+Test 2, Step 2: Generate CAD file with AI-made SVG
+
+Goal: run the compiler on the AI-generated SVG file to achieve proof of concept of the loop-generation style. The compiler worked great here, and generated the small house.
+
+## slide 6
+Observations & Next Steps
+
+Key Takeaways:
+The core pipeline works. YAML generated CAD is solid and compiler assembled simple house easily.
+Some pain points include manual XML input, rectangular only constraint. (Unless I am misunderstanding these parts of the process).
+
+Possible Next Steps:
+Auto generating SVGs from the yaml instances with metadata baked in?
+Attempt ‘ports’ style connections between adjacent icons.
+General streamlining with AI? Could claude code be useful here?

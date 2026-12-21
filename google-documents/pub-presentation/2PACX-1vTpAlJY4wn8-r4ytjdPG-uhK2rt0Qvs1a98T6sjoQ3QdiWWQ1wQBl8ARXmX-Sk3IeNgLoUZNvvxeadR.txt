@@ -1,0 +1,175 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTpAlJY4wn8-r4ytjdPG-uhK2rt0Qvs1a98T6sjoQ3QdiWWQ1wQBl8ARXmX-Sk3IeNgLoUZNvvxeadR/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Blender_101
+
+## slide 1
+BlenderGIS - Terrain
+
+Google Maps, USGS elevation survey, OpenStreetMap
+https://github.com/domlysz/BlenderGIS download ZIP of repo
+Enable addon, in its settings add Node Wrangler and select an output folder
+GIS appears in a tab.
+Select GIS -> Web geodata -> Basemap ----Google, Satellite option
+Google Maps appears in Blender!
+
+## slide 2
+BlenderGIS - Terrain
+
+Hit E when you select the area you want
+Magic now:  GIS -> Web geodata -> Get SRTM
+Make sure your lot is selected so it knows data source
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ok, but data has 1 arcsec (30 meter) resolution  and looks at top of trees as the elevation
+(we know it’s lower under trees)
+
+## slide 3
+OpenStreetMap - link
+
+Now get Open Street Map afer you get a basemap, and elevation.
+Sample lot in Texas from OpenStreetMap:
+
+## slide 4
+Libraries
+
+There are plenty of libraries online to download
+OBJ has no color.
+How to include textures and colors?
+
+## slide 5
+Parameters
+
+Which parameters can be controlled in Blender?
+How to interoperate with FreeCAD and OpenSCAD?
+
+## slide 6
+BlenderBIM Install Instructiuons
+
+Make sure you check the add-on in the addon manager after install
+And it will appear in scene properties
+Tutorial for how to use
+
+## slide 7
+Blender 101
+
+Sim
+
+2015
+
+## slide 8
+Blender 101 - 2.8!
+
+Hit G - Grab - and move. Hit LMB to do the move, and RMB to let go.
+LMB - select an object.
+You can also use Move tool to move object. That allows motion along 3 axes. Using Move and Grab - and you can do both along axes and freeform.
+
+Rotate
+
+Scale
+
+S
+
+R
+
+MMB - rotate
+Shift MMB - pan
+
+Also - all navigation is here -
+
+Shift A - add things. Add monkey
+
+bullshit
+
+## slide 9
+Blender 101 - 2.8 Part 2
+
+Torus - shift A add torus
+Property box appears in bottom right of screen
+Change your units - rhs and Scene Properties button
+
+
+
+
+
+
+
+
+
+
+
+Note that when you RMB on the radius, the size changes in realtime.
+Edit the donut. Tab switches between edit and object mode.
+
+## slide 10
+Overview
+
+Curved corner items are windows. 4 here:
+3D Viewport
+Outliner
+Properties
+Timeline
+You can split windows ad infinitum:
+Hover on a window boundary until left-right arrow appears, then right click and then left click to select split vertical or horizontal
+To combine, click on upper right corner of window well within the window of interest until a crosshair appears. Hit LMB, hold, and drag into the window that you want to collapse
+There is also a View->Area->Toggle Quad View
+
+## slide 11
+Overview - Edit Objects
+
+There is a bunch of different edit modes on top:
+
+
+
+
+
+Navigation is done well by hovering over the  icons to zoom, pan.
+Hot key T and N - tools and other info bar
+Now take an object. Go into edit mode. You can use Move to move vertex, edge, or face. This way you can sculpt anything.
+
+
+
+
+
+
+Select X Y or Z for orthogonal view.
+Select X ray so selection is not occluded.
+
+## slide 12
+Extrude and Inset
+
+Useful and easy edit tools -
+
+
+
+
+Shortcuts for all first 5 tools
+G for grab (move)
+G and Z to move in Z, etc.
+R to rotate . Once again, followed by x, y, or z to act only on those axes.
+S for scale. And once again - x, y, or z
+E for extrude
+I for inset.
+Bevel
+Loop Cut
+Knife - see video for how to finish a cut.
+
+## slide 13
+Sculpt
+
+Go into Sculpt Tab on top
+Start with Sphere
+Grab allows you to grab the points for the result as shown.
+In settings select your brush size.
+Set resolution of sphere to high - that happens upon generation only

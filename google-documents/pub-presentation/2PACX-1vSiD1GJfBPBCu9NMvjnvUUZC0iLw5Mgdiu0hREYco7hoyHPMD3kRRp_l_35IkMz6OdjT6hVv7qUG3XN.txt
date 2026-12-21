@@ -1,0 +1,153 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSiD1GJfBPBCu9NMvjnvUUZC0iLw5Mgdiu0hREYco7hoyHPMD3kRRp_l_35IkMz6OdjT6hVv7qUG3XN/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Stepper_Motor_Controllers
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Stepper Motor Controllers
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Universal Stepper Motor Controllers  - Table of Contents 1
+
+Summary    – Driving a stepper motor motor and control system of any size with on-board and external drivers can be done using the popular RAMPS controller; costs involved; Applications from 3D printer non-contact to 1000 lb force. Applications – You will be able to set up the multipurpose RAMPS controller for any machine based on the required force/speed requirements. By understanding essential controller wiring, you will be able to connect RAMPS properly to stepper motors without sending up smoke. This applies to CNC machines and any other drive, such as material shredders or drive wheels. Marlin Based Drive – How to use the open source Marlin controller firmware for automation and CNC machine design. Applications – You will learn how to configure the firmware for any geometry and other features of your system, based on the specific functions of the machine that you are designing.
+
+1. About Stepper Motors and Controllers
+1.1. What is a stepper motor - diagram and main parts
+1.1.1. Types of stepper motors: number of poles and windings
+1.1.2. DIY 3D Printed Epicyclic Gear Stepper Motor
+1.1.3. Basic performance characteristics
+1.1.4. Range limits of applications
+1.2. How stepper motors work
+1.2.1. Pulses
+1.2.2. Properties of stepper motors - step angle, holding torque, inductance, resistance, shaft size and type, geardowns, 4 wire, speed + torque curves, dependence on voltage.
+1.2.3. Microstepping - on RAMPS
+1.2.4. Couplers and set screws. Shaft shape. 3D Printed couplers  and pulleys.
+1.3. Why stepper motors work - why they have high force, accuracy, and why they don’t overheat
+1.4. Stepper motor control logic. Current limiting.
+1.5. Stepper motor control electronics  - RAMPS
+
+## slide 3
+Universal Stepper Motor Controllers  - Table of Contents 2
+
+3. Design considerations for a Scalable Controller
+3.1. Calculations and limits
+3.1.1. Off-the-shelf version: Available stepper motors, controllers,  and cost
+3.1.2. Open source version: selecting DIY controller components - cost and performance
+3.1.3. When to transition to hydraulics and tradeoffs
+3.2. Heat dissipation and thermal design
+3.3. Wiring
+3.4. Control with the OSE Universal Controller
+3.4.1. Different  stepper driver options = silent operation + advanced features
+3.4.2. External stepper driver options
+3.4.2.1. TB6600
+3.4.2.2. Wiring diagram with RAMPS
+3.4.2.2.1. RAMPS in general
+3.4.2.2.2. RAMPS diagram
+3.4.2.3. CNC Torch Wiring
+3.4.3. Powering drop-in and external stepper drivers
+3.4.4. Wiring considerations - wire management
+3.4.5. Wiring stepper  drivers in series or parallel
+3.5. System integration
+3.6. Scalability considerations: overall cost and performance
+4. Designing your own controller
+4.1. Controller logic timing determination
+4.2. Using off-the-shelf stepper drivers
+4.3. Towards an open source, Arduino-based stepper motor driver
+4.4. Circuit design in KiCAD
+4.5. Board design in FreeCAD
+4.6. FreeCAD part libraries
+4.7. Circuit simulations - what needs to be tested
+
+## slide 4
+Universal Stepper Motor Controllers  - Table of Contents 3
+
+5. Building your own motor and controller
+5.1. Building the open source 3D-printed stepper motor design
+5.2. Building the controller
+5.3. Circuit fabrication steps
+5.4. Tools needed
+5.5. Overall cost breakdown
+5.6. Build checklist and quality control
+5.7. Testing and data collection
+6. System Integration
+6.1. Control logic details and software
+6.2. Mounting stepper motors, couplers, and pulleys
+6.3. Integration of geardowns
+6.4. Mounting stepper controllers  with the Universal Machine Controller
+6.5. Stacking motors in series or parallel
+6.6. Measuring torque, speed, and power
+
+## slide 5
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 6
+3.5.5 Parallel vs Series Wiring
+
+You can power more steppers with the same current-limited controller if you wire your steppers in series
+
+https://www.v1engineering.com/assembly/wiring-the-steppers/
+
+## slide 7
+1.2.2 Microstepping
+
+Microstepping is a tradeoff between accuracy and torque
+
+https://hackaday.com/2016/08/29/how-accurate-is-microstepping-really/
+
+## slide 8
+1.2.2 Visual Representation of Stepper Motor Strength
+
+72 oz in 3D printer stepper vs 15000 in lb tractor motor - we use both
+
+You need 3000 (14x14x14 cube) of the former to match the power of the latter
+The latter is $350. The former would be $24,000
+The latter is 40 lb vs 1940 lb!
+-> Go with hydraulics

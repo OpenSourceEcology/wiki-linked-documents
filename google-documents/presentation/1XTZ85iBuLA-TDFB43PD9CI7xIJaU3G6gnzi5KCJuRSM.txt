@@ -1,0 +1,47 @@
+Title: D3D Universal Controller
+Source: https://docs.google.com/presentation/d/1XTZ85iBuLA-TDFB43PD9CI7xIJaU3G6gnzi5KCJuRSM
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Build_Manual
+
+The control panel connects to various parts of the 3d printer to control how it works. 
+The power supply provides power to the 3d printer. The microcontroller (arduino) sends signals to the moving pieces of the printer to control where it goes. 
+The RAMPS board connects the various other components of the 3D printer to the arduino. The RAMPS board connects the microcontroller to the stepper motors, the heated bed thermister, the extruder thermister, and the control screen This lets the arduino know what is happening with them so then the arduino can send them signals about what to do.
+The Control Screen lets you change the settings of the 3d printer. It connects to the microcontroller (arduino). 
+The MOSFET handles how hot the heated bed is.
+(It is separate from the RAMPS board because the heated bed is not a standard 3d printer element, whereas the RAMPS board was created for use in many 3d printers).
+Together, these components of the control panel interact with information they get from the 3d printer to print precisely.
+
+II. Functional Knowledge
+Controller Module
+
+NEEDS update on later pages 
+houses the drivers to drive the stepper motors. It’s also a connection point for end stops, thermisters, It is preconfigured set of hardware that lets you do the things easily by putting onto the arduino. (Breakout board.)
+
+Motor Extruder nozzle bed heading, receives info from z stops and end prove to oritent the exturder.
+It also interfaces with the SD card (memory card) and the computer.
+Can plug it into rasperry pi 0… goes wireless to computer.
+
+
+III. Instructional
+Controller Module
+
+Step 1.1: Prepare Pololu Drivers, Arduino, and RAMPS board
+Remove all packaging material from the Pololu drivers, Arduino Microcontroller, and RAMPS board. Inspect the straightness of connectors and components and correct any issues (See Troubleshooting).
+
+Step 1.2: Apply Heatsinks to Pololu Drivers
+Remove the cover from the adhesive backing on the heatsinks.
+Place heatsinks centered on the large black chip on each of the five Pololu drivers, oriented vertically as shown.  This will allow vertical airflow to more efficiently cool the drivers.  Make sure the heatsink is not touching the pins on either side nor the screw underneath once they’re pasted on.
+Do this for all five of the drivers. One will be a spare, as we need to use only 4.
+
+III. Instructional
+Controller Module
+
+Step 1.3: Attach Jumpers
+Attach jumpers as shown. In this specific case, the color of the jumpers is not important. These jumpers, when installed, create 1/16 microstepping for the steper drivers
+There are five sets of three jumpers each. Here's the board with all jumpers in place.
+
+Jumpers are components that bridge two connector pins. They set the microstepping of the motors to give you greater control over printing. They are a physical way of configuring hardware settings.
+
+III. Instructional
+Controller Module
+
+CONTINUE WITH adapted CONTENT FROM D3D v18.10 - https://docs.google.com/presentation/d/1Hiy-QPo3O3DvzdwibmlOo3LfsaaIsxR_E5ItTV2ANWQ/edit#slide=id.g416af4a0ff_1_62

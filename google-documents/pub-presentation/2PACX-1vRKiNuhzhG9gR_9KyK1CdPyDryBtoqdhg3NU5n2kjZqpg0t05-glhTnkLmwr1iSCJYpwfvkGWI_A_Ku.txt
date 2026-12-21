@@ -1,0 +1,335 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRKiNuhzhG9gR_9KyK1CdPyDryBtoqdhg3NU5n2kjZqpg0t05-glhTnkLmwr1iSCJYpwfvkGWI_A_Ku/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v20.04; https://wiki.opensourceecology.org/wiki/D3D_v20.04_Build_Instructions; https://wiki.opensourceecology.org/wiki/D3D_v20.04_Cut_List
+
+## slide 1
+Rod Length Extraction - 18” Frame
+
+Use OSE 3D Printer Workbench. This has an 18” frame (14” steel angle)
+ Y comes out properly based on accurate corners in the finished version of the 3D Printer Workbench (it’s to be finished)
+ Y needs to be Y+3”. For 18” frame - this is 21”.
+For v20.04 on 4/3/20 (3D printer workbench is not complete)  - it is based on D3D Pro measurements.
+Minimum could be Y+2.5”
+X needs to be X+4”. For an 18” frame - this is 22”.
+Note that X is the longest axis
+Minimum could be X+2.5”
+Z is Z-1 to allow for spool holder rods. For an 18” frame, this is 17”.
+For spool holder - it is [2] 17” (give 3” added for larger bed) and one the same length as the side ideally, but can be shorter to minimize part count - 17” - 18”
+For bed, ideally Frame -½”, but to make same as Z, do Frame -1 - or 17”
+Overall rod cut list:
+X - [2] 22”
+Y - [4] 21”
+Z, bed, spool holder - [9] 17”
+Overall Angle cut list:
+[12] 1.5” x 1/4” angle
+Cut time total: rods and angle - 1 hour to cut with 15A abrasive cutoff, grind, and paint.
+
+[notes]
+4
+
+## slide 2
+Heated Bed Cut List
+
+[1] ⅛”x12”x12” mild steel plate
+[1] 1/16” x12”x12” mild steel plate
+[4] strips - 1/16”x2”x7.5”
+[1] 6 mm elongated nut
+
+Time to weld sides and nut, gring, and paint  - 23 min
+
+[notes]
+4
+
+## slide 3
+Frame Build
+
+[12] angles
+[8] corners (4 plain, 2 left, 2 righ)
+
+48 minutes to clean corners, punch frame together
+
+Axes Build - Quality Control
+
+1. Motor piece on Y axis is towards the back on both sides
+2. Before assembly of Y axis, remember the X to Y pieces
+3. For the X to Y Motor piece, motor piece is facing out
+4. For the X to Y Idler piece, the idler piece is facing out
+5. For the X idler piece, put vinyl tape underneath to limit sliding. Or better yet, use the Y auto parallel piece to fix it in place.
+6. Use nut catchers on X motor and Y1 motor
+7. Mount motors after mounting axes  on to minimize motor orientation errors.
+8. After mounting axes, drill out the 3 mm holes for motor mounting to assure ease of mounting motors
+9. Mount belt prior to mounting motor. Note that 3 screws must be used per motor - of which one will be in the way of mounting belt.
+
+[notes]
+4
+
+## slide 4
+Axes Build - Quality Control
+
+1. For X axis - make sure to include the 3 idler bolts, as they are not easy to install after the fact.
+If you miss them, use a m6x30 bolt to reach nuts laying on frame\
+2. After belts are tightened - verify that belts are attached corre ctly, and not riding on bolts or plastic
+
+[notes]
+4
+
+## slide 5
+Frame + Axes Build - X
+
+1. Build frame
+2. At end, measure each side, to verify it is +/- ⅛”
+3. Make X axis. All you can do up front is the carriage and idler. Note the 2 blocks on the idler
+
+Carriage
+Piece
+
+Idler
+Piece
+
+[notes]
+“
+
+## slide 6
+Frame + Axes Build - Y1
+
+1. Build Y1 axis - include nuts inside the motor piece nut-catchers
+Motor piece is on the left
+X-to-Y1 motor piece faces to you, exactly as shown:
+Wind belt through
+Use only 2 bolts on motor piece
+Use only 1 bolt (for idler bearing) on idler piece
+
+[notes]
+“
+
+## slide 7
+Frame + Axes Build - Y2
+
+1. Build Y2 axis - no nuts inside the motor piece nut-catchers
+Idler piece is on the left - one bolt only, in center with idler bearings
+Carriage has Y Auto Parallel piece facing you
+Motor side has 2 bolts towards right side
+Belt is inserted
+
+[notes]
+“
+
+## slide 8
+Mount Axes on Frame
+
+1. Mount the Y axes first, on the 3D printed corners
+Motor pieces are on the back side of frame
+
+Motor
+Piece
+of X
+
+Motor
+Piece
+of Y1
+
+Motor
+Piece
+of X
+
+Motor
+Piece
+of Y1
+
+Motor
+Piece
+of Y2
+
+2. Span X axis between Y Axes. Motor piece of X axis is towards you, and motor piece of Y1 axis is to the left:
+
+[notes]
+“
+
+## slide 9
+Mount Axes on Frame - X Axis Closure Detail
+
+X Motor Side - nuts inside nut catchers
+
+X Motor Side -             after closing clamshell
+
+X Idler Side - auto parallel bearings
+
+X Idler Side -  after closing clamshell
+
+X Idler Side - auto parallel bearings
+
+[notes]
+“
+
+## slide 10
+X Motor and Idler Side Detail
+
+X Idler Side
+
+Idler Piece
+
+Block
+
+Block
+
+Auto Parallel Piece
+
+Y2 Motor
+
+X Motor Side
+
+Y1 Motor
+
+Motor Piece
+
+[notes]
+“
+
+## slide 11
+If You Forget 3 Bolts on Idler
+
+Nut is difficult to access
+Can use an m6x30 bolt to reach nut lying on frame
+Or move the 2 blocks so you can reach nuts underneath
+
+[notes]
+“
+
+## slide 12
+Build Z Axes
+
+Insert Z rods ½ way into the motor piece + tighten  them down fully
+with 4 bolts
+
+Mount 4 bearings
+
+Mount bed support carriage
+
+Close bed support carriage
+
+[notes]
+“
+
+## slide 13
+Mount Z Axes
+
+Mount stepper motor to Z axis before mounting Z axis to frame
+
+Fit Z axis to frame, snapping in the motor side.
+
+Snap in the Z idler side, with 3 nuts fit under the idler side. Place idler bearings in place.
+
+Close the clamshell, bolt down with 3 screws. Gentle on the mide one so you don’t lock up the bearings.
+
+[notes]
+“
+
+## slide 14
+Tighten Belts
+
+Notes: Took 30 minutes, needed to replace bolts on X idler, ,cut down pegs,  and fix one belt riding a bolt
+
+[notes]
+“
+
+## slide 15
+Build Bed 1
+
+1. Make magnetic holders. Use 4 magnets (1).  Place 3d printed pieces on top of  4 magnets (2).  Snap rods into them to level them. Weigh them down with an object lying on top of the 4 pieces (3).
+2.  Make double wire - each 4 feet long inside sleeve (8), with inside consisting of 14’ of gauge 24 wire (7) wrapped around 2 mm tight braid sleeve. Use fence wire (6) as intermediate between nichrome and copper wire, to not burn out the copper wire.  Wrap ends or 2 nichrome elementa around each fence wire. (9)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+[notes]
+“
+
+## slide 16
+Build Bed 2
+
+1. Cut 10” of 6 mm braided sleeve (2). Solder 200C wire to fence wire (3). Wrap sleeve around fence wire and end of nichrome braid, so junction to 200C wire is covered (4, 6) and junction to nichrome is covered (5). Slip nichrome-containing braid inside the 10” braid (5).
+2. Slip thermistor into 2mm sleeve (7). Stick head out (8). Lay the overall nichrome element inside the insulated heat bed, with an inch of braid sticking outside the bed (9).
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+[notes]
+“
+
+## slide 17
+Build Bed 3
+
+1. Keep a hole in the insulation (4)  in the middle so that closing screw does not get wrapped up in the insulation
+2. Mount the heater elements and the thermistor inside, close the ⅛” steel lid (3)
+3. Stick end of 6 mm braided wrap out of the box (2)
+4. Screw down the closing screw, using a washer so the 1/16” steel base is not deformed (1)
+
+5
+
+8
+
+9
+
+1
+
+2
+
+3
+
+4
+
+[notes]
+“
+
+## slide 18
+Build Bed 4
+
+1. Roll out double sided tape (4), glue to heat bed (3). Cover the rest of bed with more double sided tape.
+2. Attache 12”x12” PEI (0.05” thick) to double sided tape. Take off green, protective coating from PEI (2).
+3. Mount 4 magnetic attachments on rods, and mount rods on bed holder supports (1)
+4. Mount bed in frame (5).
+
+45 minutes - double sided tape, PEI,, bed mounts, screwdow of rod bed holder, mounting of bed
+
+1
+
+2
+
+3
+
+4
+
+5
+
+[notes]
+“

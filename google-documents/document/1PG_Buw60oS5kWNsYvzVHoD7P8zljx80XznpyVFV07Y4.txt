@@ -1,0 +1,117 @@
+Title: STEAM camp  Hamburg Open Lab (April 29 - May 3)
+Source: https://docs.google.com/document/d/1PG_Buw60oS5kWNsYvzVHoD7P8zljx80XznpyVFV07Y4
+Linked from: https://wiki.opensourceecology.org/wiki/Team_Meeting_Fri_Feb_14,_2020_Notes
+
+﻿1.Key Facts        1
+2. Issues that need to be decided upon soon        2
+3. Structure of the camp        2
+3.1 camp’s purpose        2
+3.2 Grouping        3
+3.3 Phases of the camp (curriculum)        3
+4. Motivation/Background → purpose        4
+
+
+1. Key Facts
+
+
+* terminology of this document
+   * lead (group)
+      * michel dhoore
+      * holger kienle
+      * benedikt seidel
+      * pieter (1 day?)
+* Date: April 29 - May 3
+* Location: Open Lab or Hangar 6, both at Holstenhofweg 85, 22043 Hamburg
+* Max. number of participants: ?
+   * Location allows max. 20 People
+   * Max. X ppl (or X printers with optionally 2-ppl teams?
+      * since the university will assist thru subsidizing material costs and technical support, i would think each person can make a printer. but let us keep your idea in mind
+* Whole workshop must be held in english language
+2. Issues that need to be decided upon soon
+* Which version of the d3d-universal will we build? (currently, we are in prototype stage) → Dual Z-Axis with 0,5 meter Axis
+   * Who will develop the second Z-Axis? --> Benedikt and Holger
+* Michel will work on the second z-axis (and combined pen/drill holder)
+Suggestion for schedule of product development process
+   * second z-axis
+      * Bill of materials of d3d-universal with second z-axis
+      * Liste Bestellung Anfang April 2020 
+      * developed and tested until …
+      * documented until ...
+* Production of plastic parts
+   * At least 10 printers at open lab (0.4 nozzle)
+   * Benedict did first test prints, needs further  tuning/improvements (cura config issue?)
+   * Benedict will try to print all z-axis parts in ok quality
+   * QC specifications for parts: fit test critical dimensions before “print again”
+* Registration cut-off: ?
+   * there should be enough printers at open lab (at least 10); I could already start printing first parts, but first, we need to talk about which version of the d3d-universal we will build[a][b][c]. The engineers at Open Lab and I think we need to add a second Z-Axis
+3. Structure of the camp
+
+
+3.1 camp’s purpose
+   * the camp shall fulfill the following 4 purposes: 
+      * having a fully developed version of the d3d-universal 
+      * participants interested in instructing future d3d-universal build-workshops are empowered to do so
+      * participants build their own printers
+      * computer scientists learn about the issue of the need for a cad-versioning system for more synergies among different open source hardware ecosystems
+3.2 Grouping
+
+
+   * Having the four purposes in mind, I suggest dividing the participants into different groups
+      * participants that are interested in becoming instructors (instructor group)
+      * participants that just want to build a printer and take it with them (regular participants group)
+      * computer scientists (computer scientists group)
+3.3 Phases of the camp (curriculum)
+   * April 29 - May 1 (Wednesday to Friday)
+with instructor group and computer scientists group
+   * instructors group gets more detailed insight into 
+   * d3d-universal and 
+   * the broader vision of the distributed economy
+   * must: build d3d-universal  with one z-axis [without spool holder]
+   * must: print spool holder as a proof that printer can do “production quality”
+   * optional: build 2nd z-axis (with parts printed on the spot[d][e], or with pre-printed parts)
+   * optional: challenge the group to do an innovation (e.g., improve existing design of a part, prototype a new workflow, make a workflow more automated, etc.)
+   * optional: improve documentation - document something undocumented or improve existing documentation in the OSE Wiki. (cs-group could brainstorm on versioning system)
+   * optional: bread-board/strip-board Arduino
+[f][g][h]
+   * optional: Arduino to do something with it (e.g., dimmer circuit)
+   * May 2 (Saturday) and first half of sunday
+with all groups (not necessarily all computer scientists)
+      * instructors group helps regular participants group to build d3d universal
+      * optional: first half of sunday - buffer for finishing printer builds
+      * first/second half of sunday - evaluation and clean up hangar / open lab
+      * lead group + ask for volunteers ?
+
+
+4. Motivation/Background → purpose
+      * Holding a STEAM camp / workshop in Hamburg’s Open Lab in late April / early May 2020
+      * purpose
+      * enhance basis of future STEAM camps
+      * finish development of product and curriculum of d3d-universal as one building block of future the STEAM camps
+      * train participants to hold workshops for building d3d-universal (high demand in Hamburg)
+      * enhance product development
+      * enhance the OSE wiki with features; at least a versioning system, maybe interplanetary file system
+      * reduce complexity of wiki’s contributors experience (long term goal)
+      * feedback from professionals such as computer scientists from Hamburg (short term goal)
+      * engage resources, such as (long term goal)
+      * research institutes (computer scientists / engineers)
+      * public investment bank
+
+
+5. Marketing
+6. Parallel Events
+      * 4 other events at the same time
+      * Australia
+      * Collaboration - 
+One day build on the second - 
+
+
+7. To Do
+Seminarraum buchen
+[a]Maybe we should make the one with the second z-axis the standard one. Bigger platform, more stability, relatively small additional cost...
+[b]sounds good. colleagues from openlab gave the advice to align the rods of x-axis vertically (currently they are aligned horizontally) also. but I guess it is simpler and more stable to just have a second z-axis, as you suggest
+[c]This is something to keep in mind! I am a bit anxious to do too many modifications at once, so I am in favor of the 2nd z-axis. Michel, can you attach a 2nd z-motor to the RAMS board and see it indeed the two  are turning at the same time -- just to make sure are basic assumption is ok?
+[d]= 2+2+2 parts? Seems to take too long? But perhaps assign one person/printer to try it out...
+[e]i agree. the second z-axis needs to be developed, tested and documented in advance
+[f]I will remake the stripboard based on the working breadboard arduino with the right usb/serial converter connection.
+[g]Great! But it seems to me now we should perhaps focus with this group exclusively on the printer, doing printing, plotting and drilling/milling and surrounding software: Ardunino-IDE, FreeCad, Inkscape, KiCad, etc. I guess this will keep us pretty busy already!? :)
+[h]I agree with Holger

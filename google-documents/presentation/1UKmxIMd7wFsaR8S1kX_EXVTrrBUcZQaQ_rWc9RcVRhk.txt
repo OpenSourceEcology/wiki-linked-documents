@@ -1,0 +1,247 @@
+Title: RTK GPS Tractor
+Source: https://docs.google.com/presentation/d/1UKmxIMd7wFsaR8S1kX_EXVTrrBUcZQaQ_rWc9RcVRhk
+Linked from: https://wiki.opensourceecology.org/wiki/Avinash
+
+RTK GPS + LifeTrack V25
+OSE x PARC
+Parts of this guide were synthesized from [1 - n]
+
+Table of Contents
+Drive Train
+Control Board
+Main Chasis
+Assembly
+Code
+Appendix
+
+Drive Train Pt. 1: Power Cube 18.01 Module
+
+Drive Train Pt. 1: Power Cube 18.01 Module
+
+1
+DuroMax 16 Hp 1'' Shaft, Recoil Start Engine
+$289.00
+1
+14 gpm pump
+$95.00
+3
+1.5" hose clamp, set of 5
+$38.70
+1
+16" fan, 3000 cfm
+$62.00
+1
+Hayden 1268 cooler
+$112.00
+1
+hydraulic fluid
+$35.00
+1
+engine oil
+$10.00
+1
+filler breather cap
+$16.00
+1
+3/4"NPT return line filter
+$17.00
+1
+9 spline coupling
+$9.70
+1
+1" coupler
+$10.20
+Fittings
+Drawings
+
+Drive Train Pt. 1: Power Cube alternatives:
+
+
+16 HP Hydraulic Power Pack $5,861.14
+BVA Hydraulics 10,000 psi gasoline engine driven hydraulic pump. 5 gallon reservoir. 2 stage operating action. 4 way, 3 position manual valve, 5.5 HP Honda engine. Protective roll bar. $3,307.40
+Wisconsin 37 Hp Gas Powered 3000psi Portable Hydraulic Power Pack
+Sunstrand hydraulic power pack, 25 hp, 3/60/230/460 volt,1770 rpm XP motor. $2,625.00
+
+2 track assemblies
+2 drive sprockets
+Hydraulic motors and plumbing
+Motor mounting plates
+Bearings or supported shafts
+Drive Train Pt. 2: OSE LifeTrac Mech’l Components
+
+
+Drive Train Pt. 2: COTS/wholesale Tracked Robot
+
+
+Appendix
+
+
+RTK GPS Skid Steer Controls
+Controller
+4 bidirectional solenoids for 4 independent wheels
+Drone
+OpenDroneMap
+Drone - video - process - to topo map
+NodeODM for pictures to topo in PLY (polygon) 3D mesh
+Flone
+Dronecoria “re”design sprint
+PublicInvention redesign sprint
+Dronecoria
+Open Call for DfM files
+RTK GPS 
+Skid Steer
+Power Cube engine
+chain drive  
+Board
+Remote Controller
+handheld
+Sensors
+Solenoids
+Topo Map
+Solenoid Relay
+
+Design For Manufacturing
+3D printed → wheels
+Torch table → body
+
+
+
+Avinash’s mock up
+[COTS] Joystick + radio receiver
+[COTS] Raspberry Pi (pico?)
+[COTS] Rover
+[COTS] Sparkfun Facet 
+RTK / Drone (+gimbal) / Groundcontrol
+
+RTK GPS Skid Steer Controls
+Rover
+R PI
+Sparkfun Facet
+Joystick
+Path PLanning
+
+RTK GPS Skid Steer Controls
+(PARC Groundcontrol computes path, plan)
+User handheld provides updates
+Wifi-enabled logic board (e.g., RPi, Arduino) receives and computes motion controls
+Hydraulic pump drives hydraulic actuators
+12V battery + control board toggles solenoid valves
+
+Hose Sizing
+¾” welded nip
+¾”x36” NPTM Hose
+Frame-Integrated Hydraulic Tank
+Engine Shaft
+1” NPT welded-in barb(or ¾” NPT pipe)
+1” NPTM barb pump inlet
+14 ga wire from engine charger
+1” Suction Hose 1.53” OD
+½” NPTM to ¾” NPTF Swivel
+Filler Breather Cap
+Hose 
+Clamp
+2.6” wide
+Hayden 1260 or 1284
+SAE 10 to ½” NPT
+Forward Line ½” Quick Coupler
+½”
+Suction Line x2
+Excess flow return
+¾” NPT 
+¾” tee
+40 GPM Main 
+Return 
+¼” return
+
+Engine Mounting
+
+Engine Dimensions
+Depth (in.) 20.47
+Height (in.) 22 
+Width (in.) 18.5
+24”
+24”
+4”
+19”
+Hydraulic 
+Tank
+
+Integrated Frame Includes Hydraulic Tank, Engine Mounting, and Cooler Mounting
+
+24”
+24”
+4”
+19”
+Hydraulic 
+Tank
+Fan  + Cooler
+Return Filter
+Engine with pump
+Mounting plate for engine is under engine and it is part of bottom frame piece. It includes the engine bolt pattern.
+Hydraulic pump
+Hydraulic pressure line
+
+2
+3/4" ball valve
+$8.20
+1
+SAE 10 to 1/2" NPT
+$2.45
+1
+SAE 16 to 1" hose barb
+$5.10
+1
+SAE 16 to 3/4" NPT
+$5.25
+1
+1/4" quick coupler
+$17.00
+2
+3/4" NPT ISO 7241-1 B quick coupler
+$27
+3
+3/4" tee
+$13.11
+2
+3/4" NPT hex nipple
+$5.40
+1
+3/4"x3' hydraulic hose
+$18.00
+3
+1" HYD SUCTION hose, 1.53" OD
+$16.05
+0.1
+1/2" quick couplers
+$10.20
+2
+7/16" x 2" bolts
+$14.40
+4
+7/16" flat washer
+$39.28
+2
+7/16" nylon locknut
+$21.32
+1
+JB weld epoxy
+$39.00
+6
+paint
+$24.00
+4
+Expanded Steel, 1/8" x 15" x 27"
+$15.00
+1
+Steel, CNC cut
+$300.00
+1
+steel for coupler
+$4.00
+1
+welding wire
+$10.00
+ 
+welding gas
+ 
+Power Cube Fittings

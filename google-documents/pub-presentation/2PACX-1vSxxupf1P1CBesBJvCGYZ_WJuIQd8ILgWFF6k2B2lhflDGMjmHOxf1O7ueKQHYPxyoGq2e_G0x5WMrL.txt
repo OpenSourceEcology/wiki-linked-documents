@@ -1,0 +1,560 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSxxupf1P1CBesBJvCGYZ_WJuIQd8ILgWFF6k2B2lhflDGMjmHOxf1O7ueKQHYPxyoGq2e_G0x5WMrL/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_House; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Iconic_CAD
+
+## slide 1
+Housing Modules
+
+3 Foundation (Slab or Portable)
+
+4 Framing
+
+11 Roof
+
+27 Rough Plumbing
+
+2 Foundation Plumbing
+
+6 Insulation
+
+9 Siding
+
+14 Gutter
+
+30 Rough Electrical
+
+18 Power Wall
+
+17 Heat Pump
+
+31 Drywall/
+BB + Utility Channel
+
+28 Rough Water
+
+32 Painting
+
+7 Housewrap + Envelope Tape
+
+34 Kitchen Cabinets
+
+35 Bathroom Cabinets
+
+1 Grading + Site Prep
+
+29 Tub/Shower
+
+5 Stairs
+
+8 Exterior Doors
+
+33 Garage Door
+
+36 Interior Trim + Doorknobs
+
+13 Exterior Trim
+
+10 Siding
+Penetrations
+
+22 Deck
+
+24 Skirt
+
+12 Terrace
+
+23 Hardscape
+
+25 Driveway + Walkway
+
+19 Power Hookup
+
+20 Water Hookup
+
+21 Sewer Hookup
+
+26 Landscape
+
+15 PV
+
+16 Roof Gravel
+
+37 Garage Door Opener
+
+39 Thermal Battery
+
+40 Water Catchment
+
+41 Septic Fertigation
+
+42 Biogas Production
+
+43 Planters + Growing Beds
+
+38 Aquaponic Greenhouse
+
+1_Grading_+_Site_Prep
+2_Foundation_Plumbing
+3_Foundation_(Slab_or_Portable)
+3.5 Foundation Base Cover
+4_Framing
+5_Stairs
+6_Insulation
+7_Housewrap_+_Envelope_Tape
+8_Exterior_Doors
+9_Siding
+10_Siding_Penetrations
+11_Roof - see SH2
+X Trellis
+12_Terrace
+13_Exterior_Trim
+14_Gutter
+15_PV
+16_Roof_Gravel
+17_Heat_Pump
+18_Power_Center
+19_Power_Hookup
+20_Water_Hookup
+21_Sewer_Hookup
+22_Deck
+23_Hardscape
+
+3.5 Foundation Base Cover
+
+31.5 Install  Interior Doors
+
+100 Master Tools
+
+100 Master Fasteners
+
+Iconic Tool Prototypes
+
+Iconic Publicity Pictures
+
+36.5 Flooring
+
+36.7 Shelves or Closets
+
+27.5 Utility Wall
+
+37.5 Finish Electrical
+
+37.7 Light Channels
+
+37.9 Toilet
+
+Iconic Design Diagrams
+
+Iconic Damage
+
+25_Driveway_+_Walkway (includes skirt)
+26_Landscape
+27_Rough_Plumbing
+27.5 Utility Wall
+28_Rough_Water
+29_Tub/Shower
+30_Rough_Electrical
+31_Drywall_+_Utility_Channel
+31.5 Interior Doors
+32_Painting
+33_Garage_Door
+34_Kitchen_Cabinets
+35_Bathroom_Cabinets
+36_Interior_Trim + Doorknobs
+36.5 Flooring
+36.7 Shelves or Closets
+37_Garage_Door_Opener
+37.5 Finish Electrical
+37.7 Light Channels
+37.9 Toilet
+38_Aquaponic_Greenhouse
+39_Thermal_Battery
+40_Water_Catchment
+41_Septic_Fertigation
+42_Biogas_Production
+43_Planters_+_Growing_Beds
+
+Source Structure
+• PIX folder
+• CAD folder
+• Build Doc folder
+• Master BOM
+• Master Tool List
+• Master Fastener List
+• Master Part List
+
+## slide 2
+Categories
+
+1 Site Prep
+Foundations - slab, Post and beam, stabilized subgrade
+Rough utilities - water, sewer, power, internet
+Rough service - power inlet and Ufer ground, foundation water inlet, foundation plumbing
+2 Framing and Sheathing
+Walls, floors, roofs to close-in
+Interior walls
+Second floor
+Roof framing
+Deck
+Canopy
+Balcony
+Terrace
+Garage
+Enclosed Porch
+Skin and Close-In
+Exterior Doors
+Garage Door
+Foundation skirt detail
+Housewrap,
+Tape
+Exterior Trim Detail
+Grow boxes
+Final Skin (metal, wood, etc)
+Exterior Finish
+PV runners and gutter
+PV
+Garage Terrace exterior finish
+Roof layer - gravel, living roof
+Site Finish
+Pond and waterscape
+Hardscape
+Driveway
+Walkway
+Landscaping
+Rough Interior
+Rough plumbing
+Rough water
+Bath tub install and trim
+
+Rough electrical
+Insulation
+Power Center Module
+Heat Pump Module
+Interior Doors - do not mask hinges. Take off at end and clean in hot water.
+Drywall
+Drywall trim
+Window trim
+Modular Utility Channel
+Standard Utility Channel
+
+Painting
+Masking
+Painting
+Install stained trim - separate this so no masking of brown trim is needed
+Finishing
+Interior door knobs and hinge clean
+Interior trim finish
+Utility channel closure
+Bathroom Trim Finiish
+Kitchen Cabinets
+Bathroom cabinets
+Lights
+Exterior lights
+Garage door opener
+Garage floor finish
+Shelves
+Washer and fridge install
+Finish electrical trim
+Flooring
+Flooring
+Toilet install
+Floor Vents install
+Folding Doors install
+Touchup
+
+## slide 3
+Build Optimization: Electrical Boxes
+
+Critical Time Sink Assessment
+Box cutouts - locate magnetically, roughly, but final precision? Final precision is routing against inside surface of the box:
+
+
+
+
+
+
+
+
+
+
+Only problem: this is not to code - need to use a box extender.
+Solution:
+Offset box from studs
+Route on outside of box
+Use a box extender
+But - exterior routing is not error proof. Need interior routing, and a specialized 3D printed box designed specifically for pokayoke magnetic location box cutting..
+
+Route inside
+
+## slide 4
+Swarm Design for Iconic CAD
+
+SOURCE
+Build Docs / CAD /
+BOM / Pictures
+
+Source Structure
+• PIX folder
+• CAD folder
+• Build Doc folder
+• Mater BOM
+
+20 Modules + Utilities +
+5x Breakdown
+
+System Logic
+1. 1 Main Design/Build/Philosophy Overview + Comparison to Industry Standards. Scope of types of structures
+2. 1 Overview Build Sequence + Parallelization
+3. 20 Trades Design Overviews
+4. 20 Build Sequences Detail
+5. 20 Design Guides - with key technique pages
+6. 1 General Tool List
+7. 20 Trades Tool Lists
+8. 1 Admissible Fastener List
+9. 1 Admissible Materials List
+10. 1 Admissible Parts List - Appliance + Trim
+
+## slide 5
+Swarm Design for Iconic CAD
+
+SOURCE
+Build Docs / CAD / BOM / Pictures
+
+INDEX LIBRARY
+20 Trades
+x 100 Modules
+x 1000 parts
+x 1000 tools
+
+SCHEMA LIBRARY
+Schemas (json)
+Instance (json)
+Compiler + validator (python)
+
+Build Docs
+• Cheatsheet / Time / BOM / Tools
+• Fab Drawing / QC / Detailed Instructions
+• Modular Assembly
+
+Source Structure
+• PIX folder
+• CAD folder
+• Build Doc folder
+• Mater BOM
+
+Module Time Calculation Schema (100)
+
+Systems
+1. Start with House
+2. Water Catchment / Biogas / Septic - Modular Totes
+3. Integrated Food Forest / Agriculture - demonstrate that 100% diet can be provided from an integrated system
+4. Machines / Tractor Construction Set. Supports ag, construction, materials:
+a. Glass tile glazing, ceramic tops, CEB, cement, lumber, 3D prints, mulch, straw, biochar, compost, cement, fibercrete insulation
+b. Planters, ag prep, animal house, greenhouse
+
+Machine Set
+• Brick / CEB
+• Skid Steer + Tractor Construction Set (TCS) for all implements
+• Trencher
+• Pelletizer
+• Sawmill
+• Kiln - glass tile, cement, brick, pottery, aluminum
+
+Leadership / Recruitment
+•Nobel-Grade Process to Opensource the Technosphere - Insta
+•3 month training for first official 24 cohort
+•Multiple cohorts if possible to add agriculture, energy, 3DP, materials, and machines as full tracks
+•Students increase value generation via leadership, not individual output. 3 month cycles.
+
+Roadmap
+Step 1: House
+Step 2: Regenerative Utilities
+Step 3: Machines + TCS + Agriculture
+
+BOM Schemas (20)
+
+Module + Assembly-Level BOM Schema (100)
+
+Build Time Schema (100)
+
+Module + Assembly Interface Schemas (20 - each has both inter-module and inter-assembly)
+
+Master Fastener Schema (1)
+
+Layout Schema
+for Layout / Floor Plan (1)
+
+Could also  do 1 schema for all known steps + extract all module times from master
+
+Core Assembly Schemas (100)
+
+Build Instruction Schemas (100)
+
+Icon Schemas (100 for up to 1000 parts)
+
+Floor Plan Compiler. Layout Validator.
+
+## slide 6
+Schemas, Instances, Compilers, Validators
+
+Module Time Calculation Schema (100)
+
+Master BOM Schemas (1000)
+
+BOM Schemas (parts that make up modules) (100)
+
+Build Time Schema (100)
+
+Module + Assembly Interface Schemas (20 - each has both inter-module and inter-assembly)
+
+Master Fastener Schema (1)
+
+Layout Schema
+for Layout / Floor Plan (1)
+
+Could also  do 1 schema for all known steps + extract all module times from master
+
+Core Assembly Schemas (100)
+
+Build Instruction Schemas (100)
+
+Icon Schemas (100 for up to 1000 parts)
+
+Floor Plan Compiler
+
+Can be compiled into itemized BOMs with as many fields as needed (multiple sourcing, part description, etc depending on simple vs detailed BOM needs). See BOM.
+1. Name- starts with part_
+2. Sourcing link - multiple sources
+3. Weight, cost each
+4. Other specifications
+5. Approved vendor list
+6. Other notes - such as blacklist, key features, etc.
+
+CAD Compiler - generates FreeCAD file of any stock part.
+
+Icon Compiler - generates icon from real pictures in a consistent format
+
+Layout Validator for major building types
+
+Total cost and weight compilers
+
+Do we need a layout schema?
+
+There are several main building types:
+1. Hangar - large build space with bays, 14’ high, flat roof for climate-controlled workshop space of 10 sf scale
+2. RLF - 3000 sf scale building with bays for rapid learning with demo kits and structurally analogous to Hangar but smaller
+3. Seed Eco-Home - 2 story product, SH4
+4. Seed Eco-Home - 1 story type - SH6, SH7
+5. Incremental Housing Construction Set (IHCS)- a building system based on all prior work, optimizing for reconfigurability, modularity, scalability, uneven terrain additions, deconstruction, portability, and maximal flexibility. Modules can be stacked 4 stories high with telehandler, like a container home village. Stacking in size can yield any size and shape to 4 stories based on a 12x12 foot base module size. True incremental constructio - with  4 metal bolt or pin quick coupled disconnect between modules.
+6. Utility, storage, and Other Structures - based on IHCS - usable for any purpose, including Miracle Orchard palletized growing treescapes that can be treated like other modules in terms of portability or stackability.
+
+## slide 7
+Process Narrative v1
+
+1. Context Prompt for this entire process
+2. Identify Sources as SH1, SH2, SH4, SH6, SH7. SH4 is production build, SH1 was structure development, SH2 was Utilities Development.
+3. Take a look at Problem Statement Prompt for OSE FeF Iconic CAD
+4. Iconic CAD Nobel Grade Value Proposition Prompt as motivation
+5. MJ: Break down source into 20 groups (trades) for SH4. Add Biodigester, water catchment, septic fertigation, planter and grow boxes. Each has:
+a. Pictures Folder
+b. CAD library
+c. Build Docs
+6. Provide rough breakdown to ~5 subgroups per group
+7. Extract overall BOM from pictures and CAD - for use in BOM schemas. About 1000 parts.
+8. Extract overall Tool BOM from pictures - for use in schemas
+9. Extract overall Fasteners BOM - for all metal fasteners including joining hardware. This will be used subsequently to produce fasteners in house with HDG zinc dip for small parts.
+10. Create schemas
+a. layouts for building classes.
+b. Overall parts
+c. Overall fasteners
+d. Overall tools
+e.
+
+## slide 8
+Interpreted Notes from Notebook Sketch
+
+Top-Level Themes
+• Assembly primitive / declarative modular design
+• Open-source “technosphere” sourced from models and CAD
+• Interface between structural systems and instance engineering
+• Modular assemblies generated from schemas and BOMs
+• Build instructions and QC generated from declarative models
+
+Core System Flow
+SOURCE → Declarative Module Index → BOM → Interface → Modular Assembly
+
+Project Structure
+• PIX folder
+• CAD folder
+• Build documentation folder
+• TCS / Agriculture / Housing units
+
+Instruction System
+• Build instructions
+• QC traveler sheets
+• 5x breakdown instructions
+• Incremental housing set
+• Layout schemas and floor-plan rules
+
+Additional Systems
+1. Water catchment and ponds
+2. Septic fertility and biogas
+3. Food forest / regenerative agriculture
+4. Machines + TCS infrastructure
+
+Machines Mentioned
+• Skid steer
+• Backhoe / trencher
+• Roller / mixer
+• Pelletizer
+• CEB
+• Sawmill
+• Kiln
+
+Program / Organizational Notes
+• Leadership and recruitment pipeline
+• 3-month training concept
+• 24-person cohorts
+• Goal of influence through regenerative peer networks
+
+Roadmap
+Step 1: House
+Step 2: Regenerative utilities
+Step 3: Machines + Tractor Construction Set + Agriculture
+
+## slide 9
+g
+
+Iconic CAD House
+.
+
+Critical Externalization Process:
+
+1. Deterministic BOM - procurement-ready  + substitution rules - 1000 parts. This is a master admissible parts list. Includes admissible vendor list in sourcing.
+2. Fabrication drawings - Fabrication Drawing Schemas define 3 views and critical parameters - which are predefined for ease of generating fab drawings.
+3. Assembly Instructions (crew-usable) - 1. Assembly schema is compiled into steps with optimized sequencing. Users annotate the build instructions in the field with procedural feedback. 2. Build cheatsheet schema. This is more of the build cheatsheet. Definition of Done: describe what happens after self-quality control, such as ‘move to storage area X’. Fastener specs derived from General Fastener Schema. Tolerance specs derived from General Tolerance Schema.
+4. Constraint-checked geometry - Ultimate source of truth for geometry. Everything is parametric.
+5. Inspection & acceptance criteria - Quality control schema compiled into Note and arrow list. self-executable QC traveler sheets. This is a markup of the fabrication drawings, so that arrows point to specific parts as opposed to bullet lists which are harder to parse. Every QC item must be: Addressable → tied to a specific geometric entity Typed → measurement, visual, torque, etc. Timed → when in the sequence it occurs Resolvable → pass/fail without interpretation. What “done” means for each step.
+6. Plan Check - Site Plan Schema, elevations, floor plan, etc.. Instances are compiled into SVG format. Required Assets are defined in the Plan Check Schema.
+7. Industry Standards - All work follows standards, including 2017 NEC, 2018 IBC, IRC, UPC. NSF 61, UL 1741, etc. Create a Standards Schema that identifies critical parameters as used in Iconic CAD builds. One schema per trade. Schema can be compiled to extract assets for build docs or QC, such as for electrical we can parse NEC for box spacing. In practice, we would use a generic properties schema, or we can tell AI to parse the actual source docs for extreme QC measures.
+8. 2018 UPC
+9.
+Schema Includes (depending on part, module, assembly, or master)
+1. Layout
+2. Topology
+3. Geometry
+4. Build procedure
+5. Admissible parts list
+6. Rules for Interfaces, and rules for accepting interfaces
+
+Part library (Parametrized Geometry, Sourcing Link, embedded engineering and build rules)
+Module Library
+Interface Library
+Layout Library
+Build Procedure Library (for each module)
+
+## slide 10
+g
+
+Iconic CAD House Swarm Process Development
+.

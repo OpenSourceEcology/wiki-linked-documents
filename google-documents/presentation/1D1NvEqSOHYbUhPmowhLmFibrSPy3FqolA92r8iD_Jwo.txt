@@ -1,0 +1,206 @@
+Title: Infobox Template
+Source: https://docs.google.com/presentation/d/1D1NvEqSOHYbUhPmowhLmFibrSPy3FqolA92r8iD_Jwo
+Linked from: https://wiki.opensourceecology.org/wiki/Infobox_Template; https://wiki.opensourceecology.org/wiki/Samthetechie_log
+
+Wiki Page with Gallery of Infoboxes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OSE Infobox Template 
+Specification
+To be implemented in MediaWiki
+TOC
+Immediate
+Basic Template
+Formatting code to display multiple Infoboxes as a Gallery on a wiki page
+This, for example, could be used as an attractive showcase of a number of related project using a highly modular architecture
+
+Later Phases:
+Comprehensive Template- work log, dev spreadsheet, presentation, playlist of work done, research playlist
+AI 
+templates could be upvoted and displayed on top
+Can this be done by a CSS template in Mediawiki whihc provides an upvote functionality and display functionality based on most popular, most recent, etc.
+
+Infobox Template
+Module 1
+
+
+
+
+Infobox Template
+Module 2
+
+
+
+
+Infobox Template
+...
+
+
+
+Infobox Template
+...
+
+
+
+Infobox Template
+...
+
+
+
+Infobox Template
+...
+
+
+Wiki Page with One Infobox and Other Content
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Infobox Template
+...
+
+
+
+Example of “Gallery of Infoboxes”
+
+
+
+                                             Learning Resources                            (more) 
+Basic Module Template
+Introduction
+This template is used for technical documentation of modules. At best, the modules are interoperable with other open source modules, so that they can be used as a modular construction set. For this to happen, a clear description of the interface needs to be included. 
+Meta Requirements::
+Template is in Mediawiki markup
+Follows the OSHW Dashboard template guideline in its Project heading
+Encouraged collaboration, modularity, clear breakdown of work tasks for collaborative development
+For any Parameter that corresponds to an Icon or Picture, a unique icon can be called up from a previously uploaded icon. Hence the need for uniform icons. For example, License=OSHWA, GPL, CC-BY-SA - each have an icon that will show up automatically
+Documentation is produced for how to use this template, and how to install any additional Mediawiki plugins or others settings to make this template work
+Requirements
+Module Name - Name of module. Icon shows that this is a technical design module, such as a tractor or backhoe bucket. There can be other icons in the future to refer to other types of content, such as an instructional or business model.
+Picture - shows real picture of built machine whenever available to reflect that the machine has been built. CAD picture otherwise, or a simple sketch.
+Project - Is this part of a larger project? Use OSHW Dashboard template format as initial identifier - ex. OSHW-OSE-CEB_Press
+Contributors - links to contributor project logs or blogs so attribution can be given and collaboration can be started. The Icon is the logo of the project, company, or contributor. We should also track the number of 
+Status - This should give the reader an immediate assessment of status - from initial dev stages to robust product. There are 8 phases: 1 concept, 2 design, 3 partial prototype, 4 full build, 5 testing, 6 iteration after first prototype, and 7 - for product that is shipping. The ultimate stage, 8 - is where a Distributive Enterprise has been developed and tested. There are 8 standard icons that we use for all projects for consistency. The status should include burndown graph if available.
+Development - Shows links to main development venues or information architecture for project development, such as link to Development Template for a specific OSE project. 
+Genealogy - links to projects from which this module derives; links to derivatives
+Product Ecology - List of other modules that this module works with. Interface design should be specified: such as a diagram of connection points, or wiring diagram for connecting other modules.
+Future Work - Outsdanding ssues to be resolved and how to get there. Link to Roadmap if the Roadmap exists.
+Join - how to get involved in project; task lists and other work breakdown structures of prioritized work. It also links to a Team Charter if a team has been formed.
+Download + License - OSHWA logo or other logos of accepted OS licenses. The OSHWA logo is a strong brand, and its presence motivates contributions. This must be visible in a prominent way. This part of the template should also have the number of downloads, if we can track it.
+Learning Resources - this unfolds when you click on the (more) to show further information: 1 Collaborative Literacy Training, 2 Learn FreeCAD, and 3 Design Guides.
+Team
+Module Name
+
+Project
+About
+Roadmap
+Summary
+Genealogy
+Gives attribution as to where the design comes from, if from another project. Links of older versions, forks, derivatives
+Use OSHW-Entity-Project format; Descriptive and unique identifier. Use byline if it exists, such as “open source blueprints for Civilization” by OSE
+          
+ Roadmap.    
+Product Development Phase; Version; Last Change. 
+
+                People or Organization(s) involved in the development effort,      
+              links to project-related logs, blogs, etc. Number of Users who built or bought the machine, if # is available.  Team Charter.
+Project pitch (140 characters). Keywords for search engine.
+Picture
+Icon
+CAD
+Web address of repository; downloads, working files.
+Report a Bug
+                    Links to key development venues such as Forum, Bug Tracker, Task Management.
+Icon
+Icon(s)
+Join
+Work Breakdown for involvement, such as outstanding issues in Bug Tracker; To Do List; Project Contact.
+Icon  - machine vs. part vs house etc. Type of hardware.
+Product Ecology
+Ths is where the focus on modularity and interface design leads to iteroprability and a construction set approach.
+Module Icon
+Submit New Version
+License Icons
+BOM
+Build Instructions
+Picture
+Supersource
+
+Examples of Various Infoboxes and OSE’s Dashboard
+We have this already, but it’s just an embedded google doc, not wiki template.
+
+Advanced Template
+(in progress)
+Module Name
+
+
+Needs
+PRIORITIES
+Instructional: on how to use the template
+Enable any nontechnical user (no html knowledge) to use the template: picture uploads, links, filling in all the content
+Task: Publish a HowTo on the Infobox
+Graphical Interface: for Wiki Content
+Task: document how to install this on the OSE wiki
+Video: Easiest way to do a project update is to do a video.
+Task: include video placeholder
+Folding: Rationale: the template can be a basic front page summary of any project. If you can expand and contact content - this can  become a more complete development interface.
+Task: include this in template
+Gallery: simple Gallery in Wiki
+
+
+SECONDARY
+WebGL - see example
+
+ Priorities Roadmap for OSE Wiki and Tie to Developer Training
+The Infobox Template
+Gallery Showcase
+Development Infobox
+User
+ Infobox
+Development Process
+Upvotable
+Forum
+Q&A (Stack Overflow)
+Bug Tracker
+Wiki
+Social Media
+Construction Set Workbenches in FreeCAD
+Crash Course on OSE
+CAD Training
+Rapid Prototyping Training
+3DP, Scanning, Laser Cutter, CNC Torch, Reverse Engineer, Multimachine, Circuit Mill
+WebGL Embeds
+Development Template
+Graphical Editor
+WebGL
+Folding
+Instructional

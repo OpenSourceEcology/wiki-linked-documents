@@ -1,0 +1,802 @@
+Title: OSE CEB 5000 model
+Source: https://docs.google.com/presentation/d/1HO5A5ja1DZMvpWJm9fUq6KLbdmOXoPG5T-bBLIHbq5I
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_Changes_2016; https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v16.10; https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v19.01; https://wiki.opensourceecology.org/wiki/CEB_Press_v16.09; https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_Log; https://wiki.opensourceecology.org/wiki/Files
+
+OSE CEB Press
+The Liberator 5000
+5000 Stabilized block per 8 hour day goal 
+(exceeding world daily record by 60%)
+Index
+CEB Controller
+Drawer Guides
+Cylinder
+Hydraulics - Visual BOM
+CNC Torch Table Structure
+CNC Torch Electronics + Controls
+Steel BOM Checklist
+Change Log
+Control Code Logic
+
+
+Height of Guide Holes
+2”
+3.5” up to mid of shaft
+1” nut
+¼” steel
+
+Drawer Guide Detail
+       18” long  
+                   Drawer 13” wide
+2.5” overhang
+3.5” to shaft
+
+Performance Review of 2014 Controller Design:
+Clear Case of controller gets dusty over time in outdoor/dusty environment. Case is not waterproof.
+It’s expensive ($100 for case only if you outsource fabrication)
+Manual control buttons are too small
+Code is too complicated
+remove manual control from code, do it directly via push buttons
+more robust: in case of microcontroller failure, machine can still be controlled manually
+Remove shaker routine
+Optimize for parallel operation (not series, which is the industry standard configuration for open center valves)
+Note that parallel hydraulic solenoids don’t exist in the open center configuration
+Grate shaker is not useful, so we can eliminate one solenoid
+
+CEB Controller Design
+Solutions:
+Use standard waterproof metal case
+Low-cost ($25) standard enclosure
+Use large pushbuttons 
+Use a SPDT switch to select between microcontroller and manual control (pushbuttons)
+Do not include manual operation within the microcontroller code
+Modify code
+Remove manual control and shaker
+Move only one cylinder at a time in high flow operation
+Move 2 cylinders in low flow operation (in condition of non-overload on second cylinder)
+Point - sensing is corrupted in overload condition: thus, don’t overload system
+Low pressure bypass is necessary on secondary cylinder only to prevent sensor from artificial triggering
+
+4”x5”x9”
+Electrical Enclosure
+1A rating; 
+need 3A
+
+Up-Down
+Cylinder
+Main Illuminated
+SPST Switch
+Left-Right Cylinder
+SPST main
+SPDT selector
+SPDT Selector (1 or 2)
+3A rating. $1
+5A, 16mm, $4
+3A rating. $8
+8A rating. $10
+3A, 12mm thread, $1
+3A rating. $7
+3A rating. $1, 5 star. ½” mount hole.
+Cat 5 Jack, $2
+25 cents in bulk,
+Cat 5 Couplers.
+Pack of 5.
+Cat 5 splitter
+controller
+Fuse
+battery
+1
+2
+Future revisions could have a physical disconnect switch between the MC and solenoids for safety. A double tied (2 singles) monolithic switch design that opened the selector circuit and solenoid circuits simultaneously would be ideal to maximize safety and fault tolerance.
+
+
+Control Box Interface Strategy
+Outdoor breaker box with lid
+Main Power 
+Switch
+Manual/
+Automatic Selector
+Simple and intuitive design
+Power Switch
+1-manual / 2-auto selector
+Manual mode is self-explanatory - push buttons to move cylinders up and down, and side to side
+Single RJ45 power-over-ethernet connector to battery
+Ground of solenoids plugs into battery connectors via a Cat 5 splitter
+2 RJ45 signals to solenoids, coupled via Cat 5 splitter
+Operator initializes machine manually upon start 
+Operator moves the machine to a specific state, allowing for automatic calibration
+Signal to 
+Solenoids
+Power from Battery
+
+Controller Board Interface Strategy
+Simple and intuitive design
+
+POWER +12VDC
+POWER -12VDC
+PRESSURE SENSOR +/- (polarity doesn’t matter)
+RIGHT
+LEFT
+DOWN
+UP 
+ 
+ 
+
+Fault Conditions
+In a fault condition, machine power can be turned off to stop all motion. But after doing this, is it useful to re-calibrate timing of motion?
+Initialization needs to determine timing, as turning the machine off erases the memory 
+Pause function could retain the timing in memory, no reinitialization needed. 
+Cases:
+Stopping machine if there is a bridge
+Machine should be paused - no manual motion intervention needed
+Stopping machine if there is a block (rock, etc)
+Requires manual intervention in manual mode
+Re-calibration needed
+Machine is out of soil
+Pause, no manual intervention needed
+Machine jamming where sequence has been messed up
+turning off and manual reset is the only option
+
+In order to press bricks, the drawer must cover the compression chamber completely in a specific position.
+To set this postion, just set this position in manual mode upon startup
+This is the only initialization step that the machine user has to make
+Then begin auto mode. The secondary cylinder moves right to full retracted position in auto mode
+Software measures the time of motion, tret (see next pages) until the limit of the secondary cylinder (sensed by pressure sensor):
+
+
+
+
+
+
+
+
+
+
+
+
+tmid is calculated, and gets the drawer in exactly the desired closed compression chamber position
+Further, this position is continuously and automatically adjusted as tcont is measured at every cycle
+Control Code Logic
+ 
+Main cylinder is down half way
+Secondary cylinder is in mid position
+ 
+tret 
+Start Position
+ 
+tmid 
+If any adjustments are necessary, they are made by setting the drawer position accordingly in manual mode upon startup. Need for adjustment knob in hardware is eliminated completely. 
+tret is the time required to retract the secondary cylinder from Start Position to fully retracted position.
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+Pressing Sequence
+ 
+Main cylinder is down half way
+Secondary cylinder is in mid position
+Start
+ 
+Secondary cylinder is retracted fully
+Time of travel, tret, is measured until pressure is  high (bottoming of cylinder)
+Retraction
+2
+Main cylinder is pushed up fully to eject a brick
+Travel lasts until pressure is high (end of cylinder travel)
+Ejection
+ 
+3
+ 
+4
+Secondary cylinder moves all the way left to push brick out of the way and allow soil to load the compression chamber
+Brick Removal
+Primary cylinder moves all the way down to load soil into the compression chamber. Or to start position as thickness adjustment?
+Soil Loading
+5
+Chamber Closure
+Compression chamber is closed
+Travel time is based on retraction time
+6
+Brick Pressing
+Main cylinder moves up
+High pressure is reached, and upward motion continues for another ½ second to finish brick compression
+Main cylinder moves down for 100 ms to release pressure. At this point, we are back in position 1.
+1
+ 
+
+Auto Calibration and Auto Cylinder Closure Adjustment Strategy
+
+Based on past experience:
+“Pause” is a desirable function, but this function can be built in by design of control scheme, not via a dedicated ‘pause button.’
+‘Pause button’ is not required if continued motion can be recovered completely after stopping (power off or selection of manual mode)
+This can be accomplished as long as machine is moved manually to the Start Position - AND if auto calibration occurs at every cycle (to accommodate proper compression chamber closure)
+Calibration can happen every brick cycle (no sweat off the electrons), as long as manual control allows for a known starting position. This allows for real-time, automatic adjustment under varying power and load conditions
+Assumption: linear relationship between fluid flow and time of motion
+Assumption: constant relationship of extraction and retraction velocity (as determined by rod thickness)
+Fine adjustment electronics for drawer closure are no longer necessary, as Start Position determines timing of motion completely!
+Time of motion is determined by motion from start position 
+Cylinder extension time (text) is slightly higher than cylinder contraction time (tcont ) due to the volume of the rod inside the cylinder:
+text= tcont  * (Acyl-Arod)/Acyl
+       Where Acyl is the cylinder area and Arod is the rod area 
+Fine Adjustment is obtained by restarting  slightly to the left or right - if needed - thereby producing a virtual ‘adjustment knob’.	
+
+ 
+Top Middle
+
+“Open center closed center” meaning
+https://en.wikipedia.org/wiki/Hydraulic_machinery#Hydraulic_circuits
+For the hydraulic fluid to do work, it must flow to the actuator and/or motors, then return to a reservoir. The fluid is then filtered and re-pumped. The path taken by hydraulic fluid is called a hydraulic circuit of which there are several types. 
+
+Open center circuits use pumps which supply a continuous flow. The flow is returned to tank through the control valve's open center; that is, when the control valve is centered, it provides an open return path to tank and the fluid is not pumped to a high pressure. Otherwise, if the control valve is actuated it routes fluid to and from an actuator and tank. The fluid's pressure will rise to meet any resistance, since the pump has a constant output. If the pressure rises too high, fluid returns to tank through a pressure relief valve. Multiple control valves may be stacked in series [1]. This type of circuit can use inexpensive, constant displacement pumps.
+
+
+Closed center circuits supply full pressure to the control valves, whether any valves are actuated or not. The pumps vary their flow rate, pumping very little hydraulic fluid until the operator actuates a valve. The valve's spool therefore doesn't need an open center return path to tank. Multiple valves can be connected in a parallel arrangement and system pressure is equal for all valves.
+
+TLDR: OPEN CENTER MEANS WHEN YOUR VALVE IS OFF THE FLUID FLOWS FREELY BACK TO TANK, CLOSED MEANS IT CAN’T GO ANYWHERE AND YOU NEED SMARTER (MORE EXPENSIVE) PUMP
+
+Summary: parallel valve design allows improved higher fluid flow (20+ gpm) operation. Because the secondary cylinder is smaller, it requires significantly lower fluid flow. Thus, at 20+ gpm, the secondary cylinder moves too fast if its flow is not restricted. One way to restrict the flow is with a needle valve, which wastes power. Another way is to run the main cylinder at the same time, which allows for more efficient operation during a part of the brick pressing cycle. However, this appears to be doable only in a closed center configuration, which is not possible with our current system.
+
+
+Parallel Operation
+
+Parallel Operation: is it possible?
+loadingsoil
+Load soil
+
+
+Close chamber and press:
+Move main cylinder up 
+Move secondary cylinder up until high pressure
+Move main down (blocked)
+Close chamber (move secondary to the right untip high p) (power waste)
+
+Press block & release
+No way to give pressure to only the main cylinder; impossible condition
+Move main up until high pressure
+Back off a tiny bit
+
+
+Power 
+Cube
+Rationale: Small cylinder (2.5”) moves 4x as fast.
+Once it moves 6”, large cylinder moves 1.5”. There is risk here that the secondary cylinder does not move fully, due to too much resistance, in which case a time delay may be needed to make it open all the way.  Or, main cylinder could be moved down (block). Issue: 1.5/10 - 16% of soil is wasted? Not acceptable.
+Case: move 2 cylinders at all times. Assumption: high flow necessitates reduction of small cylinder flow, which is undesirable in series operation
+Dead end
+CONCLUSION: IF ONLY ONE CODE IS USED: USE SERIES OPERATION, WITH ONE CYLINDER AT ONE TIME TO ADDRESS BOTH HIGH AND LOW FLOW CONDITION. IN THE HIGH FLOW CONDITION, A 1000PSI BYPASS ON SECONDARY CYLINDER IS REQUIRED SO THAT PRESSURE SENSOR IS NOT TRIGGERED ARTIFICIALLY. FOR OPTIMIZING LOW FLOW, 2 SIMULTANEOUS CYLINDER OPERATION IS DESIRABLE AS LONG AS THERE ARE NO PRESSURE SPIKES. OR, USE A SMALLER DIAMETER CYLINDER (1.5”)
+No, as this would never trigger pressure at all. This was relevant to position sensors, not pressure sensors.
+
+If series is the only option (equivalent to selector valve for one circuit or another) - then what is the upper limit for operating speed? The limit which does not cause a pressure that triggers pressure sensor artificially. The pressure trigger point may need to be adjusted up to allow for fast operation, with a practical limit set by the lifetime of equipment (high pressure limit may cause more damage?) Essentially, as long as we can detect a pressure limit from cylinders reaching extrema, the control scheme still works.
+
+But, we need a pressure sensor that can be triggered higher, such as 800-2000 psi - Gems PS61-80
+
+Correction of 2014 issues: (1) run controls with single cylinder motion; (2) use a higher range pressure sensor.
+
+Another solution is the 2-engine power cube - run the small cylinder with one engine, and use all power with the larger cylinder. Yes. With a 3-engine power cube, additional power should go to the main cylinder, and that would be a good way to address power distribution when small power components are used.  Multiple power sources are a good idea when it comes to distributing power more modularly.i
+
+Series Operation Limits
+
+Position sensor pro/cons
+Pros
+know exactly where cylinders are at all times
+No guesswork with timing/pressure changes 
+If pump/engine change then the time for extend/retract will change
+This is not a pro if live calibration is occurring at every cycle. Smart code, dumb hardware.-MJ
+Simplify code
+
+
+Cons:
+Cost of new mechanical hardware 
+Controller requires up to 6 additional sensors
+added time for sensor mounts during build
+Added time for calibration
+Designing what the sensor will detect
+Drawer would have up to 3 position sensors
+Main cylinder would have up to 3 position sensors
+System still requires pressure sensor for detection of pressure limit upon soil compression
+Minimum 1 for drawer so you always know you are in press position
+Minimum 1 for main cylinder so you get consistent brick thicknesses
+
+
+BOM Checklist 1
+
+
+Quarter inch steel (26 parts, 8 unique)
+
+[2x]
+ 
+ 
+[8x]
+ 
+ 
+[4x]
+[8x]
+Eighth inch steel - not to scale with the ¼” steel (10 parts, 8 unique)
+
+
+
+ 
+[2x]
+ 
+ [2x]
+ 
+ 
+
+
+BOM Checklist 2
+½” steel - 82 parts, 32 unique
+
+
+Frame
+
+[2x]
+[6x]
+[2x] 
+[8]
+ 
+[4x]
+[8x]
+Drawer
+
+
+ 
+
+ 
+
+ 
+ 
+
+
+Hydraulic System
+Power 
+Cube
+Pressure Switch
+Controller
+Main Cylinder
+Secondary Cylinder
+
+Hydraulic System Visual BOM (Series)
+Power 
+Cube
+Pressure Switch
+¾”-½”
+¾”-½”
+¾”-½”
+
+Hydraulic Valve Location
+Valve 1 is close to main cylinder
+Valve 2 is close to secondary cylinder
+Bottom of valve 2 is above arms
+Simple mounting on a plate and 1” nut + threaded rod
+Avoids additional holes in metal, uses common materials, and allows faster mounting
+
+Subplate
+120mmx70mm (4.7”x2.76” bolt pattern
+9 mm (.354”) bolt hole
+½” NPT ports
+
+Changes from 2014 to 2016 Version
+Fix Grate - make markers for slats
+Put a new hole in face pieces - narrow by exactly 2”
+Get rid of extra holes in mid piece
+Reduce chamber cover height by 1”
+Drawer -  extend the hood 3”
+Close pinch point on top piece 
+Notch the second mount
+Poke 2 holes through the top face pieces for the guide rods
+1.25” holes, 13” to outer edge, 3.5” up the plate
+Remove chamber spacer - replace with ½” AR steel
+Make primary arm-frame holes spaced out 1” wider (½” on each side). Elongate them
+Get rid of soil block, replace with ½” flat-laying plate
+Cylinder mount - make it flexible with reinforcement hole and slot:
+
+Other Changes
+Get rid of shaker
+Replace chamber spacer with AR plate
+Add ¼” AR plate to front of chamber - holes not needed if width smaller than holes
+Add ½” AR Plate to sides of compression chamber. Weld.
+Get 1/16” spacer plates for chamber sides (4) (6”x12”)
+Get 1/16” spacer plates for height adjustment of press foot (4)
+Remove extra holes in chamber plates
+Remove holes for the guide holders in the primary arms
+Add clamps for 1” bushings - ¼” plates sandwich
+
+ABS tube
+ABS block
+Nylon bar  - 2”x3” - $60
+Nylon bar - 1.75”x3” - $40
+Nylon bar - 1.75”x2” - $30
+Double split shaft collar
+1” guide shafts
+Dual Drawer Guide Option Machine
+
+Source Files
+Download 3D CAD of FreeCAD 
+Download DXF part libraries
+CEB Page on wiki
+CEB Press v6 Page on Wiki
+1 Day Build Page on wiki - Language Agnostic Instructionals
+
+
+Changes
+
+Absolute:
+Compression chamber needs lining
+Requires modification of 3 front plates - more narrow when drawer guides are removed
+Top and bottom of drawer
+Narrowing of drawer by ½” each side
+Drawer aperture liners
+Sacrificial guide
+
+
+Maintenance Notes: Allow removal of all these for abrasion rework without machine disassembly:
+Top 2 front plates for abrasion rework
+Chamber liner plates (4 sides) 
+Press foot
+
+Modification: Drawer Guide Rework
+Compression Aperture
+spacer
+spacer
+Press Foot
+Press Foot Top 
+Design rationale: 
+include AR steel only where needed to minimize its quantity
+Make rework easy
+Front faces
+spacer
+spacer
+Proposed change: place a 6” tall AR strip under the front faces to address abrasion within the compression chamber of the front face. 
+Drawer narrowed down by ½” on each side
+
+Abrasion Resistance Rework: Drawer Abrasion
+Compression Aperture
+spacer
+Press Foot
+Press Foot Top 
+spacer
+Wear happens downwards 
+Rebuild upwards by welding or spacers
+Top surface can be rebuilt by additive welding
+Up to ½” of bottom surface can be worn out, then rebuilt
+Green Pieces Should be AR
+
+Abrasion Resistance Rework: Chamber Abrasion
+Compression Aperture
+spacer
+Press Foot
+Press Foot Top 
+Front faces
+spacer
+Proposed change: place a 6” tall AR strip under the front faces to address abrasion within the compreModification: Abrasion Resistance Reworkssion chamber. of the front face. 
+Wear happens downwards 
+Rebuild upwards by welding or spacers
+Top surface can be rebuilt by additive welding
+Up to ½” of bottom surface can be worn out, then rebuilt
+
+Design Changes from v6 (14.06) to v7 (v16.09)
+Shrink hopper 25% in height
+Eliminate shaker
+Reduce to 
+2 solenoids
+Enlarge cylinder to 10” for 5” max thick bricks. May require extending the bottom of the machine
+Shrink grate slightly.
+Modify grate design to lie closer to hopper.
+Get rid of bolts (they do not do much)
+
+
+Role Assignment
+
+Name  Email    -   Part or Assy# from DXF    -     DXF  Upload to Wiki   -     Fcstd Sketch  -          Fcstd 3D Clean
+
+
+Marcin  -       front plate of frame - F9  -           F9 dxf link       -            F9 freecad 2d -          F9 Freecad 3d
+Colin		  Grate - G1 -				G1 dxf link	    -	G1 Freecad 2D -          G1 FreeCAD 3D	
+Colin		  Grate - G2 -				G2 dxf link	    -	G2 FreeCAD 2D -        G2 FreeCAD 3D
+Colin		  Grate - G3 -				G3 dxf link      -	G3 FreeCAD 2D-         G3 FreeCAD 3D				
+Colin		  Frame - F1				F1 dxf link	  -	F1 FreeCAD 2D -	F1 FreeCAD 3D
+Colin 		  Frame - F2				F2 dxf link		F2 FreeCAD 2D		F2 FreeCAD 3D
+Colin 		  Frame - F3				F3 dxf link		F3 FreeCAD 2D		F3 FreeCAD 3D	
+Colin		  Frame - F4				F4 dxf link		
+Colin		  Frame - F5				F5 dxf link		F5 FreeCAD 2D		F5 FreeCAD 3D
+Colin		  Frame - F6				F6 dxf link		F6 FreeCAD 2D		F6 FreeCAD 3D
+Colin	 	  Frame - F7				F7 dxf link		F7 FreeCAD 2D		F7 FreeCAD 3D
+Colin	 	  Frame - F8				F8 dxf link		F8 FreeCAD 2D		F8 FreeCAD 3D
+Colin	 	  Frame - F12				F12 dxf link		F12 FreeCAD 2D	F12 FreeCAD 3D
+Colin	 	  Frame - F13				F13 dxf link		F13 FreeCAD 2D	F13 FreeCAD 3D
+Colin		  Arm - A1					A1 dxf link		A1 FreeCAD 2D 		A1 FreeCAD 3D
+Colin		  Arm - A3					A3 dxf link		A3 FreeCAD 2D		A3 FreeCAD 3D
+
+
+
+Role Assignment
+
+Name  Email    -   Part or Assy# from DXF    -     DXF  Upload to Wiki   -     Fcstd Sketch  -          Fcstd 3D Clean
+
+
+Colin	 	  Arm - A6				A6 dxf link		A6 FreeCAD 2D		A6 FreeCAD 3D
+Colin		  Arm - A2
+Colin		  Arm - A4
+Colin		  Arm - A5
+
+DXF Import into FreeCAD
+
+See Wiki for Workflow
+
+
+
+Hopper Upgrade Specification
+
+
+
+Performance review:
+Hopper volume approximately 15 cu ft (½  cubic yard when full
+In practice, hopper was not more than 50% full at any time, or bridging would occur (too much soil moisture)
+Solution: 
+reduce height by ⅓
+Maintain width at 5’
+Use 5’ max width bucket for loading
+Use vigorous soil mixer - a hammer-milling mixer
+Perfect this workflow
+FreeCAD:
+Take sheets
+Meet them at bottom
+Cut ⅓ off the back sheet
+Trim the other 3 
+Add deflectors parallel to the sides
+⅓ 
+⅔
+ 
+
+Hopper Optimization
+Lower grate
+Cut off hopper right below grate
+Keep vertical supports the same
+
+Changes Required:
+Modify 4 hopper sheets
+Shrink grate
+Shrink deflectors
+Shorten vertical supports
+Remove bolt holes for shaker
+
+Auto Z Axis Height Control for CNC Oxyfuel Torch Table - Experiment for Testing Sensor Accuracy 
+
+Iteration 1 
+An Arduino drives a HC-SR04 Ultrasonic sensor
+Sensor drives a stepper motor
+This is independent from XY motion of the CNC torch table
+Proposed test - take a piece of metal or solid object, move the object away like in video to within ¼”+/- ⅛” away from sensing location
+Then observe motion of stepper motors. They should turn in opposite directions whenever the solid object is moved farther or closer to the sensor - respectively. The motor should rest if the distance is in the sweet spot ¼” away from torch tip 
+
+sensor
+Solid object or metal
+OXY
+ torch
+Keep torch tip ¼”+/- ⅛” away from metal surface
+shield
+Arduino
+Metal shield prevents torch spatter from hitting electronics
+Stepper Motor
+Ultrasonic Sensor
+Sensor Video, YouTube
+
+OSE Crash Course
+Instructionals crash course - [1]
+Collaborative Literacy 101 
+SME Search - Design Sprint
+
+Stepper Torque Calculations
+CNC Torch Table 
+Minimum Viable Product (MVP)
+Structure
+Water Table
+3DPCS 
+Z axis
+Calibration + Alignment
+Needed
+Built
+Tested
+Designed
+Calculations: Beam Deflection
+Calculations: Beam Deflection
+Axis and Motor Scaling
+3DPCS XY Axis
+Radial design
+
+Oxyfuel CNC Torch Table Systems Engineering Breakdown Diagram 
+Controller
+Structure
+Water Table
+Stepper Driver
+Oxyacetylene
+Oxygen Production
+Oxyhydrogen Production
+
+Gas 
+Solenoids
+
+Wood gas production
+Software
+G Code Generation
+Toolpath Generation
+CAM
+Capacitive Height Sensor
+Automatic Height Controller
+Cat 5 Connectors
+Stepper Motors
+Stepper Motor Mount
+Z axis
+Rack and Pinion
+Calibration + Alignment
+Power Supply
+
+SME Search Sprint Method
+SME Priority List
+SME Search Design Sprint
+Vet SMEs
+Upvote on Disqus on SME page
+Produce
+Contact regarding Advisor and Contributor Roles
+Webinars
+Design Guides
+FreeCAD Part Libraries
+101 Skills Instructionals
+
+Interface Cat 5 Connectors
+CNC Torch Table Minimum Viable Product (MVP)
+Controller
+Structure
+Water Table
+RAMBO Stepper Driver
+(github)
+Oxyacetylene
+
+Manual Turn-on
+Software
+G Code Generation
+Toolpath Generation
+CAM
+Capacitive Height Sensor
+Automatic Height Controller
+Interface Cat 5 Connectors
+NEMA 34 Stepper Motors
+Stepper Motor Mount
+Z axis
+Rack and Pinion
+Calibration + Alignment
+Power Supply
+Tractor Loader
+Needed
+Built
+Tested
+Designed
+https://github.com/ultimachine/Archim/blob/master/ProjectOutputs/Photos/archim0.2a.jpg
+
+Interface Cat 5 Connectors
+CNC Torch Table Roadmap
+RAMBO Stepper Driver (github)
+Software
+G Code Generation:
+Inkscape + Laser Plugin
+FreeCAD to DXF export
+CAM
+Pronterface
+NEMA 34 Stepper Motors
+(have Xylotex)
+Auto Height Controller
+Ring
+Auto Height Eletronics
+($99 Rutex)
+Gas solenoid (specs)- via RAMBo PWM DC output
+3 Hose Torch +
+Z axis
+Blue box denotes hyperlinks
+Spark Gap Ignitor
+
+https://www.adafruit.com/products/981?gclid=CNO93qax3c4CFYQAaQod4YQARg
+
+If RAMBo produce
+Stepper Motor Power Curves
+Software
+G Code Generation:
+Insscape + Laser Plugin
+FreeCAD to DXF export
+CAM
+Pronterface
+NEMA 34 Stepper Motors
+(have Xylotex)
+
+Connectors
+Stepper Driver
+Controller
+Cat 6 Connectors
+Stepper Motors
+Cat 5 Connectors
+Cat 6 Connectors
+Endstops
+AWG 23 can carry 2 amps max  
+Strategy: quick plug-in of everything under 8A (4 wires x 2A each in each direction) of power using Cat 5 wire + quick connectors. The quick-connect feature is optimal compared to any other type of connector, and fosters modular design with interchangeability of wires.
+
+Uses widely abundant cable type, and lends itself highly to recycling of wires
+Significant acceleration of prototyping and builds 
+This can apply to the CEB controller and stepper motor connections 
+Since devices usually don’t have Cat 5 connectors, an interface cable can be used as interim solution
+The interface cable is a ‘wrapper’ in XP
+Cat 5 Connectors
+Power Supply
+Any Connector
+Plug
+Cat 6
+Cat 6
+
+
+
+
+
+Interface Cable
+Universal Connector Strategy
+
+The goal is to reduce the unique part count for making electrical connections to a minimum
+While addressing a wide range of wiring applications: CNC controllers, stepper motors, automation controllers, solar panels, wireless and data, etc.
+Can cover both power and data
+Since devices usually don’t have Cat 6 connectors, an interface cable can be used as an interim solution
+The interface cable is a ‘wrapper’ in Xtreme Programming
+Interface cable redirects wires as needed, allowing use of Standard Cable
+Standard cable is universally reusable in any wiring appplication from multiple .5A connections to unipolar (combined) short runs (<1M) of up to 40A (8x5A)! 
+Assuming that the RJ-45 crimp connectors are not a bottleneck
+Any Connector
+Plug
+Cat 6
+Female
+Cat 6
+Male
+Cat 6
+Male
+
+
+
+
+Interface Cable
+Any Connector
+Plug
+Cat 6
+Female
+
+
+
+
+Starndard Cable
+
+Solenoids
+$140 
+$50 
+
+Grate Simplification 
+Long grate frame member
+Welding procedure crowd optimization - prioritize simple welds such as tacks and noncritical pieces that beginners can do. Transition those welders to more advanced tasks if possible - or use more adept people to do the more difficult tasks. For challenging welding tasks - use only the most proficient welders.
+
+For example: the grate has been redesigned for simple welding. It is an example of laying out the grate slats in slots, aligning, then tacking the ends - a very easy job. Once all is tacked, the finish weld can happen. 2 people can do this in parallel, one on each side of the grade - and finishing can thus happen in one hour or less: 15 minutes for layout and squaring, and 30 minutes for welding. 
+1 hour
+Placeholder for FreeCAD picture of Grate
+
+Fabrication Diagram
+Grate
+Each clock represents 1 hour - so 8 of these mark progress required in an 8 hour day.
+Drawer
+Face 1
+Face 2
+Face 3
+
+Fabrication Diagram Literacy Quiz
+How many welders are required during the first hour?
+
+How many people are occupied in hour 2?
+
+What tools are used in the tasks of hour 3?
+
+Are there enough 15A grinders in the shop for hour 5?
+
+Generate protocol for exploded part animations
+Generate protocol for 2D fab drawings
+Outsource of manual electric height control for ½” steel cutting
+Design mixer
+
+Task List
+HMM… This calls for peak performance HR.

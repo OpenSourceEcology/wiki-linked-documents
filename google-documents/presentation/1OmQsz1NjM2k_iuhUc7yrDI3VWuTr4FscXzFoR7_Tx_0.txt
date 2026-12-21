@@ -1,0 +1,521 @@
+Title: Hydronic Heating Requirements and Planning
+Source: https://docs.google.com/presentation/d/1OmQsz1NjM2k_iuhUc7yrDI3VWuTr4FscXzFoR7_Tx_0
+Linked from: https://wiki.opensourceecology.org/wiki/Hydronic_Heat_System; https://wiki.opensourceecology.org/wiki/Hydronic_Wood_Stove; https://wiki.opensourceecology.org/wiki/Open_Source_Hydronic_System
+
+Inerface design:
+Inlet/outlet of stove
+Feedwater inlet
+Outlets to 2 zones of hydronics, 500’ each
+Panel stands 3” off wall
+Components stand off 3” from wall
+
+Expansion tank - sizing - MBH = BTU rating of stove
+Use 4.4 gallon tank
+[2] Pump - 1 speed - Taco 007
+General calculation - 10kBTU/1 GPM of flow at 20 degree T drop
+[4] isolation pump flanges or flanges
+1 zone controller 
+Aube thermostat with floor sensor
+Check valve
+4 loops of 250 ft each (manifold to manifold)
+Thermostatic mixing valve
+Bypasses hot water to return to stove 
+Feed water pressure regulator
+Air Purge
+Tees , Cross , Ball Valve , Union, pipe to PEX, pipe to PEX 1 to ¾, elbow, 1” copper to NPT
+4 Branch manifold
+Pressure/Temperature gauge
+¾” pressure relief valve 
+Hydronic Heat Panel - Simplified
+#6 ½” feed water pressure regulator
+#7 air purge
+to in-floor
+ circuit
+Radiators
+stove
+½” expansion
+Tank #2
+#3 Taco 007 Pump
+1 zone pump controller 3.c.
+Thermostat
+#9 4 branch manifold
+#10 ½” Temperature/
+Pressure Gauge
+30 PSI p
+Relief
+Relief valve?
+where?
+stove
+1” mixing valve #5
+Radiators
+stove
+¾” PEX to 1” NPT
+#9 4 branch manifold
+#4
+3.d.
+
+MH 2 1
+utility
+room
+
+
+
+MH 4 
+Control Panel Items
+
+In-Floor Heat
+[4] 300’ of PEX
+[8] Crimp rings
+[1] Clamp tool
+[20] Metal mesh
+Radiant barrier
+[500] Cable ties
+Vapor barrier
+2” insulation
+Radiators
+[2] 100’ ¾” PEX
+[14] ¾” elbows
+Utility Channel
+[264’] of 1”x4”
+Water supply ½” PEX to Utility room
+Hydronics BOM
+
+
+MH 1 
+
+
+spacing between lines is 7”
+utility channel
+Bathroom
+N
+
+Hydronic Heating for MicroHouse 4
+Test-Driven Requirements. Subfloor hydronics doc.
+
+Requirements
+Integration with on-demand heater and existing 50 psi water pressure system (municipal water). This possibility has been vetted by Tech Support from Glenwood 7020
+Sidearm heat exchanger and hot water tank - installed later in bathroom from existing hydronic line tee-in
+Heated water to radiators and in-ground heat at 15 PSI, 180F
+Heat balancing of radiators and hydronics principles:
+Equivalent distance for all parallel circuits
+4 Zones at 250 ft each	
+Parallel radiator and in-ground system
+100k BTU stove, and sized for 100k BTU output
+System balancing - via 50/50 divider valve?
+Allow Buderus radiators to be turned off
+Circuit starts at S side, 30k BTU from Buderus radiators can be turned off,  diverted fully to in-ground heating
+
+Use in-ground heating system
+Menards system sourcing
+Use Buderus radiators
+Design Manual - Buderus Panel Radiators
+Glenwood 7020 - 100k BTU
+System design - documentation from Woodstoves.net
+Inspiration - Drake’s Landing Alberta - year-round heat storage
+Future Work - 
+Side Arm Heat Exchanger
+Large mass heat storage - Ben Nusz, MSTC, Wisconsin
+Solar concentrator install
+Charcoal gas generation
+
+Components and System Design
+1200 sf house, 140’ perimeter
+Need: Need 40 BTU/sf of house - or 50k btu/1200sf.
+BTU to KW conversion
+Total 140’ perimeter of house, including 4 doors
+51 foot length on North side of house, 36 for South, 54 for E and W
+Suggested design: parallel circuit for in-ground and hydronic radiators
+Baseboard radiators - 300-500 BTU/ft of radiator. Buderus - 2000BTU/ft of radiator
+Cost - 
+Baseboard: $25/1000 BTU from Lowes
+Buderus: $50/1000 BTU for larger radiator
+
+
+Hydronic System Calculations
+
+Hydronic System Concept - v3
+In-ground heating included
+
+
+
+Glenwood 7020 - 100kBTU
+53 foot length on North side of house
+utility room - no need for radiators
+Buderus 12kBTU
+Buderus 12kBTU
+door
+door
+door
+door
+13 foot wall length
+13 foot wall
+40 foot wall length
+Use ¾” pex 
+Going up to each Buderus: elbow
+4’ baseboard
+4’ baseboard
+line under door runs in utility channel
+N
+Strategy: use [2] 4-foot baseboard radiators on side of door 
+
+Utility Channel - Perimeter of House for Hydronic Line
+Updates: do it on one side of house only, on MH1 side for water connection.  
+stem wall
+N
+2x4
+stucco w/mesh
+ply
+brick
+hydronics hot water
+sand
+2” insulation
+2” insulation
+outlet box (wood framed placeholder)   
+(12” long)
+outlet
+brick
+ply
+Wiring goes up to ceiling away from utility channel
+Utility Channel with plywood cover
+brick
+2” EPS insulation
+mesh
+4 mil black poly
+3” screws
+6” screws
+insulation goes 4’ out
+4 mil poly
+household water supply
+
+Start with gravel base - fill in so that the finished floor is even with top of foundation stem wall
+Stem wall is 9” tall
+2” gravel level
+6 mil poly 
+2” EPS Insulation
+1” Sand
+Radiant barrier
+4 x 8 rebar mesh - for tying down hydronic tubing foundation
+½” Pex tubing
+1” sand
+2.5” brick
+Floor Preparation for Hydronics
+stem wall
+gravel
+2” additional gravel
+6 mil poly
+2.5” brick
+2.5” brick
+rebar mesh
+3” sand on top of PEX tubing depends on wood floor contingency
+radiant barrier
+2” EPS Insulation
+.5” left on top if use brick, -.5 if we use 2x4s
+Contingency plan: if we are not capable of pressing bricks, then we need to frame the floor in using precision fit via ‘plywood edge ruler’ with pre-cut plywood sheets
+Finish interior stucco 2” below stem wall
+poly
+
+PLAN B:
+Do brick sections in Utility Room and Office, starting with Office
+Fill in rest with framing and wood floor
+
+
+
+
+
+
+PLAN C:
+All wood framed floor
+CEB Floor Contingency Plan
+8x8 framed floor section - 2x4s sitting on level ground.
+
+
+
+
+
+
+
+
+51’x15’ space
+
+
+
+
+
+
+
+8’x6.5’ framed floor section 
+[6]
+[6]
+
+
+
+
+Brick
+
+
+
+
+utility channel
+
+
+
+
+         Brick
+
+
+
+
+
+
+
+
+
+
+
+
+8’x2x5’
+8’x2x5’
+(one piece has cutout of 3.5’x6.5’ for stove cement slab)
+[1]
+[1]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+51’x15’ space
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2
+1
+
+Reflectix 4' x 25' Radiant Barrier - need 7 rolls to cover 40x15 = 600 sf
+
+
+Reflectix 4' x 25' Reflective Foil Insulation
+Model Number: BP48025  |  Menards® SKU: 1613577
+Sale Price: $30.99 
+Associated search items
+
+
+
+4 x 8 Rebar Mesh - need 20 sheets for 40’x15’ 
+ Mazel 4' x 8' Remesh - 10-gauge
+Model Number: 1831016  |  Menards® SKU: 1831016
+Sale Price: $6.99 
+Associated search items
+
+6 Mil poly - 50x20 is all they had in stock; 16’ width would be optimal. 1 roll.
+Polar Plastics 6-Mil Black Poly All-Purpose Plastic Sheeting - 6' x 100' Roll
+Model Number: 5680295  |  Menards® SKU: 5680295
+Variation: Black
+$29.77
+Associated search items
+
+2” EPS aged foam insulation - need 26 for 52x15 - get 19 sheets, we have 7
+2" Aged EPS form for EIFS use
+Model Number: 1632007  |  Menards® SKU: 1632007
+$29.69
+Associated search items
+Parts
+
+Stove Connection Detail -Components
+MAIN COMPONENTS
+
+Water Fill Line
+Expansion Tank #15 - 26 Gal. Max.
+[2] Taco 007 Circulating Water Pump (110 volt)
+Link
+1" Sw. Mixing ValveTaco 5000 Ser
+Air Purge - 1" FPT - Air Purge (Does not includeAutovent)
+TACO Single Zone Switching Relay
+Taco 1"- 3 Way Zone Valve
+1" AIR Purger to pull air from system
+1/2" NPT Pressure Reducing Valve
+Temperature Sensor
+[2] Temperature Pressure Gauge
+Temperature sensor turns pump on and off
+3/4" x 300' - O2 Barrier HeatLink® UV Stabilized PEX pipe
+[2] Baseboard heaters (ordered)
+
+FROM WOODY
+1" Pump Flange- 1" Ball Valve x 1" Female Sweat
+[2] 1" Pump Flange- 1" Ball Valve x 1" Female Sweat
+Autoevent
+3/4" Boiler Drain- Iron Pipe
+1" Check Valve Butterfly
+Boiler Treatment - 5 Gallons
+[2] 1 1/2" x 1 1/4" Black Reducer
+PH Test Kit ( 50 Strips per Pack )
+[2] 2 Loop SS Manifold with Flow Meter Balancing Supply and Z.V. Return
+3/4" Pipe to Manifold connector with nut
+AQUA PURE Head and Filter Anti Scale and Corrosion Filter
+[2] BUDERUS Flow Setter 0133G7482 w/Red Cap. - 2
+[2] BUDERUS Oventop Radiator Sonsor Head Thermostat. -2
+[4] BUDERUS Radiator Compression Fitting PEX 3/4" US - 4 of them
+Glenwood 7020 Stove
+pump
+pump mounted with stiff connection on 1.5” pipe, reduced to 1”?  inlet of pump
+1” to ¾” bushing
+¾” pipe to PEX barb
+Safety
+Aquastat
+water supply line, 50 PSI, ½” pex
+return water, 15 PSI, 140F
+½” PEX barb to ¾” FPT
+Temperature Sensor
+
+120V power to pump
+FITTINGS
+Buderus compression fitting
+
+note: this is prior to panelizing all the hydronic components on a panel, which is more consistent with a modular approach.
+
+Hydronic Basics Video 
+Taco Flo Pro Team
+Tech support form
+Example Taco Flo Pro Training - Hydronics Step by step
+Also has free software for calculations
+FloPro University Videos
+http://digital-magic.tv/digitalplanet/resources/109_Hydronics%20Step%20by%20Step%20Cheat%20Sheet.pdf
+
+
+Future 
+Addition
+Utility Room Plan
+Stove 1’ away to south CEB wall
+Stove 4’ away from W door
+4’ to E and W walls
+Fan can be placed W of stove for additional forced air heat into house
+There is a long room to the W
+Future expansion: 500 gallon water tank in adjacent room, and solar thermal panels with mass heat storage bed to E
+Sidearm Heat Exchanger + water tank to be placed in bathroom
+Utility Room
+12’ wall
+16’ wall
+door
+500 gallon water tank
+door
+Stove
+door
+N
+Future 
+Mass
+heat 
+Storage
+Greenhouse 
+Integrated
+With
+Solar
+Thermal
+Hydronic Panel
+Module
+
+Mount 3’8”’ long 2x4s to the wall of the utility module
+To make edges nice, use 2x4’s that are 2” shorter than the plywood height, so stucco can be applied under the mouning panel
+Use 4x8 plywood covers the edge
+Use 4 inch screws to screw 2x4s into wall at 6” of spacing
+This can be done prior to interior stucco
+Assemble entire hydronics panel separately, then mount it on the 2x4s
+Locate this based on stove fittings:
+Hydronic Heat Panel Mount in Utility Room
+plywood edge
+1
+Stove
+2’x3’
+hydronics panel
+door
+12’ wall length
+utility channel
+stove fittings
+
+Inerface design:
+Inlet/outlet of stove
+Feedwater inlet
+Outlets to 2 zones of hydronics, 500’ each
+Expansion tank - sizing - MBH = BTU rating of stove
+Use 4.4 gallong tank
+[2] Pump - 1 speed - Taco 007
+General calculation - 10kBTU/1 GPM of flow at 20 degree T drop
+[4] isolation pump flanges or flanges
+1 zone controller 
+Aube thermostat with floor sensor
+Check valve
+Manifold - 4 loops of 250 ft
+Thermostatic mixing valve
+Bypasses hot water to return to stove 
+Feed water pressure regulator
+Air Purge
+Tees , Cross , Ball Valve , Union, pipe to PEX, pipe to PEX 1 to ¾, elbow, 1” copper to NPT
+4 Branch manifold
+Pressure/Temperature gauge
+¾” pressure relief valve 
+Hydronic Heat Panel with Backup Pump- 2
+stove
+water fill line
+air purge
+Complete Manifold
+check valve
+mixing valve
+to Utility Channel for in-ground PEX
+Radiators
+
+
+Interface design:
+In/out for circuits through divider wall between utility room and meeting room 
+Plastic staples into underlying 2” EPS
+Basics of length
+no more than 300’ for ½” tubing
+Use 250’ for 4 team swarm
+For 40’ runs, allows for 6x back and forth
+24 lines over 13’ means
+In-Ground Tubing Design
+
+Hydronic Floor Layers
+Radiator Detail
+
+
+
+
+
+1
+Radiant Floor Heat Substation
+Residential Boiler Room
+1/25 hp Circulator
+15 lb Expansion Tank
+Hydronics 3D CAD Examples
+2
+3
+4

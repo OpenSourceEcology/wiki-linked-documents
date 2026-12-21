@@ -1,0 +1,190 @@
+Title: Extruder - BOM
+Source: https://docs.google.com/spreadsheets/d/1sijw8y40z9-sEOBaxl18Vu6FxtG_DmtQf4RQgqQ03t8
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_August; https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_July; https://wiki.opensourceecology.org/wiki/Lyman_Filament_Extruder
+
+## sheet: V6 Parts
+PART #	ITEM DESCRIPTION	SPECIFICATIONS	QUANTITY NEEDED	PRICE PER COMPONENT	PRICE FOR DEVICE	PRICE PER PACK	PRIMARY LINK	BACKUP LINK 1	BACKUP LINK 2	BACKUP LINK 3
+			#REF!	#REF!	#REF!	#REF!	50.0		Amazon	175.0
+			Part total	Filament cost	Theoretical cost	Actual cost	Approximate Shipping		Supplier (only the three main ones)	Cost (with shipping)
+12.0	Heat Band	1" 150W. Price includes shipping.	1.0	35.0	35	35.0	https://www.zoro.com/tempco-band-heater-1-in-dia-900-deg-f-120v-nhl00102/i/G0301752/	https://smile.amazon.com/Band-Heater-Dia-900-120V/dp/B007IB0748/ref=sr_1_2?keywords=tempco+120v+band+heater&qid=1571632600&sr=8-2
+12.0	Heat Band	1" 150W. Price includes shipping.	1.0	35.0	35	35.0	https://www.zoro.com/tempco-band-heater-1-in-dia-900-deg-f-120v-nhl00102/i/G0301752/	https://smile.amazon.com/Band-Heater-Dia-900-120V/dp/B007IB0748/ref=sr_1_2?keywords=tempco+120v+band+heater&qid=1571632600&sr=8-2
+2.0	PID Controller		1.0	28.0	28	28.0	https://smile.amazon.com/TA4-SNR-Thermocouple-Digital-Temperature-Controller/dp/B0195V53X8/ref=sr_1_1?ie=UTF8&qid=1501214045&sr=8-1&keywords=MYPIN-TA4-SNR+PID	http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR1.TRC0.A0.H0.TRS0&_nkw=MYPIN+TA4&_sacat=0	https://smile.amazon.com/Universal-Programmable-Thermostat-Temperature-Controller/dp/B00X73GX6C/ref=sr_1_3?ie=UTF8&qid=1501214045&sr=8-3&keywords=MYPIN-TA4-SNR+PID
+2.0	PID Controller		1.0	28.0	28	28.0	https://smile.amazon.com/TA4-SNR-Thermocouple-Digital-Temperature-Controller/dp/B0195V53X8/ref=sr_1_1?ie=UTF8&qid=1501214045&sr=8-1&keywords=MYPIN-TA4-SNR+PID	http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR1.TRC0.A0.H0.TRS0&_nkw=MYPIN+TA4&_sacat=0	https://smile.amazon.com/Universal-Programmable-Thermostat-Temperature-Controller/dp/B00X73GX6C/ref=sr_1_3?ie=UTF8&qid=1501214045&sr=8-3&keywords=MYPIN-TA4-SNR+PID
+30.0	Welding Blanket		1.0	24.89	24.89	24.89	https://smile.amazon.com/PREMIUM-Fiberglass-Retardant-JJ-CARE/dp/B07XSFXG95	https://smile.amazon.com/gp/product/B071JR74Z1/ref=ox_sc_act_title_1?smid=A171SP2BBDQHIX&psc=1	http://www.ebay.com/itm/The-Carbon-Fiber-Welding-Blanket-Torch-Shield-Plumbing-Heat-Sink-Fire-3mm-2017-/162413825460
+30.0	Welding Blanket		1.0	24.89	24.89	24.89	https://smile.amazon.com/PREMIUM-Fiberglass-Retardant-JJ-CARE/dp/B07XSFXG95	https://smile.amazon.com/gp/product/B071JR74Z1/ref=ox_sc_act_title_1?smid=A171SP2BBDQHIX&psc=1	http://www.ebay.com/itm/The-Carbon-Fiber-Welding-Blanket-Torch-Shield-Plumbing-Heat-Sink-Fire-3mm-2017-/162413825460
+6.0	24V Power Supply (PSU)	24V	1.0	20.99	20.99	20.99	https://smile.amazon.com/96V-240V-Converter-Adapter-S-360W-24-Lighting/dp/B01HTDUMQM/ref=sr_1_fkmr0_2?ie=UTF8&qid=1494712220&sr=8-2-fkmr0&keywords=Switching+Power+Supply+model+LIHUA+360W+12V+30A	http://www.ebay.com/sch/i.html?_odkw=LH+LIHUA%E2%80%90249W+24V+power+supply&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XLH+LIHUA%E2%80%90249W.TRS0&_nkw=LH+LIHUA%E2%80%90249W&_sacat=0
+6.0	24V Power Supply (PSU)	24V	1.0	20.99	20.99	20.99	https://smile.amazon.com/96V-240V-Converter-Adapter-S-360W-24-Lighting/dp/B01HTDUMQM/ref=sr_1_fkmr0_2?ie=UTF8&qid=1494712220&sr=8-2-fkmr0&keywords=Switching+Power+Supply+model+LIHUA+360W+12V+30A	http://www.ebay.com/sch/i.html?_odkw=LH+LIHUA%E2%80%90249W+24V+power+supply&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XLH+LIHUA%E2%80%90249W.TRS0&_nkw=LH+LIHUA%E2%80%90249W&_sacat=0
+22 & 23	Gear Motor 15 rpm	Only 1 necessary for extruder. Second for spool winder. Find lower-cost motors?	1.0	14.0	14	14.0	https://smile.amazon.com/Akozon-Electric-Reduction-15-200RPM-Diameter/dp/B07FQHQKGP/	https://www.phidgets.com/?tier=3&catid=19&pcid=16&prodid=1149	http://www.phidgets.com/products.php?product_id=3274_1
+22 & 23	Gear Motor 15 rpm	Only 1 necessary for extruder. Second for spool winder. Find lower-cost motors?	1.0	14.0	14	14.0	https://smile.amazon.com/Akozon-Electric-Reduction-15-200RPM-Diameter/dp/B07FQHQKGP/	https://www.phidgets.com/?tier=3&catid=19&pcid=16&prodid=1149	http://www.phidgets.com/products.php?product_id=3274_1
+4.0	Solid State Relay (SSR)	120V, 25A	1.0	13.29	13.29	13.29	https://smile.amazon.com/uxcell-Solid-State-SSR-25-24-380V/dp/B0087ZTN08/ref=pd_bxgy_328_2/140-0508820-0155236?_encoding=UTF8&pd_rd_i=B0087ZTN08&pd_rd_r=c4de500a-ed6c-4925-ad0a-f74d941fb7ca&pd_rd_w=CRKeT&pd_rd_wg=LRMQM&pf_rd_p=09627863-9889-4290-b90a-5e9f86682449&pf_rd_r=VZM0BX0YA67XVKNKK59B&psc=1&refRID=VZM0BX0YA67XVKNKK59B	http://www.ebay.com/sch/i.html?_odkw=MYPIN+TA4&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.TRS0&_nkw=FOTEK+SSR%E2%80%9025&_sacat=0	https://www.omega.com/en-us/control-and-monitoring-devices/relays/solid-state-relays/ssrl240-660/p/SSRL240DC25?gclsrc=aw.ds&&kclid=_kenshoo_clickid_&gclid=EAIaIQobChMIrs7uh7Wm5QIVk7fsCh2oeQj8EAQYASABEgIh2PD_BwE
+4.0	Solid State Relay (SSR)	120V, 25A	1.0	13.29	13.29	13.29	https://smile.amazon.com/uxcell-Solid-State-SSR-25-24-380V/dp/B0087ZTN08/ref=pd_bxgy_328_2/140-0508820-0155236?_encoding=UTF8&pd_rd_i=B0087ZTN08&pd_rd_r=c4de500a-ed6c-4925-ad0a-f74d941fb7ca&pd_rd_w=CRKeT&pd_rd_wg=LRMQM&pf_rd_p=09627863-9889-4290-b90a-5e9f86682449&pf_rd_r=VZM0BX0YA67XVKNKK59B&psc=1&refRID=VZM0BX0YA67XVKNKK59B	http://www.ebay.com/sch/i.html?_odkw=MYPIN+TA4&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.TRS0&_nkw=FOTEK+SSR%E2%80%9025&_sacat=0	https://www.omega.com/en-us/control-and-monitoring-devices/relays/solid-state-relays/ssrl240-660/p/SSRL240DC25?gclsrc=aw.ds&&kclid=_kenshoo_clickid_&gclid=EAIaIQobChMIrs7uh7Wm5QIVk7fsCh2oeQj8EAQYASABEgIh2PD_BwE
+19.0	Auger Bit	5/8"x17" or 9/16"x17"	1.0	13.1	13.1	13.1	https://www.toolstoday.com/v-8193-605-530.html	https://www.zoro.com/dewalt-ship-auger-bit-dia-58-shank-hex-dw1681/i/G7636596/?gclid=Cj0KEQjwi7vIBRDpo9W8y7Ct6ZcBEiQA1CwV2IWktc2m3zHK3K1pdpF-S3EJstLzcqzfuDvtZOl7YIEaAlCq8P8HAQ
+19.0	Auger Bit	5/8"x17" or 9/16"x17"	1.0	13.1	13.1	13.1	https://www.toolstoday.com/v-8193-605-530.html	https://www.zoro.com/dewalt-ship-auger-bit-dia-58-shank-hex-dw1681/i/G7636596/?gclid=Cj0KEQjwi7vIBRDpo9W8y7Ct6ZcBEiQA1CwV2IWktc2m3zHK3K1pdpF-S3EJstLzcqzfuDvtZOl7YIEaAlCq8P8HAQ
+52.0	Electrical Tape		1.0	12.0	12	12.0	https://smile.amazon.com/TradeGear-Electrical-Tape-Black%20-Matte/dp/B07XRVXDH4/	https://smile.amazon.com/Industrial-Grade-Electrical-Tape-60/dp/B01M2VL78G/ref=sr_1_9?s=industrial&ie=UTF8&qid=1494893304&sr=1-9&keywords=electrical%2Btape&th=1
+52.0	Electrical Tape		1.0	12.0	12	12.0	https://smile.amazon.com/TradeGear-Electrical-Tape-Black%20-Matte/dp/B07XRVXDH4/	https://smile.amazon.com/Industrial-Grade-Electrical-Tape-60/dp/B01M2VL78G/ref=sr_1_9?s=industrial&ie=UTF8&qid=1494893304&sr=1-9&keywords=electrical%2Btape&th=1
+18.0	Phenolic Insulator Block	2x2x3/8"	1.0	11.97	11.97	11.97	https://smile.amazon.com/dp/B0013HJAXM/ref=biss_dp_t_asn	https://www.mcmaster.com/#phenolic-sheets/=18ug064
+18.0	Phenolic Insulator Block	2x2x3/8"	1.0	11.97	11.97	11.97	https://smile.amazon.com/dp/B0013HJAXM/ref=biss_dp_t_asn	https://www.mcmaster.com/#phenolic-sheets/=18ug064
+31.0	Thermocouple	Type K	1.0	9.99	9.99	9.99	https://smile.amazon.com/PerfectPrime-TL1004-HeadProbe-Thermocouple-Temperature/dp/B0142RXG84	http://www.ebay.com/itm/K-Type-Thermocouple-Wire-Digital-Thermometer-Temperature-Sensor-Probe-TC-1-1p-/310382864123
+31.0	Thermocouple	Type K	1.0	9.99	9.99	9.99	https://smile.amazon.com/PerfectPrime-TL1004-HeadProbe-Thermocouple-Temperature/dp/B0142RXG84	http://www.ebay.com/itm/K-Type-Thermocouple-Wire-Digital-Thermometer-Temperature-Sensor-Probe-TC-1-1p-/310382864123
+20.0	Extruder Case	ABS. 3+ perimeters. 60%+ infill. Cost calculated at 100% with supports everywhere.	1.0	9.89	9.89	9.89	Printed.
+20.0	Extruder Case	ABS. 3+ perimeters. 60%+ infill. Cost calculated at 100% with supports everywhere.	1.0	9.89	9.89	9.89	Printed.
+52.0	Kapton Tape		1.0	8.55	8.55	8.55	https://smile.amazon.com/Mil-Kapton-Tape-Polyimide-Yds/dp/B006ZFQNT6
+52.0	Kapton Tape		1.0	8.55	8.55	8.55	https://smile.amazon.com/Mil-Kapton-Tape-Polyimide-Yds/dp/B006ZFQNT6
+52.0	ABS Solvent Cement		1.0	8.35	8.35	8.35	https://smile.amazon.com/Oatey-30889-Medium-Solvent-8-Ounce/dp/B000V4HA4E
+52.0	ABS Solvent Cement		1.0	8.35	8.35	8.35	https://smile.amazon.com/Oatey-30889-Medium-Solvent-8-Ounce/dp/B000V4HA4E
+3.0	Voltage Regulator (VRM)	24V	1.0	6.95	6.95	6.95	http://www.mpja.com/Voltage-Regulator-Module-Adj-AC_DC-Input/productinfo/32048+PS
+3.0	Voltage Regulator (VRM)	24V	1.0	6.95	6.95	6.95	http://www.mpja.com/Voltage-Regulator-Module-Adj-AC_DC-Input/productinfo/32048+PS
+17.0	Flange Black Iron	1/2" ID	1.0	5.74	5.74	5.74	https://smile.amazon.com/LDR-310-F-12-Flange-2-Inch/dp/B000FPASJ8	https://www.garvinindustries.com/fittings/rigid-conduit-fittings/floor-ceiling-flanges/ff50?gclid=EAIaIQobChMI_bTVjJGn5QIVDcRkCh0Zxg8JEAQYAiABEgI9a_D_BwE
+17.0	Flange Black Iron	1/2". Shipping is about $12.	1.0	5.74	5.74	5.74	https://smile.amazon.com/LDR-310-F-12-Flange-2-Inch/dp/B000FPASJ8	https://www.garvinindustries.com/fittings/rigid-conduit-fittings/floor-ceiling-flanges/ff50?gclid=EAIaIQobChMI_bTVjJGn5QIVDcRkCh0Zxg8JEAQYAiABEgI9a_D_BwE
+10.0	Power Cord	3 Prong 120V	1.0	4.41	4.41	4.41	https://smile.amazon.com/C2G-29925-Universal-Power-Cord/dp/B0017RAJFG/	https://www.ebay.com/sch/i.html?_sop=12&_sacat=182097&_nkw=power%20cord%203%20prong&_dcat=182097&Cable%2520Length=5%252D9ft%252E	https://smile.amazon.com/GearIT-5-Pack-Extension-Indoor-Outdoor/dp/B01MRA2147/ref=sr_1_cc_3?s=aps&ie=UTF8&qid=1501215152&sr=1-3-catcorr&keywords=power+cord+3+prong+5ft+pack	https://smile.amazon.com/Remington-Industries-22UL1007SLDBLA-Hook-Up-Diameter/dp/B010T5Y6PU/ref=sr_1_7?ie=UTF8&qid=1506417385&sr=8-7&keywords=hook-up+wire
+10.0	Power Cord	3 Prong 120V	1.0	4.41	4.41	4.41	https://smile.amazon.com/C2G-29925-Universal-Power-Cord/dp/B0017RAJFG/	https://www.ebay.com/sch/i.html?_sop=12&_sacat=182097&_nkw=power%20cord%203%20prong&_dcat=182097&Cable%2520Length=5%252D9ft%252E	https://smile.amazon.com/GearIT-5-Pack-Extension-Indoor-Outdoor/dp/B01MRA2147/ref=sr_1_cc_3?s=aps&ie=UTF8&qid=1501215152&sr=1-3-catcorr&keywords=power+cord+3+prong+5ft+pack	https://smile.amazon.com/Remington-Industries-22UL1007SLDBLA-Hook-Up-Diameter/dp/B010T5Y6PU/ref=sr_1_7?ie=UTF8&qid=1506417385&sr=8-7&keywords=hook-up+wire
+46.0	Shipping tube	3" ID x12". Possibly easier to print a long version of #45.	1.0	4.0	4	4.0
+46.0	Shipping tube	3" ID x12". Possibly easier to print a long version of #45.	1.0	4.0	4	4.0
+27.0	Thrust Bearing 1/2"	1/2"	1.0	3.72	3.72	3.72	https://www.mcmaster.com/#2796t13/=17l0kh4	https://www.fastenal.com/products/details/11103112
+27.0	Thrust Bearing 1/2"	1/2"	1.0	3.72	3.72	3.72	https://www.mcmaster.com/#2796t13/=17l0kh4	https://www.fastenal.com/products/details/11103112
+32.0	Case Top Right Top	All printed parts below are PLA or ABS, 30%+, 3+ perimeters	1.0	2.62	2.62	2.62	Printed.
+32.0	Case Top Right Top	All printed parts below are PLA or ABS, 30%+, 3+ perimeters	1.0	2.62	2.62	2.62	Printed.
+11.0	Brass Plug	1/2" NPT	1.0	2.6	2.6	2.6	https://www.fastenal.com/products/details/68615?term=brass+plug+1%2F2%22+NPT&r=~%7Ccategoryl1:%22603388%20Hydraulics%209and%20Pneumatics%22%7C~%20~%7Ccategoryl2:%22611532%20Fittings%22%7C~%20~%7Ccategoryl3:%22603389%20Tube%20Fittings%22%7C~%20~%7Ccategoryl4:%22603417%20Plugs%22%7C~	https://smile.amazon.com/Anderson-Metals-56121-Brass-Fitting/dp/B000BOCA5S/ref=sr_1_2?ie=UTF8&qid=1501907575&sr=8-2&keywords=brass+plug+1%2F2+in+NPT
+11.0	Brass Plug	1/2" NPT	1.0	2.6	2.6	2.6	https://www.fastenal.com/products/details/68615?term=brass+plug+1%2F2%22+NPT&r=~%7Ccategoryl1:%22603388%20Hydraulics%209and%20Pneumatics%22%7C~%20~%7Ccategoryl2:%22611532%20Fittings%22%7C~%20~%7Ccategoryl3:%22603389%20Tube%20Fittings%22%7C~%20~%7Ccategoryl4:%22603417%20Plugs%22%7C~	https://smile.amazon.com/Anderson-Metals-56121-Brass-Fitting/dp/B000BOCA5S/ref=sr_1_2?ie=UTF8&qid=1501907575&sr=8-2&keywords=brass+plug+1%2F2+in+NPT
+13.0	Coupler black iron	1/2"	1.0	2.5	2.5	2.5	https://www.mcmaster.com/#4513k63/=17ihm2l	https://smile.amazon.com/Anvil-8700133104-Malleable-Fitting-Coupling/dp/B0058DI02O/ref=sr_1_7?s=industrial&ie=UTF8&qid=1501907837&sr=1-7&keywords=black%2Biron%2Bfemale%2B1%2F2%2Bin%2BNPT&th=1	https://smile.amazon.com/Anvil-8700158051-Fitting-Coupling-Female/dp/B0058DQQ1Q/ref=sr_1_18?s=industrial&ie=UTF8&qid=1501907837&sr=1-18&keywords=black%2Biron%2Bfemale%2B1%2F2%2Bin%2BNPT&th=1
+13.0	Coupler black iron	1/2"	1.0	2.5	2.5	2.5	https://www.mcmaster.com/#4513k63/=17ihm2l	https://smile.amazon.com/Anvil-8700133104-Malleable-Fitting-Coupling/dp/B0058DI02O/ref=sr_1_7?s=industrial&ie=UTF8&qid=1501907837&sr=1-7&keywords=black%2Biron%2Bfemale%2B1%2F2%2Bin%2BNPT&th=1	https://smile.amazon.com/Anvil-8700158051-Fitting-Coupling-Female/dp/B0058DQQ1Q/ref=sr_1_18?s=industrial&ie=UTF8&qid=1501907837&sr=1-18&keywords=black%2Biron%2Bfemale%2B1%2F2%2Bin%2BNPT&th=1
+34.0	Case Top Right Bottom	Mislabeled as part 24.	1.0	2.32	2.32	2.32	Printed.
+34.0	Case Top Right Bottom	Mislabeled as part 24.	1.0	2.32	2.32	2.32	Printed.
+35.0	Case Top Left Bottom		1.0	2.27	2.27	2.27	Printed.
+35.0	Case Top Left Bottom		1.0	2.27	2.27	2.27	Printed.
+33.0	Case Top Left Top		1.0	2.16	2.16	2.16	Printed.
+33.0	Case Top Left Top		1.0	2.16	2.16	2.16	Printed.
+49.0	Hopper Funnel		1.0	2.12	2.12	2.12	Printed.
+49.0	Hopper Funnel		1.0	2.12	2.12	2.12	Printed.
+14.0	Nipple Black Iron	4 1/2"	1.0	2.09	2.09	2.09	https://www.mcmaster.com/#44615k144/=17ihtmj	https://smile.amazon.com/Anvil-8700138707-Fitting-Nipple-Length/dp/B0058DIJX4/ref=sr_1_1?ie=UTF8&qid=1501907772&sr=8-1&keywords=black+iron+nipple+1%2F2+in+NPT+4.5+in
+14.0	Nipple Black Iron	4 1/2"	1.0	2.09	2.09	2.09	https://www.mcmaster.com/#44615k144/=17ihtmj	https://smile.amazon.com/Anvil-8700138707-Fitting-Nipple-Length/dp/B0058DIJX4/ref=sr_1_1?ie=UTF8&qid=1501907772&sr=8-1&keywords=black+iron+nipple+1%2F2+in+NPT+4.5+in
+7.0	Fan 12 or 24V	40mm	1.0	1.75	1.75	7.98	https://smile.amazon.com/WINSINN-Brushless-40x40x10mm-Extruder-Makerbot/dp/B0757RPCN9/ref=sr_1_7?keywords=fan+24v+40mm&qid=1571423826&sr=8-7	http://www.ebay.com/sch/i.html?_odkw=40mm+fan+12V+delta&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR2.TRC1.A0.H0.X40mm+fan+12V.TRS0&_nkw=40mm+fan+12V&_sacat=0	https://smile.amazon.com/s/ref=sr_st_price-asc-rank?keywords=fan+24v+40mm&fst=p90x%3A1&rh=i%3Aaps%2Ck%3Afan+24v+40mm&qid=1501217990&sort=price-asc-rank	https://www.monoprice.com/product?c_id=102&cp_id=10228&cs_id=1022801&p_id=5279&seq=1&format=2
+7.0	Fan 12 or 24V	40mm	1.0	1.75	1.75	7.98	https://smile.amazon.com/WINSINN-Brushless-40x40x10mm-Extruder-Makerbot/dp/B0757RPCN9/ref=sr_1_7?keywords=fan+24v+40mm&qid=1571423826&sr=8-7	http://www.ebay.com/sch/i.html?_odkw=40mm+fan+12V+delta&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR2.TRC1.A0.H0.X40mm+fan+12V.TRS0&_nkw=40mm+fan+12V&_sacat=0	https://smile.amazon.com/s/ref=sr_st_price-asc-rank?keywords=fan+24v+40mm&fst=p90x%3A1&rh=i%3Aaps%2Ck%3Afan+24v+40mm&qid=1501217990&sort=price-asc-rank	https://www.monoprice.com/product?c_id=102&cp_id=10228&cs_id=1022801&p_id=5279&seq=1&format=2
+38 & 39	Case side with bracket hole	See above.	4.0	1.56	6.24	6.24	Printed.
+38 & 39	Case side with bracket hole	See above.	4.0	1.56	6.24	6.24	Printed.
+44.0	Vertical hopper B		1.0	1.48	1.48	1.48	Printed.
+44.0	Vertical hopper B		1.0	1.48	1.48	1.48	Printed.
+48.0	Horizontal hopper transition	See 45.	1.0	1.45	1.45	1.45	Printed.
+48.0	Horizontal hopper transition	See 45.	1.0	1.45	1.45	1.45	Printed.
+1.0	Switches	1/2" 120V	3.0	1.384	4.2	6.92	https://smile.amazon.com/X-Dr-Indicator-Terminals-Rocker-47f76129-a222-11e9-8d7c-4cedfbbbda4e/dp/B07WG1HDYN/	https://smile.amazon.com/250V-125V-Rocker-Switch-KCD3/dp/B07B7RGLM3
+1.0	Switches	1/2" 120V	3.0	1.384	4.2	6.92	https://smile.amazon.com/X-Dr-Indicator-Terminals-Rocker-47f76129-a222-11e9-8d7c-4cedfbbbda4e/dp/B07WG1HDYN/	https://smile.amazon.com/250V-125V-Rocker-Switch-KCD3/dp/B07B7RGLM3
+16.0	Phenolic Washers M4	1/8"	4.0	1.125	4.5	11.25	https://www.mcmaster.com/#91225a112/=17j3xik
+16.0	Phenolic Washers M4	1/8"	4.0	1.125	4.5	11.25	https://www.mcmaster.com/#91225a112/=17j3xik
+52.0	5/8" ID Bronze Bushing		1.0	1.01	1.01	1.01	https://www.mcmaster.com/#2868t15/=17lqaky	https://www.grainger.com/product/DAYTON-Bronze-SAE-841-Sleeve-Bearing-3FJN8?s_pp=false&picUrl=//static.grainger.com/rp/s/is/image/Grainger/3FJF5_AS01?$smthumb$
+52.0	5/8" ID Bronze Bushing		1.0	1.01	1.01	1.01	https://www.mcmaster.com/#2868t15/=17lqaky	https://www.grainger.com/product/DAYTON-Bronze-SAE-841-Sleeve-Bearing-3FJN8?s_pp=false&picUrl=//static.grainger.com/rp/s/is/image/Grainger/3FJF5_AS01?$smthumb$
+21.0	Coupler motor to auger	PLA or ABS. 30%+ infill.	1.0	0.82	0.82	0.82	Printed.
+21.0	Coupler motor to auger	PLA or ABS. 30%+ infill.	1.0	0.82	0.82	0.82	Printed.
+41.0	Fan Bracket		1.0	0.65	0.65	0.65	Printed.
+41.0	Fan Bracket		1.0	0.65	0.65	0.65	Printed.
+36 & 37	Case side with hole small	Might as well use this for all 4 sides. No real need to print 3 without holes.	4.0	0.64	2.56	2.56	Printed.
+36 & 37	Case side with hole small	Might as well use this for all 4 sides. No real need to print 3 without holes.	4.0	0.64	2.56	2.56	Printed.
+40.0	Case Bottoms		4.0	0.61	2.44	2.44	Printed.
+40.0	Case Bottoms		4.0	0.61	2.44	2.44	Printed.
+52.0	Wire	22ga. 6 feet needed.	1.0	0.6	0.6	9.99	https://smile.amazon.com/ELECTRONIX-EXPRESS-Solid-Hook-Wire/dp/B00DRGAQ0I/ref=sr_1_6?crid=8I6D0Q1G0L17&keywords=solid+22+gauge+wire&qid=1571424955&s=hi&sprefix=solid+22+g%2Ctools%2C235&sr=1-6	https://smile.amazon.com/s/ref=sr_nr_n_0?fst=p90x%3A1%2Cas%3Aoff&rh=n%3A228013%2Cn%3A495266%2Cn%3A495310%2Ck%3Aelectrical+wire+22+ga&keywords=electrical+wire+22+ga&ie=UTF8&qid=1494962477&rnid=468240	https://smile.amazon.com/NTE-Electronics-WHS22-00-100-Solid-Length/dp/B008CFELUK/ref=sr_1_fkmr0_4?s=hi&ie=UTF8&qid=1501900288&sr=8-4-fkmr0&keywords=copper+electrical+wire+22+ga+100+ft
+52.0	Wire	22ga. 6 feet needed.	1.0	0.6	0.6	9.99	https://smile.amazon.com/ELECTRONIX-EXPRESS-Solid-Hook-Wire/dp/B00DRGAQ0I/ref=sr_1_6?crid=8I6D0Q1G0L17&keywords=solid+22+gauge+wire&qid=1571424955&s=hi&sprefix=solid+22+g%2Ctools%2C235&sr=1-6	https://smile.amazon.com/s/ref=sr_nr_n_0?fst=p90x%3A1%2Cas%3Aoff&rh=n%3A228013%2Cn%3A495266%2Cn%3A495310%2Ck%3Aelectrical+wire+22+ga&keywords=electrical+wire+22+ga&ie=UTF8&qid=1494962477&rnid=468240	https://smile.amazon.com/NTE-Electronics-WHS22-00-100-Solid-Length/dp/B008CFELUK/ref=sr_1_fkmr0_4?s=hi&ie=UTF8&qid=1501900288&sr=8-4-fkmr0&keywords=copper+electrical+wire+22+ga+100+ft
+45.0	Vertical hopper C	Could be lengthened to 10" to provide increased hopper capacity with fewer components. Might need to be flared or have break-off raft for print stability.	1.0	0.51	0.51	0.51	Printed.
+45.0	Vertical hopper C	Could be lengthened to 10" to provide increased hopper capacity with fewer components. Might need to be flared or have break-off fins for print stability.	1.0	0.51	0.51	0.51	Printed.
+26.0	Washers 1/2"	1/2"	5.0	0.38	1.9	9.48	https://www.mcmaster.com/#90107A033	https://smile.amazon.com/Stainless-Outside-Diameter-Bolt-Dropper/dp/B06X9ZM149/ref=sr_1_1?ie=UTF8&qid=1501908373&sr=8-1&keywords=washers+1%2F2%22
+26.0	Washers 1/2"	1/2"	5.0	0.38	1.9	9.48	https://www.mcmaster.com/#90107A033	https://smile.amazon.com/Stainless-Outside-Diameter-Bolt-Dropper/dp/B06X9ZM149/ref=sr_1_1?ie=UTF8&qid=1501908373&sr=8-1&keywords=washers+1%2F2%22
+15.0	M4 Nuts		4.0	0.375	1.5	1.5	https://www.fastenal.com/products/details/40148?term=M4+Nuts&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600072%20Nuts%22%7C~%20~%7Ccategoryl3:%22608621%20Hex%20Nuts%22%7C~%20~%7Csattr02:%5ESteel$%7C~
+15.0	M4 Nuts		4.0	0.375	1.5	1.5	https://www.fastenal.com/products/details/40148?term=M4+Nuts&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600072%20Nuts%22%7C~%20~%7Ccategoryl3:%22608621%20Hex%20Nuts%22%7C~%20~%7Csattr02:%5ESteel$%7C~
+43.0	Vertical hopper A		1.0	0.37	0.37	0.37	Printed.
+43.0	Vertical hopper A		1.0	0.37	0.37	0.37	Printed.
+50.0	Template for Wood Block	Can be 1-2 layers. Just for marking holes.	1.0	0.35	0.35	0.35	Printed.
+50.0	Template for Wood Block	Can be just a few layers. Just for marking holes.	1.0	0.35	0.35	0.35	Printed.
+8.0	Knob for VRM	PLA or ABS. Infill 30%+	6.0	0.33	1.98	2.0	Printed.
+8.0	Knob for VRM	PLA or ABS. Infill 30%+	6.0	0.33	1.98	2.0	Printed.
+51.0	Template for Flange	Can be 1-2 layers. Just for marking holes.	1.0	0.26	0.26	0.26	Printed.
+51.0	Template for Flange	See above.	1.0	0.26	0.26	0.26	Printed.
+28.0	M5 Bolts	16mm	4.0	0.1964	0.79	4.91	https://www.mcmaster.com/#95263a374/=19jsbf3	https://www.fastenal.com/products/details/1139546?term=socket+head+cap+screw+m5+x+16mm
+28.0	M5 Bolts	16mm	4.0	0.1964	0.79	4.91	https://www.mcmaster.com/#95263a374/=19jsbf3	https://www.fastenal.com/products/details/1139546?term=socket+head+cap+screw+m5+x+16mm
+25.0	M4 40mm SHCS bolts	40mm	4.0	0.151	0.61	0.61	https://www.fastenal.com/products/details/ZS2530040ZP0000	https://www.mcmaster.com/#92290a184/=19jsae8
+25.0	M4 40mm SHCS bolts	40mm	4.0	0.151	0.61	0.61	https://www.fastenal.com/products/details/ZS2530040ZP0000	https://www.mcmaster.com/#92290a184/=19jsae8
+42.0	Brass Plastic Heat Inserts	3mm	4.0	0.1496	0.6	14.96	https://www.mcmaster.com/#94180A351
+42.0	Brass Plastic Heat Inserts	3mm	4.0	0.1496	0.6	14.96	https://www.mcmaster.com/#94180A351
+5.0	Screws	#2 x 1/2"	2.0	0.1	0.2	0.2	https://www.fastenal.com/products/details/0142836?r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600051%20Screws%22%7C~%20~%7Ccategoryl3:%22600068%20Thread%20Rolling%20Screws%22%7C~%20~%7Csattr05:%5E%229pound2%20-%2028%22$%7C~%20~%7Csattr10:%5E1/2%22$%7C~	https://www.mcmaster.com/#92114a081/=19jsygl
+5.0	Screws	#2 x 1/2"	2.0	0.1	0.2	0.2	https://www.fastenal.com/products/details/0142836?r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600051%20Screws%22%7C~%20~%7Ccategoryl3:%22600068%20Thread%20Rolling%20Screws%22%7C~%20~%7Csattr05:%5E%229pound2%20-%2028%22$%7C~%20~%7Csattr10:%5E1/2%22$%7C~	https://www.mcmaster.com/#92114a081/=19jsygl
+9.0	M4x12mm Bolts	12mm SHCS	8.0	0.0906	0.73	4.53	https://www.mcmaster.com/#91274a118/=19jsz0z	https://www.fastenal.com/products/details/1139525
+9.0	M4x12mm Bolts	12mm SHCS	8.0	0.0906	0.73	4.53	https://www.mcmaster.com/#91274a118/=19jsz0z	https://www.fastenal.com/products/details/1139525
+52.0	Wire Connectors	22ga	10.0	0.0669	0.67	6.69	https://smile.amazon.com/gp/product/B01823DKVM/
+52.0	Wire Connectors	22ga	10.0	0.0669	0.67	6.69	https://smile.amazon.com/gp/product/B01823DKVM/
+47.0	Screws	#2x3/4"	6.0	0.0465	0.28	4.65	https://www.mcmaster.com/#92470a103/=19jscvv
+47.0	Screws	#2x3/4"	6.0	0.0465	0.28	4.65	https://www.mcmaster.com/#92470a103/=19jscvv
+29.0	M5 Washers		4.0	0.0229	0.1	0.1	https://www.fastenal.com/products/details/40219?term=M5+Washers&sortby=wholesaleprice&sortdir=ascending&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~	https://www.mcmaster.com/#93475a240/=19jsbv0
+29.0	M5 Washers		4.0	0.0229	0.1	0.1	https://www.fastenal.com/products/details/40219?term=M5+Washers&sortby=wholesaleprice&sortdir=ascending&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~	https://www.mcmaster.com/#93475a240/=19jsbv0
+24.0	M4 Washers		8.0	0.0186	0.15	1.86	https://www.mcmaster.com/#93475a230/=19js9cr	https://www.fastenal.com/products/details/40353?term=M4+washers&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~
+24.0	M4 Washers		8.0	0.0186	0.15	1.86	https://www.mcmaster.com/#93475a230/=19js9cr	https://www.fastenal.com/products/details/40353?term=M4+washers&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~
+									Fastenal	14.99
+	Xebec's todo:								McMaster-Carr	61.0
+Parts:	Reduce template size. Decrease printed piece assembly, particularly with #43-45 and #46 and 48. Also combine case sides with top and bottom pieces. Improve interlocking parts so that less solvent is necessary. Snap-together pieces ideal for easy disassembly and modularity.
+Add shelf around hopper transition pieces so that tubes slid over top won't be able to slip down.
+Links:	Find backup links. Test all links. Reduce reliance on Amazon.
+	SORTED BY SUPPLIER
+## sheet: Sheet1
+PART #	ITEM DESCRIPTION	SPECIFICATIONS	QTY per Device	PRICE EA 1	PRICE PER PACK	ORDERING LINK 1	2.0	3.0	4.0	5.0	SUPPLIER SHIPPING	2.0	3.0	4.0	5.0	MOQ SUPPLIER	SUPPLIER PRICE	USAGE PRICE	LEAD TIMES	PREFERRED VENDORS	PREFERRED PART #	WEIGHT EACH (lb)	WEIGHT TOTAL	NOTES
+			Total	#REF!
+			Total	#REF!	#REF!
+24.0	Gear Motor 15 rpm		1.0	76.0		http://www.phidgets.com/products.php?product_id=3274_1	https://www.phidgets.com/?tier=3&catid=19&pcid=16&prodid=1149
+3.0	Solid State Relay (SSR)	120V+ 25A	1.0	29.0	29.0	https://www.omega.com/en-us/control-and-monitoring-devices/relays/solid-state-relays/ssrl240-660/p/SSRL240DC25?gclsrc=aw.ds&&kclid=_kenshoo_clickid_&gclid=EAIaIQobChMIrs7uh7Wm5QIVk7fsCh2oeQj8EAQYASABEgIh2PD_BwE	http://www.ebay.com/sch/i.html?_odkw=MYPIN+TA4&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.TRS0&_nkw=FOTEK+SSR%E2%80%9025&_sacat=0	https://smile.amazon.com/GEREE-Temperature-Control-Solid-SSR-25DA/dp/B00RHBU25S/ref=sr_1_5?ie=UTF8&qid=1498930035&sr=8-5&keywords=SSR+25A
+1.0	PID Controller		1.0	28.0	28.0	https://smile.amazon.com/TA4-SNR-Thermocouple-Digital-Temperature-Controller/dp/B0195V53X8/ref=sr_1_1?ie=UTF8&qid=1501214045&sr=8-1&keywords=MYPIN-TA4-SNR+PID	http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313.TR1.TRC0.A0.H0.TRS0&_nkw=MYPIN+TA4&_sacat=0	https://smile.amazon.com/Universal-Programmable-Thermostat-Temperature-Controller/dp/B00X73GX6C/ref=sr_1_3?ie=UTF8&qid=1501214045&sr=8-3&keywords=MYPIN-TA4-SNR+PID
+57.0	Welding Blanket		?	24.89		https://www.amazon.com/PREMIUM-Fiberglass-Retardant-JJ-CARE/dp/B07XSFXG95	https://www.amazon.com/gp/product/B071JR74Z1/ref=ox_sc_act_title_1?smid=A171SP2BBDQHIX&psc=1	http://www.ebay.com/itm/The-Carbon-Fiber-Welding-Blanket-Torch-Shield-Plumbing-Heat-Sink-Fire-3mm-2017-/162413825460
+4.0	24V Power Supply (PSU)	24V	1.0	20.99	20.99	https://smile.amazon.com/96V-240V-Converter-Adapter-S-360W-24-Lighting/dp/B01HTDUMQM/ref=sr_1_fkmr0_2?ie=UTF8&qid=1494712220&sr=8-2-fkmr0&keywords=Switching+Power+Supply+model+LIHUA+360W+12V+30A	http://www.ebay.com/sch/i.html?_odkw=LH+LIHUA%E2%80%90249W+24V+power+supply&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XLH+LIHUA%E2%80%90249W.TRS0&_nkw=LH+LIHUA%E2%80%90249W&_sacat=0
+22.0	Auger Bit	5/8x17"	1.0	19.14		https://www.zoro.com/dewalt-ship-auger-bit-dia-58-shank-hex-dw1681/i/G7636596/?gclid=Cj0KEQjwi7vIBRDpo9W8y7Ct6ZcBEiQA1CwV2IWktc2m3zHK3K1pdpF-S3EJstLzcqzfuDvtZOl7YIEaAlCq8P8HAQ
+17.0	Washers 1/2"	1/2"	5.0	15.99		https://www.mcmaster.com/#90107A033	https://smile.amazon.com/Stainless-Outside-Diameter-Bolt-Dropper/dp/B06X9ZM149/ref=sr_1_1?ie=UTF8&qid=1501908373&sr=8-1&keywords=washers+1%2F2%22
+9.0	Electrical Tape		?	12.0	12.0	https://smile.amazon.com/TradeGear-Electrical-Tape-Black%20-Matte/dp/B07XRVXDH4/	https://smile.amazon.com/Industrial-Grade-Electrical-Tape-60/dp/B01M2VL78G/ref=sr_1_9?s=industrial&ie=UTF8&qid=1494893304&sr=1-9&keywords=electrical%2Btape&th=1
+20.0	Phenolic Washers M4	1/8"	4.0	11.25		https://www.mcmaster.com/#91225a112/=17j3xik
+20 a	Phenolic Insulator Block	2x2x3/8"	1.0	10.81		https://smile.amazon.com/dp/B0013HJAXM/ref=biss_dp_t_asn	https://www.mcmaster.com/#phenolic-sheets/=18ug064
+2.0	Voltage Regulator (VRM)	24V	1.0	6.95	6.95	http://www.mpja.com/Voltage-Regulator-Module-Adj-AC_DC-Input/productinfo/32048+PS
+14.0	Brass Plug	1/2" NPT	1.0	5.5		https://www.fastenal.com/products/details/68615?term=brass+plug+1%2F2%22+NPT&r=~%7Ccategoryl1:%22603388%20Hydraulics%209and%20Pneumatics%22%7C~%20~%7Ccategoryl2:%22611532%20Fittings%22%7C~%20~%7Ccategoryl3:%22603389%20Tube%20Fittings%22%7C~%20~%7Ccategoryl4:%22603417%20Plugs%22%7C~	https://smile.amazon.com/Anderson-Metals-56121-Brass-Fitting/dp/B000BOCA5S/ref=sr_1_2?ie=UTF8&qid=1501907575&sr=8-2&keywords=brass+plug+1%2F2+in+NPT
+6.0	Power Cord	3 Prong 120V	1.0	2.89	2.89	https://smile.amazon.com/C2G-29925-Universal-Power-Cord/dp/B0017RAJFG/	https://www.ebay.com/sch/i.html?_sop=12&_sacat=182097&_nkw=power%20cord%203%20prong&_dcat=182097&Cable%2520Length=5%252D9ft%252E	https://smile.amazon.com/GearIT-5-Pack-Extension-Indoor-Outdoor/dp/B01MRA2147/ref=sr_1_cc_3?s=aps&ie=UTF8&qid=1501215152&sr=1-3-catcorr&keywords=power+cord+3+prong+5ft+pack	https://www.monoprice.com/product?c_id=102&cp_id=10228&cs_id=1022801&p_id=5279&seq=1&format=2
+18.0	Thrust Bearing 1/2"	1/2"	1.0	2.41		https://www.mcmaster.com/#2796t13/=17l0kh4	https://www.fastenal.com/products/details/11103112
+16.0	Nipple Black Iron	4 1/2"	1.0	1.89		https://www.mcmaster.com/#44615k144/=17ihtmj	https://smile.amazon.com/Anvil-8700138707-Fitting-Nipple-Length/dp/B0058DIJX4/ref=sr_1_1?ie=UTF8&qid=1501907772&sr=8-1&keywords=black+iron+nipple+1%2F2+in+NPT+4.5+in
+5.0	Fan 12 or 24V	40mm	1.0	1.75	7.98	https://smile.amazon.com/WINSINN-Brushless-40x40x10mm-Extruder-Makerbot/dp/B0757RPCN9/ref=sr_1_7?keywords=fan+24v+40mm&qid=1571423826&sr=8-7	http://www.ebay.com/sch/i.html?_odkw=40mm+fan+12V+delta&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR2.TRC1.A0.H0.X40mm+fan+12V.TRS0&_nkw=40mm+fan+12V&_sacat=0	https://smile.amazon.com/s/ref=sr_st_price-asc-rank?keywords=fan+24v+40mm&fst=p90x%3A1&rh=i%3Aaps%2Ck%3Afan+24v+40mm&qid=1501217990&sort=price-asc-rank
+15.0	Coupler black iron	1/2"	1.0	1.72		https://www.mcmaster.com/#4513k63/=17ihm2l	https://smile.amazon.com/Anvil-8700133104-Malleable-Fitting-Coupling/dp/B0058DI02O/ref=sr_1_7?s=industrial&ie=UTF8&qid=1501907837&sr=1-7&keywords=black%2Biron%2Bfemale%2B1%2F2%2Bin%2BNPT&th=1	https://smile.amazon.com/Anvil-8700158051-Fitting-Coupling-Female/dp/B0058DQQ1Q/ref=sr_1_18?s=industrial&ie=UTF8&qid=1501907837&sr=1-18&keywords=black%2Biron%2Bfemale%2B1%2F2%2Bin%2BNPT&th=1
+23.0	M4 Nuts		4.0	1.5		https://www.fastenal.com/products/details/40148?term=M4+Nuts&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600072%20Nuts%22%7C~%20~%7Ccategoryl3:%22608621%20Hex%20Nuts%22%7C~%20~%7Csattr02:%5ESteel$%7C~
+13.0	Switches	1/2" 120V	3.0	1.365	8.19	https://smile.amazon.com/250V-125V-Rocker-Switch-KCD3/dp/B07B7RGLM3	http://www.goldmine-elec-products.com/prodinfo.asp?number=G20531B	https://smile.amazon.com/Honbay-Position-Rocker-Switch-Indicator/dp/B06Y4PPBP9/ref=sr_1_9?s=hi&ie=UTF8&qid=1506418070&sr=1-9&keywords=15a+rocker+switch
+21.0	5/8" ID Bronze Bushing		1.0	0.86		https://www.mcmaster.com/#2868t15/=17lqaky	https://www.grainger.com/product/DAYTON-Bronze-SAE-841-Sleeve-Bearing-3FJN8?s_pp=false&picUrl=//static.grainger.com/rp/s/is/image/Grainger/3FJF5_AS01?$smthumb$
+7.0	Wire	22ga	6 ft	0.6	9.99	https://smile.amazon.com/ELECTRONIX-EXPRESS-Solid-Hook-Wire/dp/B00DRGAQ0I/ref=sr_1_6?crid=8I6D0Q1G0L17&keywords=solid+22+gauge+wire&qid=1571424955&s=hi&sprefix=solid+22+g%2Ctools%2C235&sr=1-6	https://smile.amazon.com/s/ref=sr_nr_n_0?fst=p90x%3A1%2Cas%3Aoff&rh=n%3A228013%2Cn%3A495266%2Cn%3A495310%2Ck%3Aelectrical+wire+22+ga&keywords=electrical+wire+22+ga&ie=UTF8&qid=1494962477&rnid=468240	https://smile.amazon.com/NTE-Electronics-WHS22-00-100-Solid-Length/dp/B008CFELUK/ref=sr_1_fkmr0_4?s=hi&ie=UTF8&qid=1501900288&sr=8-4-fkmr0&keywords=copper+electrical+wire+22+ga+100+ft	https://smile.amazon.com/Remington-Industries-22UL1007SLDBLA-Hook-Up-Diameter/dp/B010T5Y6PU/ref=sr_1_7?ie=UTF8&qid=1506417385&sr=8-7&keywords=hook-up+wire
+27.0	M4 SHCS	40mm	4.0	0.22		https://www.fastenal.com/products/details/ZS2530040ZP0000	https://www.mcmaster.com/#92290a184/=19jsae8
+8.0	Wire Connectors	22ga	10.0	0.0669	6.69	https://smile.amazon.com/gp/product/B01823DKVM/
+26.0	M4 Washers		8.0	0.0186		https://www.mcmaster.com/#93475a230/=19js9cr	https://www.fastenal.com/products/details/40353?term=M4+washers&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~
+11.0	Knob for VRM		1.0
+12.0	Fan Bracket		1.0
+25.0	Flange Black Iron	1/2"	1.0			https://www.zoro.com/value-brand-floor-flange-12-in-fnpt-5p599/i/G1596061/?gclid=Cj0KEQjwi7vIBRDpo9W8y7Ct6ZcBEiQA1CwV2IfbLX-pQan7Nfj88HaRnjpJwL2SbNfKUnR7TAjb9lAaAveW8P8HAQ
+28.0	Coupler motor to auger		1.0
+29.0	Extruder Case		1.0
+30.0	Template for Wood Block		1.0
+31.0	M5 Bolts	16mm	4.0			https://www.fastenal.com/products/details/1139546?term=socket+head+cap+screw+m5+x+16mm	https://www.mcmaster.com/#95263a374/=19jsbf3
+32.0	M5 Washers	4.0			https://www.fastenal.com/products/details/40219?term=M5+Washers&sortby=wholesaleprice&sortdir=ascending&r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600089%20Washers%22%7C~%20~%7Ccategoryl3:%22600097%20Flat%20Washers%22%7C~	https://www.mcmaster.com/#93475a240/=19jsbv0
+33.0	Shipping tube	3" ID x12"	1.0			https://www.uline.com/Product/Detail/S-3614/Kraft-Mailing-Tubes/Kraft-Mailing-Tubes-with-End-Caps-3-x-12-060-thick
+34.0	Screws	#2 X 3/4"	6.0			https://www.fastenal.com/products/fasteners/screws/thread-rolling-screws?r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600051%20Screws%22%7C~%20~%7Ccategoryl3:%22600068%20Thread%20Rolling%20Screws%22%7C~%20~%7Csattr05:%5E%229pound2%20-%2028%22$%7C~%20~%7Csattr10:%5E3/4%22$%7C~	https://www.mcmaster.com/#92470a103/=19jscvv
+35.0	ABS Solvent Cement		?			http://www.ebay.com/sch/i.html?_odkw=Thermocouple+Type+K&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XABS+Solvent+Cement+2354+.TRS0&_nkw=ABS+Solvent+Cement+2354+SCIGRIP&_sacat=0
+36.0	Screws	#2 x 1/2"	6.0			https://www.fastenal.com/products/details/0142836?r=~%7Ccategoryl1:%22600000%20Fasteners%22%7C~%20~%7Ccategoryl2:%22600051%20Screws%22%7C~%20~%7Ccategoryl3:%22600068%20Thread%20Rolling%20Screws%22%7C~%20~%7Csattr05:%5E%229pound2%20-%2028%22$%7C~%20~%7Csattr10:%5E1/2%22$%7C~	https://www.mcmaster.com/#92114a081/=19jsygl
+37.0	M4x12mm Bolts	12mm SHCS	8.0			https://www.fastenal.com/products/details/1139525	https://www.mcmaster.com/#91274a118/=19jsz0z
+38.0	M4 Washers		6.0			https://www.fastenal.com/products/details/40353
+40.0	Brass Plastic Heat Inserts	3mm	4.0			https://www.mcmaster.com/#94180A351
+41.0	Case top right top		1.0
+42.0	Case top left top		1.0
+43.0	Case Top Right Bottom		1.0
+44.0	Case Top Left Bottom		1.0
+45.0	case side small		3.0
+46.0	case side with hole small		1.0
+47.0	case side large		3.0
+48.0	case side with brkt hole		1.0
+49.0	Case Bottoms		4.0
+50.0	Vertical hopper A		1.0
+51.0	Vertical hopper B		1.0
+52.0	Vertical hopper C		1.0
+53.0	Horizontal hopper transition
+54.0	Hopper Funnel		1.0
+55.0	Kapton Tape		?			https://smile.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=kapton+tape+1%2F2%22&sprefix=kapton%2Caps%2C187&crid=3MJSSALWP6L43&rh=i%3Aaps%2Ck%3Akapton+tape+1%2F2%22
+56.0	Heat Band	1" 150W	1.0			https://www.zoro.com/tempco-band-heater-1-in-dia-900-deg-f-120v-nhl00102/i/G0301752/
+58.0	Thermocouple	Type K				http://www.ebay.com/itm/K-Type-Thermocouple-Wire-Digital-Thermometer-Temperature-Sensor-Probe-TC-1-1p-/310382864123
+59.0	TTT (this,that, the other) ??	Duct Tape?	?
+abrasion resistant rubber tubing						https://smile.amazon.com/Abrasion-Resistant-Rubber-Tubing-Flexible-Durometer/dp/B008BWOW9Y/ref=sr_1_3?s=industrial&ie=UTF8&qid=1501903950&sr=1-3&keywords=rubber+tubing+1.5+in
+Alternate Parts and Materials
+Box Enclosure & Hopper
+Extruder barrel assembly
+Extruder Electronics
+Fiber glass tape insulation
+Thermal Components

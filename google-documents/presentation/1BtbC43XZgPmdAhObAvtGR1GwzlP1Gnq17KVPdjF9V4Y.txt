@@ -1,0 +1,137 @@
+Title: Dev Team - Nov 7, 2017
+Source: https://docs.google.com/presentation/d/1BtbC43XZgPmdAhObAvtGR1GwzlP1Gnq17KVPdjF9V4Y
+Linked from: https://wiki.opensourceecology.org/wiki/November_2017
+
+OSE Dev Team Meeting Agenda
+Tue Nov 7, 2017
+1 PM CST USA time
+
+
+Intro
+Join OSE Developer Slack channel. (temporary until we have osedev.org chat working)
+Product Demos
+Tractor Pictures
+Saudi Build - D3D 
+OSEDev Workbench (preview)
+Chile D3D?
+ROSE Tractor
+Topics
+Shopaid (researching)
+Task Allocation
+Note taker
+Meeting Working Doc
+Burndown Master
+
+Marcin has a bunch more pictures of microTrac to upload
+D3d in saudi arabia! (pg4)
+Roberto has a printer, it arrived!
+Sounds like concerted effort for 3D printer production
+Chat working in FreeCAD 16 & 17, OSEDev wb chat working in primitive form, but not used currently
+Can have chat without FreeCAD as well, as chat is implemented with websockets
+Simplify parts out into smaller parts or assemblies to facilitate easier work (as part/assemfiles get huge quickly)
+Product Lifecycle Management is coming (
+ShopAid would be for documenting work, then eventually assisting with other tasks
+OSEdit (not implemented) is one potential tool for remote documentation
+Faster internet is future bottleneck to the real time collaboration
+ShopAid+Internet for next workshop
+Tractor documentation
+Almost working on remote tractor control (need different relays)
+Remote collaboration for ROS tractor → could lead to a remote CSA?
+(SEE ROLE DIVISION PAGE AND PIC OUT TASKS TO WORK ON IF YOU ARE FREE)
+LifeTrac Cab construction, 
+Notes
+
+Role Division
+Lex
+Stephen
+Oliver
+PVC frame D3D
+Josh
+D3D WB
+MicroTrac Documentation
+Saudi Arabia D3d
+Chile D3D 8” - Prusa Extruder
+Ahmed
+Roberto
+Marcin
+12” Bed D3
+CNC Torch Table
+MicroTrac GPS
+Matt
+Abe
+MicroTrac CAD Cleanup
+LifeTrac
+Trencher
+Shopaid
+osedev.org
+OSEDev WB
+German
+Australia D3D
+CNC Circuit Mill
+Shane
+Lyman Extruder
+Tech for Trace PET Extruder
+Michel
+WebGL
+Jitsi Video Bridge
+Michael
+OSELinux
+Christian
+Robert
+Welder
+
+D3D - Saudi Arabia
+
+Wiki / GitHub
+Working:
+Client <-> Server Communication
+Crude chat functionality.
+Next:
+Finalize chat functionality.
+Start on PLM!!!
+OSEDev Workbench
+
+Wiki
+Start with something that can’t fail:
+Non-robotic (dumb) video record stations. 
+Raspberry pi
+platform
+Iterate:
++robot arm
++wheels
++robotic welding
++etc
+Parallel work:
+More people can relate to and find it interesting to work on a Homeaid. Therefore, it makes sense to work in parallel on the Shopaid for manufacturing and on the Homeaid. Many things will be the same:
+Raspberry pi / more powerful cpu
+Moving around
+Using robot arm
+Recognizing people / safety
+ShopAid
+Stage 1:
+Video/Instructionals Recording Station
+
+MicroTrac: real build vs. CAD
+Bucket
+Quick attach sticking out
+Manually torched and ground sprocket, but center distance on shaft is diff
+Motor mount plate
+Tensioner
+Bucket hook for hoisting
+Big change moving loader arm supports into the center of the trac
+3.5 in mounting point for both hydraulic cylinder mounting to loader arms
+Loader arm cyl mounting point has 2x2in tub and small pin
+Teeth spacing on tooth bar
+9.5 in width of bobcat quick attach
+Collar in between two loader arm shafts
+Bolt underneath tensioner
+42in wide
+Cylinder lengths?
+Make new doc for CAD update, use this page
+
+
+Task List
+
+What is Kitty Log? It seems like entries with recent dates are referring to past as if it’s the future (eg. entries dated Nov. talk about things that will happen in Sept.)
+
+Questions/Comments

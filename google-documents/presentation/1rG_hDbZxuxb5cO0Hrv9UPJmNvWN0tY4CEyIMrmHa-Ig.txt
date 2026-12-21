@@ -1,0 +1,120 @@
+Title: Dev Team Meeting July 24, 2018
+Source: https://docs.google.com/presentation/d/1rG_hDbZxuxb5cO0Hrv9UPJmNvWN0tY4CEyIMrmHa-Ig
+Linked from: https://wiki.opensourceecology.org/wiki/July_2018; https://wiki.opensourceecology.org/wiki/Precious_Plastic_Shredder
+
+OSE Dev Team Meeting Agenda
+Tue July 24, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - 15 min Intro. Precious Plastic Shredder.
+Takacslog - 5min (Absent at day job)
+Abe - 5 min - PC CAD
+
+Task Allocation
+Note taker - 
+Meeting Maintainer
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+
+Notes
+updated Recyclebot Filament maker workshop
+Trial build in 2 weeks in MI
+Shredder designs
+Testing of Filament maker
+
+
+
+Notes
+
+
+
+Questions
+Questions and Answers
+How to calculate components? (need to find it out)
+PCBs in SolabrBox use Throughholes (VIAs https://en.wikipedia.org/wiki/Via_(electronics). ) That is why we cannot use the circuit mill to make the PCB directly.
+Flamingo for wiring? Some professionals do not do it, Marcin objects: we make instructions for non-professionals.
+
+Continuing D3D
+Full shakedown procedure on FB
+Running at 400% - 8 mm rods.
+No stepper skipping with 500%
+
+Precious Plastic Shredder + OSE
+CAD from 
+Precious
+Plastic
+OSE CAD
+x 18
+
+Build Procedure
+
+Build breaker bar
+[18] ¼”x2” flat, 1” long
+[18] 3/16”x2” flat, 3” long
+
+
+
+
+Build shallow (2” deep) Box around breaker bar
+
+
+
+Add bearings
+
+
+
+
+Add shaft
+Weld on tines
+Put a handle on shaft, test it
+When it works, extend sides up to get a box shape:
+Shaft on Top
+6” 
+
+Recyclebot Build - Parts Ordered from BOM
+
+Dev Narrative
+
+Ruslan
+
+
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+Multiple changes to PCv17.11 need to be manually added to PCv18.01 including engine dimension corrections requiring a larger frame.
+
+16HP Engine CAD on GitHub
+engine module & Frame updated
+simplified attached plumbing into frame
+guidelines on FreeCAD 101 tutorials
+
+
+
+Takacslog - D3D ohio 7/31
+
+Parts have arrived!
+Received a Prusa I3 from a friend. Using it to print any additional parts!
+Hopefully will have I3 and Airwolf 3D up and running soon, and D3D.
+This week will focus more on D3D pvc - I have the screws and parts for the 1” PVC (turned out to be m6 43mm bolts)
+Working on CAD for a pipe magnetic hardpoint - it will grip onto the PVC with bolts through friction and expose a magnetic mounting area NO MORE HOLES DRILLED IN PVC!
+Took D3D to company hackathon - some feedback is to consider metal pipes?
+
+
+Eric
+https://wiki.opensourceecology.org/wiki/KiCAD_to_FreeCAD
+
+Found KiCAD to FreeCAD workbench
+
+Found parts library
+	Place library in the correct location
+
+
+
+KiCAD rendering -> stp file

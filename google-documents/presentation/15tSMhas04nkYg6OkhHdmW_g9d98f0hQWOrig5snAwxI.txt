@@ -1,0 +1,163 @@
+Title: Gasifier Conceptual/Technical Design
+Source: https://docs.google.com/presentation/d/15tSMhas04nkYg6OkhHdmW_g9d98f0hQWOrig5snAwxI
+Linked from: https://wiki.opensourceecology.org/wiki/Gasifier_3D_CAD; https://wiki.opensourceecology.org/wiki/Gasifier_BOM; https://wiki.opensourceecology.org/wiki/Gasifier_Conceptual_Design; https://wiki.opensourceecology.org/wiki/Gasifier_Technical_Design
+
+REQUIREMENTS - PHASE 1
+Fits well on a power cube
+Suggested 8”x36”x36”
+⅛” steel
+Fire brick hearth
+Has Ash Cleanout
+Stackable for higher power simply by putting more gasifiers next to each other.
+Has Exhaust Gas Recirculation
+Filler port has an airtight seal
+Pressure and Temperature Gauge?
+Common, off-shelf parts are used
+No engine modifications done at this stage
+Brazed or welded fittings are used
+Gasifier Conceptual Design
+Development Template
+Blender Guru
+
+Sign up for Gasifier / Biochar workshop
+
+Dimensions
+36”
+36”
+8” thick
+use red 600F silicone
+
+Refractory reaches to mid point of gasifier
+Top refractory is shorter
+screw-on bottom
+gas out
+4” tube cylinder
+2” pipe
+steel flex tubing
+
+tee
+Ball Valve:
+EGR ratio
+
+Butterfly Valve:
+CO Mixture
+
+to exhaust
+
+to intake
+Air-tight ash cleanout
+air intake
+manual choke:
+CO Mixture
+flare
+60W furnace fan
+weld-in flange
+this could be a check valve
+(flapper valve)
+Fan Switch
+pipe embedded in refractory
+
+imbert hourglass hearth
+
+EGR Ratio Valve
+
+Flare Blower
+
+Mixture Butterfly
+
+Removable hearth
+& intake
+
+EGR Tee
+
+Flare Valve
+(this could be a check flapper)
+
+Ash cleanout
+
+Power Cube v15.6 CAD - Gasifier CAD
+for startup, mixture butterfly is closed and fan is blowing
+When gas gets rich (can be lit)
+Mixture Butterfly
+
+
+Cyclone + Filter Combination
+Drive on wood - 6” cyclone works for a 200 hp Dodge engine, with ~50 hp gas power
+Cyclone must be openable
+Filter medium 
+Stock filter - see engine
+For first implementation, use existing Filter on Briggs engine
+gas in
+filter media
+better way to filter the air.  engine wont be destroyed 
+
+Assembly sequence
+Team 1
+Weld up entire gasifier box, short beads at a time to prevent warping
+Assemble pop lid with hinge, make a seal with red silicone
+Assemble ash cleanout, and seal with red silicone
+Assemble hearth (when done by Team 2) into gasifier box, seal with red silicone
+Team 2
+Assemble hearth, seal with red silicone and refractory mortar where necessary
+Assemble cyclone
+Assemble flare & intake assemblies, and engine modifications
+Teams 1 & 2
+Mount gasifier box onto microtrac, weld & bolt mountings
+Install manual choke for mixture control to mixture butterfly
+Assemble EGR pipes and fittings from engine to gasifier box
+Team 3
+Start haitian barrels for char
+Assemble continuous char maker
+Start continuous char maker
+Attend haitian barrels (smother when done, restart new batches, etc)
+Process charcoal, crushing and grading with trommel
+haitian barrels char. continuos  char?
+
+EGR Ratio Valve
+
+Flare Blower
+
+Mixture Butterfly
+
+EGR Tee
+
+Flare Valve
+(this could be a check flapper)
+
+Gasifier Visual BOM
+Cyclone
+2”
+1.5”
+flare
+Could be plastic 2” or metal 1.5”
+
+2”
+1.5”
+1.5”
+1.5” pipe has 1.9” od;
+2” tubing would fit this well; needs clamps
+1.5”
+
+Frame Mounting of Gas Feed - Concept
+see Power Cube geometry 
+gasifier on control panel side
+front of MicroTrac
+Cyclone
+air inlet
+2”
+2”
+Startup:
+Close valve 1 & 3
+1 is needed so we don’t suck air from engine intake
+Open Valve 2, start fan
+Light charcoal
+Run:
+Close 2, open 1, half way open on 3
+Shutoff:
+Immediate: close 1
+Delayed: close light port
+1
+flare
+2
+3
+Plumbing fixed to frame. Flexible metal 2” hose runs to the air intake

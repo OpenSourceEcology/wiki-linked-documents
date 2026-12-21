@@ -1,0 +1,407 @@
+Title: Tractor Construction Set Requirements
+Source: https://docs.google.com/presentation/d/1ZFfS93p7k1gSs0EOtEBtLacNBmv7Zz6BDZh2ynoGAUY
+Linked from: https://wiki.opensourceecology.org/wiki/LifeTrac_Construction_Set; https://wiki.opensourceecology.org/wiki/Marcin_Log_-_June_2015; https://wiki.opensourceecology.org/wiki/MicroTrac_2015_Concept; https://wiki.opensourceecology.org/wiki/MicroTrac_Industry_Standards; https://wiki.opensourceecology.org/wiki/Tractor_Construction_Set_Requirements
+
+Modularity + Scaling Problem Bounding
+Rot
+Power Cube
+Power Cube
+Power Cube
+idler
+drive
+Quick Attach Plate
+interface
+Cab
+Power Cube
+Gear Down
+Gear Down
+dually (multiple parallel), stacked, or lengthened tracks
+Power Cube
+Power Cube
+Power Cube
+Power Cube
+Rot
+Rot
+Scalable Drive
+Scalable Traction
+Scalable Power
+Modular Tubing
+Scalable Control
+Power Cube
+Power Cube
+Scalable Maneouverability
+cog + idler stacking
+Modular Tubing
+Modular Tubing
+Scalable Structure
+Rot
+Gear Down
+Gasifier
+Universal Stationary and Mobile Passive and Rotary Implements
+Imp Platform
+Rotor Platform
+Small Vehicle Platform
+shaft
+Scalable
+Implements
+xyz rotation and pivot
+wall thickness
+
+Table of Contents
+General Requirements
+Modules and Interfaces
+Machines
+Methodology
+Module Requirements
+Track Design
+Stackig and Scaling of Drive
+
+
+Requirements - General
+Builds upon Concepts:
+OSE Specifications
+Global Village Construction Set
+LifeTrac Construction Set
+Universal Rotor Construction Set
+Construction Set concept
+
+Builds Upon Proofs of Concept:
+Structural Power Cube - a Power Cube with a structural frame that allows the Power Cube to be used as a self-contained module
+Modular Wheel Units, which are an instance of the Universal Rotor
+See 3 types of Wheel Mounts
+Structural Modular Tubing - 4”x4” square tubing for structures, either ½” or ¼” wall - and its scalability by using multiples
+Power Cube Scalability. To date, we have used up to three 27 hp Power Cubes, or as little as a single 1 hp Micro Power Cube to drive a 5000 lb tractor
+Scalable Pivot Joints and stock plates (bonding + pivot plates)
+Notes
+
+Module Requirement
+SMEs
+Module Sequencing
+CAD/Technical Design
+Build via XM Workshop
+Concept Requirement
+Calculations
+Rules:
+Criteria Based Design - do not argue the design, but the requirements or criteria
+Product Owner drafts the Module Requirements
+Governance is that of an Open Source Consortium
+Consortium members create a platform for delivering collaboratively-developed, open source designs
+Project Manager runs a team of Project Leaders
+Project Owner collaborates with Project Manager to establish direction and critical path
+Division of labor allows for complete team redundancy in ideal case, but does not stack too many duties on one person in practice
+Draftsperson does not do design work, just renders concept into technical design
+Concept Drawings
+Concept Rationale
+Industry Standards
+Product Ecology
+OSE Spec +
+Library
+Development Process
+Build could be an enterprise build or a product build
+
+Tractor Sequencing Requirement
+MicroTrac
+Gasifier
+Tractor
+Bulldozer
+Backhoe
+Tracks
+Platform
+Rot
+Rot
+Power Cube
+Gasifier
+Small Platform
+d
+1
+
+Platform + Drive Detail - Concept
+top view
+3” diameter shafts
+non driven
+driven
+idler
+60” wide
+36” H
+15” H
+12” H
+universal
+rotor module
+modified universal rotor with 2 shafts
+1
+10” wide tracks
+
+Platform + Drive Concept Evolution
+top view
+non driven
+driven
+idler
+56” wide
+1
+20” H
+20” drive
+12” idler
+5” track hanger
+idlers fixed to frame, bearings at idler wheel
+
+Side View of Track
+non driven
+driven
+idler
+20” diameter
+12” diameter
+12” diameter
+5”
+70” wide
+(summing diameters of the wheels and adding 2” space between them.
+small idler - note that the small idler may be necessary to prevent tracks from falling down on the back of motor and its hoses
+back of motor
+idler
+hose fittings
+
+Track Platform
+weld tube to end for stability of platform. Do same on both ends.
+use elbow
+fittings
+cut platform 8” here and 4” on other end
+3” shaft on drive, all idlers are 2”
+
+Just fix stiff shaft 
+above the platform using a u-clamp throuth platform holes. Eliminates plates. Allows more space for motor. Allows for motor to have fittings point 180 degrees different
+(see next page)
+exports as DAE into FreeCAD- slow + not workable
+
+Track Platform 2
+download Sketchup file
+weld tube to end for stability of platform. Do same on both ends.
+make tensioning happen on the front axle so it’s accessible when Power Cube is in place. This will simplify design from two single  tensioner idlers to one double tensioner idler
+
+1
+Platform Details - Industry Standards
+Minimum track diameter based on size of track cleats: 6 cleats span curved surface
+The chain links are often broad, and made of manganese alloy steel for high strength, hardness, and abrasion resistance
+Roller Chain exists from ¼” to 3” pitch
+Structuree fo chian
+
+12” diameter
+bulldozer chain structure: 
+
+Track Design Rationale
+lateral balance provided by idlers
+drive sprocket drives tracks, does not provide lateral track balance
+1
+Standard continuous track
+2
+DIY continuous track
+Where is the drive?
+3
+Track where track pads are driven directly, not via track chain? Cat D7e
+
+Tracks 101
+Cat D8. 8” pitch.
+NorTrac Bulldozer
+Drive also occurs via pins, not tracks. 
+
+Track Concept
+Drive 12” Diameter, 2” teeth
+pi*D/2=3.14*12”/2=18.8”
+6 curved sections for a dodecagon
+Each dodecagon segment is 3.14” long for a 1’ wheel diameter
+Side View - drive cog
+Front View of drive cog
+drive cog, 2” wide
+flat part, 2” wide
+6” wide
+track pad - ½”x2”x3” angle
+12” wide
+
+Track Pin Detail
+6” wide
+10” wide
+Track Pin
+1.5” XXH pipe
+
+Track Drive Calculations
+Design for scalability: each track can be driven with up to 6,000 lb of pushing force in a bulldozer configuration - up to 6 track drive:
+Single track drive, no geardown:
+15,000 in-lb torque hydraulic motors
+2,000 lb of force at 15” drive wheel diameter
+Max of 6 track drive with no geardown: 12k lb of push
+Max of 6 track drive with 3x geardown: 36k lb of push
+green = tracks
+grey = Power Cubes
+
+Track Drive Calculations 2
+Single track drive, no geardown:
+15,000 in-lb torque hydraulic motors
+2,000 lb of force at 15” drive wheel diameter
+Must be designed for 6000 lb of push on one cog tooth if drive cog is not at end of track
+
+Max of 6 track drive with no geardown: 12k lb of push
+Max of 6 track drive with 3x geardown: 36k lb of push
+green = tracks
+grey = Power Cubes
+
+Rollers
+Drive Cog
+Drive Cog
+1” pin would work -
+ID=1.10” for XXH pipe
+ID=0.90” for 1-¼” XXH pipe
+ID=1.503” for 2” XXH pipe, ID=1.69 for XH (160) pipe
+3.152” ID on 4” XXH pipe, nom 4.5 OD
+
+Bulldozer - Extensive Scaling Industry Standards
+Training
+ Sidewise
+
+General 3: Methodology Requirements
+
+Scope and group the module + interface set - 
+List general modules/interfaces sequence
+Treat interfaces with as much importance as Module
+Design for scalability and simple interfaces
+Consider module ecology
+Develop Requirements
+Requirements end with suggested conceptual design of machines
+Delineate admissible parts at the module level 
+Conceptual Design Requirement
+Detail the Modules + Interfaces Critical Path
+Account for contingencies in design
+Develop individual modules in a sequence, focusing on parallel team development, not parallel module development
+Test Modules
+Determine effectiveness of extensive scaling versus need for intensive scaling
+Provide test-driven Quality Control checklist for the modules - including build time, cost calculations.
+Start with conceptual calculations at the part level -  such as axial thrust is not more than specified bearing design
+Make calculations granularly for each component
+Optimize modules to meet industry standards
+Refine interfaces for higher performance	
+Integrate complete module ecology
+Iterate module ecology
+
+
+
+ Module List
+Requirements
+ Conceptual Design Requirement
+Module + Interface Critical Path
+
+Gap analysis:
+Need Team Builder
+Team Builder works closely with GVCS Product Owner
+Need Project Manager
+This person calls meetings and runs process
+Issue: We don’t have a codified process such that Project Manager runs the proces autonomously
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Scalability Issue: Iinitially, Product Owner assists Project Manager, then Project Manager runs process 
+Currently process requires a charismatic bottleneck 
+End of process should be a revenue-generating workshop
+Workshop can be an enterprise co-creation or an Extreme Manufacturing Workshop
+Secure Requirement
+Validate Requirement
+Recruit Team + Leaders
+SMEs
+Advisors
+Graphics
+Artist
+Sprinters
+Documenter
+Swarm/Sprint Process
+Documentation Process
+Module Breakdown
+Graphics Process
+Module Icons
+Infographic
+Workshop
+Refine/Produce Integrated Design
+Social Media
+CAD Person
+Concept Requirement
+CAD Validation
+OSE Library Commits
+Standards: OSE Spec, Library
+Instructor
+Instructor Standards
+Crowd Funder
+Crowd CAD
+Instructionals
+VIdeo Person
+Animations, Exloded Part Diagrams, Fabrication Diagrams, BOMs
+Calculations
+PM Role: 1st Cut of Collaboration Architecture
+Slide needs to describe ideal process that involves building a team as part of the process.
+
+Project Manager
+Concept Drawings
+
+Requirement 1: Modularity + Interface
+
+
+
+Requirement 2: Design for Scalability Including Human Scale Design
+
+
+
+Requirement 3: Admissible Parts
+Includes part substitution
+
+
+
+Requirement 4: Calculations
+
+
+
+Requirement 5: File Formats and Toolchain
+
+
+Requirement 6: Design for Fabrication with One Person
+Includes CNC Torch, lathe
+
+
+Requirement 7: Design for Parallel Build
+
+
+Requirement 8: Design for Product Ecology
+
+
+Requirement 9: Design for Controls
+
+
+Requirement 10: Design for Disassembly 
+Note: this includes design for modifiability
+
+
+Requirement 11: Design for Minimized Loads
+
+
+Requirement 12: Design for Low Cost
+
+
+
+
+Requirement 13: Specific Features
+
+
+Requirement 15: Safety Features
+Design for “if it can happen, it will, and then some”
+
+
+Requirement 16: Design for Simplicity
+Can the same function be designed in a simpler way without sacrificing necessary performance? Is this good-enough design? Are there unnecessary features?

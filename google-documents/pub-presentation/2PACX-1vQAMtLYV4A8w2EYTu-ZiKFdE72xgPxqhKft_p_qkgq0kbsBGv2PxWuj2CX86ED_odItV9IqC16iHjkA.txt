@@ -1,0 +1,424 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQAMtLYV4A8w2EYTu-ZiKFdE72xgPxqhKft_p_qkgq0kbsBGv2PxWuj2CX86ED_odItV9IqC16iHjkA/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Irvin_Log
+
+## slide 1
+Editors:
+Irvin Inzurriaga
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+D3D Pro - Irvin’s Build Manual
+v1.0
+February 11, 2020
+
+Open Source Ecology Production Manual Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Table of contents
+
+Prelude: Notes on Using this Guide
+
+1. Introduction + Basic Procedure
+2. Build Instructions
+3. Bill of Materials
+4. Tools
+5. Cut + Prepare List
+6. Weld List
+7. Finish Checklist
+8. First Run
+9. Troubleshooting and Repair
+
+
+Appendix
+
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Chapter 5
+Chapter 6
+Chapter 7
+
+## slide 3
+Notes On Using this Guide
+
+ABOUT: This guide - the D3D Pro  Build Guide- is part of a production manual series for the  50 Global Village Construction Set machines. The intended audience is people interested in producing kits, running immersion build workshops based on this kit, and anyone else interested in collaborative, open source production. Once built, tested and approved; the printer can also be used to produce items from the everything store.A D3D Pro would also be an integral part of the micro factory business model part of the MicroFactory OpenSource Open Enterprise model.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org
+
+TED Talk Link
+
+## slide 4
+The D3D Pro is a production printer with an 8” insulated, heated bed.
+This manual walks a builder through the build process. This builds on the Manual from 2018.
+Building the kit involves:
+1. Assembling the Frame
+2. Assembling XYZ Axis
+3. Cutting PEI to size
+4. Painting the frame
+5. Cutting insulation material
+6. Preparing all wiring - extruder, bed, endstops
+7. Testing the controller with endstops, motors, heatbed SSR
+
+Link to Product Page
+
+1. Introduction
+How to build a D3D Pro from Kit. See wiki page for CAD files.
+
+## slide 5
+1. Assembly of Frame and  Frame orientation.
+
+B. Assemble  Upper Frame
+
+A. Assemble Lower Frame  components in this order
+
+Tip: Use small file, saw or dremel tool to grind off small amount of material if angle iron won't fit into the printed corner. You can also use small amounts of silicone lubricant to make the sliding of the angle into the printed corners easier.
+
+Upper printed corner tabs face opposite directions as indicated.FRONT
+
+Label the front of the printer as a point of reference.
+
+FRONT Z1
+
+FRONT
+
+Left upper corner tabs mirror each other as indicated.FRONT
+
+Z1
+
+Y1
+
+Y2
+
+Z2
+
+X
+
+1
+
+2
+
+3
+
+4
+
+Frame has to be decently square to prevent Axis Carriage Jams and a level
+Bed, but this is not critical because there are adjustments in software and in the design
+
+## slide 6
+Centering  the Z Axis
+
+Centering the Z Axis should be done so that the print area is correct. You can do a final adjustment  side to side once your printer is running. You just need to make sure the Z axes are vertical and not skewed.
+The bed must be level to achieve good adhesion of initial printing  layers and also to prevent part disfiguration while printing. However, there is bed leveling correction in software, so you can be off by a few millimeters and perfect leveling will still occur. .
+You can use a combination square on 4 upper and 4 lower points. Ensure that the combination square distance matches equally from point to point. Remember that your frame pieces must be properly attached in order to get accurate readings. You can use a rubber mallet to punch the corners all the way  into the steel angle.  However, in general the 3D printed corners are already square - so the frame should be square automatically.
+
+Steel must be inserted all the way
+Into the printed Corners. If needed
+Use rubber mallet  on corners to get
+Proper fit
+
+Keep adjusting this distance until it matches on it’s corresponding opposite side. Final adjustment can be done once you observe the actual motion range of the extruder.
+
+## slide 7
+2. Assembly of X Axis Gantry, Y1 Y2 and Z1 Z2 Axis
+
+Keep bolts loose on idler
+Make sure to use correct rod size
+
+## slide 8
+1. Base
+2. Bed
+3. Z axis
+4. X axis
+5. Controller
+6. Extruder
+7. Wiring
+
+See playlist from old version
+
+See LAIs
+
+Study idler assembly
+
+Study assembly of carriage
+
+Study assembly of motor piece
+
+Study assembly of idler to rods. Nuts are needed inside for the Z axis, but not for the Extruder Axis.
+
+Study final assembly of one axis.
+
+1. Build - Axes
+How to build D3D Pro axes.
+See Universal Axis.
+
+## slide 9
+2. Gantry Orientation
+Main motion system
+
+The gantry is the main motion system of the 3D printer, which moves the 3D print head in the X and Y direction. The print bed moves slowly up and down.
+To build... pay to orientation:
+1. Looking from the front:
+a. Y1 is on the left
+b. Y2 is on the right
+c. Z1 is facing you
+d. Z2 is on the back facing away
+e. X spans between Y1 and Y2
+
+X is on left
+
+Y1 Motor
+
+Extruder Motor
+
+Back
+
+17.5” rods are X rods
+
+Rods:
+[4] 13" verticals
+[6] 17.5" X and Y
+[3] 14" for spool holder
+
+17.5” rods - Y
+
+Auto Parallel Piece
+
+Idler
+
+idler
+
+Carriage
+
+## slide 10
+2. Gantry Detail 1 - X Axis to Y1 Connection
+Main motion system
+
+Motor Piece to Y1 Axis connection
+a.
+
+Need to Download OpenCad
+
+## slide 11
+2. Gantry Detail 2 - X Axis to Y2 Connection
+Main motion system
+
+Motor Piece to Y2 Axis connection
+a.
+
+Idler Piece
+
+Half-carriage Piece (allows rods to slip in and out)
+
+## slide 12
+2. Connection to Frame
+Main motion system
+
+....
+1. Y axis connection to frame: The corner pieces have holes
+a. Use the 30mm bolts to connect these
+b. Note that most bolts are 18 mm long - they make the actual axis parts
+2. Z axis connection to frame: uses snap-on connection:
+
+Back
+
+Slip spool holder in there
+
+Z connection to bed
+
+## slide 13
+2. X axis to Y axis connection
+Main motion system
+
+....
+1. Y axis connection to frame: The corner pieces have holes
+a. Use the 30mm bolts to connect these
+b. Note that most bolts are 18 mm long - they make the actual axis parts
+2. Z axis connection to frame: uses snap-on connection:
+
+Back
+
+Auto Parallel Piece
+
+## slide 14
+Controller and Wiring
+DIY Collaboration
+
+YouTube Video Wiring a D3D Pro. Control panel, component locations.
+
+Z1 (20” cable)
+
+Z2
+
+X (20” cable)
+
+y1
+
+y2
+
+Extruder Motor
+
+Ac 120v to -Dc 24v
+
+X and Y End Stops w/ wires
+
+SSR
+
+Power Supply Plug
+
+5V power Supply
+
+Split wire loom
+
+22ga wire 3’ extension for fans
+
+Extruder heater
+Polarity
+irrelevant
+
+Height Sensor
+
+Extruder Cooling fan( Polarity important)
+
+Z1=5th pin
+WARNING! Assure that green Cable inserts on top row
+
+Y Endstop
+
+X endstop
+
+Z Endstop
+
+X =First  pin Y = 4th pin
+WARNING! Assure that green Cable inserts on top row
+
++
+
+SSR Signal
+
+Heater bed
+
+120v  plug
+
+Heting bed Temp.Sensor
+
+T2
+
+T1
+
+GFCI Outlet
+
+## slide 15
+4. Tools
+Tools used to produce kit
+
+Minimal tools are required. These are also found in the Bill of Materials.
+
+
+
+1. Print Cluster
+2. MIG welder
+3. Scissors
+4. Wire Strippers
+5. Ferrule crimper
+6. MTA-100 tool
+7. Philips #2 driver bit
+8. Scissors
+9. Heavy scissors (cutting PEI)
+10. Side cutters
+11. Soldering iron
+12. Razor blade
+
+## slide 16
+4. Cut List + Solder + Crimp
+Diagram
+
+Cut
+1. Rods
+a. [4] 13" verticals
+b. [6] 17.5" X and Y
+c. [3] 14" for spool holder
+d. [2] ??” for under heated bed
+2. Frame - [12] 1.8”x1.5”x10” angle
+3. PEI
+4. Wires
+a. Power cord
+b. 22 ga:
+i. Power to power supply
+ii. Power Supply to RAMPS
+iii. RAMPS to SSR
+iv. Blower Extension
+5. Belts
+6. Heat Shrink
+7. Wire Loom
+Paint - Frame members
+
+Solder
+1. Tin:
+a. Power cord ends
+b. Ga 22 wires to Power Supply
+c. Blower extension wires
+d. SSR wires (2 sides)
+2. Solder:
+a. Plug connection - two wire ends
+b. Blower extension
+c. Endstops
+d. Z probe
+Ferrule Crimps
+1. 2 wires - Ferrules on PS to RAMPS wire, 2 sides
+2. 2 wires - MTA-100 on 5V power to D8
+3. 2 wires - RAMPS to SSR
+4. 2 wires - hybrid MTA 100 to crimp for 5V feed to SSR
+5. Blower extension ends - grey ferrule
+6. Fan ends
+
+1
+
+1
+
+2
+
+3
+
+4
+
+Blower
+
+Fan
+
+Cut and Paint - 55 minutes for 2 frames

@@ -1,0 +1,85 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTBUm1qzJaRIBUZzGdgaDoRALHo-4LngiZQlyvGIf34CgDHl6nwqm_93zsi0_9T1mhK7g7W9oJliAuE/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Autonomous_Tractor_Conceptual_Design
+
+## slide 1
+Simple Arduino Automation
+
+g
+
+Building upon CEB Press Controller v19.01
+Drive a tractor instead of CEB Press
+Connect to any quick connect outputs of existing machines, such as LifeTrac
+Use channels 13-10, as in CEB Press
+Use 4 channel DC relay
+Sufficient for bidirectional motion on 2 channels
+
+10 pin dupont connector over entire header for easy connection
+
+## slide 2
+Wiring Detail
+
+12V
+
+GND
+
+Pressure
+
+Up
+
+Down
+
+GND
+
+Pressure
+
+Right
+
+Left
+
+GND
+
+[notes]
+Manual mode allows user to setup initial positions and auto mode software measures initial motion time from those presets using hydraulic pressure sensor and repeats that timing of the solenoids continuously.
+
+## slide 3
+Code
+
+g
+
+Relay 1 - Pin 7
+Relay 2 - Pin 6
+Relay 3 - Pin 5
+Relay 4 - Pin 4
+#define SOLENOID_UP 7         //Extension. See pin mapping above.
+#define SOLENOID_DOWN 6       //swap these pin numbers for wire inversion
+#define SOLENOID_LEFT 5       //Extension.
+#define SOLENOID_RIGHT 4      //swap these pin numbers for wire inversion
+void setup() {
+ pinMode(SOLENOID_RIGHT, OUTPUT);
+ digitalWrite(SOLENOID_RIGHT, LOW);
+ pinMode(SOLENOID_LEFT, OUTPUT);
+ digitalWrite(SOLENOID_LEFT, LOW);
+ pinMode(SOLENOID_DOWN, OUTPUT);
+ digitalWrite(SOLENOID_DOWN, LOW);
+ pinMode(SOLENOID_UP, OUTPUT);
+ digitalWrite(SOLENOID_UP, LOW);
+}
+void loop() {
+   digitalWrite(SOLENOID_UP, HIGH);
+   delay(1000);
+   digitalWrite(SOLENOID_UP, LOW);
+   delay(1000);
+   digitalWrite(SOLENOID_DOWN, HIGH);
+   delay(1000);
+   digitalWrite(SOLENOID_DOWN, LOW);
+   delay(1000);
+   digitalWrite(SOLENOID_LEFT, HIGH);
+   delay(1000);
+   digitalWrite(SOLENOID_LEFT, LOW);
+   delay(1000);
+   digitalWrite(SOLENOID_RIGHT, HIGH);
+   delay(1000);
+   digitalWrite(SOLENOID_RIGHT, LOW);
+   delay(1000);
+ }

@@ -1,0 +1,426 @@
+Title: Tractor Construction Set 2023
+Source: https://docs.google.com/presentation/d/1UQpVLxCo-RoZx2mFndY3x8OWXee2pzLgxLYQTkyY1mI
+Linked from: https://wiki.opensourceecology.org/wiki/LifeTrac_Construction_Set; https://wiki.opensourceecology.org/wiki/Marcin_Log_-_2024
+
+g
+Changfa Diesels
+
+Ridiculous low cost of $15/hp - 32hp for $375 + ship
+
+
+
+38 hp $1050
+
+
+
+
+
+Gas at $20/hp. EPA? No moq
+30 hp @$720 EPA no moq
+EFI EPA $1250 no moq
+EFI EPA 38 hp $930 moq 12
+EPA 35 hp $730 moq 12
+
+1
+2
+3
+3
+5
+101-1026-009
+Eaton Char-Lynn 2000 Series
+101-1026-009
+
+4.5  cu in/rev
+No case drain?
+1000 in lb
+
+101-1003-009
+5.9  cu in/rev
+No case drain?
+585 rpm, 1383 inlb
+
+g
+Eaton Char-Lynn 2000 Series
+105-1006-006
+
+14.9 cu in/rev
+Has case drain
+7/11 mph industry standard
+4000 in lb. 24 kW
+Drop in equivalent to CharLynn 105-1006-006 low speed, high torque hydraulic motor. 15.40 cu. in. / rev displacement. Maximum pressure 1840 PSI continuous. Torque 3983 in-lb. continuous. Maximum speed 300 RPM continuous. Flow rate 34.0 GPM. 1-1/4" tapered diameter shaft with keyway. 7/8-14 SAE ports. Wheel mount flange. 1 year warranty
+300 rpm = 26 mph
+4x geardown=6.5 mph
+16000 in lb. Good.
+With 10 gpm, we get 8.7 mph.
+I can get 20 gpm at 1900 psi w/ 27 hp engine = 17.4 mph. 5.8 mph at 3x geardown. 12000 in lb=800 lb/wheel
+1
+2
+3
+3
+5
+$119 $155
+101-1026-009
+Eaton Char-Lynn 2000 Series
+101-1026-009
+
+4.5  cu in/rev
+No case drain?
+1000 in lb
+
+101-1003-009
+5.9  cu in/rev
+No case drain?
+585 rpm, 1383 inlb
+
+g
+Motor Quick Mount
+.
+
+Insert motor coupler into coupler on geardown.
+Weight: 
+plates 20 each for 40 lb
+Bearings 30 lb
+Big shaft 11 lb, small 2 lb for 13 lb
+Sprockets 20 lb
+Chain 20 lb
+
+Next: solve for 5x geardown. Large diameters are required if just 1 stage
+Design: 
+3.3” min for 80A9, pitch dia 2.9”
+80A8? 3” min
+60A9 - 2.5”
+4300lb  working strength of 80H chain
+2500lb for 60H
+2 strands would work for 60 chain, with larger sprocket at 13”
+2 small steps seem more doable with 80 chain: 2.25 in each step, with 3.3” and 7” sprockets
+100H is 5500 lb. Works if use 5” initial sprocket. 100A9 sprocket size - 4.2”. 100A10 is 4.6” & 4”. 3 lb/ft
+120H is 7300 lb. 120a9 is 5” OD. 4.4 lb/ft.
+140H is 9500 lb
+Design: about 2.25 reduction at each step, look at pitch diameter vs OD.
+2 stage should be doable, with 2 motor drive adding 20 lb in sprockets, 10 lb in bearings, and 20 lb in chain. Doable when separating motor from geardown.
+
+g
+Motor Mount
+Enable 5 minute motor attachment.
+CAD
+
+$3
+1.5” Bearings $10 4lb
+5x geardown means 6 mph, 6k lb drive.
+Requires 100hp. Same push but less speed for 64 hp.
+5x geardown with 2 motor drive is 12k lb drive, but would be 3 mph if no extra power
+2x geardown means 15mph, 2.4k lb drive, but with 60% of 100 hp that will be 9 mph.
+2” Bearings $15 8lb
+Sprockets from different motors - 3
+2.5” sprockets
+12” sprockets
+2”x12” shaft
+11 lb
+
+g
+5 Minute Drive  - Quick-couple Options
+Enable conversion of available motors to quick couple with geometrical couplers.
+
+Tapered 2 with 2” hex outside as driver. Can drive a regular socket.
+‘DIY castille nut assembly: is bolted on to motor ‘wheel disk’. 
+2
+1
+Metal disk
+Welded nut
+1.5” hex shaft driver. $1.3/inch. 2” is $2.6/inch.
+Castille Nut Assy:
+$3
+Disadvantage: large sockets needed. Advantage: large DIY sockets are cheap. Shortens motor drive to remain within radial bearing of shaft.
+Disadvantage: more parts than above.  Advantage: off-shelf options easy 
+Notes:: hex shaft drive seems a robust and effective way to do this - 
+
+g
+5 Minute Drive Design
+
+1
+Double chain coupler. Yes
+Specs:
+308 RPM
+5850 in lb
+Straight shaft seems to be legit $174
+Motor Attachement Strategy:
+Taper shaft, 1.25”
+Use a dimensional drive, such as hex socket
+Tapered hub with hex outside 
+Double chain coupler. Yes
+
+g
+Scalable Drive Concept
+
+Small, common wheel motor with tapered shaft, interface plate, flush face quick couplers, and chain
+Geardown can have up to 4 motors attached, 2 per side, if square configuration is used
+Basic wheel mounting, can use one ½” square tube of 4” size - with bearings that is 11” of shaft support
+Would need to figure out detail of PTO coupler + shaft for rapid motor replacement.
+Use square tube shaft coupler for wheels
+100 rpm wheel - 11 mph with 5x geardown of 520 RPM motor
+5 minute impact wrench motor dismount - [2] ¾” bolts, 8000 lb clamp each
+2 bolts, 2 hoses, motor PTO shaft slips into coupler
+
+1
+2
+3
+3
+Chain needed for coupling:
+Double chain coupler. Yes
+5
+Drive configuration allows ~24” of  service access in middle with H frame. 
+Up to 4 drive motors
+$5/hp is getting towards free. + $20/hp for motor. Straight shaft exists. 
+$74
+
+g
+Motors
+
+Typical - 33 hp continuous with former 45 cu in motor at OSE.  Case SR270 is 45 hp per side.
+Ubiquitous
+
+5.4 cu in $150 12 hp output.
+2” to 10” diameter - easy 5x. 50 chain.
+2” shaft output to wheel at 15k lb working. Or 2nd stage geardown with 160 chain.
+Or 4 motors to 30k in lb. 
+PTO motors just slip in.
+
+g
+Review
+
+Power Cubes - work
+Multiple suction lines with flush face couplers - to be determined. Valve is not satisfactory.
+Lifetrac loader works well
+Tracks ok, need sprocket with roller instead of roller wheels which suffer from steel-on-steel
+Heavy Wheels
+3500 lb drive clamp works, is lengthy but acceptable in track drive configuration  
+Double chain coupler works at PTO motor duty
+Clamp-in rotor works
+Fixed shafts work, easy to mount with clamps. Tensioning works but is difficult.
+Clamp on steel wheels work.
+2 sided tensioner
+Opportunities
+
+5 min replacement of motor units mounts
+5 min replacement of couplers with 1 tool (pliers)
+5 minute replacement of geardown unit  - 4 bolts
+5 minute tensioning of track or tensionless 
+5 minute Shift from track unit to wheel unit
+3D printed gears
+3D printed tires and tracks - small rovers
+3D printed large scale rubber tracks with 1” shaft inserts (20k lb per track drive) or ¾” pipe for lighter duty applications (7 k lb drive per track) 
+Chain coupler 
+Airless tires
+Airless hybrid tires - valvular conduit-based concept with septum + fill needle, with air tightness assisted by tire pressure
+Quick couplers - clamp couplers for 3500 lb drive each side as in LifeTrac 16
+Steel wheels
+3” shaft drive with double chain coupler on smooth shaft
+Up to 200 Chain, 25k lb working, sprocket is 9”
+Biohydraulic fluid from canola or wood
+
+11
+3
+5
+4
+6
+7
+8
+8
+9
+10
+11
+
+g
+Trailer
+
+150, 12 hp$.
+$135 15 hp but case drain..
+ 24 hp doesn’t scale in price
+8 Motors are only 120 hp.
+$152
+$260, $218
+$43
+Torsion axle on wiki
+$12/ft, 5.7 lb/ft
+40k lb max per strand
+Axle design - 
+axle
+$6/hp
+Or 1”
+trailer
+trailer
+trailer
+trailer
+trailer
+trailer
+Welded together on a double headed lathe. Industrial Machining 101. Axles at $700 a pop for 7k lb axle
+14k trailer.
+Double this, and you have a 28k trailer.
+
+
+g
+Tractor Construction Set - Concept Vehicle
+
+
+Power Cube
+
+PTO motors 
+
+Chain drive
+
+Direct drive
+$150, 15 hp.
+$135 15 hp.
+ 24 hp doesn’t scale in price
+8 Motors are only 120 hp.
+$152
+$260, $218
+$43
+Odd coupler must be fabbed
+$12/ft, 5.7 lb/ft
+40k lb max per strand
+Unimog-style Trucktor Trailer which can haul, provide earthworks traction, and can work as a car.
+Concept vehicle provides all the following Functions at $50k in materials for 70 cent/lb rebar space frames
+10klb tractor
+10k lb trailer. Functions include dump, scrape, grade.
+30k lb implements including power cubes
+Loaded weight 60k lb, max drive 60k lb or 7.5k lb per wheel (8 wheel total). May possibly use 2 stage geardown.  21 geardown required from 4” drive sprocket using the components here.
+Functions:
+Pickup truck/car
+Tractor
+Trailer
+Loader
+Bulldozer
+Conveyor
+CEB press
+Sawmill
+Mulcher tractor
+Dump trailer
+Grader
+Scraper
+Rock crusher
+Tree spade
+Backhoe
+Trencher
+Concrete saw
+Soil Compactor
+Cement mixer
+Rock crusher
+Rotary kiln. Power supply not included.
+Directional bore
+Well digger
+RTK GPS remote contro;
+
+
+g
+Tractor Construction Set - Parts
+
+
+Power Cube
+
+PTO motors 
+
+Chain drive
+
+Direct drive
+$150, 12 hp.
+$135 15 hp.
+ 24 hp doesn’t scale in price
+$152
+$260, $218
+$43
+Odd coupler must be fabbed
+$12/ft, 5.7 lb/ft
+Large forces are expensive, but low forces geared with chain are the heaviest duty drive option
+Ground sprocket edges are the easiest way to gain large force capacity
+Case-hardened gears used
+Sprocket sections can be welded to large diameter disks for large drive wheels
+60 hp with 1500 in lb * 10 geardown (7” OD 11T)  (6’ diameter wheels) gets us 80k lb of 4 wheel drive at a cost of $4k for the drive, compared to about $100k industry standards. Here we have added horsepower scalable at $4k for 60 hp.
+Use PTO shafts (100 hp) derated to 15 hp at 6x the speed (3600 rpm)
+140 chain-rubber tracks with chain press fit to rubber
+Concept: motors, power units, drive, wheels, + cylinders caninterchange, so the only dedicated cost is special function + frame, and in cases just the special function. For example, brush hog, 60 hp min, is 12’ wide at dedicated cost of about $600.
+10x cost savings easy
+Variable transmission - rubber CVT, metal derailleur
+
+g
+Ultimate Degeneracy - 1 Motor
+
+
+Power Cube
+
+PTO motors 
+
+Chain drive
+
+Direct drive
+$150, 12 hp.
+$135 15 hp.
+ 24 hp doesn’t scale in price
+$152
+$260, $218
+$43
+Odd coupler must be fabbed
+$12/ft, 5.7 lb/ft
+5 ci/12 hp 20 lb $150 low cost and weight. 520 rpm 1400 in lb. 
+2 potential stages of geardown - 6x 6x = 36x or  50k  in lb per. With 12” sprocket we are at 4k lb on chain
+4 klb working for 100 chain. 36” wheels are at 3000 lb force lb pull on the chain
+50 k in lb would be beyond chain limit at 1” - with 6” diameter grinder disk we are at 8k lb of tooth bite  and require 120 chain and double sided drive for metal shredder.
+520 rpm
+Up to quadcopters at 1 hp required per 10 lb, with 6 hp of the 15 hp required to lift engine itself of the  - so safely speaking we have 2x the engine weight of lift capacity
+Generic gearing from cars to 3000 lb per wheel drive
+
+g
+Functions
+
+8’ finish mower, 30+ hp, 3 blade  - $8k
+12’ brush hog, 60+ hp, 3 blade, $16k. OSE dedicated cost - $
+Compactor
+
+g
+Open Source Compactor (no, use generalized parts)
+
+Engine - $134
+33 lb
+
+0.32 ci pump 
+11T spline $70
+
+$22
+$20 for 8
+1800 lb dyn ea
+$300 power cube
+
+Dedicated parts 
+
+1” shaft + eccentric
+
+½” plate 2 sf 1x2’ 40 lb
+
++BOS steel 50 lb
+
+Valve - $100
+
+Frame - 10 lb 
+
+6” pipe 1’ guard $34
+
+
+g
+Aquatic Module
+
+Rebar truss watertight module
+Can move excavator or Bobcat over water
+See industry standards for amphibious excavators
+
+g
+Rotary Cutter
+
+17 hp per rotary cutter blade, 20” + blades 12”
+35 hp min for 12’ finish mower width 
+
+g
+Rake
+
+2x10 lumber x2
+2x10 lumber x2
+Rebar welded

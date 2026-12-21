@@ -1,0 +1,65 @@
+Title: DIY Dremel CNC parts list
+Source: https://docs.google.com/spreadsheets/d/1kMXrG71ICJv4-k7Ib0bylE4AacfpNgEWceAIhokquVQ
+Linked from: https://wiki.opensourceecology.org/wiki/Dremel_CNC
+
+## sheet: Parts
+Hey everyone! Excited to share my DIY DREMEL CNC machine project with you! Imagine a CNC machine that won't break the bank – built with a Dremel, LMU12 bearings, Nema17 motors, Arduino, and aluminum profiles, all under $350. I wanted to break free from the limitations of 3D printing, so I created a versatile CNC machine for wood, metal, and more. Follow my easy-to-understand guide, watch the videos, and grab the 3D printing files to assemble your machine hassle-free. You can find more information here:
+YouTube playlist	Instructables	Thingiverse
+List of parts for DIY Dremel CNC by Nikodem Bartnik
+Electronics
+Part name	Quantity	Amazon	Aliexpress	abc-rc (Poland)	Comment
+Stepper motors	4.0	https://amzn.to/41OqLws	https://s.click.aliexpress.com/e/_c4klIrWv	https://bit.ly/32YYjY7
+CNC shield	1.0	https://amzn.to/41TeEOD	https://s.click.aliexpress.com/e/_c3USrwD7	https://shorturl.at/LIuu4
+Stepper drivers	4.0	https://amzn.to/41TeEOD	https://s.click.aliexpress.com/e/_c3r2bTy9	https://bit.ly/2Qy6wjB
+Arduino	1.0	https://amzn.to/41TeEOD	https://s.click.aliexpress.com/e/_c34BQNxF	https://bit.ly/2r1VAjn
+Power supply	1.0	https://amzn.to/3S8so4x	https://s.click.aliexpress.com/e/_c418WWSd	https://bit.ly/2KBs7DK
+DC connector	1.0	https://amzn.to/3S8spp7	https://s.click.aliexpress.com/e/_c2RJxrq1	https://bit.ly/2qih9MM	This will fit 3D printed case perfectly
+Jumpers	14.0	https://amzn.to/48aZ2Ib	https://bit.ly/3xgfbM9	-
+Dremel 3000	1.0	https://amzn.to/41TeEOD	-	-	Choose one of these
+500W Spindle	1.0	https://amzn.to/4azt8Xo	https://s.click.aliexpress.com/e/_c2yVXxSD	-
+Mechanics
+Part name	Quantity	Amazon	Aliexpress	abc-rc (Poland)	Comment
+Aluminium profiles 20x20mm 600mm long	2.0	https://amzn.to/4azt8Xo	https://s.click.aliexpress.com/e/_c3xN3KJJ	https://shorturl.at/aLDwP	You will most likely buy longer pieces of aluminium profiles, rods and lead screws and cut them to a proper length, if you want to build, bigger machine you just have to change lengths of those items, everything else stay the same
+Aluminium profiles 20x20mm 300mm long	5.0	https://amzn.to/41FUDuh	https://s.click.aliexpress.com/e/_c3xN3KJJ	https://shorturl.at/aLDwP
+12mm rod 310mm	2.0	https://amzn.to/47vGkdj	https://s.click.aliexpress.com/e/_c4oquiw5	-
+12mm rod 530mm	2.0	https://amzn.to/47vGkdj	https://s.click.aliexpress.com/e/_c4oquiw5	-
+12mm rod 140mm	2.0	https://amzn.to/47vGkdj	https://s.click.aliexpress.com/e/_c4oquiw5	-
+Lead screw 500mm	2.0	https://amzn.to/3TGV0CW	https://s.click.aliexpress.com/e/_c3XVxOmH	https://shorturl.at/L2IGn
+Lead screw 280mm	1.0	https://amzn.to/3TGV0CW	https://s.click.aliexpress.com/e/_c3XVxOmH	https://shorturl.at/L2IGn
+Lead screw 120mm	1.0	https://amzn.to/3TGV0CW	https://s.click.aliexpress.com/e/_c3XVxOmH	https://shorturl.at/L2IGn
+12mm linear bearing	12.0	https://amzn.to/48aZfer	https://s.click.aliexpress.com/e/_c3iMawQl	https://bit.ly/2s0wgeb
+608 bearing	4.0	https://amzn.to/48cdQX7	https://s.click.aliexpress.com/e/_c3DY4pKt	https://bit.ly/2NYGkge
+5 to 8mm coupler	4.0	https://amzn.to/4aFoh7d	https://s.click.aliexpress.com/e/_c440KXoz	https://bit.ly/2rbLgFp	I end up not using it and I replaced it with 3D printed one, but if you want you can use those
+T nut M5	34.0	https://amzn.to/4azCdPX	https://s.click.aliexpress.com/e/_c3V4a6Al	https://bit.ly/2Qzncae
+M6 x 25mm screws	4.0	-	-	-	I am not sure if I listed all of the screws that I used, let me know if something is missing
+M5 x 10mm screws	34.0	-	-	-
+M5 x 16mm screws	10.0	-	-	-
+M3 x 20mm screws	8.0	-	-	-
+M3 x 12mm screws	32.0	-	-	-
+3D Printed
+Part name	Quantity	Comment
+corner_connector.stl	12.0	It may depend on your construction I used 12 of these, it's fast to print so you can always print more quickly
+z_axis_carriage.stl	1.0	You should print this one if you want to use Dremel as spindle
+500W_spindle_mount.stl	1.0	You should print this one if you want to use 500W spindle, link to STL file: https://www.thingiverse.com/thing:3687430
+clamp.stl	1.0
+y_axis_motor_holder_left.stl	1.0
+x_axis_carriage_left.stl	1.0
+spindle_carriage.stl	1.0
+y_axis_rod_holder_left.stl	1.0
+y_axis_motor_holder_right.stl	1.0
+x_axis_carriage_right.stl	1.0
+y_axis_rod_holder_right.stl	1.0
+case.stl	1.0
+case_top.stl	1.0
+coupler.stl	4.0	If you use those, you don't have to buy 5 to 8mm couplers listed above
+Tools
+Part name		Amazon	Aliexpress	abc-rc (Poland)	Comment
+3D printer	https://amzn.to/48cabZ3	https://s.click.aliexpress.com/e/_c330vSCt	-
+Tap set	https://amzn.to/47e4gBK	https://s.click.aliexpress.com/e/_c3BlVQzT	-
+Cordless drill	https://amzn.to/3NHYvoY	https://s.click.aliexpress.com/e/_c43J3tc5	-
+Angle grinder	https://amzn.to/48faxhC	https://s.click.aliexpress.com/e/_c3t0ZWqV	-
+Bed drill tool (3D Printed)	-	-	-	This tool is 3D printed
+Drill support (3D Printed)	-	-	-	This tool is 3D printed
+Pen holder (3D Printed)	-	-	-	This tool is 3D printed
+Milling bit for wood		https://amzn.to/47iEnAu	https://s.click.aliexpress.com/e/_c3Un31et	-
+milling bit for aluminium/acrylic		https://amzn.to/47hTdHJ	https://s.click.aliexpress.com/e/_c4TwpOIV	-

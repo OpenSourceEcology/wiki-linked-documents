@@ -1,0 +1,145 @@
+Title: D3D Pro Guide
+Source: https://docs.google.com/presentation/d/1tVCHFQHZO217vRMF14Zb0shaQImpMN-9qrIAqbFoNFM
+Linked from: https://wiki.opensourceecology.org/wiki/John_Blakley_Log
+
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck 
+
+
+
+
+Complete Guide to Build, Configure and Print with the 
+D3D Pro
+Table of Contents
+Cura
+Adding Custom Profile
+Adding Custom Printer
+Changing Printer Settings
+Open Calibration File
+Export File
+Build
+Bed
+
+CURA
+
+Before you start download these
+Marlin D3D Pro v1.0.zip (firmware)
+Arduino
+Ultimaker Cura
+Initialization file
+
+Adding Custom Profile
+
+
+1
+2
+
+1
+2
+3
+
+1
+2
+
+Adding Custom Printer
+
+1
+2
+3
+
+1
+2
+3
+4
+5
+
+Changing Printer Settings
+
+1
+2
+3
+
+1
+2
+3
+
+;M92 E408
+;M92 E425
+M92 E100
+;M203 Z20  ;override max Z feedrate from 5 to 10 mm/s
+G28 X0 Y0  ;home
+G0 X80 ;move over
+G0 Y0 ;autoparallel - moves by bed size in configuraiton.h
+G0 Y80 ;move back - for probing
+G28 Z0
+G29 ;autolevel - needs to be over +20 x
+G90    ;set absolute coordinates
+G92 E0
+;M851 Z-2   ;Set the Z probe offset to -2
+
+G28 X0 Y0  ;move X/Y to endstops, so the head is out of the way
+M104 S0    ;make sure the extuder is turned off.
+M140 S0    ;make sure the bed is turned off.
+G0 Z320    ;take bed back down;
+M84     ;steppers off
+;{profile_string}
+
+
+Manually added from:
+https://wiki.opensourceecology.org/images/a/a1/D3d_pro_UG.ini
+
+Add these settings for Extruder 1
+
+;M92 E408
+;M92 E425
+M92 E100
+;M203 Z20  ;override max Z feedrate from 5 to 10 mm/s
+G28 X0 Y0  ;home
+G0 X80 ;move over
+G0 Y0 ;autoparallel - moves by bed size in configuraiton.h
+G0 Y80 ;move back - for probing
+G28 Z0
+G29 ;autolevel - needs to be over +20 x
+G90    ;set absolute coordinates
+G92 E0
+;M851 Z-2   ;Set the Z probe offset to -2
+Start GCode Marlin
+Whole bed
+Control panel here
+Extruder is only printing here, but bed size is 200mm in cura?
+#define X_MIN_POS 0
+#define Y_MIN_POS 0 
+#define Z_MIN_POS 0
+#define X_MAX_POS X_BED_SIZE
+#define Y_MAX_POS Y_BED_SIZE
+#define Z_MAX_POS 170
+y
+x
+In cura it’s like this
+Prints like this
+
+Open Test Printer File
+
+Download test cube file Here
+
+
+Download the STL file for slicing using Cura, or download the gcode file if already sliced properly.
+
+Slice File
+
+No export. Just slice the STL file and save the Gcode to your SD card.
+
+1
+2
+3
+4
+
+Build
+
+Bed
+
+Original File

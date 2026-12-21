@@ -1,0 +1,896 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQc4rK9LTIPfnj1_Ih2gBBEdNpIGAfdxSHUJGMpjMNIfZeCSb2f7zFUgsfEcrNJ1-AW-77eSXo8szLs/pub
+Linked from: https://wiki.opensourceecology.org/wiki/AI_Design_Agent; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Specification; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Tutor_Process_Architecture; https://wiki.opensourceecology.org/wiki/Iconic_CAD_Tutor_v2; https://wiki.opensourceecology.org/wiki/Interface_Design_Protocol; https://wiki.opensourceecology.org/wiki/OSE_Tutor_MVP; https://wiki.opensourceecology.org/wiki/OSE_Tutor_Specification
+
+## slide 1
+Graphical Icon Composition for House Parts
+ 9.30.26
+
++
+
++
+
+Goal
+1. Part composition means creating modules - defined most simply  as a set of parts that achieve a certain function.
+Icon Composition
+1. Prompt can be text or voice record (no Advanced Voice Feature).
+2. Chat window is used to call different icon sets or working palettes.
+3. Wiki contains icon libraries - any library on the wiki can be called up
+4. Tutor guides you through available  icon sets.
+5. Iconic Status Diagram - greyed out items are not done, they become fully visible upon being completed.
+6. Zooming works on icons, drag and drop composition window, CAD window, and Iconic Status Diagram
+7. LMB to Drag and drop parts into  composer to create modules, RMB to rotate 90  (6 rotations on part). Works for anything - wood, plumbing, electrical, etc.
+8. Prompt can be used for fine movement manipulation, which shows up in CAD window but not in Composition window
+9. Now user can create schemas by instructing AI to create it
+10. Finish by uploading to wiki at correct place. AI tells you page and embed code, you replace that whole page. AI pulls existing content from wiki before giving you the update, or asks you to give it the old code to update and gives update back to you.
+
+Display Window - renders the composition as CAD
+
+Chat box
+
+icon
+
+icon
+
+icon
+
+Drag and Drop Composition Window with grid
+
+Composer
+
+Mouse rotate and zoom
+
+Working palette
+
+About Icons
+
+Tells which icon parameters can change
+
+Tiled Deep Zoom Image-based Index Iconic status diagram
+
+## slide 2
+Graphical Icon Composition 9.8.26
+
++
+
++
+
+Graphical Icon Composition
+1. Chat window is used to call different icon sets or working palettes.
+2. Wiki contains icon libraries, such as machines, marketing, enterprise development, etc.
+3. Tutor guides you through icon sets.
+4. Design Icon Icon Composition - can be used for designing website, promotional, infographics. Based on OSE Branding - which defined an icon style guide. If SVG icons are created according to this guide, they can be composed in this interface - and modified with AI in the chat box for rapid composition of useful graphics from a common library. This could allow design with a large graphics library, stored on the wiki - enabling rapid design. Requires proper governance for impostors - but probably as virtual becomes indistinguishable from real, it will always be about human-in-loop verification in local service areas, so this should be ok.
+5. Process Design and  Composite Icons - drag existing process design icons, connect with arrows etc similar to system diagrams. AI can help  by reviewing or suggesting connections to augment human judgment. To generate composite icons, drag and drop icons, resize, and collaborate with AI for an aesthetically pleasing composition.
+6. CAD-related Icons - must have editable text so parameters can be passed using the icon.
+CAD Generation
+1. Basic Schema Generation - generate schemas, compilers, validators, and outputs. Add them to libraries, indexed on the wiki as Construction Set Taxonomy Name-Module Name-Submodule Name. These can be composed by dragging and dropping parts, such that admissible part libraries (APLs) are created in the process. As any modules are created, APLs are documented on the wiki.
+2. Assembly Library Creation - Drag and drop of modules - and get assistance in creating assembly schemas where the human defines required post-production changes which are subsequently codified in assembly schemas.
+3. Final products - are generated similarly, and taxonomy is Construction Set Name-Module Name - where Module Name in this case is the product. Key validation is assessment of TRL and MRL
+
+Display Window - renders the composition as svg graphics
+
+Chat box
+
+icons
+
+icons
+
+icons
+
+Composition Window with grid to drag SVG icons into
+
+Tiled Deep Zoom Image-based Index
+
+Graphical Icon Composition
+
+Mouse scroll over individual icon increases its size in render for rapid edit
+
+Text icons
+
+Arrow Connectors
+
+Working palette
+
+## slide 3
+Clarity on Functions 9.8.26
+
++
+
++
+
+Main Functions of OSE Tutor:
+1. Development - schema, compiler, validator creation and documentation of module libraries on the OSE wiki as a speech to CAD workflow to reinvent public design. Development includes a number of other key assets:
+a. Process design icons - help develop an iconic language for designing machines, processes, enterprises, institutions
+b. Graphical icons - for diagrams and infographics more than processes
+c. All Construction Documents required to pull a building permit as needed
+d. Open Source Reference Engineering (OSRE)
+2. Learning - guides voice to CAD workflow for real product development
+3. Product design - start with the house, apply this to any product. Design your own house as the immediate goal - such as an ADU for $30k instead of buying one for $120k.
+4. Enterprise - 1000 Homes in a Day, Solar Microfactory Due Diligence and Proposal, FBA sponsorships, BYOF Protocol, Funding Construction Set Design (Tutor-guided generation of proposals to BYOF to OSE work for 6-12 month periods of product release or enterprise development).  OSRE development.  Partnerships with Social Enterprises. Humanitarian Projects, Volunteer Production Programs like Habitat for Humanity , Minimal Open Source Solar Microfactory (Digital Blacksmithy  - ⅛ size version of the Solar Microfactory for the bush), and others. Thus, OSE Tutor helps you find purpose and economic agency.
+
+OSE
+Tutor
+
+Skill Certification
+
+Schemas and Modules
+
+Icons
+
+1000 Homes in a Day
+
+Skill certification and producer certification: show me data, we will buy your product.
+
+QC Protocol Development
+
+Vets candidates around capacity to engage Iconic CAD process
+
+Construction Documents
+
+Open Source Reference Engineering
+
+Camping with Power Tools
+
+Vets and Onboards candidates with an interest in Human-AI collaboration for design and build skill. Open only to those who want to integrate the 3: AI-Design-Build
+
+Vets and Onboards people to define qc and qc server for both FBCC, CWPT, and 1000 Homes in a Day
+
+Contains all the schemas. Start with geometry schemas.
+
+FBCC + FBA Learning Progression Tracker
+
+Graphical Icon Composition
+
+## slide 4
+Positioning - Video Invitation
+
++
+
++
+
+Picture a world where designing a home is as simple as describing it. For centuries, building complex technology required small teams of specialists. But today we have a new partner, AI, and we're putting it to work. We fully engineered and open-sourced the Seed Eco-Home into two hundred forty-one modules. Now we're teaching AI how each piece works so anyone can generate complete technical plans. But AI can't learn it alone. It needs us. And here's where you come in. Instead of guessing what to do, just click start designing, create a free account, pick one module that interests you. If you already use an AI, connect it. Or use ours with a low-cost subscription. Then your AI tutor walks you through your first real engineering contribution. This isn't just open-source software. It's a new model of innovation. Thousands of people, each contributing one piece with AI as a guide. If we can build a house like this, what's next? Tractors, factories, anything. Join us. Start with one module. Learn AI engineering by doing it and help build the future. [link]
+
+Design Civilization. This month, we’re designing a house, then a hypermodular house, then tractor, icons, and more. Provide a curriculum here.
+
+All profits go to a buying land in a biological  hotspot for restoration, and you are invited to visit.
+
+But also explain a little how this is even possible, this sounds unreal?
+
+And for the video itself... End on a clean title card with... "Pick one module; learn the future; start designing" and a single button or URL.
+
+## slide 5
+OSE Tutor Specification 9.7.26
+
++
+
++
+
+CAD window - displays the composition automatically with rotate and zoom
+
+Chat box
+
+icons
+
+icons
+
+icons
+
+Composition Window with grid to drag icons into
+
+Tiled Deep Zoom Image-based Index
+
+Components
+ Call different tool palettes via chat
+
+Main Functions of OSE Tutor:
+1. Development - schema, compiler, validator creation and documentation of module libraries on the OSE wiki. Development includes a number of other key assets:
+a. Process design icons - help develop an iconic language for designing machines, processes, enterprises, institutions
+b. Graphical icons - for diagrams and infographics more than processes
+c. All Construction Documents required to pull a building permit as needed
+d. Open Source Reference Engineering (OSRE)
+2. Learning - guides voice to CAD workflow for real product development
+3. Product design - start with the house, apply this to any product. Design your own house as the immediate goal - such as an ADU for $30k instead of buying one for $120k.
+4. Enterprise - process for creating business models, funding proposals, and BYOF support. This is a Funding Construction Set - to  subsidize OSRE, full time OSE collaboration, funding and BYOF proposals,  humanitarian projects, Open Source Solar Microfactory, and others. Thus, OSE Tutor helps you find purpose and economic agency.
+
+Here icons are called for the composition function
+
+## slide 6
+OSE Tutor
+
++
+
++
+
+CAD window - displays the composition automatically
+
+Chat box
+
+icons
+
+icons
+
+icons
+
+Composition Window with grid to drag icons into
+
+Tiled Deep Zoom Image-based Index
+
+Components
+ AI calls different tool pallettes
+
+MVP tests dynamic tool palette, composition, and CAD display. This tests that AI-chat control of dynamic elements can support multiple functionality in platform -schema development, composition, wiki edits via text block displa
+
+## slide 7
+301 Iconic CAD Housing Library Icons - Movable
+
+## slide 8
+Interface Design
+
+Here
+1. List all icons from a large set  - 301 List  List all icons
+2. But note that wiki link name and wiki page it goes to are not identical in all cases. This is OK because we are using the wiki which has some names taken already, but we can work around that.  We have a graphical wiki index of 301 icons without a visible wiki page name - but the link goes to the correct place.
+3. Module page -
+4.
+
+Meta
+1. List all modules
+2. Create a visual icon for each, and list in a wiki gallery. Hyperlinks go to the library page for that module.
+3. Module Wiki Pages should have clear taxonomy:
+a. Schema - parametric schema for module
+b. Compiler - a Python compiler to generate FreeCAD geometry
+c. Validator - geometry and other validators
+d. Outputs - it is useful to have a FreeCAD file, but if file is >1 MB, use another Git repository such as Gitlab
+e. Note that sometimes Schema and Compiler may be in one file. There is flexibility here, as long as AI can parse the content easily.
+4. Create a library registry
+5. Create Interface Design Wiki  pages - have AI produce a Google Slides Doc with all the 301 icons on one page to help the human figure out the interfaces - by naming all relevant interfaces and describing them. This is facilitated by a visual representation - so the Google Slides is a useful format which we can them convert to the required wiki pages as a second step. The data for interfaces should be stored on the wiki - because the final data follows the Human-AI CollaborAItion Canon
+6. CollaborAition Canon - for human non-extinction, content must be both human and AI parseable.
+7. Based on the  Wiki Pages - combined with Interface Design Wiki PagModulees - OSE Tutor guides people through an AI-native Iconic CAD Development Template. This is done first for Modules, then Assemblies, and then Products.
+8. We apply process to Iconic CAD Housing Library, then to the Village Construction Set Library
+
+Process  separates the human visual reasoning layer from the canonical machine-readable library: modules are first defined as structured objects with Schema/Compiler/Validator/Outputs, registered centrally, and then interfaces are discovered visually before being formalized as wiki records.
+
+Treat Google Slides strictly as an interface-design workspace, not the source of truth: give every module and every proposed interface a stable ID, and when an interface is identified in Slides, record at minimum Interface ID, Module A, Module B, interface type, description, constraints/parameters, validation requirements, and status; those fields can then generate standardized wiki pages automatically.
+
+Group them—for example Structure, Envelope, Electrical, Plumbing, HVAC, Controls, Manufacturing, etc.—while preserving hyperlinks back to each module's wiki library page. That architecture fits your CollaborAition Canon particularly well: Slides make the system cognitively navigable for humans, while standardized wiki templates, IDs, schemas, and predictable page structures make exactly the same knowledge reliably parseable and extendable by AI.
+
+## slide 9
+OSE Tutor - 9/3/26
+
++
+
++
+
+## slide 10
+OSE Tutor - 9/3/26
+
++
+
++
+
+Design: chat box, component sidebar, and an AI layer that pulls in context automatically. The real magic is the guided pipeline. So the AI doesn't ask, "what do you wanna do?" but says, "Here's the step, here's what's missing, and here's what we add back." Every session, create some kind of artifact (Full Mutual Collaboration Concept) you feed back into the library. So for week one, don't chase full CAD output. Chase the loop of pick, guide, contribute, repeat. If that loop feels good, you've got a platform.
+
+## slide 11
+Iconic CAD Tutor MVP . See Code.
+
++
+
++
+
+1. AI switches between palettes.
+2. Drag and drop works.
+3. Immediate CAD render prototype works
+4. Deep zoom index works, takes me to wiki in middle screen.
+
+MVP tests dynamic tool palette, composition, and CAD display. This tests that AI-chat control of dynamic elements can support multiple functionality in platform.
+
+## slide 12
+MVP- Add  Index. Add drag and drop
+
++
+
++
+
+CAD window - displays the composition automatically
+
+Chat box
+
+icons
+
+icons
+
+icons
+
+Composition Window with grid to drag icons into
+
+a.
+2. Make index file clickable.
+
+Specification:
+
+Tiled Deep Zoom Image-based Index
+
+Use Groq free + Ollama 14B on desktop
+
+Dynamic Component Tool Pallette - AI calls different tool pallettes
+
+MVP tests dynamic tool palette, composition, and CAD display. This tests that AI-chat control of dynamic elements can support multiple functionality in platform -schema development, composition, wiki edits via text block displa
+
+## slide 13
+MVP- Dynamic Tool Pallette
+
++
+
++
+
+CAD window - displays the composition automatically
+
+Chat box
+
+icons
+
+icons
+
+icons
+
+Composition Window with grid to drag icons into
+
+1. Schemas: Create a palette with wall modules: window and door and regular wall. These are schemas and compilers for FreeCAD.
+2. FreeCAD files -  Via chat box command - give me the plumbing modules - cleanout and wye and water supply.
+3. The palette icons are window, door, and wall
+4. Palette icons for plumbing: cleanout, wye, water supply
+5. All files are in zip.
+a. Index.jpg is small tiled deep zoom index icon
+b. 8k index.zip is the full 43 MB index file
+6. Make index file clickable - going to https://wiki.opensourceecology.org/wiki/  - with page name same as te title in that icon.
+
+Specification:
+
+Tiled Deep Zoom Image-based Index
+
+Use Grok free + Ollama 14B on desktop
+
+Dynamic Component Tool Pallette - AI calls different tool pallettes
+
+MVP tests dynamic tool palette, composition, and CAD display. This tests that AI-chat control of dynamic elements can support multiple functionality in platform.
+
+Composition means we drag and drop icons into that area on a  grid
+
+## slide 14
+Iconic CAD Tutor v2.1 MVP on LocalHost
+
++
+
++
+
+CAD window - displays the composition automatically
+
+Chat box
+
+icons
+
+icons
+
+icons
+
+Composition Window with grid to drag icons into
+
+1. Icons are 64x64 pixels and square
+2. Dynamic tool palette - 2 sets of icons, one text editor for storing main bullet points, such as for structuring schemas.
+3. Composition area - snapping, 64 px grid
+4. CAD displays in realtime
+5. Tiled deep zoom demo - selecting a window and displaying whatever was selected in main window.
+6. Tiled deep zoom tests 2 more dynamic palette element - displaying the icon graphic (large) in left tool palette, and in main window instead of CAD.
+7. Last multifunction test: code for copy-paste displayed in main window, such as for wiki library edits.
+8. Phase this in for simple MVP evolution.
+
+Specification:
+
+Tiled Deep Zoom Image-based Index
+
+Use Groq free + Ollama 14B on desktop
+
+Dynamic Component Tool Pallette - AI calls different tool pallettes
+
+MVP tests dynamic tool palette, composition, and CAD display. This tests that AI-chat control of dynamic elements can support multiple functionality in platform -schema development, composition, wiki edits via text block displa
+
+## slide 15
+Iconic CAD Tutor v2.1
+
+CAD window
+
+Chat box
+
+Ambassador Teacher badge. Person submits a 1 minute short to OSE - used - and prepares a 5 minute condensed edit - for a specific microskill.
+
+Iconic Status Diagram
+
+Team + Leaderboard + Stats
+
+Swarm Build
+
+Teach
+
+Expands to full page clickable  index. Blanked out means it’s done. Green is ready to be ta
+
+Drag and Drop Icons
+
+Hybrid local-server architecture. Platform is run locally. Server is used for documenting state, retaining full scalability.
+
+Apply. Organize a build near you - distributed Extreme Manufacturing Protocol. Biggest part is recruiting teams. We can incentivize as learning event where recipient of house commits to h elping the next guy. Economics: spreading out the big build over many years of social capital formation where people help each other - and maximize learning/social aspect while producing high value from Iconic CAD. Prize must be $30k vs $120k for a build. Or less, with plastic lumber, hacking (innovation in code-approved, low-cost build using moneyleft or abundance money)
+
+$
+
++
+
+$
+
++
+
+Badges - define specific skills for FBCC, FBA
+Prize Money - OSRE Fund? Build Volunteers Recruited - PayItForward?.
+Burndown - from 301 modules
+Camping with Power Tools Sessions - Weekend Prototyping Sesssions as soon as design is complete. Clear definition of done.
+Distributed Swarm Applications + map
+Number of Users.
+Fees and donations fund OSRE.
+
+icons
+
+icons
+
+icons
+
+icons
+
+icons
+
+Tell chat what you want. You can improve things, or do designs. Designs at any state are contributions (validations). Final incentive is: ADU for you, built in a weekend. Goal: capitalization of production infrastructure.
+
+Upload design to Git. Wiki embed auto generated.
+
+Composition Window
+
+How to reconcile contribution where AI can do all the work? We simply improve the results: design done goes to social development: training goes to advanced builds goes to public production infrastructure including OSRE
+
+Theory of change:
+1. Iconic CAD AI makes design part feasible, saving many hours and thousands in design costs.
+2. OSRE saves a few  thousand in integrated build cost. -$3k
+3. Build cost on $25k is $50k. So we save: -$50k
+4. Off-grid electric - saves $5k
+5.
+
+$
+
+Cost
+
+## slide 16
+UI Design
+
+CAD window
+
+Chat box
+
+Iconic Status Diagram
+
+Badges + Leaderboard + Burndown + Volunteer Work Bank + Build an ADU
+
+Swarm Build Map
+
+Teaching Ambassardors
+
+icons
+
+icons
+
+icons
+
+icons
+
+icons
+
+Composition Window
+
+1. Build Credits - hour-to-hour conversion rate, pending Certification. Certification process - defined via RLF time lapse or other certified documentation. Badge system certifies all roles. Collaborate with existing time banks to make this real, with goal of assembling reliable 24 person teams. Contract: $100 for 2 day event, revenue covers build guide. Commitment must guarantee that people will show up in the future.
+
+OSRE
+
+$
+
+Page of contributions - on blockchain. Contributions tracked on immutable ledger.
+
+Role Definitions - builder, designer, engineer, graphics designer, video, construction manager, qc, Iconic CAD contributor (modules). Define qualification based on non-gameable badge and reputation system.
+
+## slide 17
+Iconic CAD Tutor v2.0
+
+CAD window
+
+Chat box
+
+Ambassador Teacher badge. Person submits a 1 minute short to OSE - used - and prepares a 5 minute condensed edit - for a specific microskill.
+
+Iconic Status Diagram
+
+Team + Leaderboard + Stats
+
+Swarm Build
+
+Teach
+
+Expands to full page clickable  index. Blanked out means it’s done. Green is ready to be ta
+
+Drag and Drop Icons
+
+Hybrid local-server architecture. Platform is run locally. Server is used for documenting state, retaining full scalability.
+
+Apply. Organize a build near you - distributed Extreme Manufacturing Protocol.
+
+$
+
++
+
+$
+
++
+
+Badges - define specific skills for FBCC, FBA
+Prize Money -
+Burndown - from 301 modules
+Camping with Power Tools Sessions - Weekend Prototyping Sesssions as soon as design is complete. Clear definition of done.
+Distributed Swarm Applications + map
+Number of Users
+
+icons
+
+icons
+
+icons
+
+icons
+
+icons
+
+$
+
+Invest in 10x Value Generation.  Collaborative Enterprise:
+Produce materials for sale - CEB, glass tile, lumber. Determine cost structure.
+
+Tell chat what you want. You can improve things, or do designs. Designs at any state are contributions (validations). Final incentive is: ADU for you, built in a weekend. Goal: capitalization of production infrastructure.
+
+Upload design to Git. Wiki embed auto generated.
+
+Abundance Enterprise
+
+Composition Window
+
+Requires a 3D printed scale model according to standards. 3D print is submitted to OSE as a viable scale model to practice with.
+
+Requires a 3D printed scale model according to standards. 3D print is submitted to OSE as a viable scale model to practice with.
+
+## slide 18
+link
+
+Applicability Conditions determine which of 40 dev steps are used.
+
+26 Design Derivation Steps
+(inside proces schema)
+
+Orchestration Loop is the agent mechanism that reads that schema and repeatedly decides what to do next. Verify Design Process
+Schema Validation
+
+represents process schema
+
+development steps, applicability rules, dependencies, deliverables, and gates
+
+Use OSE Spec in Design and Validation phase.
+
+963 modules across 6 sets
+
+Interface design - need housing interfaces
+
+https://wiki.opensourceecology.org/index.php?title=GVCS_Interface_Design_Standards
+
+## slide 19
+link
+
+## slide 20
+Iconic CAD Design Agent
+
+Iconic CAD Design Agent (Geometry)
+
+link
+
+Deriving a generic process for designing anything. Schemas and design integration first, tutor later.
+
+## slide 21
+MVP Test in Codex
+
+AI chat window -
+
+Result: handoff failed, most context was lost and ‘handoff prompt’ was way incomplete. Fix - resubmit the original conversations, see if that works at all - as all the former relevant info is there already.
+Day 1  record -
+Day 2 record -
+Day 3 record.
+
+## slide 22
+Iconic CAD for Housing
+
+Iconic CAD Geometries
+
+Enables a automated house documentation
+
+Measureless Design for Wiring, Plumbing, Water
+
+Wall, Window, Door Module Generator
+
+Truss Generator
+
+Plumbing Generator
+
+Electrical Box Generator
+
+Utility Channel Generator
+
+Heat Pump Generator
+
+Floor Generator
+
+Siding Generator
+
+PV & MountingGenerator
+
+Water Heaters Generator
+
+Final Water Connections Generator
+
+Water Service Entrance Generator
+
+Kitchen Cabinet Generator - Base, Top, Countertop
+
+Bathroom Cabinet Generator
+
+Gutter Generator
+
+Power Center Generator
+
+Trim Generator
+
+Roof Generator
+
+Automated BOM Generator
+
+Photographic QC with FreeCAD
+
+Exterior Trim Generator
+
+## slide 23
+How to Design Anything - Iconic CAD Geometry Derivation Using Existing Assets
+
+Iconic CAD Geometries
+
+BOM
+
+Review existing Bill of Materials found in the core documentation
+
+Review
+
+AI
+
+Parts
+
+Identify actual parts used
+
+Interfaces
+
+Examine interfaces from the main interface Diagram
+
+Interface
+Diagram
+
+Ask AI assistant to help you identify all the parts
+
+Exploded Part Diagram
+
+Ask AI to draw an exploded part diagram
+
+Scale Model Kit
+
+Produce a scale model kit of the design
+
+Scale Model
+
+Assemble scale model kit to validate geometry
+
+Derive real geometry from  scale model
+
+Tech Tree of Choices
+
+Encyclopedia of Mechanisms
+
+Ingenious Incrementalism
+
+Invert
+
+Break Down
+
+## slide 24
+Overview of a Technology
+
+Top Level Understanding
+
+Wikipedia
+
+Google Patents
+
+How to use: Search the technology or mechanism. Read the overview first, then note its purpose, major subsystems, standard terms, and references. Use this vocabulary to frame the CAD problem before modeling.
+
+McMaster Carr
+
+How to use: Search for a standard part, then filter by size, material, and specification. Open the closest match, use its dimensions/drawing as a reference, and download STEP or another 3-D CAD format for your assembly.
+
+How to use: Search the function or mechanism with technical keywords. Open promising patents and study the abstract, drawings, description, and claims to see how others solved the problem. Use inventor terminology and CPC classifications to find related prior art, then extract useful mechanisms, interfaces, and geometry concepts to inform your CAD design.
+
+Start by building a top-level understanding of the technology from broad references, standard components, and prior art. Then translate what you learn into a clear set of functions, interfaces, and geometry that can guide the detailed CAD design.
+
+## slide 25
+Deriving CAD Models
+
+CAD Models
+
+Find Existing OSE CAD
+
+AI CAD  Generators
+
+How to do: Search the [[Genealogies]] page for past work, or search the wiki in general
+
+Find existing CAD using outside resources
+
+How to do: Search [[McMaster-Carr]], manufacturer websites, [[TraceParts]], [[3D ContentCentral]], [[PARTcommunity]], [[MISUMI]], and [[GrabCAD]] for existing CAD. Prefer manufacturer- or supplier-certified models and STEP files. NIBCO has plumbing parts.
+
+Whenever you can describe an actual geometry, you can have AI generate it for you::
+1. Define what you need— Specify the component or assembly, function, operating requirements, and major constraints - any information that you have available.
+2. Ask AI to provide you with a FreeCAD  Macro to generate the actual geometry  — “Create a complete, self-contained FreeCAD .FCMacro that I can paste directly into FreeCAD’s Macro Editor and execute without installing anything or creating any other files. Put the AI schema as a Python dictionary at the top of the macro, and have the Python below it compile that schema directly into visible FreeCAD geometry. The macro must run as-is when I click Macro → Execute.”
+
+Examine known parts and reference designs from OSE and external resources to come up with a meaningful design.
+
+import FreeCAD as App
+import Part
+
+# ==========================================
+# AI SCHEMA
+# ==========================================
+
+schema = {
+    "object": "Square 2x6 Box",
+    "outside_width_in": 12.0,
+    "outside_length_in": 12.0,
+    "board_thickness_in": 1.5,
+    "board_height_in": 5.5
+}
+
+# ==========================================
+# SCHEMA -> GEOMETRY COMPILER
+# ==========================================
+
+INCH = 25.4
+
+W = schema["outside_width_in"] * INCH
+L = schema["outside_length_in"] * INCH
+T = schema["board_thickness_in"] * INCH
+H = schema["board_height_in"] * INCH
+
+# Use the current document or create one.
+doc = App.ActiveDocument
+
+if doc is None:
+    doc = App.newDocument("AI_Schema_Box")
+
+# Create an assembly container.
+assembly = doc.addObject("App::Part", "Square_2x6_Box")
+assembly.Label = "Square 2x6 Box"
+
+# ------------------------------------------
+# Front 2x6 — full 12 inch length
+# ------------------------------------------
+
+front = doc.addObject("Part::Feature", "Front_2x6")
+front.Label = "Front 2x6"
+
+front.Shape = Part.makeBox(
+    W,
+    T,
+    H
+)
+
+front.Placement.Base = App.Vector(
+    0,
+    0,
+    0
+)
+
+assembly.addObject(front)
+
+# ------------------------------------------
+# Back 2x6 — full 12 inch length
+# ------------------------------------------
+
+back = doc.addObject("Part::Feature", "Back_2x6")
+back.Label = "Back 2x6"
+
+back.Shape = Part.makeBox(
+    W,
+    T,
+    H
+)
+
+back.Placement.Base = App.Vector(
+    0,
+    L - T,
+    0
+)
+
+assembly.addObject(back)
+
+# ------------------------------------------
+# Side length between front and back
+# 12 - 1.5 - 1.5 = 9 inches
+# ------------------------------------------
+
+SIDE_LENGTH = L - 2 * T
+
+# ------------------------------------------
+# Left 2x6
+# ------------------------------------------
+
+left = doc.addObject("Part::Feature", "Left_2x6")
+left.Label = "Left 2x6"
+
+left.Shape = Part.makeBox(
+    T,
+    SIDE_LENGTH,
+    H
+)
+
+left.Placement.Base = App.Vector(
+    0,
+    T,
+    0
+)
+
+assembly.addObject(left)
+
+# ------------------------------------------
+# Right 2x6
+# ------------------------------------------
+
+right = doc.addObject("Part::Feature", "Right_2x6")
+right.Label = "Right 2x6"
+
+right.Shape = Part.makeBox(
+    T,
+    SIDE_LENGTH,
+    H
+)
+
+right.Placement.Base = App.Vector(
+    W - T,
+    T,
+    0
+)
+
+assembly.addObject(right)
+
+# Recompute the document.
+doc.recompute()
+
+# Show the complete frame.
+Gui.activeDocument().activeView().viewAxonometric()
+Gui.activeDocument().activeView().fitAll()
+
+print("AI Schema compiled successfully.")
+print("Outside dimensions: 12 in x 12 in")
+print("2x6 actual dimensions: 1.5 in x 5.5 in")
+print("Front/back boards: 12 in")
+print("Left/right boards: 9 in")
+
+Example of a box:

@@ -1,0 +1,333 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vROvgQVeQYQkVhQ7YYoLJ-CAv6Mdv70MmNJ0eyyvtZCF5Y98ZCjVcddzpE5ZDD2W1usuG-aM4pSMXSv/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Control_Panel; https://wiki.opensourceecology.org/wiki/DIY_Plug
+
+## slide 1
+3D Printed Control Panel: 12” frame D3D Mini
+Step 1 is to determine the minimum viable size
+
+SSR
+
+Power Supply Dual
+4A 24V
+1A 12V
+
+11”, sides snap in
+
+6”
+Bottom
+Snaps in
+
+Screen
+
+RAMPS
+
+10 mini, 12,14,16 are relevant here. For larger ones- mount the panel on rods
+14” is standard. 16” may be too much
+Make part redundancy the highest possible. Small panel can be hung on larger printers?
+10” version - do we do 120V? Yes if we reduce part count and power supply size
+For wiring module - 12” printer may be too small to fit wiring? Maybe put wiring on bottom
+Work this out in CAD
+
+GFCI
+
+Wiring Module
+
+## slide 2
+Part Fit - 12” version
+
+Modularity: It snaps into frame as a modular design
+Design for Repair: all components are easily accessible, no more than 5 minutes to replace. Design for Freedom (DfF)
+Easy component mounting: ideally via rail mounting. Snap-in DIN Rail? Design for Freedom (DfF)
+Modular Standards - Uses modular standards such as DIN
+Safety Cover - 120V parts are covered so cannot be touched
+Wire Box - It has compartment for wires
+Wire Holes - It has holes for wires going through, wires left to exact length needed
+1 piece print - It is printed in one piece to facilitate production engineering
+Product Ecology - control panel is swappable with larger 3D printers and CNC machines
+
+## slide 3
+Control Panel Concept
+
+gfci
+
+RAMPS
+
+Hole in side for wires coming through (needs detail)
+
+LCD
+
+Wire Box
+
+SSR
+
+PS
+
+## slide 4
+Control Panel Concept 2
+
+gfci
+
+RAMPS
+
+Hole in side for wires coming through (needs detail)
+
+LCD
+
+Wire Box
+
+SSR
+
+PS
+
+Fan
+
+Simplest: all on one plane, wire box behind, and components slip in to offset rails. SSR face is visible to see SSR function.
+Cover goes over SSR for safey.
+
+## slide 5
+Control Panel Concept 3
+
+gfci
+
+RAMPS
+
+Hole in side for wires coming through (needs detail)
+
+LCD
+
+Wire Box
+
+SSR
+
+PS
+
+Fan
+
+Simplest: all on one plane, wire box behind, and components slip in to offset rails. SSR face is visible to see SSR function.
+Cover goes over SSR for safey.
+
+Fan is on front face
+
+RAMPS is on back face
+
+Heatbed
+
+## slide 6
+Control Panel Concept 4: Coming Together
+
+gfci
+
+Hole in side for wires coming through (needs detail)
+
+LCD
+
+Snap-on
+Wire Box
+
+SSR
+
+PS
+
+Fan
+
+Simplest: all on one plane, wire box behind, and components are zip tied.  SSR face is visible to see SSR function. Cover goes over SSR for safey.
+
+Fan is on front face
+
+Heatbed
+
+RAMPS
+
+Fan on top of snap-on fan holder
+
+## slide 7
+Finishing -  1 piece printable - 6x10.5” panel - Hole Pattern
+
+Wire Holes
+Component Holes
+Cutouts for material saving
+Bend lines
+Wire box cover
+
+4 holes under
+
+2 holes under
+2 to side
+
+4 holes under
+2 above top
+
+4 holes under
+2 shared with power supply on right side
+Upper left hole is on side
+
+4 holes under
+Bottom right to the right
+Bottom left is on side
+
+## slide 8
+Finishing 2
+Wire Holes
+Component Holes
+Bend lines
+Overhang protection assumes panel is printed vertically
+
+cutout
+
+Cutout LCD Connectors
+
+Cutout SD
+
+Overhagng protection
+
+## slide 9
+3D Printer Control Panel
+3D Printed
+24V
+Silent drivers
+Snap-in mounting
+Former version:
+
+## slide 10
+BOM
+
+Power:
+[2] 24V/12V dual power supply, 100W
+[5] Silent drivers
+Brass spades
+GFCI outlet
+24V heater cartridge, 6 mm -
+24V extruder fan + ramps cooling
+24V print cooling fan - 5015
+Heaters:
+1. Nichrome wire - 24 and 26 gauge
+2. Butt connectors
+3. High T wire
+4. ¼” fiberglass sleeve
+5. Binder Clips
+Extruder
+1. [2] 24V Titan Aero. More 24V heater blocks.
+
+SSR
+Holders for RAMPS - 24V RAMPS
+Fuse for RAMPS - 24V RAMPS. 10A
+Arduino barrel jack
+Rock wool insulation
+8” beds
+Insulating washers?
+
+Fans - 24v
+Heater Block - 24V
+Power Supply
+Heatbed
+GFCI
+Steppers
+
+## slide 11
+3D Printer Power Requirements
+
+5 stepper motors, all running at same time - take 0.8 amps per phase - 6.00V	0.80A/phse	7.50 Ohms
+P=IV=0.8*6=4.8W
+P=I2R=.64*7.5=4.8W - YES, it checks out
+That is each phase - so total is 9.6W when 2 phases are  used.
+But this is really 4.8*1.4 according to this = 7W
+Add 20% drive inefficiency, for 8.4W
+=>42W total for 5 motors
+Extruder - 40W standard, 80W for supervolcano
+Heated bed is external
+Electronics
+Arduino Mega appears to take under 1 Watt
+Smart Controller - <1W
+Blower Fans - 1-3W - depends on type. 2W here
+X2 of them for double cooling - 4W.
+Extruder Cooling fan - 1.2W
+Total electronics - 7.2W
+Total = 42+40+7
+=89w
+At 24V, 4A should be sufficient
+24-12 DC-DC converter
+
+$11
+
+$16 9A
+
+$14
+
+12/24V Tofke Dual Output $13
+
+## slide 12
+More Small Power Supplies
+
+Small adjustable - 3a max
+4 pack $8
+36V 5A $15
+
+$14
+
+## slide 13
+z
+
+3D Printed Control Panel: 10” frame
+
+SSR
+
+Frame
+
+Dual Power Supply
+
+Screen
+
+RAMPS
+
+Power Terminal w/ Ground
+
+Design Rationale:
+1. All wiring is readily accessible
+a. Panel dismounts to remove components
+b. Wiring can be disconneced readily
+2. Panel Snaps into bottom and side frame members
+3. All wiring pokes through holes in panel for neatness
+4. Every wire is accounted for
+5. Excess wiring hides behind the front panel - 2 panels make a sandwich that traps wires, allows airflow
+6. Panel for printer can be printed in one piece with the same printer
+7. Includes GFCI for safety - universal safety feature for 120V, safety level better than ground
+
+GFCI
+
+## slide 14
+GFCI
+
+Design Rationale:
+
+1. Wire a power cord to it, from there it has terminals for the rest of the system
+2. Foolproof-most way to produce safety; for all practical purposes, operator becomes unshockable
+
+$20
+
+$8
+
+McMaster
+
+## slide 15
+GFCI + Plugs
+
+Open Source Plug detail :
+
+
+1. 3D print a plug
+2. Spades + 3D Printing = DIY plug -
+3. Spade terminals - ¼” x 1/16” size, 11/16” long
+a. Copper, bronze  - ¼” 16 gauge - $2.55 for 12” - enough for 5 plugs - or 50 cents per plug
+b. Aluminum - $2 for 2’ - 20 cents per plug
+c. Aluminum Amazon - $9
+d. Brass amazon - $11
+e. Brass strips - $1.40 for 1’ - 30 cents per plug
+4. Note: flat spades like this can serve  a multitude of plug applications, such as the cordless drill battery packs
+5. DIY Level 2 - roll nails or other rounds to get 16 gauge flats.
+
+$8
+
+## slide 16
+3D Printed Control Panel: Relay
+Small one. Non industrial grade.

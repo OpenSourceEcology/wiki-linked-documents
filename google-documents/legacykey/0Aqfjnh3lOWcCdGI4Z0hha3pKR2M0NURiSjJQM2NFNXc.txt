@@ -1,0 +1,198 @@
+Title: Open Source Ironworker (Shear Table) Development Board
+Source: https://spreadsheets.google.com/ccc?key=0Aqfjnh3lOWcCdGI4Z0hha3pKR2M0NURiSjJQM2NFNXc
+Linked from: https://wiki.opensourceecology.org/wiki/Daily_Product_Development_Meeting
+
+## sheet: Development Work Product Summar
+#	DELIVERABLE	PROTOCOL	LINK TO WORK AND PRODUCTS
+	CRITICAL ELEMENTS		http://opensourceecology.org/wiki/Critical_Dev_Path_v9/21/13
+1.0	DASHBOARD - the intro page	http://opensourceecology.org/wiki/Machine_Dashboard
+2.0	REQUIREMENTS - what is needed	http://opensourceecology.org/wiki/Requirements
+3.0	MODULES - breakdown of machine into parts	http://opensourceecology.org/wiki/Modules_Breakdown
+4.0	INTERFACE DESIGN - how the modules fit together	http://opensourceecology.org/wiki/Interface_Design
+5.0	CONCEPT - first step in actual design work	http://opensourceecology.org/wiki/Concept
+6.0	INDUSTRY STANDARDS - and history	http://opensourceecology.org/wiki/Analysis_of_Industry_Standards_Protocol
+7.0	TECH TREE OF CHOICES - specifying development path	http://opensourceecology.org/wiki/Tech_Tree_of_Choices
+8.0	CALCULATIONS	http://opensourceecology.org/wiki/Basic_Calculations
+9.0	3D CAD	http://opensourceecology.org/wiki/3D_CAD_Design
+10.0	2D CAD	http://opensourceecology.org/wiki/2D_CAD_Design
+11.0	CAM FILES	http://opensourceecology.org/wiki/CAM_Files
+12.0	HYDRAULICS DIAGRAMS	http://opensourceecology.org/wiki/Hydraulics_Diagrams
+13.0	BILL OF MATERIALS	http://opensourceecology.org/wiki/How_to_Make_a_BOM
+14.0	CUT LIST	http://opensourceecology.org/wiki/Cut_List
+15.0	FABRICATION DRAWINGS	http://opensourceecology.org/wiki/Fabrication_Drawings
+16.0	EXPLODED PARTS DIAGRAM	http://opensourceecology.org/wiki/Exploded_Part_Diagram
+17.0	REVIEW	send to forums, publish on blog, send to Subject Matter Experts, etc.
+18.0	BUILD INSTRUCTIONS	http://opensourceecology.org/wiki/Build_Instructions
+19.0	SHOT LIST	http://opensourceecology.org/wiki/Shot_List
+20.0	BUILD TIME DATA	http://opensourceecology.org/wiki/Build_Time_Data
+21.0	BUILD TIME LAPSE	http://opensourceecology.org/wiki/Build_Time_Lapse
+22.0	BUILD PICTURES	http://opensourceecology.org/wiki/Build_Pictures
+23.0	BUILD VIDEO	http://opensourceecology.org/wiki/Build_Video
+24.0	DOZUKI INSTRUCTIONAL PROCEDURE	http://opensourceecology.org/wiki/Dozuki_Instructional
+25.0	DESIGN PROBLEM STATEMENT	http://opensourceecology.org/wiki/Development_Approach	https://docs.google.com/a/opensourceecology.org/drawings/d/1yp3DInGt6DzvtYVSmJ7HzYmBsalZyJS5cg1pv07ljC0/edit
+26.0	DESIGN COLLABORATION	focus is on file conversions, manipulations, etc - from ready files
+27.0	Range of Motion Design	http://opensourceecology.org/wiki/Range_of_Motion_Design
+28.0	3D CAD REVIEW	http://opensourceecology.org/wiki/3D_CAD_Review
+29.0	Bolting Pattern	Show visual representation of bolts and order in which they are put in
+30.0	CAE analysis (structural, drag, thermal, power analysis; list of software to use)	http://opensourceecology.org/wiki/CAE_Analysis
+31.0	functional diagram	http://opensourceecology.org/wiki/Functional_Concept
+32.0	3D Assembly Animation	http://opensourceecology.org/wiki/3D_Assembly_Animation
+33.0	CAM files - DXF, milling, etc	http://opensourceecology.org/wiki/CAM_Files_Protocol
+34.0	Visual Bill of Materials	Take a Bill of Materials and create a google drawing or similar that allows you to create a visual of all parts as clippings from the web. This lends itself to mass online collaboration.
+35.0	Conversion of Sketchup Layers into Build Sequence	http://opensourceecology.org/wiki/Sketchup_Layers_to_Build_Sequence
+36.0	Sketchup to Instructional	http://opensourceecology.org/wiki/Sketchup_to_Animation_Protocol
+37.0	conversion of Sketchup to rendered animations	take a sketchup file and convert into Blender for manipulation into an animation
+38.0	ELECTRICAL
+39.0	Logic Diagram	http://opensourceecology.org/wiki/Flowcharts
+40.0	Electronics Schematics	post a circuit diagram. use Upverter for collaborative design.
+41.0	Electronics Layout	use a layout editor and post file. This file can be sent out for manufacturing.,
+42.0	Wiring Diagram	post a wiring diagram
+43.0	Software	upload control software or any other software
+44.0	Firmware
+45.0	GRAPHICS, ANIMATION, EXPLAINERS
+46.0	Machine/Module Infographic	http://opensourceecology.org/wiki/Machine_Infographic
+47.0	How it Works + Logic	basic physics/mechanisms description of how a machine or module works, and logical steps to the function
+48.0	Design Rationale	http://opensourceecology.org/wiki/Design_Rationale
+49.0	Explainer Video Script	http://opensourceecology.org/wiki/Explainer_Video_Script
+50.0	Explainer Video	http://opensourceecology.org/wiki/Concept_Video
+51.0	Exploded Part Diagram - Sketchup Animation	http://opensourceecology.org/wiki/Exploded_Part_Diagrams
+52.0	RAPID PROTOTYPING / TEST-DRIVEN DESIGN
+53.0	test-driven partial prototype test procedure	design a simple experiment that allows certain features to be designed and built without having to build the complete machine.
+54.0	Model Laser Cutting 2D File	http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+55.0	Model Laser Cutting	http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+56.0	Buildout of Laser-Cut Model	http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+57.0	Model Build Pictures	http://opensourceecology.org/wiki/Model_Build_Pictures
+58.0	Partial Prototype Build and Video	http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+59.0	Partial Prototype Data Collection
+60.0	BUILD PREPARATIONS
+61.0	Workshop Map and Workflow
+62.0	Master Review Checklist for Build Preparation
+63.0	Fabrication Diagram	http://opensourceecology.org/wiki/Fabrication_Diagram_Protocol
+64.0	List of Tools, Consumables, Infrastructure, and Supplies needed	http://opensourceecology.org/wiki/Tools-Supplies-Infrastructure_Preparation
+65.0	BUILD AND BUILD REVIEW
+66.0	Build Checklist (Includes Safety, and Data Collection Checklists - includes column for issues and desired changes. Since we want to use a distributive enterprise, collaborative production approach - we need to include optimization and social aspects)	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArpE5Y9PpJCXdHJvVFZjR2FJd2tCVmNtc09RXzc5Rnc#gid=0
+67.0	Prototype Assessment - note - put this into Build Quality Control	http://opensourceecology.org/wiki/Prototype_Assessment
+68.0	TESTING AND DATA COLLECTION
+69.0	Test Procedures and Data Collection	http://opensourceecology.org/wiki/Testing_Protocol
+70.0	Suggestions and Solutions towards Product Release	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0Aqfjnh3lOWcCdEFhNlk4OTB0bl9NYVJxWlM2YmpQeVE#gid=0
+71.0	ENTERPRISE
+72.0	Operating manual	publish a guide for how to operate the machine.
+73.0	economic analysis	discuss materials cost, overhead cost, consumables cost, labor costs, and any other costs associated with production
+74.0	collaborative production business model	develop a model of production based on digital age reskilling workshops
+75.0	Development Workflow Infographic	http://opensourceecology.org/wiki/OSE_Workflow_Infographic
+76.0	Event Organization	http://opensourceecology.org/wiki/Production_Event_Organization
+## sheet: Master Development Process Step
+Master Development Process Steps	Covered?
+Performance Requirement for each machine (repository)	yes
+Uploading draft spec for each machine based on performance requirements (including data)	no
+Produce product roll schedule out based on Strategic goals and objectives	no
+Assign an estimated build completion date	no
+ID Human resources needed	no
+Recruit for HR resources	no
+Source number of camera people with gear at builds (in KC)	no
+Research	no
+ID Materials	no
+Source Materials for R & D	no
+Evaluate RC Product Concept Inputs	no
+Refine Requirement for machine	no
+ID motors and cylinders that will be used in Machine	no
+Approve and document for accountability Baseline Requirements	no
+Outline basic structure (stick drawing)	no
+Create Product Concept	no
+Review Product Concept	no
+Approve Baseline Product Concept	no
+Design Team moved to 3D designing	no
+Create infographic	no
+Upload infographic to Dozuki	no
+Create or establish Dozuki /Development template	no
+Build Product Development Schedule - ID completion date	no
+Integrating Product Plan into a Master schedule (PM)	no
+DPV oriented to materials being used - video created	no
+Divide machine into modules	no
+Divide modules into assemblies or components	no
+Assign modules/components to DPVs	no
+Review of OSE Design Tenets - chance for PL to provide additional design concerns	no
+Design Basic Frame Assembly	no
+Design basic sub assembly / modules	no
+Upload versions of CAD modules to wiki daily/hourly	no
+External Review of design	no
+Approve Baseline of Frame, sub assemblies, modules	no
+Compile all frames into one CAD file	no
+Verify interface functionality	no
+Calculation of basic structure movement	no
+Geometry ROM	no
+Fasteners/bolt pattern	no
+Basic Design	no
+Informal Designer review	no
+Redesign?	no
+QA/Redesign if necessary	no
+Redesign?	no
+Design Hydraulics Schematics	no
+Controls Schematics	no
+Pulley/motor placement	no
+Fasteners/bolt pattern	no
+Geometry ROM	no
+Structural and systems analysis	no
+QA redesign if necessary	no
+Redesign?	no
+Build scaled down prototype	no
+identify issues	no
+design iteration to include issue resolution	no
+Develop test strategy to determine what requirements to test	no
+develop implementation of test plan to identify if/what outside testing resources are needed	no
+Accept design based on success of scale model	no
+BOM	no
+ID support equipment - safety gear	no
+source parts and materials	no
+create DXF/STL file	no
+Order support equipment	no
+work instructions	no
+instructions to DM to identify triggers for script	no
+Material order	no
+Materials delivered to FeF	no
+Materials inventories inspected	no
+develop work flow of build - include assigning people (Flow of work through time, space and people)	no
+Include documentation points - what needs to be documented	no
+include in work flow that each module (central activity hub) has dedicated documentor at build	no
+Every documentor has smart phone with dozuki app	no
+create cut list	no
+document work flow on whiteboard in workshop	no
+safety briefing	no
+cut materials	no
+begin documentation of lessons learned (feeds)	no
+Basic module assembly	no
+assemble basic sub assemblies /modules	no
+assemble basic frame (Ex. Rolling chassis)	no
+Integration of electronics, control systems, etc.	no
+final assembly of machine	no
+Visual conflict inspection	no
+safety inspection	no
+functional test	no
+QA - loops back to appropriate build phase step as needed	no
+approve build	no
+operational tests	no
+field test (failure, actual load capacity, etc.)	no
+prototype assessment	no
+update end user design and work instructions	no
+Decision - Video instructional or not	no
+delivery prep - break edge, OSE Label, Final Photos with build participants	no
+Compile video and photos for DM to deliver to assistant editors	no
+Material to team of remote cards loggers and assistant editors	no
+Organize material into stock footage library	no
+Organize stock footage library for editing and or 3rd party use	no
+3rd party use	no
+Develop scrips	no
+Graphics development	no
+Edit stock video	no
+music library	no
+edit video into a documentary series and or promo films	no
+record voice following video script	no
+email voice record to DM	no
+Compile documentary series and promo films for fans and funders	no
+assign team to documentation tasks	no
+create dozuki instruction manuals (photos, video & graphics)	no
+QA Dozuki Manuals	no
+Publish Dozuki Manuals	no
+Develop How to Instructional Videos	no
+QA How to instructional videos	no
+Publish Dozuki Manuals	no

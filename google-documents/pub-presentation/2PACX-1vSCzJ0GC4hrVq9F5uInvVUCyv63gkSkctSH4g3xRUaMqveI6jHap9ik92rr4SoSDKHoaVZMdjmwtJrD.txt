@@ -1,0 +1,227 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSCzJ0GC4hrVq9F5uInvVUCyv63gkSkctSH4g3xRUaMqveI6jHap9ik92rr4SoSDKHoaVZMdjmwtJrD/pub
+Linked from: https://wiki.opensourceecology.org/wiki/12_Printer_Production_Engineering; https://wiki.opensourceecology.org/wiki/24V_Power_Supply
+
+## slide 1
+Change Log
+1: Insulated Heated Bed
+2: 3D Printed Control Panel
+3: Electronics Box
+
+## slide 2
+4’x8’ Steel Sheet Cut Pattern. Download File
+
+12 Printer Production Engineering
+
+1. 1 sheets of 4x8’ material makes 12 frames -  16, 14, 12, 10” versions, where the latter is 6” bed. Note picture below doesn’t have holes in the inner cutout.
+
+## slide 3
+1                    2                      3                      4                       5                         6                        7                       8
+
+8 Hour Workflow
+
+Wire the Power Cord
+
+Cutting Rods
+
+Chamfering
+
+1. Abrasive saw with stop jig
+a. 5 seconds per cut
+b. 8 axes=16 rods +3 = 19 rods per
+i. ~12” rods mostly
+ii. 4 short ones
+iii. 2 short for bed - eliminate shortness
+c. 228 rods total
+d. 19 minutes total
+2. Rod chamfering bit
+a. 3 seconds, 2 sides
+b. 456 chamfers total, 1368 seconds
+c. 22.8 minutes chamferingc
+
+Cut PEI
+
+Assemble
+
+Electronics
+
+Rods
+
+1. Simplify extruder for geardown
+2. Use clamp-down nozzles
+
+Heat Bed
+
+Extruder
+
+Cut adhesive
+
+Plug in Stepper Drivers
+
+Wire Height Probe
+
+1. Use TMC2130 to get rid of height probe
+
+## slide 4
+Apr                              May                                Jun                                Jul                                  Aug                                     Sep                                   Oct                                Nov
+
+12 Printer Production Engineering Overview
+
+3D Printed Control Panel
+
+8” Printer Welded
+
+8” Printer  Bolted
+
+3D Printed Elect. Enclosure
+
+4,6,8,12” Steel CNC File
+
+6”  Printer
+
+120V  Fast Heating Bed
+
+24V Controls
+
+CAD Update
+
+Design or Buy
+
+Silent Drivers
+
+## slide 5
+Frame Nesting Optimization
+
+1. 1 sheets of 4x8’ material makes  16, 14, 12, 10, 8” frame sizes versions
+2. These can make printers with 12”, 8”, 6”, and 4” print areas.
+a. Can make 6” and 5” versions - D3D mini and D3D Micro
+b. Options are: 16-12 - D3D Macro
+c. 14-8- Standard
+d. 12-8 - Standard
+e. 10-6 - Mini
+f. 8-4 - The Micro Scavenger
+i. Useful for remote workshops
+3. 15 frames from one sheet,
+a. Down to $10 materials only
+cost per frame in
+optimized case
+
+6”
+
+6”
+
+6
+
+4”
+
+4”
+
+4”
+
+3x16, 3x14, 3x12, 3x10, 3x8
+
+Inner Cuts are
+ heatbeds here
+
+9 Beds are needed here
+
+## slide 6
+Frame Notes
+
+1. Inner cutout can have ¼” outward notches to allow grabbing with clops as in https://wiki.opensourceecology.org/wiki/Insulated_Heatbed
+2. Inner Cutout geometry should be possibly notched for some of them - depends on decision to use 8” inner cutout. That is possible only with DIY extruder milled with D3D.
+
+## slide 7
+D3D Micro
+The Scavenger
+
+PVC simple, but good performance
+Main advantage: small demo machine for traveling presentations as an education experience. May not necessarily be a machine for sale, but possible if we make it into a 6” and make it more like the Mini
+3 Axes only for basic motion
+50 mm/sec printing - not fast, but works well
+PEI for scavenging left over materials
+½ the material cost of standard versions
+
+## slide 8
+Heat Bed
+
+Usage notes - can run at 12V, 24V, or 24V on 12V terminals
+3 Ways to run this? 24V on 12V terminals
+Note wiring:
+Note: contradictory info at RepRap wiki on wiring
+1.5 ohm resistance on 12V
+P=IV and V=IR and I=V/R, so P=V2/R = 144/1.5=100W at 12V ?
+I=V/R=12/1.5 = 8A - only 8A on 12V?
+P=V2/R = 576/1.5=400W at 24V
+i. Is this rated for 24V like this?? Yes
+according to this.
+ii. I=24/1.5=16A. Doable?
+5.2 ohm resistance on 24V
+P=V2/R = 576/5.2=110W at 24V ?
+Note that OSE Marlin does not have PID
+enabled for the heated bed (see configu-
+ration.h.  See firmware settings.
+
+## slide 9
+Heat Bed Improvements
+
+This post says 400W through MK3 heatbed is not advised. Are the traces not built for 16A?
+Yes - works fine for 400W. Longevity decrease?
+Yes - but tune PID settings to PWM mode with 250W, double the standard 110W on last page
+Yes - at least with 19V - so enable PID
+Right now starting from normal temp takes much longer for the bed than for the hot end. Ideal: bed heats up as fast as extruder.
+Go to 24 and enable PIDTEMPBED - which is currently disasbled
+//===========================================================================
+//============================= PID > Bed Temperature Control ===============
+//===========================================================================
+// Select PID or bang-bang with PIDTEMPBED. If bang-bang, BED_LIMIT_SWITCHING will enable hysteresis
+//
+// Uncomment this to enable PID on the bed. It uses the same frequency PWM as the extruder.
+// If this is enabled, find your own PID constants below.
+//#define PIDTEMPBED
+
+Check out discussion on Solidoodle with example - http://www.soliforum.com/topic/1720/massively-improved-bed-temp-stability-if-you-enable-pid/
+If we use 24V on 12V leads - we should limit max duty cycle to a safe range. Full duty cycle may work - see if it is safe.
+Ultimaker discussion mentions 260W rating of MK3 heatbed.
+P=IV -> means I=260/24=11A rating. 11A of 16A is 69% duty cycle, or 175 of 255
+
+## slide 10
+Moving to 120V Heat Bed - bypass large power supply, which is ecologically less friendly
+
+$13 on Banggood
+$40 on Aliexpress for 120V, 600W
+$12 on Aliexpress, allows selection of 120V vs 220V.
+
+## slide 11
+Going to 24V
+
+Arguments for: v1 engineering
+RAMPS 1.6 - with TMC2130 quiet drivers; not. Just go with TMC2208
+Don’t worry about 1.6 - questionable improvement if we use external bed switching
+
+## slide 12
+Chamfering Rods
+
+1. Use deburring tool -
+2. External Unibur - Amazon, Ebay $8
+
+## slide 13
+Reducing Physical Size of Power Supply
+
+We need a 360W  power supply -
+30A at 12V or 15A at 24V
+Elongated: (but 220 input at 30A)
+But Get rid of 12V heatbed -and use smaller supply.
+
+7.8 x 3.6 x 1.6 inches
+
+223x68x40mm
+8.8x2.7x1.6 “
+
+Standard:
+220x120x50mm
+8.7x4.7x2 “
+
+8.46*4.53*1.18”
+
+Go to 120V heatbed

@@ -1,0 +1,67 @@
+Title: Live ISO Creation
+Source: https://docs.google.com/presentation/d/1gZRXzfFK03bW6OEkkI-8VKIgZnziD9hu268y8tQPDHE
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Live_ISO; https://wiki.opensourceecology.org/wiki/D3D_Product_Testing
+
+Live ISO Creation
+Notes by Marcin, 3/16/16
+Opened it in Archive Manager:
+
+Trying to extract Porteus.iso to the USB using archive manager:
+
+Live ISO Creation 2
+Extracting to my Desktop works: I double-clicked on porteus.iso, and it opened up in Archive Manager. In Archive Manager, I hit the extract button, and selected Desktop as extraction location.
+
+So now correct the permissions to extract into the USB. (‘You don’t have the right permissions to extract to folder xxxxxxxxxxxxx’)
+
+In Porteus, I right-clicked on the USB stick and reqeusted to Format to Ext4 - then the permissions changed and copying file to USB worked.
+
+
+USB Permissions
+To change USB permissions: sudo chmod 666 /dev/sdb1
+After this, the permissions are still root only.
+
+
+Solution 
+Tom corrected the file and I used ddrescue - see notes - to copy the material to the USB disk.
+
+From there, following instructions here, and got to:
+
+
+
+
+
+
+What to do? This is ok - the ddrescue already installed the software:
+
+Solution 2 
+When I tried to boot from USB (F12) - solinux.bin missing or corrupt
+
+Retrying following procedure from Tobben. Extracted with Archive Manager. Ran the installer, got an error:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Error corrected ----------------------------------------------->
+
+
+Notes
+Lsblk - lists addresses of all devices on computer
+Fb318255-1711-4722-8c92-2eacb4470e6a
+sudo chown -R marcin /media/marcin/fb318255-1711-4722-8c92-2eacb4470e6a - to enable writing to the USB
+Gain control of desktop - sudo chmod 755 Desktop
+sudo chown marcin Desktop
+
+
+Tiom’s Procedure Notes
+When trying to boot from USB upon following Tom’s procedure- 
+isolinux.bin missing or corrupt

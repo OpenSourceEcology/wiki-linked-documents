@@ -1,0 +1,39 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRy4Ai4PlEcblXHuXLxK5Xl2PNbKoPGn4HJVRx0FTzqd6XEmd5PVghV-CwwpuulZAWjLO6pbR4is32_/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Circuit_Mill_Workshop
+
+## slide 1
+Day 1
+
+Day 1.
+9:00AM-11:00AM - OSE + OCI intro + People Intros
+9:00AM-10:00AM - What is a circuit board, and how are they manufactured  (http://www.voltfolio.com/main/content/notes-circuit-board-construction)  Overview of the Circuit Mill and its Design Rationale.
+11:00AM-4:00PM - Construction of Circuit Mill. Provide time for "teachable moments" like failure modes, AC wiring, Firmware uploading, etc.
+4:00PM-5:00PM - Initial Calibration & Characterization. Let's identify what we need to address tomorrow. Teach that the design process ALWAYS includes debug.
+5:00PM-6:00PM - Composition of an electronic device. What is a circuit made of on a more macro scale - power supply, controller (op amps or microcontroller), etc. Types of signals.
+6:00PM-7:00PM - How to start your design. The design flow and design process behind an electronic device.Where to find the resources and how to start communicating an idea that you want to make. A simple concept image (http://opencircuitinstitute.org/sites/default/files/designfiles/4chrelay.pdf). Breaking down an electronic device into parts to understand it. Reading data sheets. Identify what you need to learn.
+7:00PM-8:00PM - A more in depth look at the types of fundamental components and building blocks of electronic circuits and their functions. Overview of OCI Part Library and how a small number of parts can provide different needs.
+8:00PM-9:00PM - A more in depth look at power supplies for practical machines - their types, and their basic architecture. How they apply to welders, lasers, plasma cutters, induction furnaces, and off grid power. Linear vs switch mode power supplies.
+
+## slide 2
+Day 2
+
+9:00AM-9:30AM - Quick review of yesterday.
+9:30 AM-12:00PM - Calibrate Mill. Analyze and critique results. Cut small and quick designs. Selecting milling and drilling bits. Throughout the rest of the workshop - cut designs to further hone accuracy.
+12:00PM-2:00PM - A more in depth look at signals and sensors. What they are and how to make them do what you want (IE filters, amplifiers, converters etc). Introducing analog, digital, serial, and PWM signals. Discussion of sensors and what types of signals they generate. Internet of things sensors. Choosing one sensor vs another. How to convert analog voltage and bringing it into arduino. Noise and what it does to a signal, and how to get rid of noise. Amplifiers: if you have a small signal and amplify it like a guitar amplifier.
+2:00PM-4:00PM - A more in depth look at controllers. What they are, how to make them do what you want. How to interface them with your circuit. We will a microcontroller chip and discuss how you can make an Arduino out of it: all the support infrastructure of a microcontroller chip. Is there an arduino in a computer? What does a processor do? A microcontroller vs computer controller. Memory, arithmetic, input/output.
+5:00PM-6:00PM - KiCAD - Schematic Designs - the symbolic representation of a circuit.. Open source toolchain to generate circuit design, and to produce them. Using part libraries: emphasizing
+6:00PM-7:00PM - KiCAD - PCB Designs - the physical layout of a circuit..
+7:00PM-9:00PM - Why and how to measure voltage and current. An oscilloscope allows you to visually understand what is going on inside wires. It allows you to troubleshoot, visualize, and understand what goes on in a circuit. They are used primarily for time-varying signals. Oscilloscope vs. multimeter.  Did you know that you could use Arduino to build a simple yet highly functional oscilloscope - a tool used to view electronic signals. Guided design and build of an Arduino Oscilloscope with signal conditioning. We will use 2 common platforms: Arduino and the Processing Programming Environment for visual artists. Using a simple Processing Program, we will display the oscilloscope output on a computer, while taking data with the Arduino.
+
+## slide 3
+Day 3
+
+9:00AM-11:00AM - Review of yesterday. Present and refine ideas. Need to let them stew for awhile - think about what they want.
+11:00AM-2:00PM - Proper Soldering & design validation. Using boards cut form the mill - design validation is once you have a circuit - and mill it out - and solder it - you test the circuit step by step as you build it (populate it) to validate a circuit as you go along.
+2:00PM-7:00PM - Work on individual or group designs with full open source toolchain. Sourcing parts. Keep time for "teachable moments" & issues that everyone may face. Adjustable to any value. No arduino. We will choose from a number of prepared circuits, or if you feel confident, you can do your own design. One prepared option is a Power Supply - Boost switch mode power supply DC to higher DC. Suggestions from audience are welcome. Select from OCI options + Open Source Power Meter
+7:00PM-8:00PM - Presentations and design review. Casually present & talk about designs. Here is where we, as instructors, validate if we've achieved our educational objective.
+8:00PM-9:00PM - Recap of Everything. Q&A.
+
+Homework - Solar charger - http://opencircuitinstitute.org/content/solar-battery-charger
+Inverter = http://opencircuitinstitute.org/content/extra-basic-inverter . Yellow things in inverters do smoothing.

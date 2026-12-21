@@ -1,0 +1,206 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR-2IqzJXDH3iXX4a-SZFaww6isLhICWg1To3SUGjmg_J6T6bVklur91d3uKLQhy-D9x6GO4WACwtwS/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Pulleys,_Sprockets,_and_Screws
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Pulleys, Sprockets, and Screws
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Pulleys, Sprockets, and Screws  - Table of Contents 1
+
+Summary – How to implement power transmission in direct drive and geardown without using meshing gears. GT2 belts. 3D printed pulleys. Chain drive as tracks. Pulley-based geardown. 3D printed belts. Mechanical advantage of a screw. Application of screw to motion and clamp-down.  Applications – we can create large gear reduction with screws, and high accuracy or torque with proper belts. You will learn basics of doing this on small and large scales.
+
+1. About Pulleys, Sprockets, and Screws.
+1.1. Advantages of not using meshing gears
+1.1.1. Advantages of using direct drive
+1.2. What is a Pulley - pulley for force amplification and pulley for drive
+1.2.1. Design rationale of GT2 Pulley and GT2 Belt
+1.2.2. The Idler Pulley or bearings
+1.2.3. Closed pulleys for force amplification
+1.2.4. Open pulleys for force amplification
+1.2.5. Set screws vs shaft collar vs double split shaft collar
+1.2.6. Common failure modes - set screw, misalignment
+1.2.7. Product ecology - CNC Construction Set,  conveyors, balers
+1.2.8. Selection criteria - pulley & belt vs chain
+1.3. What is a sprocket and chain - diagram
+1.3.1. Chain and sprocket for higher force
+1.3.2. Diagram of a chain link
+1.3.3. Diagram of a chain application - bulldozer
+1.3.4. Design rationale for a track with high torque  motor
+1.3.5. How sprockets work - round part + points
+1.3.6. Common failure modes - slipping, wear
+1.3.7. Applications:  chain drive, chainsaw, large chainsaw (trencher), and tracks
+1.4. Screws for drive and clamping
+1.4.1. Diagram of or screw drive
+1.4.1.1. Threaded rod
+1.4.2. Screws and ball screws
+1.4.3. Bolts  for clamping - clamp force
+1.4.4. Applications of screws  - car jack, house jack, Box Beam Sourcebook
+
+## slide 3
+2. Design considerations
+2.1. Modularity considerations
+2.2. Designing for a vibration, heat, fatigue,
+2.3. Access to screws, design for disassembly, mountability of chain and sprocket, tensioning
+2.4. Stacking pulleys and sprockets
+2.5. Mounting - single vs multiple pulleys
+2.6. Belt design
+2.6.1. Common profiles (pT15)
+2.6.2. GT2 - and accuracy
+2.6.3. Herringbone for self-alignment
+2.7. 3D printed belts and pulleys
+2.7.1. Belt Design Rationale
+2.7.2. Reinforcement via dual material printing
+2.7.3. Reiforcement with fiber embedding
+2.7.4. Pulley Design Rationale
+2.7.5. Cost - rubber filament is $20/spool or Ninjaflex at $100
+2.8. Belt alignment and tensioning
+2.8.1. OSE Universal Axis Belt Tensioning mechanism
+2.9. Stacking multiple belts and pulleys
+2.10. Scalability limits - intensive and extensive
+2.11. Case Studies
+2.11.1. Universal Axis belt drive system
+2.11.2. Universal Axis with screw drive?
+2.11.3. Lathe drive
+2.11.4. Continuously variable transmission
+2.12. Calculations - belt strength and stretch
+2.13. FreeCAD Rubber Simulations
+
+Pulleys, Sprockets, and Screws  - Table of Contents 2
+
+## slide 4
+3. System integration considerations
+3.1. Mounting Pulleys to the Universal Axis
+3.2. Mounting multiple pulleys
+3.3. Using larger components for heavy duty CNC applications
+3.4. Mounting stepper motors to pulleys
+3.5. Mounting motors with planetary geardowns to pulleys
+3.6. Integrating sprockets with couplers
+3.7. Using pulleys for CNC spindles
+3.8. Alignment, tighness.
+3.9. Universal Axis tightness adjustment
+3.10. System integration - safety, heat, environment
+4. Designing your own pulleys, sprockets, and screws
+4.1. FreeCAD part library
+4.2. FreeCAD and OpenSCAD part generators
+4.2.1. Pulley
+4.2.2. Sprocket
+4.2.3. Screw - fasteners in FreeCAD,
+4.2.4. Geardown - split ring
+4.3. Admissible parts - vBOM
+4.4. Designing an open source metal sprocket  in plastic, rubber,  and metal
+4.5. Design checklist
+5. Building pulleys and sprockets
+5.1. Sourcing parts - Amazon, McMaster, Surpluscenter, local ag metal shop
+5.2. Tools and materials
+5.3. Fabrication
+5.3.1. 3D Printing and considerations
+5.3.2. CNC Cutting considerations - for bulldozer
+5.3.3. Grinding
+5.3.4. CNC Milling of sprockets
+5.4. Assembling
+5.5. Build cost in different scenarios
+5.6. Build checklist and quality control
+5.7. Testing and data collection - what to test for
+
+Pulleys, Sprockets, and Screws  - Table of Contents 3
+
+## slide 5
+6. System Integration
+6.1. Case study of Universal Axis: attachment of drive units
+6.2. Case study of Universal Axis: spindle mounting
+6.3. Case study: sprocket + chain: drive and digging
+6.4. Product Ecologies and minimum part set
+6.5. Operator ergonomics and considerations
+6.6. Safety measures - enclosures, lockout, remote contro app with the Universal Controller
+6.7. Measuring torque, speed, and power
+7. Further Resources
+
+Pulleys, Sprockets, and Screws  - Table of Contents 4
+
+## slide 6
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 7
+2.6.1. Self-Alignment of Belts and Pulleys
+
+1. Self-Aligning Belt
+2. Self-aligning idler
+
+Note how this could be an inside-planetary driven wheel - see Geardowns lesson
+
+## slide 8
+2.3.1. 3D Printed Belt Design
+
+1. Self-Aligning Belt
+2. Self-aligning idler
+
+## slide 9
+2.6.2. GT2 Belts
+
+1. Infographic
+2. Design Guide from SDP/SI
+
+## slide 10
+8. Resources
+Further reading and study
+
+Further Reading
+1. Pulley on wikipedia
+2. Sprocket on wikipedia
+3. Belt on wikipedia
+Design Resources
+1.
+CAD Resources
+1.
+Suppliers
+1. TPU for belts - 50 cents-$1/lb

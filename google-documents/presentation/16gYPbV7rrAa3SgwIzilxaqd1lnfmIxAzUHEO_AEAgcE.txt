@@ -1,0 +1,450 @@
+Title: D3D Controller
+Source: https://docs.google.com/presentation/d/16gYPbV7rrAa3SgwIzilxaqd1lnfmIxAzUHEO_AEAgcE
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Controller; https://wiki.opensourceecology.org/wiki/D3D_Saudi_Arabia_Data_Collection; https://wiki.opensourceecology.org/wiki/Lego_Log
+
+D3D Final Assembly - Orientation
+See Workshop Announcement.
+
+Y1 motor is at Left Back Side, Y2 motor is at
+Right Back side
+Front
+Back
+Right
+Left
+Y2
+Y1
+Z Motor is at the top (not bottom as shown) 
+Defined by location of Z axis
+Belt peg on top on Y
+Peg on bottom on X
+Peg on right on Z
+X motor is on left  side facing the Y1 motor
+
+D3D Wiring
+z
+y1
+x
+E
+1
+2
+3
+5
+4
+1
+Z probe
+y
+x
+4
+Bottom 2 
+5
+Top 2:  + and -
++
+-
+Motors
+End Stops
+Extruder Thermistor
+Heat Bed
+Extruder
+Position from right
+position
+1, 4, 5
+y2
+Bed  Thermistor
+1b
+Extruder Motor
+
+D3D Stepper Wiring
+Follow this wiring convention exactly as shown for X,Y1,Y2,Z: Green-Blue-Black-Red wire order from left. Start with the PHR-6 connector on the stepper motor, and match the Dupont Connnector order (control board side of wire) to that.
+Extruder connector has Green-Black-Blue-Red wire order (different)
+PHR-6 connector is on the stepper motor side is Green-Blue-Black-Red (just like on all other steppers)
+Change pins if you have to at the black end of the wire which plugs into the board, not at the PHR-6 side. To do this, lift the latch that holds the metal crimp using a needle, and pull out the wire. Push the latch back in to insert another metal crimp.
+More c on Facebook
+            
+X
+Y1
+Z
+Y2
+E
+Extruder Heater
+Endstops
+(next page)
+Heated Bed
+Thermistor
+Note that in D3D v18.01 - the wiring shown will make the y motion go in the opposite direction.
+
+D3D Endstop + Thermistor Wiring
+Extruder Thermistor
+Y
+X
+Z probe
+Heated Bed Thermistor
+
+Height Probe - 2017 Build
+
+Take the 5V heigth sensor, and connect it to an endstop wire
+
+Use heat shrink to wrap the wire
+Connect the black wire of the height sensor to the green wire of the endstop plug
+Connect the blue wire of the height sensor to the black wire of the endstop plug
+Connect the brown wire of the height probe to the red wire of the endstop plug
+
+Height Probe
+Endstop Plug
+
+Z Probe Wiring
+Connect and mount sensor. Download Auto Bed Level Marlin v16.03.16
+Uncomment Auto Bed Level, line number 352 (line # shown at bottom left of Arduino IDE
+Line 402 - offsets - -35 for x, -12 for y, and -2 for z
+See Instructable in comment
+         For the diode route
+B
+Blue Wire
+Black Wire
+Red or Brown Wire
+Outdated
+
+Wiring Strategy: Every component gets a Cat 5 Male Jack
+Modularity + Scalability
+6 sensors on 1 wire - each plugs into its own splitter, no spatial constraints
+Each sensor has a Cat 5 connector jack
+Label each Cat 5 jack as X, Y, Z and wire accordingly
+Label each thermistor and wire accordingly
+
+
+
+
+2 Motion Wires -  
+Each stepper motor uses Cat 5 connector jack
+Extuder - each component has a Cat 5 jack and 2 splitters are used
+Stepper motor
+Fan
+Heater
+Endstop
+Thermistor
+
+RAMPS: Connection to Cat 5 
+Common Ground for Thermistors
+Pin 1&3 is 
+ground
+Endstop + Thermistors + Height Control
+Ground
+Signal
+heatbed
+Use 4 pin connector
+X
+Y
+Z
+Zmin for Z probe
+X and Y steppers
+7 wires =
+6 devices
+Extruder 
+Motor
+X
+Y
+ZZ
+Extruder heater
+thermistor
+Bed
+thermistor
+Extruder Heater
+Extruder Ean
+
+RAMPS: Connection to Cat 5. Note: x & y stepper headers are single on my RAMPs
+Common Ground for Thermistors
+Pin 1&3 is 
+ground
+Endstop + Thermistors + Height Control
+Ground
+Signal
+heatbed
+Use 4 pin connector
+X
+Y
+Z
+Zmin for Z probe
+X and Y steppers
+7 wires =
+6 devices
+Extruder 
+Motor
+X
+Y
+ZZ
+Extruder heater
+thermistor
+Bed
+thermistor
+Extruder Heater
+Extruder Ean
+
+Wire Routing: Sensors
+Controller
+X
+Endstops + Thermistors + Z Probe
+Pz
+Splitter
+S
+S
+Z
+Design Rationale:
+Wiring simplification for connection in seconds rather than minutes
+Sensor Wire controls 6 components
+Coupler is used to device (not shown)
+
+T2
+Y
+S
+S
+S
+Y Motor Should 
+be In the back 
+Y Motor Should 
+be In the back 
+T1
+Coupler
+Cable Chain
+
+Print Bed
+
+Full Wire Routing
+Controller
+X
+Endstops + Thermistors + Z Probe
+Pz
+Splitter
+S
+S
+Z
+Design Rationale:
+Wiring simplification for connection in seconds rather than minutes
+Sensor Wire controls 6 components
+2 Stepper Wires control motion
+1 Extruder Wire runs extruder
+T2
+Y
+Stepper Motor
+Heaters + Fan
+B
+H
+S
+S
+S
+Y Motor Should 
+be In the back 
+Y Motor Should 
+be In the back 
+F
+T1
+Sensor Wire
+S
+Y
+Y
+X
+Z
+Stepper Wire
+Extruder Wire
+E
+S
+S
+S
+Coupler
+
+RAMPS
+Find connector
+Link to it
+Draw the wiring from
+       There to Cat 5 male plug
+See Prusa i3 
+Clone Video
+
+RAMPS 1.4 Connections
+
+RAMPS 1.4 Connections
+
+Max current in devices connected to ramps 1.4
+Component
+Max current 
+Comments
+Stepper Motor
+1.5A
+Per winding link
+So the 2Z axis motors max amps is 3 A
+End stops
+Directly connected to µC
+How many end stops? Link
+The wiring diagram doesn’t correspont to the figure above 
+Thermistors
+I=U/R=5/4.7k= 1.06mA
+Considering thermistors part of link
+HBP Heather
+15A
+link
+Extruder Heaters
+1A
+This will help to decide, how many component ends will be used to go into one CAT 5 wire, so that, we will not have more than 2A (max supported) current in a CAT 5 wire
+
+Strategy connecting RAMPS 1.4 using CAT 5
+
+Rationale for Cat 5
+
+
+Design Rationale for CAT 5
+We are designing for rapid build, poka-yoke, in a distributed quality control context 
+Swarm builds up to 100 people
+Typical build - say 24 3D printers, 6 torch tables, 2 CEB presse
+Go into a refugee camp, lead 1000 people to build a village in a week
+Reduction of parts count
+We can reduce unique wire types to 1-2
+Ex, even a welder, 200A - you would use 25 cables as an extreme practical example 
+This requires that we make custom interface plug, but that allows wire universal
+Quick Connect
+Via snap-in coupler + union or splitter
+Universal wires 
+Wire is always same 
+Cat 5 is commonly available, and we can repurpose/recycle
+Identical wire is used irrespective of component
+Wiring is determined by the connector, not the wire
+Split-ability to handle up to 7 components from 1 wire
+Can be extended by couplers and splitters
+Is twisted pair so reduces noise
+Can be obtained as RF shielded for noisy environment
+Can carry up to 16A enclosed, 2A per wire
+Wires can be reused rapidly between different machines/components 
+
+All endstops
+X endstops
+y endstops
+Z endstops
+
+Wiring Rules for Cat 5  6 Ethernet Cable
+
+
+Focus on an interoperable harness
+Steppers: needs 4-plug to CAT 5
+Specific Design Rules for RAMPS 3D Printer +
+Wire 1: all sensors
+All can have a common ground (reduces from 12 wires to 7 wires for the sensors)
+2 thermistors
+3 endstops
+1 height probe
+Wire 2: power elements
+The DO NOT have a common ground
+Fan 1
+Extruder Heater
+Extruder Motor
+Heat Bed - wired directly to RAMPS,
+Wire 3: XZ motors
+Wire 4:  YY motors
+General Rules
+All components have Male Cat 5 attachment
+All wires are Male, Male
+Thus, all connections are made through couplers or splitters
+
+How to crimp Cat 5 cables
+
+3 Routes: RAMPS, RAMBO, OSE
+
+
+Endstops
+Motors
+Thermistors
+Power Loads
+Focus on an interoperable harness
+Steppers: needs 4-plug to CAT 5
+RAMBO
+Design Rules for CAT 5
+Wire 1: all sensors
+2 thermistors
+3 endstops
+1 height probe
+Wire 2: power elements
+Fan 1
+Extruder Heater
+
+RAMPS
+
+Initial Testing
+
+
+X Endstop
+
+X Motor
+Thermistor Connectors. These Have voltage protection since thermistors are close to larger loads (heaters)
+X          Y         Z     Zmin
+
+RAMBO Wrapper v2
+
+
+
+All Sensors
+End Stop, Height, thermistors
+Extruder Heater + 2 Fans + Probes 
+XZ Axis Motion
+YY Axis Motion
+Extruder
+Wiring Strategy:
+From RAMBO, go to CAT 5 cable + RJ 45 connectors
+RJ 45 couplers and splitters are used from there to connect to components
+Concept is to simplify wiring for the ability to use standard CAT 5 cables, which have 8 wires rated for 2A enclosed, with quick connects. This allows easy modifications in a 3D Printer Construction Set.
+Thermistor Connectors. These Have voltage protection since thermistors are close to larger loads (heaters)
+Cannot use a common ground, both pins have power
+End Stops + Thermistor Connectors can have a common ground.
+Up to 5V limit. 
+Use Zmin for height probe.
+X          Y                   Z     Z           Extruder   Extruder
+X          Y         Z     Zmin
+8A Heat Bed
+
+RAMBO Wiring
+
+Cat 5 Cable
+Extruder 
+Heat
+    -  +
+Extruder 
+Fan
+    -  +
+Fan +
+ExtrHt
+Wiring Strategy:
+Each electrical component has its own quick connect plug to enable parallel build without causing bottlenecks during final assembly
+Board has ‘wrapper’ (agile, scrum, XP): “adapts an object (here, controller) to have a different interface (Cat 5 connectors) for quick connectability to any component using standard wiring (Cat 5) using RJ 45 plugs.
+Use 2 of the Left Connectors for NC
+
+RAMBO Wrapper - Questions 
+
+
+
+Endstops
+Extruder Heater + 2 Fans + Probes + Auto Height Control 
+XZ Axis Motion
+YY Axis Motion
+Extruder + 8A Heated Bed
+Cat 5 Cable
+Wiring Strategy:
+From RAMBO, go to CAT 5 cable + RJ 45 connectors
+RJ 45 couplers and splitters are used from there to connect to components
+Concept is to simplify wiring for the ability to use standard CAT 5 cables, which have 8 wires rated for 2A enclosed, with quick connects. This allows easy modifications in a 3D Printer Construction Set.
+Can this be used for auto bed level inductive sensor probe?
+Use Z-min.
+Can this be used for 2 extruder fans?
+Probably, if on at the same time.
+Can all of these use a common ground?
+No.
+Can all Endstops use a common ground?
+Yes
+
+RAMBO
+
+Strategy
+dfad
+
+Scalable Universal CNC Controller
+
+See http://opensourceecology.org/wiki/Universal_Controller 
+
+Mini Rambo
+
+Strategy
+dfad

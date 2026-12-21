@@ -1,0 +1,64 @@
+Title: Ferdi Notes
+Source: https://docs.google.com/presentation/d/1sGi1NGHfYRxNqyjgWu72bx0jNNMyM65uKn7g4lE_-Gg
+Linked from: https://wiki.opensourceecology.org/wiki/Ferdi
+
+A few things I have to figure out:
+Horizontal or vertical gantry?
+Slide 2
+Which assembly method to use?
+Slide 4
+How to version, update and share files?
+Slide 5
+I will have to learn the OSE-way!
+How do we communicate? Make decisions?
+Slide 6
+
+
+Plotter - Horizontal vs Vertical
+
+With motor
+With plotter
+With plotter
+
+Pen Mount Details
+
+Sprint mount detail:
+With motor
+With plotter
+
+Which assembly method to use?
+OSE-Method (I think Marcin was mostly using “Merge Project” and “Transform”) Sorry, but I can’t find documentation on this in the wiki.
+Assembly 2Goes in the right direction, but too unstable in my opinion
+Assembly 2.5My first time working with big assemblies in FreeCAD that are stable. I can propagate a change from single parts over sub-assemblies up to the top-assembly. Disadvantage: only top level parts are editable in final assembly
+Assembly 3 (no experience yet, but I dislike the coordinate-system approach)
+Assembly 4 (same as assembly 3)
+
+How to version, update and share files?
+
+Where can I clone the latest version of D3D_universal?
+If we use assembly 2.5, we could share the same base assembly (axis) and work on different sub-assemblies (mill, pen, laser…)
+We could either suppress the other heads in the main assembly to only show one toolhead (milling / printing / writing…)D3D_universal	3xUniversal axis	Electronics box
+Milling head
+Printing head
+Plotting head
+Or have different assemblies for each function that share similar sub-assemblies
+	D3D_universal_Mill
+3xUniversal axis
+Electronics box
+Milling head
+	D3D_universal_Print
+3xUniversal axis
+Electronics box
+Printing head
+	D3D_universal_Plotter
+3xUniversal axis
+Electronics box
+Plotting head
+	
+
+How do we communicate? Make decisions?
+
+I think a weekly meeting (like Thursdays at Noon CST) is good
+Unfortunately I’m not very happy with jit.si. Is it just me or is it slow for everybody? It also seems to overstrain my router. The last talk we had I only understood 50% because I constantly had to reconnect to my wifi (maybe it’s just me). Should we look for an alternative?
+I think OSE is using the comments-system from google docs (which I think is a good way to make decisions). There could be several comments on a certain topic until somebody takes the final decision.
+Should we put topics like horizontal/vertical gantry-decision in a more prominent place?

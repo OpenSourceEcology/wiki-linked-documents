@@ -1,0 +1,36 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRlGxAOpEFpuQm6IkmrDA-M212UM6dllT2wCQ_TpdmetrN5q1h3qBOWE1xfqkLDL4AHVq85R7K49IpK/pub
+Linked from: https://wiki.opensourceecology.org/wiki/120V_Heatbed
+
+## slide 1
+Nichrome Heater Connection Design Rationale
+
+Case 1: Stranded Copper - tie to nichrome
+
+Stranded Copper oxidizes with heat; slippage of connection is not the catastrophic issue
+
+Case 2: Fat Stranded Copper - tie to nichrome
+
+Prediction:
+Heat dissipation will be larger in copper, thus it will oxidize more slowly
+Not a long term solution, but may last 1-5 years
+
+Case 3: Intermediate steel wire (stainless or fence). This works - others burn out.
+
+Prediction:
+Good, permanent connection (decade lifetime) at operating temperatures
+
+Steel wire intermediate connection
+
+Soldered Cpnnection
+
+## slide 2
+Nichrome Heater Review
+
+OSE Nichrome heater in 120V heatbed works great. There is one outstanding issue: connection of copper to nichrome. Review:
+Started with a metal ferrule crimp. Since the ferrules are tough, crimping on them hard can damage wires. Ferrules were discontinued.
+Moved on to wire wrap of nichrome against copper. Many turns, connection is very strong, no ferrules needed.
+Issue: contact of copper with direct heat of nichrome corrodes the copper ater a couple weeks of full time use
+Connection is stong, but copper just disintegrates within the nichrome wrap
+Stranded copper is particularly susceptible to corrosion
+Next: try an interconnection wire of a noncorrosive material, such as electric fence wire or stainless steel wire

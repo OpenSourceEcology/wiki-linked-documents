@@ -1,0 +1,30 @@
+Title: Panel Weight
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vTeEeGhsPhuxrpf76MAxLx89j74_NIDNAdvaoJE9fOMD9zeO2AdkkHSg02NC6ZnHj2Xq4nwXulpymp1/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Seed_Home_2_Production; https://wiki.opensourceecology.org/wiki/Total_Panel_Weight
+
+## sheet: Wall
+t	#/panel	lb ea	ref	weight dry	total weight	notes
+2x6	4.0	16.0		11.0	64
+interior fiinish	1.0	13.0	https://newenglandclassic.com/plywood-wall-paneling-faq/	0.0	Not put on the panel until later, so doesn't add to panel
+exterior plywood, 3/4"	1.0	61.0	https://www.google.com/search?q=what+is+weight+of+3%2F4%22+plyweood&oq=what+is+weight+of+3%2F4%22+plyweood&aqs=chrome..69i57j0l2.7547j0j4&client=ubuntu&sourceid=chrome&ie=UTF-8	61
+insulation	1.0	12.8	https://www.google.com/search?q=weight+of+fiberglass+insulation&oq=weight+of+fiberglass+insulation&aqs=chrome..69i57j0l7.7165j0j9&client=ubuntu&sourceid=chrome&ie=UTF-8	12.8	note that 4sf of a panel are taken by boards
+vapor barreir	1.0	0.5	https://www.google.com/search?q=weight+of+tyvek+housewrap&oq=weight+of+tyvek+housewrap&aqs=chrome..69i57j0.4337j0j4&client=ubuntu&sourceid=chrome&ie=UTF-8	0.5
+screws	1.0	0.5		0.5
+TOTAL					138.8
+trim for window	2.0	4.0	https://www.google.com/search?q=weight+of+a+1x4&oq=weight+of+a+1x4&aqs=chrome..69i64j0l7.5164j0j4&client=ubuntu&sourceid=chrome&ie=UTF-8	8	16' of 1x4
+window	1.0	64.0	https://www.homedepot.com/p/Andersen-35-5-in-x-56-5-in-200-Series-Double-Hung-Wood-Window-with-White-Exterior-DH3049/100017586	64
+window panel weight					210.8
+		Summary: 210 gets heavy. Suggestion is to use a carrier jig - carried on one's shoulders, or some detachable handles jig to make it easy. The difficulty arises from the large size of a panel.
+		3372.8	Total for 16 panels or 256 sf section.
+## sheet: Floor + roof
+Part	#/panel	lb ea	ref	weight dry	total weight	notes
+2x12, floor	13.0	66.0		66.0	858
+2x12, roof	13.0	66.0		66.0	858
+interior fiinish	1.0	13.0	https://newenglandclassic.com/plywood-wall-paneling-faq/	0.0	Not put on the panel until later, so doesn't add to panel
+exterior plywood, 3/4", floor	8.0	61.0	https://www.google.com/search?q=what+is+weight+of+3%2F4%22+plyweood&oq=what+is+weight+of+3%2F4%22+plyweood&aqs=chrome..69i57j0l2.7547j0j4&client=ubuntu&sourceid=chrome&ie=UTF-8	488
+exterior plywood, 3/4", roof	8.0	61.0	https://www.google.com/search?q=what+is+weight+of+3%2F4%22+plyweood&oq=what+is+weight+of+3%2F4%22+plyweood&aqs=chrome..69i57j0l2.7547j0j4&client=ubuntu&sourceid=chrome&ie=UTF-9	488
+insulation, roof	256.0	1.0	https://www.google.com/search?q=weight+of+fiberglass+insulation&oq=weight+of+fiberglass+insulation&aqs=chrome..69i57j0l7.7165j0j9&client=ubuntu&sourceid=chrome&ie=UTF-8	256	note that 4sf of a panel are taken by boards
+live load	256.0	50.0		12800
+vapor barreir	1.0	0.5	https://www.google.com/search?q=weight+of+tyvek+housewrap&oq=weight+of+tyvek+housewrap&aqs=chrome..69i57j0.4337j0j4&client=ubuntu&sourceid=chrome&ie=UTF-8	0.5
+screws	1.0	0.5		0.5
+TOTAL					15749	for 256 sf

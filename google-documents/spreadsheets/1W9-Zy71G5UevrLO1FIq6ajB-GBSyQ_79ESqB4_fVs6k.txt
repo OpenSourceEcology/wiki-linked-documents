@@ -1,0 +1,69 @@
+Title: Bill of Materials - Lyman Filament Spooler
+Source: https://docs.google.com/spreadsheets/d/1W9-Zy71G5UevrLO1FIq6ajB-GBSyQ_79ESqB4_fVs6k
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_July; https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_June; https://wiki.opensourceecology.org/wiki/Kassie_Log; https://wiki.opensourceecology.org/wiki/Lyman_Filament_Extruder
+
+## sheet: Sheet1
+PART #	ITEM DESCRIPTION	SPECIFICATIONS	QTY	ORDERING LINK 1	2.0	3.0	4.0	5.0	PRICE EA 1	2.0	3.0	4.0	5.0	SUPPLIER SHIPPING	2.0	3.0	4.0	5.0	MOQ SUPPLIER	SUPPLIER PRICE	USAGE PRICE	LEAD TIMES	PREFERRED VENDORS	PREFERRED PART #	WEIGHT EACH (lb)	WEIGHT TOTAL	NOTES
+1.0	MDF BOARD	16X10X0.5"	1.185						1.11
+2.0	POWER SUPPLY	12V 5A	1.0						8.99																		eBay
+3.0	VOLTAGE REGULATOR	12V	1.0						3.83																		eBay
+4.0	GEARMOTOR 30 RPM	12V	1.0						12.95																		http://www.mpja.com/
+5.0	GEARMOTOR 100 RPM	12V	1.0						12.95																		http://www.mpja.com/
+6.0	RELAY DPDT	12V	1.0						19.2																		http://www.azatrax.com/
+7.0	LIMIT SWT W/ WIRE	12V	2.0						8.39																		http://www.adafruit.com/product/820
+8.0	SWITCH OFF ON	110V	1.0						1.5
+9.0	LATEX RUBBER TIRE	1/2" ID	4.0						0.5																		fishsinker823
+10.0	WOOD DOWEL BIRCH	3/8"	1.0						0.25
+11.0	BEARINGS	4X13X5mm	8.0						1.28																		http://www.vxb.com
+12.0	M3 SHCS	8mm	4.0						0.15
+13.0	M3 WASHER		4.0						0.03
+13A	M4 WASHER		4.0						0.03
+14.0	M4 SHCS	65mm	1.0						0.75																		I got this at the local Fastenal store
+15.0	M4 SHCS	50mm	1.0						0.45
+16.0	M4 SHCS	30mm	2.0						0.23
+17.0	M4 NLOCK NUT	4mm	2.0						0.11
+18.0	M4 BRASS HEAT INSERT	3mm	3.0						0.13																		Used in the feed roller coupler
+19.0	SCREW #4	1/2"	4.0						0.05
+20.0	SCREW #6	5/8"	14.0						0.05
+21.0	ELECTRICAL WIRE	22ga	1.0	https://smile.amazon.com/Solid-Hook-Up-Bundle-22AWG-Yellow/dp/B00C9O1GUS/ref=sr_1_fkmr0_1?s=hi&ie=UTF8&qid=1501901946&sr=1-1-fkmr0&keywords=solid+electrical+wire+22+ga+100+ft+blue+yellow	https://smile.amazon.com/22AWG-Black-Green-White-Yellow/dp/B00E4WTX0I/ref=sr_1_fkmr0_2?s=hi&ie=UTF8&qid=1501901946&sr=1-2-fkmr0&keywords=solid+electrical+wire+22+ga+100+ft+blue+yellow				5.0
+22.0	WIRE CONNECTORS	22ga	1.0	https://smile.amazon.com/Ginsco-Insulated-Disconnects-Terminals-Connector/dp/B01MYQW9VD/ref=sr_1_3?s=lamps-light&ie=UTF8&qid=1501900398&sr=8-3&keywords=wire+connectors+female+spade					2.0
+23.0	CORD CLAMP		3.0						0.1
+24.0	TTT		1.0						2.0
+25.0	PRINTED PARTS 12 EA	3mm	60000.0						4.0E-5
+37.0	ABS SOLVENT CEMENT		0.25						2.0
+38.0	RUBBER BANDS		2.0						0.02
+								84.05004
+## sheet: Copy of Lyman PDF BOM
+BOM	Lyman Filament Spool Winder V3			(per pg 11 of Construction Manual)
+PART #	DESCRIPTION	SIZE	UNIT	QTY	FOB UNIT PRICE	SUBTOTAL	SUPPLIER	SUPPLIER PART #	NOTES
+1.0	MDF BOARD	16X10X0.5"	SQ FT	1.185	1.11	1.31535	HOME DEPOT
+2.0	POWER SUPPLY	12V 5A	EA	1.0	8.99	8.99	eshoppixig		eBay
+3.0	VOLTAGE REGULATOR	12V	EA	1.0	3.83	3.83	whitesibrgn		eBay
+4.0	GEARMOTOR 30 RPM	12V	EA	1.0	12.95	12.95	MJPA	32204 MD	http://www.mpja.com/
+5.0	GEARMOTOR 100 RPM	12V	EA	1.0	12.95	12.95	MJPA	32206 MD	http://www.mpja.com/
+6.0	RELAY DPDT	12V	EA	1.0	19.2	19.2	AZATRAX	LARY-DC	http://www.azatrax.com/
+7.0	LIMIT SWT W/ WIRE	12V	EA	2.0	8.39	16.78	ADAFRUIT	820.0	http://www.adafruit.com/product/820
+8.0	SWITCH OFF ON	110V	EA	1.0	1.5	1.5	HARDWARE STORE
+9.0	LATEX RUBBER TIRE	1/2" ID	IN	4.0	0.5	2	eBay		fishsinker823
+10.0	WOOD DOWEL BIRCH	3/8"	FT	1.0	0.25	0.25	HARDWARE STORE
+11.0	BEARINGS	4X13X5mm	EA	8.0	1.28	10.24	VXB	KIT843	http://www.vxb.com
+12.0	M3 SHCS	8mm	EA	4.0	0.15	0.6	FASTENAL	1.1103296E7
+13.0	M3 WASHER		EA	4.0	0.03	0.12	FASTENAL
+13A	M4 WASHER		EA	4.0	0.03	0.12	FASTENAL	1140353.0
+14.0	M4 SHCS	65mm	EA	1.0	0.75	0.75	FASTENAL	unknown	I got this at the local Fastenal store
+15.0	M4 SHCS	50mm	EA	1.0	0.45	0.45	FASTENAL	1.1103319E7
+16.0	M4 SHCS	30mm	EA	2.0	0.23	0.46	FASTENAL	1.1103315E7
+17.0	M4 NLOCK NUT	4mm	EA	2.0	0.11	0.22	FASTENAL	40147.0
+18.0	M4 BRASS HEAT INSERT	3mm	EA	3.0	0.13	0.39	McMASTER CARR	94180A331	Used in the feed roller coupler
+19.0	SCREW #4	1/2"	EA	4.0	0.05	0.2	HARDWARE STORE
+20.0	SCREW #6	5/8"	EA	14.0	0.05	0.7	HARDWARE STORE
+21.0	ELECTRICAL WIRE		LOT	1.0	5.0	5	YOUR CHOICE
+22.0	WIRE CONNECTORS		LOT	1.0	2.0	2	YOUR CHOICE
+23.0	CORD CLAMP		EA	3.0	0.1	0.3	YOUR CHOICE
+24.0	TTT		LOT	1.0	2.0	2	YOUR CHOICE
+25.0	PRINTED PARTS 12 EA	3mm	mm	60000.0	4.0E-5	2.4	PELLETS	PRINTED
+37.0	ABS SOLVENT CEMENT		oz	0.25	2.0	0.5	eBay
+38.0	RUBBER BANDS			2.0	0.02	0.04	ON HAND
+	SUBTOTAL COST					106.25535
+	ESTIMATED FRT IN		@	0.1		10.625535	Some items may include shipping
+	TOTAL COST					116.880885

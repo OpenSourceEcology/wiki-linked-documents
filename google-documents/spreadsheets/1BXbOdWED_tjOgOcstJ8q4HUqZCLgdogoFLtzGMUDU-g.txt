@@ -1,0 +1,80 @@
+Title: PV System Log
+Source: https://docs.google.com/spreadsheets/d/1BXbOdWED_tjOgOcstJ8q4HUqZCLgdogoFLtzGMUDU-g
+Linked from: https://wiki.opensourceecology.org/wiki/PV_System_Log
+
+## sheet: Power Log
+Date	Weather	Time	PV Voltage	PV Amperage	PV kWh	Batteries Voltage	Batteries Amperage	AC Loads Wattage	AC Loads Voltage	AC Loads Amperage	Freezer Temp	Fridge Temp	Notes
+43004.0	Overcast	0.59375	72.0	1.5	59.0	28.8	4.0						Freezer uplugged today
+		0.6666666666666666	67.0	0.4	59.0	27.7	1.1	29.0	109.6	6.67			Fridge on
+		0.6701388888888888	52.0	0.9	59.0	27.7	1.7	28.0	110.5	0.61			Fridge off
+		0.7291666666666666	28.0	0.7	59.0	26.3	1.1	27.0	109.8	0.61			Fridge off
+		0.75	28.0	0.6	59.0	25.9	0.8	26.0	111.5	0.6
+	Sunset	0.8125	8.0	0.0	59.0	25.6	0.0	27.0	112.0	0.6
+	Night	0.8541666666666666	0.0	0.0	59.0	25.3	0.0	26.0	111.0	0.6
+43005.0	Overcast	0.3333333333333333	56.0	0.8		24.6	1.6	26.0	110.0	0.6			Fridge was on night before, freezer was off
+	Sunny	0.3854166666666667	64.0	2.4	59.0	26.3	5.9	29.0	111.0	0.6
+	Sunny	0.4375	66.0	3.1	60.0	28.8	7.3	27.0	111.0	0.6
+	Cloudy	0.5	70.0	2.4	60.0	27.7	2.9	204.0	111.0	1.7
+	Cloudy	0.59375	72.0	0.4	60.0	27.6	1.2	28.0	111.0	0.6
+	Cloudy	0.5972222222222222	64.0	3.9	60.0	27.7	6.5	1050.0	111.0	10.5			Microwave running
+	Night	0.8472222222222222	0.0	0.0	61.0	25.6	0.0	26.0	111.0	0.6
+43006.0	Sunny	0.34375	25.0	0.7	61.0	23.8	0.7	26.0	111.0	0.6			Fridge was on night before, freezer was off
+	Sunny	0.4583333333333333	68.0	3.6	61.0	28.8	9.5	110.0	110.0	1.14	45.0	Freezer filled with ice and running for first time
+	Sunny	0.7291666666666666	59.0	0.9		26.8	2.0	104.0	110.0	1.0	14.0	45.0
+	Night	0.8333333333333334	0.0	0.0	62.0	25.5	0.0	37.0	112.0	0.7	14.0	45.0	Fridge and freezer turned off for the night; 3 LED lights on
+		0.9375	0.0	0.0		25.2	0.0	26.0	110.0	0.6
+43007.0	Cloudy	0.3125	26.0	0.3	62.0	24.2	0.3	137.0	110.0	1.4	27.0	54.0	Turned on fridge
+	Sunny	0.375	66.0	0.9	62.0	24.9	2.4	27.0	112.0	0.6
+	Sunny	0.4076388888888889	64.0	4.4		26.5	10.7	105.0	110.0	1.1	28.0	46.0	Turned on freezer
+43008.0	Sunny	0.375	65.0	1.0	63.0	24.5	2.8	625.0	110.0	6.6	28.0	45.0	Fridge was on night before; Freezer was off night before
+	Sunny	0.4791666666666667	69.0	1.9	64.0	28.8	4.0	397.0	112.0	4.0			Washer running
+	Sunny	0.5416666666666666	64.0	8.0	64.0	27.6	19.0	1250.0	111.0	11.25
+43009.0	Cloudy	0.3125	25.0	0.5	65.0	23.5	0.5	27.0	112.0	0.6	28.0	45.0	Fridge was on night before; Freezer was off night before
+	Cloudy	0.4583333333333333	59.0	2.7	65.0	26.4	6.0	26.0	111.0	0.6
+	Cloudy	0.5104166666666666	62.0	3.8	66.0	28.9	1175.0	110.0	10.5			Dryer running
+	Night	0.8333333333333334	0.0	0.0	67.0	25.3		27.0	111.0	0.6
+43010.0	Sunny	0.3333333333333333	30.0	0.5	67.0	23.8	1.0	26.0	110.0	0.6	34.0	45.0	Fridge was on night before; Freezer was off night before
+	Cloudy	0.40625	60.0	2.4	67.0	25.9	5.6	114.0	110.0	1.16	34.0	45.0	Freezer running; removed 3 bags of ice and replaced with frozen food; turned freezer on setting 4.
+	Night	0.8541666666666666	0.0	0.0		25.1	0.0	27.0	111.0	0.6
+43011.0	Cloudy	0.3125	25.0	0.5	67.0	23.2	0.4	25.0	111.0	0.6	25.0	45.0	Fridge was on night before; Freezer was off night before
+	Cloudy	0.375	59.0	1.3	68.0	24.7	3.1	26.0	111.0	0.6
+	Cloudy	0.7604166666666666	28.0	0.2	70.0	25.8	0.2	26.0	111.0	0.6	14.0	45.0
+43012.0	Cloudy	0.3333333333333333	45.0	0.4	70.0	23.6	0.7	25.0	111.0	0.6	28.0	45.0	Fridge was on night before; Freezer was off night before
+	Raining	0.6770833333333334	55.0	1.8	71.0	28.8	3.4	103.0	111.0	1.0
+	Cloudy	0.8125	0.0	0.0	71.0	25.4	0.0	36.0	110.0	0.6	14.0	45.0	Freeer turned off at 18:30
+43013.0	Overcast	0.3125	25.0	0.0	71.0	23.2	0.0	25.0	111.0	0.6	24.0	45.0	Fridge was on night before; Freezer was off night before
+	Overcast	0.3333333333333333	25.0	0.2	71.0	23.2	0.2	82.0	110.0	1.35			Fridge turned off; Laptop charging
+	Overcast	0.375	57.0	0.8	71.0	24.4	1.7	25.0	110.0	0.6
+	Overcast	0.4375	60.0	2.1	71.0	25.3	5.1	25.0	111.0	0.6
+	Raining	0.625	26.0	0.3	71.0	24.0	0.3	25.0	110.0	0.6		Turned fridge, freezer and all other devices off
+	Raining	0.8541666666666666	0.0	0.0	72.0	23.4	0.0	25.0	111.0	0.6		Fridge and freezer still off
+43014.0	Overcast	0.3333333333333333	24.0	0.4	72.0	22.8	0.4	25.0	111.0	0.6			Inverter did not turn off; Fridge and freezer still off
+	Overcast	0.40625	30.0	2.0	72.0	25.0	2.6	Off	Off	Off	27.0	61.0	Inverter off since 8:15
+	Overcast	0.4166666666666667	34.0	1.0	72.0	24.7	1.0	Off	Off	Off
+	Cloudy	0.4375	62.0	4.2	72.0	26.8	9.7	15.0	112.0	0.5			Turned inverter and fridge back on
+	Cloudy	0.4583333333333333	64.0	3.2	72.0	26.4	7.0	27.0	112.0	0.6
+	Cloudy	0.4791666666666667	64.0	4.3	72.0	29.0	9.4	103.0	112.0	1.0	28.0		Turned on freezer
+	Cloudy	0.5208333333333334	60.0	2.9	72.0	28.7	6.5	122.0	110.0	1.25
+	Overcast	0.5729166666666666	58.0	1.9	72.0	27.0	4.2	116.0	112.0	1.2
+	Raining	0.6145833333333334	28.0	0.8	72.0	25.7	0.9	26.0	112.0	0.6
+	Sunny	0.6770833333333334	65.0	1.6	73.0	27.7	3.5	112.0	111.0	1.15			Fridge and freezer back on
+	Sunny	0.75	43.0	1.2		25.7	1.9	26.0	112.0	0.6			Freezer turned off
+	Night	0.8541666666666666	0.0	0.0	73.0	25.0	0.0	24.0	110.0
+43015.0	Raining	0.3125	25.0	0.1	73.0	23.9	0.1	25.0	110.0	0.6	27.0	61.0	Fridge and freezer off the night before
+	Sunny	0.375	27.0	1.9		24.7	2.0	24.0	111.0	0.6
+	Night	0.9166666666666666	0.0	0.0	73.0	25.0	0.0	24.0	111.0	0.6		51.0	Fridge and greezer off since 6 pm
+43016.0	Clear	0.3020833333333333	26.0	0.2	73.0	24.4	0.2	24.0	110.0	0.6			Inverter off the night before
+	Sunny	0.375	67.0	8.0	73.0	25.5	0.2	24.0	112.0	0.6
+43017.0	Clear	0.3020833333333333	24.0	0.0	76.0	23.9	0.1	24.0	110.0	0.6			Fridge and freezer off the night before
+	Sunny	0.3333333333333333	57.0	0.3	76.0	24.0	0.8	24.0	110.0	0.6
+43019.0	Cloudy	0.34375	26.0	0.8	78.0	24.4	0.8	24.0	112.0	0.6			Inverter off the night before
+43141.0													Chargers on
+With chargers on	Sunny	0.3541666666666667				28.9							Chargers off
+With chargers off	Sunny	0.3541666666666667				27.2
+43505.0						28.8							This is the default voltage of full batteries - 12 motorcycle batteries with little life, and 300W backup charging (3 chargers, 100W each). Chargers are 240AC - 24DC for the battery bank.
+## sheet: Fridge Log
+Date	Time	Indoor Temp	Cumulative Power Consumption
+43166.0	0.4166666666666667	68 F	0.0
+43167.0	0.3333333333333333	66 F	0.84
+43168.0	0.5208333333333334	66 F	1.93
+43169.0	0.3541666666666667	68 F	2.7

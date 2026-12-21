@@ -1,0 +1,87 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTQjMhCLu7_32T6HXw7Wdl-f1hVS1LkyiINXa-zTA68003nP5pOGa5j-x98uXX-PvfvJom9TOX0BW9N/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Initial_Part_Research
+
+## slide 1
+Motor Information
+
+Types of Motors:
+1. Brushed DC—cheaper, current flows into rotating coil through brushes, current in the coil makes magnetic field, field produces force (torque.) Stator is made of permanent magnet material, and rotor has coils. Provide high torque at low speeds.
+2. Brushless DC—industry standard, the stator is made of electromagnetic coils, and rotor has magnets which try to align with the B field by coils, and in that process, they spin.
+
+[notes]
+https://www.aliexpress.us/item/3256809483215858.html?src=google&pdp_npi=4%40dis%21USD%2115.00%218.65%21%21%21%21%21%40%2112000049819455609%21ppc%21%21%21&gatewayAdapt=glo2usa
+
+## slide 2
+Motor Information
+
+10 dollars on AliExpress, li-ion, 18-20V
+
+18-20V is a good range to reduce current for the same power, resulting in less heat and better efficiency.
+
+Brushed DC Motor
+
+[notes]
+https://www.aliexpress.us/item/3256809483215858.html?src=google&pdp_npi=4%40dis%21USD%2115.00%218.65%21%21%21%21%21%40%2112000049819455609%21ppc%21%21%21&gatewayAdapt=glo2usa
+
+## slide 3
+Gearbox
+
+Controls speed and torque—converts high speed, low torque input to low speed, high torque output. A planetary gearbox consists of sun gears, planet gears and ring gears.
+Two-speed gearboxes:
+Low gear (low speed/high torque)—provides more torque for drilling tough materials
+High gear (high speed/low torque)—provides high speed for drilling softer materials
+
+The sun gear is attached directly to motor shaft and drives the planetary gear system.
+Planet gears rotate around the sun gear and mesh with both the sun gear and the ring gear.
+Ring gear is the outer gear with internal teeth, and usually fixed to the housing in torque mode.
+
+## slide 4
+Gearbox
+
+(Example gearbox assembly)
+
+Example 2
+
+Typical dimensions are approximately 80mm x 40mm
+
+https://www.amazon.com/CYRENT-Gearbox-Functions-Assembly-Electric/dp/B0G2KWMM5K/ref=sr_1_1?dib=eyJ2IjoiMSJ9.adqVKLgiaZ3yvbPXFaCadShs3PhiaWO3CZyfBMlodewSr3GAIpYiItgkKnQt7hcxJJGWdhBVWYtPqztoj360Dr_aBAA0T81kJAKxgQw_772sI5tN-qMpKjeP6pbQ0-RgbXzOp1cXbiuAPGMXtl0mrZn1RTjyU9DNf0OdQBxuTfhaNB6ZEol2SmUbu2FXDjyO7BAdigaqbyCVazS5V25kC73a5qdUwgb1fQID8ChgyN2ljiUbmu0YVoOFDtJQztUPzYHkWg9f223pGOjwquBdKQXMzf5hqe05Y0P6uOGxGbc.abB5E5OquxiGuLiljb6qS9y7j7rwukiA2hqG_FoNrO0&dib_tag=se&keywords=milwaukee+drill+gearbox&qid=1771801081&sr=8-1
+
+## slide 5
+Drill Trigger
+
+Voltage Rating:
+make sure the trigger is rated for the same voltage as drill battery
+trigger voltage rating should be equal to or higher than battery voltage
+
+Current Rating:
+Trigger must handle max current the drill miter draws under load
+
+Type: Switch vs Electronic Speed Control
+1. Mechanical Trigger (simple on/off) - a switch, no speed control, drill runs at full speed when pressed
+2. Electronic Speed Controller - typically a pulse width modulation trigger, allows variable speed based on how far its pushed
+trigger must include MOSFETs or transistor switching that can handle drills voltage and current
+
+Trigger from walmart
+
+## slide 6
+Chuck
+
+Lots of chucks available on Amazon for around $10-20. Search Example
+Most industrial cordless power drills are keyless
+To ensure compatibility, you’d provide:
+Drill model or spindle specification
+Chuck type (keyed, keyless, SDS, etc.)
+Chuck capacity (e.g., 1/2", 3/8")
+Interface type (thread size or taper number)
+Chuck mounts:
+Avoids Jacobs Tapers (JT) and uses hex or threaded
+
+## slide 7
+Chuck
+
+Typical Chuck Capacities for Cordless Industrial Drills
+0.5–10 mm (3/8″) — compact cordless drills
+1.5–13 mm (1/2″) — heavy‑duty cordless drills (most common)
+0.8–10 mm — precision or lightweight cordless applications
+Bosch lists these capacity ranges across its cordless‑compatible chucks.

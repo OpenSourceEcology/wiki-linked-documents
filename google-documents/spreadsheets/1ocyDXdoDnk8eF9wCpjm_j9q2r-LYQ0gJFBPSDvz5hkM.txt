@@ -1,0 +1,422 @@
+Title: Seed Eco-Home: Budget Projection
+Source: https://docs.google.com/spreadsheets/d/1ocyDXdoDnk8eF9wCpjm_j9q2r-LYQ0gJFBPSDvz5hkM
+Linked from: https://wiki.opensourceecology.org/wiki/Gutter_CAD; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_BOM
+
+## sheet: 2 Story
+				Total Cost	Sq Ft	Cost per Sq Ft	Additional Sq Ft	Additional Cost	Cost per Additional Sq Ft
+					Total	Habitable	Total	Habitable	Storage	Habitable
+48x16 Core (768) + 12x12 Utility Room (144) + 48x16 Top Story (768)				15237.7	1680.0	1440	9.070059524	10.58173611	240.0	528.0	#REF!	#REF!
+Module	Quantity	Cost per Module	Total	Notes
+FOUNDATION
+Foundation	1.0	3154	3154	Forms - $700 / Machines - $700
+FIRST STORY
+Walls
+Wall - Standard + Corner B	14.0	96.3	1348.2		Corner A: 4
+Wall - Corner A	4.0	84.3	337.2		Standard: 9
+Sub-Total	1348.2	Corner B: 5
+Doors & Windows
+Single Door - Interior (32x80)	1.0	149.25	149.25
+Single Door - Frame Only	1.0	99.25	99.25
+Single Door - Exterior	1.0	249.25	249.25
+Double Door	2.0	448.5	897
+Interior Door	0.0	145	0
+Window (30x42)	1.0	201.5	201.5
+Window (36x54)	3.0	231.5	694.5
+Window (36x60)	2.0	231.5	463
+Sub-Total		2753.75
+Floor
+Floor	1.0	1650	1650
+Ceiling / Attic Floor
+Attic Floor Modules	12.0	0	0
+			0
+UTILITY ROOM
+Wall 4x8x6	8.0	96.3	770.4
+Exterior Single Door	1.0	249.25	249.25
+Roof Modules	3.0	165.5	496.5
+Sub-Total	1516.15
+SUB-TOTAL			10422.1
+TOP STORY
+Wall 4x8x6	16.0	96.3	1540.8
+Stem Wall 4x4x6	12.0	46.9	562.8
+Window (30x32)	4.0	181.5	726
+Roof	12.0	165.5	1986
+SUB-TOTAL			4815.6
+TOTAL			15237.7
+## sheet: 1 Story
+			Total Cost	Cost per Sq Ft	Sq Ft
+48x16 Core (768) + 12x12 Utility Room (144) = 912			#REF!	#REF!	912.0
+Module	Quantity	Cost per Module	Total	Notes
+FOUNDATION
+Foundation	1.0	3154	3154	Forms - $700 / Machines - $700
+MAIN ROOM
+Walls
+Wall 4x10x6	20.0	#REF!	#REF!
+Wall 4x8x4
+Sub-Total	#REF!
+Doors & Windows
+Exterior Single Door	2.0	#REF!	#REF!
+Exterior Double Door	1.0	#REF!	#REF!
+Interior Single Door	3.0	145	435
+Large Window	2.0	231.5	463
+Medium Window	2.0	231.5	463
+Small Window	1.0	201.5	201.5
+Sub-Total		#REF!
+Floor
+Floor	1.0	1650	1650
+Roof & Ceiling
+Roof Modules	24.0	109.2	2620.8
+Roofing (EPDM)	1.5	840	1260
+Sub-Total	3880.8
+UTILITY ROOM
+Wall 4x8x6	8.0	96.3	770.4
+Exterior Single Door	1.0	249.25	249.25
+Roof Modules	6.0	109.2	655.2
+Roofing (EPDM)	1.0	1270	1270
+Sub-Total	2944.85
+TOTAL			#REF!
+## sheet: 1-12 Story
+				Total Cost	Cost per Sq Ft	Sq Ft	Additional Sq Ft	Additional Cost	Cost per Additional Sq Ft
+48x16 Core (768) + 12x12 Utility Room (144) + 16x16 Top Story (256)				#REF!	#REF!	1168.0	256	#REF!	#REF!
+Module	Quantity	Cost per Module	Total	Notes
+FOUNDATION
+Foundation	1.0	3154	3154	Forms - $700 / Machines - $700
+MAIN ROOM
+Walls
+Wall 4x10x6	20.0	#REF!	#REF!
+Wall 4x8x4
+Sub-Total	#REF!
+Doors & Windows
+Exterior Single Door	2.0	#REF!	#REF!
+Exterior Double Door	1.0	#REF!	#REF!
+Interior Single Door	3.0	145	435
+Large Window	2.0	231.5	463
+Medium Window	2.0	231.5	463
+Small Window	1.0	201.5	201.5
+Sub-Total		#REF!
+Floor
+Floor	1.0	1650	1650
+Roof & Ceiling
+Roof Modules	24.0	109.2	2620.8
+Roofing (EPDM)	1.0	840	840
+Sub-Total	3460.8
+UTILITY ROOM
+Wall 4x8x6	8.0	96.3	770.4
+Exterior Single Door	1.0	249.25	249.25
+Roof Modules	6.0	109.2	655.2
+Roofing (EPDM)	1.0	1270	1270
+Sub-Total	2944.85
+SUB-TOTAL			#REF!
+TOP ROOM
+Wall 4x8x6	12.0	96.3	1155.6
+Stem Wall 4x4x6	4.0	46.9	187.6
+Exterior Single Door	1.0	#REF!	#REF!
+Medium Window	1.0	231.5	231.5
+Roof Modules	4.0	165.5	662
+Roofing (metal)	0.5	507	253.5
+SUB-TOTAL			#REF!
+TOTAL			#REF!
+## sheet: Foundation (16x48+12x12)
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Grading
+Machine Rental		350.0	2.0	700
+Sub-Total				700
+Gravel			Tons
+Gravel	1/2"	16.0	13.0	208		6" deep, not 4"	House
+Gravel	1/2"	16.0	3.0	48		6" layer	Utility Room
+Delivery		80.0	1.0	80
+Sub-Total				336
+Concrete			Cu Yd
+Air Entrained Concrete	4000 PSI	80.0	7.0	560			House
+Air Entrained Concrete	4000 PSI	80.0	2.5	200			Utility Room
+Delivery		60.0	1.0	60
+Sub-Total				820
+Rebar
+1/2" Rebar (300 bundle)	#4	5.5	20.0	110	Menards
+Sub-Total				110
+Forms
+2x10 (16ft)		17.0	28.0	476	Menards		House
+2x10 (14ft)		14.0	4.0	56	Menards		House
+2x10 (12ft)		12.0	12.0	144	Menards		Utility Room
+Sub-Total				676
+Insulation
+2" 4x8 Rigid Insulation	R19	30.0	8.0	240	Menards		House
+2" 4x8 Rigid Insulation	R19	30.0	3.0	90	Menards		Utility Room
+Sub-Total				330
+Sill Plate
+2x6 (18ft)	Pressure Treated	17.5	4.0	70	Menards
+2x6 (16ft)	Pressure Treated	13.0	2.0	26	Menards
+2x6 (14ft)	Pressure Treated	11.5	2.0	23	Menards
+2x6 (12ft)	Pressure Treated	8.5	2.0	17	Menards
+2x6 (10ft)	Pressure Treated	7.0	1.0	7.0	Menards
+Sub-Total				143
+Anchors
+Simpson Mudsill Anchor		1.0	30.0	30	Simpson		House
+Simpson Mudsill Anchor		1.0	9.0	9	Simpson		Utility Room
+Sub-Total				39
+TOTAL
+	3154
+## sheet: Top Plates
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+FL1 Top Plate
+2x6 (18ft)	Stud	11.0	4.0	44	Menards
+2x6 (16ft)	Stud	8.5	2.0	17	Menards
+2x6 (14ft)	Stud	7.5	2.0	15	Menards
+2x6 (12ft)	Stud	6.5	2.0	13	Menards
+2x6 (10ft)	Stud	5.0	1.0	7.0	Menards
+Sub-Total				96	Menards
+FL2 Top Plate
+TOTAL
+## sheet: Ground Floor
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Insulation
+2" 4x8 Rigid Insulation	R19	30.0	18.0	540	Menards
+Sub-Total				540
+Rebar Mesh
+4x8 Remesh		7.0	18.0	126	Menards
+Sub-Total				126
+Wood
+2x4 (16ft)		6.0	33.0	198	Menards	Sleepers
+1x4 (16ft)		4.0	165.0	660	Menards	Floorboards
+Sub-Total				858
+1x6 (16 ft)		7.0	105.0	735	Menards	Floorboards
+Varnish
+Wood Stain	Early American	26.0	1.0	26	Menards
+Polyurethane	Water-based	50.0	2.0	100	Menards
+Sub-Total				126
+TOTAL
+	1650
+## sheet: Wall 4x8x6
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2-Stud
+2x6 (8ft)	Stud or #3	4.0	3.0	12	Menards	2 Studs + Top Plate + Bottom Plate
+3-Stud
+2x6 (8ft)	Stud or #3	4.0	4.0	16	Menards	3 Studs + Top Plate + Bottom Plate
+4-Stud
+2x6 (8ft)	Stud or #3	4.0	5.0	20	Menards	4 Studs + Top Plate + Bottom Plate
+Sheathing
+4x8 Treated Panel Siding	Structural, 7/16 min, 24" span	50.0	1.0	50	Menards	Exterior bracing and siding
+4x8 Plywood	24" span	15.0	1.0	15	Menards	Interior sheathing
+Sub-Total				65
+Insulation
+24" x 5.5" Batt Insulation	R19 / Faced	0.8	16.0	12.8	Menards	$30 / 39 ft roll
+House Wrap		0.55	10.0	5.5	Menards	1ft down + 8 ft wall + 1 ft up $110 for 10' x 100' roll - $55 for 5' x 100' - $0.55 for 1' x 5' strip
+House Wrap Tape		1.0	1.0	1	Menards	$13 for 164' roll / $1 per 10' section
+Sub-Total				19.3
+TOTAL
+Standard	96.3
+Corner A	84.3
+## sheet: Wall 2x8x6
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x6 (8ft)	Stud or #3	4.0	2.5	10	Menards	Studs
+Sub-Total
+				10
+Sheathing
+4x8 Panel Siding	Structural, 7/16 min, 24" span	27.0	0.5	13.5	Menards	Exterior bracing and siding
+4x8 Plywood	24" span	15.0	0.5	7.5	Menards	Interior sheathing
+Sub-Total				21
+Insulation
+24" x 5.5" Batt Insulation	R19 / Faced	0.75	8.0	6	Menards	$30 / 39 ft roll
+Sub-Total				6
+TOTAL
+w/ sheathing on both sides	37
+w/ sheathing on exterior side only	29.5
+## sheet: Stem Wall 4x4x6
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x6 (8ft)	Stud or #3	4.0	2.0	8	Menards	Studs
+Sub-Total
+				8
+Sheathing
+4x8 Treated Panel Siding	Structural, 7/16 min, 24" span	50.0	0.5	25	Menards	Exterior bracing and siding
+4x8 Plywood	24" span	15.0	0.5	7.5	Menards	Interior sheathing
+Sub-Total				32.5
+Insulation
+24" x 5.5" Batt Insulation	R19 / Faced	0.8	8.0	6.4	Menards	$30 / 39 ft roll
+Sub-Total				6.4
+TOTAL
+w/ sheathing on both sides	46.9
+w/ sheathing on exterior side only	39.4
+## sheet: Single Door 4x8x6
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x6 (8ft)	Stud or #3	4.0	6.0	24	Menards	5 Studs + Top Plate + Header Plate
+2x6 (8ft)	Pressure Treated	7.5	0.5	3.75	Menards	Bottom Plate
+2x10 (8ft)	Douglas fir-larch	7.0	0.5	3.5	Menards	Header
+Sub-Total				31.25
+Sheathing
+4x8 Treated Panel Siding	Structural, 7/16 min, 24" span	50.0	1.0	50	Menards	Exterior bracing and siding
+4x8 Plywood	24" span	15.0	1.0	15	Menards	Interior sheathing
+Sub-Total				65
+Insulation
+6.5" x 23" Batt Insulation	R19 unfaced	0.75	4.0	3	Menards
+Sub-Total				3
+Door
+Exterior 36x80 Door		150.0	1.0	150	Menards
+Interior 32x80 Door		50.0	1.0	50	Menards
+TOTAL
+w/ exterior door	249.25
+w/ interior door	149.25
+frame only	99.25
+## sheet: Interior Door 4x10x6
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x6 (10ft)	Stud or #3	5.0	3.0	15	Menards	King Studs
+2x6 (8ft)	Stud or #3	4.0	3.5	14	Menards	Top & Bottom Plates
+Sub-Total				29
+Sheathing
+4x8 Panel Siding	Structural, 7/16 min, 24" span	27.0	1.0	27	Menards	Exterior bracing and siding
+1/4" Waferboard		9.0	1.0	9	Menards	Ceiling Sheathing
+Sub-Total				36
+Interior Door
+36" x 80" 6-Panel Prehung Interior Door		80.0	1.0	80	Menards
+Sub-Total				80
+TOTAL				145
+## sheet: Double Door 8x8x6
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x6 (8ft)	Stud or #3	5.0	8.0	40	Menards	5 studs + 2 Plates
+2x6 (8ft)	Pressure Treated	7.5	1.0	7.5	Menards	Bottom Plate
+2x12 (8ft)	Douglas fir-larch	10.0	2.0	20	Menards	Header
+Sub-Total				67.5
+Sheathing
+4x8 Treated Panel Siding	Structural, 7/16 min, 24" span	50.0	1.0	50	Menards	Exterior bracing and siding
+4x8 Plywood	24" span	15.0	1.0	15	Menards	Interior sheathing
+Sub-Total				65
+Insulation
+6.5" x 23" Batt Insulation	R19 unfaced	0.75	8.0	6	Menards
+Sub-Total				6
+Exterior Door
+Patio Door		310.0	1.0	310	Menards
+TOTAL				448.5
+## sheet: Window 4x8x6
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x6 (8ft)	Stud or #3	4.0	7.5	30	Menards	5 studs + 1 cripple + 4 plates
+2x10 (8ft)	Douglas fir-larch	7.0	0.5	3.5	Menards	Header
+Sub-Total				33.5
+Sheathing
+4x8 Treated Panel Siding	Structural, 7/16 min, 24" span	50.0	1.0	50	Menards	Exterior bracing and siding
+4x8 Plywood	24" span	15.0	1.0	15	Menards	Interior sheathing
+Sub-Total				65
+Insulation
+6.5" x 23" Batt Insulation	R19 unfaced	0.75	4.0	3	Menards
+Sub-Total				3
+Windows
+36x60		130.0	1.0	130.0	Menards
+36x54	130.0	1.0	130	Menards
+30x42	100.0	1.0	100	Menards
+30x36	80.0	1.0	80	Menards
+TOTAL
+36x60	231.5
+36x54	231.5
+30x42	201.5
+30x36	181.5
+## sheet: Attic Floor 4x16x12
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+Standard + Edge B
+2x12 (16ft)	#2 doug-fir or white-fir	23.0	2.0	46	Menards	Joists
+2x12 (8ft)	#2 doug-fir or white-fir	10.0	1.0	10	Menards	Rim
+				56
+Edge A
+2x12 (16ft)	#2 doug-fir or white-fir	23.0	3.0	69	Menards	Joists
+2x12 (8ft)	#2 doug-fir or white-fir	10.0	1.0	10	Menards	Rim
+				79
+Opening
+2x12 (16ft)	#2 doug-fir or white-fir	23.0	4.0	92	Menards	Joists
+2x12 (8ft)	#2 doug-fir or white-fir	10.0	2.0	20	Menards	Rim + Headers
+				112
+Sheathing
+3/4" T&G 4x8 Plywood	24" span	25.0	2.0	50	Menards	Sub-floor
+Sub-Total				50
+TOTAL
+## sheet: Roof 4x20x8
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x8 (20ft)	Douglas-Fir-Larch #2	20.0	2.0	40	Menards	Rafters
+2x8 (4ft)	Douglas-Fir-Larch #2	16.0	0.5	8	Menards	Fascia
+Sub-Total
+				48
+Sheathing
+3/8" 4x8 Plywood	24" span	15.0	2.5	37.5	Menards	Sheathing
+Sub-Total				37.5
+Insulation
+6.5" x 23" Batt Insulation	R19 / Faced	0.75	32.0	24	Menards	$30 / 40 ft roll
+Sub-Total				24
+Roofing
+20' x 3' Steel Panel		14.0	4.0	56	Menards	$42 per 3 x 20 panel / $14 per 1' x 20'
+Sub-Total				56
+TOTAL
+	165.5
+## sheet: Roof 2x18x12
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Framing
+2x12 (18ft)	Southern Yellow Pine #1	31.0	1.0	31	Menards	Rafter
+2x12 (2ft)	Southern Yellow Pine #1	2.75	2.0	5.5	Menards	Fascia
+2x4 (18ft)	Utility	8.0	1.0	8	Menards	Temporary Support
+2x6 (2ft)	Utility	1.0	2.0	2	Menards	Top Plate Attachment
+2x10 (2ft)	Utility	2.0	2.0	4	Menards	Blocking
+Sub-Total				50.5
+Sheathing
+3/4" T&G 4x8 Plywood	24" span	25.0	1.0	25	Menards	Top Sheathing
+1/4" Waferboard		9.0	1.0	9	Menards	Ceiling Sheathing
+Sub-Total				34
+Insulation & Screen
+6.5" x 23" Batt Insulation	R19 / Faced	0.75	32.0	24	Menards	$30 / 40 ft roll - $0.75/ft
+Sub-Total				24
+Hardware
+Vent Screen		0.2	2.0	0.4	Walmart	$20 / 100 ft roll - $0.2/ft
+Hurrican Ties	Simpson	0.3	1.0	0.3	Fasteners Plus
+Screws
+Sub-Total				0.7
+TOTAL
+	109.2
+## sheet: Roofing 32x18
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+EPDM
+EPDM Membrane (20' x 50')		10.0	32.0	320	Menards	Roofing	$550 for 20x50 roll, $10 per 1x20' section
+Latex Adhesive (1 gl)		65.0	6.0	390	Menards	Center adhesion	100 sq ft / gallon Does not require drying time Requires seam primer
+Waterstop Caulk		10.0	5.0	50	Menards	Membrane edge gasket	1 tube covers 20 lineal ft
+Termination Bar (10 ft)		8.0	10.0	80	Menards	Clamps membrane edges
+Total				840			$1260 for 16x48
+STEEL PANELS
+20' x 3' Steel Panel		42.0	11.0	462	Menards	$42 per 3 x 20 panel / $14 per 1' x 20'
+Felt Underlayment	#30	15.0	3.0	45	Menards	$216 sq ft per roll
+Total				507			760.0
+Adhesives (Other Options)
+EPDM Contact Adhesive (5 gl)		28.0	20.0	560	Menards	Center adhesion	$140/5 gl - $28/gallon 5 gl cover 300 sq ft - 60 sq ft per gallon Must be applied to membrane and substrate Must be dry to touch before bonding (30 to 60 min) Requires seam primer
+Multi-Puporse Adhesive (1 gl)		45.0	10.0	450	Menards	All adhesion	60 sq ft / gallon Does not require seam primer
+## sheet: Roofing 12x12
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+UTILITY ROOM ROOF
+EPDM Membrane (20' x 50')		550.0	1.0	550	Menards	Roofing	$550 for 20x50 roll, $10 per 1x20' section
+Latex Adhesive (1 gl)		65.0	10.0	650	Menards	Center adhesion	100 sq ft / gallon Does not require drying time Requires seam primer
+Waterstop Caulk		10.0	3.0	30	Menards	Membrane edge gasket	1 tube covers 20 lineal ft
+Termination Bar (10 ft)		8.0	5.0	40	Menards	Clamps membrane edges
+Total				1270
+Adhesives (Other Options)
+EPDM Contact Adhesive (5 gl)		28.0	20.0	560	Menards	Center adhesion	$140/5 gl - $28/gallon 5 gl cover 300 sq ft - 60 sq ft per gallon Must be applied to membrane and substrate Must be dry to touch before bonding (30 to 60 min) Requires seam primer
+Multi-Puporse Adhesive (1 gl)		45.0	10.0	450	Menards	All adhesion	60 sq ft / gallon Does not require seam primer
+## sheet: Fixtures
+	Grade	Price per Unit	Nr of Units	Total	Source	Use	Notes
+Bathroom Fixtures
+Sink		60.0	1.0	60	Amazon
+Sink Cabinet (option 1)				Menards		Not yet acquired, I'm not sure if the sink install allows drawers or if we need a sink base (no drawers).
+Sink Cabinet (option 2)				Menards
+Sink countertop (1.5" thick)				Menards		To be cut to size; not yet acquired
+Sink Drain		20.0	1.0	20	Amazon
+Sink Faucet		55.0	1.0	55	Amazon
+Bathtub		380.0	1.0	380	Menards
+Bath Trim Kit + Valve		120.0	1.0	120	Menards
+Toilet		100.0	1.0	100	https://www.menards.com/main/bath/toilets/two-piece-toilets/tuscany-trade-michigan-dual-flush-complete-toilet-ada/p-1444429271518.htm?cm_vc=PDPZ1
+Toilet Wateer Valve	5.0	1.0	5.0	https://www.menards.com/main/plumbing/rough-plumbing/pipe-tubing-hoses-fittings-accessories/valves/ball-valves/nibco-deg-1-2-pex-x-male-threaded-supply-stop-valve/p-1444449233146-c-9425.htm?tid=5198545338847499069
+Bath Drain Kit	18.0	1.0	18.0	https://www.menards.com/main/plumbing/rough-plumbing/plumbing-installation-repair/tub-drains-overflows-kits-accessories/plumb-works-chrome-toe-touch-plastic-tubular-bath-waste-kit/p-1444433575235.htm?cm_vc=PDPZ1
+Sub-Total				758
+Kitchen
+Sink		50.0	1.0	50	Menards
+Faucet		40.0	1.0	40	Amazon
+Sub-Total				90
+TOTAL
+	848

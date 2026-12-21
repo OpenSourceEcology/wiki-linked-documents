@@ -1,0 +1,100 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vT4VI97WOfFtMnKOytgLz-nx_ZZwLxuzXnBZr7nAZpFvhhBzV3MVtGwNVudEcQUgzv82rIEUXCw4UvB/pub
+Linked from: https://wiki.opensourceecology.org/wiki/March_2018
+
+## slide 1
+http://opensourceecology.org/wiki/Biodigester#Build_Documentation
+
+Biodigester Work
+
+Got gas?
+
+Inlet
+
+FreeCAD
+
+## slide 2
+OSE Dev Team Meeting Agenda
+Tue Mar 6, 2018
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. Marcin - Digester
+b. Marcin - OS Leadership Summit
+c. Michael - websites migrations
+d. Ruslan - OSE PVC Pipe workbench
+e. Ruslan -  D3D Workbench.
+f. Abe - Power Cube
+2. Task Allocation
+a. Note taker
+b. Meeting Maintainer
+i. Embed meeting on Dev Team Log
+ii. Insert current Effort Graph
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 month
+v. Assign Roles and Introduce the meeting
+
+## slide 3
+Marcin receives Open Source Leadership award for biodigester building. Not.
+But he still enjoyed presenting on the Extreme Manufacturing Business Model
+Open source software is accepted, and now is the the norm in cloud,  Artificial Intelligence, and Machine Learning. Only a few years ago, Linux was struggling to compete with proprietary software
+Presentation
+
+Open Source Leadership Summit
+
+Got gas?
+
+Inlet
+
+FreeCAD
+
+## slide 4
+D3D-Printer-Workbench
+
+Install OSE piping workbench
+Install OSE 3D3 workbench
+
+$ mkdir ~/.FreeCAD/Mod $ cd ~/.FreeCAD/Mod $ git clone https://github.com/skaiser/D3D-Printer-Workbench.git
+$ git clone https://github.com/rkrenzler/ose-piping-workbench.git
+
+If you need a more recent D3D workbench, use
+$ git clone https://github.comkrenzer/D3D-Printer-Workbench.git
+
+Set dimensions, select pipe (drop-down list!), and select corners.
+Press OK.
+
+## slide 5
+PVC Macros OSE piping workbench
+
+Bug Report:
+¾” bushing
+⅜” bushing
+1½” to 1¼” bushing
+
+PVC Macros are obsolete -- use ose piping workbench instead
+From https://github.com/rkrenzler/ose-piping-workbench
+
+Installation on Linux
+$ mkdir ~/.FreeCAD/Mod $ cd ~/.FreeCAD/Mod $ git clone https://github.com/rkrenzler/ose-piping-workbench.git
+
+Solved!
+I confused inner and outer
+ dimension of the pipe
+
+I need this cool graphics in SVG format
+
+## slide 6
+Power Cube - Abe Log
+
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd
+
+http://opensourceecology.org/wiki/Power_Cube_v17.11
+
+## slide 7
+Michael Altfield Log
+
+osemain migration
+osemain post-migration varnish optimization
+mediawiki hardening & config cleanup
+failed cacti poc, successful munin install for great ootb time-based resource graphs
+ossec tuning & mediawiki rules

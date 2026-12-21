@@ -1,0 +1,311 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQRdsNtwTan_o2q8rOaZLS3N_SO5TGy6kc3Wdt0BGOCvKmhATgLMx1K-E-ltQmncJIMNVo0lsKn5MnM/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v18.09
+
+## slide 1
+I.Introduction
+Wire Routing & Final Touches
+
+These final touches will make a working 3d printer into a more robust machine that can print for long periods without breaking.
+The cable chain will protect the wires and the spool holder will position filament to be printed by the 3d printer with ease.
+
+## slide 2
+II. Functional Knowledge
+Wire Routing & Final Touches
+
+Describe the inner interface of this component.
+How does this component itself work?
+Aim for 2-3 paragraphs.
+
+## slide 3
+III. Instructional
+Wire Routing & Final Touches
+
+Step 1.1 Gather tools to assemble cable chain
+Now that the 3D printer is working, we will tidy up the cables to protect them for long-term use.
+We will also attach a filament spool mount to the top of the printer.
+Get super glue, a screwdriver, and an hex key.
+
+## slide 4
+Step 1.2 Identify the first cable chain piece
+Reference the photo to find the first piece you’ll use to start the cable chain.
+Step 1.3 Attach first cable chain piece
+Use super glue to attach this piece to the top of the Extruder carriage as shown.
+If it has already been attached to the cable chain, detach it for this step.
+
+III. Instructional
+Wire Routing & Final Touches
+
+This is the correct placement, closer to the left face of the printer which has the Control Board
+
+Watch out. This is incorrect placement.
+
+## slide 5
+Step 2.1: Prepare the printer for unplugging cables
+Make sure the printer is unplugged.
+Note the orientation of what you unplug, so you can put it back the correct way.
+Write the orientation onto the wires by using a piece of tape and sharpee then wrapping around a note onto the wires.
+Label things like “black on top” and so on.
+Label each stepper motor wire with the color of the top-most wire. So “black” means black is on top, and “red” means red is on top.
+Step 2.2: Unplug the 6 cables connected to the extruder
+Heating cables
+Big fan
+Small fan
+Extruder motor
+Thermister cables
+Z-probe cables
+[another diagram that shows where the cables go]
+z-probe : green ont he right Big Print-cooling-fan: put it on the left?? (position)
+
+III. Instructional
+Wire Routing & Final Touches
+
+## slide 6
+III. Instructional
+Wire Routing & Final Touches
+
+Step 2.3: Re-dab the cable chain end piece with super glue
+Add some glue along the edge of the cable chain but be careful not to let the glue dribble anywhere else.
+Step 2.4: Prepare cable chain to receive cable routing
+Allow the glue to dry for 3 minutes. Attach 2 cable chain body pieces.
+This makes the cable chain long enough to receive the cables, but short enough to be easy to handle.
+
+## slide 7
+Step 2.4: Secure the wire bundle through the cable chain
+Bundle the wires you unplugged together as if they were one big wire.
+Place this bundle on top of the x-axis carriage cable chain.
+Take the cable chain that has no end pieces and attach it, securing the wire bundle inside the chain.
+Be careful to hold the end piece that is super glued to the x-axis carriage and keep it stable as you attach the other cable chain. This will help prevent the cable chain from breaking off the x-axis carriage.
+Step 2.5: Secure the bundle of wires to the cable chain with a zip tie
+
+III. Instructional
+Wire Routing & Final Touches
+
+## slide 8
+Step 3.1: Use zip ties to bundle the wires together against the cable chain
+Secure additional zip ties in the same way up the cable chain. Add one zip tie every 5 spaces along the chain.
+Loop the zip tie around the outer edge of a cable chain body piece.
+Close the loop tie around the cable wires so that they become wrapped into the cable chain.
+
+III. Instructional
+Wire Routing & Final Touches
+
+## slide 9
+Step 4.1: Take off the cable chain end piece
+Step 4.2 Bend the wire bundle upwards
+Step 4.3: Re-attach the end piece
+Step 4.4: Snap the cable chain end piece onto the x-axis rod
+The cable chain end piece snaps on to the X-Axis rod. Now your cable chain should be securely fastened with the wire bundle coming out of the last cable chain piece.
+
+III. Instructional
+Wire Routing & Final Touches
+
+## slide 10
+Step 5.1: Add more cables to the wire bundle
+Unplug 2 additional cables:
+X-stepper motor cable
+X-endstop cable
+Fasten them into the existing bundle of cables with another zip tie.
+Step 5.2: Attach the other cable chain with 2 end pieces
+Without actually fastening the second cable chain, align the cable chain’s bolt hole to where it will be fastened to the X-Axis carriage.
+Allow a little bit of slack to the cable bundle, then fasten it to the cable chain with a zip tie.
+
+III. Instructional
+Wire Routing & Final Touches
+
+## slide 11
+Step 5.3: Add zip ties along second cable chain
+Add more zip ties every 5 segments.
+Only use zip ties up to the point of the cable chain where the wires are above the control panel. After that, you will pull the unfastened wires over to be plugged into the control panel.
+
+III. Instructional
+Wire Routing & Final Touches
+
+## slide 12
+Step 5.4: Attach the cable to the X-Axis motor carriage
+Remove the bolt from the X-Axis motor carriage and re-attach it through the cable end piece.
+
+III. Instructional
+Wire Routing & Final Touches
+
+Step 5.5: Attach the other cable end piece with a bolt and nut
+Use a bolt and nut to attach the last cable end piece to the remaining hole on the frame near the control panel.
+Allow the loose cable ends to run in front of the control panel well before they reach this last end piece.
+
+## slide 13
+III. Instructional
+Wire Routing & Final Touches
+
+Step 6.1: Tidy up the longer cables for a neater look
+Any excessively long cables can be folded up into the extra cable chain space along the interior of the frame.
+Use a zip tie to loop long wires into curved shapes and secure to the cable chain to get excess length out of your way.
+
+[notes]
+Scratch to take from:
+Step 6.1:
+How do you know whcih is the extrudre and which is the x?
+This one is farther, because it’s the shorter cable, so that’s the extruder motor.
+The x-motor uses the same cable. If it’s longer, then that’s the x-motor.
+Or you can label them.
+The z-probe is slightly long.
+Squeeze them
+
+## slide 14
+Step 8.1: Reconnect all wires to the control panel
+For extra guidance, see steps x-y in the control panel module.
+Reconnect extruder wires to d10.
+Big fan
+Reconnect small fan to the power supply.
+To power supply ban fan to d9
+Connect extruder stepper wire
+Connect xmotor stepper wire
+Connect extruder thermister
+Connect x endstp
+Connet z probe
+
+[Organize this better, Chunk it. For example:
+Extruder cables:
+Motor cables:
+Heated bed cables:]
+
+III. Instructional
+Reconnect Bundled Wires
+
+## slide 15
+III. Instructional
+Reconnect Bundled Wires
+
+Step 9.1: Tidy  the heated bed cables using a zip tie Wrap the thermister cable around the heated bed power cables like christmas lights wrapping around a column.
+Curve the cables toward the bottom corner of the frame that’s connecting the front face and the left face that has the control panel.
+Move these cables between the control screen and the MOSFET then re-plug it into the control panel if they are not already plugged in.
+Zip tie the heated bed cables to the zip tie that is fastening the control screen on it’s bottom right corner, when you are looking at the frame with the left side facing you such that the control panel is directly in front of you.
+This will keep the heated bed cables out of the way of the heated bed as it moves up and down.
+
+## slide 16
+III. Instructional
+Reconnect Bundled Wires
+
+Step 9.2: Use electrical tape to hide the y-left motor cable and y-axis end stop cables
+Check that the y-left motor cables and y-axis end stop cables are already plugged into the control panel.
+Bundle the wires together by twisting them together.
+Fold them into the corner of the frame where the second cable chain ends, just above the control panel.
+Use electrical tape to tape them into the corner of the frame so that the wires are out of the way.
+
+## slide 17
+III. Instructional
+Reconnect Bundled Wires
+
+Step 9.3: Use electrical tape to hide the z-front motor cables
+Tuck the z-front motor cables inside the inner top edge of the frame.
+Use electrical tape to tape the cables around the cube until they reach the frame corner where the other cables are, where the left and back face of the frame meet.
+Tape the cables against the corner edge of the frame.
+Tape every 3-6 inches or so, just so that the cables are out of the way.
+Tape the cables into the corners of the frame.
+
+## slide 18
+III. Instructional
+Reconnect Bundled Wires
+
+Step 9.4: Use electrical tape to hide the y-right motor cables and the z-back motor cables
+Wrap the y-right motor cables into the top inner edge of the frame and tape them towards the corner of the cube where the other wires are, where the left face and the back face of the frame meet.
+Tape the y-right motor cables around where the z-back motor cables are and tape both the y-right motor cables and the z-back motor cables together to the inner top edge of the frame.
+Tape them up to where they join the rest of the primary wire bundle.
+
+## slide 19
+Step 10.1: Connect any remaining cables into the control panel  If you haven’t already plugged in all the cables into the control panel, please do so now.
+
+III. Instructional
+Reconnect Bundled Wires
+
+## slide 20
+Step 10.2: Zip tie the cables that are in front of the RAMPS board for tidiness Zip tie the cables in bunches so that you can access the RAMPS board more easily and so that the cables are more neatly arranged.
+Zip tie the cables that go into the RAMPS board just above the RAMPS board.
+Zip tie the the same group of cables where the wire bundle is padding over the top edge of the RAMPS board. Push these cables to the side so you can see the RAMPS board.
+Zip tie the RAMPS board cables that go into the power supply along with MOSFET cables together.
+Zip tie all the cables that go into the power supply together, including the wide control screen cables.
+
+III. Instructional
+Reconnect Bundled Wires
+
+## slide 21
+III. Instructional
+Reconnect Bundled Wires
+
+Step 11.1: Make the spool holder.
+Glue magnets to one end of the [2] 10” rods, creating a cradle for the 14” rod, with a magnet on each side of the end of the rod.
+Let the rods rest for 10 minutes so the super glue sets.
+
+## slide 22
+III. Instructional
+Reconnect Bundled Wires
+
+Step 11.2: Slide the 14” rods into the tops of the Z-Front and Z-Back motor holders  Put the rods in either corner hole. It may be a bit easier to put the rod in one of the holes so choose that one if it’s easier.
+Both rods will have to be on the same side of the frame when they go into the Z-Axes motor holders.
+Stick them in the same amount, so they are even with each other.
+Rotate the rods so that the flat face of the magnets are parallel to the left and right faces of the frame.
+This is done so that the 16 inch rod can be placed on top of these two rods while holding a spool of filament.
+
+## slide 23
+III. Instructional
+Reconnect Bundled Wires
+
+Step 11.3: Place a spool above the extruder on the 16 inch rod  Get a spool a filament.
+Place the 16 inch rod through the spool.
+Rest the 16 inch rod on the two vertical 14-inch rods, in between the magnets.
+
+Step 12: Test your 3d printer again  Now you’re ready to print again.
+Congratulations.
+
+## slide 24
+Step 5.3 Add carriage behind the control screen
+This lets the motor cable chain bend behind the control screen cables without being obstructed.
+Reset the arduino when printing
+
+IV. Troubleshooting
+Module
+
+## slide 25
+How do you check that this component is successfully built?
+Add high-level descriptions of what to check at the top here
+
+
+
+
+
+
+
+
+
+
+Provide further detail, with pictures and diagrams if necessary, below.
+
+V. Completed Checklist
+Module
+
+## slide 26
+How could this be made differently?
+For example, in terms of:
+Design
+Materials
+Function
+Reveal the design principles of this design. Illustrate trade-offs and choices. This preps folks to start thinking like an OSE developer.
+
+Design considerations:
+Teflon goes to the top of the heat break because it’s already cool there.
+
+Explain how the z probe works, by looking at 4 points, and then adjusting the plane based on where it is as it’s printing, so it can be truly flat.
+
+VI. Design Considerations
+Module
+
+## slide 27
+Black Electrical Tape Aesthetically looks good because the frame is black if you paint the frame black, so it’s not highly visible.
+Rods with Magnets Reduce the unique part count.
+Consider putting a fan on the drivers if really hot environments, if the heat sinks get really hot. You can get a bad short circuit if they melt through the cables. Make sure there’s no main power cables go across the heat sinks.
+
+(just like don’t put things on top of your car).
+
+(Consider putting a diagram to explain how the z-probe z-offset works and how to adjust it based on sight).
+
+VI. Design Considerations
+Module

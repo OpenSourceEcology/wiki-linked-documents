@@ -1,0 +1,37 @@
+Title: CNC Torch Table v25.09
+Source: https://docs.google.com/presentation/d/1fl4EWzHPMmbsE2ub06PhB2WHkKEiRorGkV4vAOTO3ao
+Linked from: https://wiki.opensourceecology.org/wiki/CNC_Torch_Table_v25.09_Conceptual_Design
+
+CNC Torch Table Concept
+Chain + sprocket drive
+1/16”  accuracy and precision
+Arduino-based controller with stepper motor drive, no feedback
+Space frame constitutes main axes
+Carriage rides on rails on axes. 
+Axis Concept:
+Scalable from ⅜” rebar to 1” rebar welded space frames
+Carriage rides on top of rail, includes stepper
+Space frame axis
+
+Chain drive
+Sprocket
+Carriage
+
+Rail
+Stepper Drive
+
+CNC Torch Table Geometry
+Space frame X axis
+
+
+
+
+
+ Spaceframe Y axis
+Axis with torch head (towards back out of way for loading)
+Skid steer drives in to load 5x10 material
+No table needed - material supported as needed or on modular water table
+Space frame is raised off the floor with more space frame
+Z axis adjusted for gross material via legs (sheet, tube, large tube, etc) - about 12” adjustment
+Fine adjustment - through CNC torch height controller, needs 1-2” of travel
+Problem statement: design a robust axis, rail, carriage drive

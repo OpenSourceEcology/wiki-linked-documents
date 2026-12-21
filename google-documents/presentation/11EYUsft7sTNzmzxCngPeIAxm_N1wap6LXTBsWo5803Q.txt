@@ -1,0 +1,167 @@
+Title: Dum
+Source: https://docs.google.com/presentation/d/11EYUsft7sTNzmzxCngPeIAxm_N1wap6LXTBsWo5803Q
+Linked from: https://wiki.opensourceecology.org/wiki/Tractor_Construction_Set_2017
+
+OSE Dev Team Meeting Agenda
+Wed Aug 2 , 2017
+12 PM CST USA Time
+
+
+Intro. Welcome to Ahmed - new OSE Dev
+Final DFXs for the Brick Press 
+Emmanouil final assembly
+
+Timeline
+Progress Reports
+Work Allocation 
+
+Tractor Time!
+
+
+Here’s the deal:
+Ahmed from Team Innobay joined. 
+Tractor Genealogy
+We’re building a tractor October 27-29, 2017 - OSE USA. 
+MinimumViableProduct
+Gasoline powered power cube
+CNC Cut frame - integrate the fuel tank. Simplify. 
+Use a tank sealer instead of finished weld for seal
+Hypermodular Power Cube - separate cooler. No battery for Power Cubes, just pull start in version 1
+Multiple of 16hp - as far as basic power level - 1-3 power cubes
+Both tracks and wheels are retrofittable 
+Modular Wheel Unit - OSE Part Library
+Or - use the hydraulic wheel motor without the frame
+Modularity 2.0 over the 2015 version - tracks easier to biuld, Power Cube Lite,  more modular power cube, more modular track
+4. Other Features
+Modular (you can dismount and reuse) the hydraulic pumpSolar Powered for slow operation
+Charcoal Powered - gasifier
+Robotic vision + guidance - computer vision 
+Remote control + programmable for extended tasks
+3D printed track pads? For this, we would need filament maker and extrude our own rubber filament
+
+
+Tractor Time 2
+
+
+Design Notes:
+Nonstructural but modular power unit
+Everything attaches to the frame in general
+Hydraulic controls go in the cab
+Sometimes no cab if you do a walk-behind, smaller tactor
+Base tractor unit: frame, wheel drive
+frame
+Power unit
+Wheel drive
+Loader
+Cab
+Hydraulics controls
+frame
+Wheel drive
+frame
+Wheel drive
+
+frame
+Tractor 3
+
+
+Basic Implementation:
+Allow for both track and wheel
+Wheel drive
+frame
+Track Unit
+frame
+Track Unit
+Track Unit
+Track Unit
+Track Unit
+Large Tractor
+
+
+PC
+PC
+PC
+Walk Behind Equivalent of Toro Dingo
+
+
+frame
+Track Unit
+Loader
+Wheel drive
+Wheel drive
+Track Unit
+PC
+Track pads
+
+Tractor 4
+
+
+frame
+Track Unit
+Track Unit
+Track Unit
+Large Tractor With Track Steering
+
+
+PC
+PC
+Track Unit
+L
+
+
+W
+
+
+L<W
+
+
+
+Tractor:  Library Parts
+
+
+Parts Needed for Library:
+Hydraulic motor file (part of the Modular Wheel Unit)
+Modular Wheel Unit
+Attachment to frame
+Modular Wheel Unit
+Motor only attachment
+Frame - base platform
+Cab
+Loader Arms
+Track Detail
+Driver sprocket
+Track pads
+Idler
+Tensioner
+Mounting to the frame
+3D Printed track
+
+Tracks - drive sprocket
+
+
+Parts Needed for Library:
+Sprocket (see working doc)
+Track pads
+Idler
+Mounting plates
+2 sets for idlers
+Drive Rotor already connected
+
+Tracks - Track Pad
+
+
+Concept:
+ 
+
+Track Connection
+
+
+Concept:
+
+Track Tensioning
+
+
+Concept: move the drive sprocket (with drive motor) to the right
+12” diameter
+12” diameter
+LOOSE
+TIGHT

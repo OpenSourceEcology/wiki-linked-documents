@@ -1,0 +1,182 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR_gvgqFa0T6sdmZDTTEZjKBy1CvY-taoIH53MB7A9CXh2wuZqPueE2fV5Qmtz2q3DNUwwo_LFirr45/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Filament_Extruder_v21.10_Conceptual_Design
+
+## slide 1
+Heat Stabilization - Still Issues
+
+Hopper
+
+1. Do it in 2-3 phases
+a. Start at 180 and stabilize
+b. Second phase at 200
+c. Third phase at 220
+d.
+
+Nozzle
+
+Band Heater
+
+Straight above heater element
+
+Thermistor inside insulation
+
+Band Heater
+
+Band Heater
+
+## slide 2
+Heat Stabilization
+
+Hopper
+
+1. 3 thermistors and heaters?
+a. Issue - uneven distribution of temperature
+2. Use aluminum foil
+a. Fiberglass insulation tubes - they start to burn
+3. Use rock wool
+4. 2 heater should work well - that’s first point of attach
+a. Try multiple ones later
+5. Use 260+ C
+
+Nozzle
+
+Band Heater
+
+Straight above heater element
+
+Thermistor inside insulation
+
+Band Heater
+
+Band Heater
+
+## slide 3
+Electronic Controls
+
+Hopper
+
+1. VSCodium with PlatformIO as IDE
+2. Git repo
+3. U8g2 - library for rendering to LCD 12864
+4. Aseprite - sprite editor
+5. Rotary encoder input on ST7920 controller (need help understanding pin diagram to code input controls)
+
+## slide 4
+Heat Stabilization
+
+Hopper
+
+1. Add end plug
+2. Pay attention to location of heater element vs sensor
+3. Start with 1 heater element at a time
+4. Vary the power to the heater
+a. 200W
+b. Pay attention to ability to run these via PWM
+5. Add insulation
+6. Material - switch to TPU, a known material
+7. Move heater directly above nozzle
+
+Heater barrel
+
+Motor
+
+Band Heater
+
+Nozzle
+
+Band Heater
+
+Fill in with aluminum foil
+
+Thermistor inside alumium foil but above band heater
+
+Thermistor inside insulation
+
+## slide 5
+Test Procedures - Varying Extruder Push
+
+Hopper
+
+1. Vary auger speed -
+a. external speed controller
+b. Variable power supply
+c. 24/12v power
+2. Vary auger speed - though Universal Controller on/off
+a. Yes, D8-D10 can handle up to around 3A safely
+b. Yes, with a SSR DC-DC relay - can switch 120 hz
+3. Use a throttle screw
+a. Block off the nozzle aperture
+4. Move the auger up and away from nozzle to reduce push
+5. Some control on auger feed rate from hopper
+6. Temperature control
+7. Use a different auger - 1” but slightly thinner
+8. Shave flutes off auger
+9. Use ½” auger
+
+There are notions of pulsed vs continuous operation - for both motor and heaters
+
+Heater barrel
+
+Motor
+
+Band Heater
+
+## slide 6
+Reprap Thermistor
+
+Top heating element and reprap thermistor (now at the bottom)
+
+Middle heating element and Inkbird thermistor
+
+Bottom heating element
+
+Bottom heating element
+
+## slide 7
+OSE Filament Extruder
+
+g
+
+Hopper
+
+Heater barrel
+
+Band Heater
+
+Motor
+
+Band Heater
+
+Band Heater
+
+Band Heater
+
+Coupler
+
+Nozzle
+
+Fans
+
+## slide 8
+OSE Filament Extruder Photo Album
+
+Hopper
+
+1. Insulate with rock wool + aluminum foiland lower from 900F
+2. Attain reliable temperature control
+3. Place thermistor by the nozzle, which is the critical temperature
+4.
+
+## slide 9
+OSE Filament Extruder
+
+https://www.phidgets.com/?&prodid=314
+
+About 16 kg force exerted
+
+24v dc
+
+120v ac
+
+About 170 kg force exerted - can break bit if ran cold

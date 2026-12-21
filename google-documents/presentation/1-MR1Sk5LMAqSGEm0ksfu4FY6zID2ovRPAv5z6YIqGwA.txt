@@ -1,0 +1,126 @@
+Title: Dev team meeting sep 18
+Source: https://docs.google.com/presentation/d/1-MR1Sk5LMAqSGEm0ksfu4FY6zID2ovRPAv5z6YIqGwA
+Linked from: https://wiki.opensourceecology.org/wiki/September_2018
+
+OSE Dev Team Meeting Agenda
+Tue Sep 18, 2018
+12:30 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - update on immersion
+Jon - 12” PVC
+Miles - small power supply. Jesse is collaborating.
+Jen- Note taker - 
+Takacs - (At Work) D3D_OH build continuation. New PVC drilling Jig made for 1” PVC.
+Meeting Maintainer
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+Saturday 
+Workshop,
+St. Joseph, MO, USA
+
+
+
+
+Takacslog - 
+D3D Ohio 9/17
+
+Finished cutting and Assy. 1” dia pipe PVC frame 12”
+PICS to upload here (TODO)
+On drilling holes, using drill press and just mounting a short idler to the side with a vicegrip as a guide was not accurate enough. 
+Produced and printed a 1” pipe drill guide; which works great!
+Next is the good parts, when I have an opening... mounting electronics and getting it running!
+Can we make an online store where a user can pay someone with printers (OSE printers) to print parts they spec? Could they order kits or printed parts online and have the sellers printers auto start and make the product? 
+
+Build photos link: https://photos.app.goo.gl/soNvqm7NHGeFC8RH6
+New 1” PVC hole drilling guide:
+https://wiki.opensourceecology.org/wiki/File:1Inch_PVC_D3D_HoleJig2013.stl
+(see in photos)
+Disable retraction
+Esteps per mm
+Acceleration on retract - adjust and inspect
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+Made changes to PCv17.11 added to PCv18.01 including engine dimension corrections requiring the larger frame.
+
+Power Cube on CAD on Github - test updates with feature branching
+considering ways of file reorganization for gitlab migration
+Can hoses be plumbed via curved wires in Draft WB? Probably requires some python in a macro to make it easy
+More FreeCAD tutorials
+Vokoscreen bugs?
+
+
+Next meeting 12:30 Central.
+Notes
+300 pp instructionals for 3D printer
+Sample workshop St. Joseph
+Next week workshop/Filament maker?
+
+Jon:12” PVC frame/model out/working greatNew gig (jig?)
+
+Marcin: Disable retraction, everything works/Jon offered solutions
+
+Miles:$70 components/power supply
+500 Watts
+
+Jesse:Working on gate driver for larger power element
+
+Abe:
+Files can go on GitLab instead of GitHubDe-duplicating is a feature of cloud servers
+How to keep the FreeCAD tree from preventing editing?
+On .16 FreeCAD now
+Jon:
+Request a print project
+
+
+
+
+D3D_Ohio extruder build (V1807)
+
+https://wiki.opensourceecology.org/wiki/D3D_Extruder_v1807
+
+Power Supply Simulation Example
+
+Probe placement at 2 min
+Simulation at 2m 50s
+Diagrams at 3m 30s
+
+Adjustable Power Supply
+Cost of components:
+~$70 not includingMicrocontrollerOr display
+
+Arduino Power Supply
+
+Fuse: FUSE GLASS 1A 250VAC
+Cac: CAP FILM 10UF 5% 400VDC
+Cac discharge resistor: RES 1M OHM 1/4W
+Bridge rectifier: RECT BRIDGE 2A 40V
+Filter capacitor: CAP ALUM 680UF 10% 10V
+Output zener: DIODE ZENER 9.1V 5W
+Voltage reference: IC VREF SHUNT 4.096V TO92-3
+Voltage reference resistor: RES 5.6K OHM 5W 5%
+Total cost of components ~$10 + shipping
+
+Reducing voltage with capacitor works but acts more likea current source (DC circuit must draw constant currentotherwise voltage will change)
+Using a small transformer costs ~$3 more but offersefficiency over a wider range of currentsand provides isolation
+
+Zener keeps voltage below a certain threshold
+Capacitor gets you from 120 v to 10V AC 
+Resistor discharges the capacitor upon turnoff
+Filtering
+KiCAD
+
+v
+
+current
+
+Reference voltage
+
+QUCS-s for Spice (or NGspice) Circuit Sim

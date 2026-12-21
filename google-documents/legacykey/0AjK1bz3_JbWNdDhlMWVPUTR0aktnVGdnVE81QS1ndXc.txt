@@ -1,0 +1,97 @@
+Title: Backhoe weight
+Source: https://spreadsheets.google.com/ccc?key=0AjK1bz3_JbWNdDhlMWVPUTR0aktnVGdnVE81QS1ndXc
+Linked from: https://wiki.opensourceecology.org/wiki/Jeffrey_Stump_Log
+
+## sheet: Sheet1
+Square structural tubing	Bucket	Total
+Length	68	inches	Volume	625.944	in^3	1579.024834	pounds
+Thickness	0.25	inches	Material density	0.284	lb/in^3
+Width	4.0	inches	Weight	177.768096	pounds
+Hole diameter	1.0625	inches	Bucket Brackets
+Segment frequency	4.0	inches/segment	Volume	101.3029	in^3
+Material density	0.284	lb/in^3	Material density	0.284	lb/in^3
+Segment volume	14.1133591	in^3/segment	Weight	28.7700236	pounds
+Segment weight	4.008193986	lb/segment	Stick connector plates
+Tubing weight	68.13929776	pounds	Volume	411.7188	in^3
+Pin plate	Material density	0.284	lb/in^3
+Area	109.1998	in^2	Weight	116.9281392	pounds
+Thickness	0.5	inches	First links back from bucket
+Material density	0.284	lb/in^3	Volume	119.3704	in^3
+Volume	54.5999	in^3	Material density	0.284	lb/in^3
+Weight	15.5063716	pounds	Weight	33.9011936	pounds
+Hole plate	Link spacers
+Length	12.0	inches	Volume	15.2236	in^3
+Thickness	0.5	inches	Material density	0.284	lb/in^3
+Width	4.0	inches	Weight	4.3235024	pounds
+Hole diameter	1.0625	inches	Second bucket links
+Segment frequency	4.0	inches/segment	Volume	99.0144	in^3
+Material density	0.284	lb/in^3	Material density	0.284	lb/in^3
+Segment volume	7.113359105	in^3/segment	Weight	28.1200896	pounds
+Segment weight	2.020193986	lb/segment	Stick tubing
+Plate weight	6.060581957	pounds	Volume	497.824	in^3
+General plate	Material density	0.284	lb/in^3
+Area	109.1998	in^2	Weight	141.382016	pounds
+Thickness	0.5	inches	Boom plates
+Material density	0.284	lb/in^3	Volume	742.1706	in^3
+Volume	54.5999	in^3	Material density	0.284	lb/in^3
+Weight	15.5063716	pounds	Weight	210.7764504	pounds
+	Boom tubing
+	Volume	597.3888	in^3
+	Material density	0.284	lb/in^3
+	Weight	169.6584192	pounds
+	Joint block
+	Volume	1488.2976	in^3
+	Material density	0.284	lb/in^3
+	Weight	422.6765184	pounds
+	Actuator
+	Volume	861.6915	in^3
+	Material density	0.284	lb/in^3
+	Weight	244.720386	pounds
+## sheet: Weight spreadsheet
+Name	Item	Units	Comments
+Bucket
+Volume	625.944	in^3	Volumes given by sketchup.
+Material density	0.284	lb/in^3	0.284 lb/in^3 is the density of most mild steel.
+Weight	177.768096	pounds	Weight is given by volume times material density.
+Bucket Brackets
+Volume	101.3029	in^3
+Material density	0.284	lb/in^3
+Weight	28.7700236	pounds
+Stick connector plates
+Volume	411.7188	in^3
+Material density	0.284	lb/in^3
+Weight	116.9281392	pounds
+First links back from bucket
+Volume	119.3704	in^3
+Material density	0.284	lb/in^3
+Weight	33.9011936	pounds
+Link spacers
+Volume	15.2236	in^3
+Material density	0.284	lb/in^3
+Weight	4.3235024	pounds
+Second bucket links
+Volume	99.0144	in^3
+Material density	0.284	lb/in^3
+Weight	28.1200896	pounds
+Stick tubing
+Volume	497.824	in^3
+Material density	0.284	lb/in^3
+Weight	141.382016	pounds
+Boom plates
+Volume	742.1706	in^3
+Material density	0.284	lb/in^3
+Weight	210.7764504	pounds
+Boom tubing
+Volume	597.3888	in^3
+Material density	0.284	lb/in^3
+Weight	169.6584192	pounds
+Joint block
+Volume	1488.2976	in^3
+Material density	0.284	lb/in^3
+Weight	422.6765184	pounds
+Actuator
+Volume	861.6915	in^3
+Material density	0.284	lb/in^3
+Weight	244.720386	pounds
+Total
+	1579.024834	pounds

@@ -1,0 +1,252 @@
+Title: 3D Printer Tuning Research
+Source: https://docs.google.com/presentation/d/1FtM_tWyv285XzFLvQ1FkUq5w4OmRK-4OhoIShDJLij0
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Tuning
+
+Calibration Steps Index
+
+
+Credits + License:
+Steps:
+Procedure, Basic
+X, Y, Z motion calculation and settings 
+Extrusion rate measurement and settings
+Test with a basic calibration file
+Procedure: Advanced
+Measure extrusion multiplier from basic calibration file
+Fine tune filament width
+Set jerk, speed, acceleration to optimize speed and its consistency
+Set layer height and width
+Thermal Settings
+Tune temperature stability
+Fine tune print temperature
+Optimize fan cooling
+Ultimate Test File
+When everything is set perfectly, you can walk on air - or print bridges without support. Print this file 
+Results:
+Outcome of basic procedure is acceptable prints of good dimensionality
+Wall thicknesses may be sloppy
+Bad bridging may occur
+Objects may droop from too high temperature
+Objects may delaminate from too low temperature
+Blobby spots
+Outcomes of step 2:
+Better layer adhesion
+Even, consistent prints
+Bridging may still occur
+Weakness and deformation may persist
+Outcomes of step 3:
+Bridging elminated
+Very good strength from good layer adhesion
+No drooping of overhangs
+Walking on air!
+
+Point 1: Fix Extruder Steps per mm
+
+Credits + License:
+Procedure:
+Extrude 10 cm of filament 3 times
+Measure the length
+Change “extruder steps per mm” in Marlin
+Good video on process with Pronterface
+E-steps math shown nicely
+Second video on Fine calib + test file (Extruder Multiplier, Point 4)
+Notes:
+This should not depend on temperature - as this is just driving the filament
+Results:
+First extrusion:
+Second extrusion:
+Third extrusion:
+
+Point 2: Measure filament width 
+
+Credits + License:
+Research
+Cura handles up to 3.4 mm until the filament width is excessive
+10 lb printer rolls exist
+Largest thickness is 3mm
+Steps to Take
+Put the filament thickness value into your slicer settings
+
+Point 3: Measure extruder multiplier (flow in Cura)
+Credits + License:
+Research
+Multiplier is the ratio between the nozzle size and printed strand size
+How is Extruder multiplier accounted for in Cura?
+Here is a good video about the multiplier including fine print file
+Slic3r gets you a predicted wall width when you put in nozzle size
+G-code tells us what we should be getting
+Alessandro Ranelluci developed Slic3r
+Use Slicer - see the G-code file - and observe the value of Perimiters Extrusion Width 
+Then measure real life width
+Get multiplier
+Put multiplier into the Slic3r settings - and then you get the G-code file
+Cura allows loading G-code file - would that correct the Extruder Multiplier? What does Cura do already?
+This setting is called Flow in Cura - how to edit it?
+Steps to Take
+
+
+Point 4: PID Tuning
+Credits + License:
+Research
+Cycle heat on extruder and bed.
+Lulzbot discusses it, but doesn’t say HOW the calibration works
+Solidoodle has a good explanation. 
+Point 4b: PID tune after finding optimal fan speed
+After the fan cooling was optimized, that will cool the hot ends - so re-stabilize the hot end sensor
+Cycle hot end temp as above 
+
+Point 5: Find optimal temperature for each material
+Credits + License:
+Research
+Print a tower where you change temperature every 10 mm going up the tower. How?
+Obsserve the print quality
+Steps to Take
+
+
+
+Point 6: Find optimal fan temperature for each material
+Credits + License:
+Research
+Print a tower where you change fan speed.
+Observe quality
+Steps to Take
+This is done in Cura expert config settings
+
+
+
+Point 7: Set Jerk, Acceleration, and Speed
+Credits + License:
+Research
+Note that motion is not constant velocity, and extrusion rate is  constant velocity
+It appears thus that Extrusion Velocity does not adjust to Motion Velocity once motion velocity is set
+If there is not constant motion, thin or thick spots can occur if the 3 motion parameters are not proper.  
+Jerk is the instant acceleration that is allowed by flexibility of the 3D printer
+Tom’s guide is pretty good - explaining that if jerk (startup) is too fast, you get ringing, and if too slow, blobs between segments
+Note that acceleration cannot be set to the point where you start skipping steps - as resonance effects will come into play sooner
+Steps to Take
+It appears that our frame is more stiff than normal frames - so we may want to lower the jerk value
+
+Acceleration
+Use a low final speed, and set acceleration.
+Increase by 10% until you see missed steps
+Steps to Take
+After determining max acceleration, give it 20% safety factor
+Start with max speed of 150 mm/s as a good speed
+Most of the time your printer may be doing accelerations
+M203 X150 Y150
+
+Point 8: Set layer height and Width
+Credits + License:
+Research
+Triffid Hunter suggests layer height is up to 80% of nozzle diameter
+Wouldn’t this totally make failed prints if set incorrectly? Is there an extrusion reduction based on layer height?
+And extrusion width >= nozzle diameter
+This must just be corrected based on actual results of fine tuning
+Is this the “Shell thickness” in Cura?
+Steps to Take
+After determining max acceleration, give it 20% safety factor
+Start with max speed of 150 mm/s as a good speed
+Most of the time your printer may be doing accelerations
+M203 X150 Y150
+
+Point 9: Set X,Y, Z steps per MM
+Credits + License:
+Research
+See Triffid Hunter xy steps
+Extend to z, since our z is identical
+Steps to Take
+Verify that pulley is correct
+
+Point 10: Final Test for Bridging (correct temperature) and Stringiness (correct retraction) 
+Credits + License:
+Research
+Download Ultimate Test File and print it
+Steps to Take
+Set temperatures and retraction settings correctly
+
+3D Printer Tuning
+
+Credits + License:
+Parameters for a stepper motor system:
+Stepper motor size
+Stepper current hardware setting
+Microstepping settings in hardware
+Motor Speed set in firmware
+Motor Speed set in software
+Rouding of corners
+Acceleration
+Rapids vs print moves
+Extruder
+Extruder speed in firmware
+Extruder speed in software
+Extruder speed in hardwaree
+Temperature of Extruder
+Ambient temperature
+Retracting
+Nozzle size
+Filament size
+Extruder gear size and type
+Geardown of extruder
+Slicing
+Slicing pattern
+Network
+Connection speed
+Multiple 3D printers from one computer
+
+3D Printer Tuning
+
+Credits + License:
+Basic Theory:
+The extrusion rate and speed of motion must match exactly for a perfect print to occur
+More:
+Retraction assists in eliminating stringiness
+Extrusion rate depends stepper motor, drive speed, material, temperature, ambient temperature, nozzle size; assumes no leak out of exruder
+Max rate depends on heat transfer and nozzle size
+Motion rate depends on stepper size, stepper transmission (belt + drive cog size), current to stepper, speed settings (max, acceleration)
+
+Discussion: Once e_steps are set can there be any other factors about the motor that affect feed rate?
+
+Credits + License:
+Concept:
+It appears that once e_steps are set - that includes all the properties of the stepper
+Except for possible insufficiency of force once the extruder nozzle is replaced.
+Discuss how motor speed is affected by:
+Microstepping?
+Current?
+Voltage?
+Size of stepper motor?
+Discussion:
+Microstepping limis maximum speed?
+Current gives more force?
+Voltage gives more speed?
+How does microstepping affect motor speed?
+Skipped steps occur when:
+Load is too high: motor can’t pull it
+Motion is too fast - and the voltage on windings doesnot have enough time to activate a motion
+Typically, the pulse length is 10x shorter thanthe time between steps at slop speeds?
+What is the typical pulse length compared to time of executing motion?
+Results:
+
+
+Approach
+
+Credits + License:
+Research Existing Resources
+Triffid Hunter
+Matter Hackers
+3 issues affect amount of extrusion:
+E_steps 
+Filament size
+Extrusion multiplier
+How do stepper motors do motion
+Cura implementation of motion
+Search “tuning a 3D printer”
+Invite experts to help us if interested
+Join OSE Devs to calibrate printer
+Good person - ZennmasterM
+At best, they build one and calibrate it fully
+If track record is there, we can ship them parts
+Use identical settings as Lulzbot Mini - 0.5mm nozzle - and follow everything as there.
+Results
+“Tune your printer to the filament”
+‘99% of the time the printing is not ideal’

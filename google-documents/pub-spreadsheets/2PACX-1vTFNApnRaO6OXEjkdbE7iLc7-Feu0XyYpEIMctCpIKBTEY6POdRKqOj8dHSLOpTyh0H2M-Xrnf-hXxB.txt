@@ -1,0 +1,53 @@
+Title: D3D Universal Production Ergonomics Data
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vTFNApnRaO6OXEjkdbE7iLc7-Feu0XyYpEIMctCpIKBTEY6POdRKqOj8dHSLOpTyh0H2M-Xrnf-hXxB/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Production_Manual
+
+## sheet: MJ - Feb 28, 2020
+STEP	DETAILS OF STEP	# UNITS PER	NUMBER IN BATCH	# TOTAL	TIME REQUIRED	NOTES
+cut heatshrink	1" pieces of 1/8" heatshrink	11.0	12.0	131.0
+cut heatshrink	1" pieces of 1/4" heatshrink	3.0	12.0	36.0
+cut wires	cut 32" pieces of 22 ga wire	43832.0	12.0	6.0
+	cut 16" pieces of 22 ga wire, ripcord them and expose wire bunches	43834.0	12.0	3.0
+	cut 16" wire into 10" and 6" pieces	43834.0	12.0	3.0
+	cut off power cord end	1.0	12.0	12.0
+open stepper wire bags + repin re-pin wires at dupont end for green on top and red in middle, remove black wire	2.0	12.0	24.0
+	cut far endstop leads from circuit board and trim middle one off completely	6 on 2 endstops	12.0	72.0
+	cut triple endstop wires 3" from dupont end	1.0	12.0	12.0
+	cut triple endstop wires right at the white end	2.0	12.0	24.0
+	cut off blower wire 2" from blower, save double connector
+	cut off fan wire connector close to connector
+strip wires	razor end of power cord exposing 2", and strip wires	1.0	12.0	12.0
+	endstop wires, 5/8" long	3 strips, 3 at a time	12.0	36.0
+	both ends of fan/blower wire extensions	4 strips, 2 at a time	12.0	48.0
+	strip both ends of power supply power in and out wires	4 strips, 2 at a time	12.0	48.0
+	fan wire - separate first	1 strip, 2 wires	12.0	12.0
+	blower wire - separate first	1 strip, 2 wires	12.0	12.0
+tin	end of power cord	3 wires	12.0	36.0
+	power wire from plug to power supply, both ends	4 ends	12.0	48.0
+solder	wind wires around endstop leads
+endstops, insert heatshrink first, double up with fat heatshrink, with green wire on side where lever is attached	4 wires on 2 endstop	12.0	48.0
+	height probe, insert heatshrink first, double up with fat heatshrink. Red to brown, black to blue, and green to black wire.	3 wires	12.0	48.0
+	extruder thermistor, insert heatshrink first, double up with fat heatshrink	2 wires	12.0	24.0
+secure heatshrink	grab bunch of height probes, then heat	1 with 3 wires	12.0	4 bunches of 3
+	grap bunch of thermistors, then heat	1 with 2 wires	12.0	4 bunches of 3
+	heat 1 endstop at a time	2 endstops	12.0	24.0
+ferrule	power supply out	4 ferrules	12.0	48.0
+	fan ends	2 ferrules, white	12.0	24.0
+	blower ends	2 ferrules, red	12.0	24.0
+make RAMPS boards	cut off power to Arduino	1 diode	12.0	12.0
+	insert jumpers	12 - 4 bunches of 3	12.0	144.0
+	mount stepper drivers	4.0	12.0	48.0
+	pack heat sinks, extra stepper driver, extra jumpers	3.0	12.0	36.0
+	peel off backing on RAMPS board	1.0	12.0	12.0
+	mount RAMPS to Arduino	1.0	12.0	12.0
+	attach LCD plug	1.0	12.0	12.0
+	attach 2 wires to screen	2.0	12.0	24.0
+make motors	unbox all motors, save the wires	4.0	12.0	48.0
+uscrew the shock-absorbing mounting plate with Philips bit, save screws and plates	4.0	12.0	48.0
+draw a line on the top of the shaft with a sharpie	4.0	12.0	48.0
+put finished motors in a box
+make GFCIs	unbox	1.0	12.0	12.0
+take out metal screws	2.0	12.0	24.0
+screw down power cord with black wire and wire as labeled on GFCI. Also attach ground wire.	3 wires per	12.0	36.0
+make buildtak	mark Buildtak as 6" squares	1.0	12.0	12.0
+cut buildtak with paper cutter or scissors	1.0	12.0	12.0

@@ -1,0 +1,131 @@
+Title: Agroecotech: OSE and PARC collaboration
+Source: https://docs.google.com/document/d/1A_RnGdzdPXIn6t0-ctn-6nOo60fagVMGMSiJfhcwUZA
+Linked from: https://wiki.opensourceecology.org/wiki/Avinash
+
+﻿Seed Homes
+* Expanding the build operations to PARC
+
+
+* Inhospitable markets
+   * Accessory dwelling units in major cities
+      * Local regulations prohibit renting ADUs for profit
+   * (sub)urban residential development
+      * Entrenched players are competitive
+      * Cost of land is so high, people are looking to maximize value
+         * Development flipping
+   * I have worked with a local custom builder group in the past
+  
+  
+
+   * Labor is prohibitively expensive and risky without proven market share
+* Ideas:
+   * Mobile home design with I-beam steel chassis?
+  
+
+* Can double as “mobile labs”
+
+
+* Building models 10x12 modules → Village
+   * 2x6 beams
+   * Future builder enterprise formation track 6-months        
+
+
+Agroecotech:
+Groundcontrol
+* RTK GPS chicken tractors 
+   * Slow solar hydraulic power units
+* RTK GPS skid steer Rover
+   * Mini / riding skid steer? 
+      * 5x-10x less expensive in commercial market
+   * Multi-unit collaborative capabilities
+   * * Drones 
+   * Software side: PostGIS, OpenDroneMapping, payload engineering
+   * Dronecoria adaptation:
+      * Confirm compatibility of:
+         * Flight stack (PX4)
+         * CoTS Flight controllers
+         * Standard GPS, telemetry, RC link, and power rails
+         * Payload:
+            * Robotic gimbal
+            * Validate mapping output with OpenDroneMap
+            * precision seeding (actuator + jam handling)
+      * Groundcontrol software:
+         * Mission planning (grid, altitude, overlap)
+         * Data handling and photogrammetry steps
+         * Seed deployment procedures
+         * Safety and operations
+
+
+Mobile Labs
+* Mobile Poultry
+   * Mobile food processing
+      * Missouri requirements:
+         * Producer must apply to and receive approval from the Missouri Meat and Poultry Inspection Program (MPIP) before operating
+         * Producer must raise and slaughter their own chickens (Facility may only process the producer’s poultry; must not be used to process poultry owned by others)
+         * Processing must occur on the producer’s premises
+         * Birds must be healthy at time of slaughter
+         * < 20,000 birds per year under Missouri poultry exemption (with MPIP approval)
+         * Very small producers may qualify under the 1,000-bird federal exemption
+         * Processing must follow sanitary standards consistent with 9 CFR Part 416
+         * Sales limited to intrastate commerce (within Missouri only)
+         * Direct-to-consumer sales permitted
+         * Operation must remain within exemption limits to avoid inspection requirements
+         * Product label must include:
+            * Producer’s name and address
+            * Exempt Statement: “Exempt P.L. 90-492”
+         * Inspection can be required if poultry is sold through channels requiring inspected product (retailers or restaurants)
+   * (Mobile) Open source chicken incubator
+      * Thermal
+         * 37.5 °C (99.5 °F) setpoint for forced-air systems
+         * Spatial temperature uniformity within ±0.3 °C
+         * Closed-loop control (PID or equivalent)
+         * insulation to limit transients during door openings
+         * Over-temperature protection and fail-safe shutdown
+      * Humidity
+         * operating range 40-50% RH (days 1-18), 65-75% RH (hatch)
+         * accuracy ±3% RH or better
+         * Humidification (reservoir + wick/ultrasonic) with dehumidification capabilities
+         * Condensation management 
+      * Airflow and Ventilation
+         * Forced convection airflow for uniform heat and gas exchange
+         * Adjustable vents or variable-speed fans
+         * Air velocity low enough to avoid egg surface desiccation
+      *       * Egg Turning 
+         * Turn angle ±45° minimum
+         * Turn interval ≥3-5 times/day (typ. hourly)
+         * Mechanism accuracy and repeatability
+         * Disable turning during hatch phase
+         * Jam detection or torque limiting
+
+
+      * Mechanical
+         * Rigid, food-safe, cleanable enclosure
+         * Corrosion-resistant materials 
+         * Vibration isolation 
+         * Modular trays sized for egg count and species
+         * Data logging capability (time-stamped)
+
+
+      * Power, control, and safety
+         * Microcontroller or PLC with watchdog timer
+         * Non-volatile storage for setpoints
+         * Power conditioning and EMI protection
+         * Manual override for critical functions
+         * Continuous operation for 21 days
+         * Backup power provision (battery/UPS)
+            * Brownout detection and safe restart behavior
+         * Safety and Compliance
+         * Electrical safety (grounding, insulation)
+         * Fire risk mitigation (thermal cutoff, flame-retardant materials)
+         * Compliance with applicable low-voltage and consumer safety standards
+
+
+
+
+* * Mobile Mill
+   * norwood automated mill
+   * Wood pellets - for pellet stoves, would come from sawdust
+   * Wood chips - from waste wood
+
+
+   *

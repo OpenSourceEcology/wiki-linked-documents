@@ -1,0 +1,43 @@
+Title: Seed Eco-Home PV System BOM
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vTATL7SdKtnfbbn301WtJUc1dzCNuXxG1l8nLlftj8-XkI427sisEGRMksyPcrk7TCrNmN23BfolYYd/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_PV_System
+
+## sheet: Main Sheet
+Qty	Description	LINK	Unit Price	Price	Comments
+12.0	PV panels	http://sunelec.com/home/		1600.0	including shipping
+1.0	5 kW inverter, pure sine wave, 24V DC to110 AC	https://www.ebay.com/itm/5000w-LF-pure-sine-wave-power-inverter-dc-24v-ac-110V-Power-Tool-Battery-Charger/252380329151?hash=item3ac30a34bf:g:SXoAAOSwJmVZw49u	300.0	300.0
+12.0	batteries		25.0	300
+3.0	40A PV Maximum Power Point Charge Controller, 100V		139.0	417
+	angle iron			0
+4.0	cedar boards, 16'		18.27	73.08
+2.0	24V smart charger	https://www.amazon.com/Abakoo-Mobility-Battery-Wheelchair-Electric/dp/B0746H56YQ/ref=pd_cp_23_1?_encoding=UTF8&psc=1&refRID=W64AJQCE2H63AJCQJ9YE	20.19	40.38
+1.0	24V-12V DC step down converter, 240W	https://www.amazon.com/gp/product/B06W592L8Q/ref=ox_sc_act_title_1?smid=A2W6NJ3JRQO8JZ&psc=1	18.99	18.99
+12.0	DC circuit breakers	https://www.ebay.com/itm/CHNT-Single-Pole-AC230-400V-20A-Circuit-Breaker-Din-rail-mounting/301780471445?_trkparms=aid%3D222007%26algo%3DSIM.MBE%26ao%3D2%26asc%3D49566%26meid%3Dcfbd5fe6cd1c4eab8eddd671af24f997%26pid%3D100005%26rk%3D2%26rkt%3D6%26mehot%3Dag%26sd%3D381420793151&_trksid=p2047675.c100005.m1851	6.0	72
+	breaker panel			100.0
+				2921.45
+## sheet: copy
+Qty	Description	Part#	LINK	Unit Price	Price	Comments
+1.0	DuroMax 16 Hp 1'' Shaft, Electric Start Engine	XP16HPE	http://www.ebay.com/itm/DuroMax-16-HP-Go-Kart-Log-Splitter-Gas-Power-Engine-Motor-XP16HP-Recoil-Start-/171025364467?epid=1219250490&hash=item27d1e7f5f3:g:AwUAAOSw3ydV6h4G	229.0	229
+1.0	log splitter pump, 22 GPM with coupler and mount	SKU: LSPM022	http://www.ebay.com/itm/Log-Splitter-Build-Kit-22-GPM-Pump-Coupler-Mount-Bolts-Heavy-Duty-Hydraulic-/272369503759?epid=7004795929&hash=item3f6a7cce0f:g:CwwAAOSw3h1ZXqNc	220.0	220	Is this pump a good choice?? It doesnot even mention the displacement!! It mentions that it needs 11hp motor, so are under-utilizing the 16hp motor?? Right. 22 GPM is all we can handle, though. http://en.wx-dl.com/en/ProductView.asp?ID=399&SortID=198
+1.0	12" fans		https://www.amazon.com/dp/B01NBMKMVY/ref=twister_B01N029KQN?_encoding=UTF8&th=1	37.0	37.0
+1.0	Hayden 1240 cooler		https://www.amazon.com/Hayden-Automotive-1240-Heavy-Cooler/dp/B000HE8VQ4/ref=sr_1_1?ie=UTF8&qid=1502781634&sr=8-1&keywords=hayden+1240+cooler	64.0	64
+1.0	Cooler Mounting Kit		https://www.amazon.com/gp/product/B000HEA16W/ref=od_aui_detailpages00?ie=UTF8&psc=1	7.0	7.0
+1.0	Fan mounting kit for Hayden cooler		https://www.amazon.com/Hayden-Automotive-210-Mounting-System/dp/B000HE6H6K?SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duckduckgo-d-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=B000HE6H6K	7.0	7.0
+1.0	filler breather		http://www.surpluscenter.com/Brands/Zinga/RESERVOIR-FILLER-BREATHER-W-6-STRAINER-BASKET-9-7286.axd	16.0	16.0
+1.0	3/4 NPT HEX NIPPLE	9-5404-12-12	http://www.surpluscenter.com/Hydraulics/Hydraulic-Adapters-Fittings/NPT-to-NPT/NPT-Male-to-NPT-Male---Hex-Nipple/3-4-NPT-Hex-Nipple-9-5404-12-12.axd	2.7	2.7	Is is this 3/4 by 1/2???? (Jose here)
+2.0	1" hose barb		http://www.surpluscenter.com/Hydraulics/Hydraulic-Adapters-Fittings/Hose-Barbs/Hosebarb-to-NPT-Male---Straight/1-HOSEBARB-TO-1-NPTM-ADAPTER-4404-16-16-9-4404-16-16.axd	5.1	10.2
+1.0	3/4" to 1/2" nip		http://www.surpluscenter.com/Hydraulics/Hydraulic-Adapters-Fittings/NPT-to-NPT/NPT-Male-to-NPT-Male---Hex-Nipple/3-4-NPT-x-1-2-NPT-HEX-NIPPLE-9-5404-12-8.axd	3.1	3.1
+2.0	3/4" quick coupler pair		http://www.ebay.com/itm/2-PK-of-3-4-ISO-7241-1-A-Hydraulic-Quick-Disconnect-Couplers-/182561939632?hash=item2a818a20b0:g:RikAAOSww9xZDNJB	13.5	27.0
+2.0	1" HYD SUCTION hose, 1.53" OD	9-1279	http://www.surpluscenter.com/Hydraulics/Hydraulic-Hose-and-Hose-Assemblies/Return-Suction-Hose/1-SAE-100R4-Hydraulic-Suction-Return-Line-Hose-Sold-By-The-Foot-16C4-9-1279.axd	5.35	10.7
+2.0	1.5" hose clamp		http://www.ebay.com/itm/5x-Premium-304-Stainless-Steel-T-Bolt-Turbo-Silicone-Hose-Clamp-1-5-38-44mm-/401023391163?hash=item5d5edb55bb:g:L98AAOSw7hRWPMpl&vxp=mtr	12.9	12.9
+1.0	3/4" return line filter		http://www.surpluscenter.com/Hydraulics/Hydraulic-Filters/Filters/3-4-NPT-25-GPM-ZINGA-RETURN-LINE-FILTER-25-PSI-BYPASS-9-059.axd	17.0	17.0
+2.0	3/4 NPT HEX NIPPLE	9-5404-12-12	http://www.surpluscenter.com/Hydraulics/Hydraulic-Adapters-Fittings/NPT-to-NPT/NPT-Male-to-NPT-Male---Hex-Nipple/3-4-NPT-Hex-Nipple-9-5404-12-12.axd	2.7	5.4
+2.0	7/16" x 2" bolts		https://www.mcmaster.com/#91236a677/=18yl7ox	7.2	7.2
+4.0	7/16" flat washer		https://www.mcmaster.com/#92141a032/=18yl8g6	9.82	9.82
+2.0	7/16" nylon locknut		https://www.mcmaster.com/#90640a132/=18yl9fj	10.66	10.66
+1.6	Expanded Steel, 1/8" x 15" x 27"	https://duckduckgo.com/?q=1%2F8%22+expanded+steel&t=canonical&iax=1&ia=images&iai=http%3A%2F%2Ffultonsmetal.com%2Fwp-content%2Fuploads%2F2015%2F02%2F13-exp-metal.jpg	Local Steel Supplier	2.0	3.75
+	hydraulic fluid		Auto Parts Store	50.0	50.0
+	engine oil			10.0	10.0
+1.0	weld-in tank flange, 3/4"		http://www.surpluscenter.com/Hydraulics/Hydraulic-Adapters-Fittings/Weld-in-Tank-Flanges/3-4-NPT-STAMPED-WELD-IN-TANK-FLANGE-9-7844-12.axd	2.65
+	weld-in tank flange, 1"		http://www.surpluscenter.com/Hydraulics/Hydraulic-Adapters-Fittings/Weld-in-Tank-Flanges/1-NPT-STAMPED-WELD-IN-TANK-FLANGE-9-7844-16.axd	2.75
+					760.43

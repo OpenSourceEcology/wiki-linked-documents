@@ -1,0 +1,36 @@
+Title: af_motor_v1909 BOM
+Source: https://docs.google.com/spreadsheets/d/e/2PACX-1vT5F0baDY6jaljxSpvEsYXcgEGXimJBq-p1Qnjrl6L27oc7aFZBRxu3FVMifcJHugVmhrgBGgC3xFHv/pubhtml
+Linked from: https://wiki.opensourceecology.org/wiki/Michel_Log
+
+## sheet: Sheet1
+QUANTITY NEEDED		ITEM DESCRIPTION	ORIGINAL PART	PART NUMBER	ORDERING LINK 1	2.0	3.0	4.0	5.0	PRICE EA 1	2.0	3.0	4.0	5.0	SUPPLIER SHIPPING	2.0	3.0	4.0	5.0	MOQ SUPPLIER	SUPPLIER PRICE	USAGE PRICE	LEAD TIMES	PREFERRED VENDORS	PREFERRED PART #	WEIGHT EACH (lb)	WEIGHT TOTAL	NOTES
+1.0		Hole Saw 2-7/8" Diameter			link					9.93
+1.0		Arbor with 3/8" Hex			link					14.05
+1.0		Coil wire 0.3mm
+1.0		Neodymium Magnet 1/16" Thick, 9/16" N52		5862K146	link					1.29
+		Neodymium Magnet 1/16" Thick, 9/16" N42
+1.0		Neodymium Magnet 1/8" Thick, 9/16" N52		5862K158	link					1.98
+		Neodymium Magnet 1/8" Thick, 9/16" N42
+		af_motor_v1909 controls
+2.0		Ir-led	IR323	LTE-4206	link					0.26
+2.0		photo diode	EL-PD202B	WP3DPD1BT/BD	link					0.82
+				WP3DPD1C	link					0.82
+1.0	U1	Timer, 8-pin DIL socket (optional)	NE555N	NE555P	link					0.46
+1.0	Q1	(see text)	TIP29A	TIP29A	link					1.25
+			TIP31A	TIP31A	link					0.63
+			TIP31BG	TIP31B	link					1.14
+			IRF530	IRF530NPBF	link					0.82
+				IRF530A	link					1.03
+			IRF540	IRF540NPBF	link					1.05
+			IRFP3703PBF	IRF3703PBF	link					2.84
+2.0	D1, D2	diodes (see text)	1N4148	1N4148	link					0.1
+			BAT42	BAT42	link					0.5
+1.0	D3	diode optional, see text)	1N4001	1N4001-E3/54	link					0.16
+			UF4001	UF4001	link					0.44
+1.0	R1	1k 0.25W 10% or better		CFR-25JB-1K0	link					0.1
+1.0	R2	120R 0.25W 10% or better		CFR-25JT-52-120R	link					0.1
+1.0	VR1	100k 16mm lin PCB pot		PDB12-M4251-104BF	link					1.01
+		pot knob		1101.0	link					0.71
+1.0	C1	100nF mylar film or ceramic disc (see text)		S104Z93Z5VL83L0R	link					1.7
+2.0	C2, C3	100nF mylar film or ceramic disc
+1.0	C4	100 uF 16v radial electrolytic		ESK107M016AE3KA	link					0.13

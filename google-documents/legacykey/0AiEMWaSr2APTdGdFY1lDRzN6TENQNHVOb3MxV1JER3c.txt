@@ -1,0 +1,35 @@
+Title: OSHW Checklist
+Source: https://spreadsheets.google.com/ccc?key=0AiEMWaSr2APTdGdFY1lDRzN6TENQNHVOb3MxV1JER3c
+Linked from: https://wiki.opensourceecology.org/wiki/Documentation_Taxonomy_-_Refactoring
+
+## sheet: Sheet1
+Category	Component	Element	Production Status	File Format	Production tool	License	Location
+Electronics
+Main electronics board
+Electronics sub-assemblies	Release 1.0	Gerber, schematic	Eagle 4.1	CC-BY-SA	http://www.example.com/myboard.sch
+Main housing piece
+housing sub-assemblies	Prototype	DXF	Rhino	CC-BY-SA
+electronics mounting elements	Prototype
+tangible interface elements (buttons, switches, etc)
+TUI mounting elements	Prototype
+Connectors
+Internal
+External	Proprietary
+Photos:
+Outside
+Top
+Bottom
+Front
+back
+sides
+Inside
+Assembled
+Disassembled
+Code:
+Main processor firmware	Barely working hack	.cpp	avr-gcc	LGPL
+Specialty module firmware
+Instructions:
+Assembly
+Datasheet
+Tools
+User manual	README only	CC-BY-SA

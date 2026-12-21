@@ -1,0 +1,43 @@
+Title: HabLab Hydronics
+Source: https://docs.google.com/presentation/d/1ybt2CRddocOwwiBxc85BBh4gS8zdvCHo9eMeRTi_owg
+Linked from: https://wiki.opensourceecology.org/wiki/HabLab_Hydronic_Heating
+
+HabLab Room Allocations
+24 max capacity
+12 normal capacity
+
+Pipe Direction
+8 coils of 300’ tubing
+
+20 GPM - Taco 007
+8 circuits should be fine
+Each receives 2.5 GPM ideally with no loss
+Pressure loss for ½” pex
+7.2 PSI for 2.5 GPM
+1.5 PSI for 1 GPM
+Head of 10 feet it only 4.5 PSI
+How to read graph?
+Balance PSI loss with avail head 
+              Of 10 feet
+
+Say we use up 2.2 PSI - should still
+Have 16 GPM. .7 GPM per pipe
+ loses 2.2 PSI acc to this.
+Say 8 GPM. Lost 3.6 PSI.
+.9 gpm per loses 3.5 PSI
+.7 gpm loses 2.2
+1 gpm loses 4.5 psi
+We are about there for 8 circuits, 300’ ea, ½” pipe
+About 0.9 gpm. Loses 3.5 PSI. Slightly above .9 GPM. 1 GPM is 10k BTU transfer at 20F differential.
+
+Pump Logic
+Figure out pressure loss over 300 feet of ½” PEX
+22 PSI at 2.5 GPM. Not doable
+4.5 PSI at 1 GPM. So still too high - we have 4.5 PSI available
+3.5 PSI at 0.9 GPM
+Thus - get upper bound of flow rate
+Reduce flow rate from there until pump pressure drop equals calulated pressure drop . See where you are on the curve with respect to available GPM for the pump at that pressure drop
+Other
+For example, if you double the number of circuits - pressure loss goes down, therefore overall flow goes up	
+By this argument - if flow is too low, we can overheat with 4 circuits
+Other BS notes here

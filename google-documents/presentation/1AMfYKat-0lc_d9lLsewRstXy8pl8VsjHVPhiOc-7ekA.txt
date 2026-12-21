@@ -1,0 +1,57 @@
+Title: Iconic CAD Progress Update 3/23/2026
+Source: https://docs.google.com/presentation/d/1AMfYKat-0lc_d9lLsewRstXy8pl8VsjHVPhiOc-7ekA
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_3-23-26
+
+Iconic CAD Progress Update
+3/23/2026
+GitLab Repo
+TLDR: Today was about discovering what doesn't work at corners. Directional wall module icons were generated (12 total: 3 module types × 4 orientations), then three compiler approaches were prototyped back-to-back - port-based (corner placement is ambiguous), grid-based (breaks for non-square modules), and run-based (works for rectangles and L-shapes but produces wrong output depending on which wall runs are 'dominant' vs 'recessive'). Key takeaway: any reliable placement system needs to reason about run priority before it can handle corners.
+
+Where we started off today
+GitHub repo setup
+All icons looked the same - no visual indication of wall orientation
+Corners handled by port connections
+Known issues: overhanging modules at corners
+
+New Directional Icons
+After fiddling around with claude code to get the general idea clarified, claude generated a set of 12 icons (3 icons, with 4 directions per icon). In this format all details of the module are shown clearly. Key takeaway: SVG is clearly a very strong format for AI since it can manipulate its properties via metadata. The ports compiler was also rewritten to compensate for these new icons. Orientation was taken from file name as opposed to metadata as to avoid the manual input nightmare.
+
+
+2 bugs persist
+Modules still overhang at the corners. This was a weird bug and I could not find a cause. I decided to push on with new ideas beyond the port based placement.
+North and south wall modules were placing at opposite orientations. This was an easy fix -> just swap some code in the compiler.
+Checkout this abomination of a simple rectangle SVG compiled with both of these bugs ->
+
+Prototyped grid based compiler
+- Idea: place modules at absolute grid positions instead of ports
+- Result: works for rectangles, fails for L-shapes
+- Why: wall modules vary in size + are far from square + connect at various angles = grid based placement is impossible. Grids do not exist for oddly shaped parts connecting at different angles.
+
+This work can still be found at grid-placement branch on the repo. Perhaps it could be useful for following features?
+
+Prototyped ‘run’ based compiler
+- Idea: identify wall runs, place as continuous lines, connect at corners
+- Auto-detects runs from SVG grid layout
+- Result: works for rectangles AND L-shapes BUT corner alignment depends on icon placement (see next slide)
+
+
+This work can still be found at run-based-compiler branch on the repo.
+
+Dominant vs recessive wall runs
+It was here that I realized a key observation. Depending on how you layout your icons you create a ‘dominant’ and ‘recessive’ wall run. In figure 1, the north and south runs are dominant while east and west are recessive. Dominant runs show their outside wall module edges to open air while recessive runs are enclosed by their dominant runs.
+Why is this critical? Well my little architectural experience tells me this could be a crucial design step - but more applicable to this slide the ports based placement compiler is heavily reliant on your decision of which runs are dominant. Later on in my ‘run based placement’ compiler I am able to successfully generate figure 2 - but figure 3 fails miserably. Two different dominant run placements with two drastically different outputs.
+Figure 1
+Figure 2
+Figure 2 output
+Figure 3 output
+Figure 3
+
+What I learned today
+- Ports alone can't handle corners (ambiguous selection)
+- Grid can't handle non-square modules
+- Runs solve the placement/ordering problem but suffer from run priority (dominant vs recessive)
+
+Next steps / questions
+Could combining the ports based and run based compilers solve each others issues? Runs could be detected and ports could be placed at end modules in a run allowing for proper connection
+Is using a grid based icon placement system failing when using non-square shaped items like wall modules? The displacement by module’s width/length difference is not expressed in a simple grid
+If a robust wall module placement system was achieved, what would adding additional systems look like? Is there an example of a fully CAD-ed house build?

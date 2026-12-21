@@ -1,0 +1,29 @@
+Title: Convert STL or IGES into DXF for import into sketchup
+Source: https://docs.google.com/document/d/11IxEis2N4k4ILhWoNaNBNON9hLvNMyih02FDShbohs0
+Linked from: https://wiki.opensourceecology.org/wiki/Scott_Log
+
+﻿How to get correct models in sketchup from available CAD files:
+
+
+1. Identify part to convert - 
+   1. Example: 2 SPOOL 25 GPM PRINCE RD522CCAA5A4B1 OC VALVE: https://www.surpluscenter.com/item.asp?item=9-6702&catname=hydraulic 
+2. Google search for part number
+   1. Example RD522CCAA5A4B1
+   2. result: 
+  
+
+Amazon frequently has CAD files to download. If there is no link to amazon or there is not link to download cad then add CAD to the search to see if anyone else has a file. 
+
+
+3. Download the CAD model
+  
+
+4. Open/Import File into CAD software (i.e. FreeCad, SolidWorks, ProE etc)
+5. Save/Export as DXF (if the mesh comes out messy, contact me and I will expand the tutorial. Put convert STL/IGES to DXF in the subject. eiselesr@gmail.com)
+6. Open part in Sketchup using FreeDXF which can be found here: https://sites.google.com/site/jimfoltz/my-sketchup-plugins/freedxf 
+or here is the  .rbz:
+7. Once the part is in sketchup you are done unless you want to clean up geometry. 
+I use cleanup3: 
+http://extensions.sketchup.com/en/content/cleanup%C2%B3
+for general cleanup, or if that removes too much then use “selection toys”:
+http://sketchucation.com/forums/viewtopic.php?t=14975

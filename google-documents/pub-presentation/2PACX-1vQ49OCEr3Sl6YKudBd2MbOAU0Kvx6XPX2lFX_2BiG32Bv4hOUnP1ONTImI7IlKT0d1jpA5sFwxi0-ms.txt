@@ -1,0 +1,1516 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQ49OCEr3Sl6YKudBd2MbOAU0Kvx6XPX2lFX_2BiG32Bv4hOUnP1ONTImI7IlKT0d1jpA5sFwxi0-ms/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Part_Libraries_in_Blender; https://wiki.opensourceecology.org/wiki/Roof_Detail; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_Design_Guide
+
+## slide 1
+Produced By:
+Marcin Jakubowski + Catarina Mota + Add Your Name
+v20.10.17
+
+Seed Eco-Home Design Guide
+How to design seed homes to solve housing.
+
+## slide 2
+Table of contents
+
+1. Solving Housing
+2. Process Overview
+3. Design Guides
+a. Collaborative Development Process
+b. House Modules
+i. Wall Module Design Guide
+ii. Window Module Design Guide
+iii. Door Module Design Guide
+iv. Taking care of seams
+v. Roof Design Guide
+1. Gutter Design Guide
+vi. Stair Design Guide
+vii. Floor Design Guide
+viii. Carport Design Guide
+a. General considerations
+b. The Core Utility Module
+c. How to Design a Bathroom
+d. Electrical Design Guide
+e. Kitchen Design Guide
+f. Earthquake and Wind Design Guide
+g. Autonomous House Design Guide
+2. Admissible Tooling
+3. Rosebud - Model Number One
+a. All systems as layers: skeleton, panels, fasteners, plumbing, electrical. Neat infographic for each.
+
+4. Details and Build Techniques
+a. Foundation
+b. Door and Window detail
+c. Making Panels - exterior and interior walls
+d. Sill Plate
+e. Putting up the first story walls
+f. Top plate and 2nd Story
+g. Second Story Walls
+h. Roof
+i. Bathroom
+j. Kitchen
+k. Patio
+l. Beadboard
+
+5. Modular, Open Source Design
+6. Grow Home: House Expansion
+7. Architecture Documents to Submit to a Building Department
+8. Utilities
+a. Electrical Design Guide
+b. Plumbing Design Guide
+c. Fire Codes
+d. Heating and Cooling
+e. Photovoltaics
+
+## slide 3
+Table of contents
+
+9. Extra Utilities
+a. Smart Home Energy System
+b. Aquaponic Greenhouse
+c. Compressed Air Energy Storage
+d. Wind Power
+10. Economic Benefit
+11. 40 Other Models
+12. Site and Landscape Design
+13. Model Village - from a few acres to 1000 Acres
+14. Machines for Construction and Materials
+a. Tractor
+b. Helical PIer Auger
+c. Trencher - 30-60 hp
+d. 3D Printer
+e. Sawmill
+f. CEB Press
+
+15. The Future: Homes Made of Dirt
+16. Utilities Open Source
+a. Aquaponic Greenhouse
+b. Inverter for OSPV
+c. Windmill
+d. Charge controller
+e. Smart House Monitor - OEM
+f. Air engine
+g. Hydrogen Generator
+h. Pelton Turbine
+i. Nickel Iron Batteries
+j. Living Walls
+k. Closed Loop Water System
+l. Open Source Atmospheric Water Generator
+
+17. Rebar Truss Design Guide
+18. Other Details
+a. Water Supply Lines
+19. Fasteners
+
+## slide 4
+Design Process Overview
+
+The critical principle that we use is Modular Breakdown. This means that a house can be broken down into these modules - and a few more. So here we have a pattern language. There is 120 identified modules.
+(Pattern language of 120 parts)
+Each gets full CAD, BOM, Icon, Build Instructions.
+And - by breaking this down into small pieces - a very large swarm of people can develop this meaning document and CAD up - over a weekend!
+The final outcome is a publication that allows you to design, redesign, and build. It allows you do use building blocks - like legos - as icons, CAD files, and real build procedures. You can change the house to any size, interior wall arrangement and layout - and floors up to 2 or 3 floors.
+(40 different models)
+We use open source equipment to keep costs low. We have a few documented:
+(10-20 machine icons)
+The key is 100% digital design - a full CAD model - which never happens in practice because the build is left to the contractors and trades. In our model, there is zero waste and every piece of material is accounted for. This means a very efficient build. And, designed for average people to build if they would like to do so themselves. This means cost defined to the single dollar, build procedure to the hour. To do that, you have to understand build process and what tools are capable of:
+(30 tool icons)
+The critical ingredient to making this work is Collaborative Literacy - understanding how to work with a crew of 2000 so this doesn't become an ugly out of control mess. Fortunately, the internet and open source tools allow us to do that well. And we've been developing techniques to do this for years.
+In the Extreme Enterprise Hackathon - we develop a full digital model, full BOM, renderings, and designs for individual parts - while learning about Design.
+
+## slide 5
+1. Work with 4 foot wide module assemblies - and use multiples such as 16 or 20 feet - as that is the length of common lumber, not too large and not too small - a good size for a building block
+a. With DIY ngineered trusses, this goes up to 24’ and 32’ readily
+2. Work with 4x8 foot to 4x10 foot individual modules, OBI Infographic for how they go together and overview of house build process.
+3. But is any of this buildable, or is this just BS design? If the modules are buildable and engineered - then the house is indeed buildable - and in an optimized way. THAT is the difference that make our house building easy.
+4. The Design is this in simplified form, and that’s it!
+
+How to Design 1
+
+Ext Walls
+
+Int Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Ext Walls
+
+Int Walls
+
+Int Walls
+
+Foundation
+
+Carport
+
+Sill Plate
+
+Rough Plumb
+
+Electrical Hookup
+
+Top Plate
+
+Roof
+
+Second Story
+
+Eelcttical
+
+Kitchen
+
+Bathroom
+
+Floor 2
+
+Floor 1
+
+Ceiling Raft
+
+RoofRaft
+
+Driveway
+
+Landscaping
+
+## slide 6
+House Models
+
+If you know how to build one model, then you can build 40 main different 1, 2 story ones, and an unlimited number all together if you include larger size and 3 floors.
+All shown to right are 1000 sf, 1 or 2 story. Dark is 2 story.
+1-4 are most interesting
+Courtyard structure is interesting
+Disconnected structures are interesting for warm climates
+3 is cheapest (note this is current Rosebud Model)
+4 is most expensive but easiest to build.
+
+Aspen model
+
+Rosebud model
+
+Bamboo
+
+## slide 7
+1. You can change house to any shape readily by understanding:
+a. Lengthwise addition rules (multiples of 4’)
+b. Widthwise (multiples of 16’)  addition rules
+2. Add interior for bracing every 16 feet.
+3. Design in hidden doors. Design roof for second or third floor addition.
+4. To put in interior walls, understand floor, side wall, and top connection to rest of house.
+5. For earthquakes and winds, use extreme fastener schedule and more tiedowns.
+6. Participate in crowd design to make this real via the Extreme Enterprise Hackathon: next page
+
+How to Design 3: Extreme Enterprise
+
+Rosebud
+
+Addition
+
+TOC of Extreme Enterprise Book:
+1. Why
+2. How - CAD/BOM/Build/Enterprise - Hackathon product is e-book
+3. Publish Physical Book and website.
+
+Bamboo
+
+Bamboo Addition
+
+## slide 8
+1. Full Digital Model. XE Hackathon produces the full CAD, of every single part used, usable for detailed procedures in the first 24 hours. Starting Friday at 6 PM.  First 24 hours generate CAD from pictures and video generated beforehand. Others use BOM information, and include CAD for tools.  120 modules - team of 16 each. 3 shifts of 8 hours - 6000 people participate in all. Tag-team method: learn how to take off from where someone left.
+2. Build Procedures. Second 24 hours generate full build procedures, video edits for procedures, renders, animations with the CAD. Complete BOMs are added to the CAD by annotating, for auto BOM generation.
+3. Publishing and Enterprise. 3rd 24 hours gets a page per person of beautiful copy. Graphics are added from templates. Learn basics of graphics in GIMP. Includes business model - by analysis of build data from video, together with material costs of  BOMs - and spiked with existing build experience of swarm builds.
+
+We publish a book out of all these assets with the results: beautiful coffee table book about solving housing by working with a publisher.  We publish a Designer, in FreeCAD and in SweetHome 3D - with drag-and-drop part libraries, as part of the book release - which would be a Workbook for the Coffee Table Book
+
+How to Design 4: XE Hackathon Produces Distributed Enterprise Opportunity
+
+## slide 9
+Existing Parts:
+1. Video. Exhaustive time lapse and full video, indexed and accessible
+2. Part Library Parts - rapidly generate designs from exhaustive part libraries - allowing you to compose technical designs in minutes from
+3. Build Procedures. Start with transcript of real video - starting with simple steps, live doc edited. Broken down into up to 12 main steps, detailed by each person or 2.
+4. CAD. Never start from nothing, build upon the existing.
+5. BOM. Spreadsheet with all parts.
+6. CAD BOM.  Conversion of CAD to BOM via annotation in FreeCAD
+7. Working Doc. Shares all design progress, temporally
+Generated Parts
+1. Animations Files - explode parts in FreeCAD - save as explosions - learn to navigate and zoom, do screen captures. Also relevant to module walk-through in SweetHome. Take exploded versions from FreeCAD - navigate them in 3D in SweetHome3D.
+2. Video Edits.  Of Module Procedures.
+3. Build Procedures - step-by-step with pictures
+4. Icons. Every module has an icon, and is made of subparts which are also icons.
+5. Wiki Page. With embedded working doc to trace history step by step, newest step on top.
+6. Control Panel. Shows team members, logs, time graphs. Links to main dev.
+7. Publication After:
+a. Book edit with professional book publisher
+b. Sweet Home 3D designer - simple drag-and-drop library
+c. FreeCAD designer - simple drag and drop of all modules, arranged by hand into place, good for BOMs and
+d. final video of overall build.
+e. Final animation combining all animations. Pages of book.
+
+Assets for 120 Modules
+
+## slide 10
+1. 4x12 stair treads
+2. 3’ minimum landing
+3. 34-36” minimum width
+4. Nosing version is safer and it looks better. Not required to have nosing.
+5. Railing is required
+6. First step may be of different height.
+7. Other dimensions are as follows:
+8. The width is designed for minimizing the number of cuts in subfloor plywood.
+a. Staircase hole up to edge of subfloor, and to exterior wall (5.5”) - meaning the aperture is 48” (short size of plywood) -5.5” (exterior wall thickness)
+
+48”
+
+5.5”
+
+Advanced: Note that FreeCAD already has a Stair Designer. See HowTo.
+
+5.5” spacing refers to the framing width of the outside wall. Inside, the framing is covered with ⅜” beadboard. Outside, it is ⅝” exterior siding.
+
+Nosing is not required but is important for safety and ergonomics
+
+Stair Design Guide
+
+Stringer
+
+Rise tolerance is ⅜”
+
+## slide 11
+Seed Eco-Home 2 Stairs
+
+To design the stairs, several things need to be known:
+1. Height from first story to second story.
+2. Detail of opening at the second story, and especially how the top step is attached to the second story opening.
+3. Width of stairs.
+4. Detail on the sides of the stairs - the stairs is attached through the interior sheathing, so sheathing must be marked for framing stud location
+Procedure for Seed Eco-Home 1 Stair Design:
+1. Using FreeCAD 19 Arch Workbench, create stairs
+2. Select heightexample
+3. Select number of stairs
+4. Delete railings
+5. Flatten the stair to 1.5” to represent 2x12 USA dimensional lumber - here we extract the actual stringers as individual parts
+6. It is not currently possible to do 3 stringers (required for 3’ stairs) automatically, so take one stringer and replicate it
+Take 2:
+1. Stringerless - because we have walls available on both sides. Less cutting required.
+2. Stair pattern can be pre-marked on all the modular interior panels.
+3. Check out the OSE Design of Stairs on the Wiki -
+
+Advanced: Note that FreeCAD already has a Stair Desiger. See HowTo.
+
+Alternative: use modular risers without notching stairs - great for 3D printing
+
+## slide 12
+Seed Eco-Home 4 Stairs
+
+To design the stairs, several things need to be known:
+1. Height
+2. Length
+From there:
+3. Select rise to be acceptable (7-¾” max). Ideal 7”.
+4. Nosing - 1”. Make it such that treads are made from stock lumber
+5. From floor: 122-⅝” to top of subfloor, or 122-⅞” to finish floor. Subtract 6.25 for landing to get 116.625 as working height.
+a. But - add 0.25” rise to first and last step to get exactly 7.75” rise instead of 7.78” rise. This means height is 116.375. Subtract 1” for treads. Final height 115.375.
+b. Start stairs at 6.5” (¼” above landing)
+c. Length - 191.75-6-36=149.75. But really 146 to match stem wall at bottom of stairs
+6. Use Arch workbench.
+Materials:
+1. Treads:
+a. 2x12x14 #1 lumber - $15  when you get 14’ planks
+b. 48” treads - 1” material pine - $13. Also home depot
+c. 42” oak - $45
+2. Risers:
+a. Beadboard: flimsy? Can do horizontal. Good way to use up scraps.
+b. Risers - 7.5” pine $9
+c. ¾” oak $23
+d. 1x8 board $5
+e. 1x8 select $13
+
+Videos
+1. Standard stair build - stringers
+2. Stringers that are angled back 1” - instead of nosing.
+
+## slide 13
+Floor Design Guide
+
+1. Use polished concrete - the shine comes from smoothness, not sealer. Micro Surface Texture standard has been defined for polished concrete - ST115 - with high polish being down to 0.2 microns smooth!
+
+2. For the second floor, we install a floor on joists.
+
+## slide 14
+Credits
+
+## slide 15
+Collaborative Process for Housing: Design, Build,  Enterprise, Documentation
+
+Ideation - concept
+
+CAD
+
+Modular Breakdown
+
+Industry Standards
+
+Calculations
+
+Quality Control
+
+Crowd Collaboration
+
+Training
+
+Build Procedure
+
+Iterative Development
+
+Documentation
+
+Test-Driven Development
+
+Social Enterprise
+
+Video, Animations
+
+Infographics
+
+How Society Works
+(explanation at a deeper level)
+
+Design Guide
+
+## slide 16
+Solving Housing
+
+What does it mean to solve housing?
+
+In this work, we mean enabling anyone in the world to build dignified housing at the lowest possible cost, as unencumbered by lack of access to rapid learning materials, designs, building techniques, construction materials, and machines for construction. Ie, availing open source designs for houses, associated construction machines, build techniques, and machines for producing building materials - while creating a feedback loops that allows the ecosystem to learn and improve. And - creating opportunity for house builders, and job training, to lift anyone anywhere out of poverty and place them on top of thriving - and create lives worth living in the first to fourth worlds. And to do this globally - with global input to identifying blocks and addressing them as a global community. And to create movement entrepreneurs who work on solving housing, over 2 decades.
+
+To get there, we must identify issues, some of which we know: poverty, meaning some people never get the opportunity to get their own house as they are preoccupied just with surviving; NIMBY - in the West, where an ‘affordable’ housing project means ‘ghetto’ so city councils reject them.  Debt, in that housing is expensive. Cost, in that no sane builders build affordable housing because they can make more money building more expensive housing. Speculation and financialization  - in that economic incentives encouarge spec builders treat land like a commodity as opposed to treating it as a case for regenerative development. Disintegration of the process making cost high - where every guy in the building production chain passes the buck down to the next guy. Lack of skilled labor - making house cost high. Lack of the practice of best practices - as the industry is not open source.  Central planning  schemes - where city councils or county boards plan segregated communities. Lack of innovation - where light frame construction has not gained much improvement  since the latter 19th century.  Lack of comprehensive, digital, open design - where it the digital age, builders don’t extract BOMs from CAD. Financing cost- not a problem. It looks like unless rates are high (10% or so), you save money on money devaluing due to inflation? Access to land: land around jobs and education is expensive. Urban Deserts: solution - stewardship and land trusts. Resource sink - make each house productive - energy, water, food, and products.
+
+## slide 17
+Notes On Using this Guide
+
+ABOUT: This guide teaches you how to design Seed Eco-Homes to solve housing. Design guides teach one how to design various products and derivatives - not just one single product. This can be applied to any of the  50 Global Village Construction Set machines or products in general. OSE will be producing design guides for all of its machines. Our goal is to teach average individuals about design so that technology becomes appropriate. We believe that this can happen by creating a technically literate public.  The intended audience is anyone interested in creating a more democratic society, based on distributed production. Specifically - if you are interested in building houses but think that you can’t - this book is for you. Solving housing takes more than builders and tradespeople. It takes everyone - so get involved - especially if you didn’t think you could do it before..
+
+
+
+
+
+
+
+
+
+
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org
+
+TED Talk Link
+
+## slide 18
+Design Pattern Language
+
+Building Blocks
+
+Foundation + Floor
+
+Walls
+
+Windows
+
+Doors
+
+Roof
+
+Kitchen
+
+Gutter
+
+## slide 19
+Main design considerations:
+1. Which way to swing? Practical considerations are:
+2. Privacy. When opened, what do you want the door view to reveal? What you want people to see/not see determines inswing direction
+3. Walking Direction. What is the most common walking direction when door is opened? Inswing should be opposite that direction so you can walk easily to where you want.
+Door Composition
+1. Light frame construction Door has these pieces:
+2. To fit a door, frame the aperture exactly to the stated door dimensions
+
+Door Design Guide
+
+1
+
+2
+
+7
+
+3
+
+4
+
+8
+
+5
+
+Batten
+
+Drip Cap
+
+House Wrap
+
+Prehung Door
+
+Trim
+
+Screws
+
+6
+
+Sill Seal
+
+9
+
+SAWP
+
+Flashing Corners
+
+10
+
+Insulation
+
+11
+
+Exterior Plywood
+
+12
+
+Header
+
+13
+
+Frame
+
+14
+
+Exterior Ply Screws
+
+15
+
+Trim Screws
+
+16
+
+Interior Trim
+
+17
+
+Interior Sheathing
+
+18
+
+Staples
+
+## slide 20
+1. Main design considerations:
+a. Flat roof is not flat.  4”/16’ for drainage (1/48 slope).
+b. If we add a slope on top, that would mean 8.5 cuts (each gets 2)  tapered rafters on the roof:
+c. Save the work and incline the roof at the top plate - a 2x4 on edge lengthwise.
+i. This way no board ripping is required
+ii. This means 2nd story ceiling takes on slight slope
+d. Note this does not allow for a 3rd story, so we must use the ripped tapers in the 3rd story case.
+i. For 3rd story expansion - simply take off the termination bar to release EPDM, 2 - take off insulation, insulation box, and OSB, and 3- take off tapered rafters from under OSB. See next page.
+2. Roof Design Guide on Wiki - for EPDM roofs
+3. Truss Design Guide - for lowest cost rebar trusses
+4. Condensation Control:
+Climate zones
+Insulation Requirements from unvented roofs
+
+Roof Design Guide - Standard 2 Story Structure - Source
+(Not Upward Expandable)                        .                   .                 .
+
+Ceiling
+
+Fiber Insulation
+
+EPDM
+
+Termination Bar
+
+Steel Angle for PV - 1/8x1.5”
+
+Gutter
+
+Gutter Downspout
+
+Insulation Box
+
+OSB
+
+Rigid Insulation
+
+Roof Slant Spacer
+
+Roof Rafters
+
+Where is the house wrap here?
+
+## slide 21
+1. Main design considerations for 2 story, upwards-expandable house:
+a. A 2 story house can be expanded upwards readily!
+b. A tapered rafter box goes under OSB to impart a 2% slope to the roof, which is the code requirement - while leaving the ceiling flat.
+c. OSB, Insulation Box, Rigid Insulation, and EPDM go on top. Note that top is soft, as the insulation is under the EPDM. This is ok.
+d. To expand up, take off siding
+
+Roof Design Guide - 3 Story House
+
+Ceiling
+
+Fiber Insulation
+
+EPDM
+
+Termination Bar
+
+Steel Angle for PV - 1/8x1.5”
+
+Gutter
+
+Gutter Downspout
+
+Insulation Box
+
+OSB
+
+Roof Rafters
+
+Tapered Rafter Box
+
+Rigid Insulation
+
+Cut tapered rafter box from  insulation from 2x4 lumber, 16’ long exactly. Need 19 pieces. Get 2 tapers from each 2x4. Note 3.5/192 vs 4/192 is only 1.8% vs 2.1% . Note that it’s about 2% slope, but the angle is actually 1 degree. *
+
+*1.03 vs 1.20 degrees - or 0.17/1.2 or about 14% difference.  14% when you consider degrees or percent.
+
+## slide 22
+Gutter Design Guide
+Source.
+
+R
+
+How many downspouts do you need?
+Use Drainage Calculator
+
+## slide 23
+General
+
+Use 4x8 panels and 4x9 panels.
+
+1. 4x8 is standard sheathing size of plywood and other materials for walls, floors, roofs
+2. 8’ lumber and 9’ lumber is standard
+3. 9’ panels are first floor, provide a more spacious room
+4. 8’ panels are for the second floor and up.
+
+## slide 24
+The Core Utility Module
+
+The core utility module is the 2 wall panels behind the sink area of the kitchen.
+
+SweetHome3D Source
+
+FreeCAD Source
+
+These 2 wall panels include an intricate bit of plumbing and utility functions that constitute the core of the kitchen and the bathroom.
+This is the functional core of a house (core kitchen/bathroom functionality), outside of the electrical panel, which is located elsewhere.
+
+1
+
+2
+
+1
+
+2
+
+1               2
+
+Floor Plan
+
+## slide 25
+Arrange components in Place Conceptually.
+
+List Critical Components Inside Module
+
+The Core Utility Module - How to Design ?
+
+1
+
+2
+
+Add components to FreeCAD technical file
+
+3
+
+Use quick connectors for plumbing:
+
+## slide 26
+List Critical Components Inside Module
+
+Core Utility Module Components
+(each is hyperlinked)
+
+1
+
+Mini-tank Water Heater
+
+Tankless Heater
+
+Bathroom Vent Fan
+
+Bricor Ultra Max
+
+4” Rigid Vent
+
+Vent Elbow
+
+Duct Wye
+
+Shower Valve
+
+GFCI x2
+
+½” PEX to NPT
+
+Sink Drain
+
+½” Plastic to PVC
+
+PVC Elbow
+
+1” Barb to ¾” NPT
+
+Sharkbite Manifold ¾ to ½ (needs ¾” stub PEX)
+
+¾” Shark Bite
+to NPT
+
+¾” ball valve M-F
+
+¾” Water Pressure Reducer
+
+1” Hose Clamp
+
+Quick Connect Fittings
+
+Toilet supply Line
+
+Dishwasher
+Power Cord
+
+Dishwasher
+
+Dishwasher supply kit
+
+NM Cable Connector
+
+Dishwasher Tailpiece
+
+Bidet Attachment
+
+GFCI: washer, bath, kitchen x4
+
+Bathroom Light
+
+Light Switch
+
+DishwasherDrain Hose Holder
+
+Sink Supply
+
+Double Supply
+
+Round light box
+
+Fiuxture Box
+
+Sharkbite to Garden Hose
+
+Sharkbite garden hose
+
+## slide 27
+Not Used
+(each is hyperlinked)
+
+Sharkbite 1” to ¾” Reducer
+
+¾” ball valve
+
+¾” Water Pressure Reducer
+
+Superefficient
+Faucet
+
+Kitchen and Bathroom Faucet
+
+Kitchen Sink
+
+Bathroom Sink
+
+Dryer Vent
+
+Vent Flex Tube
+
+Shower Drain
+
+Ancillary Modules
+
+Kitchen Drain
+
+## slide 28
+Arrange components in Place Conceptuallyu, based on Design Requirement.
+
+The Core Utility Module - Arrangement
+
+2
+
+GFCI for Bathroom
+
+Light Switch
+
+GFCI for Bathroom
+
+2a
+
+## slide 29
+Utility Module 1 Requirement
+
+Functions:
+Provides House Drainage
+Provides inlet of water into house
+Houses shower head mounting
+Provides vent stack exit to outer wall
+Houses mixing valve and delivery tubing for shower head
+Provides water source to the outside water hose, kitchen, and bathroom
+Requirements:
+Uses Sharkbite quick connect for rapid assembly, and PEX tubing for flexibility
+Allows for gravity drain of water from outside garden hose
+
+2a
+
+CAD
+
+## slide 30
+Utility Module 1 - Shower Head Detail
+
+Details :
+Shark Bite to NPT of shower head
+
+2a
+
+## slide 31
+Utility Module 1 - Bathroom Sink Detail
+
+Details :
+2x6 wall with 2x4 recess - fits a 1.5” drain
+
+2a
+
+## slide 32
+MVP Bathroom - 5’x8’ Module
+
+Link
+
+Design Rationale:
+1. From the builder’s perspective, this is the easiest to build:
+a. Tub goes right in between walls. Tubs are 5’ standard.
+b. You can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing
+i. Wall panels also include vent fan, lights, water heaters,  and outlets - so you address all these subsystems just by building out the wall panels.
+c. Water supply and plumbing is all on one side, reducing plumbing lengths
+d. Size is 5’x8’ - so the long side is exactly 2 panels wide
+2.
+
+1
+
+Design Basic Layout
+
+Add vitamins (fan, water heat, gfci location, superefficient heater, superefficient faucet and shoiwer heat. (5 of them)
+
+Enjoy
+
+2
+
+3
+
+## slide 33
+Bathroom Design Guide 2
+
+Optimal Bathroom
+1. Bathroom is on the other side of the kitchen wall to optimize plumbing, power, and drainage.
+2. Laundry is next to kitchen/bathroom to optimize drain runs
+3. You need a toilet
+4. You need a shower.
+5. Shower needs water supply.
+6. Shower has a drain kit with overflow (so you don’t flood the house with your bathtub)  including lever for shutting drain.
+7. Shower/tub has a trap to prevent odors from coming into the tub.
+8. Shower head has a mixing valve
+9. Shower head has a head - use a water saving shower head.
+a. Mixer, up to head connection, is one assembly attached to frame wall.
+10. Use an electrical box in a wall panel.  That wall panel has  a GFCI receptacle.
+11. Next to door of bathroom is a light switch.
+12. Cabinet is 36”, and we have 4’ space if the  bathroom is on other side of kitchen wall.
+13. Washer and Dryer are stacked, and vent/drain runs through kitchen/bathroom wall.
+14. On-demand water heaters are the most energy efficient option. Use a dedicated heater for bathroom. Use the smallest one possible. For winter showers, this is not an issue with a watersaving showerhead. Typical heads are 2.5 gpm. EPA watersense is 1.5 gpm. Bricor has the ultimate at 0.625 gpm.
+15. Use low flow aerator for water saving.
+16. See [[Hot Water]] to understand how to make a tiny 1.8kw tankless heater suffice even for winter time water heating without reducing creature comforts.
+
+Cartoon: what happens when Johnny forgets to turn off the bathtub faucet.
+
+## slide 34
+Kitchen Design Guide
+
+Design Guidelines:
+Distance from countertops to bottom of upper cabinets is 16”?
+All outlets are above countertops, at most 4 feet apart
+Minimize distance between water heater and all points of water use
+Minimize and simplify distances of plumbing runs
+Minimize and simplify electrical connections
+Include energy and water conservation considerations
+
+1
+
+Examine Basic Kitchen Floor Plan with Dimensions
+
+Pick all the specific appliances from an Admissible Parts List
+
+2
+
+Pick Admissible Cabinets and Cabinet Tops (butcher blocks)
+
+3
+
+Arrange all in available space according to basic design rules
+
+Tune placement locations by considering what goes on other side of wall (bathroom and laundry)
+
+5
+
+4
+
+## slide 35
+Kitchen Design Guide 2
+
+1
+
+Examine Basic Kitchen Floor Plan with Dimensions
+
+9’
+
+14’5-½”
+
+2’6”
+
+## slide 36
+Kitchen Design Guide 3
+
+Pick all the specific appliances from an Admissible Parts List
+
+2
+
+## slide 37
+Kitchen Design Guide 4: Cabinets
+
+Pick Admissible Cabinets and Cabinet Tops (butcher blocks)
+
+3
+
+## slide 38
+Kitchen Design Guide 5
+
+Design Guidelines:
+Use base cabinets, and wall cabinets - to optimize available vertical space.
+Dishwasher is next to sink so dishwasher drains to sink drain
+Water heater is close to shower head and kitchen sink
+Fridge is closer than freezer to active area
+Use small fridge and freezer. Saves energy if you use chest fridge and freezer, and use 2 separate small refrigerators for higher efficiency.
+Active area is sink, countertop, cooktop
+Use vertical space for microwave
+Put utensil and dish storage closest to active area
+Distance from countertops to bottom of upper cabinets is 16”?
+Place light fixtures on walls, which is simpler than ceiling mount
+Place cooktop next to exterior wall so that stove hood vents directly outside
+Place sink so it shares wall with bathroom to share thus simplify plumbing
+Place freezer next to window, which is dead space without plumbing.
+Leave ample space around sink as clear working space
+All outlets are above countertops, at most 4 feet apart
+Minimize distance between water heater and all points of water use
+Minimize and simplify distances of plumbing runs
+Minimize and simplify electrical connections
+Include energy and water conservation considerations
+
+Arrange all in available space according to basic design rules. See explanations in [Kitchen Design Guide].
+
+4
+
+## slide 39
+Kitchen Design Guide 6
+
+Design Guidelines:
+Laundry is adjacent to the kitchen, and the bathroom is on the other side of kitchen.
+Use insulation in walls for sound insulation. This also helps keep the minitank heater warm
+Sink drainage must work well with bathroom sink drainage, which must work well with laundry drain
+Consider stack vent so it exits above roof line, with minimal number of wall penetrations.
+Water heater effectively prewarms water to room temperature, halving the energy requirements for water heating so that an on-demand 39F rise 1800W heater is suffcient
+Water supply is prewired easily into wall panels, away from electrical lines.
+
+Tune placement locations by considering what goes on other side of wall (bathroom and laundry)
+
+5
+
+## slide 40
+Kitchen Design Guide 7
+
+Kitchen
+1. A kitchen has cabinets and countertops, and other utilities.
+2. Note that standard cabinets are 24” deep, so when you get them, make sure that is the case.
+3. Note that Butcher Block is 25” to provide 1” of overhang. Use butcher block on top of base cabinets.
+4. Butcher block can be cut to length. Get the correct length for the kitchen.
+5. Base Cabinets - select from menards or the like. 24” deep, typically 34.5” tall.
+6. For super energy efficient refrigerator - space in front of windows is good in the layout.
+7. The freezer is top opening, on main kitchen appliances lineup.
+8. Induction stove is energy efficient.
+9. There are regular cabinets and corner cabinets. Use a corner cabinet in the corner.
+10. Use a 24” wide dish washer, next to sink.
+11. Upper cabinets are similar, except for the one above the stove, which has a vent, venting straight to outside.
+12. On-demand water heaters are the most energy efficient option. Use a dedicated heater for kitchen.
+13. Power is turned off for fridge and freezer at night as part of smart home operation. Freezers easily keep their temperature when full, and a refrigerator needs thermal mass to keep its cool. Set the fridge up as a freezer-to-fridge conversion.
+14. Use a Dutch oven, no need for a dedicated oven.
+15. Microwave is over the freezer.
+16. Use moulding as trim.
+17. You need splash guard on back of cabinets.
+18. Dish washer is next to sink for water supply and drain
+19. Kickplate for cabinets is used at the bottom of cabinets.
+20. 2 kitchen options are superefficient fridge/freezer vs regular fridge/freezer, and water saving faucet + superefficient dish washer.
+
+## slide 41
+Earthquake Design Guide
+
+1. See Wind and Seismic provisions. P. 37 has the key Table 4.3a.
+a. Drywall has 300- plf at 4” nailing schedule compared to 480 plf for 4” with ⅜” plywood.
+2. Plywood resists shear. Here are some numbers.
+a. Understand plf unit - linear foot refers to the distance in the shear direction. The more distance, the more shear force a wall can resist.
+b. SI shear stress units are Pascals
+
+## slide 42
+Wind Design Guide
+
+1. Wind causes a force on objects. How much force?
+2. Nailing schedule on sheathing addresses the forces. See p. 48.
+3. Basic general Exercise: plywood with 6” nail spacing, short wall of Rosebud shear resistance -
+a. 6” spacing, ⅜” + 5/8” panels - 1000 plf total
+b. First floor -  32’ length, 100 mph wind of 26 psf - 32’ long*9’ high*26 psf = 7500 lb force on first floor.
+c. 1000 plf x 8 feet (8’ on one corner, 4’ on other, with door in between) - that one wall can withstand 12000 lb of shear with 6” nail schedule. So one end wall can support all the shear. But we have 2 walls, with the other being 16’ for another 16klb for 28klb total. Double the wind load for the second floor, and we have roughly 15000 lb of wind load, with 28klb resistance, so we should be good for 100 mph winds with safety factor of 2.
+d. Extreme Weather: We can double up the nail spacing for 4x safety, in which case we may be good for about 150mph winds, but  at that point we may need double the foundation anchors because the structure weighs about 15k lb, and has 24 mudsill anchors rated at 1000 lb each for uplift - so 35k lb down force, and wind load at 150mph is 33k lb. Doubling up the anchors gets us to about 55k lb lump mass stability for uplift or sliding off the foundation. Foundation itself is about 40k lb of concrete, 10 yd at 4klb/yd.
+
+200lb/nail x 400= 80000 lb hold-down around the perimeter for 3” nail spacing
+
+## slide 43
+Electrical Design Guide
+
+Electrical power is a good idea. See Electrical Design Guide - dedicated guide on the wiki.
+
+Inverter
+
+PV Panels
+
+Grid
+
+Transfer Switch
+
+MPPT Charge Controller
+
+Breaker Box
+
+Outlets
+
+Fat Pipe
+
+Lights
+
+ExteriorOutlets
+
+Outlets
+
+GFCI Outlets
+
+PV Wiring
+
+PV Mounting
+
+Light Junction Boxes
+
+Utility Channel
+
+Utility Channel Multioutlet Assembly
+
+Breakers
+
+Open Source Power Meter
+
+240V Outlets
+
+4kWhr Nickel Iron Battery Bank
+
+Smart Controller
+
+Heat Pump
+
+Tankless Electric Hot Water
+
+Light - Motion Sensitive
+
+Bathroom Vent Fan
+
+Range Vent Fan
+
+Power Meter
+
+Induction Cooktop
+
+Washer
+
+Dryer
+
+240V Outlets
+
+## slide 44
+Electrical Modularity
+
+Plumbing and electrical pose a significant challenge to modularity, bu open source creativity provides solutions. There are 4 types of modularity:
+
+Utility Channel
+
+Distant Device in a Wall Module
+
+Utility Channel Outlet
+
+Kitchen Utility Channel
+
+Breaker Box to Wall Module Connection:
+1. Install utility channel without cover
+2. Mount electrical panel outside
+3. Send 2” conduit through carport wall
+4. Run individual wires through conduit and string them to junction box in wall module
+5. All devices are already prewired for connection in wall - ligh fixtures, junction boxes for other devices such as water heater
+
+Wall panel
+
+Ute channel
+
+Junction Box
+
+Lower Level Outlet
+
+Ute channel
+cover
+
+Exterior Outlet
+
+Upper Level Outlet
+
+Wall panel
+
+## slide 45
+Electrical Modularity 2
+
+Each panel Has:
+1. All internal wiring connecting other devices, such as lights, outlets, fans, other.
+2.
+
+Wall panel
+
+Ute channel
+
+Junction Box
+
+Lower Level Outlet
+
+Ute channel
+cover
+
+Exterior Outlet
+
+Upper Level Outlet
+
+Wall panel
+
+Other devices
+
+## slide 46
+Plumbing Design Guide
+
+Learn how to vent
+Learn how to supply water
+Learn how to drain at ⅛”-¼” fall per foot
+
+Fire Codes
+
+Sprinklers are required in 3 states
+Steel door or some form of fire-protective door must be used for garages, and walls should be flame resistant as a good practice. Read more about myths and realities of this.
+Wall must have ½” drywall or some fire proofing. Just use steel roofing? Code
+Noncombustibles have 0 FSR (Flame Spread Rating)
+Garage vs carport
+Fire proof doors are 16 ga steel. Fire resistant is 24 ga. Ref.
+
+## slide 47
+Autonomous House Design Guide
+
+Closed Loop Water Design Guide
+
+Zero Energy Design Guide
+
+Living House Design Guide
+
+Open Source Microfactory
+
+## slide 48
+Tools
+
+You will need some tools. The minimum tool set required for the build is the following. Alignment is assured by using a sheet of plywood as the square.
+1. Circular saw
+2. Sliding miter saw
+3. Cordless drill
+4. Hammer
+5. Drill and driver bits
+6. Tape measure and 100’  tape measure
+7. 4’ level
+8. Pipe wrench
+9. Marker
+10. Sawhorses
+11. Square
+12. Caulk gun - for liquid nails
+Once you are assembling the whole house on a foundation, you can use 2 corner lasers to guarantee you are building walls straight.
+
+If you are doing a foundation, you will need foundation tools.
+1.
+
+A sliding miter saw can be made from a circular saw.
+
+You can cut angles on a table saw.
+
+## slide 49
+Tools
+
+Here we want the equivalent of the GVCS 50 graphic for tools used in the construction of the Seed Eco-Home. Focus on optimized tools. Icons are needed as well as noted at Technology Modules.
+
+## slide 50
+1st Story Walls Procedure
+
+To lay walls:
+1. measure that corners are within ½” of 16’ and 32’ and cross is within ½” of 35’9.3”and foundation height is within ½” of 9’.
+a. Record this data for quality control reference through quality control app, which is gamified as all data appears online on a map for different house builds
+b. Back office manages data collection - that is their main purpose: improvement.
+2. Set corner Levels are at 5’ high in ¼” tripod mount.
+a. Mount panels
+b. Once finished with 1st story walls, measure diagonals at top to verify +/- ½” which can be made up completely with second story floor.
+3. Adjust at adjustment panels in red. Allows for about a 30 minute build of 1st floor with 2 teams at each corner, or 16 people in parallel.
+a. Critical that corner panels are built first.
+
+16’
+
+16’
+
+32’
+
+32’
+
+Breaker Box
+
+Panels in Red are Adjustment Panels
+
+## slide 51
+6 mil polyethylene vapor barrier
+
+4” of gravel
+
+4” concrete slab
+
+12”
+
+12”
+
+6”
+
+6”
+
+through-wall
+vinyl flashing w/ back dam
+
+concrete anchor
+
+housewrap
+
+foam sill gaskets
+
+2x4 mudsill
+
+2” EPS
+
+2x6 wall
+
+Frost Protected Shallow Foundation
+
+¼” cement board
+
+½” accuracy over 10’ (p28, American Concrete Institute). OSE standards preferred:  ½ of this for polished floors, or +/- ⅜” over entire foundation from mid point.
+
+## slide 52
+Corner Detail
+
+Use Engineered Modules from Part Library in Sweet Home 3D or in FreeCAD:
+
+1.
+
+## slide 53
+Engineered House Modules
+
+How Open Source House Design Works
+
+Open source collaborators design develop, calculate, and test engineered modules. This process requires a lot of work, but has to be done only once.
+Once the modules are engineered, average people - non-engineers - can use them to create engineered design if they follow basic design rules. This puts the power of engineered design into peoples’ hands.
+
+Structural
+Engineering
+
+Design
+
+Architecture
+
+Carpentry
+
+Data Collection
+
+CAD
+
+Prototyping
+
+Concept
+
+Instructionals
+
+Videos
+
+Industry Standards
+
+Diagrams
+
+Calculations
+
+## slide 54
+Modular Design
+
+Typical Modules
+
+OBI-OSE Modules
+
+## slide 55
+insulated wall
+
+glazed wall
+
+patio door
+
+insulated roof
+
+window
+
+Modular Design allows many people to collaborate
+
+Parts
+
+Library of Parts
+
+Module
+
+Library of Modules
+
+## slide 56
+Expandability
+Same building, expanded from 1000  to 2250 sf
+
+## slide 57
+How to Design a House
+
+Use Engineered Modules from Part Library in Sweet Home 3D or in FreeCAD:
+
+1. Learn Sweet Home 3D 101 in one hour
+2. Learn FreeCAD 101 in one hour
+3. Lay down 16x32 foundation. This is a monolithic slab.
+4. Add doors, walls and windows. These are all 4x8 foot panels, except for double doors, which is an 8 foot module
+5. There are 8x4 modules (24 total) required for each Building Unit
+6. Because the house is 16x32, the corner modules will be shorter.
+7. Build 2nd story floors, walls, roof, and then add interior walls and utilities.
+8. To design the modules themselves, see the design guides for each module.
+
+16x32 Building Unit
+
+## slide 58
+Design Exercise
+
+Use building blocks to build this house.
+
+1. Insert a 16x32 foundation module in Sweet Home using the Sweet Home 3D or FreeCAD Part Library
+a. Sweet Home 3D is easier, but it’s just the structural model. Comprehensive detail is found in the FreeCAD file
+2. Add walls from part library
+3. Corner modules will be 6” shorter
+a. Use shorter modules on corners
+4. Add Windows.
+5. Add Roof - both bottom and top layer
+6. Add finish plywood and trim.
+
+Roof
+
+Wall
+
+Window
+
+Foundation
+
+Shortening emphasized for clarity
+
+## slide 59
+Landscape The House, Put it on a Real Site
+
+Use Sweet Home 3D Seed Eco-Home Landscaping Library
+a. Plants, shrubs, trees, vines
+b. Patios
+c. Trellises
+d. Trellis overhang
+e. Walkway
+f. Window awnings
+g. Roof patio
+h. Fence
+i. Lattice fence
+j. Hedges
+k. Ponds
+l. Decorative stonework
+
+Procedure:
+1. Make your arrangement in Sweet Home 3D
+2. Render
+3. Import to Blender
+4. Import terrain or OpenStreetmap into Blender
+5. Render in Blender
+
+## slide 60
+Generating Architecture Documents (Pre-Iconic)
+
+Use Sweet Home 3D, Blender BIM, FreeCAD, LibreCAD, and Inkscape. Generate IFC files.
+
+1. Sweet Home 3D - concept and Technical Design
+2. FreeCAD - automated BOM generator
+3. ArchIFC in FreeCAD do generate IFC standard models
+4. Use LibreCAD for 2D technical drawings
+5. Use Blender or SweetHome3D for general rendering
+6. Use SweetHome3D for landscape design
+7. Use BlenderBIM for additional technical documentation
+8. Use FreeCAD TechDraw workflow for 2D plans and elevations.
+9. Generate title block in Inkscape
+
+## slide 61
+Use Architecture Graphics Library
+
+Common house plan symbols workbook
+Architecture Icons for components, build process
+
+## slide 62
+Relevant Machines
+
+These machines help in producing Seed Eco-Homes.
+
+Tractor for site clearing, earthworks
+
+Bulldozer for earthworks
+
+3D printer for construction materials
+
+Backhoe for excavation and pipes
+
+Welder for steel work
+
+Truck for hauling
+
+Trencher for pipe and wire
+
+Auger for driving piles
+
+CEB press for making bricks
+
+Sawmill for making lumber
+
+Microtractor for smaller size tasks than full size tractor
+
+## slide 63
+Rebar Truss Design Guide
+
+Wood, metal tube or angle, and rebar can be used
+Rebar is by far the cheapest, lifetime design, structural member option. ½” costs $5/20 ft. 13.4 lb.
+Compare to ½” conduit, $10/20 ft. 5.8 lb.
+Rebar is much stronger
+Disadvantages: not the most effective, as tubing has less flex. But pound for pound - it is 4x more cost effective for a given tensile strength
+Advantages - minimal skill required to weld and cut. Open look, attractive from architecture design perspective.
+See p. 267, and 280 in Roof Truss Guide. 1kN/m2=20 psf in the reference design at 5’ truss spacing.
+1.5m truss spaceing
+40 cm web spacing
+Double chord on top and bottom, with web in between
+Their reference design uses 150’ of rebar, and has 25’ long chords. Ours is a little stronger as ½” rebar > 12 mm rebar.
+Baseline cost is $40 in rebar per truss at 20 psf, up to 18’ span, with 1.2m overhang on each side
+About ¼ the cost of 2x12  lumber today.
+
+25’ Long Rebar Truss
+120 lb with supports
+
+## slide 64
+Beadboard
+
+Panel Fastening
+
+Instruction booklet
+
+Nail set: standard + spring loaded, including for taking door hinges off
+
+6d = 2”. Line collated finishing nails go up to 15 ga, 0.072. Non-collated go up to 13 ga (0.092). Casing nail - .113. Ring shank paneling nail - goes from 0.086 to .113. 15 ga finish appears best fit for least damage on the small lip of the beadboard.
+
+## slide 65
+Fasteners
+
+Nail length- Use nail 3x the material thickness, or minimum ¾” penetration.

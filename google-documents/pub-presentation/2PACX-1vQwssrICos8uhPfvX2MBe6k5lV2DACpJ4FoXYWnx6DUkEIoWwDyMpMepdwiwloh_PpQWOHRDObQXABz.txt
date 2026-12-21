@@ -1,0 +1,76 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQwssrICos8uhPfvX2MBe6k5lV2DACpJ4FoXYWnx6DUkEIoWwDyMpMepdwiwloh_PpQWOHRDObQXABz/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Sara_Bajor_Log
+
+## slide 1
+Motor
+
+Electronics Testing
+Measure time from beginning to end of entire procedure.
+
+Thermistor
+
+Thermistor
+
+MOSFET
+
+Heated Bed
+
+Fan
+
+Extruder
+Motor
+
+Time for testing all electronics:________________________________109 minutes___________________
+3.5m: Upload code to Arduino -
+Connect cord and zip tie cord to the Power supply
+Picture 1 - 7min
+Connect MOSFET to power. Connect Wire to Heated Bed.
+Picture 2 - 4.5 minutes  - MOSFET red light is on representing proper power connection
+Insert 15 jumpers on the RAMPS board
+Picture 3 - 1.75 min
+Mount the Stepper Drivers on RAMPS
+Picture 4 - 3.5 min
+Connect RAMPS shield to Arduino. 8min
+Connect arduino power wire to Power Supply - 2.75min. Connect second set of terminals on RAMPS to the Power Supply. These supply the heat bed signal.
+Connect LCD Screen and 2 thermistors to controller. Tape thermistor temporarily to Heated bed. Connect MOSFET signal wire to controller. Tape MOSFET down to plexiglas. Set temperature of heated bed to 50 using LCD screen. 8min
+Connect extruder heater block including thermistor. Heat to 210.10min
+Heat tighten extruder nozzle with socket wrench
+Run the extruder motor to test it - with M302 S0(allows cold extrusion) via Cura
+Picture 5 - LCD with extruder temp showing 210 and bed temp 60.
+Wire everything to controller.  Start with wiring all motors - 6 total - and connect to ramps.
+Draw a vertical line on shaft flat end of motors to mark position of shaft (from the top)
+Picture 6 - 6 motors connected in a line with vertical line visible 10min
+Run x, y, z motors by 100 mm, and verify that they move properly by observing the shaft ends.
+Once all motors run successfully - reset and move shafts back so the lines are vertical. Move each motor a controlled amount - by 10 mm of distance. 45min
+DISCOVERED BAD POLOLU DRIVER
+Picture 7 - 5 motor shafts moved by 10 mm of distance + 6th motor shaft also moved by ? amount
+Connect the 2 endstops + probe. Put a metal object by the z probe to trigger it, and press down on the 2 endstop levers to trigger them. 3min
+Connect fan to the Power Supply.
+Picture 8 - fan running, closeup, so blur of picture shows direction when taken in daylight. This verifies that the spin direction is correct.1.75min
+Picture 9 - RAMPS controller with all the 16 components connected, everything turned on via LCD,  and all indicator lights showing on components
+Heat bed + extruder heater are turned on to 60 and 210. Caution when hot.
+3 probes are triggered
+Extruder fan is running
+
+LCD Screen
+
+Endstop
+
+Endstop
+
+Z Probe
+
+RAMPS
+
+Heater Block
+
+Motor
+
+Motor
+
+Motor
+
+Motor
+
+Power Supply

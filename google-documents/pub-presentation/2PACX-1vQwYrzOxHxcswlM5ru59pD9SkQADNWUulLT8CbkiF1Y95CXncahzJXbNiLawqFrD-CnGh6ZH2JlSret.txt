@@ -1,0 +1,50 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQwYrzOxHxcswlM5ru59pD9SkQADNWUulLT8CbkiF1Y95CXncahzJXbNiLawqFrD-CnGh6ZH2JlSret/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Wiki_Log
+
+## slide 1
+Images do not update in File History
+
+Issue:
+
+## slide 2
+SVG display
+
+SVG display issue:
+
+## slide 3
+Wiki Version History Bug
+
+See this piece version history (note that I deleted the 17:57, 6 July 2020  version since looking into this issue)
+Note Dummy file on top
+Reason for dummy file: it is an extra single upload, identical to the one below, as seen by the file size, to make the download of latest version correct.
+Reason is that if the 17:57, 6 July 2020 file was downloaded, the download was actually the 17:46, 3 July 2020 file. To solve this issue, I reuploaded the 17:57, 6 July 2020  file to create the 18:10, 6 July 2020 file. Then, I would have to click explicitly on the 17:57, 6 July 2020  version (second in version history) to download the latest file - as downloading the 18:10, 6 July 2020 file would always take me to the  17:46, 3 July 2020 file
+This was a workaround for not being able to download the latest file.
+However, this problem may have on;y been local, and others on the internet may be able to download the latest file?
+And, this problem was sporadic, sometimes it would happen, and other times not.
+
+Conclusion: this appears to be a refreshing issue! Because I tried downloading the latest file now - and it works.
+So I just deleted the 17:57, 6 July 2020  version.
+This issue appears to fix itself after some time, so it’s some type of non-automatic refreshing issue.
+Solution?
+
+## slide 4
+Wiki Version History Bug
+
+Confirmed on 2/7/21 that the bug has to do with caching. I uploaded 21:40, 7 February 2021 of https://wiki.opensourceecology.org/wiki/File:Foundationonly.fcstd
+Downloading the file on ANOTHER computer works.
+While downloading on the computer from which I uploaded - still after 15 minutes - returns the second-in-version-history file. Ie, bug persists on the computer that I uploaded from.
+Ctrl-F5 does not solve it.
+I will download this again tomorrow to see if another day fixed it.
+Pietro Sez:
+Hi Marcin,
+
+on the bug: https://wiki.opensourceecology.org/wiki/Talk:Wiki_Log#Discussion_Thu_Feb_4.2C_2021
+If the problem persists after trying CTRL-F5 as suggested in [1] you could try another thing:
+when downloading the file you can copy the link and then add a dummy variable to the link so the browser thinks it is a different file like so:
+If I am on the page https://wiki.opensourceecology.org/wiki/File:VersionBug.fcstd
+I can right-click on the latest version and copy the following link: https://wiki.opensourceecology.org/images/c/c9/VersionBug.fcstd
+I can now modify the link by adding any variable to the end of the address like so: https://wiki.opensourceecology.org/images/c/c9/VersionBug.fcstd?a=true
+this would trick my browser into downloading the same file from a different address.
+But if the problem only appears locally, why would you want to download the file you just uploaded?
+Best Pietro

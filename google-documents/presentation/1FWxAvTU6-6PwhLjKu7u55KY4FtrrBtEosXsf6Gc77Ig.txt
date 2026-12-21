@@ -1,0 +1,60 @@
+Title: D3D Universal Startup Procedure
+Source: https://docs.google.com/presentation/d/1FWxAvTU6-6PwhLjKu7u55KY4FtrrBtEosXsf6Gc77Ig
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Build_Manual; https://wiki.opensourceecology.org/wiki/D3D_Universal_v20.07_Build_Instructions
+
+D3D Universal Startup Procedure
+
+Plug in all the wires
+Plug in 4 stepper motors
+Plug is 3 endstops
+Plug in thermistor
+Connecte 5V to RAMPS
+Connect 120V to power supply
+Connect 24V to RAMPS
+Connect blower, fan, and heater
+Connect LCD
+Connect power to GFCI
+Reset the GFCI - and this powers the system on
+Check that LCD turns on and thermistor is reading room temperature
+Check whether the fan turns on
+Check whether Z probe light turns on when a metal object is placed by the probe
+With all this done - you have verified that Z probe, fan, and thermistor are functioning
+Go into Menu and Control and turn on the extruder heater
+Observe if temperature of extruder rises. Set temp to 230C.
+Observe if Move Axis -> extruder is working, such that extruder extrudes (not retracts) when positive extrusion is selected.
+Go into menu, and do Prepare-> Home Axes. This tests motion and endstops
+Keep hand on reset button, and observer for correct motion. Correct motion means motion towards endstops
+If motion is reversed, click reset and reverse Dupont connector. Try again. Shake down the X, Y, and Z in this manner
+After motion is correct, you are ready for the first print.
+Upload a file to the SD card, and do a test print
+Upon first print, go to Menu->Tune->Babystepping correction
+Correct the first layer height. Touch the print, and observe whether it is more or less flat with the surface. You can do a tactile test or visual inspection for layer height
+You’re done! Finish print and observe result - such as flatness of first layer (no lines visible, it’s smooth against the print bed)
++
+-
+
+D3D Universal Troubleshooting
+
+General
+For wiring, check power first. Then check plug, wire, and last, the component that is not working. The first issue is most common.
+Motors chattering
+Check plug so all 4 wires are plugged in
+Check if wires are crossed, repin if needed
+Check cable - replace a cable with a working one
+Check motor - replace motor with a working one
+Axis not moving when motor is spinning
+Loose pulley
+Belt loose
+Endstops not triggering
+Check that signal wire is on top when plugged in
+Check endstops are plugged in to the correct location
+Check that there is no mechanical obstruction preventing lever from triggering
+Probe not triggering - check it with metal object for light coming on
+Thermistor not reading correct temperature
+If 0 - plug it in or check wire
+If max temp  - it’s got a short, replace it
+Power supply not lighting up
+Check wire
+Check supply - plug power wires into a working power supply
+LCD not lighting up
+Check that plug 1 and 2 are not reversed

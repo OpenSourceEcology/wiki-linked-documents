@@ -1,0 +1,97 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRHiNo4fIMV8n1KZsoKVocsGHAqO18hzExzX74yw8ML6_LeakF0If3vNcDAZwC-kH1GG2CHgCFrH_m3/pub
+Linked from: https://wiki.opensourceecology.org/wiki/120_Design_Lessons_-_Day_24
+
+## slide 1
+Seed Eco-Home 3 + Machines
+
+SEH 2 Review
+SEH 3
+Scaling the Universal Axis
+CNC Torch Table v 21.08
+D3D Universal Quality Control
+
+g
+
+Join Zoom
+
+## slide 2
+Seed Eco-Home 2 Review
+
+Needs seamless install of walls
+Insulation + flexibly vinyl flashing made it hard to see clear location for first story walls
+Poka-yoke is required for alignment of second story walls
+Both first and second story walls are not self-aligning
+Bob Berkebile suggested moving away from T1-11 siding which, lasts only 20 years
+Lifetime of cement board is 50 years and thus qualifies for OSE lifetime design
+board weighs 79 pounds (36 kg)
+cf. OSE Wiki
+However, this requires use of OSB underneath to provide shear
+Adjustment panels were a major pain point
+
+g
+
+## slide 3
+Seed Eco-Home 3
+
+Think DIY Structural Insulated Panels (SIPs): hybrid of stick + SIP
+Self aligning on bottom and top just like SIPs
+See CAD
+See BOM
+Taper insulation:
+
+g
+
+## slide 4
+Seed Eco-Home 3
+
+Think DIY Structural Insulated Panels (SIPs): hybrid of stick + SIP
+Self aligning on bottom and top just like SIPs
+underlying assumption: OSB is pretty uniform
+2x4’s may be warped -> screwing them together straightens them out
+
+g
+
+## slide 5
+Scaling the Universal Axis
+
+Universal Frame
+Universal Axis
+Universal Controller
+TB6600
+
+g
+
+## slide 6
+Calibration
+OSE Calib File
+
+1. Square in the XY Plane - test print for square?
+a. Cube and measure sizes
+2. Perpendicular in the Z Direction
+3. About overhangs - with 1.2 nozzle, 0.4 layer height
+a. slow-moving printhead, good cooling
+		30 degrees should be feasible
+
+g
+
+Print bed
+
+Square calibration shape (maximum size)
+
+1st layer
+
+2nd layer
+
+3rd layer
+
+angle
+
+## slide 7
+Calibration - 0.2 layer height
+
+1. About overhangs - with 1.2 nozzle, 0.2 layer height
+2. 10-20 degrees should be fesible
+a. What is the reality? - test the limit...
+
+g

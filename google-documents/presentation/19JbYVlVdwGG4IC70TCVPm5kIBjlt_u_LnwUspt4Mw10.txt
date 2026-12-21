@@ -1,0 +1,197 @@
+Title: Dev team meeting Jan 22, 2019
+Source: https://docs.google.com/presentation/d/19JbYVlVdwGG4IC70TCVPm5kIBjlt_u_LnwUspt4Mw10
+Linked from: https://wiki.opensourceecology.org/wiki/January_2019
+
+OSE Dev Team Meeting Agenda
+Tue  January 22,  2019
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - 3D Printer
+Jen- Next Hackathon March 16
+Miles -
+Eric - 3D
+coding dojos interested
+Homeschool info
+Abe - GH controller code
+Miles - DC/DC Converter module update
+
+
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+   
+
+Notes
+
+Scale models
+Scale models good for homeschool projects
+Simulate assembly of steel sheet components
+Small pressure components to add motion
+
+
+3D printer
+Mk2 not too reliable, using titan aero
+3d fan shroud
+https://wiki.opensourceecology.org/wiki/3D_Printer_Extruder#Underslung_Extruder_v18.12
+Highland college workshop
+
+Brick press
+originally: arduino ->mosfets->hydraulics
+Updated controller: arduino shield ->solenoid switching
+https://wiki.opensourceecology.org/wiki/CEB_Press_Controller_v19.01
+Need cover and brick counter
+Marcin: Talking about extruders
+Titan Aero 
+lulzbot/collaborative/uses FreeCAD
+https://wiki.opensourceecology.org/wiki/3D_Printer_Extruder
+Part library underslung extruder
+Open source small motor
+
+Scale model brick press/can 3D print and simulate assembly- w/OSE clubs.
+
+⅙ scale could fit on a print bed
+
+Take https://wiki.opensourceecology.org/wiki/CEB_Press_v17.08 and 3d print a scale model. Can be a product as an education kit.
+Miles- simplified DC-DC converter - gate driver timed by Arduino and 
+Homeschool funding - https://www.ideafamilies.org/alaska-homeschool-allotment/ 
+
+
+
+Ruslan
+*Added an important feature to OSE piping workbench. I used German OSE wiki for documentation (Link?) because OSE-USA wiki does not support mathematical formulas. 
+*Printed my first test object (cube or die) with 3D Printer from Germán.
+
+
+Expected:
+Actually got:
+
+OSE Clubs
+
+
+1 Year Online Curriculum for High Schools, Home chools, Universities 
+Many participants
+Used to recruit for OSE Clubs, Dev Team, Workshops
+Can we achieve 10% conversion to OSE Clubs?
+Market this actively to local high schools and beyond
+
+CEB Press Controller v19.01
+
+Brick pressing rate calculations - shows that with an 18 hp engine and 2400 PSI pressing pressure - we will get 7 bricks per minute
+Get arduino brain running- simplifying- current project
+
+CEB Controller Electrical Components v19.01 vBOM
+
+
+
+Enclosure
+
+
+
+
+
+
+Solenoid 1
+
+
+
+
+
+
+Solenoid 2
+
+
+
+
+Hydraulic Valve Detail 
+Subplate Mounting
+Needs:
+Mount brackets. 5/16” holes
+Thread tape
+Motor Valves for Higher Flow
+
+Wiring Diagram
+Pinmode Explained
+Digital Pins Explained
+Analog Inputs
+Ground is linked at selector switch and P switch connects to ground on selector for solid connection.
+¼, ½, ¾, and full brick options from 1-4 on selector
+Solenoids
+Pressure Switch  + Brick Thickness Selector
+8 pin dupont connector
+Control Code v19.01
+
+Worked on arduino code during break for GH controller, since the many existing solutions usually complex & not very open.
+Branched code for later modular libraries
+Getting master branch to basic sensor recording for live testing in GH.
+Considering list of priority software projects for potential devs focused on coding.
+FreeCAD workbenches including PLM with gitlab?
+OpenSCAD
+Microcontroller IoT/Arduino related projects
+RISC V status?	
+Next prioritize continuing CAD of projects important to growing OSE participation
+D3D Mini PVC assembly
+Rework LT into sub assemblies
+Status of torch table? Important for LT, Shredder, etc.
+
+
+
+Abe
+https://wiki.opensourceecology.org/wiki/D3D_Mini_PVC 
+
+Takacs
+Struggling to get out in the workshop with kid and work. 
+Hopefully will get D3D OH running [soon?].  It’s all built, I just have to go though the programing and startup side of things. 
+I like the modular attachments to the PVC frame! My ideas on that were to have a friction mount, two halves that would be secured by screws to the PVC. one of the halves would have a small magnetic uAxis hardpoint, so you could still magnetically snap on and off uAxis pieces. May make the frame a bit bigger, however. 
+How is the new extruder doing? 
+
+London International Academy - OSE Club
+
+
+
+https://www.facebook.com/marcin.jakubowski.378 
+
+DC/DC Converter Module
+● ~$35 for parts shown here
+● 5V - 60V input and output (can change 
+input by factor of ~3)
+● 30A max current
+
+Next steps:
+● order parts and build prototype
+● choose microcontroller and display
+ARM Cortex M0 with 7-segment display could work, cost ~$15
+● write code for sensing voltage and controlling potentiometer
+
+Instructable on Buck Boost Converter 
+
+Can we drive MOSFET with Arduino directly?
+- Maybe with P-channel FET, but they tend to be slower and have more resistance to current flow
+Can we measure here directly with Arduino?
+- yes but input resistance of Arduino would be in parallel
+
+https://wiki.opensourceecology.org/wiki/Adjustable_Power_Supply_v18.08#Buck-Boost_Converter
+Miles/ Marcin/Do we need that fast of a frequency? Can drive effectively w/Arduino Miles/Posted to use P channel/slower/a bit more resistance/
+Faster frequency smaller conductor can use
+Marcin- Scalability? Same driver? What all has to change.
+
+
+
+Abe/Greenhouse controllers/ now lf wireless/internet requires different controllers
+
+Lf people to do FreeCAD/always a challenge.
+
+Connecting libraries for open source projects
+Update wiki page with libraries
+Marlin reprap LCD kitMultiple versions of chips and boards
+Make software so it recognizes multiple chips and runs on different boards
+Organizing libraries and improving library interfaces-An API?
+
+CAD stuff would be greatAssemblies the hardest thing right now.
+
+https://wiki.opensourceecology.org/wiki/Getting_Involved

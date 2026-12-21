@@ -1,0 +1,1335 @@
+Title: fab lab inventory
+Source: https://docs.google.com/spreadsheets/d/1U-jcBWOJEjBT5A0N84IUubtcHKMEMtndQPLCkZCkVsU
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_TB6600
+
+## sheet: Fab Lab Inventory
+ƒ	this inventory is obsolete, it is being moved to:	http://inventory.fabcloud.io/data/
+	46376	(all prices list)	List Unit Price	List Extended	VENDOR TOTAL	Country of Origin	Schedule B Tariff Code	Notes
+Download as Excel file
+Fab Lab	Estimated cost assuming Epilog Mini24 with Sentry filter, Roland SRM20, Roland GS-24, 3Dwox printer (These are the most common and standard options. Other lasers, small milling machines, vinyl cutters and 3D printers listed here are viable but non-standard options):
+Fab labs have a recommended list of capabilities. These include a laser cutter for making 3D structures from 2D designs, a large CNC mill for making furniture and housing,
+a NC knife and smaller mini-mill for making circuits and molds for casting, 3D printers, an electronics workbench, and a suite of tooling and materials that allows anyone, anywhere
+to make almost anything. Below please find our recommendations for equiping your fab lab. If you invest in the below list completely, including materials, your lab can participate
+In the global Fab Academy.
+For a laser system we recommend one of the following (Choose laser + ventilation or Filter system):
+EPILOG LASERS	For USA purchases please contact Mark Schwarz, 303-277-1188, Marks@epiloglaser.com, Tell him you want MIT Fab Lab Laser
+http://www.epiloglaser.com/	For International please contact Bob Henry, bobh@epiloglaser.com, Tell him you want MIT Fab Lab Laser
+1.0	Mini 24-40W	40Watt CO2 Laser system (2 yr warranty bumper to bumper) 12"X24" bed	14495.0	14495		USA	8456.10.80.00
+Depending on where you are in the world, you can buy
+1.0	Floor Stand	Floor Stand	595.0	595.0		USA	9403.20.0020
+1.0	Air Assist Pump	Air Assist Pump	300.0	300.0		USA	84.56
+1.0	Spare parts kit	Spare Parts Kit	2495.0	2495.0		USA	84.56
+1.0	Rotary Attachment (for etching with round objects)	rim style rotary attachment	1150.0	1150		USA	84.56
+1.0	shipping	shipping	250.0	250.0	Epilog:
+			19285
+Sentry Air Systems for Epilog (HEPA filter for internal filtration)
+http://www.sentryair.com/
+1.0	SS-400-PFS	High Flow Portable Floor Sentry Filtration system, Includes CFP, HEPA and 22LB Carbon filters, 2 yr warranty	2981.0	2981.0		USA	8421.39.8005
+1.0	Extra filters CFP + HEPA + 22 Lb Carbon		2235.38	2235.38	SAS total:	USA	8421.39.8005
+***CHECK ADAPTER FOR DUCT INLET***				5216.38
+For venting outside (No HEPA)
+1.0	DC250SEMB	(Also need aluminum duct section, see 5400K3 under McMaster order)	395.0	395.0	Outdoor venting:
+				395
+Other Epilog Options:
+OPTION:
+1.0	Helix 24-75W	75Watt CO2 Laser system (2 yr warranty bumper to bumper) 18"X24" bed	24995.0	24995		USA	8456.10.80.00
+	Comes with Stand
+1.0	Air Assist Pump	Air Assist Pump	300.0	300.0		USA	84.56
+1.0	Spare parts kit	Spare Parts Kit	2495.0	2495.0		USA	84.56
+1.0	Rotary Attachment (for etching with round objects)	rim style rotary attachment	1150.0	1150		USA	84.56
+1.0	shipping	shipping	350.0	350	Epilog:
+	Venitlation is the same as above, requires either SAS Hepa or external blower			29290
+OPTION:
+1.0	Fusion M2 32 CO2 Laser system	75W CO2 Laser system (2 yr warranty bumper to bumper) 32"X20" bed	31995.0	31995		USA	8456.10.80.00
+	Comes with Stand
+1.0	Air Assist Pump	Air Assist Pump	300.0	300.0		USA	84.56
+1.0	Spare parts kit	Spare Parts Kit	2495.0	2495.0		USA	84.56
+1.0	Rotary Attachment (for etching with round objects)	rim style (3-jaw style also available)	1495.0	1495		USA	84.56
+1.0	shipping	shipping	500.0	500	Epilog:
+	Venitlation requires 650 CFM			36785
+BOFA Ventilation
+1.0	Filtration system part #L0661A	Bofa Advantage 500 IQ systems	5130.0	5130
+1.0	DHK-AD500iQ-4	Std hose Connection kit 2 ports, 4"	252.0	252
+4.0	A1030222	Year of Deep pleat Pre-filter supply (one is included in purchase	455.0	1820
+2.0	A1030297	Year of Combined Filter supply (one is included in purchase)	891.0	1782
+1.0	Shipping		300.0	300	BOFA:
+				9284
+OPTION:
+1.0	Fusion M2 32 50 watt CO2/20 watt Fiber	50W CO2/20 Watt Fiber Combo Laser system (2 yr warranty bumper to bumper) 32"X20" bed	45995.0	45995		USA	8456.10.80.00
+	Comes with Stand
+1.0	Air Assist Pump	Air Assist Pump	300.0	300.0		USA	84.56
+1.0	Spare parts kit	Spare Parts Kit	2495.0	2495.0		USA	84.56
+1.0	Rotary Attachment (for etching with round objects)	rim style (3-jaw style also available)	1495.0	1495		USA	84.56
+1.0	shipping	shipping	500.0	500	Epilog:
+	Internal Ventillation requirements are different for Fusion:			50785
+1.0	Filtration system part #L0661A	Bofa Advantage 500 IQ systems	5130.0	5130
+1.0	DHK-AD500iQ-4	Std hose Connection kit 2 ports, 4"	252.0	252
+4.0	A1030222	Year of Deep pleat Pre-filter supply (one is included in purchase	455.0	1820
+2.0	A1030297	Year of Combined Filter supply (one is included in purchase)	891.0	1782
+1.0	Shipping		300.0	300	Epilog:
+				9284
+TROTEC LASERS	US Sales: Meredith Newman, Marketing Director Trotec Laser Inc., Meredith.Newman@troteclaser.com, +1 734 927 6326
+http://www.troteclaser.com/	International Sales: Petra Berger, Int. Product Marketing Petra.berger@troteclaser.com + 43 7242/239 7341
+OPTION:
+1.0	Speedy 100	60W CO2 Laser System, 24"X12". Includes cutting table, air assist, 2 yr warranty	17900.0	17900.0
+1.0	Table Stand	Table Stand	450.0	450.0
+1.0	Option: Built in Air Assist (inlcuding pump)	Option: Built in Air Assist	700.0	700.0	Trotec 100:
+				19050
+Trotec Exhaust System for 100
+1.0	Atmos Mono		3900.0	3900.0
+1.0	Atmos Mono/Duo Filter		495.0	495.0	Trotec Exhaust:
+				4395
+OPTION:
+1.0	Speedy 400 (CO2)	80W CO2 Laser System, 39"X24" bed, includes cutting table, air assist, Trolley base, 2 yr warranty	32900.0	32900
+1.0	Option: Built in Air Assist (including pump)		690.0	690	Trotec 400:
+				33590
+Trotec Exhaust System for 400
+1.0	Atmos Duo		4900.0	4900
+1.0	Atmos Mono/Duo F9 Filter		495.0	495	Trotec Exhaust:
+				5395
+	TROTEC: Leasing options are available. We can put you in contact with our leasing firm. Leasing – usually requires first and last month as a down payment. Rate is HIGHLY dependent upon credit check.
+GCC LASERS	For GCC lasers please contact:
+http://www.gccworld.com/	Asia: sales@gcc.com.tw, America: sales@gccamerica.com, Europe: sales@gccworld.com
+OPTION:
+1.0	560-0008	GCC LaserPro Spirit LS CO2 Laser Cutter/Engraving system,40 Watt CO2 Laser system, bed size 29"X18", 2 yr warranty	22200.0	22200.0
+1.0	560-0417	CorelDraw X7 Graphics Software, 1 seat	100.0	100.0
+1.0	560-0100	LaserPro Honeycomb Cutting Table	480.0	480.0
+1.0	560-0400	TEC Internal compressor	500.0	500.0
+1.0	Spare parts kit (for remote locations)	Spare parts kit	2491.0	2491.0
+1.0	Tech support if desired	Tech support if desired	2000.0	2000.0
+1.0	3Yr Extended Warranty	3Yr Extended Warranty	900.0	900.0
+1.0	shipping	shipping	600.0	600.0	GCC Spirit:
+				29271
+Fume Extractor for GCC LSPro Spirit
+1.0	560-0334IQ	BOFA Oracle IQ L1974-8205Chemical air filtration unit with hose kit and filters	3149.0	3149.0
+4.0	560-0332	BOFA Orable Extra Replacement Labrynth Filter	198.0	792.0
+2.0	560-0333	BOFA Orable Extra Replacement Main Hepa/Chemical Filter	317.0	634.0
+1.0	shipping	shipping	300.0	300.0	GCC BOFA:
+				4875
+OPTION:
+1.0	560-0051	GCC LaserPro C180 II- 40 Watt, 18" x 12"	16900.0	16900.0
+1.0	560-0417	CorelDraw X7 Graphics Software, 1 seat (inlcuded)	-	-
+1.0	560-0100	LaserPro Honeycomb Cutting Table	360.0	360.0
+1.0	560-0400	GCC Compressor for Air Assist	500.0	500.0
+1.0	Spare parts kit (for remote locations)	Spare parts kit	2143.0	2143.0	GCC LaserPro:
+1.0	Tech Support if desired	Tech Support if desired	2000.0	2000.0
+1.0	3Yr Extended Warranty	Yr Extended Warranty	700.0	700.0
+1.0	shipping	shipping	525.0	525.0	GCC C180 II:
+Fume Extractor for GCC LaserPro C180 II
+1.0	560-0335	BOFA AD C180-PC Complete Chemical Air Filtration Unit with hose kit and filters	2699.0	2699.0
+4.0	560-0339	BOFA ADC180 Extra Replacement Labryinth Filter	187.0	748.0
+2.0	560-0340	BOFA ADC180 Extra Repl. Main HEPA/Chemical Filt	275.0	550.0
+1.0	shipping	shipping	300.0	300.0	GCC BOFA:
+For Large CNC we recommend:
+				19903
+For Large CNC we recommend:
+ShopBot
+http://www.shopbottools.com/
+.	There are 2 versions, an open loop and a closed loop. The closed
+loop is more expensive, but preferable if you can afford it.
+Open Loop ShopBot: You need to purchase the first three (3) parts. E-Chain optional but recommended
+Open Loop ShopBot:
+1.0	PRSstandard96 96x48x8in:		13335.0	13335		USA	8465.92.0090
+1.0	220V 4HP spindle:		3495.0	3495.0		Italy	8466.92.0020
+1.0	Router Bit Starter Kit: 195.00		195.0	195.0		USA	8466.92.0020
+1.0	E-Chain X96 Kit - Cable carrier system for 96”-axis PRS tools		380.0	380.0		USA	8466.92.0020
+Crating for Intl shipping		450.0	450.0	Shopbot Open Loop:
+Shipping fees: determined on a case by case basis			0.0	17855
+Closed Loop ShopBot:
+1.0	PRSalpha96 Includes E-Chair X96 Kit carrier sys		18380.0	18380		USA	8465.92.0090
+1.0	Crtl Box 1 Spindle		200.0	200.0		USA	8466.92.0020
+1.0	HSD 4HP 220V spindle		3459.0	3459.0		Italy	8466.92.0020
+1.0	Router Bit Starter Kit: 195.00		195.0	195.0		USA	8466.92.0020
+Crating for Intl shipping		450.0	450.0	Shopbot Closed Loop:
+Shipping: determined on a case by case basis			22684
+1.0
+The ShopBot requires a hefty dust collector. Please see:
+https://www.utterguys.com
+1.0	33828.0	Shop Fox W1666—2 HP 1550 CFM Dust Collector	483.0	483.0	Dust Collector:		8421.39.8005
+1.0	D4572	Upper micron bag (don't get it wet, you can clean these with compressed air)	49.0	49
+2.0	D4573-5pk	Lower plastic bags	35.0	70
+				602
+Origin Shaper ***220V available in EU now***
+1.0		Shaper (110V Standard)	2499.0	2499		USA
+2.0		Shaper Tape	18.0	36		USA
+3.0		1/4" Up-Spiral Router Bit	22.0	66		USA
+3.0		1/8" Up-Spiral Router Bit	23.0	69		USA
+1.0		1/8" Collet with Nut	46.0	46		USA
+2.0		Engraving ROuter Bit	18.0	36		USA
+				Shaper:
+				2752
+For 3D Printer we recommend:
+	Prusa
+	https://www.prusaprinters.org/
+1.0	https://shop.prusa3d.com/en/3d-printers/181-original-prusa-i3-mk3-3d-printer.html#	Prusa i3 MK3 3D Printer	999.0	999
+10.0	https://shop.prusa3d.com/en/filament/38-clear-pla-filament-1kg.html#	Prusa PLA Spool, 1kg, 1.75mm	20.99	209.9
+3.0	https://shop.prusa3d.com/en/accessories/89-e3d-v6-nozzle.html#	E3D Nozzle, 0.4mm	7.38	22.14
+					Prusa:
+					1231.04
+	Sindoh
+	http://3dprinter.sindoh.com/
+1.0	https://www.amazon.com/stores/page/4D5D7A6A-87A2-44B6-B641-C1CA3AB4BC49	3DWOX 1	1499.0	1499	8443.32.5000
+1.0	https://www.amazon.com/3DWOX-Nozzle-DP-200-ONLY/dp/B01EWM20IG	Sindoh RDP14100-AS 3Dwox Dp200/1 Nozzle (Dp200 and 3Dwox 1 Only)	130.0	130	3907.70.0000
+1.0	https://www.amazon.com/Sindoh-RDPU2550-ASQ-3Dwox-Bed-Only/dp/B07D33RQ5G	Sindoh RDPU2550-ASQ 3Dwox 1 Bed (3Dwox 1 Only)	82.0	82	3907.70.0000
+5.0	https://www.amazon.com/Sindoh-3DWOX-Refillable-Cartridge-DP200/dp/B0789BFGK6	Sindoh RDPP3700 3DWOX Refillable Cartridge Case Only(Compatible with DP200, DP201, 3DWOX 1, 1X, 2X)	32.99	164.95
+3.0	https://www.amazon.com/Sindoh-3DWOX-Refillable-Cartridge-Compatible/dp/B01GQ0S6BM	Sindoh 3DWOX Refillable Cartridge PLA White (Compatible with DP200, DP201, 3DWOX 1)	49.99	149.97	8443.32.5000
+3.0	https://www.amazon.com/Sindoh-3DWOX-Refillable-Cartridge-Compatible/dp/B01GQ0S8VA	Sindoh 3DWOX Refillable Cartridge PLA black (Compatible with DP200, DP201, 3DWOX 1)	49.99	149.97	8443.32.5000
+				Sindoh:
+				2175.89
+Matter Hackers
+https://www.matterhackers.com
+2.0	https://www.matterhackers.com/store/l/colorfabb-bronzefill-175-750g/sk/M1K5FLJH	ColorFabb bronzeFill Metal Filament - 1.75mm (0.75kg)	54.95	109.9
+2.0	https://www.matterhackers.com/store/l/fillamentum-timberfill-light-wood-tone-filament-175mm-075kg/sk/MYSUAUNL	Fillamentum Timberfill Light Wood Tone Filament - 1.75mm (0.75kg)	51.0	102
+2.0	https://www.matterhackers.com/store/l/timberfill-rosewood-filament-1.75mm/sk/MRAE4Y3Z	Fillamentum Timberfill Rosewood Filament - 1.75mm (0.75kg)	51.0	102
+2.0	https://www.matterhackers.com/store/l/grey-pro-series-ryno-175/sk/MQPC749Z	Grey PRO Series Ryno - 1.75mm (0.75kg)	48.0	96
+2.0	https://www.matterhackers.com/store/l/lilac-pastel-pro-series-pla-filament-175mm-1kg/sk/MSP5Q43S	Lilac Pastel PRO Series PLA Filament - 1.75mm (1kg)	42.0	84
+2.0	https://www.matterhackers.com/store/l/marble-pro-series-pla-filament-175/sk/MHW2R5AY	Marble PRO Series PLA Filament - 1.75mm (1kg)	42.0	84
+5.0	https://www.matterhackers.com/store/l/pro-series-natural-pla-filament-1.75mm/sk/MACKAE6L	Natural PRO Series PLA Filament - 1.75mm (1kg)	42.0	210
+2.0	https://www.matterhackers.com/store/l/colorfabb-xt-pla-1.75mm/sk/MMD5HWNL	ColorFabb XT Transparent Filament - 1.75mm (0.75kg)	45.95	91.9
+2.0	https://www.matterhackers.com/store/l/tpu-95a-white-1.75mm/sk/MC3M9RV6	White PRO Series Thermoplastic Polyurethane (TPU) - 1.75mm (1lb)	44.0	88
+2.0	https://www.matterhackers.com/store/l/proflex-white-tpe-filament-175-05kg/sk/M4JFG9NL	White PRO Series Flex - 1.75mm Flexible TPE (0.5kg)	55.0	110
+2.0	https://www.matterhackers.com/store/l/yellow-pro-series-tough-pla-filament-175mm-1kg/sk/MD3Z0V1Y	Yellow PRO Series Tough PLA Filament - 1.75mm (1kg)	52.0	104
+				Matter Hackers:
+				1181.8
+Onsrud
+http://www.onsrud.com/
+collets for regular shopbot (not desktop!):
+1.0	34-152	ER 25 Collet - Inches 1/8 ID	44.25	44.25		USA	8466.10.0175
+1.0	34-156	ER 25 Collet - Inches 1/4 ID	44.25	44.25		USA	8466.10.0175
+1.0	34-164	ER 25 Collet - Inches 1/2 ID	44.25	44.25		USA	8466.10.0175
+1.0	34-168	ER 25 Collet - Inches 5/8 ID	44.25	44.25		USA	8466.10.0175
+end mills to go with regular shopbot (desktop can remove 1/2" end mills and extended length end mills):			0
+2.0	64-012	1/8" Solid Carbide One Flute Downcut Super O Flute for Plastic, Wood, Aluminum, Solid Surface	48.45	96.9		USA	820900.0
+2.0	65-012	1/8" Solid Carbide One Flute Upcut Super O Flute for Plastic, Wood, Aluminum, Solid Surface	45.95	91.9		USA	820900.0
+5.0	52-240	1/8" Solid Carbide Two Flute Upcut for Wood and Soft Plastic	29.6	148		USA	820900.0
+5.0	57-240	1/8" Solid Carbide Two Flute Downcut for Woods	29.6	148		USA	820900.0
+2.0	52-280	1/4" Solid Carbide Two Flute Upcut for Wood and Soft Plastic	33.5	67		USA	820900.0
+2.0	57-287	1/4" Solid Carbide Two Flute Downcut for Woods	38.5	77		USA	820900.0
+1.0	57-367	1/2" Solid Carbide Two Flute Downcut for Woods	105.15	105.15		USA	820900.0
+2.0	37-61	1/2" Carbide Tipped Two Flute Up-shear V Flute For V-Grooving or Beveling 90° for Plastics, Solid Surface, Composites, Laminated and Vaneered Materials	22.5	45		USA	820900.0
+1.0	52-244BL	1/8" Solid Carbide Two Flute Upcut Ballnose (Extended Length) for Plastics, Solid Surface, Aluminum, and Wood	69.5	69.5		USA	820900.0
+1.0	52-280BL	1/4" Solid Carbide Two Flute Upcut Ballnose (Extended Length) for Plastics, Solid Surface, Aluminum, and Wood	78.45	78.45		USA	820900.0
+1.0	52-360BL	1/2" Solid Carbide Two Flute Upcut Ballnose (Extended Length) for Plastics, Solid Surface, Aluminum, and Wood	161.25	161.25		USA	820900.0
+2.0	56-041	1/8" Solid Carbide Two Flute Straight V Flute for Composites, Hard and Soft Plastics, Solid Surface	32.85	65.7		USA	820900.0
+2.0	56-082	1/4" Solid Carbide Two Flute Straight V Flute for Composites, Hard and Soft Plastics, Solid Surface	36.15	72.3		USA	820900.0
+1.0	64-000	1/16" Solid Carbide One Flute Downcut Super O Flute for Plastic, Wood, Aluminum, Solid Surface	42.65	42.65	USA	820900.0
+				Onsrud:
+				1268.8
+For NC Mini-Mill we recommend one of the following:
+Roland- This model is Fab Academy standard
+http://www.rolanddga.com/
+1.0	monofab SRM-20 (milling machine (X) 8 in x (Y) 6 in x (Z) 2.38 in(203.2 (X) x 152.4 (Y) x 60.5 (Z) mm)		4995.0	4995		USA/Japan	8465.92.0090
+1.0	SS-20	SRM-20 Spindle Unit replacement part	259.99	259.99		USA/Japan
+1.0	SM-20	SRM-20 Spindle Motor replacement part	167.98	167.98		USA/Japan
+1.0	ZC-20-32	3.2mm-1/8in SRM Collet	64.99	64.99
+1.0	shipping	shipping	80.0	80	Roland SRM20:
+				5567.96
+	OPTION:
+	http://www.rolanddga.com/
+1.0	MDX-40A (milling machine (X) 12 in x (Y) 12 in x (Z) 4.125 in (305 (X) x 305 (Y) x 105 (Z) mm	7995.0	7995.0		USA/Japan	8465.92.0090
+1.0	ZCL-40A	Rotary 4th Axis unit 4.7 in.(120 mm) diameter by 10.6 in. (270 mm) long	3695.0	3699.0		USA/Japan
+1.0	ZDX-40	Dust Box for MDX-40	509.99	509.99		USA/Japan
+1.0	shipping	shipping	80.0	80.0
+					Roland MDX-40A:
+					12283.99
+	OPTION:
+	http://www.rolanddga.com/
+1.0	MDX-540 (milling machine19.6(X) x 15.7(Y) x 6.1"(Z) [500 (X) x 400 (Y) x 155 mm (Z)]	20995.0	20995.0		USA/Japan	8465.92.0090
+1.0	ZCL-540	Rotary 4th Axis 7.0” Diameter x 14.6” Length [177.8mm Diameter x 370.8mm Length]	5099.0	3699.0		USA/Japan
+1.0	ZBX-540E	Safety enclosure	1539.0	1539.0		USA/Japan
+1.0	shipping	shipping	80.0	80.0
+					Roland MDX-540:
+					26313.0
+Roland (this is the Fab Academy standard)
+http://www.rolanddga.com
+1.0	GS-24 CAMM-1 SERVO vinyl cutter 2" - 27.5"5.08cm - 69.85cm 19.69 IPS 30gf - 350gf	1995.0	1995	Roland Vinyl:	USA/Japan	8477.80.0000
+1.0	shipping	shipping	80.0	80
+Roland Blades				2075
+VMI Sales
+http://www.vmisales.com/plotter_blades/
+5.0	Roland 45 Degree Plotter Blades, 5 pack		32.5	162.5		USA	8443.99.5600
+			VMI Sales:
+			162.5
+	Carbide Depot
+	http://www.carbidedepot.com/
+	precision milling tooling:
+10.0	CU 143823	0.0100" DIA 220M .010	24.0	240		USA	820900.0
+25.0	CU 129974	0.0156" DIA 2FL SE AlTiN 1/64	17.96	449		USA	820900.0
+10.0	CU 129985	0.0312" DIA 2FL SE AlTiN 1/32	12.14	121.4		USA	820900.0
+10.0	CU 130007	0.0625" DIA 2FL SE AlTiN 1/16	8.79	87.9		USA	820900.0
+10.0	CU 130029	0.0938" DIA 2FL SE AlTiN 3/32	8.79	87.9		USA	820900.0
+10.0	CU 130051	0.1250" DIA 2FL SE AlTiN 1/8	8.17	81.7		USA	820900.0
+10.0	CU 137520	0.1250" DIA 2FL SE XL AlTiN 1/8	16.26	162.6		USA	820900.0
+10.0	CU 132042	0.0156" DIA 2FL BALLNOSE AlTiN 1/64	20.11	201.1		USA	820900.0
+10.0	CU 132053	0.0312" DIA 2FL BALLNOSE AlTiN 1/32	12.49	124.9		USA	820900.0
+10.0	CU 132075	0.0625" DIA 2FL BALLNOSE AlTiN 1/16	12.03	120.3		USA	820900.0
+10.0	CU 132097	0.0938" DIA 2FL BALLNOSE AlTiN 3/32	12.63	126.3		USA	820900.0
+10.0	CU 132119	0.1250" DIA 2FL BALLNOSE AlTiN 1/8	11.57	115.7		USA	820900.0
+10.0	CU 138180	0.1250" DIA 2FL SE BALLNOSE XL AlTiN 1/8	19.36	193.6		USA	820900.0
+				Carbide Depot:
+					2112.4
+	Amazon
+	voltage agnostic soldering iron:
+3.0	https://www.amazon.com/UY-CHAN-Programmable-Pocket-size-Acceleration/dp/B01MDTO6X7	TS100 Digital OLED Programmable Soldering Iron	67.98	203.94
+3.0	https://www.amazon.com/NOYITO-100-240V-Transformer-Interface-Suitable/dp/B07BDHNK9P/	TS100 24V, 3A, 110-220V Power Supply	14.99	44.97
+2.0	https://www.amazon.com/UY-CHAN-Original-Soldering-Replacement/dp/B06XYG66ZB?th=1	TS100 I-tip	15.98	31.96
+2.0	https://www.amazon.com/UY-CHAN-Original-Soldering-Replacement/dp/B06XYQG2CR?th=1	TS100 B2-tip	15.0	30
+	solder fume extraction:
+2.0	https://www.amazon.com/GDSTIME-Brushless-Cooling-Bearings-Cooler/dp/B07QPRHJD5/ref=sr_1_fkmr1_1?keywords=24VDC+2.5A+120mm+fan&qid=1574173221&s=electronics&sr=1-1-fkmr1	24VDC 2.5A 120mm fan	16.99	33.98
+1.0	https://www.amazon.com/Valtcan-Replacement-Activated-Xytronic-Absorber/dp/B079D5W2C2/	130mm x 130mm activated carbon filter	13.59	13.59
+	desolder:
+1.0	https://www.amazon.com/Velleman-VTDESOL3U-Vacuum-Desoldering-Heater/dp/B00B88FRME	Velleman VTDESOL3U Vacuum Desoldering Pump with Heater 30W	14.95	14.95
+	electronics development:
+1.0	https://www.amazon.com/SainSmart-Handheld-Pocket-Sized-Oscilloscope-Channels/dp/B07JQ3HRMX	SainSmart Mini DSO213 Handheld Pocket-Sized Digital Storage Oscilloscope 4 Channels	189.95	189.95
+1.0	https://www.amazon.com/SainSmart-Digital-Programmable-Wireless-Connection/dp/B07VVJT496	SainSmart MDP-XP Mini Digital Programmable Power Supply Set with 30V/5A 90W 2.4G Wireless Connection, 2.8 Inch TFT Screen	229.99	229.99
+1.0	https://www.amazon.com/SainSmart-Handheld-4-Channel-Analyzer-Programmable/dp/B07FXDWMKN	SainSmart LA104 Handheld 4-Channel Logic Analyzer w/ 2.8" Color TFT Screen SPI I2C UART Programmable 100Msa/s Max Sampling Rate	99.99	99.99
+	LiPo battery:
+1.0	https://www.amazon.com/dp/B01N74S3LR	Tattu 6pcs 3.7V 600mAh LiPo Battery Pack 25C 1S with Molex Plug Compatible with Syma X5 X5C X5SW X5SC-1 CX-3W CX-31 M68 M68R UDI U45 Beginners X708W Wi-Fi FPV Training RC Quadcopter	21.99	21.99
+1.0	https://www.amazon.com/Makerfocus-Charging-Lithium-Battery-Protection/dp/B07PZT3ZW2	MakerFocus 6pcs 2A 5V Charge Discharge Integrated Module 3.7V 4.2V for 186 50 Lithium Battery Charging Boost Mobile Power Protection PCB Board Module	13.49	13.49
+1.0	https://www.amazon.com/iFlight-Battery-Fireproof-Explosionproof-240x190x60mm/dp/B07JLK3GX4	iFlight Lipo Battery Bag Fireproof Explosionproof Lipo Guard Bag Pouch Sack for Safe Charge & Storage 240x190x60mm Size	10.99	10.99
+	cutting:
+1.0	https://www.amazon.com/Honda-Cutters-ZO-41-ultrasonic-cutter/dp/B00KCAKZ7G	ZO-41 ultrasonic cutter	462.6	462.6
+	fixturing:
+5.0	https://www.amazon.com/Intertape-Polymer-Group-9970-1-88-Inches/dp/B000I1EHK0/ref=mp_s_a_1_fkmr0_2?ie=UTF8&qid=1538510961&sr=8-2-fkmr0&pi=AC_SX236_SY340_QL65&keywords=Intertape+9970+Indoor+Carpet+Tape+1.87-Inches+x+36-Yards	Intertape 9970 Indoor Carpet Tape 1.87-Inches x 36-Yards	11.95	59.75		USA	3919.10.2010
+	art cutting board
+1.0	https://www.amazon.com/X-ACTO-Self-Healing-Cutting-Non-Stick-Bottom/dp/B000789P74	X-ACTO Self-Healing Cutting Mat, Non-Stick Bottom, Gray, 18x24	14.87	14.87		USA	?
+	vinyl cutter carrier sheet cutting mat
+1.0	https://www.amazon.com/Cutting-Nicapa-replacement-cutting-3pack/dp/B073NZ8LPF	Vinyl Cutter Carrier Sheet Cutting Mat	24.99	24.99		USA	?
+	measuring:
+5.0	https://www.amazon.com/Neiko-01407A-Electronic-Digital-Stainless/dp/B000GSLKIW/ref=sxts_sxwds-bia-wc1_0?cv_ct_cx=Neiko+Digital+Caliper&keywords=Neiko+Digital+Caliper&pd_rd_i=B000GSLKIW&pd_rd_r=c4c9064f-fe0a-4eb3-a564-75fd43aaf300&pd_rd_w=amGJY&pd_rd_wg=lDIwo&pf_rd_p=c8430d96-912c-40d1-9740-e1beca245dd5&pf_rd_r=51C3FRA5MVXE69JQQZHQ&psc=1&qid=1583769134&s=office-products	Neiko Stainless Steel 6-Inch Digital Caliper with Extra-Large LCD Screen	22.95	114.75		China	9017.30.40.00
+1.0	https://www.amazon.com/Maxell-LR44-Batteries-holographic-packaging/dp/B00JG3ICZM/ref=sr_1_7?keywords=lr44+battery+10pk&qid=1583769239&s=office-products&sr=1-7-catcorr	10 pk LR44 cell battery for caliper	4.55	4.55		China	8506.10.0000
+	inspection:
+1.0	44302.0	Celestron 44302 Handheld Digital Microscope	39.99	39.99		China	9011.80.0000
+	lasercutter lens cleaning:
+1.0	074887544100	Zeiss Pre-Moistened Lens Cloths Wipes 400 Ct	25.99	25.99		USA	34.02
+	lasercutter fire safety:
+1.0	B00IYCE7IC	Hot Headz Fire Blanket, 36 x 36-Inch, Red	17.97	17.97
+	heat gun nozzles
+5.0	https://www.amazon.com/WELLER-TOOLS-HEATGUN-NOZZLE-piece/dp/B00DJW4D90/	WELLER 6958 TOOLS, HEATGUN NOZZLE (1 piece)	12.94	64.7
+	videoconference:
+2.0	Logitech C920	HD Pro Webcam, 1080p Widescreen Video Calling and Recording	73.32	146.64		USA	8525.80.00.35
+2.0	Logitech P710e	Mobile Speakerphone with Enterprise-Quality Audio	141.0	282		USA	8518.10
+	video monitor:
+1.0	BWCMO363	4.3'' Color TFT Monitor	19.52	19.52		China	8528.59.0100
+	network bridge
+2.0	https://www.amazon.com/Ethernet-Splitter-Optimization-Unmanaged-TL-SG108/dp/B00A121WN6/ref=sr_1_6?keywords=network+bridge&qid=1580939794&sr=8-6	TP-Link 8 Port Gigabit Ethernet Network Switch | Ethernet Splitter | Sturdy Metal w/ Shielded Ports | Plug-and-Play | Traffic Optimization | Unmanaged (TL-SG108)	19.99	39.98
+	design:
+2.0	CTL471	Wacom Bamboo Splash Pen Tablet	42.99	85.98		Japan	8471.60
+5.0	https://www.amazon.com/PNY-Elite-Performance-Speed-P-SDX128U395-GE/dp/B00WWBCQEI/ref=sr_1_1?keywords=PNY+Elite+Performance+128GB+High+Speed+SDXC+Class+10&qid=1583783836&sr=8-1	PNY Elite Performance 128GB High Speed SDXC Class 10	49.99	249.95
+5.0	B00LLEODCK	SanDisk Ultra Fit CZ43 64GB USB 3.0 Low-Profile Flash Drive	27.49	137.45
+5.0	https://www.amazon.com/SanDisk-microSDXC-Standard-Packaging-SDSQUNC-064G-GN6MA/dp/B010Q588D4	SanDisk Ultra 64GB microSDXC UHS-I Card with Adapter, Grey/Red, Standard Packaging (SDSQUNC-064G-GN6MA)	21.99	109.95
+	project documentation:
+1.0	https://www.amazon.com/dp/B01MCRBY4X	Sony Cyber-shot DSC-RX100 V 20.1 MP Digital Still Camera w/ 3" OLED	998.0	998		Taiwan	8525.80.4000
+	structured light scanning
+1.0	https://www.amazon.com/Laser-Beam-Pro-Resolution-Rechargeable/dp/B01NAPMAQ6	Laser Beam Pro C200, FDA Assessed Class 1 Laser Projector, Focus Free 20-150”, HD 768P Native Resolution, 120 Min Rechargeable Battery, Compatible w/ HDMI	379.0	379		USA
+1.0	Logitech C920	HD Pro Webcam 1080p	67.99	67.99		USA	8525.80.00.35
+1.0	Sunpak 620-1212DCC	Tripod	11.99	11.99		Japan	85.29
+	projector:
+1.0	H180X	Optoma H180X	450.17	450.17		USA	8528.61.00.00
+	speakers:
+1.0	M1Active 320	Alesis USB Studio Monitor Pair	79.99	79.99		USA	8518.22.0000
+	radio modules:
+10.0	https://www.amazon.com/HiLetgo-Wireless-Transceiver-PTR8000-Antenna/dp/B00RJISY5Y	HiLetgo NRF905 Wireless Transceiver Module PTR8000+ 433/486/915MHz with Antenna NF905SE	4.49	44.9
+5.0	https://www.amazon.com/Makerfire-Arduino-NRF24L01-Wireless-Transceiver/dp/B00O9O868G	Makerfire 10pcs Arduino NRF24L01+ 2.4GHz Wireless RF Transceiver Module New	11.98	59.9
+5.0	https://www.amazon.com/MakerFocus-Wireless-Transceiver-DC3-0-3-6V-Compatible/dp/B01EA3UJJ4	MakerFocus 4pcs ESP8266 ESP-01 Serial Wireless WiFi Transceiver Receiver Module 1MB SPI Flash DC3.0-3.6V Internet of Things WiFi Module Board Compatible with Arduino	12.99	64.95
+10.0	https://www.amazon.com/ESP32-CAM-Bluetooth-Camera-Module-Development/dp/B07S5PVZKV/	ESP32 Cam WiFi&Bluetooth Camera Module Development Board with OV2640 Camera Module - 4 Pack	18.99	189.9
+5.0	https://www.amazon.com/Comimark-Smallest-SIM800L-Quad-Band-Onboard/dp/B07V3PYYJP	Comimark 2Pcs Smallest SIM800L GPRS GSM Phone Module Card Board Quad-Band Onboard + Antenna	5.99	29.95
+5.0	https://www.amazon.com/Qunqi-Sensor-Module-Arduino-Raspberry/dp/B07QBPGYBF/	Qunqi 5Pcs RC522 RFID RF IC Card Sensor Module with S50 White Card and Key Ring for Arduino Raspberry Pi	12.79	63.95
+10.0	https://www.amazon.com/Microcontroller-Compatible-Sensitivity-Navigation-Positioning/dp/B07P8YMVNT	GPS Module GPS NEO-6M(Ar duino GPS, Drone Microcontroller GPS Receiver) Compatible with 51 Microcontroller STM32 Ar duino UNO R3 with IPEX Antenna High Sensitivity for Navigation Satellite Positioning	10.99	109.9
+	sensor modules:
+5.0	https://www.amazon.com/SunFounder-Ultrasonic-Distance-Mega2560-Duemilanove/dp/B00E0NXTJW	5 HC-SR04 Ultrasonic Sensors	9.59	47.95
+5.0	https://www.amazon.com/HiLetgo-Pyroelectric-Sensor-Infrared-Detector/dp/B07RT7MK7C	HiLetgo 3pcs AM312 Mini Pyroelectric PIR Human Sensor Module PIR Infrared IR Sensor Body Manual Motion Infrared IR Detector	8.49	42.45
+5.0	https://www.amazon.com/RCWL-0516-Detection-Microwave-Raspberry-Detector/dp/B07GCHY9K6	DIYmall RCWL-0516 Motion Detection Sensor, Microwave Radar Sensor, Switch Module, for Arduino ESP8266 Nodemcu Wemos, for Raspberry PI, for Human Rat Cat Detector, Detection Distance 5-7m	8.99	44.95
+	display modules:
+5.0	https://www.amazon.com/PEMENOL-Display-0-96inch-Raspberry-Microcontroller/dp/B07VL7F27P	PEMENOL 5PCS OLED Display Module 128 x 64 OLED Display I2c 0.96inch Arduino OLED Display IIC Serial OLED Module with SSD1306 for Raspberry Pi and Microcontroller - Yellow Blue Light	22.99	114.95
+5.0	https://www.amazon.com/Display-Module-128X128-ColorTFT-Screen/dp/B07KPYKP9C	LCD Display Module, 1.44" LCD Display Module with PCB 128X128 ColorTFT	4.89	24.45
+5.0	https://www.amazon.com/HiLetgo-4-Wire-Display-240x320-ILI9341/dp/B01CZL6QIQ	HiLetgo 2.2 Inch ILI9341 SPI TFT LCD Display 240x320 ILI9341 LCD Screen with SD Card Slot for Arduino Raspberry Pi 51/AVR/STM32/ARM/PIC	10.99	54.95
+5.0	https://www.amazon.com/JANSANE-Arduino-Display-Interface-Raspberry/dp/B07D83DY17	JANSANE 16x2 1602 LCD Arduino Display Screen Blue + IIC I2C Module Interface Adapter Arduino Uno Raspberry pi 2 Pack	9.99	49.95
+5.0	https://www.amazon.com/HiLetgo-Backlight-Display-Arduino-MEGA2560/dp/B01DKETWO2	HiLetgo 2004 20X4 LCD Display LCD Screen Serial with IIC I2C Adapter Yellow Green Color LCD for Arduino Raspberry Pi	7.99	39.95
+	electronic speed controller:
+3.0	https://www.amazon.com/Crazepony-Oneshot125-Electronic-Controller-Multicopter/dp/B01E6KMKIE	Crazepony 4pcs Littlebee 20A Mini ESC Oneshot125 Electronic Speed Controller 2-4S Brushless for FPV Multicopter Quadcopter	29.99	89.97
+	embedded computing:
+5.0	https://www.amazon.com/Vilros-Raspberry-Basic-Cooled-Case/dp/B089ZZ8DTV/	Vilros Raspberry Pi 4 Basic Kit with Clear Transparent Fan Cooled Case (8GB)	102.99	514.95
+5.0	https://www.amazon.com/CanaKit-Raspberry-Wireless-Complete-Starter/dp/B072N3X39J	CanaKit Raspberry Pi Zero W (Wireless) Complete Starter Kit - 16 GB Edition	32.99	164.95
+2.0	http://www.amazon.com/SunFounder-Project-Universal-Starter-Mega2560/dp/B00D9MK150/ref=sr_1_2?ie=UTF8&qid=1463685906&sr=8-2&keywords=breadboard+starter+kit	Breadboard starter kit w/ components	19.99	39.98
+5.0	https://www.amazon.com/Security-Monitor-1280x800-Rimless-Raspberry/dp/B08BHR7J8R/	WHOLEV 10.1" CCTV Monitor 1024x600 FHD Color Screen with VGA HDMI BNC AV USB Input Built-in Speaker 178° Wide Angle for Raspberry Pi PC Industrial Display	69.99	349.95
+	to come	Raspberry Pi 400
+	memory:
+10.0	https://www.amazon.com/SanDisk-Ultra-microSDHC-Memory-Adapter/dp/B08GY9NYRM/	SanDisk 32GB Ultra microSDHC UHS-I Memory Card with Adapter - 120MB/s, C10, U1, Full HD, A1, Micro SD Card - SDSQUA4-032G-GN6MA	10.99	109.9
+	networking:
+2.0	https://www.amazon.com/NETGEAR-R6700-Nighthawk-Gigabit-Ethernet/dp/B00R2AZLD2	NETGEAR R6700 Nighthawk AC1750 Dual Band Smart WiFi Router, Gigabit Ethernet (R6700)	99.99	199.98		USA	8517.62.0050
+5.0	27143.0	Cables To Go - 27143 - 10ft CAT6 550Mhz Snagless Patch Cable Blue	3.91	19.55		USA	8544.42.0000
+5.0	27145.0	Cables To Go - 27145 - 25ft CAT6 550Mhz Snagless Patch Cable Blue	3.86	19.3		USA	8544.42.0000
+5.0	27166.0	Cables To Go - 27166 - 50ft CAT6 550Mhz Snagless Patch Cable White	11.25	56.25		USA	8544.42.0000
+	printing:
+1.0	https://www.amazon.com/Canon-Wireless-Scannier-Printing-AirPrint/dp/B07G685PX1	Canon PIXMA TS9520 Wireless Photo All In one Printer | Scanner | Copier | Mobile Printing with AirPrint and Google Cloud Print, Black, Amazon Dash Replenishment enabled	179.0	179		China	8443.32.1040
+2.0	https://www.amazon.com/Canon-CLI-281-4-Color-2091C005-2021C001/dp/B078HQ5FL7	Canon CLI-281 BKCMY 4-Color Ink Tank Value Pack (2091C005) + Canon PGI-280 XL Pigment Black Ink Tank (2021C001)	65.45	130.9		USA	8443.91.1000
+2.0	0775B023	Canon Photo Paper Glossy, 8.5 x 11 Inches, 50 Sheets	20.53	41.06		Japan	4802.62
+5.0	54-301	Mohawk 100% Recycled Color Copy/Laser Paper, 96 Brightness, 28 lb, Letter Size (8.5 x 11), 500 Sheets (54-301)	11.43	57.15		USA	4802.62
+	safety:
+1.0	https://www.amazon.com/M2-BASICS-Professional-Dual-Layer-Organizers/dp/B07XK1PFFQ/ref=sr_1_3_sspa?keywords=first+aid+kit&qid=1581020108&sr=8-3-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExOERIUzlKMzBDUDlKJmVuY3J5cHRlZElkPUEwNTQxMzUxMUo3UDhBS1U4UEdRRCZlbmNyeXB0ZWRBZElkPUEwNjA0MDkxU0tKSk9HUkFOUEszJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==	M2 BASICS 350 Piece Professional First Aid Kit | Mountable Hard Case	36.88	36.88
+	magnetic tool holder:
+1.0	https://www.amazon.com/Goplus-Magnetic-Organizer-Workshops-Mounting/dp/B01FJHEIE2/ref=sr_1_10?crid=23P81MHTU7BM5&keywords=magnetic+tool+holder&qid=1581019694&sprefix=magnetic+tool+%2Caps%2C158&sr=8-10	Goplus 6PCS 18" Magnetic Tool Holder, Organizer Racks Set, Metal Storage Organizer Bar for Garage/Workshops (Mounting Screws Included)	39.99	39.99
+	large format printing:
+1.0	https://www.amazon.com/imagePROGRAF-iPF670-Large-Format-Printer/dp/B00SNLCTMK	imagePROGRAF iPF670 24" Large Format Printer	945.0	945
+1.0	https://www.amazon.com/Canon-PFI-107-130ml-Tank-iPF670/dp/B00WW0H1NA	Canon PFI-107 130ml Ink Tank for Canon iPF670/680/685/780/785, set of 5 Inks	330.0	330
+1.0	https://www.amazon.com/HP-HPQ1426B-Universal-Gloss-HEWQ1426B/dp/B00I8NSV2K/ref=sr_1_20?keywords=hp+paper+24x150&qid=1580938402&s=office-products&sr=1-20	HP HPQ1426B Universal Gloss Photo Paper (HEWQ1426B)	69.99	69.99
+4.0	https://www.amazon.com/HP-Universal-Bond-Paper-Inches/dp/B000092T0A/ref=pd_bxgy_img_2/145-0020412-6899700?_encoding=UTF8&pd_rd_i=B000092T0A&pd_rd_r=16b1d0cc-f3b9-426d-9a64-165176ddf64f&pd_rd_w=wmOGI&pd_rd_wg=1jT2S&pf_rd_p=fd08095f-55ff-4a15-9b49-4a1a719225a9&pf_rd_r=0DCHHH0YVAVVDN8ZGB2J&psc=1&refRID=0DCHHH0YVAVVDN8ZGB2J	HP Universal Bond Paper (24 Inches x 150 Feet Roll)	14.73	58.92
+1.0	https://www.amazon.com/Professional-Matte-Canvas-Format-Printers/dp/B07LDJKXM5/ref=sr_1_9_sspa?keywords=hp+paper+roll+canvas+24x150&qid=1580938642&s=office-products&sr=1-9-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzVEE0UVkwTEZHQk5JJmVuY3J5cHRlZElkPUEwODQzNTU1MklQOVlHTTRIWUtaWCZlbmNyeXB0ZWRBZElkPUEwMDA5ODQyMUFLVlBQR1FCUU1INyZ3aWRnZXROYW1lPXNwX210ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=	Professional Matte Canvas Roll for Large Format Printers - 375gsm - 100% Cotton (24"x60')	95.95	95.95
+	plotting:
+4.0	B000GOZXA2	Mini Sharpie 4 pack	5.49	21.96			9608.20.0000
+	hot glue
+	drywall screws for sacrifical layer
+3.0	https://www.amazon.com/SNUG-Fasteners-SNG440-Sheetrock-Drywall/dp/B07PNHP7CB/ref=sr_1_1_sspa?keywords=2+inch+drywall+screws&qid=1580935345&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFPOTlROUJERUgzVVQmZW5jcnlwdGVkSWQ9QTAzMzAzMDYzOEFXUUgwWUFGRVQxJmVuY3J5cHRlZEFkSWQ9QTA2NTI2NzQySTlGVkdTQUdYTVhQJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==	145 Qty #8 x 2 Sheetrock Drywall Screws - Phillips Bugle Head w/Coarse Thread	10.84	32.52		China
+	woodglue for shopbot sacrificial layer
+1.0	https://www.amazon.com/Gorilla-6231501-Gallon-Natural-Color/dp/B07LGGPGPX/ref=sr_1_3?keywords=gallon+wood+glue&qid=1580935614&sr=8-3	Gorilla 6231501 Gallon Glue, Natural Wood Color	21.99	21.99
+1.0	https://www.amazon.com/dp/B07BNSFTNM	Gorilla 3033002, Hot Glue Sticks 4 In. Full Size, 30 Count (Pack of 2)	16.99	16.99
+	lighting:
+4.0	B006LW331E	5M Waterproof 5050 SMD 300 Epoxy LED Strip Light White	11.55	46.2			8541.40.2000
+1.0	https://www.amazon.com/Aclorol-Individually-Addressable-Programmable-Non-Waterproof/dp/B07BGSZLGX	WS2812B LED Strip Light 30 Pixels/M 16.4ft 5050 RGB SMD	19.9	19.9
+	air compressor fittings
+1.0	https://www.amazon.com/WEN-2290-Compressor-Accessory-20-Piece/dp/B000HE8BMS	WEN 2290 Air Compressor Accessory Kit, 20-Piece	21.99	21.99		China	3917.31.0000
+	labeller and label tape:
+1.0	PT-18R	Model PT18R Brother PT-18R Rechargeable Label Maker	105.58	105.58		China	84.43
+4.0	B0013CED4I	Model TZe231 Brother 1/2" 12mm Black on White tape 2pack	18.95	75.8		China	3919.10
+5.0	B004I2EDA4	Model TZe221/Brother 3/8" 9mm Black on White tape	11.01	55.05		China	3919.10
+5.0	B004I2EE3K	Model TZe241 Brother 3/4" 18mm Black on White tape	12.28	61.4		China	3919.10
+5.0	B004I2MP6I	Model TZe211 Brother 1/4" 6mm Black on White tape	8.71	43.55		China	3919.10
+	USB:
+5.0	B00NH124VM	Micro USB cable 6ft	4.79	23.95		China?	847330.0
+5.0	B00NH11N5A	Mini USB cable 6ft	4.27	21.35		China?	847330.0
+5.0	B00NH13DV2	USB cable A to B, 10ft	5.49	27.45		China?	847330.0
+5.0	https://www.amazon.com/AINOPE-Extension-MATERIAL-Transfer-Compatible/dp/B07RQRMGKB	2 Pack AINOPE USB 3.0 Extension Cable Type A Male to Female Extension Cord 6.6FT Durable Braided Material	11.99	59.95
+5.0	https://www.amazon.com/Cable-Matters-Extension-Black-Feet/dp/B00C7SA21U	USB 3.0 10ft Extension	7.99	39.95		China?	847330.0
+	degassing
+1.0	http://www.amazon.com/Bel-Art-Scienceware-F42010-Polypropylene-Desiccator/dp/B002VBW9R8/	Vacuum Chamber (Polycarbonate, 24cm ID) for degassing silicone, etc.	101.84	101.84
+	textiles
+1.0	https://www.amazon.com/iMBAPrice-Cable-Fastening-Tape-Yards/dp/B00FT2WHO6/	iMBAPrice Cable Fastening Tape - 0.75 inch One Wrap Hook & Loop (75 feet) 25 Yards/Roll - Black	15.95	15.95
+5.0	https://www.amazon.com/Brother-SA519-Iron-Backing-Stabilizer/dp/B002U0K8C8	Brother SA519 Iron On Backing Stabilizer	10.54	52.7
+1.0	https://www.amazon.com/Whitmor-6152-5290-Tabletop-Ironing-Board/dp/B00YDFLQAG	Whitmor Tabletop Ironing Board	11.49	11.49
+2.0	https://www.amazon.com/Fiskars-6x24-Acrylic-Ruler-12-87577097J/dp/B002XNULX8	Fiskars 6x24 Inch Acrylic Ruler	19.11	38.22
+1.0	https://www.amazon.com/Brother-PE-Design-Plus-PhotoStitch/dp/B00HX3ZDKE	Brother PE Design Plus Embroidery Digitizing/PhotoStitch Software Package	375.95	375.95
+1.0	https://www.amazon.com/Plano-Molding-728000-Angled-Tackle/dp/B006PKXVAA	Plano Angled Tackle System	33.67	33.67
+1.0	https://www.amazon.com/Prewound-Bobbins-Brother-Embroidery-Machine/dp/B0095UWOCS	144 Prewound Bobbins for Brother Embroidery Machine Size A (156)	24.99	24.99
+1.0	https://www.amazon.com/dp/B07XYVTKQQ/ref=sspa_dk_hqp_detail_aax_0?psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExNzY4NDhQNEozVlJJJmVuY3J5cHRlZElkPUEwODYwMTM4TlJWUzZPSTQwVTZGJmVuY3J5cHRlZEFkSWQ9QTA1ODU3OTkyTFpWQ0pYNFJWWjZSJndpZGdldE5hbWU9c3BfaHFwX3NoYXJlZCZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=	New brothread 80 Spools Polyester Embroidery Machine Thread Kit 500M (550Y) Each Spool	48.99	48.99
+2.0	https://www.amazon.com/Pieces-SEWING-MACHINE-NEEDLES-ASSORTMENT/dp/B00W0RPQP0	50 Pieces HOME SEWING MACHINE NEEDLES ASSORTMENT (ORGAN 15X1 SIZE#9,11,14, 16, 18) 10pcs per size	9.83	19.66
+2.0	https://www.amazon.com/dp/B01N48NNPU/ref=sspa_dk_detail_0?psc=1&pd_rd_i=B01N48NNPU&pd_rd_w=fmlU6&pf_rd_p=c83c55b0-5d97-454a-a592-a891098a9709&pd_rd_wg=imqoE&pf_rd_r=M3ZXPQK1S06C3VXGHP7G&pd_rd_r=20906184-258c-4254-80b2-72d125a02f18&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUE0RVA2VjhGVTlQQ1cmZW5jcnlwdGVkSWQ9QTAwNTk4NzkyVjM5WDg4OVlZUUk4JmVuY3J5cHRlZEFkSWQ9QTA1ODExNjMzQzRGTlZUTVBLT0omd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWMmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl	Ogrmar 10PCS Professional Tailors Chalk Triangle Tailor's Chalk Markers Sewing Fabric Chalk	5.84	11.68
+1.0	https://www.amazon.com/Emmakites-Ripstop-Fabric-Making-1-63Oz/dp/B00ZPR32XA/	Ripstop Nylon Fabric 1.63Oz 40D 59" W X 36" L - PACK 14pcs of 14 Colors	67.95	67.95
+1.0	www.amazon.com/Alvin-Professional-Cutting-Green-Black/dp/B0015ASN5S	Alvin 24 inches x 36 inches Green/Black Professional Self-Healing Cutting Mat	37.89	37.89
+1.0	https://www.amazon.com/Fiskars-Contour-Rotary-Cutter-195210-1001/dp/B000B7M8WU	Fiskars 45mm Contour Rotary Cutter	6.73	6.73
+1.0	https://www.amazon.com/Rotary-Cutter-Blades-45mm-10-Pack/dp/B01CPPGBJQ	Rotary Cutter Blades 45mm 10-Pack	10.24	10.24
+1.0	https://www.amazon.com/Singer-00349-Dressmaker-Pins-500-Count/dp/B00Y1DVRZY	Singer Dressmaker Pins, 500-Count (2)	8.01	8.01
+2.0	https://www.amazon.com/dp/B00566E8DI	Singer Asst Safety Pins, Multisize, 250-Count	6.99	13.98
+1.0	https://www.amazon.com/Rockland-Muslin-45-Inch-Unbleached-Natural/dp/B002PNPBLI	Rockland 92 by 76 Count Muslin, 44/45-Inch, Unbleached/Natural	57.9	57.9
+2.0	https://www.amazon.com/HTV-Heat-Transfer-Vinyl-Bundle/dp/B07L917D7Q/ref=pd_bxgy_201_img_3/142-1025742-6016062?_encoding=UTF8&pd_rd_i=B07L917D7Q&pd_rd_r=60214816-904a-445e-be7d-a26f200f36e0&pd_rd_w=z3CoA&pd_rd_wg=7h9iD&pf_rd_p=09627863-9889-4290-b90a-5e9f86682449&pf_rd_r=ACDD9QCFAEMP8R3X9H0A&psc=1&refRID=ACDD9QCFAEMP8R3X9H0A	HTV Heat Transfer Vinyl Bundle: 25 Pack Assorted Colors 12"x10" Sheets, Iron On Vinyl for Cricut & Silhouette Cameo, BONUS Teflon for Heat Press Machine or Home Iron On DIY T-Shirts & Fabrics	19.97	39.94
+	ironing
+0.0	https://www.amazon.com/Rowenta-1700-Watt-Stainless-Soleplate-Auto-Off/dp/B004ILTH1K	Rowenta Steam Iron, Stainless Steel Soleplate with Auto-Off, Brown	80.1	0
+1.0	https://www.worldwidevoltage.com/braun-6561-iron-1900-watt-for-220-volts.html	BRAUN 6561 IRON 1900 WATT FOR 220 VOLTS	74.99	74.99
+	sewing
+0.0	https://www.amazon.com/Brother-Computerized-Embroidery-SE1900-Combination/dp/B07C9RQP1D	Brother Computerized Sewing and Embroidery Machine, SE1900, Combination Sewing and Embroidery Machine	999.0	0			8447.90.50.00
+1.0	https://www.sewingmachinesales.co.uk/embroidery-machine/brother/brother-innovis-f480.html	BROTHER INNOVIS F480 SEWING & EMBROIDERY MACHINE	1441.25	1441.25			8447.90.50.00
+	heat transfer
+0.0	https://www.amazon.com/VIVOHOME-Clamshell-Printing-Machine-T-Shirt/dp/B07X3RLFWH/ref=cm_cr_arp_d_product_top?ie=UTF8	VIVOHOME 8 in 1 Swing Away Clamshell Printing Heat Press Machine for T-Shirt Hat Cap Mug Plate 15 x 15 Inch	299.99	0			8451.30.00.00
+1.0	https://www.amazon.co.uk/MosaicAL-Sublimation-Printing-Clamshell-1-Digital/dp/B07C5PV5YR/ref=cm_cr_arp_d_product_top?ie=UTF8	MosaicAL All in One T-Shirt Heat Press Machine Latte Mug Cup Sublimation Printing Hot Press Clamshell Transfer T-Shirt Steel Frame Latte Mug (8 in 1-Digital)	221.54	221.54			8451.30.00.00
+	glue gun:
+1.0	https://www.amazon.com/Cobiz-Premium-Sticks-Christmas-Decoration/dp/B0721PTD5B/	Hot Glue Gun, Cobiz Full Size (Not Mini) 60/100W Dual Power High Temp Heavy Duty Melt Glue Gun Kit with 10 Pcs Premium Glue Sticks(0.43'' x 8") for Arts & Crafts Use,Christmas Decoration/Gifts	23.99	23.99
+0.0	https://www.worldwidevoltage.com/stanley-sta0gr25.html	STANLEY STA0GR25 HEAVY-DUTY GLUE GUN 220 VOLTS NOT FOR USA	30.99	0
+	sandblaster:
+1.0	https://www.amazon.com/Blasting-Abrasive-Media-Commercial-Cabinets/dp/B07CVK9NWY/ref=sr_1_1_sspa?ie=UTF8&qid=1538664775&sr=8-1-spons&keywords=sand+blasting+abrasive&psc=1	8 lb Or 3.6 kg #7 Glass Bead Blasting Abrasive Media 60-80 Grit Or Commercial Spec No 7 for Blast Cabinets Or Sand Blasting Guns	29.95			USA
+20.0	https://www.amazon.com/gp/product/B00QR09VTS/ref=od_aui_detailpages00?ie=UTF8&psc=1	OREI 3 in 1 Italy Travel Adapter Plug with USB and Surge Protection - Grounded Type L - Italy & More - CE Certified - RoHS Compliant WPU-L-GN
+0.0	https://www.amazon.de/XXR-K%C3%96RNUNG-NUMMERNSCHILD-POLIEREN-SANDBLASTER-BLASTER/dp/B00KNVRY8M/ref=sr_1_fkmr1_2?ie=UTF8&qid=1538512799&sr=8-2-fkmr1&keywords=sand+blaster+cabinet+compressor	XXR TOOLS BEAD SAND GRIT BLAST BLASTING POLISHING CABINET PORTABLE BLASTER SANDBLASTER 220V	112.25			DE		220V, EUR
+	****TRY TO SOURCE ELSEWERE (need to check connectors for whatever model we end up using)
+1.0	https://www.amazon.com/OEMTOOLS-24815-Bench-Abrasive-Cabinet/dp/B00GXMF0V8/ref=sr_1_3?ie=UTF8&qid=1540322982&sr=8-3&keywords=sandblast+cabinet	OEMTOOLS 24815 Bench Top Abrasive Blast Cabinet 110V	143.36
+	UPS:
+1.0	https://www.amazon.com/CyberPower-CP1500AVRLCD-Intelligent-Outlets-Mini-Tower/dp/B000FBK3QK	CyberPower CP1500AVRLCD Intelligent LCD UPS System, 1500VA/900W, 12 Outlets, AVR, Mini-Tower	144.95	144.95
+0.0	https://www.worldwidevoltage.com/ups-1000d.html	UPS 1000D 220-240Volt 50/60Hz Rated Power 1000VA/600W	134.99	0
+	drilling:
+1.0	https://www.amazon.com/Makita-LXFD01CW-Lithium-Ion-Cordless-Driver-Drill/dp/B0046RE72K	Makita LXFD01CW 18-Volt Compact Lithium-Ion Cordless 1/2-Inch Driver-Drill Kit	295.99	295.99		USA	8467.21
+0.0	https://www.worldwidevoltage.com/makita-dhp482rfwj.html	MAKITA DHP482RFWJ 18 V COMBI CORDLESS DRILL 220 VOLTS	250.0	0
+	scroll saw
+1.0	https://www.amazon.com/dp/B000022313/ref=psdc_9022388011_t1_B005UKGL58	DeWalt 20" Variable Speed Scroll Saw with Stand and Light	489.0	489		Taiwan	8465.91.0049
+0.0	https://www.worldwidevoltage.com/feider-f405sc3f.html	FEIDER F405SC3F 125 W SCROLL SAW 220-240 VOLTS	290.0	0
+	bandsaw
+1.0	https://www.amazon.com/WEN-3962-Two-Speed-Stand-Worklight/dp/B016VD8GAA	WEN 3962 Two-Speed Band Saw with Stand and Worklight, 10"	248.85	248.85		China	8465.91.0012
+0.0	https://www.worldwidevoltage.com/scheppach-430456.html	SCHEPPACH 430456 BAND SAW, 230 VOLTS	245.01	0
+	circular saw
+1.0	https://www.amazon.com/Bosch-CS10-7-1-4-Inch-Circular/dp/B0001X21PS/	Bosch CS10 7-1/4-Inch 15 Amp Circular Saw	99.0	99
+0.0	https://www.worldwidevoltage.com/bosch-gks-65-220v-7-1-4-inch-circular-saw.html	BOSCH GKS65 220V 7-1/4 INCH CIRCULAR SAW 220 VOLT 50 HZ NOT FOR USA	255.0	0
+	air compressor
+1.0	http://www.amazon.com/DeWalt-DXCMPA1982054-20-Gallon-Portable-Compressor/dp/B00CAI5IIY/ref=sr_1_1?ie=UTF8&qid=1397151523&sr=8-1&keywords=dxcmpa1982054	DeWalt DXCMPA1982054 20-Gallon Portable Air Compressor	600.86	600.86
+0.0	https://www.worldwidevoltage.com/th-ac-200-30.html	Einhell TH-AC 200/30 OF Compressed air compressor boiler content 30 l 8 bar	345.0	0
+	lab cleaning
+1.0	https://www.amazon.com/Shop-Vac-9633400-6-5-Peak-12-Gallon-Detachable/dp/B00376WU2U	Shop-Vac 9633400 6.5-Peak HP Ultra Pro Series Wet or Dry Vacuum with Detachable Blower, 12-Gallon	135.0	135		USA	8479.89
+0.0	https://www.worldwidevoltage.com/shop-vac-9e2703-wet---dry-vacuum-220-volt-50hz.html	SHOP VAC 9E2703 WET & DRY VACUUM 220 VOLT 50HZ	249.0	0
+	machining cleaning
+1.0	https://www.amazon.com/BLACK-DECKER-BDH2000L-20-Volt-Cordless/dp/B008R3F0J8	BLACK+DECKER BDH2000L 20-Volt Max Lithium Ion Battery Cordless Hand Vacuum	59.99	59.99
+0.0	https://www.worldwidevoltage.com/black---decker-dv9610n.html	BLACK + DECKER DV9610N CYCLONIC ACTION DUSTBUSTER - 9.6 VOLT	54.99	0
+	Shaper Dust Collection			0
+1.0	https://www.amazon.com/Festool-584174-SYS-Dust-Extractor/dp/B01EA8L1PA/	Festool 584174 CT SYS Dust Extractor	395.0	395		USA
+	***CHECK WITH FESTOOL FOR 220V***	***CHECK WITH FESTOOL FOR 220V***
+	mold curing, solder reflow, metal casting:
+1.0	https://www.amazon.com/Cuisinart-TOB-260N1-Convection-Toaster-Stainless/dp/B01M0AWSJX	Cuisinart TOB-260N1 Chef's Convection Toaster Oven, Stainless Steel	181.35	181.35		China	8516.60.6000
+0.0	https://www.worldwidevoltage.com/2058-.html	SEVERIN 2058 TOAST OVEN WITH CONVECTION, 42 LITRE, 1800 WATT, BLACK/ SILVER 220 VOLTS	274.99	0
+1.0	https://www.amazon.com/Do-It-Molds-1892-Hot-Pot-2/dp/B002QG3H9M	Do-It Molds Hot Pot-2	51.78	51.78
+	sanding:
+1.0	https://www.amazon.com/Bosch-Random-Polisher-ROS20VSC-Carrying/dp/B00BD5G9VA/	Bosch ROS20VSC 5" Random Orbit Sander	59.0	59		USA
+0.0	https://www.worldwidevoltage.com/603378070.html	BOSCH 603378070 PEX 220V Random Orbit Sander	85.99	0		USA
+	grinding, cutting:
+1.0	https://www.amazon.com/Dremel-3000-1-24-Attachment-Accessories/dp/B005JRJE56/	Dremel 300 Series Variable-Speed Rotary Tool Kit 1/24	54.12	54.12		USA	8467.29
+0.0	https://www.worldwidevoltage.com/3000-15.html	DREMEL 3000-15 MULTITOOL, 130 W 220 VOLTS	150.0	0
+	vacuum generation
+1.0	https://www.amazon.com/Gast-DOA-P704-AA-Diaphragm-Pressure-Plastic/dp/B002KVKG9W/	Electric Diaphragm vacuum pump (GAST)	488.63	488.63
+0.0	*NEED TO FIND 220V VACUUM PUMP*	*NEED TO FIND 220V VACUUM PUMP*	0.0	0
+	soldering iron:
+2.0	https://www.amazon.com/Weller-WES51-Analog-Soldering-Station/dp/B000BRC2XU/	Weller WES51 Analog Soldering Iron 110V	84.12	168.24
+0.0	https://www.newark.com/weller/wesd51d/digital-soldering-station-50w/dp/17H0846	Weller WES51 Digital Soldering Iron 220V	224.0	0
+	heat gun
+1.0	6966C	Weller Heat Gun, Model 6966C, 750-800 Degrees Farenheit (110V). For 230V, try http://uk.farnell.com/weller/6966ek/heat-gun-3-wire-eu-plug-230v/dp/1689001	122.0	122		Mexico	84.19
+0.0	https://www.worldwidevoltage.com/23883.html	Hitachi RH650V Heat Gun For 220 Volts	135.0	0
+	composites:
+2.0	http://www.amazon.com/LA-Linen-15-Inch-Natural-100-Yard/dp/B00HTVMX08	???LA Linen 15-Inch Natural Jute Burlap Roll, 100-Yard, Natural	50.9	101.8
+3.0	http://www.amazon.com/Wiss-28N-Industrial-Shears-Scissors/dp/B000TDILJA	Wiss 28N Industrial Shears / Scissors	26.25	78.75
+2.0	http://www.amazon.com/Duck-Stretch-20-Inch-Single-970700/dp/B000NHTUCE	Duck Brand Stretch Wrap, 20 Inches Wide x 1000 Feet Long, Single Roll (970700)	22.99	45.98
+1.0	http://www.amazon.com/Warner-250-Tool-covering-Perforator/dp/B000I6JLAQ	Warner 250 Tool Wall covering Perforator	41.99	41.99
+3.0	https://www.amazon.com/Mountain-Mist-Quilt-Light-Polyester-Batting/dp/B000G6JNCE/	Mountain Mist Quilt-Light Polyester Batting, Full 81-inch-by-96-inch	17.19	51.57
+2.0	http://www.amazon.com/Space-Saver-Vacuum-Storage-Jumbo/dp/B004X98B5A	??50 PACK Space Saver Vacuum Storage Bags Jumbo Size 51"X40"	102.95	205.9
+3.0	http://www.amazon.com/Mann-Release-Technologies-Ease-200/dp/B004BNAN3G	Mann Release Technologies Ease Release 200 14 fl. oz.	20.92	62.76
+3.0	http://www.amazon.com/Johnson-Fine-Wood-Paste-00203/dp/B0000DIWIM	??Johnson Wax 16 Oz Fine Wood Paste Wax 00203	7.99	23.97
+5.0	http://www.amazon.com/Gorilla-Glue-50008-Adhesive-8-Ounces/dp/B0000223UV	8oz Original Gorilla Glue	9.94	49.7
+1.0	https://www.amazon.com/10-Ounce-Disposable-Graduated-Plastic-Pixiss/dp/B07FKM9CYZ/ref=sr_1_13_sspa?keywords=silicon%2Bprotection%2Bresin%2Bmix&qid=1574200995&s=home-garden&sr=1-13-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzMFk5OTNVUEREWVpRJmVuY3J5cHRlZElkPUEwMTA1MjA3MlU0VlVVWjNOWkFIWSZlbmNyeXB0ZWRBZElkPUEwNDY4NDQxVFhZQThKTFRPN0w2JndpZGdldE5hbWU9c3BfbXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ&th=1	100 unit resin mixing cups and sticks	24.99	24.99
+2.0	http://www.amazon.com/All-you-Containers-Lids-32/dp/B00IEBYLKM	All 4 you Containers w/ Lids 32 oz (24)	14.69	29.38
+1.0	http://www.amazon.com/Chenille-Kraft-Natural-Sticks-3776-01/dp/B001GXD6BU	Chenille Kraft Natural Wood Craft Sticks, Jumbo Size, 6 x 3/4, Wood, Natural Wood, 500/Box (3776-01)	8.48	8.48
+2.0	http://www.amazon.com/Perfect-Stix-PAINT9-Birchwood-Paddle/dp/B009EE61MY	Perfect Stix 9" Wooden Paint Paddle Stirrer Sticks Length (Pack of 100)	12.99	25.98
+2.0	https://www.amazon.com/GL-Plastic-Autobody-Spreaders-Yellow/dp/B00791YBNU/ref=sr_1_1?keywords=4-Inch+Plastic+Spreaders+100&qid=1575860430&s=hi&sr=1-1	GL 1204 Plastic Autobody/Bondo Spreaders 3" x 4" Yellow - Case Of 100	36.46	72.92
+5.0	https://www.amazon.com/Infi-Touch-Resistant-Disposable-Ambidextrous-Dispenser/dp/B0192K9SAG/ref=sr_1_4?keywords=chemical+resistant+gloves&qid=1575860493&s=industrial&sr=1-4	Infi-Touch Heavy Duty Nitrile Gloves, Strong & Tough, High Chemical Resistant, Disposable Gloves, Powder Free, Non Sterile, Ambidextrous, Finger Tip Textured, Dispenser Pack of 100, Size Medium.	15.22	76.1
+3.0	https://www.amazon.com/Irwin-Tools-Quick-Piece-Clamp/dp/B00M9IHYIC/	Irwin Tools Quick Grip 6 Piece Clamp Set	47.9	143.7
+1.0	http://www.amazon.com/BLACK-GARBAGE-TRASH-INDUSTRIAL-GALLON/dp/B000Y3PPK8	BLACK GARBAGE (TRASH) BAGS FOR HEAVY INDUSTRIAL USE, 60 GALLON XXX. HEAVY, BLACK 2.1 MIL - 4 MIL STRENGTH, 100/CASE	59.99	59.99
+3.0	http://www.amazon.com/3M-Scotch-Seal-Mastic-Width-Length/dp/B0010XFTQ6	3M Scotch-Seal Mastic Tape	11.31	33.93
+	machine building:
+4.0	https://www.amazon.com/WINSINN-Aluminum-Synchronous-Timing-Printer/dp/B07BT6N12L/	GT2 Pulley, 20T, 5mm bore, 10mm width	8.98	35.92
+1.0	https://www.amazon.com/ASHATA-Printer-Timing-Toothed-Synchronous/dp/B07PGHTSLT/	GT2 Timing Belt, 10mm Width, 10 Meters	30.19	30.19
+4.0	https://www.amazon.com/LRS-350-24-Switching-Supply-350-4W-115Vac/dp/B07RF38JXK	350W 24V Power Supply	33.61	134.44
+3.0	https://www.amazon.com/STEPPERONLINE-Stepper-Bipolar-4-Lead-Printer/dp/B00QEYADRQ/	5 Pack NEMA 17 48mm Stack Motor	55.0	165
+1.0	https://www.amazon.com/280-2GT-6-Timing-Belt-Closed-Loop/dp/B014SLWP68/	10 Pack GT2 Closed Belt 280mm Length 6mm Width	16.88	16.88
+1.0	https://www.amazon.com/2GT-Timing-Belt-Closed-Loop/dp/B014R38TC6/	10 Pack GT2 Closed Belt 200mm Length 6mm Width	7.99	7.99
+					Amazon/110/220:
+					16516.04
+	Dell
+	http://www.dell.com
+7.0	Inspiron Small Desktop	9th Generation Intel® Core™ i5-9400 Processor, 8GB, 2666MHz, 1TB 7200 rpm SATA	499.0	3493			8471 41 0150
+		https://www.dell.com/en-us/work/shop/desktops-all-in-one-pcs/sr/desktops-n-workstations/inspiron-desktops/intel-core-i5?appliedRefinements=1358,14900,13526
+8.0	E2417H	Dell 24 Monitor https://www.dell.com/premier/accessories/us/en/rc1376266?page=1&perpage=12&filter=rank&layout=list&navfilters=~3~694%2c180161~0~12299382&ref=pn-accessories&~ck=mn#/productdetail/210-AIWG	127.49	1019.92			8528 51 0000
+		one computer is needed for each machine, one for microcontroller programming, and more are recommended for design/education/collaboration
+					Dell:
+			4512.92
+	VR/AR
+1.0	https://www.dell.com/en-us/shop/dell-desktop-computers/alienware-aurora/spd/alienware-aurora-r7-desktop/dpcwxtc01hseq4?selectionState=eyJGUHJpY2UiOjEyNDkuOTksIklVUHJpY2UiOjEyNDkuOTksIk9DIjoiZHBjd3h0YzAxaHNlcTQiLCJRdHkiOjEsIlByU3QiOiIiLCJNb2RzIjpbeyJJZCI6NiwiT3B0cyI6W3siSWQiOiJHVDEwODAifV19LHsiSWQiOjgsIk9wdHMiOlt7IklkIjoiMTI4RzJUQiJ9XX1dfQ%253D%253D	Alienware Aurora R7	1163.0	1163.0
+	Test Equipment Depot
+	http://www.testequipmentdepot.com
+1.0	Instek GDS-1152A-U	150 MHz Digital Storage Oscilloscope (110-220v)	350.04	350.04		Taiwan	9030.20.1500
+1.0	Instek AFG-2125	Function Generator, 25MHZ, sweep, AM/FM (110-220v)	325.01	325.01		Taiwan	8543.20.0000
+1.0	Instek GPS-1850D	18V/5A Single Output Linear DC Power Supply (110-220V)	179.1	179.1
+1.0	Instek GPS-3030D	30V/3A Single Output Linear DC Power Supply (110-220V)	179.1	179.1
+1.0	Instek SPS-606	60V/6A Switching Mode DC Power Supply (110-220V)	350.1	350.1
+1.0	Instek GPD-2303S	Dual-Output Linear DC Power Supply (110-220V)	364.5	364.5
+1.0	Aven Tools 26505-MX5	LED Mighty Vue Slim LED Magnifying Lamp w/Mounting Clamp, 110-220v	159.5	159.5		USA	9405.20.30.00
+				Test Equipment Depot:	USA	8539.31.0000
+					1907.35
+	Tag Connect
+	http://www.tag-connect.com
+2.0	TC2030-IDC-NL	Programming cable, No-legs, 6 pin, Ribbon connector	33.95	67.9
+2.0	TC2030-CLIP	Retaining clip for cables	6.0	12
+					79.9
+	Digi-Key
+	http://www.digikey.com/
+	resistors:
+1000.0	311-0.0ERCT-ND	RES 0.0 OHM 1-4W 5% 1206 SMD-	0.00477	4.77		China	853321.0
+250.0	311-0.1ANCT-ND	RES .10 OHM 1-4W 1% 1206 SMD	0.16816	42.04		Philippines	853321.0
+50.0	P.10AVCT-ND	RES SMD 0.1 OHM 5% 1W 1206	0.3436	17.18
+100.0	CSRN2010FKR250CT-ND	RES .25OHM 1W 1% 2010 SMD	0.3	30		China	853321.0
+1000.0	311-1.00FRCT-ND	RES 1.00 OHM 1-4W 1% 1206 SMD-	0.00637	6.37		China	853321.0
+1000.0	311-4.99FRCT-ND	RES 4.99 OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-10.0FRCT-ND	RES 10.0 OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-49.9FRCT-ND	RES 49.9 OHM 1-4W 1% 1206 SMD-	0.00637	6.37		China	853321.0
+1000.0	311-100FRCT-ND	RES 100 OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-499FRCT-ND	RES 499 OHM 1-4W 1% 1206 SMD-	0.00637	6.37		China	853321.0
+1000.0	311-1.00KFRCT-ND	RES 1.00K OHM 1-4W 1% 1206 SMD-	0.00637	6.37		China	853321.0
+1000.0	311-4.99KFRCT-ND	RES 4.99K OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-10.0KFRCT-ND	RES 10.0K OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-10.0KFRCT-ND	RES 49.9K OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-100KFRCT-ND	RES 100K OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-499KFRCT-ND	RES 499K OHM 1-4W 1% 1206 SMD	0.00637	6.37		China	853321.0
+1000.0	311-1.00MFRCT-ND	RES 1.00M OHM 1-4W 1% 1206 SMD-	0.00637	6.37		China	853321.0
+1000.0	311-4.99MFRCT-ND	RES 4.99M OHM 1-4W 1% 1206 SMD-	0.00637	6.37		China	853321.0
+1000.0	311-10.0MFRCT-ND	RES 10.0M OHM 1-4W 1% 1206 SMD-	0.00637	6.37		China	853321.0
+	potentiometer:
+50.0	TC42X-2-103E-ND	TRIMMER 10K OHM 0.25W SMD	0.9152	45.76			8533.4
+	capacitors:
+500.0	311-1212-1-ND	CAP CERAMIC 1PF 50V NP0 1206-$0.04200-	0.0465	23.25		Taiwan	853224.0
+500.0	311-1150-1-ND	CAP CERAMIC 10PF 50V NP0 1206-$0.03612-	0.04046	20.23		UK	853224.0
+500.0	311-1161-1-ND	CAP CERAMIC 100PF 50V NP0 1206-$0.04200-	0.04706	23.53		UK	853224.0
+500.0	311-1144-1-ND	CAP 1000PF 1KV CERAMIC X7R 1206-$0.15300-	0.14688	73.44		UK	853224.0
+500.0	311-1174-1-ND	CAP 10000PF 50V CERAMIC X7R 1206 $0.03360-	0.03764	18.82		UK	853224.0
+500.0	399-4674-1-ND	CAP CERAMIC .1UF 250V X7R 1206-	0.1155	57.75		Mexico	853224.0
+500.0	445-1423-1-ND	CAP CER 1UF 50V X7R 10% 1206-	0.068	34		Japan	853224.0
+100.0	490-12425-1-ND	CAP CER 10UF 35V X7R 1206	0.2182	21.82		Japan	853224.0
+25.0	283-2810-ND	CAP SUPER 1F 5.5V RADIAL	2.723	68.075		South Korea	853229.0
+	inductors:	-
+100.0	587-1622-1-ND	FIXED IND 1UH 1.44A 71.5 MOHM	0.1678	16.78		Singapore	850450.0
+100.0	587-3064-1-ND	FIXED IND 10UH 900MA 172.9 MOHM	0.1678	16.78		Singapore	850450.0
+100.0	587-3065-1-ND	FIXED IND 100UH 340MA 1.82 OHM	0.1678	16.78		Singapore	850450.0
+100.0	587-3214-1-ND	FIXED IND 1MH 100MA 13 OHM SMD	0.1678	16.78		Singapore	850450.0
+	diodes:	-
+250.0	497-5559-1-ND	DIODE SCHOTTKY 100V SGL SOD-123-	0.16832	42.08		Taiwan	854110.0
+250.0	641-1331-1-ND	DIODE SCHOTTKY 1A 100V MINI-SMA-	0.1924	48.1		Taiwan	854110.0
+500.0	BZT52C3V3-FDICT-ND	DIODE ZENER 500MW 3.3V SOD123-	0.06526	32.63		China	854110.0
+500.0	BZT52C4V7-13-FDICT-ND	DIODE ZENER 4.7V 500MW SOD-123-	0.06526	32.63		China	854110.0
+	transistors:	-
+250.0	NDS355ANCT-ND	MOSFET N-CH 30V 1.7A SSOT3	0.26336	65.84		Philippines	854121.0
+250.0	NDS356APCT-ND	MOSFET P-CH 30V 1.1A SSOT3	0.33828	84.57		Philippines	854121.0
+50.0	RFD16N05LSM9ACT-ND	MOSFET N-CH 50V 16A TO-252AA	1.125	56.25		Malaysia	854129.0
+	H-bridge motor driver:
+100.0	620-1428-1-ND	IC PWM MOTOR DVR FULL 8SOIC	1.4052	140.52		Philippines	854239.0
+50.0	296-40081-1-ND	IC BRIDGE DRIVER PAR 8WSON	1.231	61.55
+	triple half-bridge motor driver:
+25.0	620-1872-1-ND	IC MOTOR DRIVER 10SOIC	1.4496	36.24
+	stepper motor driver:
+25.0	620-1352-1-ND	IC MOTOR DRIVER PAR 24TSSOP	3.112	77.8
+	regulators:	-
+250.0	LM3480IM3-3.3/NOPBCT-ND	IC 3.3V100MA LDO VREG SOT23-	0.32	80		Malaysia	854239.0
+250.0	LM3480IM3-5.0/NOPBCT-ND	IC 5.0 100MA LDO VREG SOT23-	0.32	80		Malaysia	854239.0
+100.0	576-1259-1-ND	IC REG LINEAR 3.3V 150MA SOT23-5	0.309	30.9
+100.0	ZLDO1117G33DICT-ND	IC REG LDO 3.3V 1A SOT223-3	0.3399	33.99			8542.31.0000
+100.0	NCV1117ST50T3GOSCT-ND	IC REG LDO 5V 1A SOT223-3	0.45	45
+	charge controller:
+25.0	MCP73831T-2ACI/OTCT-ND	IC CONTROLLR LI-ION 4.2V SOT23-5	0.484	12.1
+	amplifiers:	-
+50.0	AD8615AUJZ-REEL7CT-ND	IC OPAMP GP R-R CMOS LN TSOT23-5	1.7421	87.105		Malaysia	854233.0
+25.0	LM4871M-ND	IC AMP AUDIO PWR 3W MONO 8SOIC	1.622	40.55			854233.0
+	LEDs:	-
+250.0	67-1356-1-ND	LED RED CLEAR 1206 SMD	0.13124	32.81		Taiwan	854140.0
+250.0	67-1357-1-ND	LED GREEN CLEAR 1206 SMD	0.15	37.5		Taiwan	854140.0
+250.0	350-2049-1-ND	LED ORANGE CLEAR 1206 SMD	0.10124	25.31			854140.0
+250.0	732-4989-1-ND	LED BLUE CLEAR 1206 REV MT SMD	0.13364	33.41			854140.0
+250.0	1516-1164-1-ND	LED WHITE YELLOW 250MCD 1206	0.2484	62.1		China	854140.0
+100.0	CLV1A-FKB-CK1VW1DE1BB7C3C3CT-ND	LED RGB 4PLCC SMD	0.5313	53.13		China	854140.0
+100.0	1080-1346-1-ND	LED IR GAA1AS WATER CLEAR SMD	0.3565	35.65		Taiwan	854140.0
+250.0	1214-1447-1-ND	LED Lighting - White, Cool 5000K 2.85V 60mA 110° 1206 (3014 Metric)	0.0552	13.8
+	light sensors:	-
+100.0	1080-1379-1-ND	Phototransistor 940nm Top View 1206 IR	0.1485	14.85		Taiwan	854140.0
+100.0	1080-1380-1-ND	Phototransistor 940nm Top View 1206 visible	0.1485	14.85
+25.0	VEML6040A3OGCT-ND	RGBW COLOR SENSOR I2C INTERFACE	1.488	37.2
+10.0	497-17764-1-ND	Optical Sensor 157.480" (4m) I²C Output	5.805	58.05
+10.0	2183-3415-ND	VL53L1X - Light, 3D Time-of-Flight (ToF) Sensor Evaluation Board	11.95	119.5
+	speakers / microphones:	-
+50.0	458-1124-ND	SPEAKER 8 OHM .25W 23MM ROUND	0.5888	29.44		Taiwan	851829.0
+25.0	458-1136-ND	SPEAKER 8OHM 500MW TOP PORT 92DB	1.9504	48.76
+25.0	423-1138-1-ND	MIC MEMS ANALOG OMNI -42DB	0.84	21
+50.0	2223-CMM-4030D-261-I2S-CT-ND	100Hz ~ 10kHz Digital, I²S Microphone MEMS (Silicon) 1.6V ~ 3.6V Omnidirectional (-26dB ±1dB) Solder Pads	1.8644	93.22
+	temperature:	-
+25.0	235-1109-1-ND	THERMISTOR NTC 10K OHM 10% 1206-	2.499	62.475		Japan	853329.0
+25.0	749-1055-1-ND	TEMP SENSOR RTD 1K OHM 1206	2.3792	59.48		USA	8533.21.0030
+	hall effect:
+25.0	620-1402-1-ND	SENSOR LINEAR ANALOG SOT23W	1.386	34.65		Philippines	854239.0
+	accelerometer, IMU:
+25.0	ADXL343BCCZ-ND	ACCELEROMETER DGTL 3AXIS 14LGA	2.713	67.825		Malta	854239.0
+10.0	2183-2736-ND	LSM6DS33 - Accelerometer, Gyroscope, 6 Axis Sensor Evaluation Board	11.95	119.5
+	pressure:
+10.0	DPS310XTSA1CT-ND	SENSOR PRESSURE CAPACITIVE	2.45	24.5
+	op-amp:	-
+100.0	AD8605ARTZREEL7CT-ND	IC OPAMP SNGL R-R I-O LN SOT23-5	1.3524	135.24		South Korea	854233.0
+	microcontrollers:	-
+200.0	ATTINY412-SSFRCT-ND	IC MCU 8BIT 4KB FLASH 8SOIC	0.42	84
+200.0	ATTINY1614-SSFRCT-ND	IC MCU 8BIT 16KB FLASH 14SOIC	0.67	134
+100.0	ATTINY3216-SFRCT-ND	IC MCU 8BIT 32KB FLASH 20SOIC	0.86	86
+50.0	150-AVR128DB32-I/PT-ND	AVR AVR DB Microcontroller IC 8-Bit 24MHz 128KB (128K x 8) FLASH 32-TQFP (7x7)	1.66	83
+100.0	ATSAMD11C14A-SSUTCT-ND	IC MCU 32BIT 16KB FLASH 14SOIC	1.05	105
+75.0	ATSAMD11D14A-SSUTCT-ND	IC MCU 32BIT 16KB FLASH 20SOIC	1.15	86.25
+50.0	ATSAMD21E18A-AUTCT-ND	IC MCU 32BIT 256KB FLASH 32TQFP	4.01	200.5
+2.0	ATATMEL-ICE-BASIC-ND	EMU FOR SAM AND AVR MCU BASIC	54.11	108.22			854231.0
+5.0	MAX32625PICO#-ND	MAX32625 EVAL BRD (JTAG)	11.7	58.5
+3.0	1659-1000-ND	Arduino Uno Board	24.95	74.85
+5.0	428-3390-ND	PSOC 5LP PROTOTYPING KIT	9.98	49.9
+	memory:
+25.0	1528-4677-ND	PSRAM (Pseudo SRAM) Memory IC 64Mb (8M x 8) SPI 133MHz 8-SOIC	1.75	43.75
+	programmable logic:
+5.0	220-2656-ND	ICE40HX1K-STICK-EVN	25.24	126.2
+	radios:
+10.0	RN4871-V/RM118-ND	BLUETOOTH 4.2 BLE MODULE, SHIELD	7.24	72.4
+25.0	1965-ESP-WROOM-02D(2MB)CT-ND	WiFi 802.11b/g/n Transceiver Module 2.4GHz ~ 2.5GHz Integrated, Trace Surface Mount	3.0	75
+25.0	1965-ESP32-WROOM-32E(8MB)CT-ND	Bluetooth, WiFi 802.11b/g/n, Bluetooth v4.2 +EDR, Class 1, 2 and 3 Transceiver Module 2.4GHz ~ 2.5GHz Integrated, Trace Surface Mount	2.8	70
+	crystal:	-
+200.0	XC1109CT-ND	CER RESONATOR 20.00MHZ SMD	0.4275	85.5		China	8541.6
+100.0	644-1039-1-ND	CRYSTAL 20.000000 MHZ 8PF SMD	0.486	48.6		Singapore	8541.6
+	buttons and switches:	-
+50.0	401-2012-1-ND	SWITCH SLIDE SPDT 12V 100MA GW-	0.8374	41.87		China	853650.0
+50.0	CKN10721CT-ND	SWITCH SLIDE SPDT 300MA 6V	0.567	28.35
+50.0	SW262CT-ND	SWITCH TACT SMD W-GND 160GF	0.84	42		Japan	853650.0
+50.0	CKN12329-1-ND	TACT 6.0 X 3.5, 2.5 MM H, 180GF	0.178	8.9
+	magnets:	-
+100.0	469-1004-ND	MAGNET 1-4"DIA X 1	0.2925	29.25		China	850511.0
+100.0	469-1002-ND	MAGNET 1-2"DIA X 1	0.975	97.5		China	850511.0
+	IDC female 1 row plug:
+3.0	A9982-ND	T-HANDLE TOOL MTA-100	33.93	101.79
+50.0	A30814-ND	CONN RECEPT 2POS 28AWG MTA100	0.1798	8.99
+50.0	A19270-ND	CONN STRAIN RELIEF COVER 2POS	0.2636	13.18
+50.0	A30816-ND	CONN RECEPT 4POS 28AWG MTA100	0.2622	13.11
+50.0	A19272-ND	CONN STRAIN RELIEF COVER 4POS	0.3838	19.19
+50.0	A30818-ND	CONN RECEPT 6POS 28AWG MTA100	0.2726	13.63
+50.0	A19274-ND	CONN STRAIN RELIEF COVER 6POS	0.5676	28.38
+50.0	A30820-ND	CONN RECEPT 8POS 28AWG MTA100	0.3508	17.54
+50.0	A19276-ND	CONN STRAIN RELIEF COVER 8POS	0.531	26.55
+	IDC female 2 row plug:
+50.0	609-4958-ND	CONN SOCKET IDC 4POS DL SR 30AU	0.5468	27.34
+50.0	609-2841-ND	CONN SOCKET IDC 6POS DL SR 30AU	0.5741	28.705
+50.0	609-3568-ND	CONN SOCKET IDC 8POS DL SR 30AU	0.7472	37.36
+50.0	609-1739-ND	CONN SOCKET IDC 10POS DUAL 30AU	0.8976	44.88
+50.0	3M15519-ND	CONN RCPT 4POS IDC 30AWG GOLD	3.2928	164.64
+50.0	1175-1645-ND	CONN SOCKET 10POS IDC GOLD	0.897	44.85
+	male 1 row vertical header:
+10.0	6-146132-4-ND	CONN HEADER SMD 40POS 2.54MM	3.191	31.91
+	male 1 row horizontal header:
+10.0	S1143E-36-ND	SMT RT Angle Male Header 0.1" (36pos)	3.3	33
+	male 1 row through-hole header:
+20.0	S1011EC-40-ND	TH male header 0.1" (40pos)	0.65	13
+	male 2 row vertical header:
+50.0	609-5160-1-ND	4 Positions Header Connector 0.100" (2.54mm) Surface Mount	0.66	33
+50.0	609-5161-1-ND	6 Positions Header Connector 0.100" (2.54mm) Surface Mount	0.6014	30.07
+50.0	609-5162-1-ND	8 Positions Header Connector 0.100" (2.54mm) Surface Mount	0.67	33.5
+50.0	609-5163-1-ND	10 Positions Header Connector 0.100" (2.54mm) Surface Mount	0.887	44.35
+100.0	609-6529-ND	CONN HEADER SMD 10POS 1.27MM	0.5504	55.04
+100.0	S9012E-02-ND	CONN HEADER SMD 4POS 1.27MM	0.3333	33.33
+	female 1 row vertical header:
+50.0	S5594-ND	CONN HDR 2POS 0.1 TIN SMD	0.543	27.15
+50.0	S5595-ND	CONN HDR 3POS 0.1 TIN SMD	0.651	32.55
+50.0	S5596-ND	CONN HDR 4POS 0.1 TIN SMD	0.588	29.4
+50.0	S5597-ND	CONN HDR 5POS 0.1 TIN SMD	0.76	38
+	female 1 row horizontal header:
+100.0	2073-BG300-02-A-L-ACT-ND	2W, 2.54MM PTH SOCKET, SIL, SMT,	0.48	48
+50.0	2073-BG300-03-A-L-ACT-ND	3W, 2.54MM PTH SOCKET, SIL, SMT,	0.554	27.7
+50.0	2073-BG300-04-A-L-ACT-ND	4W, 2.54MM PTH SOCKET, SIL, SMT,	0.739	36.95
+50.0	2073-BG300-05-A-L-ACT-ND	5W, 2.54MM PTH SOCKET, SIL, SMT,	0.785	39.25
+100.0	2073-BG300-06-A-L-ACT-ND	6W, 2.54MM PTH SOCKET, SIL, SMT,	0.848	84.8
+	female 2 row vertical header:
+50.0	952-1771-ND	02+02 DIL SMT SKT	0.51	25.5
+50.0	S5674-ND	CONN FEMALE 8POS DL .1" TIN SMD	0.981	49.05
+	jacks / plugs:	-		0
+100.0	CP1-023PJCT-ND	CONN PWR JACK DC 0.65X2.75MM SMD-	0.8234	82.34		Hong Kong	853669.0
+100.0	CP-012-ND	CONN DC PWR PLUG 0.7X2.35MM-	0.7763	77.63		Taiwan	853669.0
+50.0	CP-002AHPJCT-ND	CONN-POWER JACK 2.1MM SMD	1.469	73.45		Hong Kong	853669.0
+100.0	CP-2501SP-ND	CONN PLUG STEREO 2.5MM W-COVER	0.828	82.8		Taiwan	853669.0
+100.0	CP1-2533SJCT-ND	CONN JACK STEREO 3PIN 2.5MM SMD-	0.8779	87.79		Hong Kong	853669.0
+50.0	CP-1453-ND	CONN RCA PLUG W-STRAIN REL BLK	1.41	70.5		China	853669.0
+50.0	CP-1459-1-ND	CONN RCA JACK METAL R/A BLK SMD	1.118	55.9		China	853669.0
+10.0	SC1323-ND	CONN JACK PHONO 2POS SHIELDED-	3.0	30		USA	853669.0
+50.0	ED1122-ND	CONN PIN SPRING-LOADED PCB	0.5754	28.77
+	ribbon cable:
+1.0	MC10M-50-ND	CBL RIBN 10COND 0.050 MULTI 50'	38.07	38.07		Taiwan	854449.0
+1.0	ME10G-50-ND	CBL RIBN 10COND 0.025 GRAY 50'	26.18	26.18
+	screw terminals:	-
+100.0	ED1514-ND	TERMINAL BLOCK 3.5MM 2POS PCB-	0.463	46.3		Germany	853669.0
+100.0	ED1515-ND	TERMINAL BLOCK 3.5MM 3POS PCB-	0.666	66.6		Germany	853669.0
+	test clips:	-
+5.0	923655-08-ND	8-PN GOLD SMD TEST CLIP-	15.65	78.25		USA	853690.0
+	antistatic bags:	-
+100.0	16-1032-ND	BAG ESD SHLD 3"X5" METAL-IN ZIP-	0.1025	10.25		USA	392329.0
+100.0	16-1034-ND	BAG ESD SHLD 5"X8" METAL-IN ZIP-	0.1941	19.41		USA	392329.0
+200.0	16-1036-ND	BAG ESD SHLD 8"X10" METAL-IN ZIP-	0.3296	65.92		USA	392329.0
+	antistatic packaging:
+1.0	12660-ND	FOAM HI DENSITY X-INK 1/4" 24X35	62.67	62.67		USA	5503.9
+	heat shrink tubing:	-
+5.0	A116B-4-ND	HEATSHRINK 1-16 IN X 4FT BLACK	0.76	3.8		USA	854690.0
+5.0	A018B-4-ND	HEATSHRINK 1-8 IN X 4FT BLACK	0.86	4.3		USA	854690.0
+5.0	A014B-4-ND	HEATSHRINK 1-4 IN X 4FT BLACK	1.32	6.6		USA	854690.0
+5.0	A038B-4-ND	HEATSHRINK 3-8 IN X 4FT BLACK	1.46	7.3		USA	854690.0
+5.0	A012B-4-ND	HEATSHRINK 1-2 IN X 4FT BLACK	1.66	8.3		USA	854690.0
+	soldering:	-
+10.0	EB1088-ND	QUICK BRAID GOLD .050" X 10'-	4.63	46.3		USA	741300.0
+3.0	243-1156-ND	SLDRNG IRON STND W/TIP CLNR	7.68	23.04		USA	851519.0
+10.0	ETU-ND	TIP REPLACEMENT SINGLE FLAT.015"-	5.12	51.2		Mexico	851590.0
+10.0	EB1005-ND	SOLDER SPONGE 2.6X2.6" SC 1PC	2.93	29.3		USA	0511.99.3600
+5.0	TS391SNL-ND	Lead Free No-Clean Solder Paste Sn96.5Ag3Cu0.5 (96.5/3/0.5) Syringe, 0.53 oz (15g), 5cc	16.95	84.75
+5.0	SMDSWLF.0204OZ-ND	Lead Free No-Clean, Water Soluble Wire Solder Sn96.5Ag3Cu0.5 (96.5/3/0.5) 24 AWG, 25 SWG Spool, 4 oz (113.40g)	21.97	109.85
+	tools:	-
+20.0	EROP7SA-ND	TWEEZER CURVED PRECISION TIP-	3.5	70		Pakistan	820320.0
+5.0	PA70057-ND	WIRE STRIPPER DATASHARK 30-20AWG-	10.91	54.55		Taiwan	820320.0
+5.0	MS54-ND	PLIER DIAGONAL CUTTING-	16.8	84		USA	820320.0
+5.0	L4GN-ND	PLIERS ELEC NEEDLE NOSE 4"	27.0	135		USA	820320.0
+10.0	243-1021-ND	MAGNIFIER EYE LOUPE 10X 1" LENS-	2.16	21.6		USA	901380.0
+4.0	201PV-ND	PANAVISE JR. UNIVERSAL VISE-	27.99	111.96		USA	820570.0
+2.0	XP600-ND	SCREWDRIVER PRECISION SET 6 PC	25.7	51.4		Germany	820540.0
+	battery connections:	-
+100.0	BS6I-MC-ND	9V BATTERY SNAP WITH 2PC MOLDED-	0.52	52		China	853669.0
+50.0	BH9V-W-ND	HOLDER BATTERY 9V WIRE LEADS-	1.265	63.25		China	853669.0
+100.0	55K-ND	CLIP BATTERY AAA-N CELL SMT	0.2815	28.15		USA	853669.0
+	multimeter:	-
+2.0	1286-1076-ND‎	DGTL MULTIMETER PRO DMM	32.99	65.98
+	USB:	-
+50.0	768-1135-1-ND	IC USB SERIAL BASIC UART 16SSOP	1.97	98.5
+3.0	768-1028-ND	CABLE USB TO TTL SERIAL CONV	20.0	60		China	847330.0
+3.0	768-1015-ND	CABLE USB - SERIAL TTL CONVERTER-	20.0	60		Indonesia	847330.0
+50.0	609-4613-1-ND	CONN USB MICRO B RECPT SMT R/A	0.318	15.9
+50.0	H2961CT-ND	CONN RECEPT MINI USB2.0 5POS	0.8856	44.28	Indonesia	8536.69.4040
+	jumper wires:
+5.0	1528-1154-ND	M/M Jumper Wires 6" (40pcs)	3.95	19.75		China	854449.0
+5.0	1528-1162-ND	M/F Jumper Wires 6" (40pcs)	3.95	19.75		China	854449.0
+5.0	1528-1379-ND	F/F Jumper Wires 6" (40pcs)	3.95	19.75		China	854449.0
+	memory card socket:
+25.0	114-00841-68-1-ND	CONN MICRO SD CARD PUSH-PULL R/A	1.2504	31.26
+	machine buildling:
+4.0	486-3979-ND	Power Entry IEC 320-C14 10A	14.0	56
+8.0	486-1226-ND	Power Entry Fuse 10A	0.43	3.44
+3.0	CN101B-100-ND	18AWG Stranded with Silicone Jacket, Black	44.27	132.81
+3.0	CN101R-100-ND	18AWG Stranded with Silicone Jacket, Red	44.27	132.81
+4.0	Q731-ND	Zip Ties ~ 6"	3.25	13
+					Digikey:
+					8963.375
+	Jameco
+	http://www.jameco.com
+	transducers:
+10.0	139492.0	SENSOR,ULTRASONIC,40KHZ,TRAN1,REC1,112db/67db,2000pf/VARIOUS 40TR12B-R	6.25	62.5		USA	8543.70.6000
+	actuators:
+50.0	2217781.0	12 Volt DC Motor - 7524 RPM	1.45	72.5		USA	850110.0
+10.0	232047.0	DC MOTOR , 12VDC , 8750MA	4.49	44.9		USA	850110.0
+25.0	256314.0	Vibrating Motor 3 Volt DC 75 mA	3.95	98.75
+10.0	2138812.0	MOTOR,STEP,7VDC/350Ma, 7.5 STEP ANGLE,680 g-cm	7.49	74.9		USA	850110.0
+10.0	253471.0	MOTOR,DC,GEAR,12V,50/1,120RPM, 1100G-CM,74MA	13.45	134.5		USA	850110.0
+10.0	2158531.0	12 Volt 1.8 Step Angle Bipolar Stepper Motor	4.95	49.5		USA	850110.0
+	conducting thread:
+2.0	2144489.0	Conductive Sewing Thread Size 92	31.95	63.9
+	test leads:
+5.0	11422.0	CABLE ASSEMBLY,RG174,BNC TO MICROHOOK/JAMECO BENCHPRO	5.75	28.75		USA	8544.42.9000
+5.0	11464.0	CABLE ASSEMBLY,RG174,BNC TO MINIHOOK/JAMECO BENCHPRO	5.75	28.75		USA	8536.69.8000
+2.0	2210239.0	16 AWG Alligator Clip Test Leads - 2 Sets of 5 Colors (10pk)	9.75	19.5		USA
+2.0	159899.0	Minigrabber to Stackable Banana Test Lead Set 20 AWG	14.95	29.9		USA
+2.0	77842.0	10 Pack Banana Test Leads 16 AWG 5 Color Sets 13 Inches	25.95	51.9		USA
+	coax adapters:
+10.0	11440.0	PLUG,BNC/BANANA/JAMECO VALUEPRO	4.29	42.9		USA	8536.69.8000
+	third hands:
+5.0	26690.0	TOOL,THIRD HAND/VARIOUS 3RD HAND	6.55	32.75	USA	8203.40.6000
+					Jameco:
+					835.9
+	Hobby King
+	http://www.hobbyking.com
+10.0	HK-5320	Ultra-Micro Digital Servo 1.7g/0.05sec/0.075kg	3.73	37.3		USA	850110.0
+10.0	HK15178	Analog Servo 10g/1.4kg/0.09s	2.35	23.5		USA	850110.0
+10.0	HKSCM9-5	Single Chip Digital Servo (5V) 10g/1.4kg/0.09s	3.28	32.8		USA	850110.0
+10.0	HK15138	Standard Analog Servo 38g/4.3kg/0.17s	3.12	31.2		USA	850110.0
+10.0	HKSCM16-6	Single Chip Digital Servo (6V) 16g/2.5kg/0.13s	3.41	34.1		USA	850110.0
+10.0	939MG	Metal Gear Servo 2.5kg/12.5g/0.14sec	5.51	55.1		USA	850110.0
+10.0	9843000004-0	Turnigy D1306-4000KV 11.5g Brushless Motor CCW	7.23	72.3
+5.0	9192000331-0	Propdrive V2 3536 1400kv Outrunner Motor	22.61	113.05		USA	850110.0
+5.0	9.351000023E9	YEP 60A 2-6s Electronic Speed Controller	26.0	130		USA	850110.0
+					Hobby King:
+					214
+	VPC INC
+	https://www.vpcinc.com/Category/Favorit-Through-Hole-Rivets-104.cfm
+2.0	700-028-2	copper PCB RIVETS 1.0mm (inner dia.) (1000 per pack)	61.5	123		USA
+2.0	700-025-3	copper PCB RIVETS 0.6mm (inner dia.) (1000 per pack)	61.5	123		USA
+					VPC INC:
+					246
+	McMaster-Carr
+	http://www.mcmaster.com/
+	measuring:
+10.0	2388A57	Stainless Steel Pocket Rule Semiflexible, Inch to 64Ths, Metric/mm,	2.54	25.4		USA	9017.20.80.60
+3.0	19175A47	Stanley Leverlock Tape Rule Inch/Metric, 26'/8M Blade Length, 1"	15.31	45.93		Thailand	9017.20.80.60
+3.0	2151A65	Compact Aluminum Level Standard 9" Length with Non-Magnetic Strip	8.51	25.53		USA	9031.49.8000
+1.0	1760T86	Compact Digital Bench Scale with Ss Platform 2000 Grams	398.74	398.74		China	8423.81.0040
+	storage:
+6.0	5073T12	Cardboard Bin Box Standard, 2" Width X 12" Depth	5.23	31.38		USA	4819.10.0040
+6.0	5073T29	Cardboard Bin Box Standard, 3" Width X 12" Depth	5.41	32.46		USA	4819.10.0040
+6.0	5073T11	Cardboard Bin Box Standard, 4" Width X 12" Depth	5.75	34.5		USA	4819.10.0040
+6.0	5073T14	Cardboard Bin Box Standard, 6" Width X 12" Depth	5.93	35.58		USA	4819.10.0040
+6.0	5073T15	Cardboard Bin Box Standard, 8" Width X 12" Depth	6.33	37.98		USA	4819.10.0040
+12.0	9619T61	Plastic Cabinet 16 Drawers, 10-9/16" W X 8-1/2" H	15.58	186.96		USA	9403.70.0000
+7.0	9619T71	Plastic Cabinet 24 Drawers, 20" W X 15-13/16" H	34.29	240.03		USA	9403.70.0000
+	cutting:
+4.0	41865A12	Scroll Saw Blade Regular Cut;.250" Width, .028" thk, 20	5.89	23.56		USA	8208.20.0000
+4.0	6917A23	Scroll Saw Blade Fast Cut Skip Tooth, .029" W,	5.0	20		USA	8208.20.0000
+4.0	41865A16	Scroll Saw Blade Fast Cut Skip Tooth, .100" W,	6.11	24.44		USA	8208.20.0000
+20.0	35545A71	Auto-Lock Breakaway-Blade Utility Knife Trimline w/Three 13-Point Blades	3.17	63.4		China	8211.93.0001
+	molding/casting:
+2.0	1865T35	Plastic Cup Polypropylene, 37288 oz, 2-3/8" Top OD X	7.87	15.74		USA	3924.10.0002
+1.0	77985T54	6" Length Wooden Paint Stirrer, Packs of 500	14.45	14.45		China	4421.90.6500
+2.0	52555T1	Nitrile Disposable Gloves Powder Free, 5 MIL Thick, 9-1/2" (medium)	14.45	28.9		China	4015.19.0002
+10.0	17805T81	Disposable Aluminum Weighing Dish Smooth Sides, 2-7/8" Diameter X	10.57	105.7		USA	7615.19.9000
+2.0	9060K53	Soft Tempered Aluminum Foil .001" Thick, 12" Width, 250'	30.6	61.2		USA	7607.11.3000
+	cable ties:
+5.0	7134K21	Reusable Nylon Cable Tie Top Tab, 6" L, 1-1/2"	6.65	33.25		USA	3926.90.9980
+5.0	7134K42	Reusable Cable Tie Top Tab, 15-5/16" L, 4"	6.92	34.6		USA	3926.90.9980
+	hand tools:
+10.0	5820A17	6 Piece Fold-Up Screwdriver Set	7.3	73		USA	8205.40.0000
+2.0	8551A31	10-Piece Slotted and Phillips Set	51.35	102.7		USA	8205.40.0000
+5.0	54405A55	High-Visibility Orange Fold-Up Hex Key Set 9 Pcs, Standard	5.23	26.15		USA	8204.11.0060
+5.0	54405A56	High-Visibility Orange Fold-Up Hex Key Set 9 Pcs, Standard	6.71	33.55		USA	8204.11.0060
+5.0	56115A66	High-Visibility Orange Fold-Up Hex Key Set 9 Pcs, Metric	8.01	40.05		USA	8204.11.0060
+5.0	56115A65	High-Visibility Orange Fold-Up Hex Key Set 9 Pcs, Metric	12.92	64.6		USA	8204.11.0060
+2.0	7813A13	Ball-End High-Visibility L-Key Sets- 9 length	15.99	31.98		USA	8204.11.0060
+2.0	7813A11	Ball-End High-Visibility L-Key Sets- 12 length	15.41	30.82		USA	8204.11.0060
+1.0	5813A21	High-Visibility Premium Combination Wrench, (11 Piece ST) Red, 3/8" - 1" Sizes, Roll-Up Pouch	174.96	174.96			8204.11.00
+3.0	8174A42	12-Piece Economy Needle-File Set 5-1/2" Long, Cut No.2	18.0	54		China	8203.10.0000
+2.0	5874A7	13" Forged Steel Head Hammer with Hickory Handle	8.95	17.9			8205.20.3000
+1.0	5878A8	White Rubber Hammer, Hardwood Handle, 4 lb. Overall Weight, 3-1/8" Face Diameter	38.9	38.9			8205.20.3000
+	composites:
+50.0	http://www.mcmaster.com/#5233k65/=ud4csa	PVC Tubing /// 5233K65	$.90per ft	45.0			3917.32.00.10
+1.0	http://www.mcmaster.com/#91465k92/=ud4coc	Brass Push on hose Fitting 5 pack /// 91465K92	8.56	8.56
+	hex keys/set screws
+10.0	6958A21	Hex L-Key 1.5 mm Size, 3-1/16" Overall Length	0.23	2.3		USA	8204.11.0060
+10.0	57185A21	HT-Torque Ball-End L-Key, 2 mm Size	0.79	7.9
+2.0	92605A097	Metric 18-8 SS Flat Point Socket Set Screw M3, 25x	2.73	5.46		Taiwan	8204.11.0060
+1.0	92605A042	Nonmarring Flat Point Set Screw, 18-8 Stainless Steel, M2 Size, 3mm Length, 0.4mm Pitch, packs of 50	11.71	11.71
+	stock offset
+3.0	8586K81	ABS, 1" Thick, 6" x 6"	17.13	51.39			3920.30.0
+	cleaning:
+1.0	7074T62	Swab Cotton-Low Lint Tip,.141" Diam X .44" L Tip,	2.26	2.26		USA	5601.21.0000
+10.0	8619k851	Multipurpose Brush with Plastic Handle, for Use with Acids and Alkalies, 6-3/4"	1.61	16.1
+10.0	7035T4	Multipurpose Brush with Plastic Handle, for Use with Acids and Alkalies, 7" Oal	2.01	20.1
+10.0	7035T5	Multipurpose Brush with Plastic Handle, for Use with Acids and Alkalies, 7-1/4" Oal	2.01	20.1
+10.0	7348T14	Narrow-Width Horsehair Bristle Dust Brush, 8" Brush Length, 2" L Bristle, 14" Overall Length	7.32	73.2
+5.0	54845T42 (cannot be purchased for non-US)	First-Aid Supplies Isopropyl Alcohol 0.7 USP, 16 Ounces	2.39	11.95		USA	2905.12.0050
+	magnet wire:
+2.0	7588K71	Magnet Wire 30 AWG, Copper, 3000' Length Spool	27.96	55.92		USA	7408.19.00.00
+	shape memory wire:
+1.0	8320K11	Shape-Memory Nitinol Wire .004" Diameter, 30' Coil	37.26	37.26		USA	7505.22.0000
+	garolite:
+10.0	8525K411	Easy-to-Machine Garolite Sheet Electrical-Insulating, 1/32" Thick, 12" Wide x 12" Long	3.53	35.3		USA	3921.90.4010
+10.0	8525K111	Easy-to-Machine Garolite Sheet Electrical-Insulating, 1/16" Thick, 12" Wide x 12" Long	4.32	43.2
+5.0	8525K112	Easy-to-Machine Garolite Sheet Electrical-Insulating, 1/8" Thick, 12" Wide x 12" Long	7.3	36.5
+5.0	8525K113	Easy-to-Machine Garolite Sheet Electrical-Insulating, 3/16" Thick, 12" Wide x 12" Long	10.14	50.7
+5.0	8525K114	Easy-to-Machine Garolite Sheet Electrical-Insulating, 1/4" Thick, 12" Wide x 12" Long	12.86	64.3
+	non-skid feet:
+1.0	6968T61	Textured-Surface Antislip Runner Mat Rubber, 36" W X 48"	23.58	23.58		USA	4016.91.0000
+	shopbot clamps:	shopbot fixturing clamps;
+8.0	5039A52	Quick-Grip Bar Clamp 12" Maximum Opening, 150 lb Holding	19.3	154.4		China	8205.70.00.90
+	shopbot dust removal:
+50.0	56355K33	Economical Clear Duct Hose 4" ID Quantity specifies length in feet	3.04	152			3917.39.0002
+3.0	5518K13	Duct Hose Connector for 4" Duct Hose	16.38	49.14			7616.99.5050
+1.0	5076K25	Worm Drive Hose Clamp for 4" Duct Hose (10 pk)	14.19	14.19			7307.29.0000
+	fire extinguisher: Non-US source locally
+1.0	6430T16	Class ABC Dry Chemical Fire Extinguisher 3-A:40-B:C UL Rating,	52.08	52.08			8424.10.00.00
+	safety:
+10.0	52755T9	Panoramic Safety Glasses W/Vented Side Shield Clear Lens, Clear	4.81	48.1		USA	9004.90.0000
+2.0	54725T34	Disposable Foam Ear Plug (Corded) (100 pk)	29.05	58.1		USA	4016.99.6000
+3.0	54375T11	Three-Position Hearing Protection Earmuff	7.8	23.4		USA	3926.2
+4.0	9832T62	Nitrile Palm-Coated Cotton Work Glove	4.5	18			6116.10.0000
+2.0	9738T81	Disposable Polyethylene Apron Smooth, 28" Wide X 46" Long, 1.50 Mils Thick, White	9.66	19.32			6211.33.0000
+2.0	5450T42	Disposable Respirator Mask N95 Filter, Aluminum Nose, Inner Foam Seal	20.95	41.9			39.26
+	drill bits:
+1.0	2788A31	General Purpose HSS Jobbers' Drill Set Black Oxide, 50 Pcs, 1 - 5.9mm X 0.1mm, 118 Deg Point	96.15	96.15		Brazil	8207.50.4030
+	metal casting
+2.0	3226K51	High-Temperature Melting Pots	24.0	48			6914.90.0000
+3.0	56025T2	Nitrile-Coated Cotton Heat-Protection Glove 400	13.68	41.04			6116.10.0000
+2.0	5499A12	Tongs	18.86	37.72			8203.20.6060
+	tape			0
+3.0	6802K22	Military Grade Pipe Thread Sealant Tape Premium, 43'L X 1/4" W,.0032" Thk, 1.2 G/CC Gravity	3.11	9.33			3920.10.0000
+3.0	7612A25	Duct Tape Conformable, 1/2" Width X 60 Yards Length	9.34	28.02		Canada	5906.10.0000
+3.0	7648A711	Tape Made with Kapton® Polyimide High Temperature, 1/4" W, 5 Yards, .0025" Thk	4.34	13.02			3919.10.2040
+	machine oil for Shopbot setup:
+1.0	1244K14	10W Machine Oil (4 oz.)	3.33	3.33
+	pressure pot (bubble removal for casting)
+1.0	9590T11	Pressure Tank for Air-Powered Paint Sprayer, Zinc-Plated Steel, 2.5 Gallon	144.58	144.58
+1.0	9590T15	Plastic Liners for 2.5 Gallon Stainless Steel Pressure Tank for Air-Powered Paint Sprayer	16.65	16.65
+1.0	9590T23	Replacement Cover Gasket for Zinc-Plated Steel Pressure Tank for Air-Powered Paint Sprayer	7.4	7.4
+1.0	4464K563	302 Stainless Steel, 3/8 Pipe Size, Hex-Socket Plug, 150 PSI	1.87	1.87
+1.0	4628K81	Safety Air-Exhaust Brass Ball Valve	13.28	13.28
+1.0	6534K19	Industrial-Shape Hose Coupling	1.82	1.82
+1.0	5485K21	Medium Pressure Brass Hex Nipple	1.4	1.4
+	laser ventilation
+1.0	5400K3	Bend-and-Stay Very Flexible Metal Duct Hose for Fumes, 5 foot section, for laser ventilation.	44.6	44.6
+	PCB rivets
+2.0	3498A11	Center-Marking Punch with Round-Knurled Handle	3.48	6.96
+2.0	3415A13	Pin-Loosening Punches	5.43	10.86
+					McMaster:
+					3987.79
+	RotoMetals
+	http://www.rotometals.com/
+	metal casting
+10.0	LOWMELTINGPOINT281ALLOY	Roto281F Low Melt Fusible Bismuth Based Alloy Ingot	19.99	199.9
+					RotoMetals:
+					199.9
+	Uline
+	http://www.uline.com/
+	lasercutter cardboard:
+100.0	S-12647	30 x 40" 275# Corrugated Pads	1.5	150		USA	48.02
+					Uline:
+	MachinableWax.com				150
+	http://www.machinablewax.com
+	machinable wax
+10.0	18-0150307	Machinable wax blue 1.5" x 3" x 7"	8.95	89.5		USA	3407.00.4000
+5.0	18-150612	Machinable wax blue 1.5" x 6" x 12"	24.95	124.75		USA	3407.00.4000
+5.0	18-030606	Machinable wax blue 3" x 6" x 6"	25.95	129.75		USA	3407.00.4000
+					MachinableWax.com
+					254.5
+	Acrylic
+	http://www.jfreeman.com/
+	Acrylic for laser cutting. You should be able to source this from just
+	about any country. We order locally from J Freeman, Brand name ZYRO.
+	For non fluorescent edge, the customer should specify "GP or CAST" material. All 4' x 8' sheets cut to 12' x 24"
+	Color isn't important, we just order a variety, so if a
+	certain color is out of stock, improvise as long as you
+	stick with GP/Cast.
+	J. Freeman uses Plexiglas Brand, for color codes visit http://www.plexiglas.com/pdf_catalog/20.pdf
+1.0	#2050	Blue 1/4" thickness 6mm #2050 cast material	224.96	224.96		USA	3920.51.1000
+1.0	#2108	Green 1/4" thickness 6mm#2108 cast material	224.96	224.96		USA	3920.51.1000
+1.0		Clear 1/4" thickness 6mmcast material	121.6	121.6		USA	3920.51.1000
+1.0	#7328	White 1/8" thickness 3mm#7328 cast material	103.68	103.68		USA	3920.51.1000
+1.0	# 2037	Yellow 1/8" thickness 3mm # 2037 Cast Material	103.68	103.68		USA	3920.51.1000
+1.0	#2025	Black 1/8" thickness 3mm #2025 Cast Material	103.68	103.68		USA	3920.51.1000
+1.0	#2283	Red 1/8" thickness 3mm #2283 Cast Material	103.68	103.68		USA	3920.51.1000
+1.0	#9093	Flourescent Green edge 1/4"	224.96	224.96		USA	3920.51.1000
+1.0	#9095	Flourescent Red edge 1/4"	224.96	224.96		USA	3920.51.1000
+1.0	#2119	Orange 1/4" thickness 6mm#2119 cast material	224.96	224.96	Acrylic:
+				1661.12
+	Tower Hobbies
+	https://www3.towerhobbies.com
+	Wood for Lasercutting
+1.0	L5AS7803	Midwest Birch Plywood Sheet 1/8 x 12 x 24" (6x3)	369.51	369.51	Wood:	USA	44.12
+					369.51
+	US Gypsum
+	http://plaster.com/
+	casting
+10.0	Hydrostone Super X - 1 Gallon Pail	12.75	127.5		USA	2520.10.0000
+10.0	Drystone - 1 Gallon Pail	13.0	130	Plaster:	USA	2520.10.0000
+					257.5
+	Smooth-On (or Reynolds Adv. Mtls.)
+	http://www.smooth-on.com/
+	molding
+10.0	OOMOO 25	OOMOO 25 Pint	27.25	272.5		USA	3910.00.0000
+5.0	Smooth-Cast 305	Smooth-Cast 305 Pint	27.78	138.9		USA	3909.50.1000
+5.0	Smooth-Cast 326 (Cannot be purchased for overseas)	Smooth-Cast 326 Pint	25.96	129.8		USA	3909.50.1000
+2.0	Universal Mold Release - Aerosol Can (Cannot be purchased for overseas)	Universal Mold Release - Aerosol Can	13.28	26.56
+1.0	SO-Strong® 9-Pack Color Sampler	SO-Strong® 9-Pack Color Sampler	31.84	31.84
+2.0	Ease Release 205 - Pint Unit- (Cannot be purchased for overseas	Ease Release 205 - Pint Unit	13.2	26.4
+5.0	SORTA Clear® 37 - Trial Size	Translucent Platinum Silicone Rubber Compound.	37.15	185.75		USA	3910.00.0000
+					Smooth-On:
+					811.75
+	Blick Art Materials
+	http://www.dickblick.com/
+	molding:
+2.0	00682-1001	BLICK STUDIO GESSO/GALLON 2 COAT	25.5	51		USA	9503.00.0000
+2.0	06066-1489	FOAM BRUSH SET/48SET CLSPK WD HND	19.09	38.18		USA	9603.40
+2.0	33504-1905	FLEXWAX 5 lb block	51.14	102.28		USA	3407.00.4000
+	silkscreen:
+1.0	44911-0100	TITE-STRETCH CORD/100 FT	7.99	7.99		USA	5607.90
+1.0	43101-1005	CORD SETTER/5X1IN	19.95	19.95		USA	8306.29
+4.0	43215-2007	ACRYLIC SCRN FBR INK/BLK QUART	22.39	89.56		USA	3215.11.0060
+2.0	43215-5517	ACRYLIC SCRN FBR INK/PROCESS CYAN QUART	22.39	44.78		USA	3215.19.0060
+4.0	43215-1007	ACRYLIC SCRN FBR INK/WHT QUART	22.39	89.56		USA	3215.19.0060
+2.0	43215-4407	ACRYLIC SCRN FBR INK/PROCESS YELLOW QUART	22.39	44.78		USA	3215.19.0060
+2.0	43215-3007	ACRYLIC SCRN FBR INK/MAGENTA QUART	22.39	44.78		USA	3215.19.0060
+3.0	43405-1109	MONOFIL POLYST FABRC/WHT NO 110	12.79	38.37		USA	7019.52
+2.0	43429-1012	SCRNPT 110 MONO FRAM/8X10X1 WHT CORDED,	17.49	34.98		USA	5911.20.20.00
+2.0	43429-1004	SCRNPT 110 MONO FRAM/10X14X1 WHT CORDED	19.92	39.84		USA	5911.20.20.00
+2.0	37204-1006	Squeegee, Standard 6"	7.17	14.34		USA	9603.90
+2.0	37204-1010	Squeegee, Standard 10"	12.99	25.98	Blick:	USA	9603.90
+	shirts available from http://www.cheapestees.com/	T-Shirt export codes: White-6109100004, Color-6109100013			686.37
+	Budnick Converting
+	http://www.budnickconverting.com Prices as of 7/15/08 and reflect
+	bulk rates only. If you need to order contact lass at cba dot mit dot
+	edu.
+	vinylcutter
+1.0	Permacel # 595B	Permacel # 595B transfer adhesive 6"x60 yds. @	53.75	53.75		USA	3506.10.00.00
+1.0	3M #214	3M #214 masking tape 6"x60 yds @	211.22	211.22		USA	4811.41.2100
+1.0	3M #1	3M #1 epoxy film on liner 6"x100 yds @	220.87	220.87		USA	3919.10.2020
+1.0	3M #1126	3M #1126 copper tape with conductive adhesive 6"x36 yds @	246.04	246.04		USA	7410.11.0000
+		coming: carpet tape			Budnick:
+		coming: sandblast stencil, 3M scotch brand "buttercut"			731.88
+	Beacon Graphics
+	http://beacongraphics.com
+	Avery vinyl or similar
+	note this is "Sign" vinyl, 4 years durability, opaque, A4 series....
+	https://www.beacongraphics.com/supplies/avery/a4-series-opaque.html
+1.0	A4108-O-F	A4 BRIGHT YELLOW 1550	56.79	56.79		USA	3919.90.5060
+1.0	A4375-O-F	A4 MERLOT 1550	56.25	56.25		USA	3919.90.5060
+1.0	A4555-O-F	A4 MEDIUM BLUE 1550	56.25	56.25		USA	3919.90.5060
+1.0	A4090-O-M	A4 BLACK 2450	81.9	81.9		USA	3919.90.5060
+1.0	A4005-O-M	A4 TRUE WHITE 2450	81.9	81.9		USA	3919.90.5060
+1.0	AT75-24	R-TAPE CLEAR CHOICE 24X100 YDS	90.4	90.4		USA	3919.90.5060
+					Beacon :
+	Global Laminates			423.49
+	http://www.globallaminates.com/
+	machineable PCB stock
+	Prices as of 7/15/08 and reflect
+	bulk rates only. If you need to order contact: info@fabfoundation.org, Ryan.Walsh@cba.mit.edu or order from Inventibles:
+	https://www.inventables.com/categories/materials/circuit-board-blanks
+	FR1 .062 1/0 40"x48"
+75.0	6"x8" Single	Single side circuit board stock	1.4	105		USA	4811.90.5050
+25.0	6"x8" Double	Double side circuit board stock	2.5	62.5		USA	4811.90.5050
+					GLOBAL:
+	Composites				167.5
+	Entropy Resins	https://entropyresins.com/
+3.0	https://entropyresins.com/product/super-sap-100-1000/	Super Sap ONE Epoxy and ONF Hardener, 3 gal, Complete Starter Kit (Pumps, cups, sticks, gloves) (Cannot be purchased for overseas)	254.95	764.85
+3.0	https://entropyresins.com/product/super-sap-clr-clear-epoxy-resin/	Super Sap CLR Epoxy and CLF (FAST) Hardener, 3 gal, Complete Starter Kit (Pumps, cups, sticks, gloves) (Cannot be purchased for overseas)	257.0	771
+	Fabrics-store.com	http://www.fabrics-store.com
+10.0	http://www.fabrics-store.com/first.php?goto=big_fabric&menu=f&menu=f&fabric_id=740	IL020, 100% Linen, 57 inch, per yard	11.49	114.9
+	Home Depot	http://www.homedepot.com
+10.0	**http://www.homedepot.com/p/Owens-Corning-FOAMULAR-250-2-in-x-48-in-x-8-ft-R-10-Scored-Squared-Edge-Insulation-Sheathing-52DD/202085962	FOAMULAR 250 2 in. x 48 in. x 8 ft. R-10 Scored Squared Edge Insulation Sheathing LOCAL SOURCING PLEASE	34.94	349.4
+	Fiberglast
+10.0	http://www.fibreglast.com/product/low-temperature-release-film-1580/Vacuum_Bagging_Films_Peel_Ply_Tapes	Low Temperature Release Film, unperforated (yds)	2.95	29.5
+	VXB Bearings
+12.0	https://www.vxb.com/624ZZ-Shielded-4x13x5-Miniature-Bearing-Pack-of-10-p/kit843.htm	624ZZ Bearings, 10 Pack	12.77	153.24
+12.0	https://www.vxb.com/608ZZ-Shielded-8x22x7-Miniature-Bearing-Pack-of-10-p/608zz10.htm	608ZZ Bearings, 10 Pack	5.55	66.6
+10.0	https://www.vxb.com/6806-2RS-Bearing-Deep-Groove-6806-2RS-p/6806-2rsbearing.htm	6808-2RS Bearing	12.95	129.5
+		VXB:
+					349.34
+	Misumi
+5.0	HFS5-2020-2000	Brackets - 5 Series, Reversal Brackets with Tab (MISUMI)	13.2	66
+2.0	HFS5-2060-2000	20x20 Aluminum Extrusion - 5 Series, Base 20 (MISUMI)	28.4	56.8
+50.0	HBLFSN5-SET	20x60, 20x80 Aluminum Extrusion - 5 Series, Base 20 (MISUMI)	1.74	87
+					Misumi:
+					209.8
+	Rock West Composites
+10.0	13055-D-GROUP	DRY WOVEN FABRIC - FLAX FIBER - 2X2 TWILL - 500 TEX / 4500 DENIER / 367 GSM	38.39	383.9
+				total:	2972.69
+	Staples
+	http://www.staples.com
+	stock fixturing:
+25.0	504829.0	Model 137 Scotch Double Sided Permanent Tape with Dispenser, 1/2" x 450"	3.49	87.25		USA	3919.10
+2.0	462104.0	Polyethylene Double Sided Foam Tape, 1" x 36 yds., 2/Pack	57.99	115.98
+	molding and casting:
+5.0	617688.0	Model RK5 Translucent Plastic Cold Cups, 5-oz, 100/Pack	2.99	14.95		USA	3924.10.0002
+5.0	563562.0	TP10 Solo Plastic Party Cups, 10-oz.	6.79	33.95		USA	3924.10.0002
+5.0	783575.0	Model TP16 Solo Plastic Party Cups, 16-oz. Clear	5.79	28.95		USA	3924.10.0002
+1.0	112743.0	Medline Talc Baby Powders, 4 oz, 48/Pack	34.99	34.99
+	cleaning supplies:
+18.0	538868.0	Model 5320 Kimberly-Clark Utility Wipes, 9" x 10 1/2", 125/Pack	3.79	68.22		USA	4823.70
+10.0	807727.0	Sustainable Earth All-Purpose Cleaner, 32 oz. Spray	3.99	39.9			2207.20
+3.0	F11601M	O'Dell Angled Broom	9.99	29.97		USA	9603.90.0000
+3.0	721698.0	Plastic Dust Pan	5.99	17.97		USA	3924.90
+	office supplies:
+3.0	487547.0	uni-ball Vision Elite Rollerball Pens, Micro Point, Blue/Black, Dozen	28.59	85.77			9608.10.0000
+5.0	229690.0	13023/13403 Acme 8" Economy Shears, Bent-Handle, 3/Pack	7.99	39.95		USA	8213.00.0000
+1.0	818674.0	X-Acto® 12" Heavy-Duty Plastic Paper Trimmer, 10 Sheet Capacity, Black	49.29	49.29
+5.0	514742.0	Model 11454-CC Staples Mechanical Pencils .7mm, Black Barrel w/ Blue Grip, Dozen	2.98	14.9		USA	9608.40
+5.0	399782.0	Model L50BP3HB-K6 Pentel Super Hi-Polymer Lead Refills, 0.7mm, HB, 36 Leads	6.04	30.2		USA	9609.20
+5.0	264291.0	Model ZE21BP3-K6 Pentel Clic Eraser with Grip, 3/Pack	3.89	19.45		USA	4016.92
+3.0	163451.0	Model 11299 Staples Glue-Top Scratch Pads, 5" x 8", White, 12/Pack	17.29	51.87		USA	4820.90.0000
+5.0	609009.0	Model 4184/Scotch Transparent Tape with Refillable Dispenser	13.29	66.45		USA	3919.10
+5.0	452605.0	Model 07364/Duck HP260 Crystal-Clear Packaging Tape w/ Dispenser, Clear, 1.89" x 60 yds	8.49	42.45		USA	3919.10
+5.0	468389.0	Staples® Acrylic Utility Duct Tape, Standard Grade, Silver, 2" x 60 yds, 1 Roll	8.99	44.95
+5.0	572355.0	3M #214 masking tape 2"x60 yds	4.99	24.95
+	batteries:
+1.0	752759.0	Duracell 9-Volt Alkaline Batteries, 72/Pack	287.99	287.99		USA	8506.80.00.00
+1.0	751595.0	Duracell AA Alkaline Batteries, 144/Pack	114.99	114.99		USA	8506.80.00.00
+1.0	751596.0	Duracell AAA Alkaline Batteries, 144/Pack	129.99	129.99		USA	8506.80.00.00
+	3d scanning:
+1.0	IM13P6648	3D Systems 350470 Sense 2 Black Handheld 3D Scanner	399.0	399			8471.60
+	stock:
+5.0	518307.0	Pacon® 37654 Spotlight Corrugated Presentation Display Board	30.99	154.95
+					Staples:
+					2029.28
+	** Reference Books** (also available for Kindle-E Reader downloads)
+	Purchase through Amazon.com (note: prices as of 11/19/2019)
+1.0	0521570956	The Nature of Mathematical Modeling, Gershenfeld	49.6				4901.99.0050
+1.0	0521580447	The Physics of Information Technology, Gershenfeld	49.45				4901.99.0050
+1.0	0465027466	Fab: The Coming Revolution on Your Desktop--from Personal Computers to Personal Fabrication, Gershenfeld	20.35				4901.99.0050
+1.0	0500513759	Manufacturing Processes for Design Professionals THAMES & HUDSON Edition	64.88				4901.99.0050
+1.0	0831130911	Machinery's Handbook, Toolbox Edition 30th Edition	79.56				4901.99.0050
+1.0	0073398209	Shigley's Mechanical Engineering Design (McGraw-Hill Series in Mechanical Engineering)	118.26				4901.99.0050
+1.0	0521809266	The Art of Electronics, Paul Horowitz, Winfield Hill	49.99				4901.99.0050
+1.0	1259587541	Practical Electronics for Inventors, Paul Scherz	20.75				4901.99.0050
+1.0	1449355730	Learning Python,5th Edition, Mark Lutz, David Ascher	31.99				4901.99.0050
+0.0	1491951907	Creative Coding and Data Visualization with p5.js: Drawing on the Web with JavaScript	33.47				4901.99.0050
+1.0	0131103628	The C Programming Language, Brian Kernighan, Dennis Ritchie	48.28				4901.99.0050
+1.0	0465093477	Designing Reality: How to Survive and Thrive in the Third Digital Revolution	12.96				4901.99.0050
+1.0	https://www.abebooks.com/Last-Whole-Earth-Catalog-Access-Tools/30426647041/bd?cm_mmc=ggl-_-US_Shopp_Trade-_-used-_-naa&gclid=EAIaIQobChMI4vKYx66L5gIVhIXICh3jqwcLEAQYASABEgK4SfD_BwE	The Last Whole Earth Catalogue: Access to Tools (limited supply)	68.42				4901.99.0050
+					Books:
+					647.96
+	Estimated Fab Lab total cost before shipping is between $100,000 and $125,000 depending on what brands and models you choose. See top of page for most common options and total cost.
+## sheet: Vendors shipping
+Vendors:
+Epilog Laser
+ShopBot
+MSC
+Roland
+Carbide Depot
+Ultimaker
+VMI Sales
+Amazon
+Test Equipment Depot
+Digi-Key
+Mouser
+Jameco
+Rotometals
+Circuit Specialists
+McMaster-Carr
+JFreeman
+US Gypsum
+Reynolds
+Blick Art Materials
+Budnick Converting
+Beacon Graphics
+Global Laminates
+Staples
+WonPro
+Dell
+Plaster.com
+Staples
+Hobby King
+Tower Hobbies
+Uline
+Machinable Wax
+Northern Tool
+Home Depot
+## sheet: Electronics labels
+NOTE - This list doesn't include the whole Digikey order, only parts that need labels. I've tried including manufacturer part numbers for some parts so that people can Google them to get the datasheet.	I'm just figuring out how to make a file to print on the label maker
+		Digi-Key part name	Digi-Key part description	LINE 1	LINE 2
+resistors:	1000.0	311-0.0ERCT-ND	RES 0.0 OHM 1-4W 5% 1206 SMD-	RES 0.0 OHM	1-4W 5% 1206
+	250.0	311-0.1ANCT-ND	RES .10 OHM 1-4W 1% 1206 SMD	RES 0.1 OHM	1-4W 1% 1206
+	50.0	P.10AVCT-ND	RES SMD 0.1 OHM 5% 1W 1206	RES 0.1 OHM	1W 5% 1206
+	100.0	CSRN2010FKR250CT-ND	RES .25OHM 1W 1% 2010 SMD	RES 0.25 OHM	1W 1% 1206
+	1000.0	311-1.00FRCT-ND	RES 1.00 OHM 1-4W 1% 1206 SMD-	RES 1.0 OHM	1-4W 1% 1206
+	1000.0	311-4.99FRCT-ND	RES 4.99 OHM 1-4W 1% 1206 SMD	RES 4.99 OHM	1-4W 1% 1206
+	1000.0	311-10.0FRCT-ND	RES 10.0 OHM 1-4W 1% 1206 SMD	RES 10.0 OHM	1-4W 1% 1206
+	1000.0	311-49.9FRCT-ND	RES 49.9 OHM 1-4W 1% 1206 SMD-	RES 49.9 OHM	1-4W 1% 1206
+	1000.0	311-100FRCT-ND	RES 100 OHM 1-4W 1% 1206 SMD	RES 100 OHM	1-4W 1% 1206
+	1000.0	311-499FRCT-ND	RES 499 OHM 1-4W 1% 1206 SMD-	RES 499 OHM	1-4W 1% 1206
+	1000.0	311-1.00KFRCT-ND	RES 1.00K OHM 1-4W 1% 1206 SMD-	RES 1.0K OHM	1-4W 1% 1206
+	1000.0	311-4.99KFRCT-ND	RES 4.99K OHM 1-4W 1% 1206 SMD	RES 4.99K OHM	1-4W 1% 1206
+	1000.0	311-10.0KFRCT-ND	RES 10.0K OHM 1-4W 1% 1206 SMD	RES 10.0K OHM	1-4W 1% 1206
+	1000.0	311-49.9KFRCT-ND	RES 49.9K OHM 1-4W 1% 1206 SMD	RES 49.9K OHM	1-4W 1% 1206
+	1000.0	311-100KFRCT-ND	RES 100K OHM 1-4W 1% 1206 SMD	RES 100K OHM	1-4W 1% 1206
+	1000.0	311-499KFRCT-ND	RES 499K OHM 1-4W 1% 1206 SMD	RES 499K OHM	1-4W 1% 1206
+	1000.0	311-1.00MFRCT-ND	RES 1.00M OHM 1-4W 1% 1206 SMD-	RES 1.0M OHM	1-4W 1% 1206
+	1000.0	311-4.99MFRCT-ND	RES 4.99M OHM 1-4W 1% 1206 SMD-	RES 49.9M OHM	1-4W 1% 1206
+	1000.0	311-10.0MFRCT-ND	RES 10.0M OHM 1-4W 1% 1206 SMD-	RES 10.0M OHM	1-4W 1% 1206
+potentiometer:	50.0	987-1014-1-ND	TRIMMER 10K OHM 0.25W SMD	TRIM POT 10K OHM	0.25W
+capacitors:	500.0	311-1212-1-ND	CAP CERAMIC 1PF 50V NP0 1206-$0.04200-	CAP 1PF	50V NP0 1206
+	500.0	311-1150-1-ND	CAP CERAMIC 10PF 50V NP0 1206-$0.03612-	CAP 10PF	50V NP0 1206
+	500.0	311-1161-1-ND	CAP CERAMIC 100PF 50V NP0 1206-$0.04200-	CAP 100PF	50V NP0 1206
+	500.0	311-1144-1-ND	CAP 1000PF 1KV CERAMIC X7R 1206-$0.15300-	CAP 1000PF	1KV X7R 1206
+	500.0	311-1174-1-ND	CAP 10000PF 50V CERAMIC X7R 1206 $0.03360-	CAP 10000PF	50V X7R 1206
+	500.0	399-4674-1-ND	CAP CERAMIC .1UF 250V X7R 1206-	CAP 0.1UF	250V X7R 1206
+	500.0	445-1423-1-ND	CAP CER 1UF 50V X7R 10% 1206-	CAP 1UF	50V X7R 10% 1206
+	100.0	587-1352-1-ND	CAP CER 10UF 35V Y5V 1206-	CAP 10UF	35V Y5V 1206
+	25.0	283-2810-ND	CAP SUPER 1F 5.5V RADIAL	CAP SUPER 1F	5.5V RADIAL
+chokes:	25.0	PCD2144CT-ND	CHOKE COIL 1.2UH 6500MA SMD-	CHOKE COIL 1.2UH	6500MA
+	25.0	PCD2152CT-ND	CHOKE COIL 10UH 3900MA SMD-	CHOKE COIL 10UH	3900MA
+	25.0	PCD2164CT-ND	CHOKE COIL 100UH 1200MA SMD-	CHOKE COIL 100UH	1200MA
+	25.0	PCD2176CT-ND	CHOKE COIL 1000UH 410MA SMD-	CHOKE COIL 1000UH	410MA
+diodes:	250.0	497-5559-1-ND	DIODE SCHOTTKY 100V SGL SOD-123-	DIODE SCHOTTKY	100V 150mA SOD-123
+	250.0	641-1331-1-ND	DIODE SCHOTTKY 1A 100V MINI-SMA-	DIODE SCHOTTKY	100V 1A SOD-123
+	500.0	BZT52C3V3-FDICT-ND	DIODE ZENER 500MW 3.3V SOD123-	DIODE ZENER	500MW 3.3V SOD-123
+	500.0	BZT52C4V7-13-FDICT-ND	DIODE ZENER 4.7V 500MW SOD-123-	DIODE ZENER	500MW 4.7V SOD-123
+transistors:	250.0	NDS355ANCT-ND	MOSFET N-CH 30V 1.7A SSOT3	MOSFET P-CH	30V 1.7A SSOT3
+	250.0	NDS356APCT-ND	MOSFET P-CH -30V 1.1A 3-SSOT-	MOSFET P-CH	30V 1.1A SSOT3
+	50.0	RFD16N05LSM9ACT-ND	MOSFET N-CH 50V 16A TO-252AA-	MOSFET N-CH	50V 16A TO-252AA
+H-bridge motor driver:	100.0	620-1428-1-ND	IC PWM MOTOR DVR FULL 8SOIC	H-BRIDGE PWM MOTOR	DRIVER A4952 8SOIC
+stepper motor driver:	25.0	620-1352-1-ND	IC MOTOR DRIVER PAR 24TSSOP	H-BRIDGE PWM MOTOR	DRIVER PAR A4982 24TSSOP
+solid state relay:	25.0	CLA413-ND	POWER SWITCH AC SS SCR 8SOIC	SOLID STATE RELAY	1.5A CPC1964B 8SOIC
+regulators:	250.0	LM3480IM3-3.3/NOPBCT-ND	IC 3.3V100MA LDO VREG SOT23-	VOLTAGE REGULATOR	3.3V 100mA SOT23
+	250.0	LM3480IM3-5.0/NOPBCT-ND	IC 5.0 100MA LDO VREG SOT23-	VOLTAGE REGULATOR	5V 100mA SOT23
+	100.0	ZLDO1117G33DICT-ND	IC REG LDO 3.3V 1A SOT223-3	VOLTAGE REGULATOR	3.3V 1A SOT223-3
+	100.0	ZLDO1117G50DICT-ND	IC REG LDO 5V 1A SOT223-3	VOLTAGE REGULATOR	5V 1A SOT223-3
+amplifiers:	50.0	AD8615AUJZ-REEL7CT-ND	IC OPAMP GP R-R CMOS LN TSOT23-5	OPAMP 24MHZ	AD8615AUJZ TSOT23-5
+	25.0	LM4861M-ND	IC AMP AUDIO PWR 1.5W MONO 8SOIC	AUDIO POWER AMPLIFIER	1.5W 8SOIC
+LEDs:	250.0	160-1167-1-ND	LED RED CLEAR 1206 SMD-	LED RED	Vf 1.8V 10mA 1206
+	250.0	160-1169-1-ND	LED GREEN CLEAR 1206 SMD-	LED GREEN	Vf 2.1V 10mA 1206
+	250.0	160-1403-1-ND	LED YELLOW ORANGE CLEAR 1206 SMD	LED YELLOW	Vf 2V 20mA 1206
+	250.0	160-1889-1-ND	LED BLUE CLEAR 1206 REV MT SMD	LED BLUE	Vf 3.3V 10mA 1206
+	250.0	160-1737-1-ND	LED WHITE YELLOW 260MCD 1206	LED WHITE	Vf 3.2A 20mA 1206
+	100.0	CLV1A-FKB-CK1N1G1BB7R4S3CT-ND	LED RGB DIFFUSED 4PLCC SMD	LED RGB 4PLCC	CLV1A-FKB-CK1N1G1BB7R4S3
+	100.0	1080-1346-1-ND	LED IR GAA1AS WATER CLEAR SMD	LED INFRARED	HIR11-21C/L11/TR8
+photodetectors:	100.0	1080-1379-1-ND	Phototransistor 940nm Top View 1206 IR	PHOTOTRANSISTOR	PT15-21B/TR8 1206
+	100.0	1080-1380-1-ND	Phototransistor 940nm Top View 1206 visible	PHOTOTRANSISTOR	PT15-21C/TR8 1206
+	10.0	497-16538-1-ND	Optical Sensor 200cm I²C Output	OPTICAL SENSOR	200cm I2C OUTPUT
+LCD:	25.0	67-1781-ND	LCD MODULE 16x2 CHARACTER-	LCD MODULE	16X2 CHARACTERS
+speakers / microphones:	50.0	458-1124-ND	SPEAKER 8 OHM .25W 23MM ROUND	SPEAKER 8 OHM	0.25W 23MM
+	50.0	423-1134-1-ND	MIC MEMS ANALOG OMNI -22DB	MEMS MICROPHONE	ANALOG -22DB
+	25.0	423-1405-1-ND	MIC MEMS DIGITAL I2S OMNI -26DB	MEMS MICROPHONE	DIGITAL -26DB
+temperature:	25.0	235-1109-1-ND	THERMISTOR NTC 10K OHM 10% 1206-	THERMISTOR NTC	10K OHM 10% 1206
+	25.0	749-1055-1-ND	TEMP SENSOR RTD 1K OHM 1206	TEMP SENSOR RTD	1K OHM 1206
+hall effect:	25.0	620-1021-1-ND	IC SENSOR HALL EFFECT SOT23W	HALL EFFECT SENSOR	SOT23W
+accelerometer:	25.0	ADXL343BCCZ-ND	ACCELEROMETER DGTL 3AXIS 14LGA	ACCELEROMETER 3AXIS	ADXL343BCCZ 14LGA
+op-amp:	100.0	AD8605ARTZREEL7CT-ND	IC OPAMP SNGL R-R I-O LN SOT23-5	OPAMP 10MHZ	AD8605ARTZ SOT23-5
+microcontrollers:	200.0	ATTINY45V-10SU-ND	IC AVR MCU 4K 10MHZ 8SOIC-	ATTINY 45V	8SOIC
+	100.0	ATTINY44A-SSU-ND	IC MCU AVR 4K FLASH 20MHZ 14SOIC-	ATTINY 44A	14SOIC
+	50.0	ATMEGA328P-AU-ND	IC MCU 8BIT 32KB FLASH 32TQFP	ATMEGA 328P	32TQFP
+	25.0	ATMEGA16U2-AU-ND	IC MCU 8BIT 16KB FLASH 32TQFP	ATMEGA 16U2	32TQFP
+	25.0	ATMEGA16U4-AU-ND	IC MCU 8BIT 16KB FLASH 44TQFP	ATMEGA 16U4	44TQFP
+	50.0	ATXMEGA16E5-AURCT-ND	IC MCU 8BIT 16KB FLASH 32TQFP	ATMEGA 16E5	32TQFP
+	50.0	ATXMEGA16A4U-AURCT-ND	IC MCU 8BIT 16KB FLASH 44TQFP	ATMEGA 16A4U	44TQFP
+	2.0	ATATMEL-ICE-BASIC-ND	EMU FOR SAM AND AVR MCU BASIC	ATATMEL	1ICE BASIC
+	3.0	1659-1000-ND	Arduino Uno Board	ARDUINO	UNO
+	1.0	1597-1363-ND	Espruino Eval Kit	ESPRUINO	EVAL KIT
+	1.0	1597-1187-ND	BeagleBone Black Rev C	BEAGLEBONE	BLACK REV C
+	5.0	428-3390-ND	PSOC 5LP PROTOTYPING KIT	PSOC 5LP	PROTOTYPING KIT
+programmable logic:	5.0	220-2656-ND	ICE40HX1K-STICK-EVN	FPGA	ICE40HX1K
+memory:	50.0	557-1562-ND	IC FLASH 128MBIT 108MHZ 8SO	MEMORY 128MBIT	FLASH 108MHZ 8SOIC
+crystal:	200.0	XC1109CT-ND	CER RESONATOR 20.00MHZ SMD	RESONATOR CER	20MHZ
+	200.0	535-10004-1-ND	RESONATOR CER 8.00 MHZ W/CAP SMD	RESONATOR CER	8MHZ W/CAP
+	100.0	644-1039-1-ND	CRYSTAL 20.000000 MHZ 8PF SMD	CRYSTAL 20MHZ	8PF
+buttons and switches:	50.0	401-2012-1-ND	SWITCH SLIDE SPDT 12V 100MA GW-	SWITCH SLIDE	12V 100mA
+	100.0	SW262CT-ND	SWITCH TACT SMD W-GND 160GF	SWITCH TACT
+magnets:	100.0	469-1004-ND	MAGNET 1-4"DIA X 1	MAGNET	0.25" x 0.125"
+	100.0	469-1002-ND	MAGNET 1-2"DIA X 1	MAGNET	1.0" x 0.125"
+connectors:	3.0	A9982-ND	T-HANDLE TOOL MTA-100	T-HANDLE TOOL
+	50.0	A30814-ND	CONN RECEPT 2POS 28AWG MTA100	CONNECTOR SOCKET	2POS 28 AWG
+	50.0	A19270-ND	CONN STRAIN RELIEF COVER 2POS	CONNECTOR STRAIN	RELIEF 2POS
+	50.0	A30816-ND	CONN RECEPT 4POS 28AWG MTA100	CONNECTOR PLUG	4POS 28 AWG
+	50.0	A19272-ND	CONN STRAIN RELIEF COVER 4POS	CONNECTOR STRAIN	RELIEF 4POS
+	50.0	A30818-ND	CONN RECEPT 6POS 28AWG MTA100	CONNECTOR PLUG	6POS 28 AWG
+	50.0	A19274-ND	CONN STRAIN RELIEF COVER 6POS	CONNECTOR STRAIN	RELIEF 6POS
+	50.0	A30820-ND	CONN RECEPT 8POS 28AWG MTA100	CONNECTOR PLUG	8POS 28 AWG
+	50.0	A19276-ND	CONN STRAIN RELIEF COVER 8POS	CONNECTOR STRAIN	RELIEF 8POS
+	50.0	609-4958-ND	CONN SOCKET IDC 4POS DL SR 30AU	CONNECTOR SOCKET	IDC 4POS 30AU
+	100.0	609-2841-ND	CONN SOCKET IDC 6POS DL SR 30AU	CONNECTOR SOCKET	IDC 6POS 30AU
+	50.0	609-3568-ND	CONN SOCKET IDC 8POS DL SR 30AU	CONNECTOR SOCKET	IDC 8POS 30AU
+	50.0	609-1739-ND	CONN SOCKET IDC 10POS DUAL 30AU	CONNECTOR SOCKET	IDC 10POS 30AU
+headers:	50.0	609-5160-1-ND	4 Positions Header Connector 0.100" (2.54mm) Surface Mount	CONNECTOR HEADER	4POS 0.1"
+	100.0	609-5161-1-ND	6 Positions Header Connector 0.100" (2.54mm) Surface Mount	CONNECTOR HEADER	6POS 0.1"
+	50.0	609-5162-1-ND	8 Positions Header Connector 0.100" (2.54mm) Surface Mount	CONNECTOR HEADER	8POS 0.1"
+	50.0	609-5163-1-ND	10 Positions Header Connector 0.100" (2.54mm) Surface Mount	CONNECTOR HEADER	10POS 0.1"
+	50.0	609-4814-ND	CONN RCPT 5POS .100 SGL STR SMD	CONNECTOR SMT SOCKET	5POS 0.1"
+	50.0	952-1771-ND	02+02 DIL SMT SKT	CONNECTOR SMT SOCKET	4POS 0.1"
+	50.0	S5674-ND	CONN FEMALE 8POS DL .1" TIN SMD	CONNECTOR SMT SOCKET	8POS 0.1"
+	10.0	S1013E-36-ND	CONN HEADER 36PS .100 SINGLE SMD	CONNECTOR HEADER	2POS 0.1"
+	10.0	S1143E-36-ND	SMT RT Angle Male Header 0.1" (36pos)	CONNECTOR HEADER	1POS 0.1"
+	20.0	A111251CT-ND	SMT RT Angle Female Header 0.1" (5pos)	CONNECTOR SMT SOCKET	5POS 0.1"
+	10.0	SAM1213-50-ND	TH female header 0.1" (50pos)	CONNECTOR SOCKET	BULK 0.1"
+	20.0	S1011EC-40-ND	TH male header 0.1" (40pos)	CONNECTOR HEADER	BULK 0.1"
+jacks / plugs:	100.0	CP1-023PJCT-ND	CONN PWR JACK DC 0.65X2.75MM SMD-	CONN POWER JACK	0.65x2.75mm
+	100.0	CP-012-ND	CONN DC PWR PLUG 0.7X2.35MM-	CONN POWER JACK	0.7x2.75mm
+	50.0	CP-002AHPJCT-ND	CONN-POWER JACK 2.1MM SMD	CONN POWER JACK	2.1mm
+	100.0	CP-2501SP-ND	CONN PLUG STEREO 2.5MM W-COVER	CONN STEREO JACK	2.5mm
+	100.0	CP1-2533SJCT-ND	CONN JACK STEREO 3PIN 2.5MM SMD-	CONN STEREO JACK	3PIN 2.5mm
+	50.0	CP-1453-ND	CONN RCA PLUG W-STRAIN REL BLK	CONN RCA PLUG	W-STRAIN REL
+	50.0	CP-1459-1-ND	CONN RCA JACK METAL R/A BLK SMD	CONN RCA	JACK METAL
+	10.0	SC1323-ND	CONN JACK PHONO 2POS SHIELDED-	CONN JACK PHONO	2POS SHIELDED
+	50.0	ED1122-ND	CONN PIN SPRING-LOADED PCB	CONN PIN	SPRING-LOADED PCB
+ribbon cable	1.0	MC10M-50-ND	CBL RIBN 10COND 0.050 MULTI 50'	RIBBON CABLE
+screw terminals:	100.0	ED1514-ND	TERMINAL BLOCK 3.5MM 2POS PCB-	TERMINAL BLOCK	3.5MM 2POS
+	100.0	ED1515-ND	TERMINAL BLOCK 3.5MM 3POS PCB-	TERMINAL BLOCK	3.5MM 3POS
+test clips:	5.0	923655-08-ND	8-PN GOLD SMD TEST CLIP-	8-PN GOLD SMD	TEST CLIP
+antistatic bags:	100.0	16-1032-ND	BAG ESD SHLD 3"X5" METAL-IN ZIP-	ESD SHEILD BAG	3"x5"
+	100.0	16-1034-ND	BAG ESD SHLD 5"X8" METAL-IN ZIP-	ESD SHEILD BAG	5"x8"
+	200.0	16-1036-ND	BAG ESD SHLD 8"X10" METAL-IN ZIP-	ESD SHEILD BAG	8"x10"
+antistatic packaging:	1.0	12660-ND	FOAM HI DENSITY X-INK 1/4" 24X35
+heat shrink tubing:	5.0	A116B-4-ND	HEATSHRINK 1-16 IN X 4FT BLACK	HEATSHRINK	0.0625" x 4'
+	5.0	A018B-4-ND	HEATSHRINK 1-8 IN X 4FT BLACK	HEATSHRINK	0.125" x 4'
+	5.0	A014B-4-ND	HEATSHRINK 1-4 IN X 4FT BLACK	HEATSHRINK	0.25" x 4'
+	5.0	A038B-4-ND	HEATSHRINK 3-8 IN X 4FT BLACK	HEATSHRINK	0.375" x 4'
+	5.0	A012B-4-ND	HEATSHRINK 1-2 IN X 4FT BLACK	HEATSHRINK	0.5" x 4'
+soldering:	4.0	KE1409-ND	SOLDER NO-CLEAN .020" X 1 lb-	SOLDER
+	10.0	EB1088-ND	QUICK BRAID GOLD .050" X 10'-	SOLDERING BRAID
+	20.0	ETU-ND	TIP REPLACEMENT SINGLE FLAT.015"-	SOLDERING IRON TIP
+	10.0	TC205-ND	SPONGE REPLACEMENT	SPONGE FOR	SOLDERING IRON
+tools:	20.0	EROP7SA-ND	TWEEZER CURVED PRECISION TIP-	TWEEZERS
+battery connections:	100.0	BS6I-MC-ND	9V BATTERY SNAP WITH 2PC MOLDED-	9V BATTERY	CONNECTOR
+	50.0	BH9V-W-ND	HOLDER BATTERY 9V WIRE LEADS-	6V BATTERY	HOLDER
+	100.0	55K-ND	CLIP BATTERY AAA-N CELL SMT	AAA BATTERY	CLIP
+USB:	25.0	768-1007-1-ND	IC USB TO SERIAL UART 28-SSOP-	USB TO SERIAL	UART
+	3.0	768-1028-ND	CABLE USB TO TTL SERIAL CONV	3.3V USB TO TTL	SERIAL CONVERTOR
+	3.0	768-1015-ND	CABLE USB - SERIAL TTL CONVERTER-	5V USB TO TTL	SERIAL CONVERTOR
+	50.0	609-4613-1-ND	CONN USB MICRO B RECPT SMT R/A	USB MICRO	CABLE
+	50.0	H2961CT-ND	CONN RECEPT MINI USB2.0 5POS	USB MINI	CABLE
+jumper wires:	5.0	1528-1154-ND	M/M Jumper Wires 6" (40pcs)	JUMPER WIRES	MALE-MALE
+	5.0	1528-1162-ND	M/F Jumper Wires 6" (40pcs)	JUMPER WIRES	MALE TO FEMALE
+	5.0	1528-1379-ND	F/F Jumper Wires 6" (40pcs)	JUMPER WIRES	FEMALE TO FEMALE
+card holder:	25.0	WM12834CT-ND	MICRO SD NORMAL ULTRALOW	MICRO SD	CARD HOLDER
+				AAA	BATTERIES
+	AA	BATTERIES
+	9V	BATTERIES
+	1.5V	BATTERIES
+	USB 2.0	CABLE
+	HDMI	CABLE

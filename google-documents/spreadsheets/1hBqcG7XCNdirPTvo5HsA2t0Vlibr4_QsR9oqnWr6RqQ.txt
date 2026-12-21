@@ -1,0 +1,23 @@
+Title: D3D Univesal With Dual Z-Axis: Tracking of Design Ideas
+Source: https://docs.google.com/spreadsheets/d/1hBqcG7XCNdirPTvo5HsA2t0Vlibr4_QsR9oqnWr6RqQ
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal_Hamburg; https://wiki.opensourceecology.org/wiki/D3D_Universal_With_Dual_Z_Axis_Version_0_3_0
+
+## sheet: Design Ideas
+See here for process
+	1. Ideas	2. Deliberation	3. Decision	4. Implementation
+Status				TODO
+	Reduce size of printbed from 30x30cm to 20x20cm	Holger, Benedikt and Matthias	Printbed has size 20x20cm	Prototyped in Berlin built (Matthias' printer)
+Status				TODO
+	Extend holes in extruder, because currently screws scratch against PLA	Holger, Benedikt and Matthias	yes
+Status				TODO
+	Change part that holds endstops so that cables can be places more easily	Holger, Benedikt and Matthias
+Status			TODO	TODO
+	filamentspulenhalterung neu konfigurieren → kugellager in filamenthalterung	Holger and Matthias
+Status			TODO	TODO
+	elektronik halterung neu konfigurieren	Holger, Benedikt and Matthias
+Status			TODO	TODO
+	Add emergency stop to BOM (~12€ from German suppliers)	Kevin, Benedikt (besser nicht, weil erhitzte Düsen ohne Belüftung beschädigt werden können)
+Status			TODO	TODO
+	Implement new Universal Axis into D3D Universal	Kevin, Benedikt
+Status			TODO	TODO
+	No holes for magnets in carriage-y. Glue magnets directly on surface, gives more flexibility and magnets are level automagically

@@ -1,0 +1,113 @@
+Title: Dev Team Meeting July 10, 2018
+Source: https://docs.google.com/presentation/d/149jycp-mDorsGbEYBVHkc3nlWcMBxG-l0uameTrtclk
+Linked from: https://wiki.opensourceecology.org/wiki/July_2018
+
+OSE Dev Team Meeting Agenda
+Tue July 10, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - 15 min Intro. 
+Eric - 5 min
+Abe - 15 min - PC CAD and Makerspace contacts
+Ruslan - 
+Takacslog - 5 min
+Task Allocation
+Note taker - 
+Meeting Maintainer
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+D3D CNC circuit mill documentation:
+https://wiki.opensourceecology.org/wiki/D3D_CNC_Circuit_Mill#Build_Instructions
+https://wiki.opensourceecology.org/wiki/D3D_Australia#Notes_13
+
+Eric:
+https://wiki.opensourceecology.org/wiki/KiCAD_to_FreeCAD
+Parts library for PCB workbench
+Still trying to assign models for individual parts
+
+Notes
+
+
+Marcin
+Successful CNC circuit mill produced a working mill
+https://www.facebook.com/groups/398759490316633/ 
+Springs to keep mill head up when the power is cut
+Copper carve
+PV system
+Grounding
+IC2 
+Immersion:
+Several applicants
+Universities were not very fruitful
+Filament maker:
+Recyclebot and Lyman
+
+Notes
+
+Abe:
+https://wiki.opensourceecology.org/wiki/AbeAnd_Log
+https://github.com/Witz0/OSE-Power-Cube/blob/master/Power%20Cube%20v17.11/powercube%20v17.11.fcstd
+Powercube - altering dimensions  
+Assembly: bring in base file, merge additional parts into that file, constrain to first part
+FreeCAD 0.17 - nesting
+Should: parts made with subcomponents to keep 2D dimensions correct
+Vibrations - are feet too loose?
+File management - 
+CAD to reflect assembly procedure
+Tutorial for CAD parts and assemblies
+Next steps: frame, plumbing constraints
+Issues with static file locations in FreeCAD files (Assembly2 WB) 
+Conductor makerspace http://www.arconductor.org/ 
+
+
+
+Questions
+Questions and Answers
+How to calculate components? (need to find it out)
+PCBs in SolabrBox use Throughholes (VIAs https://en.wikipedia.org/wiki/Via_(electronics). ) That is why we cannot use the circuit mill to make the PCB directly.
+Flamingo for wiring? Some professionals do not do it, Marcin objects: we make instructions for non-professionals.
+
+Continuing D3D
+
+Dev Narrative
+
+Ruslan
+
+
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+Multiple changes to PCv17.11 need to be manually added to PCv18.01 including engine dimension corrections requiring a larger frame.
+
+16HP Engine CAD on GitHub
+Engine Module done
+PC Frame updates
+Rule creating parts with realistic sub-parts
+More Plumbing
+http://www.arconductor.org/ Makerspace at UCA
+
+
+Takacslog - D3D ohio
+Received new extruder!
+Old J-head did not have a proper fit. Going to try though this week to build the unit. 
+
+
+
+Eric
+https://wiki.opensourceecology.org/wiki/KiCAD_to_FreeCAD
+
+Found KiCAD to FreeCAD workbench
+
+Found parts library
+	Place library in the correct location
+
+
+
+KiCAD rendering -> stp file

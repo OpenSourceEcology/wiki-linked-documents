@@ -1,0 +1,61 @@
+Title: Iconic CAD Progress Update 6/5/26
+Source: https://docs.google.com/presentation/d/1lQPADK0KcBGSVPUFVoVz-FfJIip0V4QRb0N9EWDO9FU
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_6-5-26
+
+Iconic CAD Progress Update 6/5/26
+GitLab Repo GitHub Repo
+TLDR: Today was about correctness first, then beginning implementation of major features. The framing member list was unified into a single canonical function that various features draw from. Per panel SVG fab drawings have been added with the groundwork for more. Fixed the FreeCAD browser export. Added some UI enhancements to top it all off. More coming soon. 
+
+Where we started off today
+
+After probing for a possible fab drawing implementation - I found that framing member counts are stored in three places: 3d renderer, the BOM, and pricing.json. .FCstd browser export had a bug where output is mirrored. The UI is beginning to lag behind the features.
+
+Naturally, sorting each of these items out becomes our goals for the day.
+Output mirror bug can be seen here. Does not occur with legacy compiler path.
+
+EnumerateMembers refactor 
+This was the keystone move for the day. The framing member list was previously computed four separate ways across the codebase.
+The fix: extract enumerateMembers() from render3d.js  as the single canonical source.
+3D preview, BOM, fab drawings, and .FCstd export now all derive from the same geometry pass.
+Commit: 39b9fe0
+In commit: 8af31f2 enumerator parity tests were added to CI. Tests go red if the enumerator drifts. This makes fab drawings trustworthy.
+
+Fab drawings
+Per-panel SVG fab drawings are live. For now, using a temporary format for the drawings themselves. SVG was chosen because it can be easily manipulated through code.
+Build-book export bundles all panels in the design. This is the first artifact Iconic CAD produces that tells a crew what to physically cut and build.
+Commit: 941693a
+
+Fab drawings: further exploration
+Decided to scrape the wiki with claude for any prior OSE build docs/fab drawings. Found a gold mine of information. Attempted to generate a new template. Pushing this implementation to tomorrow.
+Questions for Marcin: What else is necessary in a fab drawing? I am interested in putting master tool/fastener list items into the fab drawings. Can I use those? Also requesting more information about the 16 OC - does this mean even 14-14-14 gaps or 14.5-14.5-13 gaps?
+Also considering auto-generated coordination docs like view of each panel and who has ‘claimed’ it as their work + all kinds of other stuff. But again, tomorrow’s work.
+Commit: n/a
+
+.FCstd browser export fix
+Un-mirrored the browser FreeCAD export (geometry was coming out reflected) and fixed GUI render/visibility nightmare.
+Browser-compiled .FCstd now opens correctly in FreeCAD without manual repair. Plus, it’s visible (unhidden) on first open so new FreeCAD users aren’t confused :)
+Commit: 607e485
+Fixed output :) Terminal based output still good
+
+Export Menu modal
+Replaced sidebar buttons with proper modal. All export formats (JSON, FCStd, IFC(coming soon), fab drawings) now all live in one organized place instead of scattered sidebar controls.
+Also includes naming tab for best organization :)
+Commit: 0cb4c19
+
+UI Panel Toggles
+Independent pill toggles for the 3D preview and BOM panels. Library mode switcher replaced with a legacy pill toggle. Cleaner control surface. Disabling 3D preview actually conserves resources too :)
+
+Lays the groundwork for upcoming UI/UX changes I have in mind.
+Commit: 1dab038, 29f026b, 536e767
+
+Orbital 3D Previews
+Auto rotating orbital view added to the 3D preview. Much cleaner than before. Added bounding constraints to zoom and rotation speed but let user control everything else.
+Also added this behavior to the library parts.
+Commit: 7ef9885, 1a4b1ed
+
+What’s next
+Lots of cool updates today but they are all leading up to grander plans. On my mind right now are three things:
+Expanding/refining the fab drawing export system
+Reframing the flow of the tool with a UI/UX rework
+Adding a second trade/tab - foundation, since it’s proof of concept and can be easily derived from framing
+Beyond these I need to call Marcin to get some technical details. The todo list on the wiki needs an update + more docs must be embedded into the repo for agent referencing.

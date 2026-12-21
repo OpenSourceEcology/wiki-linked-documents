@@ -1,0 +1,918 @@
+Title: blackwater_closed_loop_design.md
+Source: https://docs.google.com/document/d/188B3UoB9jYFMggfae8sO9qxVPLjtNylZ85aRONBVXV4
+Linked from: https://wiki.opensourceecology.org/wiki/Closed_Loop_Water_System
+
+﻿Closed-Loop Blackwater Treatment System — 12′×12′ Modular Design
+Family-of-four scale, IBC-tote/vertical-tower train, PV-powered, off-grid-compatible
+Prepared for: Open Source Ecology / Marcin Jakubowski Date: September 2026 Status: Conceptual / planning-level design. This is not a stamped engineering drawing. Blackwater (toilet-derived) reuse is regulated in most jurisdictions (state onsite-wastewater codes, health department rules, or local equivalents). Have a licensed sanitary/environmental engineer review pathogen log-reduction performance and confirm permitting before construction, and before using any treated water for anything beyond subsurface drip irrigation of non-food crops or discharge to a permitted soak pit/rain garden.
+
+
+________________
+
+
+1. Design Basis & Assumptions
+Parameter
+	Value
+	Basis
+	Occupants
+	4 (family)
+	User spec
+	Influent
+	Combined blackwater (toilet) + sink graywater
+	User spec: "blackwater... toilet and sinks"
+	Fixtures assumed
+	Low-flow/dual-flush toilet (≈1.3 gal/flush avg), low-flow lavatory & kitchen taps
+	Reasonable off-grid/homestead standard; adjust if actual fixtures differ
+	Toilet flow
+	≈ 4 people × 4 flushes/day × 1.3 gal ≈ 20 gal/day ≈ 76 L/day
+	Calculated
+	Sink flow (bath + kitchen prep)
+	≈ 10 gal/person/day × 4 ≈ 40 gal/day ≈ 150 L/day
+	Calculated
+	Total daily influent
+	≈ 226 L/day (≈ 60 gal/day)
+	Sum
+	Room envelope
+	12′×12′ footprint, up to 10′ interior clear height
+	User spec
+	Insulation
+	R-40 walls (and roof recommended to match), vapor barrier
+	User spec — sized so no active winter heat is needed to keep mesophilic digestion (68–95°F / 20–35°C) and worm/plant zones above their minimum operating temperatures
+	Power
+	2.5 kW rooftop PV, battery-buffered
+	User spec
+	Makeup water
+	Rainwater harvesting (primary) + atmospheric water generator, AWG (secondary/dry-spell backup)
+	User spec
+	Water quality target
+	Non-potable reuse: toilet flush water, subsurface drip irrigation, or discharge to soak pit/rain garden. Not a potable-water system.
+	User spec ("doesn't necessarily have to be potable")
+	Solids off-ramp
+	Incineration of pathogen-risk residuals, as needed, PV-powered
+	User spec
+	
+
+This 226 L/day figure is the design flow used throughout. If your actual fixtures are higher-flow, everything downstream (tote count, HRT, PV load) scales up proportionally — flag this early since it is the single biggest driver of tank sizing.
+
+
+________________
+
+
+2. Building Envelope
+* Footprint: 12′×12′ (144 ft²), interior clear height up to 10′.
+* Walls & roof: R-40 continuous insulation (e.g., 2×6 or 2×8 framing with dense-pack cellulose + 2–3″ continuous rigid foam to kill thermal bridging, or an equivalent SIP build), taped/sealed vapor barrier, vermin-proof sill detail.
+* Floor: Sealed concrete slab, sloped ¼″/ft to a central floor drain that ties into the emergency-overflow/soak-pit line — a working assumption is that something will eventually leak, drip, or be sprayed during worm/duckweed harvest, and the room needs to shed that water safely rather than pond it.
+* Ventilation: Continuous low-rate exhaust fan (PV-powered) vented outdoors, sized for both moisture control (open ponds evaporate) and gas safety (see §9). A CO/CH₄ combustible-gas sensor near the biodigester interlocks the fan to boost speed on alarm.
+* Access: A single insulated exterior door at one end of the 4′ center aisle; the biodigester loading connection (from the house's toilet/sink drain line) enters through a sealed, insulated wall penetration at the opposite end so the process reads left-to-right, dirty-to-clean.
+* Why R-40 matters here: it's not just comfort — the anaerobic digester wants to stay in a fairly narrow mesophilic band, the worm beds die below ~40°F and thrive around 55–77°F, and duckweed/azolla stop growing near freezing. A well-insulated, passively-solar-tempered room (south glazing or a translucent roof panel over the pond bays helps a lot here) can ride out most winters on biological/decomposition heat plus incidental gains alone.
+
+
+________________
+
+
+3. Spatial Layout — Fitting 12 Totes + Towers into 12′×12′
+A full-size IBC tote footprint (275-gal, standard) is 40″×48″ (3.33′×4′), roughly 45–53″ tall depending on cage style. Twelve of these will not fit in a single layer inside a 12×12 room with a 4′ aisle — the math doesn't work at one tier. The move that makes "up to twelve totes, two rows, 4′ aisle" actually fit is to use the 10′ ceiling and go two tiers high.
+
+
+                 12'-0" (room width)
+
+
+        ┌───────────────────────────────────────────┐
+
+
+        │  BAY A1      BAY A2      BAY A3            │  Row A depth: 4'-0"
+
+
+   12'  │ [upper+lower][upper+lower][upper+lower]     │  (totes 40" deep, wall-to-tote clearance)
+
+
+   -0"  ├───────────────────────────────────────────┤
+
+
+ (room  │            4' WALKWAY / SERVICE AISLE       │  ← harvest carts, worm/duckweed
+
+
+ depth) ├───────────────────────────────────────────┤     harvest, tool storage, incinerator
+
+
+        │ [upper+lower][upper+lower][upper+lower]     │  Row B depth: 4'-0"
+
+
+        │  BAY B1      BAY B2      BAY B3            │
+
+
+        └───────────────────────────────────────────┘
+
+
+* Two rows (A and B), each 4′ deep × 12′ long, run along the two long walls, separated by the required 4′ center walkway.
+* Each row divides into three 4′×4′ bays, and each bay carries a 2-tier steel angle-iron rack: one tote on the floor (0″–≈50″) and one tote on a mezzanine shelf (≈60″–≈110″), leaving headroom above and below for plumbing, sight-glasses, and access.
+* 3 bays × 2 tiers × 2 rows = 12 IBC tote positions — exactly the "up to twelve totes" the room needs to hold.
+* Vertical towers (worm towers, trickling-aeration tower, charcoal columns, clay-pot filter stand, duckweed tray tower — see §5) mount in the residual vertical space above the end bays and in the two back corners, using height the tote racks don't fully claim, up to the 10′ ceiling.
+* Gravity is the design spine. Each row is plumbed as a cascade: top tote in Bay 1 → bottom tote in Bay 1 → top tote in Bay 2 → bottom tote in Bay 2 → top tote in Bay 3 → bottom tote in Bay 3, losing a few inches of head at each transfer. Only one powered lift is needed in the whole train: a small PV-DC pump that lifts the Row A effluent up to the Row B top tier so the second cascade can begin. Every other transfer is by gravity through bulkhead fittings and overflow standpipes. This is the single biggest reliability and energy-saving decision in the design — fewer pumps means fewer failure points in a system full of solids and biofilm.
+
+
+________________
+
+
+4. Process Train (in flow order)
+Stage
+	Position
+	Function
+	0. Influent
+	wall penetration into Bay A1
+	Combined toilet + sink flow enters
+	1. Anaerobic Biodigester (primary + secondary)
+	Bay A1, upper + lower totes
+	Gas production, bulk BOD/solids reduction
+	2. Worm Towers / Vermifilter Beds
+	Bay A2 (both totes) + 2 vertical worm towers
+	Solids polishing, ammonia processing, worm biomass harvest
+	3. Duckweed & Azolla Ponds
+	Bay A3 (both totes) + tiered tray tower
+	Nitrate/phosphate uptake, further BOD polish, fodder biomass
+	4. Aeration
+	Bay B1 (both totes) + trickling-aeration tower
+	Re-oxygenation, odor control, final aerobic polish
+	5. Charcoal / Biochar Filtration
+	Bay B2 upper tote + 2 vertical carbon columns
+	Adsorbs residual organics, color, odor
+	6. Clay-Pot (Ceramic) Filtration
+	Bay B2 lower tote + vertical candle-filter stand
+	Turbidity and pathogen barrier (physical straining)
+	7. Ozonation
+	Bay B3 upper tote
+	Final disinfection before reuse
+	8. Treated Water Storage & Distribution
+	Bay B3 lower tote
+	Buffers treated water for flush reuse / irrigation / soak-pit overflow
+	4.1 Stage 1 — Biodigester (first step)
+Two totes in series, converted to gas-tight anaerobic digesters (bolted, gasketed lids; center gas take-off; bottom-in/top-out plumbing to keep hydraulic retention time honest). At 226 L/day into ~2,000 L of active digester volume, hydraulic retention time is ≈ 8–9 days — workable as a first-stage digester feeding a long polishing train, but short of the 20–30 day HRT textbooks want for digestion alone to achieve strong pathogen reduction. That's fine here because stages 2–7 are doing real additional treatment, not just cosmetic polish — but it's worth flagging: if you want the digester itself to carry more of the pathogen-reduction burden, add a third tote in series (this design's "up to twelve totes" headroom allows swapping one downstream redundant tote into the digester train). Biogas is drawn off through a water trap and simple iron-oxide/steel-wool H₂S scrubber to a flexible gas storage bladder, then to a cooktop burner or flare. A pressure-relief/flame-arrestor is mandatory (see §9).
+4.2 Stage 2 — Worm Towers & Worm Beds
+Digester effluent trickles through flow-through vermifilter media (coco coir / aged wood chips bedding colonized with Eisenia fetida red wigglers) in both the horizontal tote beds and the vertical worm towers. Worms consume settled solids and biofilm, dramatically cutting BOD/TSS while converting captured solids into castings. Worm harvest is a routine, planned maintenance step (see §6) — castings are pulled from access ports for garden use, and surplus worm biomass is periodically cropped for chicken/animal feed.
+4.3 Stage 3 — Duckweed & Azolla Ponds
+Shallow (4–6″ water depth), high-surface-area floating-plant ponds — the tote-based ponds plus a 3-tier shallow-tray tower to multiply surface area within the small footprint. Duckweed (Lemna) and azolla (Azolla filiculoides, N-fixing via its Anabaena symbiont) strip dissolved nitrate and phosphate left after the worm stage. Both are fast-doubling (duckweed can double biomass in 2–4 days under good conditions) and are harvested continuously — skimmed with a fine net — as the design's main nitrogen/phosphorus export pathway and as high-protein chicken/fish/livestock fodder.
+4.4 Stage 4 — Aeration
+A diffused-air tote plus a passive trickling-aeration tower (water splashes down through packed media while a small PV-powered regenerative blower pushes air up through it) re-oxygenate the water, finish off residual BOD aerobically, and strip odor before the water meets the adsorptive/physical filters — activated carbon works far better on an aerated, low-BOD stream than on an anaerobic one.
+4.5 Stage 5 — Charcoal / Biochar Filtration
+Vertical packed columns (plus one tote as a larger-volume carbon bed) using granular activated carbon or well-charged biochar. Removes residual color, odor compounds, and trace organics. Biochar can be homestead-produced (a nice loop, since biochar is also a byproduct-compatible product of the incineration/pyrolysis stage in §7) or purchased.
+4.6 Stage 6 — Clay-Pot (Ceramic) Filtration
+A stand of unglazed ceramic filter candles/pots (the same low-cost technology used worldwide for household water treatment) provides a fine physical straining barrier for turbidity and much of the remaining bacterial load, ahead of final disinfection.
+4.7 Stage 7 — Ozonation (last step)
+An ozone generator with a diffuser in a contact tote gives the final disinfection barrier immediately before the water is called "finished." Ozone off-gas is vented through a small activated-carbon off-gas destruct unit before it reaches room air — ozone is toxic at fairly low concentrations and this is not optional (§9).
+4.8 Stage 8 — Storage & Distribution
+The finished-water tote buffers output and splits it three ways: (a) back to toilet flush tanks (the literal "closed loop"), (b) to subsurface drip irrigation in the garden, and (c) any surplus beyond what the household can use overflows to a soak pit / rain garden rather than being stored indefinitely.
+
+
+________________
+
+
+5. Vertical Towers (using the 10′ ceiling)
+Tower
+	Height
+	Role
+	Worm Tower ×2
+	~6′
+	Top-loaded vertical vermifilter columns; easiest point to harvest worm biomass without disturbing the whole bed
+	Trickling Aeration Tower ×1
+	~5–6′
+	Packed-media trickle tower, PV blower-assisted
+	Charcoal/Biochar Column ×2 (series)
+	~4′ each
+	Packed-bed adsorption, classic column geometry
+	Clay-Pot Filter Stand ×1
+	~5′
+	Gravity-fed rack holding 6–8 ceramic candle filters
+	Duckweed/Azolla Tray Tower ×1
+	~4′, 3 tiers
+	Multiplies floating-plant surface area per ft² of floor
+	
+
+Towers mount above/beside the end bays and in back corners, clearing the tote racks (~9–9.5′) while staying under the 10′ ceiling.
+
+
+________________
+
+
+6. Harvesting Loop — Worms, Duckweed, Azolla → Fodder & Garden
+This is a working system, not a black box, and its maintenance rhythm is its nutrient-export mechanism:
+
+
+* Worms: Harvest surplus biomass from the worm towers every 1–2 weeks (top-load access makes this quick); pull finished castings from lower access ports monthly. Castings go straight to garden beds; surplus live worms are excellent poultry/fish feed (high protein) in modest supplemental quantities.
+* Duckweed: Skim with a fine mesh net every few days — it grows fast enough that under-harvesting lets it shade itself out and stall. Feed fresh or lightly dried to chickens/ducks/rabbits/fish, or compost surplus.
+* Azolla: Similar harvest cadence to duckweed; slightly higher protein and nitrogen content, valued as both fodder and a green-manure/mulch nitrogen source for the garden.
+* A small drying rack/tray near the aisle lets harvested biomass drain and pre-dry before it goes to the coop or barn, and a garden cart or wheeled tote makes the castings/mulch run practical for one person.
+
+
+________________
+
+
+7. Incineration (as-needed, PV-powered)
+A small electric high-temperature incinerator/retort handles residuals you don't want going to garden or feed — screened non-biodegradable solids, any batch of worm bed or digester sludge flagged for pathogen concerns, or sharps/contaminated material. It's sized for intermittent batch use, not continuous duty, and is scheduled to run midday when PV output and battery state of charge are highest so it doesn't require oversizing the array just for this one load. Off-gas should route through a simple filter/scrubber, and local air-quality/burn permitting should be checked — incineration is often more tightly regulated than the water-treatment side of this design.
+
+
+________________
+
+
+8. Power System — 2.5 kW Rooftop PV
+Scope: this array is sized to run the treatment room's own electrical loads (pumps, blower, ozone, AWG, incinerator, controls) — it is not sized as whole-household power. If the same 2.5 kW is meant to also cover house loads, treat the numbers below as a floor, not the full budget, and size up accordingly.
+
+
+Load
+	Typical draw
+	Duty
+	Notes
+	Circulation/transfer pump(s), 2–3×
+	~40 W each
+	~2 hr/day total
+	The one gravity-cascade lift pump + occasional distribution pump
+	Aeration blower
+	60–80 W
+	6–8 hr/day
+	Cycled, not continuous
+	Ozone generator
+	80–150 W
+	2–4 hr/day
+	Batch-dosed, not continuous
+	Exhaust fan
+	20–40 W
+	Continuous, low speed
+	Boosts on gas-alarm
+	Controls/sensors
+	10–20 W
+	Continuous
+	Level switches, gas detector, pH/EC meter
+	Atmospheric water generator
+	200–500 Wh per liter produced
+	As scheduled
+	Dominant load — see note below
+	Incinerator (batch)
+	1–2 kW
+	1–2 hr, occasional
+	Scheduled for peak-sun / full-battery windows only
+	
+
+Sizing note: a 2.5 kW array yields roughly 10–12 kWh/day in decent sun. The AWG is by far the biggest single consumer — even a modest 10–12 L/day of AWG output can cost 3–5 kWh/day at typical small-unit efficiency. Budget the AWG to run for dry-spell backup, not baseline supply (target ~10 L/day), let rainwater harvesting carry the bulk of makeup-water duty, and schedule the incinerator around whatever headroom is left. A LiFePO₄ battery bank (~5 kWh usable) buys enough buffer to run the pumps/blower/ozone/controls overnight and smooths the AWG/incinerator batch loads against cloudy days.
+
+
+________________
+
+
+9. Makeup Water — Rainwater + AWG
+* Rainwater harvesting: Gutters/downspouts off the treatment room roof (and/or the main house roof if larger), a first-flush diverter, leaf screen, and a storage cistern (300–500 gal poly tank sized to this small a catchment is plenty). Even a 144 ft² roof nets roughly 90 gal (~340 L) per inch of rain — a single storm event comfortably restocks days to weeks of process losses.
+* Atmospheric water generator (AWG): A mid-small unit (~10–15 L/day class) covers gaps during dry stretches. Per §8, treat it as backup capacity, not primary supply, given its electrical appetite.
+* Where makeup water goes: it replaces water bound up and removed as biomass (worm castings, harvested duckweed/azolla), lost to evaporation from the open pond totes, and pulled out with periodic sludge/solids removal — typically on the order of 10–15% of daily throughput (~25–35 L/day) in a system like this.
+
+
+________________
+
+
+10. Water Balance Summary
+Flow
+	Volume (approx.)
+	Daily influent (toilet + sinks)
+	≈ 226 L/day
+	Process losses (biomass export, evaporation, sludge)
+	≈ 25–35 L/day
+	Treated effluent available
+	≈ 190–200 L/day
+	→ Returned to toilet flush (closed loop)
+	≈ 75–80 L/day
+	→ Subsurface drip irrigation / soak pit / rain garden
+	≈ 110–125 L/day
+	Makeup water required (rainwater primary, AWG backup)
+	≈ 25–35 L/day
+	
+
+________________
+
+
+11. Process Flow Diagram
+flowchart TD
+
+
+    IN["Blackwater Influent\n(toilet + sinks)\n≈226 L/day"] --> D1["Stage 1: Biodigester\n(primary + secondary)\nBay A1"]
+
+
+    D1 -- biogas --> GAS["Biogas Storage\n→ cooktop / flare"]
+
+
+    D1 --> W["Stage 2: Worm Towers\n+ Worm Beds\nBay A2"]
+
+
+    W -- worm biomass / castings --> HARVEST1["Harvest:\nfeed to poultry/animals\n+ garden castings"]
+
+
+    W --> DW["Stage 3: Duckweed & Azolla\nPonds + Tray Tower\nBay A3"]
+
+
+    DW -- plant biomass --> HARVEST2["Harvest:\nfodder + garden mulch"]
+
+
+    DW -- lift pump --> AER["Stage 4: Aeration\n+ Trickling Tower\nBay B1"]
+
+
+    AER --> CARB["Stage 5: Charcoal/Biochar\nFiltration Columns\nBay B2 upper"]
+
+
+    CARB --> CLAY["Stage 6: Clay-Pot\nCeramic Filtration\nBay B2 lower"]
+
+
+    CLAY --> OZ["Stage 7: Ozonation\n(final disinfection)\nBay B3 upper"]
+
+
+    OZ --> STORE["Stage 8: Treated Water\nStorage & Distribution\nBay B3 lower"]
+
+
+    STORE --> FLUSH["Toilet flush reuse\n≈75-80 L/day"]
+
+
+    STORE --> IRR["Subsurface irrigation /\nsoak pit / rain garden\n≈110-125 L/day"]
+
+
+    RAIN["Rainwater Harvesting\n(roof + cistern)"] --> STORE
+
+
+    AWG["Atmospheric Water\nGenerator (backup)"] --> STORE
+
+
+    PV["2.5kW Rooftop PV\n+ battery"] -.powers.-> D1
+
+
+    PV -.powers.-> AER
+
+
+    PV -.powers.-> OZ
+
+
+    PV -.powers.-> AWG
+
+
+    PV -.powers.-> INC["Incinerator\n(as-needed, batch)"]
+
+
+    SOLIDS["Screened solids /\nflagged sludge"] --> INC
+
+
+    INC -- ash --> ASHUSE["Garden mineral amendment\n(check ash composition)"]
+
+
+(A rendered infographic version of this diagram, plus the floor-plan layout, is provided as a separate visual file.)
+
+
+________________
+
+
+12. Safety & Regulatory Notes
+* Biogas is flammable/explosive. Gas storage, piping, and the burner/flare all need pressure relief, a flame arrestor, and a combustible-gas detector wired to the exhaust fan and an audible alarm. No open flames or spark sources near the digester bays.
+* Ozone is toxic at low concentrations. Vent off-gas through a destruct unit; do not rely on room ventilation alone; consider an ozone-in-air sensor if the room will be occupied for extended maintenance periods.
+* Blackwater carries pathogen risk. PPE (gloves, eye protection, boot covers) for anyone harvesting worms, castings, or sludge, or servicing the digester or filters; handwashing station at the room exit.
+* Incineration/burning is frequently regulated separately from wastewater treatment (state/local air-quality rules) — confirm before relying on it.
+* Reuse of treated blackwater for anything beyond subsurface drip irrigation of non-food crops, or discharge to a permitted soak pit, typically requires local health-department review. This design targets non-potable reuse only and has not been validated for pathogen log-reduction against any specific regulatory standard.
+* Get a local, licensed engineer or onsite-wastewater professional to review the digester/worm-bed/plant train's actual pathogen reduction before treating this as anything more than a research/homestead prototype.
+
+
+________________
+
+
+13. Bill of Materials & Budget
+Planning-level, US-market, September 2026 ballpark pricing — major line items (IBC totes, PV components, AWG units, ozone generators, biogas kits) are anchored to current retail listings; smaller homestead-scale items are estimated from typical DIY/off-grid build costs. Get local quotes before committing a budget. Raw MediaWiki wikitext (paste directly into a wiki page):
+
+
+{| class="wikitable sortable"
+
+
+|+ Closed-Loop Blackwater Treatment System — Bill of Materials &amp; Budget (12′×12′ room, family of 4, Sept 2026 USD estimates)
+
+
+! Category !! Item !! Qty !! Unit Cost (USD) !! Subtotal (USD) !! Notes
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''1. Structure / Room Shell (optional — omit if retrofitting an existing space)'''
+
+
+|-
+
+
+| Structure || Framing, R-40 wall &amp; roof insulation, sheathing, vapor barrier || 1 lot || 6,500 || 6,500 || 12′×12′×10′ insulated shell
+
+
+|-
+
+
+| Structure || Insulated exterior door || 1 || 450 || 450 ||
+
+
+|-
+
+
+| Structure || Concrete slab w/ floor drain &amp; sealant coating || 1 lot || 3,000 || 3,000 || Drains to soak-pit overflow line
+
+
+|-
+
+
+| Structure || Translucent roof panel over pond bays || 1 || 300 || 300 || Passive solar gain for duckweed/azolla
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''2. IBC Totes &amp; Racking'''
+
+
+|-
+
+
+| Totes || 275-gal IBC tote, reconditioned food-grade || 12 || 150 || 1,800 || Two rows × three bays × two tiers
+
+
+|-
+
+
+| Totes || Bulkhead fittings, valves, cutting/prep per tote || 12 || 40 || 480 ||
+
+
+|-
+
+
+| Totes || Two-tier steel angle-iron rack (per bay) || 6 || 180 || 1,080 || One rack per 4′×4′ bay, holds 2 totes
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''3. Biodigester Subsystem (Stage 1)'''
+
+
+|-
+
+
+| Digester || Gas-tight lid conversion kit (gasket + fittings) || 2 || 180 || 360 || Primary + secondary digester totes
+
+
+|-
+
+
+| Digester || Biogas piping (poly tube, fittings) || 1 lot || 150 || 150 ||
+
+
+|-
+
+
+| Digester || Biogas storage bladder (5–10 m³) || 1 || 400 || 400 ||
+
+
+|-
+
+
+| Digester || Water trap + pressure relief + flame arrestor || 1 || 150 || 150 || Safety-critical — see §9
+
+
+|-
+
+
+| Digester || H₂S scrubber media (iron oxide / steel wool) || 1 lot || 100 || 100 ||
+
+
+|-
+
+
+| Digester || Biogas cooktop burner/flare adaptation || 1 || 150 || 150 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''4. Worm Towers / Vermifilter (Stage 2)'''
+
+
+|-
+
+
+| Worms || Vertical worm tower structure (barrel/PVC column) || 2 || 150 || 300 ||
+
+
+|-
+
+
+| Worms || Bedding media (coco coir, aged wood chips) || 1 lot || 150 || 150 ||
+
+
+|-
+
+
+| Worms || Red wiggler (''Eisenia fetida'') starter stock || 8 lb || 38 || 304 ||
+
+
+|-
+
+
+| Worms || Mesh screens, drainage fittings || 1 lot || 150 || 150 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''5. Duckweed &amp; Azolla System (Stage 3)'''
+
+
+|-
+
+
+| Plants || Shallow tray tower, 3-tier || 1 || 220 || 220 || Multiplies surface area per ft² floor
+
+
+|-
+
+
+| Plants || Shade cloth / tray liners || 1 lot || 100 || 100 ||
+
+
+|-
+
+
+| Plants || Duckweed starter culture || 1 || 30 || 30 ||
+
+
+|-
+
+
+| Plants || Azolla starter culture || 1 || 30 || 30 ||
+
+
+|-
+
+
+| Plants || Fine-mesh harvest nets || 3 || 25 || 75 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''6. Aeration (Stage 4)'''
+
+
+|-
+
+
+| Aeration || PV-DC regenerative air blower || 1 || 180 || 180 ||
+
+
+|-
+
+
+| Aeration || Trickling-aeration tower, packed media &amp; structure || 1 || 220 || 220 ||
+
+
+|-
+
+
+| Aeration || Air diffusers/stones || 4 || 20 || 80 ||
+
+
+|-
+
+
+| Aeration || Air tubing/manifold || 1 lot || 60 || 60 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''7. Charcoal / Biochar Filtration (Stage 5)'''
+
+
+|-
+
+
+| Carbon || Vertical filter columns || 2 || 90 || 180 ||
+
+
+|-
+
+
+| Carbon || Activated carbon / biochar media (bulk) || 100 lb || 2.50 || 250 || Homestead-produced biochar can offset this
+
+
+|-
+
+
+| Carbon || Housing fittings/plumbing || 1 lot || 100 || 100 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''8. Clay-Pot (Ceramic) Filtration (Stage 6)'''
+
+
+|-
+
+
+| Clay filter || Ceramic filter candles/pots || 8 || 32 || 256 ||
+
+
+|-
+
+
+| Clay filter || Vertical gravity-flow filter stand || 1 || 150 || 150 ||
+
+
+|-
+
+
+| Clay filter || Sediment pre-filter sock || 2 || 25 || 50 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''9. Ozonation (Stage 7)'''
+
+
+|-
+
+
+| Ozone || Ozone generator, water-treatment grade (3–5 g/hr) || 1 || 450 || 450 ||
+
+
+|-
+
+
+| Ozone || Ozone contact diffuser || 1 || 80 || 80 ||
+
+
+|-
+
+
+| Ozone || Off-gas activated-carbon destruct unit || 1 || 100 || 100 || Safety-critical — see §9
+
+
+|-
+
+
+| Ozone || ''Optional:'' oxygen concentrator (efficiency upgrade) || 1 || 300 || 300 || Not included in subtotal
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''10. Plumbing &amp; Controls'''
+
+
+|-
+
+
+| Plumbing || PVC/CPVC piping, fittings, valves (whole system) || 1 lot || 600 || 600 ||
+
+
+|-
+
+
+| Plumbing || PV-DC transfer/lift pump || 3 || 100 || 300 || Only one lift point needed per §3
+
+
+|-
+
+
+| Plumbing || Float switches / level sensors || 4 || 30 || 120 ||
+
+
+|-
+
+
+| Plumbing || Manifolds/unions || 1 lot || 100 || 100 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''11. Electrical / Rooftop PV (2.5 kW)'''
+
+
+|-
+
+
+| PV || PV panels, 2.5 kW total || 1 lot || 2,500 || 2,500 ||
+
+
+|-
+
+
+| PV || Hybrid charge controller/inverter || 1 || 1,800 || 1,800 ||
+
+
+|-
+
+
+| PV || LiFePO₄ battery bank, ≈5 kWh usable || 1 || 2,500 || 2,500 ||
+
+
+|-
+
+
+| PV || Mounting, racking, wiring, breakers, disconnects || 1 lot || 1,200 || 1,200 ||
+
+
+|-
+
+
+| PV || Load wiring (pumps/blower/ozone/controls) || 1 lot || 300 || 300 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''12. Atmospheric Water Generator (backup makeup water)'''
+
+
+|-
+
+
+| AWG || AWG unit, ≈10–15 L/day class || 1 || 4,000 || 4,000 || Backup only — see §8 power note
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''13. Rainwater Harvesting (primary makeup water)'''
+
+
+|-
+
+
+| Rainwater || Gutters &amp; downspouts || 1 lot || 300 || 300 ||
+
+
+|-
+
+
+| Rainwater || First-flush diverter || 1 || 100 || 100 ||
+
+
+|-
+
+
+| Rainwater || Storage cistern, 300–500 gal || 1 || 400 || 400 ||
+
+
+|-
+
+
+| Rainwater || Leaf screen / inlet filter || 1 || 80 || 80 ||
+
+
+|-
+
+
+| Rainwater || Overflow piping to soak pit || 1 lot || 100 || 100 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''14. Incineration (as-needed solids disposal)'''
+
+
+|-
+
+
+| Incineration || Small electric high-temp incinerator/retort || 1 || 800 || 800 ||
+
+
+|-
+
+
+| Incineration || PV-compatible heating element/controller || 1 || 400 || 400 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''15. Sensors &amp; Safety'''
+
+
+|-
+
+
+| Safety || Combustible gas (CH₄/H₂S) detector || 1 || 150 || 150 || Interlocked to exhaust fan
+
+
+|-
+
+
+| Safety || CO detector || 1 || 40 || 40 ||
+
+
+|-
+
+
+| Safety || pH/EC meter || 1 || 60 || 60 ||
+
+
+|-
+
+
+| Safety || Backflow preventer / check valves || 1 lot || 80 || 80 ||
+
+
+|-
+
+
+| Safety || Fire extinguisher || 1 || 40 || 40 ||
+
+
+|-
+
+
+| colspan="6" style="background:#dddddd;" | '''16. Harvest &amp; Garden Interface Tools'''
+
+
+|-
+
+
+| Harvest || Drying rack/tray for fodder biomass || 1 || 100 || 100 ||
+
+
+|-
+
+
+| Harvest || Garden cart / wheeled tote mover || 1 || 120 || 120 ||
+
+
+|-
+
+
+! colspan="4" | Equipment &amp; Systems Subtotal (categories 2–16, excl. optional item)
+
+
+! 24,375
+
+
+!
+
+
+|-
+
+
+! colspan="4" | Contingency (12%)
+
+
+! 2,925
+
+
+!
+
+
+|-
+
+
+! colspan="4" | '''Equipment Total (with contingency)'''
+
+
+! '''27,300'''
+
+
+!
+
+
+|-
+
+
+! colspan="4" | Structure / Room Shell (category 1, optional)
+
+
+! 10,250
+
+
+!
+
+
+|-
+
+
+! colspan="4" | '''GRAND TOTAL — retrofitting an existing room/shed'''
+
+
+! '''27,300'''
+
+
+!
+
+
+|-
+
+
+! colspan="4" | '''GRAND TOTAL — new-build room + full system'''
+
+
+! '''37,550'''
+
+
+!
+
+
+|}

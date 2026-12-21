@@ -1,0 +1,99 @@
+Title: MicroTrac 2017 Master CAD Checklist
+Source: https://docs.google.com/spreadsheets/d/10oZ1s9JKzdgYSy6YbGkPIerY56GozSFyJ0NgVJeE_f4
+Linked from: https://wiki.opensourceecology.org/wiki/Tractor_Construction_Set_2017; https://wiki.opensourceecology.org/wiki/Tractor_Construction_Set_2018
+
+## sheet: Sheet1
+a	PART NAME + link to howtos	CAD File Link	ASSIGNED TO	To Do	Part Library?	Notes
+1.0	LIFETRAC MASTER CAD FILE -	http://opensourceecology.org/wiki/File:LT_master_cad.fcstd
+	frame	http://opensourceecology.org/wiki/File:LT_frame.fcstd
+	cab	http://opensourceecology.org/wiki/File:LT_cab.fcstd
+	tracks
+	power cubes	http://opensourceecology.org/wiki/File:LT_powercubes.fcstd
+	loader arms
+	idlers
+	track tensioner	http://opensourceecology.org/wiki/File:LT_track_tensioner.fcstd
+	motor pair	http://opensourceecology.org/wiki/File:LT_motorpair.fcstd
+	track	http://opensourceecology.org/wiki/File:LT_tracks.fcstd
+	12" wide track piece	http://opensourceecology.org/wiki/File:LT_12_inch_track_piece.fcstd
+	track path	http://opensourceecology.org/wiki/File:LT_track_path.fcstd
+	arm	http://opensourceecology.org/wiki/File:LT_arm.fcstd
+	quick attach	http://opensourceecology.org/wiki/File:LT_quick_attach.fcstd
+	cylinder	http://opensourceecology.org/wiki/File:LT_main_cylinder.fcstd
+1.0	MICROTRAC MASTER CAD FILE -	http://opensourceecology.org/wiki/File:MT_master_cad.fcstd	everyone		n
+2.0	microtrac frame	http://opensourceecology.org/wiki/File:Frame.fcstd	Abe		y
+3.0	wide frame - 40" - 2 power cubes side to side	http://opensourceecology.org/wiki/File:LT_Frame.fcstd	Abe			Marcin started it
+4.0	cab (LifeTrac only)
+5.0	motor mouting plate	http://opensourceecology.org/wiki/File:MT_motormountplate.fcstd	Marcin
+6.0	motor mounting plate bolts, 1"x6" long	http://opensourceecology.org/wiki/File:MT_motor_mount_plate_bolt.fcstd	alejandro	Put 8 mounting bolts on the 4 idlers, 2 bolts each.
+7.0	motor mounting plate lock washers		alejandro	Put 8 of them in.
+8.0	motor mounting plate nuts, 1"		alejandro	Put in 8 total.
+9.0	motor with hub	http://opensourceecology.org/wiki/File:45cuinmotor.fcstd	marcin		y
+10.0	motor with hub and sprocket	http://opensourceecology.org/wiki/File:45cuinmotor.fcstd	marcin
+11.0	power cube final cad	http://opensourceecology.org/wiki/File:PC1708_Master.fcstd	roberto
+12.0	motor mouting bolts, 1/2"		German
+13.0	motor mounting lock washers - 1/2"		jose
+14.0	motor mounting nuts - 1/2"		jose
+15.0	motor fittings - 1/2" BSP-M to 1/2" NPTF	http://www.surpluscenter.com/Hydraulics/Hydraulic-Adapters-Fittings/BSPP/BSPP-Male-to-NPT-Female---Straight/1-2-BSPPM-To-1-2-NPTF-Connector-9-8855-8-8.axd	jose
+16.0	quick coupler, male	see below	jose
+17.0	1/2" to 3/4" nip	see below	jose
+18.0	quick coupler, female	see below	jose
+19.0	sprocket	http://opensourceecology.org/wiki/File:Sprocket.fcstd	German	put this on the hub	y
+20.0	1" bolt, 24 mm from fastener library	24 mm from fasteners library	israel
+21.0	1" lock washer		israel
+22.0	1" nut		israel
+23.0	Idler plate	http://opensourceecology.org/wiki/File:MT_idlermountplate.fcstd	israel	mount all of the idler plates
+24.0	3" shaft, 41" long	http://opensourceecology.org/wiki/File:Shaft_Loader_Arms.fcstd	abe		y
+25.0	12" idlers	http://opensourceecology.org/wiki/File:Idlerslibrary.fcstd	Will		y
+26.0	Insert the 3" shaft	http://opensourceecology.org/wiki/File:MT_master_cad.fcstd	abe		y
+27.0	PTO Motor		abe
+28.0	15.9 cu in motor + hub + sproket	http://opensourceecology.org/wiki/File:MT_15.9_motor_%2B_hub_%2B_sprocket.fcstd	roberto
+29.0	15.9 cu in motor	http://opensourceecology.org/wiki/File:15.9_cu_in_motor.fcstd	roberto
+30.0	Tensioner	http://opensourceecology.org/wiki/File:MT_tensioner.fcstd	roberto
+	ARMS
+1.0	Loader arms	http://opensourceecology.org/wiki/File:Loader_arm.FCStd	Josh		y
+2.0	loader arm bushing - 3" tube welded to arms	http://opensourceecology.org/wiki/File:Loader_arm_bushing.fcstd	abe	find pipe size for bushing that fits 3 in shaft with minimal tolerance. Need tight fit for pivot. Can use XXXH in low resource environments, but is not recommended.
+3.0	3 bolt clamp	http://opensourceecology.org/wiki/File:Idler_Clamp_3_Bolt.fcstd	abe		y
+4.0	2 bolt clamp	http://opensourceecology.org/wiki/File:Idler_Clamp_2_Bolt.fcstd	abe		y
+5.0	1 bolt clamp	http://opensourceecology.org/wiki/File:Idler_Clamp_1_Bolt.fcstd	abe		y
+6.0	idler clamp	http://opensourceecology.org/wiki/File:Idlerclamp.fcstd	Will	Add shafts, idlers and clamps
+7.0	Bobcat quick attach male	http://opensourceecology.org/wiki/File:Bobcat_QA_v3.fcstd	marcin		n
+8.0	loader arm cylinder	http://opensourceecology.org/wiki/File:MT_loader_cylinder.fcstd	marcin	need technical design
+9.0	Bobcat quick attach female	http://opensourceecology.org/wiki/File:Bobcat-QA-female.FCStd	josh		y
+10.0	QA 12in stroke cylinder	http://opensourceecology.org/wiki/File:MT_QA_12in_stroke_cylinder.fcstd	roberto
+11.0	Bucket + teeth	http://opensourceecology.org/wiki/File:MT_Bucket%2Bteeth.fcstd	roberto
+	TRACKS
+1.0	track construction set	http://opensourceecology.org/wiki/File:Track CS.fcstd	marcin
+2.0	tracks	http://opensourceecology.org/wiki/File:MT track1.fcstd	marcin
+	POWER CUBE
+	power cube Master CAD	http://opensourceecology.org/wiki/File:PC1708_Master.fcstd	roberto
+	little power cube Master CAD	http://opensourceecology.org/wiki/File:PC_only_motor_%2B_pump.fcstd	roberto
+1.0	power cube frame	http://opensourceecology.org/wiki/File:PC_1708_Frame_module.fcstd	roberto			is this updated? I tried to update it, but it seems to be a problem with the uploading function.(roberto)
+2.0	DuroMax 16 Hp 1'' Shaft, Electric Start Engine	http://opensourceecology.org/wiki/File:Xp16hp.FCStd	Josh
+3.0	Engine Mounting Bolts		Michel
+4.0	7/16" x 2" bolts	detailed	Michel
+5.0	7/16" flat washer	http://opensourceecology.org/wiki/File:Washer_7_16.fcstd	Michel
+6.0	7/16" nylon locknut	detailed	Michel
+7.0	log splitter pump, 22 GPM with coupler and mount	http://opensourceecology.org/wiki/File:2_Stage_Hydraulic_Pump.fcstd	Abe		y
+8.0	Spider coupler		Josh
+9.0	PUMP MOUNT BRACKET		Josh
+10.0	12" fans	http://opensourceecology.org/wiki/File:PC_fan_12inch.fcstd	Michel
+11.0	Hayden 1240 cooler	http://opensourceecology.org/wiki/File:PC_1240_cooler.FCStd	Jose		#[[Oliver Log]]
+12.0	Mounting Kit for Fan		Jose
+13.0	fan mounting kit for Hayden cooler		Jose
+14.0	1/2" to 3/4" swivel	http://opensourceecology.org/wiki/File:1_2_to_3_4_swivel.FCStd	jose
+15.0	1/2" to 3/4" hex nip	http://opensourceecology.org/wiki/File:1_2_to_3_4_NPT_HexNipple.FCStd	jose		#[[Will Log]]
+16.0	3/4" quick coupler female	http://opensourceecology.org/wiki/File:3_4_quick_coupler_female.FCStd	jose
+17.0	3/4" quick coupler male	http://opensourceecology.org/wiki/File:3_4_quick_coupler_Male.FCStd	will
+18.0	3/4 NPT HEX NIPPLE	http://opensourceecology.org/wiki/File:3Quarter_NPT_Hex_Nipple.FCStd	Jose
+19.0	filler breather		Salam
+20.0	1" hose barb		will
+21.0	1" HYD SUCTION hose, 1.53" OD		Michel
+22.0	1.5" hose clamp		Alejandro
+23.0	3/4" return line filter	http://opensourceecology.org/wiki/File:PC_1708_oil_filter.fcstd	Israel
+24.0	Expanded Steel, 1/8" x 15" x 27"		German
+25.0	Log Splitter Pump Mount	http://opensourceecology.org/wiki/File:G22_Hydraulic_Pump_coupler_sleeve.FCstd	Ayo/Jozef
+26.0	Engine Lovejoy Shaft Coupler	http://opensourceecology.org/wiki/File:G22_Hydraulic_Engine_Coupler.FCstd	Antonio/Jozef
+27.0	Pump Lovejoy Shaft Coupler	http://opensourceecology.org/wiki/File:G22_Hydraulic_Pump_Coupler.FCstd	Jozef
+28.0	Battery Bolts		Israel/German
+29.0	Battery Wires		Israel/Gem
+30.0	Finished Coupler	http://opensourceecology.org/wiki/File:Lovejoy_Coupler_Assembly.FCstd	Jozef

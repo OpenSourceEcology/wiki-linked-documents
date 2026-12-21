@@ -1,0 +1,38 @@
+Title: Universal Gearless Extruder Heat Sink - Fabrication by Brad Collette
+Source: https://docs.google.com/document/d/1oKLvhknzi5PVRCrtbaNLwpTxlRmTIOpi0m4A58kkqKY
+Linked from: https://wiki.opensourceecology.org/wiki/Universal_Gearless_Extruder
+
+﻿1. Horizontal Bandsaw set up with stock stop to cut blanks just over 2 inches.
+  
+  
+  
+________________
+
+2. Mill Vise set up with stock stop. Right side of stop is probed and touched off so that X=0
+3. Fixed jaw (back) probed and touched off so Y=0
+  
+  
+________________
+
+4. Top of material is probed and touched off so that Z=0
+  
+  
+________________
+
+5.)Gcode oseheatsink1.ngc run to mill edge. The cutter completes a pass, moves out of the way so the part can be flipped, then the other side is milled resulting in correct overall length. All parts processed.    
+________________
+6) Center drill installed and oseheatsink2.ngc is run to center drill tapped hole. All parts processed.  
+________________
+7) oseheatsink3.ngc is run to center drill 4mm side holes. All parts processed.    
+________________
+8) oseheatsink4.ngc run to thru-drill 4mm holes.  Only a single parallel can be used and care must be taken that it is on the front side. If the parallel is to the back, the bit will crash.  All parts processed.
+     
+________________
+9) oseheatsink5.ngc run to thru-drill the 6mm hole. All parts processed.    
+________________
+10) Hand tapper set up with 6mm tap. All parts processed.
+________________
+  
+  
+
+11) tapped parts deburred and sanded.

@@ -1,0 +1,72 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQ1e_Hy8hF6YwdxUo5JimcV0Yt8CmKQ61F5e62dYLCqYJu8_tQV3Kn28hHojbKBG1yh0SbJcNeO3BHx/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Universal_Axis_Designer_in_FreeCAD
+
+## slide 1
+Required Features of Axis
+
+See File Simplification Doc
+
+Motor
+
+Plug orientation (default is upper right)
+
+Bolt orientation and location
+
+Nut catcher holes
+
+Concept:
+Use simplified files to keep file size down - including only  critical details. Otherwise, file size explodes beyond practical. Keep Axis file size to under 100k - so a 5 axis machine has a max file size of 500k.
+Belt - without bumps
+Carriage belt catcher - without bumps
+
+Magnet holes
+
+Bolt pattern
+
+Belt catch hole
+
+Belt through hole
+
+Bolt hole pattern
+
+Nut catchers
+
+Rod holes
+
+Rod holes
+
+IDLER PIECE
+
+Belt holes
+
+## slide 2
+Motor Side
+
+See File Simplification Doc
+
+½ piece
+
+Nut catcher holes
+
+Video -
+
+https://www.youtube.com/watch?v=q3xQtt5IZrw
+
+## slide 3
+Whole Axis - use explosion
+
+## slide 4
+Designing Axes
+
+Parameters that change:
+Start with 8 mm - go to 3D Printer Part Library
+Length of rods. Make rods go through entire printed piece
+Location of carriage (make middle the default) - but selectable by a parameter
+Orientation in the X, Y, Z direction
+This allows someone to insert an axis without having to rotate it.
+Motor on the left or on the right (this is a mirror image
+Motor toward or away from you
+Don’t need to draw belt
+8 mm rods vs 1” Rods (25.4 mm) for the 1” Universal Axis - use v19.10
+This is a whole new project here, using 1” axes. These are slightly diferent, not exactly parametric duplicates of the 8 mm version.

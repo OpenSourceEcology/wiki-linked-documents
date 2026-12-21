@@ -1,0 +1,86 @@
+Title: Dev team meeting Apr 30, 2019
+Source: https://docs.google.com/presentation/d/1ipG9KyX1u4fdkgKCyADWSV2CF65M6PL4BJOAvePcfjo
+Linked from: https://wiki.opensourceecology.org/wiki/April_2019
+
+OSE Dev Team Meeting Agenda
+Tues  April 30,  2019
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - heatbed, 3D Printer First Time  Startup, 3D printed circuits; 
+Abe - shelf for 3D printer
+Eric - Titan aero volcano extruder  
+Jon 4/30 update - MES SQL Architecture 
+
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+   
+
+Notes
+
+
+
+Marcin - https://www.youtube.com/watch?v=C7_lGd7wfGQ&feature=youtu.be - Sam Smith extruder screw 3d printer extruder
+https://wiki.opensourceecology.org/wiki/Auger-Based_3D_Printer_Extruder
+https://wiki.opensourceecology.org/wiki/3D_Printer_First_Print - first print
+correction
+
+Jon - SQL Schema for MES Primary Daemons for running the MES system
+Eric - 
+There are Chinese versions of the Aerostruder. Eric has real nozzle; will see how works. 
+
+D3D 19.04
+
+
+Insulated Heatbed
+
+Rod Mounting
+
+Trick for Printing >8” structures on 8” bed
+
+FreeCAD performance?
+
+
+Insulated Heatbed
+
+0.8 nozzle - 4:40 hr
+
+0.4 nozzle - 18:21 hr
+
+
+3D Printed Circuits 
+
+You can print terminal blocks 
+(these here are NOT printed)
+
+
+
+Gitlab D3D Mini PVC Parts and Assembly
+Abe working doc
+Built Shelf for 3D Printer space
+
+Next priorities 
+Reassembly of frame with overhead axis’ with new parts and more accuracy.
+More D3D Mini PVC assembly testing in CAD
+Continue exploring python for freecad
+Abe
+
+Jon
+
+MES SQL tables - orders, customers and other tables 
+https://wiki.opensourceecology.org/wiki/MES_Core_Dispatch
+MES Daemons - Design of the services that will run this
+For example, core dispatch will scan orders and distribute control to other modules. 
+Workflow of an order - Simple 3D print
+Website writes to orders table a request for 1 ABS UAxis End.
+Core daemon scans order table and sees there is an order that is recieved that has not been shipped. It then looks at
+
+Eric/Poli
+Ordered Titan aero and other components
+Will modify the magnetic mount plate to hold extruder from underneath or above

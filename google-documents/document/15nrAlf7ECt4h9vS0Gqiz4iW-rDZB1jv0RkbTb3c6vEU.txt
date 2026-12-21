@@ -1,0 +1,114 @@
+Title: OSE eFactory Network Thinking
+Source: https://docs.google.com/document/d/15nrAlf7ECt4h9vS0Gqiz4iW-rDZB1jv0RkbTb3c6vEU
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Internet
+
+﻿OSE eFactory Network Thinking
+
+
+  
+
+Drawing available in GIMP XCF format at http://bit.ly/OSEFarmGimp
+
+I don’t know if you are really ready to go ahead with this without writing and examining use cases and determining what equipment will be needed, where equipment will be located, and what bandwidth is likely to be involved, which is what I would be doing. I would also be thinking about the Internet of Things and wireless access everywhere.
+
+I definitely would not be installing fiber to dig up and connect to later. Maybe have a pipe from the building I identified as Node C below,  to a pit that you can trench to later.  Otherwise, if you know there will be buildings towards F you could surface the fiber in that vicinity and cap it in a PVC Pipe?
+
+This is a draft of what I would be thinking about if I were planning to do what you have talked about.
+
+Some budgetary estimates are provided in http://bit.ly/OSENetworkSpreadsheet
+
+NOTE that the spreadsheet has multiple pages 
+
+
+________________
+0) I strongly recommend Microtik equipment (https://mikrotik.com/products). It is used by thousands of ISPs and telcos around the world, and there is nothing available that comes close to matching its cost effectiveness for the performance and manageability their equipment delivers. If you need help in setting up, configuring or diagnosing issues, you have only to ask.
+
+
+1) Normally the majority of the cost of sub-surface reticulation is the labor and equipment, the fiber is a very small component. Adding to the network later is a major pain. A damaged fiber can be a disaster if there are no spares. So, while you have a trench open, I suggest running (from bottom to top):
+
+
+1.1) A powerline (think 4 core aluminum (L1-L2-N-G) which is cheap allowing split phase 240 access at any point). Bringing it to the surface to an outlet every 50' or 100' allowing access to power right down the property. See https://www.calculator.net/voltage-drop-calculator.html for sizing. Also allows access to power for networking and computer equipment anywhere on the line. NB, if you use cheap aluminum cable, you will need to transition to copper pigtails using a code compliant connector to avoid galvanic reactions to connect to the outlets. This has not been priced (typically a few dollars each for Alumicon. See https://www.google.com/search?q=AlumiConn and https://www.acdcusa.com/aluminum-mechanical-lugs-ka/) as it will depend on the cable technology selected. Use of appropriate dielectric grease in all connectors is strongly recommended
+
+
+1.2) Fiber. Discussed below. Basically you always want at least one pair to be available on each leg in case of issues. Use single mode fiber (9/125) and LC terminations. You could save a little (about $200) by using a cheaper fiber for some long runs, but then again, you lose flexibility. If you use 24 core (12 pair) fiber on all runs, then equipment placement is completely flexible and you will have spare pairs available for future expansion. So this is the recommended installation. So while I describe the installation below as if using 12 core and 6 core fiber, I would strongly recommend using 24 core only. If you don't adopt this recommendation, you should be able to buy reels of fiber cheaply on-line. One 6 fiber and one 12 fiber. While a shortage of fiber can be addressed by using CWDM or sacrificing bandwidth, the former is far more expensive than the fiber, and the latter far less secure (and may performance limit you in future).
+
+
+1.3) Water. A 1" to 2" line with 3/4" standing frost-proof yard faucets spaced apart at distances where a suitable length hose reaches within a block of the property, allowing delivery of water for agriculture, construction and fire suppression. As this is the most challenging to deal with without damaging the trench walls, this is definitely the thing to add last. Note that you could glue up PVC sticks and lower them into the trench, but PEX or polyethylene is far less likely to suffer frost damage.
+
+The facets recommended have a valve at the base of the riser. They self drain the standpipe when closed. The best way to install them is to drill a hole large enough for the faucet 2 feet deeper than the trench for the pipe, 5’ or more away from the trench. fill the bottom 2’ with gravel (as a soakaway pit), cut a feeder trench from the main trench to the hole, assemble the pipe on an el connected to a T in the main pipe and lower the main line and the standpipe into their respective positions. Backfill and tamp the standpipe with gravel, tamping it every 6” to 1’ below the surface, then backfill with 6” of clay to form a rain seal and dirt above that unless casting a concrete base, which can be nice for filling buckets and preventing a muddy mess around the faucet.
+
+In Winter all that is needed is to attach an airline at the feeder and open the last faucet. Apply compressed air until no more water emerges from the last faucet. Close the faucet to prevent bugs from wintering in the line. System winterized!
+
+
+1.4) Tracer A single 14 Gauge wire. This should be run about a foot above the fiber. It should be brought to the surface at each node. If splices are unavoidable, they should be mechanically tied and the joint encapsulated in an epoxy filled connector, or the wires brought to the surface in NMT and terminated in a well-marked, sealed, waterproof junction box.
+
+
+2) Without a full time networking person, it makes sense to keep networks as simple as possible. This is why a single router switch operating as a bastion router, serving separated server, cabled, public and private wireless networks, and the entry switch feeding downstream switches allowing any port in the network to be conceptually managed as a router port, makes a great deal of sense. This can also provide a great deal of flexibility in where things are located. The downside is that you need more capacity in your cabling, but the additional cost is small in comparison to the flexibility gained.
+
+
+2.1) Not knowing the names of things, or locations, I redrew your sketch map. Attached. The colors used are only to allow seeing the different segments more clearly and have no meaning.
+
+
+2.2) Assuming that the switch is installed at C (because physically that makes the most sense), that the incoming fiber from your ISP terminates at A and that your proposed tower is at E.
+
+
+2.3) From A to E a 3 pair fiber (6 fibers). 1 pair for public WiFi. 1 pair for private WiFi. 1 pair spare. The incoming fiber from the ISP should be terminated in the same rack as 2.3 and 2.4, and patched to the A-B fiber.
+
+
+2.4) From A to B a 6 pair fiber (12 fibers). 1 pair for Internet access. 1 pair for public WiFi. 1 pair for private WiFi. 1 pair for networking at A. 2 pairs spare.
+
+
+2.5) From B to C a 6 pair fiber (12 fibers). 1 pair for Internet access. 1 pair for public WiFi. 1 pair for private WiFi. 1 pair for networking at A. 1 pair for networking at B. 1 pair spare.
+
+
+2.6) From C to D a 6 pair fiber (12 fibers). Allows flexibility of purpose at D.
+
+
+2.7) From C to Fmajority of the a 3 pair fiber (6 fibers).
+
+
+3) A suitable router/switch is the Microtik CCR1072-1G-8S+ (1U rackmount, 1x Gigabit Ethernet, 8xSFP+ cages, LCD, 72 cores x 1GHz CPU, 16GB RAM, up to 120 million packets per second, 80Gbps throughput, RouterOS L6) ($3050).
+
+
+Port Allocation would be as follows
+
+
+1 Internet
+2 Public WiFi
+3 Private Wifi
+4 A
+5 B
+6 C
+7 D
+8 F
+
+
+At any point you can add additional switches to expand the ports available, and treat them as virtual switch ports on your core switch router.
+
+
+3.1) Cheaper approaches are certainly possible, e.g. CCR1016-12S-1S+ (1U rackmount, 12xSFP cage, 1xSFP+ cage, 16 cores x 1.2GHz CPU, 2GB RAM, LCD panel, Dual Power supplies, RouterOS L6) ($745) but the above offers performance that should satisfy your needs for a very long time, and not having to change out network components is a very major positive.
+
+
+4) Acquire 6 S+2332LC10D (pairs of SFP+ (10Gbit) modules, 10km, for single optical cable $349.00) to terminate your internal fibers, plus one terminating SFP module to match your telcom provider specs, plus an SFP module to match your radios (when you get there).
+
+
+5) Acquire 6x CSS326-24G-2S+RM ($139 + SFP module) (SwOS powered 24 port Gigabit Ethernet switch with two SFP+ ports in 1U rackmount case) to have one for each building, plus an on-site spare (as cabled systems are not nearly as reliable as finer, being much more prone to issues from static/lightning).
+
+
+6) At each node, use a wall mount rack box (unless you are placing a server rack there) to hold pull out or swing out cassettes carrying terminations. If you are following the recommendations above, then cassettes terminating 6 pairs will work perfectly, two or four per node, one for each cable. Label all ports. Use a single naming scheme and sensible terminations. Use LC-LC patch cables to loop forward, allowing easy testing.
+
+
+e.g. A-B-1-O is the first fiber pair in the A-B route and is an outgoing signal (viewed at the switch).
+C-D-3-X is the third fiber pair in the CD route and is the incoming signal (viewed at the switch).
+
+
+7) Buy a cable shear (although you can avoid it by working carefully, stripping the jacket, cutting the armor, and cutting the fibers and kevlar, there is always a risk of contamination which is avoided by using shears).
+Buy an armor stripper.
+Rent a termination tool kit for non epoxy terminators.
+Buy the suggested (cheap cable testing equipment). That will provide a good go/no go test for each leg and the complete run both during installation and after (Document testing process at installation). Only if problems arise will it be necessary to rent a suitable tester to characterize the line and identify fault locations.
+
+
+Any time the cable is cut, indoor or outdoor, cap it with a heatshrink cap unless terminating it immediately. A propane blowtorch or heatgun can be used for this purpose.
+
+
+Always leave the greater of 10% or 20' carefully rolled and strapped at each end of the run, so as to ensure that you always have cable available for splicing. Be very aware of the minimum bend radius and make sure that everyone involved understands this to avoid expensive and annoying damage to cables.

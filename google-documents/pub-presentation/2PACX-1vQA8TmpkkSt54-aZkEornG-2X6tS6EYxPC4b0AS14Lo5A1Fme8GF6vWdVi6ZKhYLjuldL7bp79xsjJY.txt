@@ -1,0 +1,67 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQA8TmpkkSt54-aZkEornG-2X6tS6EYxPC4b0AS14Lo5A1Fme8GF6vWdVi6ZKhYLjuldL7bp79xsjJY/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Porting_Sweet_Home_3D_Files_to_FreeCAD_for_BOM_Generation
+
+## slide 1
+Multiple import works if -
+Make sure Blender doesn’t split the objects into parts. Do not check any of these checkboxes -
+
+Porting Multiple Sweet Home 3D Parts to FreeCAD for BOM Generation
+
+## slide 2
+Porting Sweet Home 3D to FreeCAD for BOM Generation: Problem Statement
+
+Problem statement: We want to export files from SweetHome3D to FreeCAD for purposes of Master BOM generation. Export from SweetHome3D is an option, though there are 4 caveats:
+
+1. exported file is in mesh format
+2. export is not clean, as sometimes there are artifacts when the file has many parts in it
+3. the object appears 10x too small
+4. names are not retained, so tracking parts is harder
+
+Essentially, the SweetHome3D file is not portable, meaning that we need a work-around.
+
+To address these 4 items we:
+
+1. Live with mesh format. When you convert to shape, the disadvantage is that the shape ends up having superfluous vertices (triangles), and the shape also take more memory (3k vs 10k, for example). Thus, for SweetHome3D-generated items, we can keep them as meshes - which can still be rotated and moved, but not scaled (except through the Python console).
+2. Need to export one part at a time from SweetHome3D - but this can also be done as a batch with the SweetHome3D XML Exporter
+3. Scale the object in bulk in Blender
+4. Names are retained as shown on next page.
+
+Future work:
+1. SH3D can be upgraded to export OBJs without breaking them into surfaces.Done already with Sweet Home  XML exporter
+2. 10x factor can be corrected in SweetHome3D source code
+3. This could all be automated.
+
+## slide 3
+Plugin to Import Sweet Home 3D Into Blender
+
+See this thread at SH3D Forum on exporting from SweetHome3D. Summary: use export plugin in SH3D, and import script discussed here in Blender.
+
+Blender 2.80 version of importer appears in repo.
+
+To export HTML5, go to Tools in SweetHome3D. Straightforward.
+
+Steps: 1. Use the XML/OBJ exporter.
+
+How to install a SH3D Plugin? Simply place .sh3s file in the .eteks/sweethome3d/plugins of your user folder.
+
+In SH3D, export XML/OBJ - it will give you a bunch of parts.
+
+In Blender:  Go into  Scripting, run the script - when prompted for the XML export zip from SH3D, open it. And bingo - all the names are preserved in FreeCAD.
+
+Note that I don’t need to erase the component sides which are
+visible in the Blender part tree:
+
+## slide 4
+Open Sweet Home 3D file
+Click on part you want in the part list
+Export as OBJ
+Export Selection - NOT all
+Scale 10x in Blender
+Import 1 by 1 object - NOT!
+There is a Batch OBJ Import plugin
+Import into FreeCAD
+Note - do not convert from mesh, as mesh file takes less memory
+For reverse engineering, erase the Sweet Home file at the end
+
+Porting Sweet Home 3D to FreeCAD for BOM Generation One Part at a Time - Note we want to to do a batch of component parts, not the whole assembly as one part. Thus, this page is deprecated as inefficient.

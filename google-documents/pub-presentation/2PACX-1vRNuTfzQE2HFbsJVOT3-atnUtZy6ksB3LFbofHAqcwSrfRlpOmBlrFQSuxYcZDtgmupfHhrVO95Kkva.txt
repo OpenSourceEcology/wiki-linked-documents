@@ -1,0 +1,135 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRNuTfzQE2HFbsJVOT3-atnUtZy6ksB3LFbofHAqcwSrfRlpOmBlrFQSuxYcZDtgmupfHhrVO95Kkva/pub
+Linked from: https://wiki.opensourceecology.org/wiki/February_2018
+
+## slide 1
+OSE Dev Team Meeting Agenda
+Tue Feb 6, 2018
+2 PM CST USA time
+
+1. Agenda - Progress Reports
+a. Digester
+b. Roadmap doc needs permissions open
+c. Template - wiki
+d. Filament runout sensor
+e. D3D Australia
+f. PVC Pipe -
+2. Task Allocation
+a. Note taker
+b. Meeting Maintainer
+i. Embed meeting on Dev Team Log
+ii. Insert current Effort Graph
+iii. Post notes and video on OSE Workshops FB page
+iv. Organize old meetings - hide older than 1 month
+v. Assign Roles and Introduce the meeting
+
+## slide 2
+Bio-digester as replicable part of the SEED eco home.
+Macerating pump sourced from sink and toilets to provide biomass.
+Separating toilet system separates biosolids from waste liquids.
+Produces syngas from digested biosolids
+3M^3 gasbags to store
+Maintained at 100F to keep microbes happy from solar heat water or back electric heating options.
+One cubic meter gas per day production, per unit.
+Operations:
+Initial fill with water to inhibit outputting air.
+Roadmap:
+Seedhome workshop in Utah.
+Huge market, high demand.
+Frame construction in october.
+Can rent brick presses!
+Aquaponics build.
+High demand.
+Seed eco home - Katrina is detailing design and workshop running / codes. Going to be a full publication.
+Arckit.com kit for producing models of housing that is 3d printable, would allow customers to visualize house.
+This is one of our seed eco home kickstarter rewards we must deliver.
+We are beyond this because we can design models that correspond directly to actual build, not concept. Will be close to reality.
+3D printing
+Thunderhead printer head is advancing. Being done in solidworks.
+12 inch print bed standard D3D.
+Will PVC give us accuracy?
+Workshops
+Filament extruder
+Products from workshops
+3d printer microscope with USB camera
+Cordless drill
+Drone
+Laser heads, phone, ect.
+
+Notes
+
+3d printing cont.
+Toolkit for this
+CNC torch
+Bigger motors and belt and height control to be worked on this week. Looking to have it start cutting parts.
+PV system
+5KWH good batteries for PV systems
+Templates on wiki [IMPORTANT]
+How we can make better burndown documents over time
+Template:gVcs header on wiki
+By calling GVCS header it creates a header with proper names, seeds several child wiki pages that are related to the name of the parent.
+Roberto on 3d3 prusa extruder work
+Having a few issues with sensor holders
+Extruder system is 4 separate units.
+
+## slide 3
+https://www.facebook.com/groups/398759490316633/permalink/781013478757897/
+Plumbing complete
+
+Biodigester Work
+
+## slide 4
+Adapted Prusa i3 MK2 extruder - D3D CAD
+
+Link
+Nice!
+
+## slide 5
+D3D - Filament Runout - Jon Takacs (TakacsLog)
+
+SOFTWARE
+Identified section of marlin configuration.h that enables filament runout feature. (UNCOMMENT LINE 827)
+The default code operation when this becomes de-energized is to execute the FILLAMENT_RUNOUT_SCRIPT, which is the M600 GCODE command.
+The basic procedure will move the print head away from the print, eject the filament, wait for new filament to be inserted and the user to confirm, load and prime the filament, and continue with the print.
+I’ve ordered a RAMPS and will test on my printer this week. I’m puzzling out what constitutes a “confirmation of filament load” still.
+
+Example print of a filament sensor from Thingiverse:
+
+HARDWARE
+-The sensor is a normally open spring limit whisker switch, like the endstops that is held closed by the presence of filament. You can see the hole for the filament below. This solution is simple and most easy to replicate.
+-For our RAMPS boards, this uses servopin3. Can also be redefined per notes in FW below.
+-Non-users will be required to Jump servo pin 3 if not using this feature to avoid triggering. Marcin points out maintaining a HW change is easier than maintaining a Software change.
+
+## slide 6
+Power Cube, Auxiliary (no Hydraulic Tank)
+
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd
+
+http://opensourceecology.org/wiki/Power_Cube_v17.11
+
+Coupler 2.5” thick, 3” long
+
+25GPM filter
+
+## slide 7
+Based on http://opensourceecology.org/wiki/Rainwater_Cisterns CAD parts
+
+PVC workbench - https://github.com/rkrenzler/ose-piping-library
+
+Exising pipes workbench - https://github.com/oddtopus/flamingo
+
+Biodigester CAD - Building on Ruslan’s PVC PIpe Library
+
+## slide 8
+D3D Australia
+
+Changed extruder geometry to suit the current position of the heated bed.
+Replaced Z-axis motor just in case and reset the steps/mm to 80 for that axis.
+Connected the machine to a different laptop  with a different OS.
+Put the machine to work and the result with the cube was the same as before: the bed does not seem to be moving at all, or moves very little, during the first five or so layers. The result is a print with a squashed base and a reduced overall height.
+Current start GCode settings in Cura. / Current geometry.
+
+## slide 9
+Unable to assist to today’s meeting. Germán.
+
+Questions/Comments

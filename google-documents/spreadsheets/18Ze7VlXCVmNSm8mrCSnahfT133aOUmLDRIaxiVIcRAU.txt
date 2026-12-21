@@ -1,0 +1,326 @@
+Title: Makernet Platform Survey
+Source: https://docs.google.com/spreadsheets/d/18Ze7VlXCVmNSm8mrCSnahfT133aOUmLDRIaxiVIcRAU
+Linked from: https://wiki.opensourceecology.org/wiki/Open_Source_Hardware_Directory
+
+## sheet: Introduction
+Introduction
+We are building the case for an open platform for making and distributed manufacturing that makes a difference.
+We are also building a global, grassroots community to support this making and manufacturing for humanitarian & development needs.
+This Workbook serves as database for learning what tools, platforms and resources (mainly digital) may advance the effectiveness of both of the above. As well as be a resource for others seeking to solve problems / leverage opportunities in this space.
+We invite you to add your thoughts, experience, insights to the relevant tabs.
+This is a living workbook.
+If you have questions about this, or would like to be more involved, please feel free to contact:
+Eric James
+Fieldready.org
+Eric@fieldready.org
+Naiomi Lundman
+Curator, Humanitarian Makers
+info@humanitarianmakers.org
+## sheet: Instructions
+Instructions
+This Workbook is (1: blue tabs) a review of potential platforms and tools which could be used to support hardware design collaboration. Please help us understand what features might be useful, and what platforms are out there already which could be built upon or used as inspiration.
+It is also (2: green tabs) a database of ecosystem actors that start the loop (need-knowers) and close the loop (marketplace).
+Please review the tabs that are relevant to your experience and knowledge. For each tab, in the gray column, C, please mark which platforms you prefer to use, and in the D column, state why and what about it you like. Please mark your comment with initials [AB] so we can identify different comments in the same cell (or use Google's comment function).
+Please add a row for any platform/tool/resource we have missed. A URL will be really helpful! If there are essential features we are missing, please add a column at the right with the feature.
+Some have already been reviewed in detail, and these are indicated by the color coding.
+Color Coding:
+	Yes
+	Partially
+	No
+The color coding is for column F and to its right.
+The STATUS column has its own unique color coding.
+If you have any questions about this, or would like to get more involved, please feel free to contact:
+Laura James			Naiomi Lundman
+Fieldready.org, cofounder Cambridge Makespace			Curator, Humanitarian Makers
+laura.james@fieldready.org			info@humanitarianmakers.org
+## sheet: File Sharing Platforms
+Assessment of File Sharing Function				See Instructions tab for guidance on how to complete this spreadsheet.
+*optional but helpful					Makepedia must haves									Makepedia nice to haves
+Primary function	Site	Your preferred platforms (mark with your initials*):	Your comments (mark with your initials*):	STATUS (Active, Static, Closed)	open access - no paywall	easy to use	mobile ease of use	flexible format, both of files stored and documentation		supports comments/ reviews/ discussion	allow backup/ archiving - no tie in to one organisation	provide some form of revision control	no user name required for basic access (eg download of a file)	supports conversion of file formats	platform is open source	user retains ownership of uploaded design / licensing	customisation - whether the design can be modified or configured through the platform site	platform supports derivative designs, records collaborators on a design	articles/users
+File sharing	Pinshape			Active	yes, need an account; sell or share options	yes	appears simple, straightforward	stl and obj design files, youtube, post		yes (contests, blog, forum, ambassadors, materials guide)	individual design download only	yes (others can't modify, only collect/download)	yes	not sure	formlabs family	yes, DMCA support	no	no, just collections & new uploads	200k+ users, 500k+ designs
+File Sharing	thingiverse			Active	free	yes but poor search	android and ios mobile app	Good documentation options, ok file handling	stl, obj, thing, scad, amf, dae, 3ds, x3d, blend, ply, dxf, ai, svg, cdr, ps, eps, epsi, sch, brd	comments only	yes-with external code	limited	yes	no	no	yes	yes	limited	>900000
+File Sharing	shapedo			Changed focus: now construction planning documentation tool	free	yes		Good documentation options, ok file handling		comments only	yes	excellent	yes	limited	yes	yes	no?	excellent tracking of history and collaboration	~100
+File Sharing	3d content central			Active	free	yes	poor	not any more, restricted upload but provides conversion to many other formats. Limited documentation options	.sldprt, .sldasm, .sat, .step, .igs, .x_b, .x_t, .prt, and .asm	comments and ratings	no	limited	no	yes	no	yes	yes	none	>1300000
+File Sharing	youmagine			Active	free	yes	moderate	yes and allows for some conversion. Ok documentaion options	stl, amf, scad, jscad, obj, etc.	comments and ratings	no	no	yes	no?	yes	yes	no?	none	>10000
+File Sharing	TinkerCAD (formerly 123D’s Gallery)			Active	payment allows commercial models	yes	moderate	possibly, aimed at 123d software. Limited documentation options	?	comments only	no	no	no	no?	no	yes	no?	limited	~300000
+File Sharing	self hosted wiki			Active	free	ok for users, less obvious for content generators	n/a	yes but conversion between formats will be challenging	all files	ok	yes	yes	yes	challenging to implement	yes	yes	challenging to implement	challenging to implement	0.0
+File Sharing	github			active	payment allows private repository	intimidating	to explore yet	no limit to files but not set up for 3D models. Very good for flexible documentation	all files	ok	yes	excellent	yes	no	yes	yes	no?	excellent tracking of history and collaboration	>20,000,000
+File Sharing	wevolver			Active	free	yes but no search yet	to explore yet	good documentation options, ok file handling		yes	only on a per project basis	no but coming soon	yes	no	no - but modules may be	yes	no	limited	1600 (active), +10-20%/yr
+File Sharing	Fabble			active	yes	ok for users, less obvious for content generators		Good documentation file format restriction unclear		yes	no	limited	yes	no	yes -through github	yes	no	limited	?
+File Sharing	MyMiniFactory			Active	yes	yes	good	not sure		yes, need an account	no (own files, or download others')	Potentially as a new upload file. Revision control by new file name.	yes	no	don't think so	yes; retain 100% ownership of any design you upload	no	no	200k+ users and 20k+ 3d files
+File sharing	Github			Active	yes	no	no	yes		yes	yes	yes	no	don't think so	yes	yes	no, file uploads only	yes	10m+ users, 49m+ projects, 70% outside US
+File sharing	Shapeways			Active	yes	yes	good	DAE, OBJ, STL, X3D, X3DB, X3DV, WRL For color 3D prints: DAE, WRL, X3D, X3DB, X3DV Textures files: GIF, JPG, PNG Upload as ZIP containing model file and textures		no, but has forum	no	Potentially as a new upload file. Revision control by new file name.	Can buy without account, otherwise need an account.	don't think so, upload as is. No download of design files from others.	don't think so	yes	yes, co-creator model (but basic options only)	no	printed and sold 1m+ user created objects
+File sharing	WikiFactory			in development	yes for public/open projects	tbd	tbd>>>>>	is a goal		is a goal	is a goal	is a goal			wiki		is a goal	is a goal	not yet live
+File sharing	Cuboyo			Active		yes	moderate
+File sharing	Free3D (formally TF3DM)
+File sharing	GrabCAD			Active	yes	yes									private				3.6m engineers
+File sharing	3DAGOGO
+File sharing	Cults3D
+File sharing	Open Things																		low use (seems) / not working fully
+File sharing	youmagine
+File sharing	FabShare			in development	Not available yet
+File Sharing	MakerSpace.com (beta)			in development	Not available yet
+File sharing	Fab Fabbers			static
+File Sharing	Knowables			Closed
+File sharing	Repables			Doesn't seem well used
+Solution repository	high tech humanitarians			website down	yes	OK for users. New files have to be approved? not clear what process is for submission.												no
+Solution repository	techxlab
+Solution repository, 3D	CGtrader
+Solution repository, 3D	Turbosquid
+Solution repository, 3D	SketchFab
+3D space planning	3D Via
+	Uformit			Closed
+	Bld3r			Closed
+	3D Model Free			Seems to be a Junk site		NO
+	FABFabbers			website not found
+Software tool	Polymer project				appears to be a software tool, like git, that can be installed, its not a host
+Contest platform	Desall (formally FabMe)
+	SproutForm			closed
+Graphic design	99 Designs
+3D graphics	SketchFab
+3D personalization process	3DVIA				No (3DVIA Make is cloud-based 3D personalization process embedded in your online store . It provides your customers with an easy-to-use, engaging interface to personalize and order one-of-a-kind, brand-approved creations.)
+Design sharing	Makershare.com
+there's another list of platforms
+	http://reprap.org/wiki/Printable_part_sources
+	see below
+	Website	Status	Upload	Status	Download	Available		Website	Notes	Reviews &	Affiliation
+						Licensing		Source Code		Discussion
+	123D Gallery	Live								1.0	Autodesk
+	3D Part Source	Live								1.0
+	3D Printed Instruments	Live							Aggregator of musical instrument designs
+	3DAGOGO	Live
+	3dburrito	pre-launch								1.0
+	Bld3r	Live	Register		Free	CC +more		Open,AGPL	Bld3r also aggregates objects and tutorials from other sites. Can be slow at times.		Independent
+	British Geological Survey	Beta	N/A		?				fossils
+	CADyou	Dead							Site is dead, domain for sale, as of 4 Mar 2015	1.0
+	CG Trader	Live								1.0
+	CNC King	Live								1.0
+	CreateThis	Live	Mix		Mix					1.0
+	Cubehero	Live	Register		Free	Public Domain and Creative Commons		Some	version control, OpenSCAD and STL previews, group discussions	1.0
+	Cubify	Live								1.0	3D Systems
+	Cuboyo	Live								1.0
+	Embodi3D	Live	Register		Free	Creative Commons			Anatomical, Biological, and Fossil Models, Forums, Blogs, Biomedical maker community
+	FAB Fabbers	Down	Register		Free	TBD - Seems your GitHub license applies.			Upload from GitHub repository. Their CDN connection seems to be down as of 4 Mar 2015. So files cannot be downloaded, and pages render in a broken manner (without images etc).		Independent
+	Fabster	Live
+	Forme It	Dead							No DNS record as of 4 Mar 2015. Domain is still registered, though.	1.0
+	Github	Live								1.0	Github
+	Githubiverse	Live
+	Grab Cad	Live	Register		Yes					1.0
+	i.materialize	Live								1.0
+	Instructables	Live							search for "3D printing"	1.0
+	Libre3D	Live	Register		Free	Public Domain and Creative Commons			Adrian Bowyer (Inventor of RepRap) is a board member. 3D Models (STL and SCAD) are downloadable and attributed.		Independent
+	MakerLove	Live							NSFW, adult themed
+	MakerShop	Live								1.0
+	Mixee Labs	Live								1.0
+	MyMiniFactory	Live								1.0	iMakr
+	NASA 3D Models	Live	N/A		Free				spacecraft models, 'Made In Space wrench'
+	NIH 3D Print Exchange	Live	N/A		Free				anatomical and biological models, labware, molecules		U.S. Department of Health & Human Services
+	OpenBuilds	Live	Register		Free				Instructions and build files for 3D Printers, CNC Routers, Laser Cutters/Engravers, and more
+	Parametric Parts	Live	Register		Mix	CC & commercial		Some	Parametric scripted models through CadQuery, based on FreeCAD
+	Pinshape	Live	Mix		Mix	CC, Personal, Secure Streaming			Focused solely on files for 3D printing
+	Pirate Bay Physibles	Live	Free		Free				NSFW, Downloads via BitTorrent. May be down in your jurisdiction at times - you'll have to search for a proxy if you really want to use it.	1.0
+	RAScomRAS	Live							Spanish Language
+	Repables	Live	Register		Free	CC and GNU +more				1.0
+	RepRap Wiki	Live	Register		Free
+	Rhombik	pre-alpha	Register		Free
+	rinkak	Live							Japanese Language	1.0
+	ShapeDo	Live	Register		Free	CC License			See the "Community Edition" link at the top of the page
+	Sketchfab	Live	Register		Mix				primary emphasis on embedded 3D viewing	1.0
+	SketchUp 3D Warehouse	Live									Trimble Navigation
+	Smithsonian X 3D	Beta	N/A		Register				fossils and artifacts		Smithsonian Institution
+	SproutForm	Live
+	Stanford 3D Scanning Repository	Live	N/A		Free	Full attribution requested. Website states: "not to be used for commercial purposes ... without our permission."			Home of the 'Stanford bunny' and other iconic 3D models. Files in PLY format.		Stanford
+	STLhive	Live	Register		Mixed	STLhive owns all intellectual rights on their designs, but encourage users to modify them at which point the user owns the design.			STLhive designs all of the content offered. STLhive has many models designed to be finished by makers. For Students, Hobbyists and Inventors. Free Models		Independent
+	Sybazaar	Live	Register		Mixed	Creative Commons (or other upon request)			Sybazaar offers hybrid listings; downloadable designs, physical goods/components, or both. All listing types can be free, paid, or auctioned. Storefront feature also available.		Independent
+	The 3D Studio	Live
+	Thing Tracker Network	Early Live	N/A		N/A				See Thing Tracker Viewer here: http://thingtracker.net/tools/viewer/	1.0
+	Thingiverse	Live	Register		Free	CC and GNU +more		Some		1, 2	Makerbot/Stratasys
+	Threeding	Live	Mix		Mix
+	Turbosquid	Live	Register		Mix	Licensing terms and conditions are often unclear.			A commercial site with much free content.	1.0
+	Yeggi	Live	N/A		Mix				3D model aggregator/search engine. Users can submit sites to add to the engine. API available.	1.0	Not stated
+Search engine	Yobi3D	Live	N/A		N/A				3D model search engine. Provide a built-in viewer to see models in 3D.	1.0
+	YouMagine	Live	Register		Free	BSD License, Creative Commons, GPLv3, and GNU-LGPL			They state that "everything you upload will remain your intellectual property which we encourage you to share"		Ultimaker
+## sheet: Know-How Sharing Tools
+Assessment of Know-How Function				See Instructions tab for guidance on how to complete this spreadsheet.
+*optional but helpful					Basics										Features
+Primary function	Site	Your preferred tools (mark with your initials*):	Your comments (mark with your initials*):	STATUS (Active, Static, Closed)	Engagement Rating	Number of Users	Easy to Use	(smart) Mobile Ease of Use	Medium(s) (video, blog, forum, etc)		Findability (will know-how from this platform show up if I type my problem into google)	Searchability (how easy can i find a solution once i am on the platform)	Completeness Gauge	User Ownership / licensing	supports comments/ reviews/ discussion	allow backup/ archiving / offline access	Iteration of content?	If iterable, revision control?	Open-access / free to use	No user name required to access?
+Know-how	appropedia			active	350k+ edits, 28k+ uploaded files; seems activity has decreased over the years	72	wiki platform	Poor	text, forum, photo		Low	Moderate	Lots of content, functioning platform	CC-BY-SA	discussion on articles	print page	yes	tracking of changes	yes	yes, but need one to edit/discuss
+Know-how	Engineering4Change			active	not known	approx 9k US visitors/mth	yes	Good	articles, photos, community		Low (seems need to know about it)	High	Lots of content, active news source, beta solutions library	Solutions Library: Open-source → IP Protected	comments on articles, webinars	download/print page	no	n/a	yes	yes, but need one to comment
+Know-how	Instructables			active	7k (30+ visits/user/mth)	23m unique users/mth	yes	Higher mobile utilization than web	blog, photos, links, video (classes)		Moderate	Moderate	Supported, Complete (Autodesk)	multiple	yes	download files, instructions	no	can add to a collection	yes	yes, but need one to engage
+Video tutorials	YouTube			Active	1 billion hrs / day	1.3 billion	yes	Good	video		High	High	Complete	copyright protection/YT Standard, CC-BY	comments, ratings	sharing - yes, downloading: "You shall not download any Content unless you see a 'download' or similar link displayed by YouTube on the Service for that Content."	no	no	yes	yes, but need one to upload or comment
+Video tutorials	fixperts			active	not known	"thousands"	yes	Good	video, blog		Low (seems need to know about it)	Leveraging YouTube. On site, low searchability.	Functioning, supported, dedicated team. Ongoing work.	The ideas, inventions and intellectual property belong to those who create them.” (Fixperts Education Project Guidelines, page 4) In the Works, it seems.	no	depends on video source	no	no	yes	yes
+Know-how	Quroa			active	not known	100m unique visitors/mth	yes	mobile app, good	text/Q&A		High	High	Complete, ongoing, supported	Retain ownership, but Quora has full rights to it as well as other users.	Just Answering questions.	can share Q via social media	Just answering.	n/a	yes	yes, but need one to comment
+Know-how	WikiHow			active	Comscore ranks wikiHow in the top 150 most visited publishers in the world.	How to listen to baby's heartbeat - 90k+ views	yes	good	illustrations/photos, instructions/text, Q&A		High	High	Complete, ongoing, supported	Creative Commons	Expert reviews, comments, Q&A	print	can edit, comment	doesn't seem so?	yes	yes
+Know-how	WikiFab			active	not known	not known	yes	good	video, text, photos, forum (french)		Low (may be aided by wiki familiarity)	High	Beta version	Creative Commons Attribution, Attribution, Attribution-ShareAlike	Discussion, comments	no	yes	yes	yes	yes, but need one to edit
+Community / Video tutorials	Hackster		largely a hardware developer community, makers appear to be a tag-on. nl	active	35k members (unsure of engagement level)	200k+	yes	good	video, text, photo, communities, links to design sites (github)		Low (seems need to know of it)	Moderate	complete, functioning	Liability on uploader. Content will be used by Hackster and others.	comments, discussion	share via social media, download design files	not on site, but possibly on 3rd party design file site	not on site, but possibly on 3rd party design file site	yes	yes, but need one to comment, etc.
+Video tutorials	Vimeo			Active	280m viewers/mth	35m registered users (70% non-US)	yes	Good (mobile app)	video		High	Moderate	Complete, an established business	user owns content and information; vimeo has non-exlusive rights; viewers have right to view; can pay for more protections.	comments	no, share via link	no	no	yes to watch	No, unless just watch
+Community	G+			Active	not known	300m+ active users/mth	Yes	moderate	photos, videos, text		High	Moderate	Complete, not a priority for Google (little improvements)	no protection, user defined	comments	share, print	no	no	yes	yes, but need one if comment
+Professional connection	LinkedIn			Active	3m share content weekly	467m+ users/mth (70% non-US)	yes	moderate	photos, video links, text, blog, posts		High	Low	Complete, an established business	user owns content and information; linkedin has non-exclusive rights, option to use Creative Commons license.	comments	no	no	no	need a login	no
+News sharing (Personal, organizational)	Facebook			Active	1.1b active DAILY users	1.7b active users/mth (>75% mobile)	yes	good	photos, video links, text, events		high	moderate	Complete, an established business	user owns content and information; fb has non-exlusive rights	comments, discussion	no	no	no	need a login	no
+Know-how	HighTechHumanitarians			domain down
+News sharing (Personal, organizational)	weibo			Active	100m messages posted daily	313m active mthly users	likely	good (80% users on mobile)	all social media functionality rolled into one		high	not sure	complete	n/a	can comment, like, engage	doesn't seem so	n/a	n/a	need a login	no
+group chat	wechat			Active	846m daily users	846m active mthly users (1b accounts)	yes (like whatsapp but more)	yes (significant majority)	video, voice, photo, text, links		high	Low (only search by IDs)	complete	n/a	can comment, like, engage	doesn't seem so	n/a	n/a	need a login	no
+Know-how	Alchematter			in progress (last blog post was 2013…)
+Know-how	Honeybee network			one way sharing
+Know-how	AfriGadget			closed
+Video tutorials	ApproVideo			seems unmanaged
+Know-how	Seeeed / Open Parts List			open parts list 404 error
+Community / Know-how	farmhack			low activity
+Educator	MakerSqr/Hack Reactor			code education/engineering
+Software	docubricks			software tool
+## sheet: Community Platforms
+Assessment of Community Function				See Instructions tab for guidance on how to complete this spreadsheet.	Evaluation framework source
+*optional but helpful					Capabilities within a Community						Community Participation						Moderation & Administration						Architecture			Product Viability					Company Viability
+Primary function	Site	Your preferred platforms (mark with your initials*):	Your comments (mark with your initials*):	STATUS (Active, Static, Closed)	Communication Channels	Collaboration Methods	Search		Mission Centric & Nurturing	Reputation Systems	Connection Methods / ease of use	Mobile Ease of Use	Customization	Personal Profile Mgmt	Member Content Creation	Licensing / Ownership of Contributions	Comm & Coll Systems Mgmt	Member & Group Mgmt	Moderation	Content Mgmt	Engagement Tools	Reporting & Analytics	Integration	Scalability & Availability	Security	Product Background	Installed Base	Target mkts	Pricing / open-access	Internationalization	Company Background
+Design introduction	https://crowd.globalhumanitarianlab.org/			active	social media	comments, links to design/dev build platforms	Basic		Clear mission, nurturing not yet	none	comments only, straightforward design descriptions	basic	no	no	comments and links to creations	not stated	basic		unknown, appears moderated	yes, blogs, postings	comments only							makers	free	english only currently	questionable, appears has solid funding sources, new and learning
+Crowd design of Stethoscope	EchOpen			active	social media, github, slack	github	Good		Clear mission, strong focus on one device	none (unless through Github)	comments,	basic	no	no, unless through Github	design dev	Software is under BS3 licence Hardware is under GPL 3 licence adapted to the hardware Content is under Creative Commons : CC BY SA (Attribution and Share Alike)	highly organized web interface, leverages github for file sharing, design dev, uses mediawiki for collaboration	mediawiki	seems static (no changes to wiki in last 30 days)	yes, wiki, web	wiki, github, slack, social media			potential		outsourced to 3rd party platforms		makers, medical	free	english, french?
+Supply value chain for housing - development	Wikihouse			active	social media, slack,	slack, member-only	seems using standard tools with acceptable search (github, wiki, gitdoc)		Yes re mission, nurturing unknown	Seems so (badges, product inclusion, appears to be fee-based access)	seems set up for efficient connection, but not fully utilized yet	not sure	behind paywall	behind paywall	behind paywall	owned by wikihouse foundation, seems contributors are businesses/have capital and can own or keep contributions proprietary												builders, designers, architects, any interested in house dev	$1k-$50k memberships		WikiHouse Foundation is a non-profit open technology foundation, based in the UK. Our purpose is to allow companies, organisations and governments to work together to develop new open technologies, standards and common infrastructures for housing and sustainable development.
+Community discussion	Reddit			active	posters add links to work (youtube, imgur, thiniverse, make4.io, etc), add content and images	forum/listings	Good		information source	points awarded	comments	android and iphone apps	no	yes, basic	comments and links to creations	Can copyright personal content and have some protection support through DCMA requests; Reddit has full rights to all content.	distinct online communities, created by members	volunteer run	yes, volunteers per community (subreddits)	think so	members vote on stories/content			234 million unique users/mth...2017 #4 traffic site in US / #14 in world.				wide audience scope	free, open-source code	Posts are English only. Reddit offers multiple languages for its website.
+Community discussion	Multimachine yahoo group			active	yahoo group (forum)	emails/forum/list serve/phone/skype	basic		yes: building machines, specifically the multimachine	no	comments	basic	no	yes, yahoo standard	comments, attachments and links to creations	yahoo has full rights to content made public (not open only to group members)	basic	database, files, events, discussion, polls	group manager	not really	yes							wide audience scope	free, yahooID to do more than comment or join	yes	group has stated that yahoo is closing down group management soon. discussions of moving to different platform.
+Community platform	hylo			active	direct messaging,	comments, posts, api to most social media and cloud drives, events; specific to matching offers and requests	basic		create own communities; up to community to be centric and nurturing	yes, show activity and thanks	web, mobile, email	has an app	minimal	minimal	comments, attachments and links	Creative Commons “Attribution” license if posted publicly. member rights ownership otherwise. however read fine print.	yes	yes, can know: Has the skills you need Is working on cool projects Is available to support you Needs your help; Hylo helps move members up your ladder of engagement, identify, retain and motivate supporters, and unlock the latent capacity in your network.	yes, links to slack, can add moderators, beta permissions	topic management	yes	no?	slack	for groups that outgrow slack		open-source		wide audience scope	free and premium features; open-source		start-up, some features in beta
+Community / Video Tutorials	Hackster			Active	project posts, comments, share via social media	video, text, photo, communities, links to design sites (github)	Basic		up to community managers	yes, more sophisticated (like, replicate, view, difficulty rating, followers, following, # of projects)	web, mobile, share via social media	good	white label option (paid); some free customization features	yes	yes	Liability on uploader. Content will be used by Hackster and others.	unsure, seems likely	unsure, seems likely	unsure, seems likely	More biz options (paid) like tutorials, contests, live, bounties	challenges, projects, similar to instructables + github it seems but not all the same features	yes @ least for funded challenges ($25k+)	APIs	200k+ users				corporate, hardware crowds	free, need to join, prerequisites to be listed; business version (private label) $5k+
+Community talent	Kumatoo			active									no	maybe	maybe		no	no	no	site owner only	no	n/a
+Community	Open.co			active
+Community talent	Collaborizm			active
+Network	Connected Humanitarians
+Know-how	HighTechHumanitarians
+Community	Makers4Humanity
+Community talent	Maker4Good
+Network	makernurse			active
+Community / Know-how	farmhack			low activity
+Community talent	SketchFab
+Community talent	FabConnections
+Crowdsource talent	OpenIDEO
+	G+
+	LinkedIn
+	Facebook
+Information Network	GIG
+Team collaboration	slack
+	discourse
+Professional Resource	https://www.element14.com/community/welcome
+Professional Resource	http://boards.core77.com/viewforum.php?f=5&utm_source=navigation
+design community	http://projects.tomglobal.org/
+Community	Mondialogo			closed
+Community talent	Reallocate			seems static
+Engineering communities	http://www.mastersinengineering.org/top-40-engineering-forums-message-boards			Active
+community platform	http://www.wetipp.com/			Active
+## sheet: Process Collaboration Tools
+Assessment of Process Collaboration Tools				See Instructions tab for guidance on how to complete this spreadsheet.		Yes
+Good problem description:	https://medium.com/enspiral-tales/doing-more-together-together-seeding-a-collaborative-technology-alliance-82243ea30d41					Partially
+Good matrix:	https://en.wikipedia.org/wiki/List_of_collaborative_software					No
+*optional but helpful
+Primary function	Site	Your preferred tools (mark with your initials*):	Your comments (mark with your initials*):	STATUS (Active, Static, Closed)	open access - no paywall	easy to use	Mobile Ease of Use	Searchability	Onboarding Flow	Offline Accessability	Parrallel Collaboration	Private & Shared Areas	Wikis		Web Publishing	Calendaring software	Project Mgmt	Workflow System	Document Mgmt	List Mgmt	XML Forms Mgt & workflow	Discussion	Blogs	Surveys	Ownership / Licensing of Contributions	Time Tracking	Business Intelligence	Charting	Bookmarking, Tagging, Rating & Comments	Social Software	Enterprise Search	Office Suit
+Collaboration	trello			Active	yes	yes							yes
+Collaboration	basecamp			Active
+Collaboration	slack			Active
+Collaboration	piratepad
+Collaboration	freemind
+Collaboration	zotero
+Collaboration	riot
+Collaboration	hackpad > dropbox paper
+Cloud file creation	google apps			Active
+Cloud file storage	dropbox			Active
+Communication	whatsapp			Active
+Communication	wechat			Active
+Communication	skype			Active
+Communication	facetime			Active
+Cloud software	Fusion 360			Active
+Cloud software	Onshape
+Cloud software	3D Hubs
+	pinterest
+	github
+	Coggle
+Collective	Collective Technology Alliance		attempting to link many collaborative tools together...NL
+Community collaboration tool set	PLANET / OPEN CO-OP
+CAD collaboration	GrabCAD Workbench
+Open-souce groupware:::::::::>
+	Bricolage, content management system
+	Collabtive, web-based project management software
+	BigBlueButton, Web meetings
+	DotNetNuke, also called DNN: module-based, evolved from ASP 1.0 demo applications
+	EGroupware, a free open source groupware software intended for businesses from small to enterprises
+	EtherPad, collaborative drafting with chat
+	Feng Office Community Edition
+	FusionForge, has wiki, forums, mailing lists, FTP, SSH, subdomains, hosting, email alias, backups, CVS/SVN, task management
+	Group-Office, Web-based groupware for sharing calendars, files, e-mail, CRM, Projects, Mobile Synchronization and much more.
+	Horde
+	IceWarp Server
+	Jumper 2.0, collaborative search engine and knowledge management platform
+	Kolab Groupware, integrated Roundcube web frontend
+	Kune, collaborative federated social network, based on Apache Wave
+	Loomio, for making decisions together (AGPL).
+	MediaWiki, which provides core content management and integrates with many other tools via extensions
+	ONLYOFFICE Community Server, available for Microsoft and Linux
+	OpenBroadcaster Radio station in a box
+	phpGroupWare
+	Simple Groupware
+	SOGo, integrated email, calendaring with Apple iCal, Mozilla Thunderbird and native Outlook compatibility
+	Tiki Wiki CMS Groupware, has wiki, forums, calendar, ticket system, workflow engine
+	Tine 2.0
+	Tonido, free collaborative software with workspace synchronizing, Web access from personal desktop; cross-platform
+	Zarafa, full MAPI MS Exchange replacement for Linux, GPL+proprietary
+	Kopano, full MAPI MS Exchange replacement for Linux, GPL+proprietary
+	Zentyal
+	Zimbra
+suite for enterprise content management (DMS, WCM, workflow) and collaboration (mail, instant messaging, shared calendars, address books)	eXo Platform												Yes	Yes	Yes	Yes	No	Yes	Yes	No	No	Yes	Yes	Yes		No	No	No	Yes	Yes	Yes	No
+Open-souce project collaboration:::::::::>
+	AceProject, web-based collaboration software for project management
+	Active Collab, web-based collaboration software for project management with invoicing option.
+	Ceiton, workflow-based project management with Gantt chart, scheduling calendar and time-tracking
+	Central Desktop, has project management, wiki, file upload, review and approve, calendar, document management
+	Clarizen, online on-demand, collaborative project execution software
+	Collabtive, web-based project management software for distributed teams
+	dotProject
+	Easy Projects
+	EGroupware, is free open source groupware software intended for businesses from small to enterprises
+	Feng Office Community Edition
+	Fle3
+	Group-Office, Web-based groupware for sharing calendars, files, e-mail, CRM, Projects, Mobile Synchronization and much more.
+	GroveSite, online collaboration, project and document management; online relational database
+	Horde
+	InLoox, web-based project management and collaboration software with Outlook integration
+	Intraboom, web-based collaboration and communication software
+	Mavenlink, web-based project collaboration and management, integrates with Google Apps
+	MetaCommunications, online collaboration for creative projects
+	Mindquarry, has document synchronizing, wiki, task management
+	PBworks is a commercial real-time collaborative editing (RTCE) system
+	phpGroupWare, has a project collaboration module
+	Plone, content management
+	project.net
+	Projectplace, full suite of collaborative project tools
+	Redmine, for software projects includes issue tracking, wiki, basic file and document management with hooks to major version control systems: SVN, Git, etc.
+	Simple Groupware
+	TeamLab, has forums, blogs, bookmarks, wiki, task management, instant messaging, mobile version, CRM, online document editors
+	Trac, has wiki, document management, ticket system and version control system
+	Traction TeamPage integrated action tracking, wiki, live status, notification, and streams organized by person, task, project, and shared permissioned space.
+	web2project, a dotproject fork with active current development and some innovations: subprojects, etc.
+	WiserEarth, social network and database that include an open-source Groupware
+	Wrike, interactive web-based tool for project management and collaboration
+	Zoho Projects, a web-based project management software with collaboration features[11] such as Interactive Feeds, Chat, Calendar, Forum, Wiki Pages and shared Document management
+	Other[edit]
+## sheet: Need-Knowers
+Assessment of Need-Knowers				See Instructions tab for guidance on how to complete this spreadsheet.		Yes
+						Partially
+						No
+*optional but helpful					Contacts and Background
+Primary function	Need-Knower Organization (bricks or web) or Individual	Have relationship with (mark with your initials*):	Your comments (mark with your initials*):	STATUS	Contacts: Point Person (email, phone, etc)	Contacts: Location (city, state, country)	Website		Knowledge/Need Focus, Sector Focus	Years Working in Humanitarian Context	Readiness to Engage Rating (unknown, low, med, high)
+Need-Knower	zebredamakesitwork										unknown
+Need-Knower	adaptivedesign										unknown
+Need-Knower	engineeringathome.org										unknown
+Intermediary	Field Ready			Active	Mark Mellors, mark.mellors@fieldready.org	Nepal, Turkey, Jordan	www.fieldready.org		WASH, Med, Shelter (expanding scope)		high
+	Practical Action			Active			https://practicalaction.org/disaster-risk-reduction				unknown
+Need-Knower	Needs List			Active
+## sheet: Marketplaces
+Assessment of Marketplaces				See Instructions tab for guidance on how to complete this spreadsheet.		Yes
+						Partially
+						No
+*optional but helpful
+Primary function	Site	Your preferred marketplaces (mark with your initials*):	Your comments (mark with your initials*):	STATUS	open access - no paywall	easy to use	Mobile Ease of Use	flexible format, both of files stored and documentation		supports comments/ reviews/ discussion	allow backup/ archiving - no tie in to one organisation	provide some form of revision control	no user name required for basic access (eg download of a file)	supports conversion of file formats	platform is open source	user retains ownership of uploaded design / licensing	customisation - whether the design can be modified or configured through the platform site	platform supports derivative designs, records collaborators on a design	articles/users
+Marketplace	AliBaba / AliExpress
+Search Engine	Yeggi
+Supplier	Fictiv
+Supplier	Shapeways
+Supplier	KnowledgePoint
+Marketplace	The Level Market
+Marketplace	https://www.seeedstudio.com/
+Marketplace	Redpah			Active

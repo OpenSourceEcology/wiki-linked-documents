@@ -1,0 +1,142 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQv0p3MeiMY4enVfD7SaWro4Nwfs2KlxbSXBRO0n0IxoN7XqKikIImgPlsYW7P0XN07AIOt0wcUA4BX/pub
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_2018; https://wiki.opensourceecology.org/wiki/D3D_Mini_PVC
+
+## slide 1
+
+
+## slide 2
+Instructions:
+
+STEP: Take one of 13 parts on page 2 and CAD them, add them to a Part Library, generate STL files if needed. 14th CAD is entire assembly. Assume that axis mount holes are lined up with midpoint of PVC
+STEP 2 - Print and Prototype and Test.
+
+## slide 3
+D3D PVC Mini Design Sprint
+
+1. D3D Mini PVC on the wiki building upon - [[3D Printer Manual]]
+2. 1 - generate corners, save into [[D3D Part Library]]
+a. [[D3D Mini PVC#Part Libary]]
+3. Design requirement - run a 6”x6” print bed (150mmx150mm)
+
+Part List for Part Library-
+1. Part 1 - Frame - 12x12x12 outside
+1.1. 2 - start assembling into a 12x12” cube with FreeCAD
+1.2. Corners - Part 2
+1.3. Tubes - Part 3
+1.4. [6] Axis Mounts - Part 4
+2. Axes Y - has to fit on axis mounts - Part 5 - Left Y
+2.1. Part 6 - Right Y axis
+3. Axis X - based on the frame + Y axes - fit the X between Y axes - Part 7
+4. Axis Z - 1 (unlike bigger printer) - Same as Y axes
+5. Print Bed Holder - Part 8
+6. ⅛” platform - steel - goes on bed holder- Part 9
+7. Extruder - MK8 style, 3D printed, open source - Part 10, Part 11 - there are 2 3D printed parts; plus the overall extrudere assembly with mounting to carriage
+8. Part 12 - 7 A Power supply
+8.1. Solder the power leads to the RAMPS
+
+4.
+
+9 - Arduino/RAMPS - Part 13
+Search for existing CAD
+
+Big deal - holder for axes - concept design needed:
+Mounted on PVC, so no drilling is needed for PVC
+Modular Clamp/bolt design so it can be moved easy?
+Base clamp clamshell module in one file
+Size =
+Additional parts or mods separate files
+O.D. of ¾” PVC =
+
+## slide 4
+Axis Mount Design
+
+Requierements:
+Mounting [[Universal Axis]]
+Use [[3D Printer Workbench]]
+¾” PVC is used
+
+Front view
+
+Side view
+
+## slide 5
+Axis Mount Design 2
+
+Side view
+
+¾” PVC
+
+1. Readily detachable from frame, using bolts
+a. 6mmx18mm or 30mm [[D3D BOM]]
+2. Bolt the axis piece to the Axis Mount - as if it were the frame (using the same bolts - 30 mm bolts)
+3. Such that you can take existing axes - from 14” frame 8x8” bed D3D - and mount them
+4. You can slide the attachment up or down on PVC to adjust height
+5. Some type of Clamp or Clam around the ¾” PVC
+6. Mounts on the OUTSIDE of the frame
+a. Because allows a smaller frame for same print volume
+b. Allows you to use ALL IDENTICAL rod length
+7. Do not use the nut catcher holes for the same reason as mounting axes on OUTSIDE of frame
+8. Sufficient to mount with 1 bolt hole
+9. Lowest part count, simplest design
+
+## slide 6
+Axis Mount Design 3
+
+¾” PVC
+
+Side view of axis 3D printed piece
+
+Frame membe for attaching
+
+## slide 7
+Details of 3D Printed Piece Connection
+
+There are 2 main ways to make attachments to the 3D Printed pieces:
+1. Through holes
+2. End nut catcher holes
+a. Do not use these
+
+30 mm bolts
+
+18 mm bolts
+
+## slide 8
+Design Sprint - Friday 1-3 PM CST
+
+Cubic shaped frame with OSE Piping Workbench corner pieces - ¾” - 12” - for a 6x6” bed (n-6”)
+
+Left y
+
+Right y
+
+X axis
+
+Z axis
+
+rod
+
+rod
+
+X axis
+
+Bed Holder
+
+Bed
+
+Use D3D Circuit Mill CAD as starting point for measurements
+
+## slide 9
+¾” PVC 1.315” diameter
+
+Experimental Clamp style variations
+
+## slide 10
+Formulas for determining rod length and scaling frame based on part sizes.
+
+Travel distance = rod length - ~4.18”.
+
+Distance between mount holes = rod length - ~2.29”.
+Assuming bolt holes are both through axis clamping bolt holes.
+
+## slide 11

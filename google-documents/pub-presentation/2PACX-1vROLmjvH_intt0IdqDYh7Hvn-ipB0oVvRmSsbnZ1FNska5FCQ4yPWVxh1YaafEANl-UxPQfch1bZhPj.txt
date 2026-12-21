@@ -1,0 +1,88 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vROLmjvH_intt0IdqDYh7Hvn-ipB0oVvRmSsbnZ1FNska5FCQ4yPWVxh1YaafEANl-UxPQfch1bZhPj/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Creating_CNC_Torch_Table_v21.08_Data_Collection
+
+## slide 1
+CNC Torch Table Data Collection
+
+1. Tension, backlash, and drive force on carriage
+a. Dial indicator for backlash
+b. Digital Scale for force
+c. Tension of belt using torque wrench
+
+g
+
+Drywall screws
+
+## slide 2
+g
+
+Wiring First
+
+## slide 3
+Belt Tension
+The less tension, the easier it is to move the carriage, but, you will have more backlash. The more tension, the more resistance there is due to mechanical friction on motor bearings, idler bearings.  We want to find ideal tension which minimized backlash while not producing a lot of friction.
+
+1. Use tensiometer or use digital scale
+2. Move carriage all way to side
+3. Measure force required to deflect belt by one inch at the mid point of exposed belt
+a. Pull on the upper belt
+b. Pull at mid point between motor and carriage
+
+g
+
+Carriage on one side
+
+Cable Tensiometer
+
+## slide 4
+Backlash Measurement
+The tighter the belt, the less backlash. But, the tighter the belt, the more mechanical friction. Find a balance between minimum friction and minimum backlash.
+
+1. Use dial indicator
+2. Place it against carriage
+3. Move 0.1 mm in one direction
+4. Record reading
+5. Move 0.1 mm in opposite direction
+6. Record reading
+7. Do same for 1 mm motion
+
+g
+
+Backlash
+
+Friction
+
+Declare a cutoff point for tension
+
+Point where second derivative of slope is zero?
+
+## slide 5
+Drive Force Measurement
+Determine theoretical value of drive force, and operate at ½ of that, while ensuring that backlash is acceptable.
+
+*340 oz in = 21 lb in
+*0.752 pitch diameter pulley 9 mm HTD 3 mm pitch
+0.376 radius
+55 lb theoretical pull
+Guess: 25 lb max friction
+Backlash requirement 1/32” at max or 800 microns
+For 3D printer - want about 100 micron backlash at the high end
+
+## slide 6
+New Carriage Design
+New Belt Tensioner
+
+1. Concept - turn belt with a screw after capturing belt in slit of screw
+
+Moving Belt
+
+Belt Tension 1
+
+Bushing holder
+
+Bushing holder
+
+Bushing holder
+
+Belt Tension 2

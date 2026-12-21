@@ -1,0 +1,29 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQyKLH8bL6RdXT8y7qpv6Tomg1iFCYL9bvtPGNQ734sev-v_LKXeNnYbzPCHcUprGj84JmDwrqCIAZm/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Universal_Gearless_Extruder_Design
+
+## slide 1
+Universal Gearless Extruder Design
+
+Titan Aero - 44 mm
+Universal Gearless - 1.1” = 28 mm
+Implication: 60% faster extrusion rate with flexibles before kinking occurs in the materials?
+Get data on this, side by side, without heating limits
+Assumes 1:1 speed to distance ratio, which is just a guess.
+Working mechanism: realistically, filament kinking and rubbing in Titan flow path compared to Universal Gearless flow path.
+
+Experimental Design for Side-by-Side Comparison
+Get heater up to temperature
+Test for speed: Extrude, increasing speed. Record data for allowed speed before clog/kinking occurs using 3 mm filament and 1.2 mm nozzle.
+Test for nozzle size: Same as above, but do for smaller nozzle sizes: 0.8 mm, 0.4 mm
+Test for materials: go to successively softer rubber types, at a normal feed rate of 25 mm/s. Record durometer hardness at which failure occurs.
+Test for filament diameter: test with 1.75 mm filament in the 3 mm system.  Start at very slow speed, such as 5 mm/s, and increase every 5 seconds by 5 mm/s. Record failure point.
+
+## slide 2
+Experimental Design for Side-by-Side Comparison
+
+Get heater up to temperature
+Test for speed: Extrude, increasing speed. Record data for allowed speed before clog/kinking occurs using 3 mm filament and 1.2 mm nozzle.
+Test for nozzle size: Same as above, but do for smaller nozzle sizes: 0.8 mm, 0.4 mm
+Test for materials: go to successively softer rubber types, at a normal feed rate of 25 mm/s. Record durometer hardness at which failure occurs.
+Test for filament diameter: test with 1.75 mm filament in the 3 mm system.  Start at very slow speed, such as 5 mm/s, and increase every 5 seconds by 5 mm/s. Record failure point.

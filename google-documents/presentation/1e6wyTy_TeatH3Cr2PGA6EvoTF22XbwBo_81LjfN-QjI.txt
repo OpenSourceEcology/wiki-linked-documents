@@ -1,0 +1,145 @@
+Title: Dev team meeting Mar 12, 2019
+Source: https://docs.google.com/presentation/d/1e6wyTy_TeatH3Cr2PGA6EvoTF22XbwBo_81LjfN-QjI
+Linked from: https://wiki.opensourceecology.org/wiki/March_2019
+
+OSE Dev Team Meeting Agenda
+Tues  March 12,  2019
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Marcin - OS Golf Cart; OSE Fridge; Endstop, extruder design; Extreme Enterprise; SuperVolcano;
+Jen - http://www.provident-living-today.com/Alternative-Refrigeration.html 
+https://www.treehugger.com/kitchen-design/fifty-buck-fridge-keeps-your-food-cool-without-electricity.html 
+
+Jon - wrapping up D3D OH firmware and wiring. Some questions.
+Nathan - FreeCad Python Tutorial. Made 1:20 model
+ping up wiring, getting firmware loaded. Some questions. 
+Abe - D3D PVC Mini Assembly - extruder options?
+Meeting Maintainer/Jen
+Embed meeting on Dev Team Log, including YT, notes, and edit link
+Insert current Effort Graph- 
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 mont
+Assign Roles and Introduce the meeting
+
+   
+
+Open Source Golf Cart design sprint Friday
+
+Golf Cart Body
+Power Cube
+20x20x30”
+8’
+
+5’
+
+Standard Dimensions: 4’x8’
+
+OSE skid steering golfcart: 5’x6’
+
+JD Gator - 5’x8’10” (model comparison). Pictures.
+
+Specs:
+Max speed 20 mph for 
+14 or 15 typical industry standard
+Walking is 3 mph
+
+Takacs log
+Still wiring
+Used Sara log to get some firmware instructions
+Q’s
+How are you guys mounting the plastic sheet to the metal bed?
+For the y axis - I had spliced the steppers together as there isn’t two ports for the motors like with the z.  Have been looking though firmware adv. Config for where you spec that extruder 2 is the y... I figure, because Y is super active it might be unwise to have two motors spliced to one stepper controller. 
+
+
+Notes
+
+Marcin:
+D3D v19.02
+William - open source simple extruder
+Clamp
+
+https://wiki.opensourceecology.org/wiki/D3D_v19.02 
+
+
+Gitlab D3D Mini PVC Parts and Assembly
+Extruder options and upgradability of PVC/plastic frame D3D’s.
+
+Takacs: I thought of friction clamps using screws onto the PVC, then maybe magnetic hardpoints just like or similar to the actual uAxis. So, you would have a screw on clamp, then a magnetic hardpoint to easily attach uaxis. Thanks for your work on this Abe! The clamps look awesome!
+Abe:I forgot about magnet points in trying to optimize the clamps they would be a good addition especially on a larger shape that could be printed with low infill.
+Next priorities
+More D3D Mini PVC assembly testing in CAD
+Continue exploring python for freecad
+Abe
+Refrig wiki discussion compressor wear
+
+Nathan - Seed Eco Home Model
+Part Library
+My New House
+
+Notes
+
+Nathan - 3D printable OBI house models
+Nathan Log
+Small magnets as connectors
+Scale - is called ½” scale - ½” = 1’
+Eric - https://sciencefestival.msu.edu/Event/View/1165 
+Going to build volcano heater nozzle
+70C for bed adhesion
+Jen - homeschool programs to join project
+Open source hackathon in North Seattle Community College
+Abe
+D3D Mini PVC 
+Model to determine if axes are clear
+Bolt length and nut catchers
+Marcin
+Book - Solar Car
+Golfcart open source. Motors.
+Control Code
+
+OSE Clubs
+
+
+1 Year Online Curriculum for High Schools, Home schools, Universities 
+Many participants
+Used to recruit for OSE Clubs, Dev Team, Workshops
+Can we achieve 10% conversion to OSE Clubs?
+Market this actively to local high schools and beyond
+
+DC/DC Converter Module
+● ~$35 for parts shown here
+● 5V - 60V input and output (can change 
+input by factor of ~3)
+● 30A max current
+
+Next steps:
+● order parts and build prototype
+● choose microcontroller and display
+ARM Cortex M0 with 7-segment display could work, cost ~$15
+● write code for sensing voltage and controlling potentiometer
+
+Instructable on Buck Boost Converter 
+
+Can we drive MOSFET with Arduino directly?
+- Maybe with P-channel FET, but they tend to be slower and have more resistance to current flow
+Can we measure here directly with Arduino?
+- yes but input resistance of Arduino would be in parallel
+
+https://wiki.opensourceecology.org/wiki/Adjustable_Power_Supply_v18.08#Buck-Boost_Converter
+Miles/ Marcin/Do we need that fast of a frequency? Can drive effectively w/Arduino Miles/Posted to use P channel/slower/a bit more resistance/
+Faster frequency smaller conductor can use
+Marcin- Scalability? Same driver? What all has to change.
+
+
+
+Jen update and questions
+Homeschool communications and progress report
+
+Alternative economic and governance projects
+Cultu.re- not financial, blockchain based, free associations of individuals- I would like to invite Toni Lane to speak briefly at a meeting soon- It seems she’s done a lot of the self-governance legwork. WE have the hardware to build the civilization. Her project has the structure.
+Michael Tellinger’s Ubuntu project- Can mesh cashless with current governance systems
+ https://wiki.opensourceecology.org/wiki/Alternative_Economy_Projects 
+
+Eric/Poli
+Successful prints. Hopefully get good prints again today.

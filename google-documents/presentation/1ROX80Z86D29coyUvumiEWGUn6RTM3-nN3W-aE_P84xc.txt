@@ -1,0 +1,83 @@
+Title: D3D Extruder
+Source: https://docs.google.com/presentation/d/1ROX80Z86D29coyUvumiEWGUn6RTM3-nN3W-aE_P84xc
+Linked from: https://wiki.opensourceecology.org/wiki/Polemidis_Log; https://wiki.opensourceecology.org/wiki/Prusa_i3_MK2_OSE_Mod
+
+Exploded Part Diagram 
+Carriage side of the body
+Idler Holder
+8 mm bearing
+Filament tension screws
+Spring
+Howto: label all the parts here, add links, draw up CAD files for each part, and import all parts into FreeCAD to create a complete assembly in FreeCAD. That assembly can be used for exploded part diagrams, instructionals, fabrication drawings, etc.
+Stepper motor
+
+Height sensor probe
+Fan
+Wiring Bundle
+Extruder Nozzle
+Filament entrance 
+Motor side of the body
+Printed Parts Download 
+OSE Wiki
+Extruder Assemly Guide
+Fan Cover
+Pulley
+Outdated Parts
+
+Outdated Parts
+
+
+Prusa i3 Extruder
+
+Use current Prusa i3 Extruder
+Build on Prusa i3 work, the most replicated 3D printer in the world. Review.
+Standard is 1.75 filament; develop 3.0 mm version
+Steps:
+Generate 3D CAD file of the above extruder
+STLs are available
+Need to import other parts - stepper motor, bearings, E3D hot end
+Create individual parts in FreeCAD
+Then create anoverall assembly file
+Strategy:
+Look at other open source 3D printers, and take parts out of other files - specifically FreeCAD files, then STEP, then STL
+McMaster Carr - STEP files are there
+Cut and paste pictures into this document
+Next step - Visual Part Diagram
+Process: Upload parts files to the wiki as soon as they are available so people can generate part files in parallel, and create the assembly in parallel
+
+Notes:
+3mm vs 1.75 mm - Prusa’s choice is 1.75
+“Compact direct drive extruders are more viable with 1.75 mm” - Forum. “Not much difference between 1.75 and 3 mm prints” “3 mm typically requires more force than direct drive can provide”.  “Finer extrusion control is possible with 1.75” “% of thickness variation is more critical with 1.75 filament”. 
+3mm is better for flexible filaments - MatterHackers.
+Prusa extruder works with Shore 98B rubber filament
+
+EZstruder - Simple Direct Drive Extruder
+
+Hello
+
+BOM
+
+Plastic
+Printed parts
+Fasteners
+Hardware
+Electronics
+PINDA Probe - see links in text
+Other
+Piece of filament
+
+
+D3D Extruder 
+
+Styles
+Tech Tree of Choices
+Industry Standards
+Tech Assessment
+Value Proposition
+
+Extruder Styles
+
+Wade Type
+Direct Drive
+Indirect Drive
+Wade - small gear drives big gear

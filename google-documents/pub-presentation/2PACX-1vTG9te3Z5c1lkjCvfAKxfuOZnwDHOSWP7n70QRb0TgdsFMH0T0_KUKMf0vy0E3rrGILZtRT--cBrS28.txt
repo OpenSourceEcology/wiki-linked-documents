@@ -1,0 +1,72 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTG9te3Z5c1lkjCvfAKxfuOZnwDHOSWP7n70QRb0TgdsFMH0T0_KUKMf0vy0E3rrGILZtRT--cBrS28/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Iconic_CAD_Progress_Update_6-1-26
+
+## slide 1
+Iconic CAD Progress Update 6/1/26
+
+GitLab Repo GitHub Repo
+
+TLDR In one day: Iconic CAD gained windows and doors, a cleaner module library, and a big performance increase. All of this alongside native browser .FCStd exports. Design it, click export, and the full stud-level model comes out on your machine.
+
+## slide 2
+Where we started off today
+
+Repo is in a functioning state with a complete flow. User can create freecad models from drag and drop representations.
+Some genuine gaps:
+User must open terminal & use a compiler to go from JSON -> CAD file
+Part selection library is a mess
+Trade tabs aren’t supported yet
+The entire webpage is starting to get very laggy
+
+Other goals: add window + door modules to spec
+
+## slide 3
+Apertures: windows + doors as one object
+
+Windows have been added to spec. Used claude wiki scraping technique and picture validating technique that is documented here.
+A door is a window taken to the floor. Instead of two systems, one parametric family drives both. It carries a rough opening, sill, and a header. The generator emits real platform framing from those: king/jack studs, header, etc. The opening is cut from the OSB.
+
+Read more on window spec here
+
+## slide 4
+Placement rules update + door arc collision checker
+
+Openings from windows and doors broke old placement assumptions with interior modules. Now, attachment is physically honest: interior walls can only attach to an aperture at a seam (where double king studs give a real bolting surface) and never over the opening. A door swing guard was also added. Although actual door models are not included in the framing tab - arc collision checker was added.
+
+## slide 5
+Web UI Overhaul: Modularization + Performance Fixes
+
+First, the previously monolithic html file (~1900 lines) was broken down into 13 ES modules under web/js with no build step.
+Second, the 3D preview was rebuilt from scratch on every mouse move and never disposed its geometry while a perpetual animation loop keeps rendering even while idle. The fix splits ‘model changed’ from ‘view changed’ - the expensive 3D rendering only runs when the model is changed.
+Result: UI is back to being responsive even on large builds. A change to snapping doesn’t result in scrolling through a ~1900 line file.
+
+## slide 6
+Web UI Overhaul: Tab/Trade support
+
+The representations of modules are no longer stored as a flat list of placed walls. “Docs” store each module  with levels, layers, and entities. The same data can be read by story, trade, or by room without restructuring anything.
+
+Tab switching has also been added. A 3D preview tab has been added as a stand in for a future dedicated trade (electrical, for example) may look like. Switching tabs is quick and snappy. This acts as infrastructure for adding future trades.
+
+## slide 7
+Library redesign
+
+Replaced the four directional icons per module with one baked isometric thumbnail plus a single NESW direction selector in the top left of the grid. Toggle to “icons” mode for the legacy approach.
+Why: one imager per module instead of four scales as the module count grows and the iso thumbnail reads the actual 3D shape at a glance.
+
+## slide 8
+Full compile in browser
+
+A new “Export FreeCAD” button now produces a complete .fcstd entirety client side. No terminal or freecad install. It uses the same cad_library shapes as the python compiler positioned by injecting the translation into each shape’s BREP locations matrix. Per object volumes and centers are identical to the terminal compiler.
+Why it matters: this is proof of a no-backend architecture. The full stud-level model comes out of a static webpage. Download the packet and the compile happens on your machine without a terminal.
+Major To-Do: Currently new modules must be hand-baked into the browser export system. Must find workaround for easier addition of new models for a broader contribution system.
+
+## slide 9
+Next steps
+
+Deep audit of repo necessary
+OSB notching + corner stud for drywall nailing (carried from 3/26)
+Parameterize precut studs
+EZ-Add new modules to browser freecad export
+IFC4 exports? Exists as python tool, browser side is maybe
+Discuss future design steps here

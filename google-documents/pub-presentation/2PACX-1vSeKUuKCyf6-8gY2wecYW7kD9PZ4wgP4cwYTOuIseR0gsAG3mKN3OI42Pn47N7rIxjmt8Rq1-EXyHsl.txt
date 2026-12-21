@@ -1,0 +1,61 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vSeKUuKCyf6-8gY2wecYW7kD9PZ4wgP4cwYTOuIseR0gsAG3mKN3OI42Pn47N7rIxjmt8Rq1-EXyHsl/pub
+Linked from: https://wiki.opensourceecology.org/wiki/RAMPS_Scalability
+
+## slide 1
+RAMPS Scalability to Screw Machines
+
+Concept: Screw machines require many axes - depending on how many machine operations are required. These can be controlled using RAMPS for up to 16 total axes. Using selection via 4 solenoid channels (for each 4-wire stepper motor), we can control different stepper motors by using the 16 available auxiliary and servo pins on a RAMPS board - simply by turning on solenoids to select which stepper motor to use. This allows for up to 5-parallel-axis machining, and 21 total axes by one Arduino Mega using stock Marlin with RAMPS 1.4. This constitutes a simple way to run complex machines.
+
+Up to 16 steppers with up to 5 in parallel
+16 aux/servo channels on RAMPS are available
+           and unused
+
+One RAMPS channel controlling 4 stepper motors one at a time. Limit is the number of selection channels used - here 4 are used.
+
+## slide 2
+Max Axes Scenarios - Number of Available Selector Pins
+
+X - selects 4 motors
+Y - selects 4 motors
+Z - selects 4 motors
+E - selects 4 motors
+E2 and Z provide 2 more channels (no selection scenario)
+
+18 total selection channels are available
+But - there are also 3 thermistor, 6 endstop, and 3 heater/fan outputs - for 12 additional usable selection channels.
+So we can use a total of 30 stepper motor axes with RAMPS
+We can also ignore protection on other pins with M42 in Marlin - so there may be more available pins for selecting more motors.
+There are 16 more unused pins under the screen connector
+These may be difficult to access physically.
+
+## slide 3
+Marcin;
+Not if multiple motors are to be run simultaneously.
+The 4 wires connect to motor windings as shown below:
+
+
+
+
+
+
+When power is applied to one of these motors, its 4 wire connections should not be switched.
+One related page says that the connections to motors must not be intermittent (like switched with a relay):
+A and B : (four pins) These are the motor connections. See below diagrams for how to hook these up. A and B are the two coils of the motor and can swap the two wires for a given coil (it will just reverse the direction of the motor). Make CERTAIN that this connection to the motor is solid, and NOT through a connector that has any chance of intermittent contact (which will fry the motor driver chip)
+
+Here's a stepper motor controller that may be more appropriate:
+https://medium.com/jungletronics/easydriver-4-wire-stepper-motor-driver-9f32b233efe6
+
+## slide 4
+When power is applied to one of these motors, its 4 wire connections should not be switched.
+One related page says that the connections to motors must not be intermittent (like switched with a relay):
+A and B : (four pins) These are the motor connections. See below diagrams for how to hook these up. A and B are the two coils of the motor and can swap the two wires for a given coil (it will just reverse the direction of the motor). Make CERTAIN that this connection to the motor is solid, and NOT through a connector that has any chance of intermittent contact (which will fry the motor driver chip)
+
+Here's a stepper motor controller that may be more appropriate:
+https://medium.com/jungletronics/easydriver-4-wire-stepper-motor-driver-9f32b233efe6
+It takes two outputs from the arduino:
+1. Step
+2. Direction
+The Arduino Mega 2560 has 54 digital output pins. If using 2 digital pins per motor, you could drive 27 stepper motors with something like this:
+I've seen several of the small controller boards - some are single, some are dual. They are fairly cheap (less than $2). Must watch power output to motors, as some controllers don't have current control.
+Tom

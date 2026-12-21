@@ -1,0 +1,519 @@
+Title: Seed Home 2 Utility Panel Technical
+Source: https://docs.google.com/presentation/d/1WwC7b8IPGBrWUV3fx-DpQv-EIOXkA71DJPuRVdnhGN0
+Linked from: https://wiki.opensourceecology.org/wiki/Seed_Home_2_Utility_Panel_Conceptual_Design; https://wiki.opensourceecology.org/wiki/Utility_Costs
+
+Seed Eco-Home PV System Integration
+PV Panel Roof Packing
+Utility Channel
+Kitchen-Bathroom
+PV
+China panels
+Eco-Strategy
+Tankless Water Heater
+Gas Connection Howto
+Overhead Electric Connection
+Initial Bathroom Panel Design
+Outside Grid Connection - power meter and disconnect
+Water + Sewer Hookup Cost
+Heat Pump
+
+Index
+
+A simple diagram is here - https://docs.google.com/presentation/d/1jRwADE9tkk9A0Y71_JJ2KlpxmCiU2fiXvOWPrgnApOo/edit#slide=id.g13c21299108_0_353
+
+And the concept is described briefly here:
+https://docs.google.com/presentation/d/1jRwADE9tkk9A0Y71_JJ2KlpxmCiU2fiXvOWPrgnApOo/edit#slide=id.g13e84370ecb_0_0
+
+That is just start of the discussion. We'd like to know what existing components can satisfy the goals stated, and what innovation/custom components we may need.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Now some background reading: [[Hybrid Inverter]]
+
+Seed Eco-Home PV System - 3 Line Diagram Rationale
+
+Hybrid Inverter Transfer Switch System
+DC Circuit breaker
+REC-PE-72 315W panels  5 kW
+Sungold 6kW Inverter
+Grid
+360 VDC
+Standard Home Runs from House
+100A Transfer Switch
+Leviton PoN Quick Wire CSED
+Ground Rod
+System Design Requirement:
+Hybrid Mode - for daytime use - Allows for up to 5kW of off-grid solar power, even when utility grid is down. And at any time - allows for  power - up to 6 kW of the inverter - being supplied by a combination of solar power and grid power, with solar priority
+Grid Mode - allows for 100A of grid power, any time the grid is available
+Allows for automatic operation in Hybrid Mode (no human intervention require)
+User selects between Hybrid Mode and Grid Mode
+
+Junction Box + Grid Disconnect
+
+315 W PV Panels - 77x39 inches
+18 panels fit on roof - if one orientation5670W
+Roof is 192”x384”. Note the 22 panels - overhang by 3” N&S
+22 panels - 6930W
+Smart control - if PV is used, add a hot water tank
+Power Wall
+Roof Expansion for PV
+Hangs over 20” on 2 sides
+8.5 kW
+6.9 kW
+22 panels
+hangs over 6” short way
+8.5 kW
+27 panels
+Hangs over 40” short way
+6.3 kW
+20 panels - hangs over 3” long way
+7.9 kW
+25 panels
+hangs over 3” long way
+Hangs over 6” short way
+
+5.7 kW
+18 panels
+Good fit. 
+5 kW
+16 panels
+Good fit. 
+
+Utility Channel Detail - 2x2 spacer
+Outlet is mounted on wall panel, not cover of channel.
+
+Wall panel
+Interior panel
+12” tall Cover
+12” tall
+Junction Box
+Device: outlet, light, hardwired appliance
+Outlet
+6.75”
+
+3 kW electricity consumption heat pump. Can run on PV.
+On demand hot water heaters 
+Freezer-to-fridge low energy strategy + chest freezer 
+Smart controller times loads as needed to implement low energy strategy
+Options
+7 kW PV system - $2.5k
+20 kWhr OpenPower Wall - retrofit $4k
+Backup pellet stove - $1k
+Reduce energy - 40 gallon hot water heater - $310, no on-demand heaters
+Aquaponic greenhouse option 
+Bathroom
+Laundry Closet
+Dryer stacked on top.
+Dishwasher
+Induction
+Range
+Super Fridge
+Chest Freezer
+Mini Split Heat Pump
+Electrical Panel
+Power Meter
+Toilet
+Sink
+Smart Controller
+Power Wall
+On-Grid Package - Extensible to PV - South Climate
+Inverter
+Fridge
+Vent
+
+500W at 19-17 cents/watt
+14 panels = 7 kW array	
+1956*1310
+China Panels
+77”
+51.6”
+
+The lower the panel angle - the worse the solar angle, but less shading. 
+And bad for snow	
+40 degrees north.
+17 degree from vertical at noon in summer - flat panels get 96% of full sun
+63 degrees from vertical in winter - flat panels get 45% of energy at noon. Inclined to 17 degrees - get 68 percent of their energy
+30 degree panels - get 84 percent of their energy on worst winter day
+Shade
+Severe shading
+In winter we get 50% shading 
+A
+17 deg
+A cos 17 deg = 95%
+
+315 W PV Panels
+Start with the Breaker panel, allow for ready retrofit with PV
+Sunelec, as many panels as fit on 500 sf roof
+Solar Charge Controller - $110 - $15/kW
+98% efficient for a ‘good’ controller
+18 panels fit on roof - if one orientation 5670W
+Roof is 192”x384”. Note the 22 panels - overhang by 3” N&S
+22 panels - 6930W
+Smart control - if PV is used, add a hot water tank
+Mini Split Heat Pump
+Electrical Panel
+Power Meter
+PV 
+panels
+Bats
+Smart Controller
+Power Wall
+PV System
+Inverter
+
+Eco Strategy
+Replace every load with one capable of being driven by electric during the day, and allow a battery bank to be kept at 20% depth of discharge for 20 year life. Aim for 20 kW bat bank.
+Move on to Nickel Iron batteries as soon as possible
+Move on to saturated water storage and solar thermal for electrical generation
+Move on to biogas for village scale
+Move on to solar hydrogen by reducing generation cost.
+Main loads: hot water at night, and lights/computers at night
+Power off at night
+Fridge and superfridge runs during day only
+Smart controller controls loads near breaker box.  Smart controller is on at all times.
+Arduino on a single 12V battery with solar?
+For current affordability:
+The renewable energy revolution has been won
+20 kWhr OpenPower Wall, $4k
+3kW electricity consumption heat pump.
+7 kW PV system 
+On-demand water heaters
+Freezer-to-fridge low energy strategy + chest freezer.
+Greenhouse option
+Backup pellet stove option
+
+The renewable energy revolution has been won
+20 kWhr OpenPower Wall - $4k
+3kW electricity consumption heat pump.
+7 kW PV system - $2.5k
+Backup pellet stove - $1k
+On demand hot water heaters - $250
+Freezer-to-fridge low energy strategy - 
+Greenhouse option - and inside/outside heat pump location for winter operation
+Reduce energy - 40 gallon hot water heater - $310, no on-demand heaters.Pellet stove backup in cold zones
+Smart controller times loads as needed to implement low energy strategy
+Bathroom
+Laundry Closet
+Dryer stacked on top.
+Dishwasher
+Induction
+Range
+Suuper Fridge
+Chest Freezer
+Mini Split Heat Pump
+Electrical Panel
+Power Meter
+Pellet Stove for Colder Climates 
+PV 
+panels
+Bats
+Toilet
+Greenhouse
+Sink
+Smart Controller
+Power Wall
+Energy Efficiency - Complete Off Grid Package
+Inverter
+Hot Water Tank
+
+Bathroom
+Dishwasher
+Range
+Fridge
+Superfridge 
+Mini Split Heat Pump
+Electrical Panel
+Power Meter
+Pellet Stove for Colder Climates 
+PV 
+panels
+Inverter
+Bats
+Toilet
+Macerating Lift Pump
+Greenhouse
+Sink
+Biodigester
+Hot Water Tank
+Smart Controller
+Common Utility Wall 
+On-Demand Water Heater
+Aquaponics
+Laundry Closet
+Dryer stacked on top.
+Power Wall
+Flexible Utilities Pattern Language
+Ideal- kitchen and bathroom are on other sides of shared utility panel
+Extensible if common utility wall is not possible
+Laundry closet option
+Plumbing distances are minimal
+Heat pump base, pellet stove in cold climes below -13F
+Solar off-grid option, 6 kW + 20kWhr battery at $7k extra. 
+
+
+
+Flexible Utilities Pattern Language
+Utilities come in  from street
+Water/ goes through slabSewer
+Power - comes through wall
+Kitchen next to bathroom simplifies the design the most. Washer/dryer still needs to be addressed
+Base Rosebud model has separation between kitchen and bathroom - need to route water/sewer
+Waterlines are under ‘moulding’
+Utility power runs in base channel
+
+
+Separation
+Inverter Off-Grid Option
+
+Heat Pump Location - 1 Zone
+Vent
+Heat Pump Entry
+Indoor unit on other side of wall
+Forced Vent at bottom of wall.
+Heat/cool  travels up staircase
+
+Flexible Utilities Pattern Language
+Utilities come in  from street
+Water
+Sewer
+Power
+Gas
+Climates
+Warm - heat pump for heating - easiest with grid electricity
+
+
+
+
+Design process
+Gas Consideration
+Utility installs up to inlet of gas meter P12
+Stub to house is 30” above finished grade, and 3-4” sticking out of wall [ref]
+Appliances connected when gas meter is installed - or valve in off position and capped [ref]
+Air intake if stove hood is >400 cfm
+Electric Consideration
+Overhead vs underground
+Pellet stove considerations
+Proper vent for stove - instructions
+Air intake - more efficient combustion
+Location in house?
+Water heater - condensing vs non-condensing water heater
+Prevent potential freeze by going electric
+50% cost reduction with gas. $200 vs $400/yr
+This one says the opposite - up to $300 for electric and $600 for gas
+Another comparison
+This says you save on energy costs with tankless
+But propane is 2x the cost of natural gas!
+Gas is $200 vs $350 for propane
+15kw or $2/hr operating cost.
+Tankless is 30-50% more efficient than tank heater
+Interior Panel 2
+Exterior Panel
+Natural considerations: slope
+Site Considerations: visibility of other houses, access
+Soil type - wet or deep humus
+
+Gas Connection Howto
+Install gas line up front? No, utilities come in after gas stub into house is set.
+Utility does the gas, but it does so after gas lines are in (naturally, no pun intended)
+For demonstration build, get the stub out to mimic real world conditions
+Worker, IC - must know codes. Manager - must know codes and guide worker or hire IC. 
+Application - apply online or however gas applic happens
+Location of stub - 30” above ground, 3-4” out of wall, no fire/outlets 3’ away.
+Site Plan - location of builings, roads, trees, utility runs, equipment, and 
+Electric, gas, cable, phone can be in same trench, with guidelines [p11]
+Company installs gas line, but customer digs trench [p12]
+Good idea to check with gas company regarding location of gas service connection [p12]
+Must have 24” of cover, and padding such as sand. [p13]
+Connection is perpendicular to street line [p13].
+Multi-Party Joint Trench - 12” from other pipes, others staked in corneer or in conduit.
+Water, sewer, storm is all installed prior to gas line. Ie, gas line is last. [p13].
+Bollard for protection if vehicular traffic exists [p14]
+Gas meter is attached to wall of house with brackets [p15]
+AC-250 (aluminum class 250 cu ft/hr) is the standard for res
+Pipes use thread sealant suitable for natural gas [p18]. Gas thread tape. About certified sealand tape.
+Fuel lines supported or strapped, and plumb and square 
+Shutoffs on appliances required, no more than 6’ from appliance and in same room. Shutoff valves should be accessible.
+Drip legs and sediment traps may be required. [ref]. [p18]
+Piping shall be black pipe sch 40 [p18]u. Not allowed under slab or buried under building.
+FAC tubing  is not CSST. Former doesn’t require special permission, as it’s pre-terminated and comes in 1’ 0r 6’ lengths.
+Pipes are pressure leak tested, at 5 psi above or 1.5x working pressure, whichever is greater. [p19]
+Gas Meter
+
+Gas Connection 2
+For additional lines buried for other outdoor appliances such as pool heater
+6” of sand or rock-free material is required below and above gas line. [p20]
+12” min separation from other pipes in common trench.
+Inspection prior to backfill is required by company.
+Warning mesh installed 12” above service line. [p20]
+As-built drawing submitted to company for mapping purposes.
+These are pressure tested...and more details like tracer wire and anode protection
+Vents
+Double wall vent must have 1” clearance from combustibles
+Gas Meter
+
+Overhead Electrical
+Parts:
+2” Service Entrance head Head $13.27
+Service mast - 2” RMC (Rigid Metal Conduit)
+There are 2 grades of conduit - RMC vs IMC
+Insulator assembly $9
+Service Entrance Watertight Connector $9
+Cable
+Meter Socket - terminus
+Needs water-sealed connection
+Part number - 
+Adaptation to Seed Home 2
+
+
+Electrical Connection
+Basics
+Needs a power meter from street.
+Needs breaker panel, inside
+1’ + 1’ separation between gas and power lines
+Height of power meter is 4’ for overhead or buried pipes.
+3’ away from gas meter
+Should not be below drips, such as vents
+Must have a main disconnect, either separate or inside breaker panel.
+Service drop can be mast with drip loops, clevis type, or lateral (underground) 
+PM
+BP
+
+Reconfiguring - 
+Stub Panel
+Interior Panel 1
+Interior Panel 2
+Exterior Panel
+Trap + Air Admittance
+Traps In Wall
+
+Utility Panel Technical Design
+Stub Panel
+Interior Panel 1
+Interior Panel 2
+Exterior Panel
+Trap + Air Admittance
+Traps In Wall
+
+Stub Panel
+Stubs in all the waste and drain
+Bathroom
+
+100A Grid Connection - 
+Outside Disconnect
+Around $200 depending on wire distance
+[2] 2” conduit elbow
+[1] 2” conduit
+[1] 2” PVC male adapter
+[1] Conduit locknut, 2”
+[1] 200A meter socket
+[1] Power meter
+[1] 100’ 6 ga wire - Menards 50c or 30c/ft 
+[2] sticks of 10’ long - ½” conduit
+[4] ½” Conduit male adapter
+[4] ½” conduit locknut
+[1] Outdoor Disconnect -Amazon $70
+[2] ½” conduit elbow
+[1] 4 oz antioxidation compound
+
+
+
+
+Power Panel: Layout + Exterior
+Street Side
+bathroom
+Interior Panel
+Power Panel
+Top View of House
+1” Black Pipe stub Goes Outside of Wall
+Outdoor 20A receptacle
+Power Meter
+Power from Utility
+3’ Radius
+Utility Gas Feed 
+Breaker Panel
+(inside) with main disconnect built in
+Water Supply surfaces at interior utility panel
+Exterior Panel
+
+4 Steps of Modular Utilities - 1
+
+Step 1: Power
+Power line to power meter to breaker panel inside, all going into utility channel to everywhere 
+
+4 Steps of Modular Utilities - 2
+
+Step 2: Gas
+Gas goes into gas meter, then 1” pipe straight to exterior of utility panel
+Kitchen
+Bathroom
+
+4 Steps of Modular Utilities - 3 - Water
+
+Water goes inside 1” water line under foundation stubbed out in mid wall of bathroom South of shower
+South wall of panel has the water supply inside, with cutout on bottom left so it goes right over the water supply line
+Exterior spigot has interior, frost-free shut-off, and external shut-off
+Kitchen
+Bathroom
+
+4 Steps of Modular Utilities - 4
+
+Step 4: Sewer
+Water traps are plumbed in at foundation time for kitchen sink, shower, washer. Toilet already has trap. Air admittance valve is used for bathroom sink since that is >5’
+Need 5’ role for vent stack, otherwise uses air admittance valve at bathroom sink, which i s
+Kitchen
+Bathroom
+Just don’t send toilet water into washer drain
+Note - possibly combine kitchen sink and washer trap? Also needs dryer vent - build it into one panel.
+
+Gas Connection Cost
+Basics
+Costs - vary greatly
+Meter + Shutoff with install - $900
+Line -  Expect $0-2500?
+Source 2 - looks like it has the real cost.
+Connection to main - $250
+New line to street - $2k+
+Gas meter - $450
+Gas shutoff - $400
+Interior lines install + onnections + shutoffs per appliance: (house heat, water heater, stove)
+Min $453 - max - $1178 per line
+Thus $1359- $3534
+Total: $3050-$6634 (not counting appliance costs) - $4800 in the midpoint
+
+Water + Sewer Install + Hookup Cost
+Water
+Install costs $1500 on average.
+Underground for frost proofing, below frost line
+May case in sch 40 PVC to protect from rock
+Water meter is buried
+Inlet pipe is ¾” or 1”
+Keep it above zero wherever you make the connection.
+
+Sewer
+Install cost $3k on average
+Connect to a sewer stub
+2” per 10’ drop
+Cleanouts every 90’
+Stone around pipe may be required
+Put in tracer wire
+
+Heat Pump
+Basics
+About - can work down to where temperatures go down to -13F.
+Can you go only with heat pump in Missouri? Yes and No.
+Do heat pumps have built-in heaters if temperature drops too low? No.
+Can you do heating with heat pump only in Texas? Yes, winters are mild.
+Heat pump - buy 1. Buy $1000 - 2 ton heat pump. 2kW? Appears so
+Another - 2.2kw for 24000 btu heat, about 7 kW heat.
+This onesays we should use a heat pump in Missouri.

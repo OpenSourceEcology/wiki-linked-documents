@@ -1,0 +1,988 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS6dKNIRRBFcTmr3MKQtQRPUAqwbnDPt3kUGS4CjYWGO4a26A_q5Ji_g5Y5aDCdadoLQo2b7d0v2avY/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Pro_v23.12_Build_Instructions
+
+## slide 1
+Editors:
+Alexa Little,
+Marcin Jakubowski, Vincenzo Calligaro, …
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+D3D Pro v23.12 Kit Sourcing and Preparation Guide
+Working Document
+February 2024
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Table of contents
+
+Prelude:  Notes on Using this Guide
+
+1. Sourcing
+1.1. A Brief Overview of the Printer
+1.2. Module Breakdown
+1.3. The FreeCAD Assembly File
+1.4. The Bill of Materials
+1.5. Part Sources
+
+2. Preparation
+2.1. Safety Considerations
+2.2. Workshop Setup & Tool Checklist
+2.3. Jigs, Guides, and Cheat Sheets
+2.4. Notes on Swarming and Parallel Tasks
+2.5. Rods Preparation
+2.6. Rebar Preparation
+2.7. Conduit Preparation
+2.8. Sheet Metal Preparation
+2.9. Electronics and Wiring Preparation and Testing
+2.10. Machining OSE Custom Heatsink
+2.11. 3D Printing Components
+
+## slide 3
+Table of contents
+
+3. Packaging
+3.1. Screw Bags
+3.2. Tool and Miscellaneous Bag
+3.3. Extruder Bag
+3.4. X Axis Bag
+3.5. Y1 Axis Bag
+3.6. Y2 Axis Bag
+3.7. Z1 & Z2 Axis Bags
+3.8. Universal Controller Box
+3.9. Rods Box
+3.10. Rebar Box
+3.11. Frame Bag
+
+## slide 4
+Notes On Using this Guide
+
+ABOUT: This guide is part of a production manual series for the  50 Global Village Construction Set machines. The intended audience is people interested in building machines, producing kits, running immersion build workshops based on this kit, and anyone else interested in collaborative, open source production.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, see the Getting Involved page on the OSE  wiki. You can email us at info@opensourceecology.org
+
+TED Talk Link
+
+## slide 5
+1. Sourcing
+
+Sourcing is the process of finding suitable parts for the printer that are available for you to purchase.
+
+In the USA, sourcing coule be as easy as shopping on a few ecommerce websites (Amazon, eBay, etc.) and waiting for the packages to arrive. In other areas in the world that are not served by the sites called for in the Bill of Materials, substitutions will have to be found.
+
+The primary resources available for finding the appropriate parts are the FreeCAD Assembly File, the Bill of Materials, and the Sourcing section of this guide.
+
+
+1.1 A Brief Overview of the Printer
+
+	The D3D Pro v23.12 provides industrial productivity at a small scale. Some of the major features includes a high-throughput extruder, a heated bed that can reach temperature in less than a minute, wireless printing, modular construction, scalability, and fully open source documentation.
+
+The printer was designed to use common-off-the-shelf components that can be easily replaced by the end-user (You!). All of the parts can either be purchased online or, depending on the part, be sourced or fabricated locally. All of the details of this are covered in the following sections.
+
+	The printer is scalable by increasing the length of  the rebar frame parts, the length of rods and belts on the axes and other modules, and the size of the heated  bed. This can be done immediately or as a later upgrade, as the printer is designed for easy disassembly.
+
+## slide 6
+1. Sourcing (Cont.)
+
+1.2 Module Breakdown
+
+	D3D Pro v23.12 printers have modules that perform each of the major functions of a 3D Printer. When sourcing substitutions for your printer build it is  useful to understand how the machine is broken down into these modules, the function of each, and their parts so that the correct choices are made in substitution.
+
+	It is also useful to understand some of the design choices that were made in the process of creating this printer so that the end-user (You!) can get the most use out of the machine, and ensure that it will be sufficient for their particular needs.
+
+1.2.1 Universal Frame Module
+	The Universal Frame Module is a space frame design built from 3D printed plastic corners, ½” (12.7mm) rebar, set screws, and nuts. The space frame design was chosen for its simplicity, scalability, and strength. Other components are connected to the frame by using 3D printed connectors and screws. The simple interface of the 3D printed connectors allows for mounting modifications, such as a camera, extra sensors, etc.
+
+## slide 7
+1. Sourcing (Cont.)
+
+1.2.2 Universal Controller Module
+	The Universal Controller consists of a RAMPS 1.4 3D Printer controller kit with display, a BeaglePlay single board computer, two 120V AC to DC power supplies, a solid state relay for controlling the heated bed, and a GFCI for electrical protection. The controller components are zip-tied to a 3D printed mounting board, and the controller board is affixed to the frame via 3D printed connectors and some screws. This controller can be used to run many different types of motors, electronics, heating elements, etc. and can be repurposed for use in other devices if desired, hence the name Universal Controller
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.2.3 Y1 Universal Axis Module
+	The Y1 Universal Axis Module consists of various 3D printed components, screws, nuts, precision motion rods, linear bearings, GT2 belts, a pulley, an endstop switch,  a bit of electrical tape, a few bearings that are used as an idler, and a unique carriage. It uses many similar parts to the other axes, and is scalable to larger sizes by using longer precision rods and belts, hence the name Universal Axis.
+
+## slide 8
+1. Sourcing (Cont.)
+
+1.2.4 Y2 Universal Axis Module
+	The Y2 Universal Axis Module consists of most of the same parts as the Y1 Universal Axis Module, with the exception of the carriage, which holds two linear bearings for keeping the X axis perpendicular to the Y axes. This axis does not have an endstop.
+
+
+
+
+
+
+
+
+
+
+1.2.5 X1 Universal Axis Module
+The X1 Universal Axis Module again consists of similar components to the above axes, with the exception of the carriage. This axis is oriented along the X axis of the machine, suspended between the Y1 and Y2 axis. The Universal Gearless Extruder module is connected to the carriage of this module in the final assembly. This module also has an endstop switch.
+
+## slide 9
+1. Sourcing (Cont.)
+
+1.2.6 Z1 Universal Axis Module
+	The Z1 Universal Axis module consists of similar parts as the previous axes, with the exception of having a unique carriage, an additional component at the top for holding the Filament Holder Module, and two 3D printed connectors with screws for attaching the axis to the frame..
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.2.7 Z2 Universal Axis Module
+	THe Z2 Universal Axis Module uses all of the same parts  and build steps as the Z1 axis. Please refer to the above image and description.
+
+## slide 10
+1. Sourcing (Cont.)
+
+1.2.8 Fast Heated Bed Module
+	The Fast Heated Bed Module uses two 500W halogen light bulbs wired in series as heating elements. This allows the heated bed to be heated very quickly and to very high temperatures. The heat is captured and distributed evenly to the print surface via a ⅛”  (3.175mm) steel plate. The bed surface is a PEI smooth sheet that is affixed to the bed via double sided tape. Carbon fiber welding blanket is used in the bed for insulation.
+
+## slide 11
+1. Sourcing (Cont.)
+
+1.2.9 FIlament Holder Module
+	The Filament Holder Module consists of three smooth rods and two 3d Printed corners that allow for the storage of filament spools on the printer. The ends of the module slot into the top of the Z axes.
+
+## slide 12
+1. Sourcing (Cont.)
+
+1.3 The FreeCAD Assembly File
+
+There is a CAD assembly available for the printer that shows most of the final positions of the parts in the build. This is available in the native file format for the open source CAD software, FreeCAD. The assembly file can be viewed in FreeCAD in versions 0.16 and above.
+There are excellent FreeCAD tutorials available on the FreeCAD website, Youtube, and elsewhere, so the use of FreeCAD is left as an exercise for the reader.
+
+## slide 13
+1. Sourcing (Cont.)
+
+1.4 The Bill of Materials
+
+The Bill of Materials is a spreadsheet of the parts that are needed to build the printer. Each part has a unique name, a count of the total number of each part needed, notes to help in locating the correct part for purchase, multiple links to places where the part can be purchased from, and details on the last known price of the part.
+
+Link to Bill of Materials:
+
+
+
+
+
+
+
+
+Please see the Bill of Materials for a full breakdown of parts by unique type and parts by module.
+
+## slide 14
+1. Sourcing (Cont.)
+
+1.5 Part Sources
+
+There are many different unique parts in the printer that makes it nearly impossible to find every single part available from a single source. Here is a breakdown of where the reader should begin to look for part substitutions:
+
+All steel parts including the sheet metal and conduit in the bed, the rebar for the frame, the fasteners, and the smooth rods for the axes should be sourced locally from a hardware store or metal supplier. It is much more expensive to purchase metal and have it shipped than it is to source it from a local supplier. In the USA, this can include places like Menards, Tractor Supply, Home Depot, Lowes, etc. as well as local welding and fabrication shops. Shop around for the best price. Purchase the fasteners in bulk to save on cost.
+
+The 3D printed parts can be manufactured locally if 3D printing services are available in your area, or they can be purchased from an online 3D printing service. The cheapest route is to print them from a 3D printer already owned by the reader, if applicable.
+
+Most of the other odds and ends for the printer can be sourced online with relative ease from websites like Amazon, eBay, Aliexpress, etc. Other sources such as 3D printing parts suppliers, electrical equipment suppliers, industrial suppliers like McMaster Carr, etc. can be used in place of the previously mentioned websites.
+
+## slide 15
+2. Preparation
+
+2.1 Safety Considerations
+
+The preparation of the 3D printer kit involves the use of hand tools and power tools. Using tools without taking proper safety precautions can lead to SEVERE INJURY AND POSSIBLY DEATH. The creators of this guide assume no liability for any action taken by the reader. This guide is provided for EDUCATIONAL PURPOSES ONLY!
+
+Seriously, if you don’t feel comfortable performing any or all of the preparation steps in this guide, seek the help of a qualified fabrication shop.
+
+Please take the following steps to protect yourself while working:
+(Note that this is a non-exhaustive list and one’s own best judgement should be used at all times)
+
+Read all directions and warnings included with any tools that are used (Before you use them!)
+Always wear suitable eye protection
+Wear protective gloves
+Do NOT wear baggy/loose clothing while operating tools of any kind
+Ensure that any long hair is properly secured or covered
+Wear steel toed work boots or other suitable footwear
+Keep tools away from children and animals
+Ensure that there are no flammable materials near the work area as sparks and heat will be produced when cutting
+Work thoughtfully, carefully, deliberately, and always use your best judgement at all times
+Include your own safety steps that may be missing from this list
+
+## slide 16
+2. Preparation (Cont.)
+
+2.2 Workshop Setup & Tool Checklist
+
+The workshop space used should have an area for metalworking and an area for finishing work and packaging.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tool Checklist
+Minimum Required:
+Hacksaw
+Rotary/Dremel Tool with metal cutoff wheel
+Drill Press
+Hand Tap Wrench and 6mm Tap
+Tabletop Vise
+Bar Clamps (6”+)
+Silver permanent marker
+
+Optional:
+Handheld Circular Saw
+Portable Band Saw
+
+Work Area
+
+Parts Bins
+
+Rods and Rebar Bin
+
+vise
+
+Vise
+
+Bags and Labels
+
+Sheet Metal Cutting Area
+
+## slide 17
+2. Preparation (Cont.)
+
+2.3 Jigs, Guides, and Cheat Sheets
+
+Jigs, Guides and Cheat Sheets are tools that are used to speed up the production process. Jigs are used to mark cuts quickly and accurately. Guides are used to make square cuts. Cheat Sheets provide quick information on how to properly package the components.
+
+Unfinished
+
+## slide 18
+2. Preparation (Cont.)
+
+2.4 Notes on Swarming and Parallel Tasks
+
+The preparation steps can be broken down into many small tasks that can be performed by multiple people.
+
+Parallel tasks are any tasks that can be performed at the same time by different people. Preparing the printer kits involves multiple processes that can be run in parallel. This includes all of the cutting jobs (one tool per person), packaging, electronics testing and preparation, etc.
+
+“Swarming” is a production method that involves bringing a large group of people together to work on parallel tasks to finish a large amount of work very quickly. If a large number of 3D printer kits are prepared at once a large group of people can produce them more quickly if proper instruction are given.
+
+Unfinished
+
+## slide 19
+2. Preparation (Cont.)
+
+2.5 Rods Preparation
+
+There are four different lengths of smooth rods. All rods are 8mm (5/16”) in diameter.
+ Cut List:
+
+
+
+
+
+
+
+
+
+
+2.5.1 Fix the smooth rod in the desktop vise. Use a cloth or rag over the vise jaws to prevent marring of the rod surface.
+
+2.5.2 Using a jig or measuring tape, mark the correct cut length on the rod with a silver metallic permanent marker.
+
+2.5.3 Use either the hack saw, rotary tool, or portable band saw to make the cut in the rod.
+Note: Make sure to account for the width of the cutting tool when the cut is made to ensure a proper cut length.
+
+2.5.4 If necessary, smooth the ends of the rods until flat and remove all burs if present.
+
+2.5.5 Put the cut length of rod into the rod and rebar storage area on the worktable.
+
+2.5.6 Unclamp the rod from the vise. If the rod will be used for the next cut, reclamp with sufficient space to make the next cut. If not, set the remaining rod aside with the other remainders.
+
+2.5.7 Repeat steps 2.5.1 - 2.5.6 until all rods are cut.
+
+Continued…
+
+200mm (7.87”) Smooth Rod
+
+2
+
+460mm (18.11”) Smooth Rod
+
+3
+
+540mm (21.26”)Smooth Rod
+
+8
+
+600mm (23.62”) Smooth Rod
+
+2
+
+## slide 20
+2. Preparation (Cont.)
+
+2.5 Rods Preparation (Cont._
+
+
+2.5.8 Mark each smooth rod with a residue free label according to this table:
+
+Rod Type
+
+Count
+
+Label
+
+200mm (7.87”) Smooth Rod
+
+2
+
+Filament Holder
+
+460mm (18.11”) Smooth Rod
+
+1
+
+Filament Holder
+
+460mm (18.11”) Smooth Rod
+
+2
+
+Heated Bed
+
+540mm (21.26”)Smooth Rod
+
+8
+
+Y1/Y2/Z1/Z2 Axis
+
+600mm (23.62”) Smooth Rod
+
+2
+
+X Axis
+
+## slide 21
+2. Preparation (Cont.)
+
+2.6 Rods Preparation
+
+There is one length of rebar. All rebar is 12.7mm (½”) in diameter.
+ Cut List:
+
+
+
+
+2.6.1 Fix the rebar in the desktop vise.
+
+2.6.2 Using a jig or measuring tape, mark the correct cut length on the rebar with a silver metallic permanent marker.
+
+2.6.3 Use either the hack saw, rotary tool, or portable band saw to make the cut in the rebar.
+Note: Make sure to account for the width of the cutting tool when the cut is made to ensure a proper cut length.
+
+2.6.4 If necessary, smooth the ends of the rebar until flat and remove all burs if present.
+
+2.6.5 Put the cut length of rebar into the rod and rebar storage area on the worktable.
+
+2.6.6 Unclamp the rebar from the vise. If the rebar will be used for the next cut, reclamp with sufficient space to make the next cut. If not, set the remaining rebar aside with the other remainders.
+
+2.6.7 Repeat steps 2.6.1 - 2.6.6 until all rebar lengths are cut.
+
+400mm ½” Rebar
+
+12
+
+## slide 22
+2. Preparation (Cont.)
+
+2.7 Conduit Preparation
+
+There is one length of conduit. All conduit is ½” trade size.
+ Cut List:
+
+275mm ½” Trade Size Steel Conduit
+
+4
+
+Unfinished
+
+## slide 23
+2. Preparation (Cont.)
+
+2.8 Sheet Metal Preparation
+
+There are two thicknesses of sheet metal that need to be cut to size for the printer.
+ Cut List:
+
+SteelPlate300x300x1.5875 (11.8”x11.8”x16 guage)
+
+1
+
+SteelPlate300x300x3.175 (11.8”x11.8”x11 guage)
+
+1
+
+Unfinished
+
+## slide 24
+2. Preparation (Cont.)
+
+2.9 Electronics and Wiring Preparation and Testing
+
+Tinning the wires
+
+Crimping wire ferrules
+
+Preparing and testing the 24v power supply
+
+Preparing and testing the RAMPS 1.4 controller and Arduino Mega 2560 (including removing that one diode or whatever)
+
+Preparing and testing the BeaglePlay board
+
+Preparing and testing the halogen heatbed components + SSR
+
+Testing the stepper motors
+
+Testing the extruder components (hotend + thermistor)
+
+
+The prerun checklist may help! https://wiki.opensourceecology.org/wiki/D3D_Prerun_Checklist
+
+Unfinished
+
+## slide 25
+2. Preparation (Cont.)
+
+2.10 Machining OSE Custom Heatsink
+
+Use the jig, the drill press, bar clamps, and the 6mm tap set.
+
+
+https://wiki.opensourceecology.org/wiki/Universal_Gearless_Extruder
+See Production Engineering for the Heat Sink section
+
+
+Cut ½” x 1” aluminum bar into 2 inch length with a hacksaw or band saw.
+
+Secure bar and jig on the drill press using the bar clamps.
+
+Drill the 4mm side holes
+
+Drill the 5mm hole
+
+Tap the 5mm hole with an M6 tap
+
+Sand all burs and machined/cut surfaces
+
+Unfinished
+
+## slide 26
+2. Preparation (Cont.)
+
+2.11 3D Printing Components
+
+The most time consuming part of the preparation steps is the process of 3D printing all of the printer’s parts. The 3D printer parts can either be manufactured on any hobby grade and above 3D printer, or be ordered from a professional 3D printing service. It is much cheaper to source the parts from an in-house 3D printer than it is to outsource, but outsourcing is good for any case where the machine’s producer (you!) does not have access to another 3D printer.
+
+Here are the recommended print settings and estimated print times for a normal 3D printer setup, and a slightly modified printer setup with a 1.0mm nozzle:
+
+Unfinished
+
+## slide 27
+3. Packaging
+
+3.1 Screw Bags
+
+Each type of fastener should have a separate bag. Each fastener bag should have a clear and accurate label - including a unique identifier like a letter or number for quicker assembly. E.g. A - M6 Hex Nut;  B - M6x10mm set screw.
+
+Unfinished
+
+## slide 28
+3. Packaging (Cont.)
+
+3.2 Tool and Miscellaneous Bag
+
+
+Gather all tools that are included in the kit
+
+Hex Key 2mm
+Hex Key 2.5mm
+Hex Key 3mm
+Hex Key 5mm
+Screwdriver Phillips #2
+Screwdriver flat 3mm
+
+Gather the miscellaneous items in the kit
+
+Electrical tape
+Zip ties
+
+Label any unlabeled/unmarked tools with a no residue easy remove label.
+
+Unfinished
+
+## slide 29
+3. Packaging (Cont.)
+
+3.3 Extruder Bag
+
+The extruder bag should include the following parts:
+
+Unfinished
+
+608Bearing
+
+1
+
+ActiveCoolingHeightSensorPlotter
+
+1
+
+CapScrewM6x16
+
+1
+
+StepperMotorNema17x.5Nm
+
+1
+
+BlowerFan5015
+
+1
+
+ExtruderGear
+
+1
+
+Fan40x40x10
+
+1
+
+HeaterBlock
+
+1
+
+HeaterCartridge24V40W
+
+1
+
+Heatsink4040
+
+1
+
+HeightSensorLJ18A3-8-Z-BY-5V
+
+1
+
+MotorBracket
+
+1
+
+NTC100KB3950Thermistor
+
+1
+
+OSECustomHeatSink
+
+1
+
+Spring12mm
+
+1
+
+SpringTensioner
+
+1
+
+SuperVolcanoNozzle
+
+1
+
+ThermalPaste
+
+1
+
+ThinNutM6
+
+1
+
+## slide 30
+3. Packaging (Cont.)
+
+3.4 X Axis Bag
+
+The X Axis Bag will contain the following parts:
+
+Unfinished
+
+Autoparallel
+
+1
+
+BeltPeg
+
+1
+
+BeltPinch
+
+1
+
+CarriageClosure
+
+1
+
+CarriageSide
+
+1
+
+Endstop
+
+1
+
+FlangedBearingM6x12x4
+
+2
+
+GT2Pulley5mmBore6mmBelt20Tooth
+
+1
+
+IdlerSide
+
+1
+
+LinearBearing8mm
+
+4
+
+MotorSide
+
+1
+
+Rod440x8
+
+2
+
+StepperMotorNema17x.5Nm
+
+1
+
+## slide 31
+3. Packaging (Cont.)
+
+3.5 Y1 Axis Bag
+
+The Y1 Axis Bag will contain the following parts:
+
+Unfinished
+
+Autoparallel
+
+1
+
+BeltPeg
+
+1
+
+BeltPinch
+
+1
+
+CarriageClosure
+
+1
+
+CarriageSide
+
+1
+
+Endstop
+
+1
+
+FlangedBearingM6x12x4
+
+2
+
+GT2Pulley5mmBore6mmBelt20Tooth
+
+1
+
+IdlerSide
+
+1
+
+LinearBearing8mm
+
+4
+
+MotorSide
+
+1
+
+StepperMotorNema17x.5Nm
+
+1
+
+## slide 32
+3. Packaging (Cont.)
+
+3.6 Y2 Axis Bag
+
+The Y2 Axis Bag will contain the following parts:
+
+Unfinished
+
+BeltPeg
+
+1
+
+BeltPinch
+
+1
+
+CarriageClosure
+
+1
+
+CarriageSide
+
+1
+
+FlangedBearingM6x12x4
+
+2
+
+GT2Pulley5mmBore6mmBelt20Tooth
+
+1
+
+IdlerSide
+
+1
+
+LinearBearing8mm
+
+6
+
+MotorSide
+
+1
+
+StepperMotorNema17x.5Nm
+
+1
+
+## slide 33
+3. Packaging (Cont.)
+
+3.7 Z1 & Z2 Axis Bags
+
+The Z1 & Z2 Axis Bags will each contain the following parts:
+
+Unfinished
+
+Autoparallel
+
+1
+
+BeltPeg
+
+1
+
+BeltPinch
+
+1
+
+CarriageClosure
+
+1
+
+CarriageSide
+
+1
+
+FlangedBearingM6x12x4
+
+2
+
+GT2Pulley5mmBore6mmBelt20Tooth
+
+1
+
+IdlerSide
+
+1
+
+LinearBearing8mm
+
+4
+
+MotorSide
+
+2
+
+StepperMotorNema17x.5Nm
+
+1
+
+RebarMount
+
+2
+
+## slide 34
+3. Packaging (Cont.)
+
+3.8 Universal Controller Box
+
+The Universal Controller Box will contain the following parts:
+
+Unfinished
+
+BeaglePlayBoard
+
+1
+
+ControlPanel
+
+1
+
+FullGraphicSmartController
+
+1
+
+GFCI
+
+1
+
+PowerSupply
+
+1
+
+RAMPSBoard
+
+1
+
+RebarMount
+
+2
+
+SolidStateRelay
+
+1
+
+## slide 35
+3. Packaging (Cont.)
+
+3.9 Rods Box
+
+The Rods Box will contain the following parts:
+
+Unfinished
+
+## slide 36
+3. Packaging (Cont.)
+
+3.10 Rebar Box
+
+The Rebar Box will contain the following parts:
+
+Unfinished
+
+## slide 37
+3. Packaging (Cont.)
+
+3.11 Frame Bags
+
+The Frame Bags will contain the following parts:
+
+Unfinished
+
+## slide 38
+Change this title
+
+Placeholder text

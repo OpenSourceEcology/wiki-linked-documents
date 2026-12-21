@@ -1,0 +1,155 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTZ-GC8sDjPK41a484XCRtLkCpUfvLkIgKCOFu9Jo83hl7WiN7QFOPBpbivOUsaMxOiqvN46aYxVUDo/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Electronics
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Electronics and Circuits
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Circuits and Electronics - Table of Contents 1
+
+Summary – Electronics – How to work with electronics and how to make simple circuits from 3D printing, etching, milling, and soldering. Wiring. Control panels. 3D printed circuits. GFCIs. Milled and etched circuits. Doped circuits. What to do when features are too small to solder: sockets and flux. Sensors and data collection. Applications of a mini computer: Raspberry Pi. Internet of Things - devices accessible from you local network. Devices accessible from the web. Applications – We teach basics of how to treat electronic components as building blocks - to connect or solder a number of components together to make a working whole. Our goals include making controllers, sensors, and common power electronics devices such as power supplies, chargers, and speed controllers. We also want the student to be able to use a wide array of off-the-shelf electronic components and sensors and integrate them in their designs.
+
+1. The big picture of circuits: what are they?
+a. Flow of electrons. Analogy to water and hydraulics. On and off + components
+b. Electronic components and black boxes from a modularity perspective
+c. Concept: the brain + functional or power stage
+d. Available sensors and transistors
+e. Electromagnetic phenomena: capacitance, inductance, resistance, radiation, light, chemical potential, thermoelectric effect, photovoltain effect
+2. Making your own circuits - problem statement at the macro and micro scale
+a. Soldering 101
+b. Air and deadbug soldering
+c. 3D Printed Circuits: Boards and Panels
+d. Etching with eco-friendly solution
+e. Milling with the D3D CNC Circuit Mill
+f. Surface mount, solder paste, reflow oven
+g. Open source pick and place machines
+h. 1, 2, and multilayer circuits
+i. T and V by Wiring types, ampacity, connectors, and sockets
+j. The GFCI as an ultimate safety device. Opensourcing it
+k. Towards the open source semiconductor fab
+i. Starting with silicon
+ii. Doping
+
+## slide 3
+Circuits and Electronics - Table of Contents 2
+
+3. Applications
+a. Controllers - robotic motion
+b. Sensors
+c. Data logging
+d. Remote control
+e. Power Electronics - Universal Power Supply
+i. Chargers
+ii. Speed Controllers
+iii. DC current sources - charger, welder
+iv. Induction Furnace
+v. High Frequency Power Sources - Plasma cutters, Telecommunications Spectrum
+vi. High Voltage - power over thin wires, laser cutters
+f. Feedback
+g. Internet of Things - local and internet
+h. Computer Vision
+4. Applications of small microcomputers: Raspberry Pi
+a. The modular, 3D printed phone
+b. The modular, 3D printed tablet
+5. Designing Circuits
+a. Defining requirements - key parameters to consider
+b. Choosing components, wiring, connectors
+i. Key component specifications for resistors, capacitors, inductors, and transistors.
+c. Layout considerations
+d. Drawing a circuit diagram
+e. Circuit design in FreeCAD
+i. FreeCAD part  libraries
+ii. KiCAD libraries for FreeCAD
+f. Considerations for integration with rest of electromechanical system
+g. KiCAD 101. Made with KiCAD
+h. Fritzing 101
+i. Quite Universal Circuit Simulator - QUCS-KiCad-FreeCAD toolchain
+j. Design Checklist
+
+## slide 4
+Circuits and Electronics - Table of Contents 3
+
+5. Building Circuits
+a. Deciding on the best implementation: off-the-shelf vs 3D printed vs DIY PCB vs integrated board vs outsourcing
+b. Design for modularity and product ecology: admissible connectors
+c. Microcontroller and microcomputer-based devices
+d. Tools needed
+e. Overall workflow
+f. Circuit-building collaboration ecology for Extreme Manufacturing
+g. Exporting toolpathis from KiCAD
+h. Milling, etching
+i. 3D and 4D printing
+j. Post processing
+k. Wiring and enclosures
+l. Build checklist
+m. Testing
+n. Data collection: volt meter, oscilloscope
+
+## slide 5
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 6
+1. Hello
+Subtitle
+
+Time Estima
+
+Use magn
+
+[6] Frame
+
+[2] 14” Rod
+
+[4] Magnets
+
+[1] 16” Rod

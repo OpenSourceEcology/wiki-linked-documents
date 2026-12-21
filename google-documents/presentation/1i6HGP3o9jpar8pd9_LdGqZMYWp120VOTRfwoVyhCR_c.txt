@@ -1,0 +1,115 @@
+Title: Dev Team - Feb 20, 2018
+Source: https://docs.google.com/presentation/d/1i6HGP3o9jpar8pd9_LdGqZMYWp120VOTRfwoVyhCR_c
+Linked from: https://wiki.opensourceecology.org/wiki/February_2018
+
+OSE Dev Team Meeting Agenda
+Tue Feb 20, 2018
+2 PM CST USA time
+
+
+Agenda - Progress Reports
+Critical Path - Roadmap 
+Digester
+PVC Pipe - D3D, Pipe Workbench
+Task Allocation
+Note taker
+Meeting Maintainer
+Embed meeting on Dev Team Log
+Insert current Effort Graph
+Post notes and video on OSE Workshops FB page
+Organize old meetings - hide older than 1 month
+Assign Roles and Introduce the meeting
+
+Staffing and buisness
+Reorganization and publishing of system though book and extended workshops / training will bring a larger group of people
+Commercialization is a key effort to allow people to do this full time, Thus training is critical to allow people to join faster and better. To make an open economy, needs to be able to provide money.
+Housing
+A couple builds this year
+Training of users and business next year. 
+Food
+Microfactory / Printer
+MK8 is the standard. Needs upgraded,
+ to simple prusa i3MK2 Extruder
+Not good for rubber; does not handle 3mm filla
+Only 1.75
+All metal extruder LULZBOT
+Aero Struder option, $150, a bit pricey
+Design needs
+Rubber
+Plastic
+3mm filament  all types of materials as possible
+High temp capabilities
+Volcano extruder design
+Seed ECO / Factory farm status
+Biodigester almost done
+Ionizer needed for Water treatment
+Rest of utilities done
+
+Notes
+Seed ECO / Factory farm status
+Circuit Mill work is hitting heavy again with personal back from hiatus.  Very good recent progress
+Bioreactor! For Bioplastic
+Search for PLA on the wiki. We have very good documentation for a extruder
+Have a design that could make 
+PLA from sugar or
+ cellulose acetate. Or
+Starch.
+Pipe workbench totally worked out. Ruslan is working on parametric rendering of the printer frames. 
+
+
+Notes 2
+ABE - Lifetrac and powercube
+Issues with positioning pipe fittings and navigating around the cooling system. 
+Cube may need narrowed, or plumbing adjusted. 
+
+
+Notes
+Seed ECO / Factory farm status
+Circuit Mill work is hitting heavy again with personal back from hiatus.  Very good recent progress
+
+Link
+
+http://opensourceecology.org/wiki/Biodigester#Build_Documentation 
+Takacs received feedback from a mobile sanitation solution engineer on the design 
+Biodigester Work
+
+
+Testing Ruslan’s Pipe Macro - http://opensourceecology.org/wiki/How_piping_macros_are_made 
+
+Macro Testing - PVC Pipe
+
+Macros were moved to a single OSE piping workbench.
+Easy to install, easier to use:
+http://opensourceecology.org/wiki/PVC_Pipe_and_Fittings_Library#OSE_Piping_Workbench
+Pipe data is real in OSE Piping Workbench
+Real data, 
+https://github.com/rkrenzler/ose-piping-library-data
+
+Started to integrate Piping code into Stephen’s 
+https://github.com/skaiser/D3D-Printer-Workbench
+
+Power Cube - Abe Log
+http://opensourceecology.org/wiki/File:PC17.11_auxiliary.fcstd 
+http://opensourceecology.org/wiki/Power_Cube_v17.11 
+
+Jon Log 
+Modeling of Runout sensor ~75% done in freeCAD
+Imported STL and started working with what was imported.
+Home printer now has all three axis moving ( I have an older airwolf 3D from matterhackers) Had endstop issues. 
+Will use home printer to print parts for D3D, and the runout sensor for a mechanical test / evaluation. 
+Quick test of runout sensor software concept slated for today on a dry printer run to see how cura  / the printer responds to “servo 3” having an open connection.
+Ordered all parts for a 3D3 replication per: 
+http://opensourceecology.org/wiki/D3D_v18.01_BOM
+PVC part ordering will wait until CAD rendering is done. Starting my CAD rendering (including Filament runout sensor) should start around this 2/21.
+Reflecting on how cool it is that PVC is my only real concern on what I need to order after CAD rendering
+Excited to try out Ruslan pipe macros
+
+
+
+D3D Australia - German Log
+Issues with bed leveling.
+Bilinear subdivision leveling is working with 
+
+
+
+Questions/Comments

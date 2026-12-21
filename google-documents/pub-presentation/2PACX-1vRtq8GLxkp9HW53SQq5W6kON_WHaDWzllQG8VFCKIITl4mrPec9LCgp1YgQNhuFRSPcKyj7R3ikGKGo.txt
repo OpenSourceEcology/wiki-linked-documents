@@ -1,0 +1,73 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRtq8GLxkp9HW53SQq5W6kON_WHaDWzllQG8VFCKIITl4mrPec9LCgp1YgQNhuFRSPcKyj7R3ikGKGo/pub
+Linked from: https://wiki.opensourceecology.org/wiki/3_foot_3d_printer_build
+
+## slide 1
+I.Introduction
+Module
+
+You can print big things. $1000 vs. $36K+.
+
+## slide 2
+II. Alterations
+Module
+
+Tack weld the frame together after making one edge using a straight edge, and the using that edge piece as a model for the rest of the cube sides. Make each length 3 feet.
+Build 4 axes first to see if the z axis lifts and test that it lifts with an exisiting control panel. Can possibly save time on building axes.
+
+Reflection: consider trying 6 axes first, and then reducing the amount of axes to see if it still works, based on how long you think it takes to test things. Where is the risk?
+Measure a threaded rod to-size for the extruder, and then cut it using a vice grip and a hack saw (or a grinder)
+Extend all the wires to the extruder: 2 fans, thermister, heater
+Extend all motors: extruder motor, 4-6 z motors, 2 y motors, 1 x motor
+Extend all end-stops, should just be 1?
+
+## slide 3
+II. Functional Knowledge
+Module
+
+Lessons Learned:
+We get 5 pounds out of each motor, but we need more powerful drivers
+Sensor works at 8mm with a
+
+## slide 4
+III. Instructional
+Module
+
+Describe how to put this component together, 1 step at a time, with labeled pictures or diagrams that illustrate what to do.
+
+## slide 5
+IV. Troubleshooting
+Module
+
+Document all problems that any person runs into here. Provide a header describing the problem in 2-3 words, followed by a 140 character limit description of what occurred. Here is an example.
+Threshed Bearing Slots Plastic is threshed such that a bearing won’t be able to slide. How to make it slide?
+Take a metal rod like a screwdriver, or even a long metal nail filer if you have one, and grind the plastic off. The bearing slot should be uniform.
+
+## slide 6
+How do you check that this component is successfully built?
+Add high-level descriptions of what to check at the top here
+
+
+
+
+
+
+
+
+
+
+Provide further detail, with pictures and diagrams if necessary, below.
+
+V. Completed Checklist
+Module
+
+## slide 7
+How could this be made differently?
+For example, in terms of:
+Design
+Materials
+Function
+Reveal the design principles of this design. Illustrate trade-offs and choices. This preps folks to start thinking like an OSE developer.
+
+VI. Design Considerations
+Module

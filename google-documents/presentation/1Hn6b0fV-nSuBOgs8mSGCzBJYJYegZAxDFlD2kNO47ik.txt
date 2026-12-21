@@ -1,0 +1,376 @@
+Title: 120 Design Lessons - Day 8
+Source: https://docs.google.com/presentation/d/1Hn6b0fV-nSuBOgs8mSGCzBJYJYegZAxDFlD2kNO47ik
+Linked from: https://wiki.opensourceecology.org/wiki/120_Design_Lessons_-_Day_8; https://wiki.opensourceecology.org/wiki/Discord_General_Voice_Chat_and_Links_Transcript
+
+Day 8 Working Doc - 
+Build cheatsheets
+Morning 
+Solving Housing - add to it
+Build Pictures and Video - add to it
+Complete wall module part  library in SH3D - create it
+Learning Process Methodology and reworking  from Day 1 on David Log 
+Collaborative Workflow Exercise - 10 minutes
+House Detail - Design Rationales
+Sill Plate and wall modules on it
+Easy
+But doors are 1.5” lower
+House Master File
+
+Collaborative Workflow Exercise
+Design a Cabin in 10 minutes
+LOD 100 level exercise
+Some of the design actually reaches LOD 300. For example, foundation location is LOD 300, but unless wall modules are arranged to within ⅛” of each other and of foundation,  we do not have LOD 300 at the wall modules
+Why?
+10,000 open source collaborative global villages worldwide
+1 hour -  we design spaceships or solve any design issue
+Relevant Why? 
+We’re done with Complete Digital Model (BIM LOD 500)) model after this morning if we had such capacity, which is forthcoming in a few years or faster in an accelerated scenario
+Create a coordinate system - 8 module house/cabin
+Role division: modular breakdown -  Break Down parts:
+Overall Cabin Design FreeCAD File
+Location - for walls - marcin - Position File
+Sill plate -  2x4 all around at z=-1.5 (according to Foundation Detail)
+Foundation - 4” slab, no footer. At z=-5.5 - Foundation file
+Wall module 1 - at 0,0,0 going right - Odundo  - Wall 1  file
+Fasteners - every 6” on all modules - Marcin - Fasteners File
+Hole for lag bolts - ½”, mid + 3 foot up and down
+Module 2 = ken  - Wall 2  file https://wiki.opensourceecology.org/wiki/File:Wall_Module_2.FCStd 
+Module 3 = wes https://wiki.opensourceecology.org/wiki/File:Cabin_3.fcstd 
+Module 4 - paul - https://wiki.opensourceecology.org/wiki/File:Wall4-exercise.FCStd
+Module 5 - joshua - Wall 5  file
+Module 6 - Prince  - Wall 6  file 
+ Module 7 - Matt - Wall 7 file
+Module 8 - Justin - Wall 8  file
+
+Sill Plate Design
+Sill Plate - 
+Door cutouts are exactly the same as rough opening (39 and 72), not wall panel width (48”)
+Door within Door module actually hangs down 1.5”
+Hidden door also hangs down 
+Cutout from under-the-door sill plate is used as a stepping plate in front of door
+
+Role Allocation - Wall Modules 1-24 -CAD
+FreeCAD Part Library of Wall Module
+Wall Module Design Guide - including trim and 2nd story floor
+House Design Guide
+Door Pre-Frame
+3
+2
+1
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+Door Frame
+OSE Workshops FB thread
+Discourse Forum - to be set up
+Video Gallery
+First team meeting:
+
+
+B
+Corner Update
+p
+Door
+Double Door
+p
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+p
+
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+27
+26
+25
+24
+47
+32
+31
+30
+29
+28
+Role Allocation - 2nd Floor CAD
+Wall Modules 25-48
+Window
+Window
+Window
+Window
+Door
+Door Preframe
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+
+48
+49
+50
+52
+51
+53
+57
+58
+54
+59
+Role Allocation 49-59 CAD
+Interior First Floor
+56
+55
+Washer: 42” height
+Dryer: 27” high
+Space between: 17”. Total - 86” 
+Laundry: must be 48+
+Door
+Door
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+Regular 9’ Interior Modules:
+58
+57
+52
+Detail Link
+
+67
+68
+61
+66
+62
+63
+Role Allocation - Wall Modules 60-69 CAD
+Interior Second Floor
+60
+65
+69
+64
+Door
+Door
+Door Module
+Adjustment Panel
+Standard Panel
+Window Module
+Corner Module
+67
+61
+66
+60
+64
+Regular Interior Modules:
+63
+
+Wall Module 63
+Front Second Story Interior Wall
+CAD
+Header is 93”, top plate is 96”
+
+Double Door
+CAD
+Double Door
+[2] 2x12 - 93” long
+[1] 2x6 - 96” long
+[2] 2x6 - 72” long
+[2] 2x6 - 104-⅝” 
+[4] 2x6 - 91-⅞”
+[2] 2x4 7-½”
+[5] 2x6 11 ⅞”
+[1] 2x6 93”
+[2] 2x6 12”
+[2] 11” x 3” rip from 2x4
+No, rip 2.5” from a 2x12
+Btw header boards - spacer makes it easy to hold boards at the right separation
+
+
+Header is 93”, top plate is 96”
+72”
+104-⅝” 
+91-⅞”
+
+Double Door Fastener Order
+CAD
+
+
+x3
+x2
+x3
+x3
+x3
+x3
+x3
+x3
+x3
+x3
+x3
+x3
+x3
+x2
+x2
+x2
+x2
+x2
+x3
+What does this mean? Add numbers for order, right?
+Yes, add numbers for order.
+
+1st floor Window Cut List
+CAD
+One First Floor Window
+[2] 2x12 - 48” long
+[3] 2x6 - 48” long
+[4] 2x6 - 91-⅞” 
+[2] 2x6 - 42”
+[2] 2x6 - 39”
+[2] 2x6 - 10-⅜”
+[2] blocking - 2x2 - 11” 
+[1] blocking - 2x2 - 14”
+[2] 2x6 - 36” 
+
+Total for 2 Windows:
+[4] 2x12 - 48” long
+[6] 2x6 - 48” long
+[8] 2x6 - 91-⅞”
+[4] 2x6 - 42”
+[4] 2x6 - 39”
+[4] 2x6 - 10-⅜”
+[4] blocking - 2x2 - 11” 
+[2] blocking - 2x2 - 14”
+[4] 2x6 - 36.5” 
+39”
+42”
+10-⅜”
+36.5”
+11”
+14”
+11”
+91-⅞”
+
+2nd Floor Window Cut List
+CAD
+Second Floor Window
+[2] 2x12 - 48” long
+[2] 2x6 - 48” long
+[2] 2x6 - 60” long
+[4] 2x6 -81-⅜”  - 81-⅜” +14.25
+[1] 2x6 - 39”
+[2] 19-⅞” 
+[2] blocking - 2x2 - 11” 
+[1] blocking - 2x2 - 14”
+
+
+Total for 4 Windows:
+[8] 2x12 - 48” long
+[8] 2x6 - 48” long
+[16] 2x6 -81-⅜” 
+[8] 2x6 - 60” long
+[4] 2x6 - 39”
+[8] 19-⅞” 
+[8] blocking - 2x2 - 11” 
+[4] blocking - 2x2 - 14”
+39”
+60”
+11”
+14”
+11”
+81-⅜”
+19-⅞”
+2x12
+
+Blocking Location - Upper
+Upper Blocking
+Exterior plywood determines the location of the upper blocking
+Upper blocking in on the exterior side so it supports the upper edge of the exterior plywood
+The exterior panel hangs down 1” below the bottom of the wall frame
+Where the top of the exterior plywood ends - that determines the midpoint of the upper blocking
+Locating Spacer
+It is helpful to use a blocking spacer to fit blocking in in the up-down direction
+This location is 12-⅝”-1.5-0.75 = 
+10.375 for the top.
+
+
+96”
+95”
+107-5/8”
+12-5/8”
+Spacer height for locating upper blocking 
+
+9 foot Module - Blocking Location - Lower
+Lower Blocking
+Interior plywood determines the location of the lower blocking
+Lower blocking in on the interior side so it supports the lower edge of the interior plywood
+The interior panel starts at the top of the frame
+Where the bottom of the interior plywood ends - that determines the bottom of of the lower blocking
+Locating Spacer
+It is helpful to use a blocking spacer to fit blocking in in the up-down direction
+This location is 11-⅝”-1.5 = 10.125 for the bottom.
+
+
+96”
+107-5/8”
+11-5/8”
+Spacer height for locating lower blocking 
+Wall module
+8.125”
+Utility Channel Trim Detail
+1.5”
+3.5”
+1.5”
+11-⅝”
+
+Blocking Location - 2nd Story - Interior Panels
+Lower Blocking
+For interior plywood - shoot for 7” gap
+Decision: use a 10” Utility Channel
+95-5/8”
+10”
+Spacer height for locating lower blocking,
+8’ panels 
+8.5”
+Wall module
+7”
+Utility Channel Trim Detail
+1.5”
+1.5”
+86”
+10”
+
+Second Floor Platform Details
+Edge Joists - 5.5” to mid, 6.25” to edge - so there is ¾” left for what?
+Should be 5.5 only - so beadboard can go flat against it, no?
+Spacing is 24” between all joists
+
+24 Inch on Center Rim Joists - Premarking
+Pre-mark 23.5” and 2’ increments, always mark from one end

@@ -1,0 +1,113 @@
+Title: CEB Press Upgrades 2017
+Source: https://docs.google.com/presentation/d/1Bf6_ZnNfEHmgzdF-keWcydmJ_EaT6IHgY6Hp7KbsfWo
+Linked from: https://wiki.opensourceecology.org/wiki/CEB_Press_v17.08
+
+CEB Press - Final Assembly CAD
+
+ 
+
+This document is a sequel to the July 2017 Design Sprint on updating the CAD for the CEB Press.
+New guides
+Simplified drawer
+Removed soil blocks
+Shortened chamber sides
+Stabilized main cylinder sourcing
+Modified cylinder mount
+Simplified code for non-code manual operation
+Previously, manual operation ran through the microcontroller
+Sample Picture
+Credits + License:
+
+Build Considerations 
+
+Critical point to resolve during this build to make builds turnkey and replicable, such that builds can be taken to other locations:
+
+Cylinder sourcing - appears  done. Best option is to take a 12-16” cylinder and cut it down to size, simply because there are no stock cylinders with 3.5” of 2.5” shaft sticking out of them, which is what we need.
+Effective cylinder mounting - appears solved. Requires 1/16” spacer plates or even thin sheet lasercut - to adjust say up to ¼”
+Rapid build
+Perfect adjustment to the drawer - with spacers
+Process: turn machine upside down. Fit drawer. Fit cylinder. Weld cylinder in
+Effective rod guide mechanism - the 3D printed bushing holders appear to be a robust solution solution
+Rods should remain replaceable, so weld them using a block
+
+
+1 . Rod Attachment
+
+Use small block that can subsequently be ground off to remove rods if needed
+
+2 . [4] Guide cover plates
+
+Metal + Plastic Composite
+
+3-8  - Drawer Modifications
+
+3. Notch + Rod Holders in top plate
+4. [2] Modified side plate
+5. Back Rod Holder Plate
+7. Modified front plate
+6. [3] Modified reinforcements
+8. Modified rear plate
+
+9  - [2] Top Frame Plate Mod
+
+9. Modified hole location and removed the soil blocks
+
+10  - Removal of Soil Blocks
+
+
+11. Chamber spacers 
+
+Credits + License:
+14”
+37.75”
+Make sure we have ¼” of space for conflict
+shorten from 12 to 9” as stroke is only 8”
+
+12  - Main cylinder mount
+
+Remove square metal
+pieces
+Change slot into an oval, 2.6” OD, and make it end ½” from the bottom, with same location at top. (we will use 1.5” pins, with 2.5” OD DOM as collar welded to bottom frame plate)
+
+13-14 - [2] Chamber plates modified
+
+Credits + License:
+14”
+37.75”
+Shortened
+Holes Moved
+
+15 - Cylinder Collar + Base mount change
+
+Credits + License:
+14”
+37.75”
+Shortened
+This is 1.5”x2.5” DOM on the base
+Pin is 1.5”
+This needs to be 2.5”IDx4”OD Drawn Over Mandrel (DOM) Tubing
+(2.5” long to cover the shaft)
+
+Secondary Cylinder Distance
+
+Credits + License:
+14”
+37.75”
+Make sure we have ¼” of space for conflict
+
+Take out material from drawer hood
+
+Credits + License:
+14”
+37.75”
+Make sure we have ¼” of space for conflict
+6x6” cutout
+
+Remove more notches from drawer and 
+Simplify Drawer Compression Plates
+
+Credits + License:
+Remove 6 total notches,
+Modify drawer Compression plates accordingly
+
+I changed the size of the second set of holes to ¾”dia (now all 4 are ¾”), but now the nut catcher hole is too deep, thining the material too much. Should I eliminate the nutcatchers?  YES.It will remove one unique part from printing, as the top and the bottom part will be identical. The nuts can go to the outside, as the other set of nuts is at the outside anyway (they are holding the top plate of the drawer)

@@ -1,0 +1,419 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vS4zzjVCcTRvBYoK1j5QeG5J1zNWh2TfaVQqfVb4nQNQOu65no0kDnJpDRz-dqLecRq2AAl2pqc50s9/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Auger_Generator; https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019
+
+## slide 1
+Drawer Geometry 4
+
+Soil Block
+
+16” rotor
+
+24x24x16” hammermill box
+16” deep (matches drawer width
+
+Drawer
+
+Aperture
+
+12” Hood
+
+14” Cylinder
+
+Rod              .
+
+Chute narrows down from 16” to 6” wide
+
+3000 RPM = 50 Hz
+Or 800 hits per second. Should have no problem emptying the chamber. If too much power, you can take out 8 while retaining balance or even 12
+
+Chamfer for closure
+
+9”
+
+6”
+
+6”
+
+9”
+
+## slide 2
+Soil Mixer Integration
+
+Machine Height - mixer sits on ground
+
+Hopper
+
+Hammermill
+
+Ejector
+
+Drawer
+
+Structure
+
+CEB
+
+Loading volume adjustability
+
+15, 15, 15 degree bends
+
+Hopper + Seat from CEB Press
+
+Cement Feeder
+
+Emptyable
+
+Passive fall after chute bend
+
+Controller
+
+Turned on the whole time, no control logic
+
+One cylinder added to logic
+
+Power Cube for Hammermill
+
+## slide 3
+Cement Doser Calculations
+
+Density of cement - 1.44 g/cc [ref]
+Standard 5% stabilization - 1 lb of cement to 20 lb soil
+Doser must provide up to 10% stabilization, or 2 lb
+2 lb = 900 grams -> or 625 cc or 38 cu in
+6 Block per minute assumption
+Max of 10 seconds of cement delivery time
+Should load in 0.5 or less of that time
+Augering thus happens for 5 seconds
+60 RPM Auger Case means 5 revolutions in 5 seconds
+Each revolution must deliver 7 cu in
+This means the volume of one turn of auger flighting is 7 cu in
+2” auger with 2.3” flighting spacing does it.
+Do 2.5” spacing for safety
+
+Cement Hopper
+
+Cement Auger
+
+Auger
+Motor
+
+Pi r2= 3 sq in
+
+2” pipe
+
+2.5” per rev
+
+## slide 4
+Auger Detail
+
+Make sure right or left handedness of auger is ok - that is selectable in OpenSCAD
+Motor is CW
+Nut is Left Hand Thread
+Coupler goes over hex nut
+Coupler is fixed and cannot rotate due to hex nut
+Set screw fixes coupler to nut so auger does not move axially
+
+Coupler Detail:
+
+Shaft of motor
+
+Nut
+
+Coupler - 3D printed and one piece with auger
+
+Set Screw on hex nut. See Auger Motor shaft detail. Or this motor -
+:
+
+Side View
+
+Summary: 60 RPM, 2” auger, 2.5” flighting spacing moves 1 kg cement in 5 seconds
+
+## slide 5
+Another cheap surplus center motor to try
+
+Link - High RPM unloaded but this would drop under the load of a full hopper of cement. This issue is the load will decrease as cement is used and the hopper empties. $10 before shipping
+1. 8.5 in-lb and 4 mm shaft - TOO SMALL
+
+## slide 6
+A motor that costs less than an inverter
+
+https://www.ebay.com/itm/1PCS-6V-12V-24V-Worm-Gear-Reducer-Motor-Single-Double-Output-Shaft-GW31CT-Motor-/172452020903
+$40 shipped for 1.5A 4 RPM. says drops to 3RPM under load. We need a 6RPM based on the calculator
+https://wiki.opensourceecology.org/wiki/Soil_Mixer_2019#Auger_motor_force_requirements
+
+  *Load speed 3rpm         Torque: 40kg.cm = 35 in-lb
+
+## slide 7
+More DC Motors
+
+https://www.ebay.com/itm/12V-50RPM-DC-Right-Angle-Reversible-Electric-Worm-Gear-Motor-Tools-New-Arrival/372868840488?hash=item56d0b6fc28:m:mB2Mv6MOM-k-nCW3mzIQ23w
+$49
+Motor 12V DC
+Rated Power: 30 W
+Max Torque 22 N.m
+Rated Torque 6 N.m at 45 RPM
+No Load Speed: 50 RPM
+No Load Current: 1.2 amp
+Type of motor: DC, Brush
+Reversible
+Low Noise < 55 db
+Permanent Magnet
+Dimensions:
+Diameter (motor) : 2.5"
+Length 6.8"
+Shaft Diameter 10mm (0.4")
+
+## slide 8
+Perfect motor for the job
+
+https://www.ebay.com/itm/BODINE-GEAR-MOTOR-12-VOLTS-DC-60-1-RATIO-SPEED-REDUCER-1-2-SHAFT-MAKER-ROBOT/233000795492?epid=1139160269&hash=item363fedfd64:g:fIoAAOSwcnxb50DC
+$59 shipped
+½” keyed shaft
+
+## slide 9
+Glossary of terms
+
+1. Deflector Plate
+2. Eject Aperture
+3. Loading Aperture
+4.
+
+1
+
+2
+
+3
+
+## slide 10
+Auger Parameters
+
+1. Radius 25 mm
+2. Length 300 mm
+3. Flutes - 1
+4. Rod radius - 0
+5. Flighting thickness - 2
+6. File  source - https://wiki.opensourceecology.org/wiki/Auger_Generator
+
+2” doser looks good:
+
+## slide 11
+Hammermill
+
+How does chamber open?
+
+Hammermill looks good
+
+Door Mount tab should be thicker. Has inside welded nut?
+
+## slide 12
+Drawer
+
+How do bearings mount for serviceability?
+
+How is rod attached to drawer?
+
+## slide 13
+How does hopper sit on this?
+
+Hopper Interface
+
+
+
+Is modified hopper/seat necessary now?
+
+## slide 14
+Add plates to catch soil after hopper seat is cut for mixer
+
+## slide 15
+Ejection/Loading
+
+Still needs cover on left side beyond ejection chute, or working material and possibly hammers under breakage condition can fly out of machine when drawer begins to move left. Add 6” guards (next page)
+
+Needs shroud over top of loading chamber so material or hammers don’t fly out of hammermill chamber during loading
+
+## slide 16
+Guards
+
+Add guards so things don’t fly out of machine. Don’t assume that the machine is empty. Stuck material can remain.
+
+Also, these blocks allow us to reduce unload time by beginning new soil loading cycle earlier to increase block production throughput while retaining consistent block quality.
+
+Testing will determine exact cycle timing logic.
+
+Won’t matter for inefficient production, but will matter for optimizing production rates.
+
+## slide 17
+What if chute attaches to drawer.
+
+## slide 18
+What if chute attaches to drawer.
+
+## slide 19
+Hinge
+
+## slide 20
+Eject Position
+
+Mixing position. Hinged eject chute does not have dirt going into it
+
+## slide 21
+Original Chute With 16.09Belize Ceb Press
+
+## slide 22
+Original Chute with raised mixer
+
+## slide 23
+Auger Position and Ptotection
+
+Make sure rocks from hammermill don’t fly up the auger.
+
+Drawer
+
+Aperture
+
+12” Hood
+
+14” Cylinder
+
+Rod              .
+
+9”
+
+6”
+
+6”
+
+9”
+
+Cement injection, protected from damage behind metal shield
+
+## slide 24
+Soil Mixer Test Procedure
+
+1. Bobcat/tractor with hydraulic takeoff feeds the hammermill and cylinder
+2. Hammermill motor is in series with cylinder
+3. One control valve only is needed to time the cylinder motion
+4. Initial test:
+Start hammermill
+Load soil into hopper
+Load hammermill
+Eject hammermill into bucket
+Examine quality of pulverized soil to validate pulverization and its timing
+5. Goals:
+Effective pulverization in 10 seconds of mixing
+No leakage of soil through cracks
+Resulting volume is less than 192 cubic inches
+
+Hydraulic Takeoff
+
+Manual
+Valve
+
+Cylinder
+
+Hammermill Motor
+
+Hydraulic Circuit
+
+## slide 25
+Hopper
+
+Use hopper from existing brick press
+Use 2 rear supports for grate
+Use 2 front supports for grate - so mixer geometry must match this
+Use hopper down to hopper seat.
+Hopper seat determines geometry of the mixer structure
+
+## slide 26
+Drawer Design Rationale
+
+1. Quantity of soil loaded is adjustable
+2. 6x12 hopper seat goes to drawer chamber.
+a. Volume of feed chamber in drawer matches loaded soil volume of 4x6x8 in actual brick press
+b. This volume shrinks after pulverization as air space is removed
+c. 4x6x8 is the max volume, and volume adjustment reduces this volume
+3. Geometry transitions from hopper to soil drawer volume to loading the top of hammermill
+4. Hammermill mill width is greater than brick, in order to allow for sufficient mixing volume
+
+Hydraulic Circuit
+
+Hammermill
+
+Hammermill Top PLate
+
+Openable side for cleaning and inspection
+
+Drawer
+
+Cement Doser
+
+## slide 27
+Drawer Geometry
+
+1. Matches top of Hammermill
+2. 576 cu in volume (6x12x8 equivalent)
+3. 16x6x6 for the most convenient volume
+
+Hydraulic Circuit
+
+Hammermill top
+
+16”
+
+Drawer Aperture
+
+Hopper Aperture
+
+Drawer:
+
+Drawer
+
+Apert..
+
+## slide 28
+Drawer Geometry 2
+
+1. M
+
+Hydraulic Circuit
+
+6” hole
+
+6x16x6=
+576 cu in=
+6x12x8
+
+16” rotor
+
+24” hammermill box
+16” deep (matches drawer width
+
+2” shaft
+½” hammers
+
+## slide 29
+Drawer Geometry 3
+
+1. 12” long drawer
+2. Identical to CEB drawer, but 16” wide
+
+Soil Block
+
+16” rotor
+
+24” hammermill box
+16” deep (matches drawer width
+
+2” shaft
+½” hammers
+
+Drawer
+
+Aperture
+
+12” Hood
+
+Cylinder
+
+Rod              .

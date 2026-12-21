@@ -1,0 +1,66 @@
+Title: D3D Universal Working Doc
+Source: https://docs.google.com/presentation/d/1W5hmlqCsap-q-SiPrjyBIqXnOrp_A4rFG1lPcPm5jfo
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_Universal
+
+Extruder Final Optimization for 1.2 mm Printing Nozzle
+
+Lower Extruder Nozzle by 2 mm
+Widen space for motor by 2 mm
+Integrate 4 pieces for final fit:
+Main, Sensor, Tensioner, Blower
+
+Extruder Final Fan Screw - 18 - 20 mm m3 works
+Fan is 15 mm wide
+There is another 6 mm available after that 
+
+Design and Drive Gears
+
+Use 4x12 bed (4”x11” is minimum to address bootstrap to D3D Pro)
+But back to 6x6 which is sufficient, and allowed by new axis orientation
+Use painter’s tape  Use Buildtak.
+Bed motor underneath printed piece to allow center mounting of 12” bed
+Heat break - 3mm E3D + Volcano + half nut underneath + rolleskate + 3mm MK7 drive gear 
+MK7 drive gear for 1.75 mm filament - 5mm bore; 0.48” diameter used - VERIFIED AS WORKING. Overnight print with retraction - - 8 motor pieces , no clogs.
+MK8 drive gear - for 1.75 mm filament - more narrow diameter - NOT VERIFIED
+See link for picture here -
+Quick connect toolhead, uses snap + 1 screw
+
+
+
+Needs:
+Clean up cables 
+
+
+Heat Sink Fabrication
+
+Sink is ½”x1” stock aluminum 6061. 1.6” long (for 4040 fan), which allows 7.5 pieces per foot of stock
+Holes for fan heat sink are oversized to 5 mm to allow adjustment on extruder
+Left hole is 5 mm from left, 4 mm down
+Right hole is 31 mm separation
+Hole for 6 mm  (= M6) heat break
+12 mm away from face
+15 mm to the right
+Tap for 6 mm hole - 5.2 mm, closest inch may be 13/64”
+
+D3D Universal - Z Mounting
+
+Flexible Mounting to a surface: allows for low cost substrate of user’s choice
+Allows for more flexibility in providing kits
+
+Z axis
+Motor piece integrated flange appears to be the easiest mounting, with easy access for drilling into base.
+base
+Z axis
+Z axis
+
+D3D Universal - Bed Mounting (Y Axis)
+
+Use a modified motor piece and idler with flange for easiest mounting
+Lower part count than using a separate part
+Easier to build than using a separate mounting part
+ Motor Piece
+Motor piece integrated flange
+base
+ Idler Piece
+Carriage
+Idler piece integrated flange

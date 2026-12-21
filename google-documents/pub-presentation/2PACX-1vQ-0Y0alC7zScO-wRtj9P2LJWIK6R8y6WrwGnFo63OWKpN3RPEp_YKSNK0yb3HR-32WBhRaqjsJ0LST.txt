@@ -1,0 +1,364 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vQ-0Y0alC7zScO-wRtj9P2LJWIK6R8y6WrwGnFo63OWKpN3RPEp_YKSNK0yb3HR-32WBhRaqjsJ0LST/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v18.04_Requirements_and_Value_Proposition
+
+## slide 1
+Open Source Print Cluster
+Christian Log
+
+Index
+1. System diagram
+2. BOM
+
+## slide 2
+Simple Testing Step 1- System Diagram
+
+Raspberry Pi
+V3 w/Built in Ethernet
+
+Computer with FreeCAD
+
+Wireless
+
+Router with Internet
+
+SD Card
+
+Micro USB for Power
+
+Wall Plug 5A 2V
+
+3D Printer
+
+RAMPS BOARD
+
+Wireless Add-On
+
+SD Card
+
+USB Hub
+
+USB to UART Converter
+
+UART Transmitter
+
+Arduino
+
+1km UART Transmitter
+
+3D Printer
+
+3D Printer
+
+3D Printer
+
+External Power Source
+
+Cable
+
+## slide 3
+Possible Architectures
+
+Goals:
+1. Remove the need of the computer and put the print file on the RAMPS SD card:
+a. This prevents destroying a whole print batch if print cluster is modularized to individual printers
+b. Can modularize print job  with the local SD card
+c. Can modularize with Pi Zero streaming, with a Pi Zero on each printer
+2. Remove the need for wired connections to the printer. Printer + microcontroller is the preferred unit of organizing working production tools (3D printers here).
+3. Allow for monitoring with the computer, to see status of all print jobs via an easy to see interface with multiple windows for viewing printers (with webcams)
+4. Allow for high scalability (100 printers) without compromising performance
+5. Allow for sending of print files to multiple printers at the same time
+6. Easy selectability of any of the printers
+
+## slide 4
+Possible Architectures
+
+Raspberry Pi 3 w/ Ethernet + Octoprint
+
+Computer
+
+Router with Internet
+
+USB Hub
+
+RAMPS + SD
+
+3D Printer
+
+Wired or
+
+RAMPS + SD
+
+3D Printer
+
+RAMPS + SD
+
+3D Printer
+
+RAMPS + SD
+
+3D Printer
+
+Computer
+Multiple windows of Cura
+
+Bluetooth
+
+RAMPS + SD
+
+3D Printer
+
+Bluetooth
+
+RAMPS + SD
+
+3D Printer
+
+Bluetooth
+
+RAMPS + SD
+
+3D Printer
+
+Bluetooth
+
+Computer
+Multiple windows of Cura
+
+Wifi ESP8266
+
+RAMPS + SD
+
+3D Printer
+
+Streaming only?
+
+Scalable: Not really; need dedicated computers
+Easy: Yes
+Cost:
+Printer selectability:
+
+No SD Card Printing?
+
+## slide 5
+Possible Architectures 2
+
+Computer + C
+
+USB Hub
+
+RAMPS + SD
+
+3D Printer
+
+RAMPS + SD
+
+3D Printer
+
+RAMPS + SD
+
+3D Printer
+
+RAMPS + SD
+
+3D Printer
+
+Scalable: Up to 6-12. Limited by numbe of possible Cura instances on desktop.
+Easy: Just USB hub with a wireless module on each
+Cost:
+Printer selectability:
+Pro/Con: limited
+
+Same issue?
+
+## slide 6
+BOM
+
+Amount
+
+Product Name
+
+Price
+
+Shop Link
+
+1.
+
+1x
+
+Raspberry Pi
+
+35,70 $
+
+here
+
+2.
+
+1 Port/Printer
+
+USB Hub (powered)
+
+19,38 $
+
+here
+
+3.
+
+1+1 Port/Hub
+
+Wall Charger
+
+12,99 $
+
+here
+
+4.
+
+2/Printer
+
+Wireless UART (Multichannel)
+
+7,42 $
+
+here
+
+5.
+
+1/Printer
+
+USB to UART
+
+6,99 $
+
+here
+
+6.
+
+1+1/printer
+
+SD Card (at least 4 GB)¹
+
+6,99 $
+
+here
+
+7.
+
+1x
+
+Micro USB Cable
+
+1,33 $
+
+here
+
+8.
+
+1
+
+Ramps SD Card reader
+
+¹: The SD Card of the Pi should have a decent read/write speed
+
+## slide 7
+Wireless Serial Port Module
+
+## slide 8
+Open Source Print Cluster
+Christian Log
+
+1. Goal:
+a. Wireless sent to SD card
+2. Workflow
+a. Generate files with FreeCAD
+i. Optionally use native FreeCAD format for printing
+b. Open connection to Raspberry Pi - send file to raspberry pi
+c. Raspberry Pi can control 12 printers
+
+## slide 9
+D3D Open Source Print Cluster
+
+See Christian Log
+
+Options for implementing the Open Source Print Cluster:
+Raspberry Pi + Wireless UART
+Raspberry Pi + Ethernet Line
+Raspberry Pi + Wireless Ethernet
+Laptop, Beagle Bone, Desktop Computer
+Streaming vs caching in an SD Card
+Analysis of Industry Standards
+What systems have been done already?
+Open source
+Proprietary
+How it Works
+Diagrams of possible architectures for controlling unlimited numbers of 3D printers
+Links
+OctoPi
+Franklin Firmware
+
+Requirements:
+Single computer sends files over to many 3D printers
+Level 1 Scalability - 12 3D printers
+Level 2 Scalability - 100 3D printers
+Bulk sending of print files is preferred, as opposed to streaming
+Send + cache on an SD card is preferred - so that interruption of wireless or wired connection does not kill the print job
+Wireless (Ethernet or UART) preferred for batch sending of jobs
+Note that wireless is not recommended for streaming - but it should be good for batch sending of files which then run from individual Arduino/RAMPS with memory (such as SD card)
+Print recovery is not included in this phase
+Print monitoring is not included
+Pausing a print job would be nice
+
+## slide 10
+Print Cluster Goals
+
+Main Goal is Clear Documentation for Ubuntu
+Installing the hardware
+Installing the software
+Printing operation
+Documentation Standards
+Make the process transparent to beginners, for the specific case of Ubuntu
+Once software is ready, it should enter the OSE Linux distribution
+The installation and operation process can later be turned into a workshop or a course for people who are interested in starting a print farm
+Easy replicability and startup of enterprise is an intended outcome along the lines of Distributive Enterprise
+Future Goals
+Integrate print farm with automated part harvesting
+Integration with plastic recycling and plastic filament production creates a significant economic development opportunity for every city and town, relocalizing production while promoting plastic recycling
+Develop a website for selling 3D printed parts. Website code is open source for Distributive Enterprise.
+Website is not just any parts (which frequently take trial and error) but a shopping list of approved, community generated parts
+Parts in shopping list are important products that provide a local alternative to multinational corporations
+
+## slide 11
+Print Cluster Setup
+
+Setup of Software:
+
+Attention! This steps should be done to the parts adressed before adding them in the Hardware Setup!
+Follow the installation instructions provided on this site
+	http://opensourceecology.org/wiki/3d_Printer_Cluster
+The serial Transmitters have to be arranged in pairs; each pair is gonna need it's own individual channel
+How to set up this channel is unique to every Transmitter Type
+Split the pairs when setting up the hardware, one of every channel to a printer, one to the USB HUB
+
+Probably we have the module described here, IF this is the case the instructions on how to change the channel is described in detail on chapter 6.3, the command AT+C[channel number] is what we're looking for:
+https://www.allaboutcircuits.com/projects/understanding-and-implementing-the-hc-12-wireless-transceiver-module/
+https://docs.google.com/document/d/1inRsy6p3QF0W7xV4hVWeZ0NNwt4nTtFvMHLUxBklLs8/edit
+
+## slide 12
+Print Cluster Setup
+
+Setup of Hardware:
+Plug in the USB Power supply
+Plug the USB HUB into the Raspberry. The power Connector of the HUB should be connected to the USB Power supply
+For each printer, plug one USB to Serial Converter into the USB HUB
+To these converters, plug the Wireless Serial connectors like shown here (you can also solder them or take single pins)
+
+
+
+
+
+
+
+
+Plugin one wireless Serial connector into each Printer, into the pins normally used for the serial connection
+Connect the SD Card reader to the RAMPS according to the manual and plugin a SD card
+Lastly, put the SD Card for the PI into place and connect it to the Power with the micro USB connection

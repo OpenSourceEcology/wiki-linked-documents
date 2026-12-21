@@ -1,0 +1,128 @@
+Title: OSE Design Guide - Heater Elements
+Source: https://docs.google.com/presentation/d/1ew3PsIk6AKCULmO0jOqLN8PjL-YIOLT-IbuW-Om-ccI
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Heater_Elements
+
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+
+
+
+Version:
+Date:
+Heater Elements
+v19.05
+First Edition
+Open Source Ecology Design Guide Series
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+Heater Elements  - Table of Contents 1
+Summary   – How to make insulated nichrome heaters for heated beds, small furnaces, and plastic extruders. Calculations. Applications – If you want to  build a large 3D printer with a heated bed, a kiln for pottery or for melting non-ferrous metals, or a bioplastic extruder - this lesson teaches you how to design nichrome-based  electric heater elements.
+
+About Heater Elements
+How resistive heaters work
+Why it works - properties of Nichrome
+Other heater types - plasma (flame + chemical), radiant (EM infrared),  induction (EM),  laser (EM light) thermoelectric (semiconductor), friction, chemical (non-oxygen)
+Conservation of energy and 100% efficiency
+Design considerations
+Calculations and power density - nichrome calculator
+Melting point compared to steel, copper, brass, aluminum
+Connecting to copper wire
+Insulation
+Control with the OSE Universal Controller
+SSR Power Switch 
+Thermal design - applying heat where it’s needed
+Heating time, hysteresis
+Temperatures
+Max temp 1400/900 C and steel
+Kanthal - FeCrAl - 1500/1400C and steel
+PEI surface - 177C
+Temperature Sensors: Thermocouples and thermistors
+System integration
+Scalability considerations
+Case Study: a 3D printer heating bed and scalability
+
+
+Heater Elements  - Table of Contents 2
+
+Designing your own heater
+Power requirement and power density
+Heating speed data - 450W heater reference
+Visual Bill of Materials: wire, connectors, sleeve, kapton tape, sensors
+FreeCAD Part Libraries. FreeCAD Coil Generator
+Thermal design - general and FreeCAD simulation
+Design checklist
+Building your own heater
+Applications - from yogurt makers to melting metal
+3D Printer Fast Heatbed
+Actual Build
+Types of heaters - bed, furnace, other
+Simple kiln design and refractory materials
+Scalable heatbed
+Overall build procedure
+Safety considerations
+Tools and materials
+Flat bed plate options  - Tile - $5/sf, $3/sf for ⅛”
+Build techniques
+Technique for building a flat metal plate
+Practical lengths of heater elements and building them
+Coiling wire around fiberglass
+Adding connectors
+Proper moutnig of sensors
+Wiring considerations + GFCI
+Using multiple heating elements
+Insulation - blankets for surfaces, other
+Overall cost
+Build checklist
+Testing and data collection 
+IR Camera 
+IR Thermometer
+
+
+OSE work builds upon these great open source projects:
+Notes On Using this Guide
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org 
+
+
+Hello 
+Subtitle
+
+Time Estima
+
+Use magn
+[6] Frame
+[2] 14” Rod
+[4] Magnets
+[1] 16” Rod

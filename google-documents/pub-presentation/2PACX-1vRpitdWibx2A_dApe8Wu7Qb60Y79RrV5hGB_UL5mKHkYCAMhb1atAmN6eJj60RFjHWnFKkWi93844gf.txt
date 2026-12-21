@@ -1,0 +1,304 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRpitdWibx2A_dApe8Wu7Qb60Y79RrV5hGB_UL5mKHkYCAMhb1atAmN6eJj60RFjHWnFKkWi93844gf/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Thermal_Calculations
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Thermal Design
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Thermal Design  - Table of Contents 1
+
+Thermal Design Summary - Heat Transfer – conduction, convection, radiation, insulation. Heating and cooling of machines and buildings. Blackbody radiation; solar heating; considerations for 3d printer extruder and heatbed design; conduction for heat sinks. Applications – If we are designing a 3D Printer heat bed, 3D printer extruder, induction furnace, a plastic filament maker, or a house heating system - we need to understand basics of heat transfer.
+
+. About Thermal Design
+1. What is Temperature and Thermal Design?
+2. Why is Thermal Design important
+3. Range of Applications - from 3D Printers to bulldozers and the GVCS
+1. Useful thermal phenomena
+2. Heat exchangers
+3. Thermal design in construction
+4. Thermal design in machines
+1. Obvious
+2. Non-obvious cases
+4. Heat Transfer
+1. Conduction
+2. Convection
+3. Radiation
+4. Insulation
+2. Design considerations and phenomena
+1. Temperature scales of common phenomena
+2. Heat capacities of common materials
+3. Heat transfer properties of common materials
+4. The speed of heat transfer
+1. As a function of materials – from conductors to insulators to refractories
+2. Transfer Across media – solid, gas, liquid
+3. Transfer across boundaries – contact vs airspace
+4. Function of heat transfer paste
+5.
+
+## slide 3
+Laws of heat transfer
+1. How to determine where each form of heat transfer applies
+2. How to apply Planck’s law of radiation
+3. How to do a heuristic study of conduction
+4. Analysis of convection
+5. W=PV
+6. Ideal gas law
+7. Adiabatic, constant temperature, constant pressure phenomena
+6. Absorption of heat
+7. Reflection of heat
+8. Laser cutting
+9. Plasma heat transfer, plasma cutting
+10. Phase changes
+11. Modularity considerations – module breakdown based on heat
+transfer considerations
+12. Greenhouse effect
+13. Compression and expansion
+1. Compression ignition
+2. Expansion freezing
+14. Water
+1. Flash boiling
+2. Saturated water
+3. Saturated steam
+4. Ice
+15. Water heating
+1. Phase diagram of water
+2. Solar
+3. Electric
+4. Flame
+16. Oil heating
+17. Ionization – from insulation to conduction
+18. Friction heating
+1. Tool heating
+2. Hydraulic heating
+19. Active cooling/heating
+20. Passive cooling/heating
+21.
+
+Thermal Design  - Table of Contents 2
+
+## slide 4
+Machine efficiency and heat dissipation
+1. Engines
+2. Other devices
+22. Stacking multiple heat exchangers
+1. Series
+2. Parallel
+23. Scalability limits - intensive and extensive
+24. Heat and condensation
+25. Chimney effect
+26. Heat storage in liquids and solids
+27. Safety considerations
+1. Temperature and Heat – contact and fire
+2. Pressure – contact and explosions
+3. Steam – high energy and invisible
+4. Hot metal
+5. Key considerations for each machine – windmill, extruder, etc
+6. Accidental melting
+7. Condensation
+8. Safety gear – leather gloves, body suit, head gear, boots
+9. Compression ignition
+10. Chemical reactions – exo and endothermic
+3. Heaters
+1. Solar
+2. Solar concentrators
+3. Flame Heaters
+1. Plasma
+2. Radiant
+4. Electric Heaters
+1. Metal
+2. Nichrome
+3. Kanthal
+4. Electric arc
+5. Thermoelectric
+5. Induction Heaters
+6. Chemical heaters
+
+Thermal Design  - Table of Contents 3
+
+## slide 5
+7. Burners
+1. Babington
+2. Alcohol
+3. Gasoline
+4. Gasifier
+5. Charcoal
+6. Wick
+7. Bunsen
+4. Applications
+1. Survey of key thermal design points in GVCS machines
+1. Solar concrete production
+2. Steel production
+3. Solar concentrators
+4. Turbines
+5. Windmills
+6. Power Cubes
+7. Cutting/heating Torches
+8. Welders
+9. Fans
+10. Heavy Equipment
+11. Power Tools
+12. CNC Machines
+13. Power Electronics
+14. Materials production
+15. Winter and summer operation
+16. Thermal enclosures and cabs
+17. Chicken Incubators
+18. Kilns
+19. Dryers
+20. Greenhouses, pit greenhouses
+21. Cold storage and walk-in freezers
+22. Houses
+23. Steam engines
+24. Compressed air storage
+25. hydrogen storage
+2.
+
+Thermal Design  - Table of Contents 4
+
+## slide 6
+Heat exchanger designs
+1. Tube in air
+2. Plate
+3. Tube and liquid
+4. Closed loop heat exchangers
+5. Open loop heat exchangers
+6. Metal and air – electronics
+7. Water jacket – engine, stove
+8. Water-cooled electronics
+3. Plastic Hydronics, hillbilly heaters
+1. PEX
+2. Open Source 3D printed heat exchangers
+3. Open Source Laser welded heat exchangers
+4. High temperature plastics
+4. Location of insulation in a building
+5. Determining the optimal choice of insulators
+6. Mechanical spark generation
+7. Friction stir welding
+3. Calculations
+1. Key Units – metric, imperial
+2. Key quantities that one must design for – based on machines
+3. How to calculate insulation values
+4. How to calculate heating rates
+5. How to determine if equilibrium is reached
+6. Heuristics vs FreeCAD thermal design
+7. Online calculators
+1. Nichrome calculator
+2. Heat transfer calculators
+3. Insulation designers
+4. Heat exchanger calculations
+8. Online Tables
+4. Designing your own Thermal System
+1. How to design the thermal aspects of:
+1. heat exchanger for space heating or cooling
+2. a heat transfer system for a steam engine
+3. household hydronics
+
+Thermal Design  - Table of Contents 5
+
+## slide 7
+Thermal Design  - Table of Contents 6
+
+How to design a torch handle
+5. How do design a gas burner
+6. How to design a combined fuel, heat, hot water, power system.
+7. How to design a 3D printer extruder (covered elsewhere)
+8. How to design cooling systems for 10kW+ power electronics
+9. Chicken incubator
+10. Dehydrator
+11. Electric metal melting kiln
+12. Pottery kiln
+13. Gasifier burner
+14. Simple gasifier stove
+15. House
+16. Greenhosue
+2. FreeCAD part libraries
+3. FreeCAD heat exchanger generators
+4. Admissible parts – vBOMs for different thermal systems
+5. Designing for thermal safety
+6. Quality Control/Thermal Design checklist
+4. System integration considerations
+1. Safety measures - enclosures, lockout, reliefs, insulation,
+shields, cooling, rate control, redundancy, remote control app with
+the Universal Controller
+2. Industry standards, specifications, and codes
+3. Product Ecologies and minimum part set
+4. How thermal systems interact with other modules of a machine or system
+5. Heat controllers and the Universal Control Panel
+6. Software
+7. Human factors - operator ergonomics and considerations
+8. Production Engineering
+5. Building thermal systems
+1. Sourcing parts
+2. Tools and materials
+3. Fabrication
+1. 3D Printing and considerations
+2. CNC Cutting considerations
+3. Grinding
+4. CNC Milling of sprockets
+5. Building for heat robustness
+4. Assembling
+5. Build costs of major component - $/W of heating or cooling
+6. Build checklist and quality control
+7. Testing and data collection
+1. What to test for
+2. Measurement devices
+6. Further Resources
+
+## slide 8
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 9
+8. Resources
+Subtitle
+
+Coupling on wikipedia

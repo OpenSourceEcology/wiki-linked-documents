@@ -1,0 +1,73 @@
+Title: LAI Script
+Source: https://docs.google.com/presentation/d/1X8skjrMv3P45_l44RMZ93KWXdCg91Mj0oIK4IeNHBQQ
+Linked from: https://wiki.opensourceecology.org/wiki/LAI_Script; https://wiki.opensourceecology.org/wiki/Roberto_Log
+
+LAI Script
+To create language agnostic instructionals, you need to extract nice looking isometric snapshots of parts from FreeCAD. First install an automated script - also known as a macro - for extracting isometric views.  Download the Iso View Macro. To install this macro in Ubuntu, go to the Files Folder -> View menu -> Show Hidden Files, and drag the macro that you downloaded into the .FreeCAD directory. You will then see the macro appear in the FreeCAD Macro menu under Macros… You can edit the macro - and you’ll see that it is written in Python.
+Open a FreeCAD file to extract an isometric view. Select the part you want, by double clicking on it.
+If the part that you want consists of several smaller parts, go to Assembly 2 Workbench for assembling the needed parts. Then go to Part Workbench, select all of those assembled parts and use the "Make compound" tool in the Part menu. Then select the compound piece by double clicking on it.
+Execute the Macro by going to the Macro menu -> Macros…-> and select the Iso View Macro. Then click Execute - which should take up to 1.5 minutes, depending on the piece complexity and your computer capacity.
+To make it easier, activate the Macro Toolbar: go to View menu-> Toolbars -> and check Macro. Now you can access the macro list by clicking on the indicated tool.
+Double click on the new drawing page called "AutoDrawing". Expand the AutoDrawing folder and you will have 4 iso views from different angles.
+
+LAI Script 2
+Don’t worry about having 4 iso views or their position on the sheet. At this point all that matters is the Scale of those iso views that will put in the LAI.
+Default Scale is 2. You can change Scale for each drawing. For example, selecting (click on it) the first view - IsoView1 - you can enlarge it to 4 going to: Combo view -> Property pannel -> Data (tab) -> Drawing view -> change Scale value to 4.  Recommended Scale is between 1 and 6. The smaller the piece, the larger the scale. Try to use the same Scale for all the necessary drawings in a LAI.
+Now - In Drawing Workbench  - select the AutoDrawing folder. Then click on: "Export a page to a SVG file"
+Open the SVG file with Inkscape. Make sure the iso view you want does not overlap with others. You can move them by dragging with the mouse. Zoom in-out with CTRL+Mouse Wheel, move the sheet with Space Bar+Mouse.
+Make required fixes to the image using the tool: "Edit paths by nodes(F2)". To delete a line segment click on it twice (no double click) and press Del key.
+Go to File menu -> Export PNG Image… Change to the selection tool and select the iso view you want to export. Make sure you are exporting a Selection In the Export area. Choose the folder and file name. Click on Export.
+Now that you have extracted and cleaned up an isometric view, you are ready to use the view as part of your instructional. Create a Language Agnostic Instructional google presentation. To do this, go to [[Instructionals_Cover_Page]] on the wiki and click on edit.
+Go to File menu -> Make a copy.
+Enter the name of the Instructional that you're working on. Click OK. Share the file with the world.
+Update the cover page with the correct information.
+Add a new slide. Insert the PNG image you just exported from Inkscape.
+
+Repeat until you have all the necessary images. Compose the Instructional using the guidelines on the LAI Protocol Wiki Page. (Here repeat steps 3-10 from that document by turning that into a video)
+Use arrows to show steps and how parts combine. It’s almost like an exploded part drawing.
+Label parts with Letter-Number (such as F for frame) so that a detail part drawing from the Drawing Dimensioning Workbench is included in an appendix to the LAI.
+Use ‘magnifying glass bubbles’ to show specific details.
+Use arrows to point to specific details
+Use Fab Tool Icons as needed
+Mark Quality Control Points with the indicated icon
+Use  these icons  over a step to show how not or to do something
+Color over starting steps with Green, and finished step with red.
+
+LAI Script 3
+Once you finished extracting all the images from FreeCAD and cleaned them up in Inkscape, put all the clean images in a folder and compress them. Upload the zip file to the wiki.
+Add a new slide to your LAI document and include links to: Working instructional script that you followed to make the instructional, FreeCAD Isometric source file, and Inkscape source file (the zip file you just uploaded).
+Create a new wiki page titled Part_Name_Language_Agnostic_Instructional and link from your work log.
+In your working document go to: File menu -> Publish to the web -> Embed. And copy the embedding link (starts with: <iframe...).
+On the wiki page go to Edit and insert the embedding link this way: <html>"your link (without quotes)"</html>.
+Include a link for editing your LAI document. In the LAI document click on: Share -> Get shareable link or Copy link. Put the link in your LAI wiki page this way: ["your link (without quotes)"# Edit.]. Now you can both see the working document and edit it by clicking Edit.
+Share your LAI wiki page in the OSE network group.
+
+Script
+Video
+To create language agnostic instructionals, you need to extract nice looking isometric snapshots of parts from FreeCAD. First install an automated script - also known as a macro - for extracting isometric views.  Download the Iso View Macro. To install this macro in Ubuntu, go to the Files Folder, Show Hidden Files, and drag the macro that you downloaded into the .FreeCAD directory. You will then see the macro appear in the FreeCAD Macro menu under Macros… You can edit the macro - and you’ll see that it is written in Python.
+Download-Install Iso view macro.
+
+Open a FreeCAD file to extract an isometric view. Select the part you want, by double clicking on it.
+Open a FreeCAD file, select a part.
+If the part that you want consists of several smaller parts, go to Assembly 2 Workbench for assembling the needed parts. Then go to Part Workbench, select all of those assembled parts and use the "Make compound" tool in the top dropdown menu. Then select the compound piece by double clicking on it.
+Open an FreeCAD file, assemble, compound and select the complex part.
+Execute the Macro by going to the Macro menu -> Macros…-> and select the Iso View Macro. Then click Execute - which should take up to 1.5 minutes, depending on the piece complexity and pc capacity. 
+Execute the macro.
+To make it easier, activate the Macro Toolbar: go to View menu-> Toolbars -> Macro. Now you can access the macro list by clicking on the indicated tool.
+Activate macro toolbar and open the macro list.
+Double click on the new drawing page called "AutoDrawing". Expand the AutoDrawing folder and you will have 4 iso views from different angles.
+Double click on Autodrawing - expand folder
+
+Don’t worry about having 4 iso views or their position on the sheet. At this point all that matters is the Scale of those iso views that will put in the LAI.
+Show the iso views overlapped and out of the boundaries of the sheet.
+Default Scale is 2. You can change it for each drawing. For example, selecting the second view - IsoView2 - you can enlarge it to 4 going to: Combo view -> Property panel -> Data (tab) -> Drawing view -> change Scale value to 4.  Recommended Scale is between 1 and 6. The smaller the piece, the larger the scale. Try to use the same Scale for all the necessary drawings in a LAI.
+Change IsoView2 Scale to 4.
+Now - In Drawing Workbench  - select the AutoDrawing folder. Then click on: "Export a page to a SVG file"
+Export a SVG.
+Open the SVG file with Inkscape. Make sure the iso view you want does not overlap with others. You can move them by dragging with the mouse. Zoom in-out with CTRL+Mouse Wheel, move the sheet with Space Bar+Mouse.
+Open the SVG - move the iso view - use zoom and move the sheet.
+Make required fixes to the image using tool: "Edit paths by nodes(F2)". To delete a line segment click on it twice (no double click) and press Del key. 
+Fix image details
+Go to File -> Export PNG Image… Change to the selection tool and select the iso view you want to export. Make sure you are exporting a Selection In the Export area. Choose the folder and file name. Click on Export.
+Export PNG -Select the iso view - export it
+Now that you have extracted and cleaned up an isometric view, you are ready to use the view as part of your instructional. Create a Language Agnostic Instructional google presentation. To do this, go to [[Instructionals_Cover_Page]] on the wiki and click on edit.

@@ -1,0 +1,454 @@
+Title: CEDA - OSEB Financial Projections
+Source: https://docs.google.com/spreadsheets/d/1EiZgLpFbdQY2CyUpq_2gJJMuDYHdCHNmqOgOjPv-Rck
+Linked from: https://wiki.opensourceecology.org/wiki/Ken_Log
+
+## sheet: 1-Summary & Key Assumptions
+Preparer Name		Company Name				Starting Month		Starting Year
+Ken Makunga		Open Source Ecology Botswana (OSEB)				January		2026.0
+OSEB Summary & Key Assumptions (CEDA Loan Model)
+This document outlines the key assumptions used in the OSEB financial model, updated to reflect the new funding structure for the CEDA loan application. All figures have been converted from US dollars to Botswana Pula (BWP) using the exchange rate of US$1 = BWP15.
+Project Funding & Loan Details	BWP	US$
+Total Project Cost: BWP30,000,000	3.0E7	2000000
+Promoter's Contribution (Equity): BWP3,000,000 (10% of total project cost)	3000000.0	200000
+CEDA Loan Amount: BWP27,000,000 (90% of total project cost)	2.7E7	1800000
+CEDA Loan Interest Rate: 7.5% per annum	0.075
+CEDA Loan Term: 20 years (240 months)	20.0
+CEDA Grace Period: 48 months (4 years) on both principal and interest.	48.0
+General Assumptions
+Exchange Rate: US$1 = BWP15	US$1 = BWP15
+						Year 1	Year 2	Year 3	Year 4	Year 5
+Inflation Rate (General): 5% annually for most expenses (personnel, admin, utilities, maintenance, inventory).	0.05	0.05	0.05	0.05	0.05
+Depreciation: PP&E is depreciated at an annual rate of BWP2,550,000 over its useful life.	2550000.0	2550000.0	2550000.0	2550000.0	2550000.0
+Accounts Receivable: 10% of annual Total Revenue.	0.1	0.1	0.1	0.1	0.1
+Accounts Payable: 5% of annual Cost of Goods Sold (COGS).	0.05	0.05	0.05	0.05	0.05
+Other Current Liabilities: 2% of annual Operating Expenses (excluding depreciation).	0.02	0.02	0.02	0.02	0.02
+Taxes: A corporate tax rate of 22% is applied to Net Profit before Tax.	0.22	0.22	0.22	0.22	0.22
+Revenue & Cost Projections
+Compressed Earth Block (CEB) Housing Revenue:
+Year 1: BWP21,000,000	2.1E7
+Annual Growth: Assumed to increase in line with the ambitious national housing targets and OSEB's expanding capacity.
+Year 2	Year 3	Year 4	Year 5
+OSEB Construction Services	0.5	0.25	0.2	0.2
+OSEB Agricultural Services	0.25	0.2	0.15	0.15
+OSEB Manufacturing & Fab.	0.35	0.3	0.25	0.25
+OSEB Well Drilling Services	0.2	0.15	0.1	0.1
+OSEB Consultancy & Tech Spt.	0.1	0.1	0.1	0.1
+Cost of Goods Sold (COGS):
+Initially projected at 71.56% of revenue in Year 1, decreasing as production efficiencies improve.	0.7156
+Year 2	Year 3	Year 4	Year 5
+Raw Materials for GVCS Prod.	0.5	0.25	0.2	0.2
+Microfactory Consumables	0.25	0.3	0.25	0.25
+Aquaponics & Agri. Inputs	0.1	0.2	0.15	0.15
+Inventory Assumption
+Inventory-to-COGS Ratio: The projected inventory balance for each year is based on a strategic operational assumption to maintain a buffer of 25% of the annual Cost of Goods Sold (COGS). This ratio ensures a consistent supply of raw materials and consumables, mitigating supply chain risks and preventing disruptions in our manufacturing and service delivery.
+						0.25	0.25	0.25	0.25	0.25
+	Year 1	Year 2	Year 3	Year 4	Year 5
+	4050000	5983125	7484437.5	8989134.375	10797465.47
+Apprentice Stipends:
+Year 1: BWP757,500	757500.0
+Annual Increase: 5%	0.05
+Other Operating Expenses:
+Salaries, Admin, Utilities, and Maintenance are assumed to increase annually by 5%.	0.05
+Apprentice Program Assumptions:
+Cohort Size: apprentices per year				100.0
+Apprentice Stipend/month (for 10 months of training)				1500.0
+Annual Apprentice Stipend Increase				0.05
+Training Fees:	All 100 Apprentices FREE training		Year 1:	0.0
+	All 100 Apprentices FREE training		Year 2:	0.3
+10% of apprentices pay $500ea/yr or $50/mo*10mo/yr			Year 3:	75000
+15% of apprentices pay $600ea/yr or $60/mo*10mo/yr			Year 4:	135000
+20% of apprentices pay $700ea/yr or $70/mo*10mo/yr			Year 5:	210000
+The Amortizing Loan Payment Formula
+The standard formula is:
+A=P*r*(1+r)^n/[((1+r)^n)​ -1]
+Where:
+A = The loan repayment amount per period.
+P = The principal loan amount, which is P27,000,000.
+r = The periodic interest rate. Since the annual rate is 7.5% (0.075) and payments are made monthly, we divide the annual rate by 12: 0.075/12=0.00625.
+n = The total number of payments. The loan term is 20 years, but there is a 4-year grace period. This means repayments will be made over 16 years (20 - 4). The total number of monthly payments is 16 years×12 months/year=192 payments.
+1+0.00625^192 = 3.3077
+0.00625*3.3077=0.0206731325
+27,000,000*0.020673125 = 558,174.375
+558,174.375/2.3077 = 241,875
+A = P241,875/mo
+Annual repayment = P241,875*12 = P2,902,500	2902500.0
+Land Value
+7 plots adjacent to each other at Mantshadidi at 16ha each
+1 plot separate @ 10ha.
+Assume P12,000/ha	1464000
+OSEB future infrastructure	1536000.0
+Promoter's Contribution	3000000
+## sheet: 2-Capital Expenditure
+OSEB Projected Capital Expenditure (CEDA Loan Model)
+This document details the projected capital expenditures required to establish and operate the Open Source Ecology Boswana (OSEB) Microfactory and Campus, with all values in Botswana Pula (BWP). These costs are funded by a combination of the promoter's contribution and the CEDA loan.
+OSEB Projected Capital Expenditure: Machines/Equipment & Tools Breakdown
+This document provides a detailed breakdown of the initial investment for machinery, equipment, and tools, which are essential for the Open Source Ecology Tswana Microfactory and Campus. The total of these items is BWP 9,390,000, aligning with the initial capital expenditure figure. All values from the previous USD-based list have been converted to BWP at an exchange rate of US$1 = BWP15.
+Category	Item	BWP	US$
+A. Machinery & Tools Procurement
+	Basic Advanced Workshop
+	Genset 150KVA	252300	16820
+	CNC Torch Table	345750	23050
+	150 Ton Ironworker machine	163500	10900
+	CNC Mill	247500	16500
+	CNC Lathe	154500	10300
+	Heavy Duty Drill Press	79500	5300
+	200 Amp MIG Welder	0.0	0
+	Acetylene Torch	60000	4000
+	Grit Blaster & Compressor	75000	5000
+	Handtools	80923.5	5394.9
+	Cutting Tools	150000	10000
+	Measuring Tools	150000	10000
+	Miscellaneous tools	150000	10000
+	MJ & CM to Botswana for 1st CEB Press & Power Cube build	300000	20000
+	OSE CEB Press	180000	12000
+	OSE Power Cube to power CEB Press	75000	5000
+	Inventory & raw materials	3750000	250000
+	Subtotal Basic Advanced Workshop Tools	6213973.5	414264.9
+B. Other Workshop & Prototyping Equipment
+	Well Drilling Rig	1950000	130000
+	Large Format CNC Router	150000	10000
+	Laser Cutter/Engraver	150000	10000
+	3D Scanner	75000	5000
+	Industrial-grade 3D Printer	180000	12000
+	Framework laptops @$1,500 ea for 5 staff	112500	7500
+	Electronics & Robotics Lab Kit	75000	5000
+	Concrete Mixer (2)	140000	9333.333333
+	BackHoe with front loader & attachments	900000	60000
+	Excavator + attachments + Skid steer + attachments	600000	40000
+	Subtotal Machinery & Tools Procurement	4332500	288833.3333			10546473.5
+C. Microfactory & Campus Infrastructure
+	Transportation / Vehicles	1500000	100000
+	Site Development / Earthworks and Site Prep	1350000	90000
+	Buildings / Microfactory Building + staff housing	4000000	266666.6667
+	Buildings / Administrative & Dormitory Buildings & Classrooms	3000000	200000
+	Classroom furnishings- Tables, Desks, chairs, laptops	1150000	76666.66667
+	Utilities & Services / Borehole and Water Infrastructure	1500000	100000
+	Utilities & Services / Solar PV & Power Infrastructure	1800000	120000
+	Other Infrastructure / Perimeter Fencing & Security	700000	46666.66667
+	Subtotal Microfactory Infrastructure	15000000	1000000
+			1000000
+D. Pre-startup Operational Expenses (3 months before launch)
+	Executive Director	180000.0	12000
+	Head of Microfactory	180000.0	12000
+	Finance/Accountant	112500.0	7500
+Admin Officer/Office Manager	67500.0	4500
+	Board Trustees Monthly Sitting Allowance	18000.0	1200
+	Legal & Registration Fees	0.0	0
+	Initial Marketing & Recruitment	750000.0	50000
+	Subtotal Admin Staff	1308000	87200
+Total (A + B + C + D)	GRAND TOTAL CAPITAL EXPENDITURE	26854473.5	1790298.233
+			1790298.233
+Contingency P30,000,000 - P26,854,474	3145526.5
+OSEB Projected Capital Expenditure (CEDA Loan Model)
+This document details the projected capital expenditures required to establish and operate the Open Source Ecology Boswana Microfactory and Campus, with all values in Botswana Pula (BWP). These costs are funded by a combination of the promoter's contribution and the CEDA loan.
+Category	Line Item	Year 1 (BWP)	Year 2 (BWP)	Year 3 (BWP)	Year 4 (BWP)	Year 5 (BWP)
+Initial Setup Costs
+A + B	Equipment & Machinery (Initial)	10546473.5	0.0	0.0	0.0	0.0
+C	Land & Site Works & Microfactory & Campus Infrastructure	15000000	0.0	0.0	0.0	0.0
+D	Pre-startup Operational Expenses (3 months before launch)	1308000	0	0	0	0
+Subtotal (Year 1)	26854473.5	0	0	0	0
+Annual Additions & Expansion	Equipment & Machinery (Additions)	0.0	750000.0	750000.0	750000.0	750000.0
+Total Annual Capital Expenditure		26854473.5	750000	750000	750000	750000
+## sheet: 2a- CAPEX Calculations
+OSEB Consolidated Capital Expenditure
+This document combines the three capital expenditure tables into a single, clear, and comprehensive view. All values are in Tswana Pula (BWP).
+		Cost (BWP)
+Category	Sub-category / Item	Budget	Quotation
+A. Machinery & Tools Procurement		BWP	US$	US$	BWP	Unit Price
+	Genset 150KVA	225000.0	15000	16820	252300	200KVA silent genset	8410.0	www.bs-power.com	Dongguan city, Guangdong Province	Engine: Ricardo 6RT80-132D. Alternator: NENJO HJI 112. DDP shipping cost to port of Gaborone, Botswana;( including custom clearance and import tax). Warranty Period: 12 months or 1000 running hours whichever reaches first against on board date of BL. Payment term: T/T, 30% in advance, 70% paid before delivery. Packing: Plastic membrane. Leading Time: within 30 days after receiving deposit. Shipping US$2,650/unit	Lyoson Email: songxiaoyuan@bspower.cn	Near Guangzhou
+	CNC Torch Table	180000.0	12000	23050	345750	YM-1530 Table Type CNC Plasma Cutting Machine	23050.0	www.yomicut.com	Dezhou City, Shandong Province	1. Effective working size : 1500mm*3000mm. 2. Control system: Shanghai Fangling F2300A. 3. THC: Fangling F1621. 4. Motor and driver: Chuangwei and Leadshine. 5. Software: Starcam nesting. 6. 1P-220V, 50HZ. Cutting thickness: 40mm. Warranty 12 months. Weight 1000kg. dimensions: 3.6m*2.05m*1.7m. CIF GBE	Holy Ma sales7@yomi-china.com	Price includes 5 MIG-500 Welding machines @ $4,900, air Compressor @1,380 and CIF Shipping to Gaborone @ $3,800. CNC cutter is actually $7,900.
+	150 Ton Ironworker machine	315000.0	21000	10900	163500	Q35Y-25 Ironworker 1200 KN	10900.0	www.huantutech.com	Shanghai	Dimensions: 2355x980x2100mm. Weight: 4800kg. Q35Y-25 CIF to Gaborone, Botswana USD10900. Delivery time: 25 days after we received your Advanced Payment. Payment terms: 30% TT Advanced and 70% TT before dispatching. 5 years warranty.	Harry Qian E-mail:harry@huantutech.com	Best warranty 5 years
+	CNC Mill	225000.0	15000	16500	247500	VMC640 Vertical Machining center	16500.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	KND-1000 cnc system ; Full cover protection, 3axis Taiwan HIWIN 30 ball type linear rails; Taiwan Spindle BT40; 5.5KW servo motor; Taiwan Armless 6ATC; Table size:800x300mm; XYZ travel :600x360x450mm; Packing size :2350x2200x22400mm Weight :2500/2800kgs	Selina Email:selina@luzhongmc.com
+	CNC Lathe	225000.0	15000	10300	154500	CK6150 CNC LATHE MACHINE	10300.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	Gsk980TDI. 4kw motor. 4 position gang tool type. Full cover. Spindle bore 48. No tailstock. 320mm DBC collect. Weight 850kg. Overall dimension mm 1500x1050x1750	Selina Email:selina@luzhongmc.com
+	Heavy Duty Drill Press	450000.0	30000	5300	79500	Z5050A vertical drilling machine	5300.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	This machine is designed for drilling, counter boring, reaming, tapping, spot facing, etc. The max drilling diameter is 50mm on small or middle sized workpieces. It is widely used in machine works and repair shops for single piece or small lot production, having the features of abundant horse power and high rigidity when compared with all the others of its kind at home and abroad.	Selina Email:selina@luzhongmc.com
+	200 Amp MIG Welder	300000.0	20000	0	0	See Item YM-1530 CNC Plasma	0.0
+	Acetylene Torch	60000.0	4000	4000	60000	Local Purchase	4000.0
+	Grit Blaster & Compressor	75000.0	5000	5000	75000	Local Purchase	5000.0
+	Handtools	150000.0	10000	5394.9	80923.5	CB2007: 7 cordless tool set.	5394.9	Zhejiang Dingzhou Mechanical Equipment Co. Ltd	Yiwu City, Zhejiang Province	1*Cordless Brushless Impact Driver. 1*Cordless Brushless Impact Screwdriver. 1*Cordless Brushless Impact Wrench. 1*Cordless Brushless Circular Saw. 1*Cordless Reciprocating Saw. 1*Cordless Brushless angle Grinder. 1*Cordless Blower. 3*4.0Ah Batteries. 1*Fast Charger. 2*Slow Charger. 2* 18 inch bag. Additional 4 batteries per set.	Ajoe Zhou	Price for 30 sets.
+	Cutting Tools	150000.0	10000	10000	150000	Local Purchase	10000.0
+	Measuring Tools	150000.0	10000	10000	150000	Local Purchase	10000.0
+	Miscellaneous tools	150000.0	10000	10000	150000	Local Purchase	10000.0
+	MJ & CM to Botswana for 1st CEB Press & Power Cube build	165000.0	20000.0	20000	300000	Flight tickets+Accommodation + Per diem	20000.0
+	OSE CEB Press	180000.0	12000	12000	180000	CEB Press Build local	12000.0
+	OSE Power Cube to power CEB Press	75000.0	5000	5000	75000	power cube build local	5000.0
+	Inventory & raw materials	3750000.0	250000	250000.0	3750000
+	Subtotal Machinery & Tools Procurement	6825000	455000		6213973.5
+B. Other Workshop & Prototyping Equipment
+	Well Drilling Rig	1950000.0	130000	130000	1950000	UYT400 trailer mounted rig	130000.0	https://www.drillingrigmachine.com	Zhengzhou city, Henan Province	400m depth, includes air compressor, DTH hammer, drilling pipes, CIF GBE. warranty 15 months.	Kevin Xu Email: sales@unique-cons.com	Truck mounted Drilling rig withd air compressor and 4 different drilling sizes. Has factory in Shandong Province
+	Large Format CNC Router	1200000.0	80000	10000	150000	StarmaCNC SMR2040, 5 axis	10000.0	https://www.starmacnclaser.com
+	Laser Cutter/Engraver	150000.0	10000	10000	150000	StarmaCNC Hybrid CO2 Laser cutter SMJ1325H	10000.0	https://www.starmacnclaser.com
+3D Scanner	75000.0	5000	5000	75000	Handheld Einscan 3D Scanner	5000.0	https://www.starmacnclaser.com
+	Industrial-grade 3D Printer	240000.0	16000	12000	180000	12000.0	https://www.dowell3dprinter.com/
+	Framework laptops @$1,500 ea for 5 staff	112500.0	7500	7500	112500	Frame.work laptops	7500.0
+	Electronics & Robotics Lab Kit	70000.0	4666.666667	5000	75000	5000.0
+	Concrete Mixer (2)	140000.0	9333.333333		140000.0
+	Tractor with front loader & attachments	900000.0	60000		900000.0
+	Excavator + attachments + Skid steer + attachments	600000.0	40000		600000.0
+	Subtotal Other Workshop & Prototyping Equipment	5437500	362500		4332500
+C. Microfactory Infrastructure
+	Transportation / Vehicles	1500000.0	100000		1500000.0
+	Site Development / Earthworks and Site Prep	1350000.0	90000		1350000.0
+	Buildings / Microfactory Building + staff housing	4000000.0	266666.6667		4000000.0
+	Buildings / Administrative & Dormitory Buildings & Classrooms	3000000.0	200000		3000000.0
+	Classroom furnishings- Tables, Desks, chairs, laptops	1150000.0			1150000.0
+	Utilities & Services / Borehole and Water Infrastructure	1500000.0	100000		1500000.0
+	Utilities & Services / Solar PV & Power Infrastructure	1800000.0	120000		1800000.0
+	Other Infrastructure / Perimeter Fencing & Security	700000.0	46666.66667		700000.0
+	Subtotal Microfactory Infrastructure	15000000	1000000		15000000
+D. Pre-startup Operational Expenses (3 months before launch)
+Executive Director	180000.0	12000		180000.0
+Head of Microfactory	180000.0	12000		180000.0
+Finance/Accountant	112500.0	7500		112500.0
+Admin Officer/Office Manager	67500.0	4500		67500.0
+Board Trustees Monthly Sitting Allowance	18000.0	1200		18000.0
+Legal & Registration Fees	0.0	0		0.0
+Initial Marketing & Recruitment	750000.0	50000		750000.0
+Subtotal Admin Staff	1308000	87200		1308000
+GRAND TOTAL CAPITAL EXPENDITURE	28570500	1904700		26854473.5
+CEDA Loan Amount	3.0E7	2000000		3.0E7
+Contingency/Initial Operating Float (P30,000,000 - P28,383,000)	1429500	95300		3145526.5
+Category	Line Item	Year 1 (BWP)	Year 2 (BWP)	Year 3 (BWP)	Year 4 (BWP)	Year 5 (BWP)
+Initial Setup Costs			0.0	0.0	0.0	0.0
+A+B	Equipment & Machinery (Initial)	10546473.5	0.0	0.0	0.0	0.0
+C	Land & Site Works &Microfactory Infrastructure	15000000	0.0	0.0	0.0	0.0
+D	Pre-startup Operational Expenses (3 months before launch)	1308000
+Subtotal (Year 1)		26854473.5	0	0	0	0
+Annual Additions & Expansion	Equipment & Machinery (Additions)	0.0	750000.0	750000.0	750000.0	750000.0
+Total Annual Capital Expenditure		26854473.5	750000	750000	750000	750000
+## sheet: 2b-China Quotations
+Item	Description	USD	Supplier	Location	Notes	Contact	Remarks
+	Ironworker
+1a	Q35Y-25 Ironworker 1200 KN Dimensions: 2355x980x2100mm. Weight: 4800kg.	10900.0	www.huantutech.com	Shanghai	Q35Y-25 CIF to Gaborone, Botswana USD10900. Delivery time: 25 days after we received your Advanced Payment. Payment terms: 30% TT Advanced and 70% TT before dispatching. 5 years warranty.	Harry Qian E-mail:harry@huantutech.com	Best warranty 5 years
+1b	Q35Y-25 IronWorker 1200KN Dimensions: 2355x980x2100mm. Weight: 4400kg.	10239.0	Ma'anshan Longbow Machinery	Ma'ashan City	CIF Gaborone Price. T/T, 30% in advance as deposit, 70% balance before delivery. Delivery: Within 20 days after receipt of deposit payment. Warranty: 2years after delivery.	Mia Wang szzg04@ahszzg.com	Cheapest price. No website to view.
+1c	AIW120 Ironworker 1200KN. Dimensions: 2350x980x2100 mm Weight: 4800kg	10650.0	http://www.cnapec.com/	Jingjiang city, Jiangsu Province	1. Price is CIF Gaborone, Botswana. 2. Payment term: 30% advance payment and balance paid after inspection before dispatch. 3. Delivery time: 15 working days from our accountant confirm your deposit payment. 4. Warranty time: 12 months from the date of BL.	Sally Ma. E-mail: sally@cnapec.com	Lowest warranty 12 months.
+	Genset
+2a	150KVA Silent Genset	7540.0	http://www.yagpower.com	Weifang city, Shandong Province	Total: US Dollars in $7540.00 USD. (1)Payment term: 30%(2262USD) TT in advance , 70%(5278) before shipping after send clear photos and videos about products. (2)Price Term: DDP Gaborone, Botswana. (3)Packing and Marking: Wooden case. (4)Delivery time : Within 3-5 Days after payment received. (5)Quotation of valid period: 10-15 days. Warranty 2 years.	Bob Du. E-mail: bobdu@yagpower.com Mob: +86 15321888905	Has shipped to Gaborone before
+2b	150KVA silent genset	14719.0	www.aosif.com	Xiamen City, Fujian	COC Certificate Payment $450. Freight to Gaborone(CIF Gaborone) 1X20GP $2,800. Total Payment $14,719. Cummins Engine.	Mavis Chen E-mail:mavis@aosif.com.cn
+2c	150KVA silent genset	8850.0	www.bs-power.com	Dongguan city, Guangdong Province	Engine: Ricardo 6RT80-132D. Alternator: NENJO HJI 112. DDP shipping cost to port of Gaborone, Botswana;( including custom clearance and import tax). Warranty Period: 12 months or 1000 running hours whichever reaches first against on board date of BL. Payment term: T/T, 30% in advance, 70% paid before delivery. Packing: Plastic membrane. Leading Time: within 30 days after receiving deposit	Lyoson Email: songxiaoyuan@bspower.cn	Near Guangzhou
+	Plasma Cutter
+3a	YM-1530 Table Type CNC Plasma Cutting Machine	17980.0	www.yomicut.com	Dezhou City, Shandong Province	1. Effective working size : 1500mm*3000mm. 2. Control system: Shanghai Fangling F2300A. 3. THC: Fangling F1621. 4. Motor and driver: Chuangwei and Leadshine. 5. Software: Starcam nesting. 6. 1P-220V, 50HZ. Cutting thickness: 40mm. Warranty 12 months. Weight 1000kg. dimensions: 3.6m*2.05m*1.7m. CIF GBE	Holy Ma sales7@yomi-china.com	Price includes 5 MIG-500 Welding machines @ $4,900, air Compressor @1,380 and CIF Shipping to Gaborone @ $3,800. CNC cutter is actually $7,900.
+3b	Remax-1325 CNC Plasma Cutting Machine	8524.0	www.remaxcnc.com	Jinan City, Shandong Province	1300*2500mm. China Huayuan200A plasma source, Cutting thickness: 35mm. warranty 12months. CIF GBE	Molly Wang remax01@remaxcnc.com	Machine price $6,544. Shipping CIF GBE $1,980
+3c	Camel CNC - CA1530	10560.0	www.camelcnc.com	Jinan City, Shandong Province	1500*3000mm. warranty 3 years. wt: 1400kg. Dimensions: 3830*2280*1550	Claire Jiang sales04@camelcnc.com	Shipping CIF $4,130. CNC Cutter is $6,430
+	Well Drilling Rig
+4a	UYT400 trailer mounted rig	108750.0	https://www.drillingrigmachine.com	Zhengzhou city, Henan Province	400m depth, includes air compressor, DTH hammer, drilling pipes, CIF GBE. warranty 15 months.	Kevin Xu Email: sales@unique-cons.com	Truck mounted Drilling rig withd air compressor and 4 different drilling sizes. Has factory in Shandong Province
+4b	SM300 trailer mounted rig	54764.0	HENAN POWER MACHINERY EQUIPMENT CO.,LTD	Zhengzhou city, Henan Province	Wheeled type Water well drilling rig. SM300(Max. Depth:300m, Diameter: Φ140-325mm). Warranty 12mo. FOB Qingdao	Ivy Zheng ivy@powermachinedrill.com
+4c	FLA-300 Multifunctional Crawler Mounted Full Hydraulic Water Well Drilling Rig	70243.0		Zhengzhou city, Henan Province	Quotation: USD 70,243 EXW Zhengzhou, China. Place of Loading: Zhengzhou, China. Delivery: 20 working days after full payment. Payment: 50% by T/T as deposit, the balance should be paid before delivery. Packing: 40’ container. Offer validity: Feb. 18, 2021	Email: jane@hnliangfei.com
+	CNC Mill
+5a	VMC640 Vertical Machining center	16500.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	KND-1000 cnc system ; Full cover protection, 3axis Taiwan HIWIN 30 ball type linear rails; Taiwan Spindle BT40; 5.5KW servo motor; Taiwan Armless 6ATC; Table size:800x300mm; XYZ travel :600x360x450mm; Packing size :2350x2200x22400mm Weight :2500/2800kgs	Selina Email:selina@luzhongmc.com
+5b	TC-850 CNC three-axis vertical machining center	32143.0	Guangdong Chansin Intelligent Equipment Co., Ltd.	Dongguan city,Guangdong Province	Type:VERTICAL Number of Axes:3 No. of Spindles:Single Machining Capacity:Heavy Duty Spindle Taper:BT40 Table Travel (X) (mm):800 Table Travel (Y) (mm):500 Table Travel (Z) (mm):500 Condition:New CNC Control System:Syntec/LNC/Mitsubishi/Siemens/Fanuc Key Selling Points:High-accuracy Warranty:1 Year. Voltage:220v/380v/415v/480v Dimension(L*W*H):2600x2240x2400mm Weight (KG):5000 Spindle Motor Power(kW):7.5 Max. Table Load(kg):600	Betty Wu
+5c
+	CNC Lathe
+6a	CK6150 CNC LATHE MACHINE	10300.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	Gsk980TDI. 4kw motor. 4 position gang tool type. Full cover. Spindle bore 48. No tailstock. 320mm DBC collect. Weight 850kg. Overall dimension mm 1500x1050x1750	Selina Email:selina@luzhongmc.com
+6b	CK6150 bed CNC lathe	13899.0	Nanjing Dexi Numerical Control New Technology Co., Ltd.	Shanghai	Type:Horizontal Structure:Flat Bed Lathe Max. Length of Workpiece (mm):1000 Machining Capacity:Medium Duty Spindle Bore(mm):86 No. of Spindles:Single Number of Axes:2 Tool Post Stations:8 Warranty:1 Year Applicable Industries:Machinery Repair Shops Applicable Industries:Manufacturing Plant Key Selling Points:Automatic Showroom Location:None Machinery Test Report:Provided Video outgoing-inspection:Provided Warranty of core components:1 Year Core Components:Motor Place of Origin:CN Year:2022 Max. Spindle Speed (r.p.m):2000 Width of bed (mm):400 Spindle Motor Power(kW):7.5 Travel (X Axis)(mm):260 Travel (Z Axis)(mm):1000 Weight (KG):2400	Yang Li
+6c	CK6150	16000.0	Dalian DRC International Co., Ltd.	Dalian City, Liaoning Province	Maximum swing diameter on the bed 500 X-way guide span 210 Z-directional guide span 400 Maximum swing diameter on the skid 250 Top distance 1500 Maximum disc processing diameter 500/480 Maximum Turning Length 1350/1230 Center High Distance from the bed 276 Distance from the ground 1110 Spindle through-hole diameter 82/130 Bar diameter 80/128 Optional hollow chuck tie rod through-hole 65/118 Spindle end type A2-8/A2-11 Optional 10 inch hollow chuck 65 pulling tube inner diameter Spindle limit speed 1800/800 Tailstock sleeve diameter 75 Bore taper of tailstock sleeve MT5# Tailstock sleeve travel 150 Number of electric tool holder tool positions 4/6/8 Knife square size 25*2 X/Z direction fast moving speed 6/8 X-directional travel 280 Z-directional travel 1500 Minimum setting unit 0.001 Main motor power 7.5 Total power supply power 13(17) Machine net weight 3060	Martin Bo
+6d	CK6163	13600.0	Shandong Sanji Machine Tool Co., Ltd.	Shandong	Type:Flat Bed CNC Lathe Product name:CNC Lathe Mechine CNC or Not:CNC After-sales Service Provided:1 Year Precision:0.01mm Control system:SIEMENS GSK FANUC Mitsubishi (optional) Application:Metal Turning Milling Drilling Function:Turning Milling Drilling Threading Color:Customers' Requirement Condition:New Type:Horizontal Structure:Flat Bed Lathe Max. Length of Workpiece (mm):4000 Machining Capacity:Medium Duty Spindle Bore(mm):130 No. of Spindles:Single Number of Axes:2 CNC Control System:GSK Toolpost Brand:Hongda Tool Post Stations:8 Tool Post Stations:6 Tool Post Stations:4 Warranty:1 Year	jianlin liu
+6e	Ck6140	13500.0	Shanghai Sumore Industrial Co., Ltd.	Shanghai	Spindle taper:MT5 Distance between centers:750/1000/1500/2000/3000mm Spindle bore:82mm/105mm Spindle speed:150-2500rpm X travel:330mm Tool position:4 /6 / 8 Moving speed of X cross:6m/min Swing over carriage:280/420mm Max.size of tool post:25mm Travel Speed of X Axis:5,000 mm/min Condition:New Type:Horizontal Structure:Flat Bed Lathe Max. Length of Workpiece (mm):3000 Machining Capacity:Heavy Duty Spindle Bore(mm):82 No. of Spindles:3 Number of Axes:3 Tool Post Stations:8 Tool Post Stations:10 Tool Post Stations:6 Tool Post Stations:4 Warranty:1 Year	Amy Zhong
+	CK6150B	12600.0	Shandong Weituo CNC Machine Tool Co., Ltd.	Shandong	Type:Horizontal Structure:Flat Bed Lathe Machining Capacity:Medium Duty No. of Spindles:Single Number of Axes:2 CNC Control System:GSK. KND.FANUC.SIEMENS Tool Post Stations:8 Tool Post Stations:6 Tool Post Stations:4 Warranty:1 Year	guangwen ma
+	Manual Mill
+7a	XW5032 Milling Machine	6700.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	Milling collets. Machine vice. Work light. Cooling system	Selina Email:selina@luzhongmc.com
+	Manual Lathe
+8a	CM6241x1500	6300.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	Longitudinal collision stop. Face plate. Foot brake.	Selina Email:selina@luzhongmc.com
+	Heavy Duty Drill Press
+9a	Z5050A vertical drilling machine	5300.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	This machine is designed for drilling, counter boring, reaming, tapping, spot facing, etc. The max drilling diameter is 50mm on small or middle sized workpieces. It is widely used in machine works and repair shops for single piece or small lot production, having the features of abundant horse power and high rigidity when compared with all the others of its kind at home and abroad.	Selina Email:selina@luzhongmc.com
+	Bandsaw
+10a	BS-1018R Metal belt sawing	2600.0	https://www.lzcncmachine.com/	Tengzhou ,Shandong Province	For high precision metal cutting, is the ideal equipment for the industrial and mining enterprises and small workshops, use is very extensive. NW/GW:300/360 kg. Package size: 189x84x134cm. Max cutting capacity 10" (254mm)	Selina Email:selina@luzhongmc.com
+	Backhoe & Loader
+11a	TL25-30 Backhoe Loader	14300.0	www.tavolgroup.com	Tai'an city, Shandong Province	Model:TL25-30 Backhoe Loader. Rated Load:2500kg. Bucket Capacity:1.5m3. Dumping Height:3500 mm. Backhoe Bucket capacity:0.25m3. Max. digging depth:2600mm. Rated Power:125hp/2400rpm. Tyre:16/70-20. Dimensions:6800*2050*2850mm. Operating weight:6000kg. Working control type: mechanical control. Yunnei diesel engine. Business Terms: 1- Packing terms: 1Sets By 1*40HQ Container. 2- Payment terms: 30%T/T advance payment and 70%T/T before delivery. 3- Delivery terms: Within 35 days after getting advance payment. 4- Quality Guarantee Period: 12 months from the Test run date, or 14 months from B/L date, which one comes earlier, once any spare parts broken down during this period, the seller should send the broken down parts with free charges. EXW price.	Daisy Lee sls03@tavolgroup.com
+11b	4WD Backhoe Loader	17800.0	www.raygoo.com	Fujian Province	Overall dimension: 5800*1850*2750mm. Operating weight: 4800kg. Max. Digging depth: 2700mm. Backhoe capacity: 0.2cbm. Loader bucket capacity: 0.7cbm. 2 forward gears and 2 reverse gears.	Luke Luke@raygoo.com
+	Mini Excavator
+12a	TAVOL-20 Crawler Excavator - 2 Ton	13114.0	www.tavolgroup.com	Tai'an city, Shandong Province	1-Perkins 403J-11 (EXW Price, USD) engine,14.7kw/2200rpm,Euro 5. 2-China brand pump. 3-China brand valves. 4-China brand slewing motor. 5-China LKC brand driving motor. 6-Open cabin(Canopy). 7-Hydraulic pilot servo operation system. 8-Rubber track :230mm. 9-With Hydraulic hammer pipeline system. 10- Bucket capacity: 0.07m3. Business Terms: 1- Packing terms: 1set by LCL with the other backhoe loader. 2- Payment terms: 30%T/T advance payment and 70%T/T before delivery. 3- Delivery terms: Within 35 days after getting advance payment. 4- Quality Guarantee Period: 12 months from the Test run date, or 14 months from B/L date, which one comes earlier, once any spare parts broken down during this period, the seller should send the broken down parts with free charges.	Daisy Lee sls03@tavolgroup.com
+12b	2.5 ton EC25T	12000.0	www.waymeck.com	Laizhou Shandong China
+12c	2.2 ton	12400.0	www.raygoo.com	Fujian Province	Accessories: 25cm bucket - $143; 50cm bucket - $202; 60cm bucket - $263; 80cm flat bucket - $284; Rake - $161; Rotary drill - $608; Breaker - $913; Wood grapple - $1,420; Quick change - $366.	Luke Luke@raygoo.com
+	Steel Structure
+13a	Insulated roof quote microfactory	33836.81	Hebei Sanjuyuan Steel Structure Engineering Co.,Ltd	Xingtai City, Hebei Province	40*20*5m. $40/m2. Package: 40ft OT x1 + 40ft HQ x 1 containers. Charges for Tianjin port of loading. FOB Tianjin port, China.	Carol Zhang carol@sanhecg.com	Only supplier that offered ventilation fans
+13b	Non-insulated roof	29574.97	Hebei Sanjuyuan Steel Structure Engineering Co.,Ltd	Xingtai City, Hebei Province	40*20*5m. $40/m2. Package: 40ft OT x1 container. Charges for Tianjin port of loading. FOB Tianjin port, China	Carol Zhang carol@sanhecg.com	Only supplier that offered ventilation fans
+13c	40*20*5m Microfactory	30761.0	Shenyang Libida Steel Structure Engineering Co., Ltd	Shenyang city, Liaoning Province	PAYMENT TERM: 30% deposit before production, balance to be paid before shipment. VALIDITY OF THE QUOTATION: This quotation is valid within 7 days from the date of this quotation. DELIVERY TIME: Shipment will be made in 30 days after deposit payment has been received by Seller and construction drawing has been confirmed by Customer.Notes: 1.This quotation doesn't include concrete ground foundation. 2. Standard colors red, sea blue or off-white have no minimum order quantity requirement. 3. Other colors like green, dark/light grey, beige, chocolate and orange are available if single color quantity of panels is over 600 sqm. FOB Dalian port	Arissa Gao Email:arissa@sylwd.com	Non-insulated and no vent fans
+13d	40*20*5m Microfactory	26593.77	Shandong Juhe Steel Co., Ltd	Liaocheng Economic and Technological Development Zone, Shandong, China	Quotation Validity 3 days. Terms and Conditions: by 50% T/T as deposite 50% before delivery. within 20-25 days after the receipt of prepayment. Price FOB Qingdao.	Mark Sang Email: ceo-yan@juhe1718.com
+13e	40*20*5m Microfactory	30977.62	Shandong Hongtian Heavy Industries Co., Ltd.	Weifang city, Shandong Province	Remarks: 1、Paint according to alcohol acid antirust primer twice, does not contain fire retardant coating. 2、Color steel plate according to the crown considering. 3、The quotation is valid until July 5, 2023.	Annie Wang wmwlm@sdhongyuewj.com
+	Walking Tractor
+14a	20hp Tractor + implements	5640.0	AN JIYI MACHINERY EQUIPMENT CO.,LTD	Ningyang County, Shandong Province	1) Delivery type: CIF TO Gaborone, Botswana. 2) Delivery date: Within 5-20 days after receipt full of the Payment. 3) Payment Term: TT . 100% Full Payment In Advance. 4) Package size: All wooden box packing. 4~5 CBM GW: 1300 KG. 5) Bank Information: Make payment via Alibaba insurance order .	Vivian Liu
+14b	20hp Tractor + implements	4955.0	Henan Banrong Machinery Co.,Ltd.	Zhengzhou, Henan Province		Jack Wang
+14c	20hp Tractor + Implements	6363.0	Shandong Musen Import & Export Co., Ltd.	Shandong Province	20 horsepower manual walking tractor. CIF GBE.	Jinli Zhang
+	Hand Tools
+15a	CB2007: 7 cordless tool set.	5394.9	Zhejiang Dingzhou Mechanical Equipment Co. Ltd	Yiwu City, Zhejiang Province	1*Cordless Brushless Impact Driver. 1*Cordless Brushless Impact Screwdriver. 1*Cordless Brushless Impact Wrench. 1*Cordless Brushless Circular Saw. 1*Cordless Reciprocating Saw. 1*Cordless Brushless angle Grinder. 1*Cordless Blower. 3*4.0Ah Batteries. 1*Fast Charger. 2*Slow Charger. 2* 18 inch bag. Additional 4 batteries per set.	Ajoe Zhou	Price for 30 sets.
+	A8401; Cordless vacuum cleaner	618.6	Zhejiang Dingzhou Mechanical Equipment Co. Ltd	Yiwu City, Zhejiang Province	Cordless brushless vacuum cleaner.	Ajoe Zhou	Price for 10 sets.
+## sheet: 3a-Income Statement Yr1
+OSEB Projected Income Statement (CEDA Loan Model) - Year 1 Monthly Breakdown
+This document provides a detailed, month-by-month breakdown of the projected income statement for Year 1, with all values in Botswana Pula (BWP). This granular view is based on the annual figures from the overall five-year projection.
+Line Item	Month 1	Month 2	Month 3	Month 4	Month 5	Month 6	Month 7	Month 8	Month 9	Month 10	Month 11	Month 12	Annual Total
+REVENUE
+OSEB Construction Services	0.0	0.0	2100000.0	2100000.0	2100000.0	2100000.0	2100000.0	2100000.0	2100000.0	2100000.0	2100000.0	2100000.0	21000000
+OSEB Agricultural Services	0.0	0.0	120000.0	120000.0	120000.0	120000.0	120000.0	120000.0	120000.0	120000.0	120000.0	120000.0	1200000
+OSEB Manufacturing & Fab.	0.0	0.0	300000.0	300000.0	300000.0	300000.0	300000.0	300000.0	300000.0	300000.0	300000.0	300000.0	3000000
+OSEB Well Drilling Services	0.0	0.0	0.0	135000.0	135000.0	135000.0	135000.0	135000.0	135000.0	135000.0	135000.0	135000.0	1215000
+OSEB Consultancy & Tech Spt.	0.0	0.0	0.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	270000
+Training Fees	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0
+Total Revenue	0	0	2520000	2685000	2685000	2685000	2685000	2685000	2685000	2685000	2685000	2685000	26685000		26685000	38805000	48518400	58239990	69941176.5
+COST OF GOODS SOLD (COGS)
+Raw Materials for GVCS Prod.	375000.0	375000.0	1425000.0	1425000.0	1425000.0	1425000.0	1425000.0	1425000.0	1425000.0	1425000.0	1425000.0	1425000.0	15000000
+Microfactory Consumables	0.0	0.0	75000.0	75000.0	75000.0	75000.0	75000.0	75000.0	75000.0	75000.0	75000.0	75000.0	750000
+Aquaponics & Agri. Inputs	0.0	0.0	45000.0	45000.0	45000.0	45000.0	45000.0	45000.0	45000.0	45000.0	45000.0	45000.0	450000
+Total COGS	375000	375000	1545000	1545000	1545000	1545000	1545000	1545000	1545000	1545000	1545000	1545000	16200000
+Gross Profit (Total Revenue - COGS)	-375000	-375000	975000	1140000	1140000	1140000	1140000	1140000	1140000	1140000	1140000	1140000	10485000
+OPERATING EXPENSES
+Personnel Costs
+Executive Director	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	720000
+Head of Microfactory	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	720000
+Finance/Accountant	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	450000
+Admin Officer/Office Manager	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	270000
+Trainers/Instructors (3 staff)	90000.0	90000.0	90000.0	90000.0	90000.0	90000.0	90000.0	90000.0	90000.0	90000.0	90000.0	90000.0	1080000
+Apprentice Stipends (100)	0.0	0.0	0.0	150000.0	150000.0	150000.0	150000.0	150000.0	150000.0	150000.0	150000.0	150000.0	1350000	1350000	1417500	1488375	1562793.75	1640933.438
+Other Staff (3 staff)	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	270000	0.05059021922	0.03652879784	0.03067650623	0.0268336885	0.02346162189
+Board Sitting Allowances	0.0	0.0	0.0	8000.0	0.0	8000.0	0.0	8000.0	0.0	8000.0	0.0	8000.0	40000	3510000
+Total Personnel Costs	292500	292500	292500	450500	442500	450500	442500	450500	442500	450500	442500	450500	4900000
+Utilities & Maintenance
+Internet/Communications	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	270000
+Property Maintenance & Repairs	0.0	0.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	37500.0	375000
+Equipment Maintenance & Repairs	0.0	0.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	60000.0	600000
+Total Utlities & Maintenance	22500	22500	120000	120000	120000	120000	120000	120000	120000	120000	120000	120000	1245000
+Admin & General Expenses (Excl Dep)
+office supplies	0.0	0.0	7500.0	7500.0	7500.0	7500.0	7500.0	7500.0	7500.0	7500.0	7500.0	7500.0	75000
+Professional Fees	75000.0	0.0	0.0	0.0	75000.0	0.0	0.0	0.0	75000.0	0.0	0.0	0.0	225000
+Insurance	225000.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	225000
+Travel & Accomodation	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	30000.0	0.0	0.0	300000
+Miscellaneous/Contingency	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	22500.0	270000
+Total Admin & General Expenses	352500	52500	52500	52500	127500	52500	52500	52500	127500	52500	22500	22500	1020000
+Depreciation	0.0	0.0	255000.0	255000.0	255000.0	255000.0	255000.0	255000.0	255000.0	255000.0	255000.0	255000.0	2550000
+Total Operating Expenses	667500	367500	720000	878000	945000	878000	870000	878000	945000	878000	840000	848000	9715000
+## sheet: 3b-Income Statement Yr1-5
+OSEB Projected Income Statement (CEDA Loan Model)
+This projected income statement reflects the OSEB CEDA loan funding model, with all values in Botswana Pula (BWP). A key feature is the absence of interest expense during the 4-year grace period.
+Line Item	Year 1	Year 2	Year 3	Year 4	Year 5
+Revenue:
+OSEB Construction Services	21000000	31500000	39375000	47250000	56700000	1215000.0	1400000.0	0.1522633745
+OSEB Agricultural Services	1200000	1500000	1800000	2070000	2380500
+OSEB Manufacturing & Fab.	3000000	4050000	5265000	6581250	8226562.5
+OSEB Well Drilling Services	1215000	1458000	1676700	1844370	2028807
+OSEB Consultancy & Tech Spt.	270000	297000	326700	359370	395307
+Training Fees	0	0.0	75000	135000	210000
+Total Revenue	26685000	38805000	48518400	58239990	69941176.5
+Cost of Goods Sold (COGS)
+Raw Materials for GVCS Prod.	15000000	22500000	28125000	33750000	40500000
+Microfactory Consumables	750000	937500	1218750	1523437.5	1904296.875
+Aquaponics & Agri. Inputs	450000	495000	594000	683100	785565
+Total Cost of Goods Sold (COGS)	16200000	23932500	29937750	35956537.5	43189861.88		0.6070826307	0.6167375338	0.6170391027	0.6173857087	0.6175169483
+						810000	1196625	1496887.5	1797826.875	2159493.094
+Gross Profit (Total Revenue - Total COGS)	10485000	14872500	18580650	22283452.5	26751314.63
+Operating Expenses:
+Personnel Costs	4900000	5145000	5402250	5672362.5	5955980.625
+Utilities & Maintenance	1245000	1307250	1372612.5	1441243.125	1513305.281
+Admin & General Expenses (Excl Dep)	1020000	1071000	1124550	1180777.5	1239816.375
+Depreciation	2550000	2550000	2550000	2550000	2550000	Other Current Liabilities = (Total Operationg Expenses - Dep)
+Total Operating Expenses	9715000	10073250	10449412.5	10844383.13	11259102.28	7165000	7523250	7899412.5	8294383.125	8709102.281
+Operating Profit/(Loss)	770000	4799250	8131237.5	11439069.38	15492212.34
+Other Income/(Expenses):
+Interest Expense (CEDA Loan)	0.0	0.0	0.0	0.0	2902500
+Net Profit/(Loss) before Tax	770000	4799250	8131237.5	11439069.38	12589712.34
+Tax (22%)	169400	1055835	1788872.25	2516595.263	2769736.716
+Net Profit/(Loss) after Tax	600600	3743415	6342365.25	8922474.113	9819975.628
+## sheet: 4-Cash Flow Yr1-5
+OSEB Projected Cash Flow Statement (CEDA Loan Model)
+Key Assumptions:
+All values are in Botswana Pula (BWP).
+Total Project Cost: BWP30,000,000.
+Funding: BWP27,000,000 CEDA Loan (90%) and BWP3,000,000 Promoter's Contribution (10%).
+CEDA Loan Terms: 7.5% annual interest, 20-year term, with a 48-month (4-year) grace period.
+Annual Loan Repayment (Years 5-20): BWP2,902,500.
+Line Item	Year 1	Year 2	Year 3	Year 4	Year 5
+CASH FLOW FROM OPERATING ACTIVITIES
+Net Profit/(Loss) before Tax	770000	4799250	8131237.5	11439069.38	12589712.34
+Adjustments for non-cash items:
+Depreciation	2550000	2550000	2550000	2550000	2550000	Accounts Receivable 10% of Revenue
+Change in Accounts Receivable	-2668500	-1212000	-810000	-5823999	-6994117.65	Accounts Payable Calculation - 5% of COGS
+Change in Inventory	-4050000	-1933125	-1501312.5	-1504696.875	-1808331.094	16200000	23932500	29937750	35956537.5	43189861.88
+Change in Accounts Payable	810000	386625	300262.5	300939.375	361666.2188	810000	1196625	1496887.5	1797826.875	2159493.094		2430000	3589875	4490662.5	5393480.625	6478479.281
+Change in Other Current Liabilities	143300	7165	7523.25	7899.4125	8294.383125	810000	386625	300262.5	300939.375	361666.2188
+Net Cash from Operating Activities	-2445200	4597915	8677710.75	6969212.288	6707224.202	1620000	2393250	2993775	3595653.75	4318986.188
+CASH FLOW FROM INVESTING ACTIVITIES						Other Current Liablities (Excl Dep)
+Capital Expenditures	26854473.5	-750000	-750000	-750000	-750000	7165000	7523250	7899412.5	8294383.125	8709102.281
+Net Cash from Investing Activities	26854473.5	-750000	-750000	-750000	-750000	143300	150465	157988.25	165887.6625	174182.0456
+CASH FLOW FROM FINANCING ACTIVITIES						143300	7165	7523.25	7899.4125	8294.383125
+Promoter's Contribution	3000000	0.0	0.0	0.0	0.0
+CEDA Loan Proceeds	27000000	0.0	0.0	0.0	0.0	Change in Inventory
+Loan Repayments	0.0	0.0	0.0	0.0	-2902500	16200000	23932500	29937750	35956537.5	43189861.88
+Net Cash from Financing Activities	30000000	0	0	0	-2902500	4050000	5983125	7484437.5	8989134.375	10797465.47
+Net Increase/(Decrease) in Cash	54409273.5	3847915	7927710.75	6219212.288	3054724.202	4050000	1933125	1501312.5	1504696.875	1808331.094
+Beginning Cash Balance	0.0	54409273.5	58257188.5	66184899.25	72404111.54
+Ending Cash Balance	54409273.5	58257188.5	66184899.25	72404111.54	75458835.74	Change in Accounts Receivable
+26685000	38805000	48518400	58239990	69941176.5
+2668500	3880500	4851840	5823999	6994117.65
+						2668500	1212000	971340	972159	1170118.65
+## sheet: 5-Break-Even Analysis
+OSEB Projected Break-Even Analysis (Years 1-5)
+This analysis determines the sales volume (revenue) at which OSEB's total revenues equal its total costs, resulting in zero net profit. Understanding the break-even point is vital for strategic planning and setting sales targets.
+Assumptions:
+Fixed Costs: Costs that do not change with the level of production or sales (e.g., salaries, rent, depreciation).
+Variable Costs: Costs that vary directly with the level of production or sales (e.g., raw materials, apprentice stipends). These are often expressed as a percentage of revenue.
+Revenue Figures: Sourced from OSEB Financial Projections - 3b-Income Statement Yr1-5.csv and OSEB Financial Projections - 1-Summary & Key Assumptions.csv.
+Cost Figures: Sourced from OSEB Financial Projections - 5-Break-Even Analysis.csv, OSEB Financial Projections - 3b-Income Statement Yr1-5.csv, and OSEB Financial Projections - 1-Summary & Key Assumptions.csv.
+Break-Even Analysis Calculation
+A. Fixed Costs (Annual)
+Line Item	Year 1 (Projected)	Year 2 (Projected)	Year 3 (Projected)	Year 4 (Projected)	Year 5 (Projected)
+Personnel Costs (excl. Apprentice Stipends)	3510000	3685500	3869775	4063263.75	4266426.938
+Admin & General Expenses (excl. Dep.)	1020000	1071000	1124550	1180777.5	1239816.375
+Utilities & Maintenance (Fixed Portion)	1245000	1307250	1372612.5	1441243.125	1513305.281
+Depreciation	2550000	2550000	2550000	2550000	2550000
+Total Annual Fixed Costs	8325000	8613750	8916937.5	9235284.375	9569548.594
+	Note: Personnel, Admin & General, and Utilities & Maintenance costs are increased by 5% annually based on the general assumptions.
+B. Variable Costs (as % of Revenue)
+Line Item	Year 1 (Projected)	Year 2 (Projected)	Year 3 (Projected)	Year 4 (Projected)	Year 5 (Projected)
+Total COGS / Total Revenue	0.6070826307	0.6167375338	0.6170391027	0.6173857087	0.6175169483
+Apprentice Stipends / Total Revenue	0.05059021922	0.03652879784	0.03067650623	0.0268336885	0.02346162189
+Total Variable Costs as % of Revenue	0.6576728499	0.6532663317	0.6477156089	0.6442193972	0.6409785702
+	Note: Percentages are calculated based on the total COGS and Apprentice Stipends relative to Total Revenue for each respective year. The original Break-Even Analysis file only provided Year 1 percentages, so these are calculated dynamically.
+C. Break-Even Calculation
+The break-even revenue is calculated using the formula:
+Where the Variable Cost Ratio is the Total Variable Costs as a % of Revenue. The Contribution Margin Ratio is (1 - Variable Cost Ratio).
+	Break-Even Revenue = Total Fixed Costs​ / (1 - Variable Cost Ratio)
+Line Item	Year 1 (Projected)	Year 2 (Projected)	Year 3 (Projected)	Year 4 (Projected)	Year 5 (Projected)
+Variable cost ratio	0.6576728499	0.6532663317	0.6477156089	0.6442193972	0.6409785702
+Contribution Margin Ratio	0.3423271501	0.3467336683	0.3522843911	0.3557806028	0.3590214298
+Break-Even Revenue (US$)	24318842.36	24842554.35	25311758.7	25957807.43	26654533.13
+## sheet: 6-Balance Sheet
+OSEB Corrected Projected Income Statement (No Marketing)						OSEB Consolidated Cash Flow Statement						OSEB Consolidated Balance Sheet
+This is a corrected version of the OSEB Income Statement, reflecting the changes we have identified: no Marketing expenses, no Apprentice Stipends (assumed to be included in Personnel), and the inclusion of Depreciation and Utilities & Maintenance in Operating Expenses.	This Cash Flow Statement has been updated to reflect the corrected CEDA Loan repayment figure of P2,902,500, ensuring the cash flow from financing activities is accurately represented.	This Balance Sheet has been updated to reflect the corrected CEDA Loan and Cash figures, ensuring the company's financial position is accurately represented.
+All values are in Botswana Pula (BWP).						All values are in Botswana Pula (BWP).						All values are in Botswana Pula (BWP).
+Line Item	Year 1	Year 2	Year 3	Year 4	Year 5	Line Item	Year 1	Year 2	Year 3	Year 4	Year 5	Line Item	Year 1	Year 2	Year 3	Year 4	Year 5
+Total Revenue	26685000	38805000	48518400	58239990	69941176.5	Cash Flow from Operating Activities						ASSETS
+Total Cost of Goods Sold (COGS)	16200000	23932500	29937750	35956537.5	43189861.88	Net Profit/(Loss) before Tax	770000	4799250	8131237.5	11439069.38	15492212.34	Current Assets
+Gross Profit	10485000	14872500	18580650	22283452.5	26751314.63	Adjustments for Non-Cash Items						Cash & Cash Equivalents	700326.5	4548241.5	12314612.25	23385664.54	35166887.74
+						Depreciation	2550000	2550000	2550000	2550000	2550000	Accounts Receivable	2668500	3880500	4851840	5823999	6994117.65
+Operating Expenses						Changes in Working Capital						Inventory	4050000	5983125	7484437.5	8989134.375	10797465.47
+Personnel Costs	4900000	5145000	5402250	5672362.5	5955980.625	Change in Accounts Receivable	-2668500	-1212000	-971340	-972159	-1170118.65	Total Current Assets	7418826.5	14411866.5	24650889.75	38198797.91	52958470.86
+Admin & General Expenses	1020000	1071000	1124550	1180777.5	1239816.375	Change in Inventory	-4050000	-1933125	-1501312.5	-1504696.875	-1808331.094
+Depreciation	2550000	2550000	2550000	2550000	2550000	Change in Accounts Payable	810000	386625	300262.5	300939.375	361666.2188	Non-Current Assets
+Utilities & Maintenance	1245000	1307250	1372612.5	1441243.125	1513305.281	Change in Other Liabilities	143300	7165	7523.25	7899.4125	8294.383125	Property, Plant & Equipment (PP&E)	26854473.5	27604473.5	28354473.5	29104473.5	29854473.5
+Total Operating Expenses	9715000	10073250	10449412.5	10844383.13	11259102.28	Net Cash from Operating Activities	-2445200	4597915	8516370.75	11821052.29	15433723.2	Less: Accumulated Depreciation	-2550000	-5100000	-7650000	-10200000	-12750000
+												Total Non-Current Assets	24304473.5	22504473.5	20704473.5	18904473.5	17104473.5
+EBIT (Operating Profit)	770000	4799250	8131237.5	11439069.38	15492212.34		Cash Flow from Investing Activities
+						Purchase of PP&E	-26854473.5	-750000	-750000	-750000	-750000	TOTAL ASSETS	31723300	36916340	45355363.25	57103271.41	70062944.36
+Net Profit/(Loss) before Tax	770000	4799250	8131237.5	11439069.38	15492212.34	Net Cash from Investing Activities	-26854473.5	-750000	-750000	-750000	-750000
+												LIABILITIES & EQUITY
+Cash Flow from Financing Activities						Current Liabilities
+CEDA Loan	27000000	0.0	0.0	0.0	-2902500	Accounts Payable	810000	1196625	1496887.5	1797826.875	2159493.094
+Promoter's Contribution	3000000	0.0	0.0	0.0	0.0	Other Current Liabilities	143300	150465	157988.25	165887.6625	174182.0456
+Net Cash from Financing Activities	30000000	0	0	0	-2902500	Total Current Liabilities	953300	1347090	1654875.75	1963714.538	2333675.139
+Net Increase/(Decrease) in Cash	700326.5	3847915	7766370.75	11071052.29	11781223.2	Non-Current Liabilities
+Beginning Cash	0.0	700326.5	4548241.5	12314612.25	23385664.54	CEDA Loan	27000000	27000000	27000000	27000000	24097500
+Ending Cash	700326.5	4548241.5	12314612.25	23385664.54	35166887.74	Total Non-Current Liabilities	27000000	27000000	27000000	27000000	24097500
+Equity
+Promoter's Contribution	3000000	3000000	3000000	3000000	3000000
+Retained Earnings	770000	5569250	13700487.5	25139556.88	40631769.22
+Total Equity	3770000	8569250	16700487.5	28139556.88	43631769.22
+TOTAL LIABILITIES & EQUITY	31723300	36916340	45355363.25	57103271.41	70062944.36
+Check Assets = Liabilities + Equity	0	0	0	0	0
+BALANCED	BALANCED	BALANCED	BALANCED	BALANCED
+Projected Income Statement (Summary)	Projected Cash Flow Statement (Summary)	Projected Balance Sheet (Summary)
+Line Item	Year 1	Year 2	Year 3	Year 4	Year 5	Line Item	Year 1	Year 2	Year 3	Year 4	Year 5	Line Item	Year 1	Year 2	Year 3	Year 4	Year 5
+Total Revenue	2.6685E7	3.8805E7	4.85184E7	5.823999E7	6.99411765E7	Net Cash from Operating Activities	-2445200	4597915	8516370.75	11821052.29	15433723.2	TOTAL ASSETS	3.17233E7	3.691634E7	4.535536325E7	5.71032714125E7	7.0062944358125E7
+Total Cost of Goods Sold (COGS)	1.62E7	2.39325E7	2.993775E7	3.59565375E7	4.3189861875E7	Net Cash from Investing Activities	-2.68544735E7	-750000.0	750000.0	-750000.0	-750000.0	Total Liabilities	27953300	28347090	28654875.75	28963714.54	26431175.14
+Gross Profit	10485000	14872500	18580650	22283452.5	26751314.63	Net Cash from Financing Activities	3.0E7	0.0	0.0	0.0	-2902500.0	Total Equity	3770000.0	8569250.0	1.67004875E7	2.8139556875E7	4.363176921875E7
+Total Operating Expenses	9715000.0	1.007325E7	1.04494125E7	1.0844383125E7	1.125910228125E7	Net Increase/(Decrease) in Cash	700326.5	3847915	9266370.75	11071052.29	11781223.2	TOTAL LIABILITIES & EQUITY	31723300	36916340	45355363.25	57103271.41	70062944.36
+Operating Profit/(Loss)	770000	4799250	8131237.5	11439069.38	15492212.34	Beginning Cash Balance	0.0	700326.5	4548241.5	13814612.25	24885664.54	Check: Assets = Liabilities + Equity	BALANCED	BALANCED	BALANCED	BALANCED	BALANCED
+Interest Expense (CEDA Loan)	0.0	0.0	0.0	0.0	-2902500	Ending Cash Balance	700326.5	4548241.5	13814612.25	24885664.54	36666887.74
+Net Profit Before Tax	770000	4799250	8131237.5	11439069.38	12589712.34

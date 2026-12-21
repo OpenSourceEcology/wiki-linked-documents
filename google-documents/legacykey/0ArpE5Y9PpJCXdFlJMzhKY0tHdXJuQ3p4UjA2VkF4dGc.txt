@@ -1,0 +1,260 @@
+Title: MicroHouse 1 Development Board
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdFlJMzhKY0tHdXJuQ3p4UjA2VkF4dGc
+Linked from: https://wiki.opensourceecology.org/wiki/Chris_Reinhart_Log; https://wiki.opensourceecology.org/wiki/Microhouse_1_Development_Board; https://wiki.opensourceecology.org/wiki/Microhouse_2_Development_Board; https://wiki.opensourceecology.org/wiki/Microhouse_Development_Board
+
+## sheet: Development Work Product Summar
+	MICROHOUSE 1 DASHBOARD				Links
+	MAIN ITEMS
+	OSHW – The tag that identifies the entire project as open source hardware	OSHW
+Entity – The person or organization responsible for the project	OSE
+Project Name – Something unique that identifies the specific project	Microhouse
+Version – An alpha-numeric code that increments at milestones	Main Unit v1
+Completion Status – The general maturity level of the project	Design
+Version Date – Last time the version number changed	41545.0
+Terms of Use – Any terms of use or licensing compatible with the latest version of the open source hardware definition	GPL/CC-BY-SA
+Summary – The project pitch – short (140 characters?)	A modular compressed earth brick structure that is intended to be built in one day by a crew via collaborative production.
+Keywords – A comma separated list of synonyms – tags for search engine optimization	microhouse, natural building, ecohouse
+Description – The detailed description of the project	The Microhouse is a modular building system core that is designed for add-ons. Design is highly modular to allow for building of parts to happen in parallel, where the resulting parts are plug-and-play as much as possible.
+Predecessors – This project descended from…	Earthbag hut, Cordwood Hut, FeF Hexayurt, First Workshop, Greenhouse, OSE Shop, HabLab
+Content Location – A URL to the main project repository	http://opensourceecology.dozuki.com/c/Microhouse
+	OTHER ITEMS
+Difficulty Level	requires skilled guide(s) and unskilled labor
+Author / Contributors	Concept: Marcin Jakubowski; Design: Chris Reinhart, Floyd Hagerman, Walter Grondzik; James Slade on brick press upgrades; Gary De Mercurio on LifeTrac 6 build. Zach Dweil on consultation. Seth Jenkins, Lucas Werner, Cody Harrisson, Dan Benamy, Thomas Devick, Noah Devick, John Motloch, Catherine Austin Fitts, and others on MicroHouse build.	add other contributors here - I am sure that I have missed at least a couple - so many great people have helped with this project :)
+Required Tools	see Development Board
+Approximate Cost	$13k in materials
+Required Space	14'x14' footprint
+Contribution Logs	http://opensourceecology.org/wiki/Chris_Reinhart_Log_Archive	add other contribution logs here
+communication channels	http://opensourceecology.org/wiki/MicroHouse_Collaboration_2014
+status	MicroHouse 1 received bathroom upgrades of sink and medecine cabinet, required replumbing certain connections to utility module	add link
+	Finish interior gypsum plaster.	add link
+	Troubleshooting leaky "Push 'N Go" PEX fittings.	make decisions, add links
+	Cabinets need reset, sink re-attached once slow leak in several fittings has been solved.
+	Standby to move in furniture once arrives from New York.
+	MICROHOUSE 1 DEVELOPMENT BOARD
+	CRITICAL ELEMENTS				http://opensourceecology.org/wiki/Critical_Dev_Path_v9/21/13
+#	DELIVERABLE			Protocol	Link
+25.0	DESIGN PROBLEM STATEMENT			http://opensourceecology.org/wiki/Development_Approach
+2.0	REQUIREMENTS - what is needed			http://opensourceecology.org/wiki/Requirements	http://opensourceecology.org/wiki/Requirements_-_MicroHouse	https://docs.google.com/a/opensourceecology.org/drawings/d/1-VzhZmZiX4sLR3oaqGidn9dpG7P8O0kowjoc5ke_DWw/edit
+3.0	MODULES - breakdown of machine into parts			http://opensourceecology.org/wiki/Modules_Breakdown	http://opensourceecology.org/wiki/Module_Breakdown_-_MicroHouse
+4.0	INTERFACE DESIGN - how the modules fit together			http://opensourceecology.org/wiki/Interface_Design	http://opensourceecology.org/wiki/Interface_Design_-_MicroHouse
+5.0	CONCEPT - first step in actual design work			http://opensourceecology.org/wiki/Concept	http://opensourceecology.org/wiki/Concept_-_MicroHouse
+	PRECEDENTS - architectural examples that inform this project				http://opensourceecology.org/wiki/MicroHouse_Collaboration_2014
+	DESIGN ASSETS
+#	DELIVERABLE			Protocol	Link
+9.0	3D CAD			http://opensourceecology.org/wiki/3D_CAD_Design	http://opensourceecology.org/wiki/MicroHouse_Collaboration_2014#Links_and_Files	did not create new wiki page as instructed in protocol
+10.0	2D CAD			http://opensourceecology.org/wiki/2D_CAD_Design
+31.0	functional diagram			http://opensourceecology.org/wiki/Functional_Concept
+32.0	3D Assembly Animation			http://opensourceecology.org/wiki/3D_Assembly_Animation
+35.0	Conversion of Sketchup Layers into Build Sequence			http://opensourceecology.org/wiki/Sketchup_Layers_to_Build_Sequence
+36.0	Sketchup to Instructional			http://opensourceecology.org/wiki/Sketchup_to_Animation_Protocol
+37.0	conversion of Sketchup to rendered animations			take a sketchup file and convert into Blender for manipulation into an animation
+26.0	DESIGN COLLABORATION			focus is on file conversions, manipulations, etc - from ready files
+#	DELIVERABLE			Protocol	Link
+28.0	3D CAD REVIEW			http://opensourceecology.org/wiki/3D_CAD_Review
+	FACEBOOK POSTS	gather links
+	DESIGN IDEAS SUBMITTED REMOTELY				http://opensourceecology.org/wiki/MicroHouse_Collaboration_2014
+	BUILD SPRINTS	gather links
+52.0	RAPID PROTOTYPING / TEST-DRIVEN DESIGN
+#	DELIVERABLE			Protocol	Link
+53.0	test-driven partial prototype test procedure			design a simple experiment that allows certain features to be designed and built without having to build the complete machine.
+54.0	Model Laser Cutting 2D File			http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+55.0	Model Laser Cutting			http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+56.0	Buildout of Laser-Cut Model			http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+57.0	Model Build Pictures			http://opensourceecology.org/wiki/Model_Build_Pictures
+58.0	Partial Prototype Build and Video			http://opensourceecology.org/wiki/OSE_Rapid_Prototyping
+59.0	Partial Prototype Data Collection
+69.0	Test Procedures and Data Collection			http://opensourceecology.org/wiki/Testing_Protocol
+70.0	Suggestions and Solutions towards Product Release			https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0Aqfjnh3lOWcCdEFhNlk4OTB0bl9NYVJxWlM2YmpQeVE#gid=0
+	CONSTRUCTION ASSETS
+#	DELIVERABLE			Protocol	Link
+11.0	CAM FILES			http://opensourceecology.org/wiki/CAM_Files
+61.0	Workshop Map and Workflow			post a map of all tools, suppllies, and arrangement for workshop - as relevant to the build.
+62.0	Master Review Checklist for Build Preparation			http://opensourceecology.org/wiki/LifeTrac_6_Build_Checklist	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArpE5Y9PpJCXdC1KNG80OWRmdk85TlBQTVA3YWhRbEE&usp=drive_web#gid=1
+64.0	List of Tools, Consumables, Infrastructure, and Supplies needed			http://opensourceecology.org/wiki/Tools-Supplies-Infrastructure_Preparation	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArpE5Y9PpJCXdC1KNG80OWRmdk85TlBQTVA3YWhRbEE&usp=drive_web#gid=1
+	BILL OF MATERIALS FOR TEST DOOR FRAME BUILD				https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0AlCf1fl002zpdHIycDFkWkt4a1FQV3JYazlGajc2QUE&usp=drive_web#gid=0
+13.0	BILL OF MATERIALS FOR BUILD WEEK			http://opensourceecology.org/wiki/How_to_Make_a_BOM	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0AqmZomxPTKkodGZEMXgxZjFBU3ZUdWhCTmFUUjAxREE&usp=drive_web#gid=3
+34.0	VISUAL BILL OF MATERIALS			Take a Bill of Materials and create a google drawing or similar that allows you to create a visual of all parts as clippings from the web. This lends itself to mass online collaboration.
+14.0	CUT LIST			http://opensourceecology.org/wiki/Cut_List	https://docs.google.com/a/opensourceecology.org/file/d/0B6mZomxPTKkoeGVCdlVUZnFiQ19raV9vWGxvQThqVWZacHRn/edit
+15.0	FABRICATION DRAWINGS			http://opensourceecology.org/wiki/Fabrication_Drawings	https://docs.google.com/a/opensourceecology.org/file/d/0B6mZomxPTKkoeGVCdlVUZnFiQ19raV9vWGxvQThqVWZacHRn/edit
+63.0	Fabrication Diagram			http://opensourceecology.org/wiki/Fabrication_Diagram_Protocol
+16.0	EXPLODED PARTS DIAGRAM			http://opensourceecology.org/wiki/Exploded_Part_Diagram	http://opensourceecology.org/wiki/Module_Breakdown_-_MicroHouse#Upper_Wall_Modules
+18.0	BUILD INSTRUCTIONS			http://opensourceecology.org/wiki/Build_Instructions	https://docs.google.com/a/opensourceecology.org/file/d/0B6mZomxPTKkoeGVCdlVUZnFiQ19raV9vWGxvQThqVWZacHRn/edit
+67.0	Prototype Assessment - note - put this into Build Quality Control			http://opensourceecology.org/wiki/Prototype_Assessment	https://docs.google.com/a/opensourceecology.org/document/d/1ViixwxMwXGQpulr6DlymmxLcnc3r1yHr1uhZy-qBQkI/edit
+	PUNCH LIST MADE ON CONCLUSION OF BUILD WEEK				https://docs.google.com/document/d/1HTHBhWYqp12YcZ-4cmRZad_stlBCZQXLoVdl1ftgvu0/edit
+20.0	BUILD TIME DATA			http://opensourceecology.org/wiki/Build_Time_Data	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0AqmZomxPTKkodGZiZ2dsYTEzNWdrZ05DQU5zRkhCdVE&usp=drive_web#gid=0
+	A/V ASSETS
+#	DELIVERABLE			Protocol	Link
+19.0	SHOT LIST			http://opensourceecology.org/wiki/Shot_List
+21.0	BUILD TIME LAPSE			http://opensourceecology.org/wiki/Build_Time_Lapse	http://opensourceecology.org/wiki/MicroHouse_Collaboration_2014#Videos	DESIGN PROBLEM STATEMENT			http://opensourceecology.org/wiki/Development_Approach
+22.0	BUILD PICTURES			http://opensourceecology.org/wiki/Build_Pictures	https://opensourceecology.trovebox.com/photos/album-a/list
+23.0	BUILD VIDEO			http://opensourceecology.org/wiki/Build_Video	http://opensourceecology.org/wiki/MicroHouse_Collaboration_2014#Videos
+24.0	DOZUKI INSTRUCTIONAL PROCEDURE			http://opensourceecology.org/wiki/Dozuki_Instructional	http://opensourceecology.dozuki.com/c/Microhouse_Modules
+45.0	GRAPHICS, ANIMATION, EXPLAINERS
+#	DELIVERABLE			Protocol	Link
+46.0	Machine/Module Infographic		while some protocols describe where the content should live, this one just describes how to create it	http://opensourceecology.org/wiki/Machine_Infographic	http://opensourceecology.org/wiki/Jean-Baptiste_Log#Infographic:_MicroHouse
+47.0	How it Works + Logic			basic physics/mechanisms description of how a machine or module works, and logical steps to the function
+48.0	Design Rationale		I think the design rationale should be on the "Concept - MicroHouse" wiki page	http://opensourceecology.org/wiki/Design_Rationale	http://opensourceecology.org/wiki/Concept_-_MicroHouse
+49.0	Explainer Video Script			http://opensourceecology.org/wiki/Explainer_Video_Script	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArNBTd6xfT7MdHl2OVVlaGs0UUJ1T3Rrb3pjTmZoemc&usp=sheets_web#gid=0	needs
+50.0	Explainer Video			http://opensourceecology.org/wiki/Concept_Video
+51.0	Exploded Part Diagram - Sketchup Animation			http://opensourceecology.org/wiki/Exploded_Part_Diagrams
+	PASSIVE SYSTEMS
+#	DELIVERABLE			Protocol	Link
+	PASSIVE HEATING - quick sketch				http://opensourceecology.org/wiki/Chris_Reinhart_Log_Archive#Window_Frames_Constructed
+	PASSIVE HEATING & VENTILATION - infographic				http://opensourceecology.org/wiki/File:OSE-passive-solar-907-x-624px-v1-7.jpg
+38.0	ELECTRICAL SYSTEMS
+#	DELIVERABLE			Protocol	Link
+40.0	Electrical Layout			Show all receptacles, lights, devices, and wire paths. Indicate which elements are on which circuits	http://opensourceecology.org/wiki/Module_Breakdown_-_MicroHouse#Utility_Module	Need to indicate circuit assignment and remove receptacles that did not get put in
+42.0	Circuit Box			find a link to a youtube video on wiring up a circuit box
+38.0	PLUMBING
+#	DELIVERABLE			Protocol	Link
+	PEX Installation Guide from NIBCO			can download the pdf installation guide at this page under "installation" in the menu for the product.	http://www.nibco.com/PEX/PEX-Fittings/PEX-Push-N-Go-Fittings/PG07-Elbow-Push-N-Go/
+	link on class action lawsuit against ZURN for brass PEX fittings				http://www.plumbingfittingsettlement.com/
+	link to history of PEX and failure information				https://failures.wikispaces.com/PEX+Plumbing+Failures
+	incinerating toilet options investigated early on				https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0AqmZomxPTKkodDY5aFBPQ0ZqSV8xMTN4WE43dnVWV2c&usp=drive_web#gid=0
+	Insert Module-Specific Information Here...
+	ENTERPRISE
+#	DELIVERABLE			Protocol	Link
+	FLYER FOR ATTEMPTED BSU FIELD TRIP WEEK IN FALL '13
+	GRAPHIC SCHEDULE FOR MICROHOUSE WORKSHOP				https://docs.google.com/file/d/0B6mZomxPTKkoandQTm9LcVhhNW8/edit
+	Workshop Model Economic Projections			publish model for workshop	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArNBTd6xfT7MdDkxMGhNbUtrWjNMblVLOGRIT0FQenc&usp=sheets_web#gid=0
+73.0	economic analysis			discuss materials cost, overhead cost, consumables cost, labor costs, and any other costs associated with production
+	project costs			spreadsheet tracking project costs	https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArNBTd6xfT7MdDdmMlNLUE1TRFhJM3duLUZ0UXdfaUE&usp=sheets_web#gid=0
+74.0	collaborative production business model			develop a model of production based on digital age reskilling workshops
+75.0	Development Workflow Infographic			http://opensourceecology.org/wiki/OSE_Workflow_Infographic
+76.0	Kakwa Event Organization			http://opensourceecology.org/wiki/Production_Event_Organization	https://docs.google.com/a/opensourceecology.org/document/d/1kMTmHdac79jh1NEJh-EduNEmAYCFpmE-A0Myjp9crb0/edit
+77.0	Machine / Module Manual			Publish a user-friendy Product Brochure + instructional manual + educational manual that shows the transparency and simplicity of our machines. This needs to be a work of stellar information architecture quality, for which we need to set high standards for this to become definitive work - enabling viral replication.
+	ITEMS DISCARDED FROM DEV BOARD TEMPLATE AND REASONS WHY
+1.0	DASHBOARD - the intro page	DASHBOARD INCORPORATED INTO MAIN DEV BOARD		http://opensourceecology.org/wiki/Machine_Dashboard	http://opensourceecology.org/wiki/Dashboard_-_Microhouse
+12.0	HYDRAULICS DIAGRAMS	NOT RELEVANT		http://opensourceecology.org/wiki/Hydraulics_Diagrams
+41.0	Electronics Layout	NOT RELEVANT		use a layout editor and post file. This file can be sent out for manufacturing.,
+43.0	Software	NOT RELEVANT		upload control software or any other software
+44.0	Firmware	NOT RELEVANT
+27.0	Range of Motion Design	NOT RELEVANT		http://opensourceecology.org/wiki/Range_of_Motion_Design
+29.0	Bolting Pattern	NOT RELEVANT		Show visual representation of bolts and order in which they are put in
+8.0	CALCULATIONS	REPLACE WITH "CALCULATIONS" SECTION ABOVE		http://opensourceecology.org/wiki/Basic_Calculations
+72.0	Operating manual	SAME AS "MACHINE / MODULE MANUAL" ENTRY		publish a guide for how to operate the machine.
+33.0	CAM files - DXF, milling, etc	SAME AS "CAM FILES"		http://opensourceecology.org/wiki/CAM_Files_Protocol
+60.0	BUILD PREPARATIONS	PLACED UNDER "CONSTRUCTION ASSETS"
+66.0	Build Checklist (Includes Safety, and Data Collection Checklists - includes column for issues and desired changes. Since we want to use a distributive enterprise, collaborative production approach - we need to include optimization and social aspects)	SAME AS "BUILD PREPARATION CHECKLIST"		https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArpE5Y9PpJCXdHJvVFZjR2FJd2tCVmNtc09RXzc5Rnc#gid=0
+65.0	BUILD AND BUILD REVIEW	PLACED UNDER "CONSTRUCTION ASSETS"
+68.0	TESTING AND DATA COLLECTION	PLACED UNDER "PROTOTYPING/TEST-DRIVEN DESIGN
+	ITEMS REMOVED THAT NEED ADAPTATION TO BE MOST USEFUL TO ARCHITECTURE
+6.0	INDUSTRY STANDARDS - and history	REPLACED WITH "PRECEDENTS"		http://opensourceecology.org/wiki/Analysis_of_Industry_Standards_Protocol
+7.0	TECH TREE OF CHOICES - specifying development path	NEEDS TO BE ARCHITECTURE SPECIFIC TO BE RELEVANT		http://opensourceecology.org/wiki/Tech_Tree_of_Choices
+39.0	Logic Diagram	REPLACED WITH "ELECTRICAL LAYOUT" WHICH IS TYPICAL TO ARCHITECTURE JARGON		http://opensourceecology.org/wiki/Flowcharts
+30.0	CAE analysis (structural, drag, thermal, power analysis; list of software to use)	MAYBE THIS ONE SHOULD BE PUT BACK		http://opensourceecology.org/wiki/CAE_Analysis
+## sheet: Master Development Process Step
+Master Development Process Steps	Covered?
+Performance Requirement for each machine (repository)	yes
+Uploading draft spec for each machine based on performance requirements (including data)	no
+Produce product roll schedule out based on Strategic goals and objectives	no
+Assign an estimated build completion date	no
+ID Human resources needed	no
+Recruit for HR resources	no
+Source number of camera people with gear at builds (in KC)	no
+Research	no
+ID Materials	no
+Source Materials for R & D	no
+Evaluate RC Product Concept Inputs	no
+Refine Requirement for machine	no
+ID motors and cylinders that will be used in Machine	no
+Approve and document for accountability Baseline Requirements	no
+Outline basic structure (stick drawing)	no
+Create Product Concept	no
+Review Product Concept	no
+Approve Baseline Product Concept	no
+Design Team moved to 3D designing	no
+Create infographic	no
+Upload infographic to Dozuki	no
+Create or establish Dozuki /Development template	no
+Build Product Development Schedule - ID completion date	no
+Integrating Product Plan into a Master schedule (PM)	no
+DPV oriented to materials being used - video created	no
+Divide machine into modules	no
+Divide modules into assemblies or components	no
+Assign modules/components to DPVs	no
+Review of OSE Design Tenets - chance for PL to provide additional design concerns	no
+Design Basic Frame Assembly	no
+Design basic sub assembly / modules	no
+Upload versions of CAD modules to wiki daily/hourly	no
+External Review of design	no
+Approve Baseline of Frame, sub assemblies, modules	no
+Compile all frames into one CAD file	no
+Verify interface functionality	no
+Calculation of basic structure movement	no
+Geometry ROM	no
+Fasteners/bolt pattern	no
+Basic Design	no
+Informal Designer review	no
+Redesign?	no
+QA/Redesign if necessary	no
+Redesign?	no
+Design Hydraulics Schematics	no
+Controls Schematics	no
+Pulley/motor placement	no
+Fasteners/bolt pattern	no
+Geometry ROM	no
+Structural and systems analysis	no
+QA redesign if necessary	no
+Redesign?	no
+Build scaled down prototype	no
+identify issues	no
+design iteration to include issue resolution	no
+Develop test strategy to determine what requirements to test	no
+develop implementation of test plan to identify if/what outside testing resources are needed	no
+Accept design based on success of scale model	no
+BOM	no
+ID support equipment - safety gear	no
+source parts and materials	no
+create DXF/STL file	no
+Order support equipment	no
+work instructions	no
+instructions to DM to identify triggers for script	no
+Material order	no
+Materials delivered to FeF	no
+Materials inventories inspected	no
+develop work flow of build - include assigning people (Flow of work through time, space and people)	no
+Include documentation points - what needs to be documented	no
+include in work flow that each module (central activity hub) has dedicated documentor at build	no
+Every documentor has smart phone with dozuki app	no
+create cut list	no
+document work flow on whiteboard in workshop	no
+safety briefing	no
+cut materials	no
+begin documentation of lessons learned (feeds)	no
+Basic module assembly	no
+assemble basic sub assemblies /modules	no
+assemble basic frame (Ex. Rolling chassis)	no
+Integration of electronics, control systems, etc.	no
+final assembly of machine	no
+Visual conflict inspection	no
+safety inspection	no
+functional test	no
+QA - loops back to appropriate build phase step as needed	no
+approve build	no
+operational tests	no
+field test (failure, actual load capacity, etc.)	no
+prototype assessment	no
+update end user design and work instructions	no
+Decision - Video instructional or not	no
+delivery prep - break edge, OSE Label, Final Photos with build participants	no
+Compile video and photos for DM to deliver to assistant editors	no
+Material to team of remote cards loggers and assistant editors	no
+Organize material into stock footage library	no
+Organize stock footage library for editing and or 3rd party use	no
+3rd party use	no
+Develop scrips	no
+Graphics development	no
+Edit stock video	no
+music library	no
+edit video into a documentary series and or promo films	no
+record voice following video script	no
+email voice record to DM	no
+Compile documentary series and promo films for fans and funders	no
+assign team to documentation tasks	no
+create dozuki instruction manuals (photos, video & graphics)	no
+QA Dozuki Manuals	no
+Publish Dozuki Manuals	no
+Develop How to Instructional Videos	no
+QA How to instructional videos	no
+Publish Dozuki Manuals	no

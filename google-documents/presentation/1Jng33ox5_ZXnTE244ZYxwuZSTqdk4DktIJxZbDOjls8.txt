@@ -1,0 +1,76 @@
+Title: Software - D3D v18.10
+Source: https://docs.google.com/presentation/d/1Jng33ox5_ZXnTE244ZYxwuZSTqdk4DktIJxZbDOjls8
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Manual; https://wiki.opensourceecology.org/wiki/D3D_Ohio_v18.02; https://wiki.opensourceecology.org/wiki/D3D_Universal_Troubleshooting_Guide; https://wiki.opensourceecology.org/wiki/Laser_Cutter_Manual
+
+Marlin is open source 3D Printer firmware first created in 2011 for RepRap. It must be customized for the design of any specific 3D Printer, and Open Source Ecology maintains a version of Marlin specific to the OSE D3D Printer.  Download OSE Marlin - which works out of the box with LCD support.
+
+
+
+
+Arduino Environment is used to upload OSE Marlin to the 3D Printer via a USB cable. Download Arduino Environment v1.6.8. Note that other versions may not work.
+
+
+
+
+
+
+Lulzbot Cura is used to generate printing files for untethered operation or to control the printer via USB for tethered operation. Download Lulzbot Cura. To use the OSE 3D Printer with 8” bed out of the box - download the Lulzbot Cura configuration file for a 0.4 nozzle and Titan Aero Extruder at OSE Lulzbot Cura Settings.
+
+
+I.Introduction
+Software
+You will need to download the 4 pieces of software below to run your 3D printer. This software is configured for the printer with 8” bed. 
+
+I.Introduction
+Uploading Marlin Firmware
+To install Marlin to the 3D printer - you use the Arduino Environment software to upload the software to the Arduino via a USB cable. You need to select the correct board - Mega 2560 - and select the communications port.  See more details at  How to Install Marlin Firmware.
+
+
+
+
+
+
+
+
+
+
+There is only one trick - you will have to install an Arduino Library to the Arduino. This library, called U8glib - allows Marlin to operate the LCD screen. Follow the instructions at Installing U8glib.
+
+
+
+If you want to make changes in Marlin - generally you will only modify Marlin through two files: 
+configuration.h 
+Configure Marlin for your specific 3D Printer design 
+Set probing pattern / probing area 
+Just read it. Has good comments.
+configuration_adv.h
+Advanced configuration specific to your 3D Printer design 
+In our case, the second extruder motor was converted to Y-Right  axis 
+Baby stepping activated to enable real-time first layer adjustment
+You can additionally override certain settings defined by Marlin in the start/end GCODE in Cura.
+See configuration.h file for:
+steps/motor
+Activate lcd screen 
+Set probing pattern
+Sets grid points for varying bed sizes
+Currently using grid that’s 2x2 for 8in bed
+For big bed: change from 200inches to 1000inches
+Bed size: limits where it can travel
+OSE Cura:
+Expert Settings vs. “Quick Print” Settings
+.ini is where you change the temperature, nozzle size, and all printing parameters
+Set bed size in Cura in Machine Settings
+LCD Screen
+Z-offset
+Go to Control-> Motion -> Z Probe offset to change the z offset
+You can modify the Z offset on the fly with Tune -> Z Babystepping 
+Sample motion: you can move x y and z axes
+Prepare, auto-homing, moving axes
+Disable Steppers
+Lets you move motors around
+M85 through he CURA command line does the same thing
+EEPROM
+The memory on the Arduino
+You can save and load settings to EEPROM via the LCD screen
+I.Introduction
+Software Notes

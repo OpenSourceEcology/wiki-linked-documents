@@ -1,0 +1,60 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vT03mxUKsXhMvmibvOzdutmWVXgQxIJyWt97Vlt38Ob9rhj7x0AHRIPsB5fGCbRbChJoV_2bK1VkLcU/pub
+Linked from: https://wiki.opensourceecology.org/wiki/ICHL_Interfaces_and_Design_Rationales
+
+## slide 1
+Integration Edge Cases
+
+1. This is a comprehensive list of design rationale Applies at part, module, assembly, and product levels
+2. Start with Foundation, framing, roof, Quad Modules, door modules, window modules, and
+
+## slide 2
+Interface Design
+
+Resources
+1. Registry of all icons
+2. Clickable wiki gallery of all icons
+3.
+
+About Process for Documenting All Interfaces
+1. Rather than module-based - interfaces are atomic (individual and made between 2 objects): a single module can have multiple atomic interfaces.
+2. Atomic interfaces may involve 3 objects.
+3. We can use AI on modules to scan through obvious connections.
+4. Critical point - make Registry the definitive source for naming and integration.
+a. MJ makes boundaries of each module clear, and provides Integration Edge Cases. Everything else can be derived with AI assist.
+b. AI is good on figuring out fastener schedules/connection hardware and engineering calculations, such as Truss Design
+c. Use SH4 documentation for the parts, admissible fasteners - to derive the complete part library.
+5. 301 icons exist - but some have submodules which are treated as separate modules, so the number of modules is bigger
+6. Parts and modules are a good starting point, with Assemblies and Final Products next
+7. The 9 schemas can be derived from existing SH4 documentation with AI assist
+
+## slide 3
+301 Iconic CAD Housing Library Icons - Movable
+
+## slide 4
+Obvious Module Interface - AI Assist
+
+AI-Assisted Workflow
+
+1. Rather than module-based - interfaces are atomic (individual and made between 2 objects): a single module can have multiple atomic interfaces.
+2. Atomic interfaces may involve 3 objects.
+3. We can use modules to scan through obvious connections.
+4. Use all the icons from Registry of 301 Icons (or Page 2 in this doc)
+5. Create  pages in this doc after page 3 to document interfaces.
+6. Start with 24 key interfaces:
+a. Foundation forms to ground with slab foundation
+b. Stabilized subgrade foundation to ground, and between its components (see Stabilized Subgrade)
+c. Wall modules to each other
+d. Wall modules to sill plate
+e. Wall modules to top plate
+f. Wall modules to drywall
+g. Exterior Sheathing to Wall Modules
+h. Foundation to sill plate
+i. Foundation to skirt - the protecting layer that covers the insulation around the foundation for the Frost Protected Shallow Foundation technique
+j. Exterior Sheathing to Skirt
+k. Top plate to second floor platform  - 2+ story house
+l. Top plate to ceiling  platform - 1 story house
+
+Resources
+1. Registry of 301 icons - all ICHL Icons
+2. Clickable wiki gallery of all icons

@@ -1,0 +1,154 @@
+Title: D3D Product Strategy and Viral Replicability Criteria
+Source: https://docs.google.com/presentation/d/1-kF_PPt1NU2PQZHaQFh712hjdcBuCc3dafmPdRSzNu0
+Linked from: https://wiki.opensourceecology.org/wiki/Critial_Paths_2013-2019; https://wiki.opensourceecology.org/wiki/D3D_Product_Strategy; https://wiki.opensourceecology.org/wiki/Tobben_Log
+
+arriage
+arriage
+carriage
+Top View
+carriage
+Side View
+carriage
+carriage
+X
+X
+Y
+X
+Z
+Z
+Sample Axis. All axes identical: 
+Conceptual Design for Scalability, Enclosure + Stationary Build Platform
+Build Platform
+
+arriage
+arriage
+Top View
+Intensive Scalability
+Extended Length (Supported by Stiff Frame)
+Multiple Drives (on any axis)
+Extensive Scalability
+
+Tractor Build  
+Feb, 2016
+Mar 
+Apr 
+May 
+Jun 
+Jul 
+Kickstarter
+Aug 
+Sep 
+Farm Plan 
+Brick Facility Ribbon Cutting 
+Nut Plantout 
+announce next workshop
+Buildout: Materials Storage + Brick Pressing
+D3D Product Strategy 2016
+Event Prep
+XY axis & Frame
+Z axis
+Host WS3
+May 14
+Host WS4
+Jun 4
+Host WS2
+Apr 16
+Host WS1
+Mar 19
+Scalability
+Ease of build
+Cost 
+Stationary platform
+Enclosure
+Feb 16
+Place proximity sensor and belt orders. ISO testing. Airplane tickets
+Folgertech X-carriage with sensor mount STL
+Fit Folgertech X-carriage with sensor mount onto the Mendel
+Upload auto bed level Folgertech firmware to Mendel
+Test auto bed level on mendel. Test temp dependence
+Feb 17
+Feb 20
+1D
+Feb 22
+1D
+Feb 23
+Test results finished. Conclusions and numbers.
+2.5D
+Feb 25
+Folgertech Prusa CAD File
+2D
+Feb 18
+Test results finished. Conclusions and numbers.
+Include OpenSCAD and 3D CAD in ISO 
+CAD frame & XY Belt Driven gantry
+3D
+Feb 28
+Mar 3
+Build Prusa i3 and Verify the Procedures
+2D
+Mar 6
+1D
+Mar 4
+7 Days
+Gantry assembly & testing
+XY Alignment Strategy, 10-20 sentences
+Mar 5
+1D
+Mar 8
+4D
+Mar 13
+Z axis CAD
+Z axis assembly
+Mar 16
+3D
+Mar 12
+2D
+Mar 14
+1D
+2D
+Thesis Method Chapter
+1D
+Feb 27
+Lead screw axis prototype CAD
+Lead screw axis prototype assembly
+Lead screw axis prototype test
+Lead screw nut prototype production
+Lead screw nut materials research
+Lead screw nut prototype testing
+Travel
+Mar 15
+
+D3D Product Strategy
+Agenda: 1. Height control 
+2. product strategy
+For automatic bed leveling: to change the code: Marlin firmware may have z probe code. It is in configuration.h - https://github.com/therippa/Marlin/blob/Release/Marlin/Configuration.h#L349 - so uncommenting enables the auto leveling. 
+
+Changes required:
+Sensor
+new X carriage for mounting - printed from STL file
+Code changes
+$3
+
+Tractor Build  
+Feb, 2016
+Mar 
+Apr 
+May 
+Jun 
+Jul 
+Kickstarter
+Aug 
+Sep 
+Farm Plan 
+Brick Facility Ribbon Cutting 
+Nut Plantout 
+Buildout: Materials Storage + Brick Pressing
+D3D Critical Path
+March 19
+Scenario 1: 
+Modify the Carriage with belts
+Do Carriage with lead screws
+Price; plastic nut is used; nut gets worn out. Price 2.
+$70 for high quality lead screws for 1 m length x 2
+$70 for a nut - it’s plastic
+Carriage

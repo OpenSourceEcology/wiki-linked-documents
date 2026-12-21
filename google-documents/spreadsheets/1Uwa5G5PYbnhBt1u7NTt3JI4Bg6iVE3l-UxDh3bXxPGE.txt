@@ -1,0 +1,99 @@
+Title: OSE Thermal transfer calculations
+Source: https://docs.google.com/spreadsheets/d/1Uwa5G5PYbnhBt1u7NTt3JI4Bg6iVE3l-UxDh3bXxPGE
+Linked from: https://wiki.opensourceecology.org/wiki/AbeAnd_Logs_2016
+
+## sheet: Basic Thermal Transfer Forumula
+Sheets with Calculations for Thermal Transfer through a variety of materials
+Open Source Ecology
+q = k A dT / s	http://www.engineeringtoolbox.com/conductive-heat-transfer-d_428.html	Note: maintain unit consistency
+Conductivity Coefficent	Area	Thermal delta	Material Thickness	Energy/Time
+0.116	320.0	20.0	0.75	989.8666667
+Geometric Area Calculations
+Area of Circle
+Area of Cylinder
+Area of Rectangle
+Area of Sphere
+Area of Elipse
+Area of Triangle
+Area of Trapezoid
+Area of complex/compound polygons
+Material Conductivity Coefficients
+Material	Conductivity W/M	Conductivity BTU/ft			Material	Conductivity W/M	Conductivity BTU/ft		To convert W/m K to Btu ft / (h ft2 oF) multiply by 0.58				http://www.engineeringtoolbox.com/thermal-conductance-conversion-d_1334.html
+Admiralty Brass	111.0
+Polyethylene Low Density	0.5	Aluminum, pure	204.0
+Polyethylene Medium Density		Aluminum Bronze	76.0
+Polyethylene High Density		Antimony	19.0
+Polypropylene (aprox.)	0.15	Beryllium Copper	66.0
+PTFE	0.25	Bismuth	8.5
+Polycarbonate (aprox.)	0.2	Carbon Steel, max 0.5% C	54.0
+		Carbon Steel, max 1.5% C	36.0
+		Chromium	90.0
+		Cobalt	69.0
+Air			Copper, pure	386.0
+		Copper bronze (75% Cu, 25% Sn)	26.0
+			Copper brass (70% Cu, 30% Zi)	111.0
+			Cupronickel	29.0
+			Gold	315.0
+			Inconel	15.0
+			Incoloy	12.0
+			Iron, nodular pearlitic	31.0
+			Iron, pure	73.0
+			Iron, wrought	59.0
+			Lead	35.0
+			Manganese Bronze	106.0
+			Magnesium	159.0
+			Mercury	8.4
+			Molybdenum	140.0
+			Monel	26.0
+			Nickel	90.0
+			Phosphor bronze (10% Sn, UNS C52400)	50.0
+			Platinum	73.0
+			Potassium	100.0
+			Red Brass	159.0
+			Silicon	84.0
+			Silver, pure	407.0
+			Sodium	134.0
+			Tantalum	54.0
+			Uranium	24.0
+			Vanadium	61.0
+			Wrought Carbon Steel	59.0
+			Yellow Brass	116.0
+			Zinc	116.0
+			Zirconium	23.0
+## sheet: Planar Material Layer Transfer 
+Planar Layer Thermal Transfer in Series
+q = (T1 - Tn) / ((s1 / k1 A) + (s2 / k2 A) + ... + (sn / kn A))	Be aware of unit consistency
+Area (ft^2)
+100.0
+Temperatures (F)	Thickness (s)	coeffecient (k)
+T1	Layer 1
+T2	Layer 2
+T3	Layer 3
+T4	Layer 4
+T5	Layer 5
+T6	Layer 6
+T7	Layer 7
+T8	Layer 8
+T9	Layer 9
+T10	Layer 10
+T11	Layer 11
+T12	Layer 12
+T13	Layer 13
+T14	Layer 14
+T15	Layer 15
+T16	Layer 16
+T17	Layer 17
+T18	Layer 18
+T19	Layer 19
+T20	Layer 20
+T21	Layer 21
+T22	Layer 22
+T23	Layer 23
+T24	Layer 24
+T25	Layer 25
+T26	Layer 26
+T27	Layer 27
+T28	Layer 28
+T29	Layer 29
+T30	Layer 30
+## sheet: Thermal Mass versus Insulation

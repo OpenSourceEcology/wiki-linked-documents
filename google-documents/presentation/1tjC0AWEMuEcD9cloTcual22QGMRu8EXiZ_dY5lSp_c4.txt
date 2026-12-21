@@ -1,0 +1,301 @@
+Title: IT Strategic Project Plan and Presentation
+Source: https://docs.google.com/presentation/d/1tjC0AWEMuEcD9cloTcual22QGMRu8EXiZ_dY5lSp_c4
+Linked from: https://wiki.opensourceecology.org/wiki/Jonathan_Kocurek_Log
+
+Jonathan Kocurek
+January 16, 2017
+IT Strategic Project Plan and Presentation 
+ 
+Hello everyone. My name is Jonathan Kocurek. Thank for this opportunity to share this presentation about Open Source Ecology’s IT strategic plans for its infrastructure and future projects.
+
+Open Source Ecology
+Jitsi Project 
+OSE Server (Data Communications)
+Collaborative Literacy
+
+
+Mobile App - Crowding funding
+Data Security
+Project Management
+Roadmap
+As you can see, here is the roadmap for this presentation, and we will discuss the organization, the Jitsi project, the server requirements, costs, collaborative culture, a crowdfunding opportunity to raise funds, data security, and view the project rollout using Gantt Chart.
+
+
+Open Source Ecology’s (2016) mission, as a non-profit organization, is to “create an open source economy”, and furthermore a “libre economy is an efficient economy which increases innovation by open collaboration” (para. 1)
+Open Source
+Methodology
+Culture
+Ecology
+Economics
+
+Open Source Ecology 
+Let’s begin what is Open Source Ecology or OSE?  To answer this question let me tell of a place called Maysville. Maysville, Missouri, is a small town of fewer than 13,000 people, but in this small town Dr. Marcin Jakubowski, farmer-scientist is reaching the world from a rural farm outside of the city using the Internet to collaborate with people from around the world.  Before his debut with TED, a popular public speaking platform on Technology, Education, and Design, Marcin began his journey on the shoulders of giants like Buckminster Fuller, who was an inventor and visionary set out to solve global issues in architecture, engineering, artistry, design, and science. 
+Marcin Jakubowski, Ph.D. and Catarina Mota, Ph.D., who is also a TED fellow, are married and live on site at Factor eFarm. They are developing an open hardware platform and framework allowing for contributors to crowdsource research and development of industrial machines by publishing documentation online using MediaWiki, a platform that Wikipedia uses for collaboration.
+
+Open Source is a method for developing anything that you can share in the public domain, and others can use as long as they attribute the previous work, and place their contributions back into the public domain.
+The culture of open source is a collaborative culture as opposed to a competitive culture built on the premise of profit.  As you study the works of Jeremy Rifkin and others like Robert David Steele, you will find more about how the economy of the world today works, and the consensus concludes that much of our economies are unethical at its core, and to change it is going to require collaboration.  Jeremy Rifkin is an economist and Robert David Steele is a former intelligence officer, (CIA), who believes that open sourcing intelligence is the key to preventing the abuses of power. 
+And I quote.
+“Open source intelligence is the application of the craft of intelligence, legally and ethically, to create smart cities, smart nations, smart companies and smart citizens. It’s about not being a sheep.”
+Jeremy Rifkin talks about the importance of a hybrid economy that is coming much like we see companies like: Uber, Couchsurfing, and AirBnb to name a few. We don’t have time to delve into all the details but I’m sharing this information of the importance of not only the work we do, but the message that OSE sends as an organization as a thought leaders to shape economic thought will shape the future.
+
+
+
+Open Source
+Scalable
+Cultural alignment
+Social Capital
+Privacy
+Multiplatform Protocols
+
+
+Freeware
+Not scalable
+Cultural dissonance
+Proprietary
+Non-Secure
+Limited Protocols
+
+Project Rationale 
+Currently, OSE is using Google Hangouts, a group chatting and video conferencing application that is limited to 10 to 25 participants. It is a freeware product for collaboration, however Hangouts is not an open source platform (Griffith, 2013).  OSE’s values and mission focuses on supporting open source computer supported working platforms (CSCW), therefore, moving from Google Hangouts to the alternative “Jitsi” is recommended as an open source scalable CSCW platform.  According to Jitsi (2016), Jitsi is “an audio/video Internet phone and instant messenger written in Java. It supports some of the most popular instant messaging and telephony protocols such as SIP, Jabber/XMPP (and hence Facebook and Google Talk), AIM, ICQ, MSN, Yahoo! Messenger” (para. 1).
+
+Scalability is crucial for larger webinars and break out sessions.
+Cultural alignment of OSE’s message is vital as the battle for technology begins with cultural shifts in thinking.
+Social capital is OSE’s strength when it comes to crowdfunding research and development of technologies.
+Jitsi is a secure by default platform
+Jitsi uses a variety of communication protocols. It uses video bridging to enable more users to participate more efficiently.
+
+Also: Google Hangouts has served as a good product for collaboration, but in many regards does not meet OSE’s requirements.
+
+ 2017 Project Costs
+2017
+Task Costs
+Qty
+1st
+2nd
+3rd
+4th
+Total
+Server Hosting
+$41.47
+12.0
+$124.41
+$124.41
+$124.41
+$124.41
+$497.64
+Installation
+$200.00
+1.00
+$200.00
+Testing
+$75.00
+1.00
+$75.00
+Implementation
+$75.00
+1.00
+$75.00
+Jitsi Updates
+$75.00
+1.00
+$75.00
+Backups
+$9.99
+12.0
+$29.97
+$29.97
+$29.97
+$29.97
+$119.88
+Costs per Quarter
+$154.38
+$154.38
+$154.38
+$154.38
+$1,042.52
+According to Laudon and Laudon (2015), the systems development lifecycle or SDLC is an older method for developing informations system, but still useful. The process represents a waterfall style approach which begins with a “systems analysis, system design, and implementation work.” (Laudon & Laudon, 2015). The systems analysis and systems design of the project plan is to host Jitsi at OSE’s server from Hetzner hosting company (2016) for $41.47 a month, and the server hardware specifications are a “high-performance Intel® Core i7-6700 Quad-Core processor of the well-known Skylake architecture and 64 GB DDR4 RAM, this model is equipped with two 250 GB 6Gb/s SSD hard drives” (Hetzner, 2016). The implementation work for OSE’s server administration costs are $200 for installation, $75 for implementation, $75 for testing, $75 for updates, and $9.99 a month for backups for a total of $1,042.52 for 2017.  I have included the initial startup and maintenance costs for 2017 are $1,042.52 and in the next slide you can see 2018 and beyond costs.
+
+
+ 2017 Project Costs
+2018
+Task Costs
+Qty
+1st
+2nd
+3rd
+4th
+Total
+Server Hosting
+$41.47
+12.0 
+$124.41
+$124.41
+$124.41
+$124.41
+$497.64
+Installation
+$200.00
+0.00
+$0.00
+Testing
+$75.00
+0.00
+$0.00
+Implementation
+$75.00
+0.00
+$0.00
+Jitsi Updates
+$75.00
+1.00
+$75.00
+Backups
+$9.99
+12.0
+$29.97
+$29.97
+$29.97
+$29.97
+$119.88
+Costs per Quarter
+$154.38
+$154.38
+$154.38
+$154.38
+$692.52
+As you can see 2018 and beyond is estimated to be approximately, $692.52.
+
+
+Executive Support Tools			    ERP
+Tools to managing
+Organization
+People
+Tools
+
+Business Functions
+Accounting
+Manufacturing
+Sales
+Human Resources
+Open Source Ecology's (OSE) organizational structure, and culture is the fundamentally open source, which consists of volunteers from all over the world who collaborate online.  Open Source Ecology (CC BY-SA 4.0) states that OSE hosts workshops as a part of a business framework, also known as a Distributive Enterprise, "a transparent enterprise that maintains the open replication of such an enterprise - independently by others or with incubation assistance - at the core of its operational strategy."    
+A distributive business is a new approach as most companies do not share openly, but rather keep secret or private intellectual property and practices.  OSE publishes work under the creative commons licenses, which according to work together "Creative Commons - Attribution-ShareAlike 4.0 International Cc-By-Sa 4.0" (CC-BY-SA 4.0). The license allows "people to copy, and redistribute the material in any medium or format" and "remix, transform, and build upon for any purpose, even commercially" (CC-BY-SA 4.0). 
+In addition, the integration of data communication upgrades, server modifications, maintenance is required to support Jitsi but also other open source software platforms on OSE’s server. For example, Odoo, Odoo is an open source Enterprise Resource Planning (ERP) platform which is available in a free community version or a pay per module enterprise cloud application. 
+OSE’s change management strategy concentrates on teaching and educating participants collaborative literacy, a term describing a person’s “ability to be and work with others effectively.” (Fasterthan20.com, 2017).  
+Furthermore, training contributors to improve collaborative skills using computer supported collaborative work (CSCW) platforms can increase efficiency in organizations like OSE (Medina-Dominguez, Sanchez-Segura, Moreno,  & Santin, 2015).  
+Last, the executive support tools required for managing OSE will help when processing new participants who join for a webinar, collaborative development session or design sprint, and onboarding volunteers.
+
+
+Crowdfunding							    Mobility
+OSE True Fans
+OSE Workshops
+
+In conjunction with the project, e commerce and collaborative opportunities exist to expand and increase OSE’s influence and revenue.
+
+Meyskens and Bird (2015) state that “crowdfunding facilitates the financing process by providing a platform that enables individuals passionate about an idea or cause to easily invest small amounts of capital and to share the idea with others.” (p.1) OSE’s primary source of income is through donations, second, crowdfunding, and third, revenue from workshops and sales of equipment.  Hosting Jitsi on OSE’s server can provide an opportunity to increase OSE’s social capital and therefore, provide more funding for the organization.Creating an OSE app that sponsors or advertises open hardware projects for development via a crowdfunding mechanism can also be available within the mobile app. Participants who join or sign up during a video conference or virtual meeting can download the app, donate or sign up for other crowdfunding opportunities.     O'Brien (2015) says that B2B eCommerce is growing four times faster than B2C eCommerce and that manufacturers can identify commercial waste, use resources better, and attract new generation customers with modern technology.  Sourcing is major function in manufacturing and sharing supply chains for open hardware developers is crucial for feasibility of product development. For example, building a 3D printer can be built at lower cost if local sourcing of materials is available. Integrating a directory for the sourcing of materials in the mobile app could increase OSE’s reputation and provide supporters and developers a means to collaborate and sharing sourcing of materials. Bedard (2014) expresses that consistency, creating trust, and value are three things businesses can do to attract customers online. In addition, applying collaboration techniques using mobile technology is a way to remain consistent, capture value through documentation, and increase social capital as an organization.  
+
+Data Security
+Internal Threats
+Unvetted or screened volunteers
+Lack of addressing vulnerabilities
+Theft
+Vandalism
+Lack of training
+Fraud
+External Threats
+Viruses
+Worms
+Malware
+DDOS
+Hackers
+Phishing 
+
+Security Risk Management
+Security Software Suite
+Anti-virus
+Anti-malware & anti-trojan
+SSL Certificates
+Data Encryption by default	
+Outsourcing Scalable Solutions
+Carbon Black
+OSSEC
+
+
+
+ A lack of security and data protection can have negative impacts on stakeholders, such as customers or partners, whose relationship depends on social trust and ethical practices of an organization (Hartono, Holsapple, Kim, & Simpson (2014). 
+
+OSE’s internal threats can include any volunteer who works for the organization for example, a systems administrator.  Laudon and Laudon (2015) state that vulnerabilities are “the potential for unauthorized access, abuse, or fraud is not limited to a single location but can occur at any access point in the network” (p. 262).  Sykes (2014) writes, “It will take a combination of things—technical defenses, intrusion detection /prevention systems, processes and more—to provide meaningful protection.” (p. 1). 
+	External threats can include hackers and cyber criminals who access unauthorized data information for malicious purposes or abuse. For example, when people donate or financially contribute to OSE, monetary information is provided to make a transaction. If a lack of security controls are not implemented cyber criminals can steal contributors information and commit financial fraud. Purchasing or using SSL Secure Socket Layer certificates is recommended for financial and electronic commerce transactions. 
+	A Host intrusion detection solution by OSSEC (2017) is recommended, and until further research is done on open source endpoint security it is recommended we look at outsourcing security controls for scalable applications.
+	Outsourcing security controls to Carbon Black (2017) may be necessary as networks scale and grow larger than the organization’s ability to manage. However, OSE’s server threats include software viruses, worms, malware, and availability issues. Installing antivirus and security software on the OSE is not only recommended but is required to keep the integrity and confidentiality of clients. Encrypting sensitive data that is not meant to be available to unauthorized user is recommended with industry password protection. 
+
+
+
+
+
+Here is a Gantt type chart illustrating the project schedule. There updates, and changes to be made as the board or directors will have to approve of dates and times for changes and deployment based on performance of execution of the project.
+
+Join the Team & Project
+Volunteers
+Server Admin Team
+Data Security Team
+Jitsi Developers
+Mobile App Developers
+Paid Volunteers
+Crowdsourcing 
+Fundraising
+Workshops
+
+Requirements
+10 hrs Monthly
+On demand 2-10hrs weekly
+Quarterly 20-40hrs
+100hrs yearly-Combined hours
+Volunteer Form
+http://opensourceecology.org/wiki/OSE_Developer_Initial_Application
+Open Source Ecology or OSE supports open source collaboration platforms and the organization is moving from Google Hangouts to Jitsi as an open source computer supported collaborative work platform or CSCW (Medina-Dominguez, Sanchez-Segura, Moreno, & Santin, 2015).With unified communications and IP technology, OSE is using a client/server methodology to host video conferences and also video bridging to connect with open source the hardware development community. The Hetzner (2016) hosting company charges very low fees for 1Gbps bandwidth dedicated root server and the hardware requirements meet Jitsi specifications. The Jitsi Project and Budget Proposal is included in a spreadsheet form and available for review.Open Source Ecology or OSE supports open source collaboration platforms and the organization is moving from Google Hangouts to Jitsi as an open source computer supported collaborative work platform or CSCW (Medina-Dominguez, Sanchez-Segura, Moreno, & Santin, 2015). OSE is an organization that promotes the open hardware movement of entrepreneurs and innovators through collaborative technologies. Creating an OSE mobile app would fulfill and enhance operational excellence, build trust with other contributors, crowdsource decision making, and increase social capital. As mobile technology is becoming ubiquitous, businesses and organizations are finding the importance of implementing more ways to achieve a seamless integration of communication (Pike,2014).	Data security is important for organizations to explore and discuss as risks and threats are present when using Internet and cloud server technologies to host websites, video conference calls, send e-mail, accept charitable donations, and financial transactions. Security policies, data protection technologies, and unified threat management systems and solutions like Carbon Black (2017) can help to mitigate risks by identifying potential threats and vulnerabilities within IT systems.
+
+We are looking for volunteers to join our team as the workload becomes harder when it resides only the shoulder one or two people.  We believe that the open source economy is a collaborative economy whose focus is on social and intellectual capital resulting in trillion dollar industry which is already changing our world of business.  Automation, robots, and artificial intelligence are replacing jobs, and the need to move towards a higher business model of existence is transpiring. Grow with us and join the movement of technological and social entrepreneurs who want an economy that is resilient and robust against all forms of externalities.  Worried about your food. We offer workshops to learn how to grow your own food. Need to go shopping in the future, imagine just going to your garage and 3D printing a chair, bowl, or even a fork to eat your meal. The possibilities are endless when industrial productivity can be achieved on a smaller scale.  This presentation is available online or take a picture of the following link and fill out the form.
+The open source method for developing software is a self-sustaining model that is also changing the way people develop hardware (Perens, 2005). Both open hardware and open software development are created from a culture of open source principles and values that also drive Open Source Ecology’s (OSE)  mission and philosophy.  Open Source everything!
+
+Thank you for your time and I look forward to working with you!
+
+
+References
+
+Bedard, D., (2014). Three ways to enchant your customers with e-commerce. EContent, 37(4), 17. 
+Carbon Black (2017). Retrieved from https://www.carbonblack.com
+Creative Commons - AttributionShareAlike 4.0 International CC-BY-SA 4.0. (CC-BY-SA 4.0). Retrieved from https://creativecommons.org/licenses/by-sa/4.0/
+Fasterthan20.com (2017). Retrieved from http://fasterthan20.com
+Flanagan, W. A., (2012). VoIP and unified communications: Internet telephony and the future voice network (1st ed.). Hoboken: Wiley.
+Griffith, E. (2013). Top free software picks: Video conferencing. PCmag.Com, Retrieved from
+http://search.proquest.com/docview/1527011192?accountid=35812
+	
+
+
+
+References
+Hartono, E., Holsapple, C. W., Kim, K., & Simpson, J. T. (2014). Measuring perceived security in B2C electronic commerce website usage: A respecification and validation. Decision Support Systems, 62, 11-21. doi:10.1016/j.dss.2014.02.006
+Hetzner. (2016). Hetzner. Retrieved from http://www.hetzner.de
+Jitsi. (2016). About Jitsi. Retrieved from http://jitsi.org/Main/About
+Laudon, K. C., Laudon, J.P. (2015). Essentials of MIS (11th ed.). Upper Saddle River, NJ: Pearson Education, Inc.
+Medina-Dominguez, F., Sanchez-Segura, M., Moreno, A., & Santin, D. (2015). Collaborative tools: computer science students' skills versus software industry needs. Journal Of Software: Evolution & Process, 27(3), 221-235.
+Meyskens, M., & Bird, L. (2015). Crowdfunding and value creation. Entrepreneurship Research Journal, 5(2), 155-166. doi:http://dx.doi.org/10.1515/erj-2015-0007
+	
+
+
+
+References
+O'Brien, I., (2015). 3 reasons e-commerce should be on every manufacturer's agenda. Manufacturing Business Technology, n/a. PQC PQE 
+Open Source Ecology. (2016). About Open Source Ecology. Retrieved from http://opensourceecology.org/about
+OSSEC. (2017). Retrieved from http://ossec.github.io/
+Perens, B. (2005). The emerging economic paradigm of Open Source. First Monday, 0. doi:10.5210/fm.v0i0.147 Enabling Technology vs. Business Differentiation
+Pike, G. H., (2014). Social media in the workplace. Information Today, 31(9), 1, 25.
+STOP THE GOVERNMENT SPYING ON YOU. (2013, Jun). Computer Act!Ve, 48-55. Retrieved from http://search.proquest.com/docview/1551446269?accountid=35812
+
+	
+
+
+
+References
+Susa, D., Pozgaj, Z., & Vuksic, V. B. (2014). Unified communications. An Enterprise Odyssey. International Conference Proceedings, 756.
+Sykes, D. N., Jr. (2014). Prevention of internal cyber-security threats (Order No. 3646799). Available from ProQuest Dissertations & Theses Global. (1640742798). Retrieved from http://search.proquest.com/docview/1640742798?accountid=35812

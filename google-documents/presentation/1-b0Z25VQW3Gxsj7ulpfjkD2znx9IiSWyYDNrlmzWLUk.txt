@@ -1,0 +1,474 @@
+Title: Seed Home 2 Fabrication Diagram
+Source: https://docs.google.com/presentation/d/1-b0Z25VQW3Gxsj7ulpfjkD2znx9IiSWyYDNrlmzWLUk
+Linked from: https://wiki.opensourceecology.org/wiki/Build_Sequence_and_House_Modules; https://wiki.opensourceecology.org/wiki/Generic_Build_Sequence; https://wiki.opensourceecology.org/wiki/Seed_Home_2_Production; https://wiki.opensourceecology.org/wiki/Seed_Home_v2_Build_Instructions
+
+TOC
+Hello
+
+Top Plate Detail
+Wall Build Notes
+Cabinets
+Build Overview
+Fabrication Diagram
+Electrical
+
+Inner Walls Build Strategy
+
+ 
+
+9’
+8’
+3’
+10’
+7’2”
+9’
+8’
+12’
+10’
+3’
+4’
+3’
+3’4”
+3’
+Inner Walls Build Rules. 
+Panel seams overlap. They overlap in one direction.
+Panels cannot be enclosed in plywood unless provisions have been made for seam joining 
+If wall length is <4’, there is no overlap and lap is cut off. Trim is used for finishing.
+
+
+ 
+
+One direction overlap
+
+ 
+
+
+Outstanding Items
+
+ 
+
+Carport -
+Stairs
+Self-leveling concrete finish
+Interior trim detail
+Porch
+Roof band detail - maybe 
+Blocking by bathroom and by stairs
+2nd story flooring
+Canopy
+Trellis Band upper roof detail
+PV/Bats/Electrical/Disconnect
+PV mounting
+Pervious pavement
+Wardrobe
+Outlets/Lights
+Landscaping
+
+Electrical Automation
+Hello
+
+Use a transfer switch - in auto mode we switch away from stored power when voltage on batteries  gets sufficiently low. 
+There are issues turning on many relays on at the same time with arduino - need to look at power draw carefully. Probably just use a driver relay to drive multiple relays with one output.
+
+Driving Multiple Relays at Once
+
+
+Use one relay to provide 10A of 5v power 
+20Ahr brick has 4A of 5V
+May need a 10A power supply at 5V
+
+Control 80A for $10
+
+
+
+Top Plate Detail
+Wall module
+Top plate
+insulation
+Wall module
+Sill Plate
+Wall module
+Top Plate - pain point of closing up all the spaces between rafters.Only solution is to include the backstops on the joists:
+Rim joist
+
+Inner wall to Ceiling Detail:
+First Floor 
+Wall module
+Sill Plate
+Top Plate + Sill Plate Means that first floor is  3” taller than the wall module. 
+After self-leveling concrete - it is 2” taller or so. So we probably add a 2x spacer under the wall modules of the first floor. Spacer is ramset into floor or just sits on the floor
+Top Plate
+Self-leveling concrete
+2x Spacer
+Wall module
+Top Plate
+Trim
+1x Spacer
+Wall
+Module
+Wall
+Module
+
+Big Picture Foundation + Wall Build Notes
+Sill plate marks location - inner part of exterior wall framing is even with inner edge of sill plate.
+This means that the interior wall sheathing makes the inside of the house 
+The foundation is 32x16 feet - this distance being to the outside of the insulation. That means the actual concrete is 4”  shorter in overall length and width
+ The walls reach to the outside of the insulation. The sill plate is 3.5”, while the walls are 5.5” framing - so that 2” insulation provides the correct width as to be even with the wall framing.
+Outer wall framing is thus 32x16 feet
+⅝” Sheathing on outside walls makes the structure 32’ 1-¼”x16’1-¼” total dimensions.
+
+Cabinets
+
+
+To design cabinets, examine basic kitchen floor plan,  what utilities you are including, and what cabinets and butcherblocks fit to make it all happen.
+Continue in House Design Guide
+
+Rosebud Build Sequence
+1
+2
+Fire Protection
+Prewire
+Preplumb
+Blocking
+Joists + Subfloor
+Battens, Ext Trim, 2nd Floor Blocking, Decorative Band
+Foundation Insulation
+Polished Concrete
+Stairs?
+
+Seed Home 2 Fabrication Diagram
+Going horizontally, tasks can be parallel
+
+foundation stakes + supports cutting
+Site grading
+Rough Plumbing
+Make PV Panels Rack
+In-Foundation Plumbing Panel
+Staining Panels
+Painting Interior Panels
+Staining Floor Joists
+Stain
+Subfloor
+Cut Edge off Exterior Panels
+Wire PV Panels
+Cut runners for PV Panel
+Prepare mounting hardware for PV
+Foundation Pour
+Painting / Staining Panels
+Cut 18” Foundation Insulation strips
+Cut 12” cement board
+Paint Cement Board
+Cut Wall Lumber
+Cut Wall Sill Gasket
+Attach Sill Plate
+Preparing Floor Joists
+Cut House Wrap
+Cut Pan Material
+Cut Insulation
+Cut Exterior Trim
+Cut Interior Trim
+Cut Interior Panel
+Cut Exterior Panel
+Making Panels
+Trench Water + Sewer Line
+Trench Electric
+Cut Power Panel
+Cut HVAC Panel
+Cut Vent Panel
+Cut Stove Fan Panel
+Cut Stove Fan Panel
+Make AC Panel
+Making Interior Panels
+Make Bathroom Panel 1
+Make Bathroom Panel 2
+Install Walls
+Self-Leveling Concrete
+Install Top Plate
+Install Top Walls
+Subfloor+Floor 2
+Install Top Plate 2
+Install Ceiling
+Install Roof
+Install PV
+Start with Last panel to be installed
+Install Sill Plate, Gasket, Flashing
+Seam Tape Detailing
+Battens
+Decorative Trellis
+Porch + 
+Awning
+Landscaping
+Garage
+Power Wall
+Pervious Driveway
+Make Power Meter Panel
+Second Story Floor Finish
+Interior Walls
+Bathroom Install
+Kitchen Install
+Utility Channel
+Laundry Install
+AC Exterior Unit Install
+Scaffolding
+Hoisting EPDM
+Wire Up Split Air
+Outstanding:
+
+PV + Power Wall
+Test speed of winch. 
+
+Hang Split Air
+Stain Joists
+Cut Joists
+Cut Blocking
+Cut Blocking Stops 
+Mark + Screw Joist Spacers - Ext + Int
+Stain Blocking
+Cut Interior Trim
+Stain Interior Trim
+Attach Blocking Stops to Joists
+Squeak Proof Floor
+Squeak Proof Stairs
+Quiet Doors
+Joists - Platform
+
+Factor e Farm : Rosebud
+EXPANSION DOOR
+FRONT DOUBLE DOOR
+146.5” 
+58” 
+NO SILL PLATE 
+NO ANCHORS
+72” 
+GARAGE  DOOR
+39” 
+Sill Plate Cheatsheet source
+Attach sill gasket to sill plate
+Place entire sill plate on
+Cut out doors and use cutout as ledge after removing insulation
+Leave sill in place on W expansion
+Use ramset gun
+142” 
+48” 
+96” 
+Cut but just leave in place
+39” 
+Start Here
+
+50.5” 
+NO SILL PLATE 
+NO ANCHORS
+w
+Note: verify after full CAD with panels.
+Note: measurements are of sill plate cuts, so they are from inside of insulation 
+Blue for extra ramset.
+Cut and use as ledge
+Short side has a 16’ sill plate, long side will have pieces shorter than 16’. Long side panels go all the way to the edge.
+Start Here
+How important is this overlap detail?
+
+
+½” = 1’
+Factor e Farm : Rosebud
+REVISED: Seed: Sill Plate + Anchors
+EXPANSION DOOR
+FRONT DOUBLE DOOR
+148.5” 
+60” 
+NO SILL PLATE 
+NO ANCHORS
+72” 
+12” 
+84” 
+114” 
+142” 
+228” 
+300”
+372” 
+12” 
+84’ 
+156” 
+198” 
+198” 
+246” 
+186” 
+372” 
+330” 
+6” 
+72” 
+144” 
+6” 
+48” 
+144” 
+(cut to 60”)
+10 ft 2x4
+(cut to 54.5”)
+96” 
+16 ft 2x4
+(cut to 188”)
+16 ft 2x4
+(cut to 191”)
+16 ft 2x4
+(cut to 143”)
+39” 
+186” 
+186” 
+16 ft 2x4
+(cut to 186.5”)
+EXPANSION DOOR
+186” 
+72” 
+39” 
+Door at center of second panel
+Insulation 48”+4.5”
+Measurements are made to outside of insulation (192”x384”=16’x32’)
+143” 
+Note: needs revision for correct final placement of anchors
+Make 12” from corner in the future version
+What is happening there for little sill stub?
+
+Sill Plate Procedure
+detail
+
+Verify the foundation is correct.
+We expect final walls to be slightly larger than 16x32 because of the sill gasket between panels, so we expect adjustment penel to be less than 4’ 
+If foundation turns out to be too large (up to 1”), we have no choice but to make the 4 adjustment panels larger accordingly, and build up the 2nd story floor to be slightly larger. Small overage is easy to correct, such as 2nd floor walls overhanging ½” or a ½” plywood shim can be added. 
+If foundation  is too small, we can flare walls out to within construction tolerances
+For tolerancing of foundation - ⅛” tolerance is excellent, ¼” is good,  ½” tolerance is ok. Up to 1” over the height of an 8’ section is acceptable, but is not good. Sheething and brace walls allow this to be ok.  Tolerance here is out-of-straight/plumb in either direction - so +/- the value. Above 1”, the structure must be modified. Within 1”, we make adjustments.
+Take measurement.  If  error is less  than +/- 1/2”, proceed, otherwise correct.
+Glue down sill gasket to the slab with construction adhesive
+Lay all of the sill plate, using successive overlap
+Successive overlap allows all of sill plate to be attached at one time, and cut to size where by eye where the foundation ends - but inside the insulation
+Trim the excess of the sill plate
+Cut out notches in insulation.
+Cut out 3 doorways - front double, side, and back door, leaving the back sill plate in place on small tabs so it can be knocked out later.
+Ramset the ledge for the front and side door.
+detail
+
+Does back door get a cutout now?
+Is back exterior plywood screwed down for reuse?
+Or just leave it?
+
+Gasket Detail
+detail
+
+
+1st Story Walls Procedure
+To lay walls:
+measure that corners are within 1” of each length and cross is within ½” and foundation height is within ½” of 35’9.3”
+Record this data for quality control reference through quality control app, which is gamified as all data appears online on a map for different house builds
+Back office manages data collection - that is their main purpose: improvement.
+Set corner Levels are at 5’ high in ¼” tripod mount.
+Measure diagonals at top to verify +/- ½” which can be made up completely with second story floor.
+Mount panels
+Adjust at adjustment panels in red. Allows for about a 30 minute build of 1st floor with 2 teams at each corner, or 16 people in parallel.
+Critical that corner panels are built first.
+16’
+16’
+32’
+32’
+Breaker Box
+Panels in Red are Adjustment Panels
+
+Special Panels: 1st Floor
+Power meter/ Breaker Box
+PV System
+Door
+Narrow Panel
+Split Air Unit
+[2] Adjustment
+Preframed Double Door
+Narrow Panel
+Vent3 Stack (second floor)
+Cooktop Vent
+[2] Windows 
+Front Door
+Outlet/motion light
+16’
+32’
+Breaker Box + Power Meter 
+Stove Vent + Adjustment
+Power Outlet + Motion-Sensor Light
+Note: long wall panels go all the way to the edge - they are load bearing.
+Pre-framed Door Panels
+Window
+ Panels
+PV System + Adjustment
+Narrow
+Panel
+Door Panel
+Dryer/Bath Vent + Notch for Vent Stack
+Front Door
+Heat PumpNarrow Panel
+Adjustment
+Adjustment
+Panel
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+6
+12
+13
+
+Special Panels: 2nd Floor
+[4] Adjustment Panel
+[4] Window Panels
+Door Panel
+[4] Narrow Panels
+Vent Stack Panel
+Pre-framed Double Door
+
+16’
+32’
+Pre-framed Door Panels
+Window
+ Panels
+Door Panel
+Vent Stack
+Narrow Panel
+3
+1
+6
+4
+5
+2
+
+Special Panels Design Guide
+
+Adjustable Panel - it is the last panel that is put in on a wall. Since it’s possible to start only at corners - this panel MUST be in the middle of a wall. If the midwall panels are not plain wall panels - choose the simpler one that can be made into an adjustable panel.
+Divide up functions between panels to keep each panel as simple as possible. Assume that we need as simple a procedure for each panel as possible. For example,  try not to put any other features on window or door panels - they are already sufficiently complex.  
+Run wiring inside panels to accommodate electrical outlets and fixtures. This way, electrical does not have to be done afterwards - it’s already in the walls. Only wires have to be run, with wire nut connections inside electrical boxes. Try to keep electrical fixtures out of complex panels to keep each panel as simple as possible.
+Max complexity is allowed in the 2 kitchen/bathroom panels. These may have plumbing, electrical, and other appliances installed. If we can build the 2 kitchen/bathroom panels - we can build the world!
+
+Bathroom
+Reconcile -
+Tech design at workbook should match the CAD.
+108”
+
+Bathroom
+Cabinet
+Download product specs
+Buy
+3D print - after the Filament Making Infrastructure is built.
+Note that standard cabinets are 24” deep
+Note that Butcher Block is 25” to provide 1” of overhang.
+
+PV
+
+Components
+Panels
+PV BOM overall
+Number of PV panels that fit on roof
+
+Charge Controllers
+
+Which one is legit?
+30A cheapo, not MPPT

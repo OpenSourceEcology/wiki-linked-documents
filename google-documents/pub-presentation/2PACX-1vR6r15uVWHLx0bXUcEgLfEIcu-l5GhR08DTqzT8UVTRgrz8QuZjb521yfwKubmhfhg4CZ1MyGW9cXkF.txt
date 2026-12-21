@@ -1,0 +1,199 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vR6r15uVWHLx0bXUcEgLfEIcu-l5GhR08DTqzT8UVTRgrz8QuZjb521yfwKubmhfhg4CZ1MyGW9cXkF/pub
+Linked from: https://wiki.opensourceecology.org/wiki/OSE_Design_Manual_-_Universal_Machine_Controller
+
+## slide 1
+Editors:
+Marcin Jakubowski
+
+
+Graphic Design:
+Jean-Baptiste Vervaeck
+
+Version:
+Date:
+
+Universal Machine Controller
+v19.05
+First Edition
+
+Open Source Ecology Design Guide Series
+
+[notes]
+We are testing alternative proposals for the cover page here:
+https://docs.google.com/presentation/d/1hJkp1awU5E_IpHQ7AqRMzcNOa16vr9wsiul5f73raNo/edit#slide=id.p
+
+Information to Include:
+Open Source Ecology Developer´s Manual
+Title: Compressed Earth Block Press v6 (Beddingfield Edition)
+Principal Logo: Open Source Ecology
+Lead Contributors: Rob Beddingfield, Kliment Yanev, Marcin Jakubowski, Joshua Pearce, Gerald Anzalone
+Graphic Design: Jean-Baptiste Vervaeck
+Collaborator logos: Arduino, Shuttleworth Foundation, Open Materials, Lasersaur, Velocar, Michigan Open Sustainability Lab, Lulzbot
+
+## slide 2
+Universal Machine Controller - Table of Contents 1
+
+Summary –  How to use the open source RAMPS hardware with Marlin controller firmware for automation, controls,  and CNC machine design. Applications – You will learn how to configure the firmware for any geometry and other features of your system, based on the specific functions of the machine that you are designing.
+
+1. What is the open source RAMPS controller Marlin control software?
+1.1. What is it? Big Picture of Capacities and Limits. 8 vs 32 bit.
+1.2. Range of applications + OSE product ecology
+1.3. Extension with a Raspberry Pi
+1.4. Why learn the fundamentals with only one microcontroller?
+1.5. Arduino Mega specifications and their meaning
+1.6. How it Works + Why It Works + Why It is Useful
+1.7. Basic Diagram
+1.8. Basic capacity of Marlin-based RAMPS: inputs and outputs
+1.9. Limits - understanding communication speed and processing power of Arduino to determine maximum speed performance
+1.10. Transcending power handling limits by using external components
+2. Using RAMPS
+2.1. Powering and wiring RAMPS - connectors and how to make proper connections. Wire ampacity.
+2.2. Standard connectors
+2.3. Mounting on a device
+2.4. Uploading code
+2.5. Troubleshooting
+3. Components of RAMPS
+3.1. Arduino Mega and Diagram
+3.2. Stepper driver options
+4. The Universal Control Panel
+4.1. Possible applications to CNC machines
+4.2. Controlling other than CNC machines
+4.3. Towards a Universal Controller for a wide range of machines
+5. Communicating with RAMPS - SD Card, USB, SD Card with wireless, Wireless, and Print Server
+
+## slide 3
+RAMPS-Based Universal Controllers  - Table of Contents 2
+
+6. 12 and 24 Volt Operation
+7. Understanding Marlin
+7.1. Code architecture
+7.2. Setting up Bed Coordinates properly for Marlin: 3D Printer
+7.3. Standard and default features + diagram of an out-of-box system
+7.4. Arduino Environment and Arduino 101
+7.5. How you can add new features
+7.6. C/C++ 101
+8. Extensibility - how to add other components
+8.1. Adding other electrical components - from heaters to DC motors and sensors
+8.2. Adding hydraulics
+8.3. Using External Stepper Drivers
+f. Using as a remote controller
+g. Wireless and Internet of Things applications
+9. Hacking RAMPS for completely different purposes
+8.4. General usefulness of the RAMPS breakout board with LCD
+8.5. Repurposing pins
+8.6. Programming the LCD screen
+8.7. Using RAMPs for power electronics
+8.8. Optical isolation
+10. Deeper Hacking
+10.1. Making your own Arduino boards
+10.2. How to design a stepper driver
+10.3. Using encoders
+11. Steps for Designing Your Own Controller
+11.1. Determining application requirements - key parameters
+11.2. Selecting components
+11.3. Selecting a power supply for modularity
+11.4. Using and modifying software
+11.4.1. Marlin out of the box
+11.5. Wiring Checklist
+11.6. Design Checklist
+11.7. Quality Control Checklist
+
+## slide 4
+RAMPS-Based Universal Controllers  - Table of Contents 3
+
+12. Steps for Building Your Own Universal Controller
+12.1. Build safety
+12.2. Effective build workflow
+12.3. Sourcing parts
+12.4. 3D and 4D printing parts
+12.5. Making components
+12.6. Modifying components
+12.7. Build procedure overview
+12.8. Tools
+12.9. Component testing and Test-Driven Design
+12.10. Component performance checklist
+12.11. Detailed build steps
+12.12. Uploading software
+12.13. Hardware and Software troubleshooting
+13. Case studies
+13.1. 3D Printer Controller
+13.2. CEB Press controller
+13.3. Mist propagation system
+13.4. Remote control tractor
+13.5. Different enclosures  - water, dirt, exposed
+14. Operation
+14.1. Safety
+14.2. First Run
+14.3. Data collection
+14.4. Maintenance
+14.5. Repair
+
+## slide 5
+OSE work builds upon these great open source projects:
+
+Notes On Using this Guide
+
+ABOUT: This is part of a design series on general machine design aimed at basic competency in the design of all 50 Global Village Construction Set machines.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOW TO USE:  You can use a QR code reader to scan the bar codes to access content online.
+
+COLLABORATION: This is a collaborative effort. You are invited to help edit this guide. You can edit this document or make a copy, make your edits, and email us describing your proposed changes. To join our open source product development effort, join our Developer Team, or get hands-on experience in our Workshops. Email us at info@opensourceecology.org
+
+## slide 6
+13.3 Remote Control Tractor
+
+A remote control is as simple as a single pin input to Arduino
+
+Tutorial on RC controls -
+
+## slide 7
+1. Problem statement: you try set probing of, let’s say, a 150x150 mm print area. You choose a square area for probing - and your probing attempt crashes into the sides. What happened?
+
+
+
+
+
+2. First you need to understand how Marlin treats geometry:
+
+
+
+
+
+
+
+Places where coordinates can be set:
+1. Bed coordinates - use max_pos and min_pos in Marlin
+2. M206 - offset after homing.
+3. Z probe offset from extruder - does not affect coordinates. Affects where correction is applied.
+
+7.2. Setting up  Coordinates for a 3D Printer
+
+How to set up any 3D printer with Marlin and not crash: step by step within Configuration.h  and more.
+
+Active bed area is determined by  endstops
+
+Desired probing area
+
+Actual probing area
+
+Active bed area is determined by  endstops
+
+Endstops are defined as max or min
+
+Actual area defined after offsets

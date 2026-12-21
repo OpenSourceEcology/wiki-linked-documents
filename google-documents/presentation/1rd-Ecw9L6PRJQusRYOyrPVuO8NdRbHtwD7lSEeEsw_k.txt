@@ -1,0 +1,22 @@
+Title: Power Cube 7
+Source: https://docs.google.com/presentation/d/1rd-Ecw9L6PRJQusRYOyrPVuO8NdRbHtwD7lSEeEsw_k
+Linked from: https://wiki.opensourceecology.org/wiki/Structural_Power_Cube
+
+Power Cube 7 Optimization
+Based on Power Cube 7 - a stable release - we now want to optimize stackability (first to 2 and then to an unlimited number of power cubes)
+Update: This working document has been superseded by 2015 work on Power Cube Scalability - MJ 6/15
+
+Problem Statement
+Need to allow for full fluid flow of 1 power cube (13 gpm for 1 cu in pump at 3600 rpm) to transfer between the hydraulic reservoirs of 2 Power Cubes without spilling - in cases where a single power cube only (of 2) is running, while keeping an independent return line to each Power Cube.
+
+Existing Issues
+Vertical Stacking - Hydraulic breather needs to be closed off on one of the 2 Power Cubes in the case of vertical stacking; not needed in case of stacking on the same horizontal plane
+Fluid connection - 2 reservoirs need to be connected via a hose that handles at least 13 GPM
+Hydraulic Breather - currently, breather leaks fluid upon aggressive sloshing within the hydraulic reservoir
+Fluid Connection Disconnect - for removing one Power Cube or using only one, the Fluid Connection must be closed via a quick coupling mechanism. Issue: high flow, passive (gravity flow), self-sealing couplers DO NOT EXIST off shelf (they work only at pressure)
+
+Proposed Solutions
+Vertical Stacking - Include a valve on the breather so it can turn the breather on or off; not needed in horizontal stacking
+Fluid connection - 1” hose with 1” ball valve is a proposed solution; requires welding of another bung into hydraulic reservoir. Disconnection Leak issue remains unresolved: there are no self-sealing, non-pressure couplers  - so we may have to 3D print one. We can live with a can under the disconnect hose (fluid from inside hose will drain out, can be poured back into reservoir)
+Hydraulic Breather - Add baffles inside tank or extend height to prevent hydraulic fluid leaks out of the breather. 
+Fluid Connection Disconnect - We may need to develop our own 3D printed, self-sealing, non-pressure quick coupler; otherwise, just use a connection hose with 2 ball valves;

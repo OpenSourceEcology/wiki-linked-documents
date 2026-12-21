@@ -1,0 +1,161 @@
+Title: Dev Team Agenda - April 17, 2017
+Source: https://docs.google.com/presentation/d/1n9hFD7RR6aGypcgCVAy9Cpfpoh7psJIo_PG6zpIK7lI
+Linked from: https://wiki.opensourceecology.org/wiki/April_2017; https://wiki.opensourceecology.org/wiki/LaszloLG_Log; https://wiki.opensourceecology.org/wiki/Mon_April_17,_2017
+
+D3D Team Meeting Agenda
+Monday, April 17 , 2017
+11 AM - Noon CST USA Time
+Link to Video Scripts 
+
+
+5 min - Welcome to New Developers + Numbers from Time Sheet
+2 min - Product Release Schedule - for Perspective
+2 min - Review of Last Week
+3 min - Celebration - discussing good things that happened for morale
+8 min - Team Member Progress Updates - Scrum Standup
+5 min -Review of Protocols and Standards - for Effective Development
+Ex. Lightweight images in presentations & wiki
+15 min - Team Work Assignments
+5 min - Questions Page - List any questions to be covered during meeting
+5 min - Suggestions Page - what could be improved? Is this working for you?
+
+Product Release Schedule (needs refinement)
+These are intended to be releases, not experimental builds
+
+
+Machines- 
+April 29 - D3D
+June 3 - 8’ tall D3D, Filament Maker
+July 3 - CNC Torch, 5’x10’ size
+August - Heavy Duty CNC Machine - 2’x2’ bed engine builder
+Sep 1 - CEB v17.08
+Dec 1 - Seed Eco-Home
+Enterprises -  Print Cluster, 3D Printer Enterprise
+Team numbers - 3 Years to Linux size
+Development Method - specific milestones for swarm procedures
+D3D
+6’ Tall D3D
+Filament Extruder
+Print Cluster
+
+Scrum Standup 1:  Emmanouil
+
+
+
+Scrum Standup :  Jose Carlos
+
+
+Extruder holder for mini version 8 inch
+Extruder holder for 12 inch version
+Integration in the assembly
+Documentation of assembly integration and standards
+
+Scrum Standup 2:  Roberto
+
+
+My Part: Short Idler - Side
+
+Followed the Assembly Script in FreeCAD.
+Created the missing M6x18 Bolt.
+Exploded animation.
+Audio recording.
+Final video assembly with Vokoscreen and Kdenlive.
+Improved perspective.
+
+http://opensourceecology.org/wiki/Roberto_Log
+
+Scrum Standup :  Laszlo LG
+
+D3D Y Axis assembly script’s 1st parthttp://opensourceecology.org/wiki/LaszloLG_Loghttps://youtu.be/A0rFIC7TOMQ
+
+
+Scrum Standup 5:  Jean-Baptiste
+
+
+My Part: Carriage Axis
+
+First draft of carriage axis assembly in FreeCAD
+Recording voiceover of script in audacity.
+Combined video and audio in Kdenlive
+
+http://opensourceecology.org/wiki/Jean-Baptiste_Log
+
+Exploded Part Animations Index
+
+Use D3D Part Library + D3D 2 Week BOM + D3D Integration for parts
+Or simply - take Overall Assembly and strip parts out from there
+Axis Sub-Assemblies:
+Axis Motor Side 
+Part 1 (see next slide) - Chas
+Part 2  - Chas
+Carriage Side - Jean Baptiste
+Idler Side - Roberto
+Axis Assemblies:
+X Axis 
+Part 1 - Abe
+Part 2 - Abe
+Y + Z Axis
+Part 1 - Laszlo
+Part 2 
+Other Parts
+Heated Bed - Brian?
+Frame - Jose
+Extruder - Cedric?
+Cable chain 
+Spool Holder
+
+Other work:
+Jose - D3D 12”
+
+Initial Script Written
+Explosions done in FreeCAD
+Video done
+Kdenlive file, FreeCAD, video source+voice source to YouTube
+MORE:
+Magnet attachment
+Tool Mount
+Motor, Carriage, Idler
+Power Supply, Controller, Cable Chain
+Endstops
+Electronics Wiring
+Cable chain threading
+Power supply
+Controller connections
+Final assembly
+Belt tightening
+Y Axes to Frame
+X Axis
+Z Axis
+Electronics Mounting
+Cable Chains
+Wiring
+Filament Holder and loading  the extruder
+
+questions/suggestions
+We have to avoid using .stl files unless absolutely nessessary. If not source files are found it is better to ask the creator to provide us with the source files (.fcstd or .step preferred) than messing with .stl in the CAD. Exception could be if the object does not need any modification nor any importing in any CAD file. Reasons:
+The conversion from .stl to solid is lossy. 
+Flat surfaces, and right angles are converted to triangles, which are not parallel
+Assembly does not work with these files because the faces do not follow the 3 planes (usually only one assembly constraint can be used)
+Heavy file, lots of space needed, and too much CPU needed. In a complicated project that adds up.
+   2.       If one is not avoidable, at least a conversion to solid BEFORE extra modification happens is advisable. The modifications to a solid object are true and the (1b, 1c.) above is not a problem any moreMarcin, usually I have time for extra small projects. Most of my time is spent in alterations because of unforeseen conflicts. Anything that needs The Part/Part Design/Assembly workbenches are pretty much straightforward to me right now, I know how to use 95% of these by heart, without need to search for tutorials.
+ Use my email for urgent needs, or if I have forget something. Examples are the chain link and the extruder
+
+Will the time sheet accept daily submissions? I was assuming weekly, but daily would be better all around.
+Are we working exclusively on the d3d mini as a first priority? No it’s really all of them. 
+Any suggestions about working with the belt in FreeCAD? Emmanouil has the file. See his video. https://youtu.be/6byd8DJSQ3E
+Do you want to backup youtube contents in wiki? Save it for Youtube. Embed in wiki.
+I have been recording much of my work using vokoscreen at 8 fps and 1.5 hrs is only 170MB so easy to upload all to YT.
+Share more freecad how to and tutorial video.
+Should time spent in meetings be included in work hours for time sheet?
+
+
+
+
+
+Axis Motor Side - Chas
+To start the axis motor side, take 2 of the axis motor side 3D printed pieces. These are the 3D Printed pieces with the hole in the middle.
+Insert 2 m6 nuts into the nut catcher on one of the sandwich pieces. For the Y and Z axis, you don’t need to use the nuts.
+Sandwich the other half  together symmetrically such that all the bolt holes line up, and the belt opening is on the right side.
+Use the m6, 25mm long  socket head screw to screw the sandwich together.
+Insert 4 of these screws through the underside, and screw the nuts in on the top side.
+Use a 5 mm Allen wrench to tighten the screws, but only loosely as the rods will be inserted later.

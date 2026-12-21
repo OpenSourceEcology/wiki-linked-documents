@@ -1,0 +1,1172 @@
+Title: SEH 4 Build Doc Part 1
+Source: https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg
+Linked from: https://wiki.opensourceecology.org/wiki/7_Housewrap_+_Envelope_Tape; https://wiki.opensourceecology.org/wiki/Envelope_Process; https://wiki.opensourceecology.org/wiki/Garage_Framing; https://wiki.opensourceecology.org/wiki/Membrane_Detail; https://wiki.opensourceecology.org/wiki/PV_Mounting; https://wiki.opensourceecology.org/wiki/PV_Runners; https://wiki.opensourceecology.org/wiki/Roof_Insulation; https://wiki.opensourceecology.org/wiki/SH4_Build_Docs_Working_Page; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions; https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Documentation; https://wiki.opensourceecology.org/wiki/Terrace_Framing; https://wiki.opensourceecology.org/wiki/Wall_Framing
+
+Notch 1” from side
+As-Built
+
+
+Groove design was used instead of hurrican ties. See structural aspects of build in PV system photos folder.
+This is the build - of PV mounting. PV pictures are here.
+
+Please add structure parts (2x6s, stain, screws (3"  deck , etc. Count of the verticals which are 4 and 10 inch long, also 2x6) to this spreadsheet area. Note I ended up using no hurricane ties, but screws into frame and mounts only.
+
+Screws were 3" for bottom of panels, and for the tops of panels they can be 2-3".
+
+Then there is mastic, joist hanger nails - should be 2.5" if we use a joist hanger nailer.
+
+This is just a bit of counting. Go through the work doc and pictures folder if you have any build questions.
+
+Notch 1” from side
+Runners
+
+
+Front top view. For CAD, see 
+13:46, 1 February 2023
+
+Notch 1” from side
+Build Procedure - PV Panels
+
+Mark runner location on Roof
+Mount runners with the 12” straps
+2 straps per end, next to each other
+Use butyl tape underneath - 2.5”
+Use roof mastic underneath
+Use 10 10D nails per strap
+Mark front mount points, use string lines
+Back mount point is self-determined - attach it later
+Mount 4 mount points to runners 
+Use 2 screws on front mount to attach mount to runner
+Use 1 screw on back mount, pre-screw all at the same time, but do not attach  to allow final adjustment later. Also premount the hurricane tie.
+Mount the mounts ½” above the EPDM for moisture mitigation and not to puncture EPDM
+On front runners, mount the 2 hurricane ties, using one screw and allow to pivot for mounting PV panel later
+Mount first panel
+Slip panel on front mount slit, keep high side up at correct angle with a supportblock at back of panel
+Screw down the hurricane tie fully
+Screw down outside back support to runners,
+Run a string line to locate the PV panel back for the whole row
+Take out the support block, mount the other rear support using string line as guide.
+Finish screwing down the 2 hurricane ties on the back.
+Connect panels to each other with the MC4 connectors as needed, including combiner box up to wire feed to Inverter
+Continue to all panels in the row, start next row, until all panels are done. Wiring is done as you go along.
+
+Notch 1” from side
+Design Optimization
+
+12 degree angle stands - 8.2 MWhr expected per year.
+28 is 6.4kW, 32 can fit
+
+BluePower TP6048 Inverter voltage limit is 450V - 120-430 recommended
+Max 450 VDC OC Voltage
+27 ADC  solar input amperage max
+Our case: 8.0A SC, 37.3V OC, Vmpp 31 VDC
+Can’t handle 4 strings
+3 strings - 27 panels -are 24A SC and 335V
+Gets us almost full max of 28 panels, without going to 518V of [2] 14 panel strings.
+2 strings - 24 panels - are 16A SC and 448V - works - 5.5  kw
+But we have 28 panels usable - 16A SC, 512V 
+40 latitude
+17 degree peak noon summer angle
+Our solar panel angle is 12 deg - or 5 deg off the optimal summer angle. That is 9% less than peak power. Thus, 6.4kW theoretical max must be derated by angle to the sun -  goes to 5.8kW
+
+Notch 1” from side
+Solar Shading
+
+0.57 V nominal voltage per cell. 60 cell panel is only 1 string of cells in series, spec v is 37V OC.
+Voltage of 60 cells in series is nominally 30V
+Blocking and bypass diodes are typically found in PV panels
+Bypass diodes address a lot of the shading issue
+For our panels - we have an effective 9 degree angle for first string shading, and 30 degree overall shading angle.
+
+Notch 1” from side
+Optimal Angle
+
+Studying the solar angles - optimize for the summer, when there is more insolation. 
+Conclusion: angle does not matter much for fixed systems. Tracking affects power production a lot. See power calculator.
+
+winter
+
+summer
+
+
+Optimal Angle
+
+32 degrees is optimal panel angle, our design happens to have this but not for solar panel angle but for shading angle. The solar panel angle is 12 degrees.
+Notch 1” from side
+30 degree solar panel angle means that in the summer - we have light 180-60=120 deg. 120/180 of the day - ⅔ of the day. Or about 8 hours of good sun. But sun is 27 degrees less than 90, so must really add 27 degrees to the panel angle. Panel angle is 12 deg, so effectively we are shading for 39 degrees, out of 90. 51/90 of the solar day of 12 hours - more than 6 good hours of sun are available. That is ok.
+Shading is only on first of 3 strings.
+In winter, 37 degrees of the 90 degrees are day.
+Optimization:
+Panels on vertical walls are a good idea - solar trellis
+Right now - is it simply better to have 21 panels at a better angle? Yes if 
+
+Shading
+
+Shading issues: shade free angle is about 50 deg AND 20 deg
+Shoot for winter minimum 
+40 deg north
+23 deg south hemisphere - only 27 deg at winter best, 73 deg summer best
+Notch 1” from side
+Optimization:
+Panels on vertical walls are a good idea - solar trellis
+Right now - is it simply better to have 21 panels at a better angle? Yes if 
+
+Servicing
+
+Straddle device for walking on top of panels: 2x6 raised plank
+Notch 1” from side
+
+Panel Spacing
+
+17” Walkway through middle for servicing
+Away from roof edge for safety
+4” spacing between panels
+25” space to sides
+Tilt mechanism - can increase angle and specialized mounts would allow for ready tilt
+Front - can pivot by unscrewing; not practical until a specialized hinge part is designed and 3D printed
+Back - rear leg extension can get us a larger angle via simple screw-on extension without changing attachment to panel itself
+Mod can be done one time, not practical for seasonal change until improved angle mounts are used.
+Notch 1” from side
+Back
+
+Results - Pictures
+
+Back mount can be any side of runner, but universal hurricane ties must be on one side only (not left- or right-hand sided)
+Front mount - universal ties must face to the right - picture matches the CADcan be any side of runner, but universal hurricane ties must be on one side only. Not left- or right-hand sided - they just select either for uniformity and call it ‘universal’
+Thus, front mount is on right side of runner (looking from front) all the time.
+Panel - CAD. Array - CAD. 
+System Design.
+Notch 1” from side
+Front
+Back
+Front
+Back
+
+
+Total for 27 panels:
+
+[14] runners $15 - usage cost - $210
+[56] triple zinc 12” straps @$1.38 
+Triple zinc - 2 more 36” long, cut into 1’ lengths
+[560] 10D nails. 1.5”, 3300 nails per bucket $80, $14 usage
+[594] 1.25” screws - [1] 5 lb box @$20 usage cost
+[216] 2.5” screws - [1] 25 lb box @ $9 usage cost
+[108] hurricane ties @45cents and $50 usage on Amazon
+[63’] LP Smartside - or 4 sticks $$22
+54 pieces of 10” and 54 of 4”
+Flood CWF-UV, gallon, $5 usage cost
+PV Screw Schedule - 800 lb uplift, 400 lb shear
+4 hurricane ties  per panel 
+Cut list: 
+[54] 10” LP with 10°  angle
+[54] 4” with 10 degree angle
+192 into 9.5” gives [20] per stick
+[16]  4” remaining in 3rd stick
+About 5’ left at end of day.
+
+8 screws total through panel - min 800 lb uplift
+8 screws total through runners - min 800 lb uplift
+400 lb min design shear per panel
+Bottom leg bolts are for uplift
+Notch is for uplift
+Tie to notch is for shear and uplift
+Front connection stabilizes fully for racking, and uplift
+Back connection stabilizes fully for uplift, less so racking
+Front
+Back
+10”
+Runner
+4” Front Block
+1.25”
+2.5”
+1.25”
+1.25”
+10” Back Block
+8 per panel
+2 per each of 4 legs
+6  per panel
+3 per back leg
+
+6 per panel 
+3  per back support
+6  per panel
+3 per front support
+
+1.25”
+4  per panel min
+2 per front leg min
+
+One into wood only
+One into metal + wood behind it 
+One into metal only
+Materials Total per panel:
+[22] 1.25” screws
+[8] 2.5” screws
+[4] Hurricane tie 6.5” 
+[28”] LP smartside 1.25x4 $22
+Total for 27 panels:
+[594] 1.25” screws
+[216] 2.5” screws
+[108] hurricane ties
+[63’] LP Smartside - or 4 sticks
+54 pieces of 10” and 54 of 4”
+PV Screw Schedule - 800 lb uplift, 400 lb shear
+4 hurricane ties  per panel 
+
+Prototyping
+Check for stability, shear stability, and buildability to collect data for build.
+Result: very solid, panel itself is highly resistant to shear
+Use pole barn, deck, or sharp point screws for aluminum and wood
+2.5” for aluminum if going through wood to catch material beyond the 1” notch
+¾” or 1” for hurricane tie to PV panel 
+1” for LP flat side. 94 lb/inch pullout.
+2.5” for LP long way
+1.5” for going through runner from top through hurricane tie
+Use EPDM washer
+Front
+Back
+10”
+4”
+Notch 1” from side
+Runner
+4” Front Block
+1.25”
+1.5” but T20
+1”
+1.25”
+1.625”
+2.5”
+2.5”
+2.5”
+1.25”
+1.25”
+
+LP Smartside Compared to Cedar
+Compressive strength -
+wood is about 5000 psi for softwood
+OSB is 2000 PSI
+Plywood is 4000 PSI
+Everywhere online it appears that LP smartside is an engineered wood product that is more durable than wood, plywood, and OSB
+
+runner
+Bottom Mounting
+1x4 trim
+notch
+Tie is self- pinching to LP
+4.5” TZ tie
+LP is at right angle. Panel angle is adjusted by bending tie and mounting trim at an angle
+1.5”
+1.5”
+1.5”
+Process - cut LP, notch, screw to runner, screw  down hurricane tie.
+EPDM washer
+
+Bottom Mounting
+1x4 LP
+runner
+1.5”
+
+Mounting with 1x3 LP Smartside, Notch, and Hurricane Tie
+1x4 trim
+notch
+TZ tie
+With 1” screws
+
+Mounting
+1x3 trim
+
+PV Mounting
+Issues
+Treated lumber to aluminum - no good
+Solutions
+Plastidip on treated
+Butyl tape on treated
+Paint on treated
+Engineered lumber
+PVC trim lumber
+Galvanized bracket + treated
+PVC pipe flattened around 2x4
+3” PVC - $25 - 9.55” inner diameter
+2x4 - 10” outer edge
+2x4 plastic lumber $33
+4x4 plastic lumber $40
+Hurricane tie 6.5” - and 4.5”
+Note Simpson equiv is 6” long
+Note Simpson H2.5A comes in single-sided form, while other ties come in right- and left-hand side versions
+PVC trim - 1.25 x 6 $40
+Angle LP Smartside trim
+Wood block - but angled
+PV frame
+
+Hurricane Ties
+Mitek Catalog P. 262
+Simpson H8 Equivalent
+Simpson Catalog P.276
+
+PV Mounting
+Issues
+Prior Art with Components
+Location of PV panels, number for 6kW inverter
+Voltage of strings
+Feed to Inverter pictures and manual
+Simple interface to mounting rails - 12 screws per panel
+
+1640x992x38 mm
+65.6x39.7x1.5 in
+992 is wrong. It is 39” flat.
+
+House Wrap
+For house wrap at 11-12 feet off the ground, put a stake in the hole with friction fit to raise roll 1-2 feet off the ground.
+Start at corner and go left
+
+Build Process in Categories
+Post-Framing - nail off everything. Schedules - 6/12 for sheathing (floor, exterior, roof);, 10” double between modules, 12” top plate with 6 each side of joints
+Post-OSB - tape seams. Always a good idea.
+Post-OSB - install house wrap using cap nailer. House wrap hung on a hanger. 
+Roof Insulation - insulation stapler. See above link.
+Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.
+Exterior Trim - 
+Siding -big job. Requires scaffolding.
+Decorator - canopy, deck, trellis
+Exterior Penetrations -  HVAC/Plumbing/Electrical
+Stairs, Ceiling - 2 main tasks inside
+Interior - integrated wall modules with all blocking and devices. Prioritized by ‘Complex Modules’. Includes wire lengths coiled.
+
+Ring (3D printing filament spool)
+2x4 board - attaches to house
+House Wrap
+House Wrap Unroller
+Problem Statement - smooth unrolling of 9’ wide insulation, with only 1 person
+Block
+EMT - 10’x 1”
+Block
+Hang the roll, and unroll.
+Side of House. For top of house, use a 2” hook to edge board. 
+String or wire
+Slide along EMT
+
+Top Trim Installation Procedure
+EPDM
+Drip Cap
+Water stop mastic	
+Nail
+Side Final
+EPDM
+Front Final
+Gravel holder hardware cloth with 1” fender washer
+EPDM
+Front 
+
+
+4”
+EPDM
+Side 
+
+
+4”
+Use Temporary termination bar, or use cap staples right above drip cap
+Initial
+?
+?
+?
+
+Drip Cap Installation Procedure
+1
+
+Roll out EPDM, with at least 5” overhang on the front, to be trimmed later. It must be 10.5” on the sides and back.
+Install front drip cap with nails  with top edge 3”? down from the roof. Use a string line. Keep level in relation to side wall panels.
+Install side drip cap with top edge 2” down from the roof? Use a string line. Keep level in relation to side wall panels.
+Use water stop at the front. Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off.
+Use temporary termination bar or cap staples to hold EPDM on the sides, in its stretched position.
+
+5”+ front
+
+5”+5.5” on the sides and back= 10.5”  - due to 5.5” slope of roof
+Drip cap top at 4”
+
+4”
+
+10.5”
+
+Drip Cap. Specs. Note that there are 2 SKUs - 2 different products. The generic one is ½ the price, and not special order.
+
+Note there is a third product - double angle trim.
+
+
+
+
+EPDM
+Drip Cap
+Use termination bar here temporarily until side trim is installed. Water stop will go over area punctured with temporary termination bar. Do not use water stop until final installation of trim. 
+2” down at low side?
+Nailed flat with OSB so final trim can go over the top later
+Sides + Back
+Front
+
+
+
+
+EPDM
+3” down? Determined by geometry of drip edge + termination bar
+Blocking for top trim
+
+
+
+
+
+Top of termination bar determines location of drip edge. Blocking runs 4” down. 
+4”
+Corner of side drip edge
+Water stop
+
+PV and Top Trim Integration Details Up to Drip Edge
+1
+2
+3
+3
+Drip edge
+Roof Edge Trim
+EPDM
+Issues
+Top trim can’t be installed prior to moving all the PV materials to the roof - otherwise the trim is in the way.
+Build Order
+Roll out EPDM, with at least 6” overhang on the front, to be trimmed later.
+Install drip edge on the front, using a string line 4” from the roof. Top of drip edge is 4” down from the roof.
+Install drip edge on sides and back, with the bend of the drip edge marking the bottom of the Roof Edge Trim. 
+This means that the side and back drip edge is higher than the front drip edge because the front also has a termination bar. 
+EPDM should reach to the side drip edge.
+Install the top trim on 3 sides, leaving the West side open for hoisting the PV system
+If trim is not painted yet, use termination bar as temporary holder of EPDM.
+Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off.
+Next Steps
+Load PV materials
+Install PV runners
+Use 8D nails for straps
+Use double straps
+Straps end above termination bar
+Install PV
+Install top trim on all 4 sides
+Install front blocking
+Install top band on all 4 sides, nail with framing nailer
+Penetrate trim for PV panel feed
+
+Procedure
+Install 3 layers of insulation. Tape the top. If layers are 5” tall - need 6” screws + washers
+Actual build for Seed Eco-Home 4 (source):
+But - what about integration with trellis?
+Seed Eco-Home 4 - Roof EPDM
+Ceiling
+Fiber Insulation
+EPDM
+Termination Bar
+PV Mount Runners
+Gutter
+Insulation Box - 5”
+ 
+
+OSB
+ 
+
+Roof Rafters
+ 
+
+Tapered Rafter Box  
+ 
+
+Rigid Insulation - 1.5+1.5+2 = 5”
+ 
+
+Work Flow Considerations
+If we do the roof, we protect from rain. That is important.
+Roof is priority before sides? It should be:
+Insulation - screwed in with 6” screws and taped with red tape.
+EPDM - with termination bar and water stop behind
+16’ runners for PV protect the EPDM from wind.
+But - house wrap must be on by then at the top.
+Top must be nailed off.
+
+Process
+Spacer screw with ferrule so unsupported gutter mesh distance is 10” inches 
+Pea Gravel Ballast Guard Detail - Top View
+
+Top 12” band
+2x4 vertical supports
+Gutter mesh. Or hardware cloth bent at 90” for right angle reinforcement
+screw
+Spacer ferrule
+
+Process
+Prior Art
+EPDM should end above drip edge. Termination bar is over EPDM is over drip edge
+No direct UV falls onto EPDM (roof trim shades it)
+Termination bar detail
+Gutter Guard
+Roof Build Modification 
+
+
+EPDM Corner Detail
+Drip cap is 1.25”. Need to correct the CAD.
+Trim will go all way to top. Notch trellis around it. MOve gutter in front of it.
+
+Trellis - EPDM Detail
+Note insulation is 4”. We have 5”. We can lower the top band to keep same proportionality.
+Why is termination bar lower on the front? Because blocking for top band goes above it. Otherwise, keep termination bar as close to top as possible so no EPDM is exposed. Move the side termination bar up.
+Bottom line: Blocking for top band is 8”, band is 1x10, and termination bar starts at 5” below EPDM. Double Straps have 6 nails at 100 lb min for 2400 lb hold-down per 2 runners for solar panels. 
+Front left top corner of house
+
+Proposed Rooftop Workflow
+Work Flow Considerations
+Nail off  everything. 
+Seam tape everything.
+Nail off  top 2 feet from roof. Put on House Wrap
+Put on insulation and EPDM
+Water Stop
+Termination Bar
+Get strap for PV mounts.
+
+Notes:
+Trellis is in a difficult to reach position unless we use 3 scaffolding high - to about 14’-15’
+See other options
+
+OSB Installation
+Procedure - 2 Hr
+Put blocks in garage door opening to support OSB
+Cut front OSB to size and mount
+Put blocks in railing opening to support OSB.
+Cut railing OSB to size and mount
+Add stril below railing on side to finish the side OSB
+Do T1-11 on inside of railing using same supports as for outside OSB
+Nail off from outside on scaffolding
+
+
+Actual: 3:45 to do front OSB, railing OSB, and railing T1-11. Does not include small band below gutter. 15 sheets. 15 minutes per sheet.
+
+New Process
+Mark with string line.
+Build top plate - then mark all post locations and 1.5” recess from framing using the top plate
+Install posts
+Install side T1-11. Notch it out for top plate. Slip EPDM under it.
+Install side posts.
+Install 19’ railing. Stagger joints if there are <19’ pieces and use 14” long blocking in between at joints as needed
+Install sheathing. As you go along, install 16 blockings for interior + exterior sheathing- at end of each sheet
+Railing Build - v2 
+2
+3
+5  
+Note railing width is 8.5” after outside trim and top trim is 9-¼” - so that overhang of top trim is ⅜” on each side and ⅝” . Note that  front of top plate is not trimmed - its front serves as the trim:
+No trim on top plate
+Yes trim on top plate
+4
+5/8“ verhang of final trim
+3/8” overhang of final trim
+6  
+7  
+
+Process
+30 min. Mount blocking on the underside for posts. 18 min actual
+30 min. Cut 5’ strip off 50’ EPDM - lay at bottom edge of garage deck. 28 min actual
+Roll it out to make sure we have enough length for roof
+Hang 6” into gutter. Mount railing posts on top later.
+60 min. 2.5 hr actual - bending header to straight; notching lumber for hurricane ties. 8 hangers used, 4 outside ones - no way to nail them in to wall modules.Next day - added nailing board for hurricane straps, nailed off, straightened using top plate. Another 2 hr of work/figure out.  Mount front wall module frames  on Garage
+Pinch at bottom - screw at bottom
+Pinch at top - screw at top next to corner
+Screw base down
+Attach hurricane tie - to modules only. 
+Run a string line after all modules are installed for leaning adjustment.
+Correct lean after side wall is installed, by adding top plate
+Measure post height to top plate - to determine height of  and cut  T1-11 
+Notch starts at height of Post (40.75”?) - grind it down?
+Install corner T1-11 only, over the EPDM (both front and back)
+Notch 1.5”x7.25” of corner panel - accordingly
+Note that notch must accommodate a 2x8
+Continue to railing on water drainage side
+
+Notch out this T1-11. Check post height to match T1-11 height.
+Garage Finishing 2 + Data Collection 
+
+
+Railing Profile
+
+Notch out this T1-11
+Notes
+T1-11 is 36.5”, but OSB on outside is 38”
+Top plate is 2x8. It goes over the front and back walls
+Insect closure needs to be added at bottom
+
+Railing Tech Drawing
+Railing
+Notes
+Sheathing is T1-11 on the inside
+Sheathing is ½” OSB on the outside
+Blocking is fit to place for edges of exterior and interior sheathing of railing
+3.5” water drainage gap
+Sheathing is 38” wide, allowing connection to top plate (2x8)
+13”
+13”
+
+Garage Finishing 2 + Data Collection 2
+
+Railing (continued)
+Run a string line for straightness
+Mount sides
+Mount mid post
+Mount side posts
+Mount top plate
+Finish railing
+Do insect closure
+Do OSB sheathing on outside (horizontal, with blocking accordingly)
+Do T1-11 sheathing on inside (vertical so seams line up, with blocking accordingly)
+Move to sheathing on outside front of garage
+Notch out this T1-11
+2
+2
+3
+4
+4
+4
+6
+6
+6
+7
+5
+8
+9
+10
+1
+Bay 4
+Bay 8
+Bay 11
+
+Garage Finishing
+Prerequisite for Taping + Nailing everything Off
+Process
+Mount bases on [3] 40” posts 
+Bring + Mount front walls - ramps at 45 degrees + rope
+Cut off EPDM slice, 5’, lay down
+Prep + Mount 3 railing posts. 1.25” hole saw.
+Install Railing
+Bring T1-11 slice - 6.5”x40”
+
+
+
+Tools and Materials
+Rope (pulling up modules)
+Palm nailer
+Compressor
+Hurricane ties + nails - front garage
+
+Trailer Packing
+T1-11 - 8 sheets
+OSB - 8 sheets, 2 spare
+3 posts (bases attached)
+128’ of 2x4 (railing + sides)
+28’ of 2x8 (top plate + post blocking)
+44’ of 2x6 (top plate)
+
+
+
+Workflow Optimization
+Prerequisite for Taping + Nailing everything Off
+
+Installation of multiple modules - can start 4 corners, as long as logistics bottlenecks are solved.
+Hoisting geometry from top of trailer: 8’ board works at a 60 degree angle. Assumes 48” tall trailer surface.
+Simple hoist operation could do this - but needs 200+ lb winch for window modules
+For garage, 50 degrees gets us to the top of the deck.
+Open Source Power Ladder
+
+
+
+
+Railing BOM
+Railing
+Itemized
+[3] railing post kits
+[8] T1-11 sheets - inside of railing
+[13] hurricane ties (front railing to garage deck)
+[5.5] sheets of ½” OSB
+ [6] 2x4x20 - ideally. Can do 2x4x16 and rest to fit
+Note the length is 19’ (fits between front and back walls of garage
+[3] 4x4 posts, 40” long [10’ total]
+[2] 2x4x40” (side posts)
+[6] 2x8x14.5” (blocking under deck) [7.25’]
+[16] 2x4x13” (inner + outer  blocking for sheathing)
+About 17.3’
+20’x5’ EPDM cutoff 
+20’ of 2x8 top plate
+43’ of 2x6 top plate
+20’ of EPDM seam tape 
+400 sf of brown exterior carpet
+Carpet tape, 100’
+
+Notes: if use poly, use roof edging + term 
+bar to cover it?
+Asphalt and polyethylene are compatible.
+Inner T1-11 (vertical)
+Outer OSB (horizontal)
+
+Garage OSB + T1-11 + Hurricane Straps
+
+~4”
+
+
+
+Horizontal OSB covers outside
+
+
+Vertical OSB covers outside
+
+
+Slip T1-11 behind side railing, with EPDM behind, as we do side railing posts
+
+
+Width here is post (3.5”) + [2] 2x4s, for a total of 6.5”. There is 2” nailing width for front T1-11.
+
+
+Garage OSB + T1-11
+
+Thus, if we are using a strip of EPDM cutoff of about 5’ wide from 20x50’ stock (44’ long roof) - we can cut the T1-11 at the 6.5” mark.
+
+
+
+Rooftop Nailing Notes 2
+2.5” is a critical dimension. Top 5” is roof box. Top 5 must be connected to bottom 2.5. On back of house strip is wider - top and mid numbers apply, ignore the middle.
+19” of the front is solid, 24” solid  at back
+Top 12” of 2nd floor OSB connects to roof joists.
+
+Trellis starts right at header of windows for solid connection. Elsewhere, we have 16” OC joists.
+Rooftop Nailing Notes
+2nd floor blocking is at mid point of window sill
+2nd fl
+window
+Top OSB binds Roof Joists to tapered Roof Box
+Critical dimension to bind all of roof to second story: 2.5” of the bottom of the top OSB strip connects to the joist box.  
+Top 12” of 2nd fl OSB connects to roof joists.
+
+1
+Sill plate - into edge joist only. 12 at splice.
+2
+Top plate - 12” spacing - at alt angles to help with pullout with 3” or longer screws. 12 at splice. 3 at corner.
+3
+Blocking Corrections
+Double row 10” OC
+4
+Side module to front/back module: 6” double row. Corner itself should be 3” for corner assembly.
+5
+Interior Nailing Pattern - Floor 2
+On floor 1 - 12 nails at sill plate joints (equivalent to top plate joints)
+Front/Back
+6” spacing 
+6” spacing 
+6” spacing double row. Back row towards outer stud.
+Ideally red would be nailed to red but can’t fit nailer into corner
+Note the corner must have been nailed solid at module level with 3-1/2” nails, 3” min.
+Back
+Make sure this is every 6”
+
+Nailing Pattern
+Procedure
+Do one type of nailing at a time to go into production  
+Exterior OSB - to framing - double row every 6”
+7” wide corners. 20’ up on house, 12’ on garage, and to top of house from garage top.
+Note exception in red which is different orientation and wider at 8.5” on first floor and 7” on second floor (garage top), and pattern here is 3” grid spacing.
+Nail off triple on garage door. 12 feet up. This pattern should be every 3”. Double row.
+Nail off  triple hurricane straps on garage with palm nailer.
+Header should be 3” pattern
+Do entire rim joist and roof rim joist, 240’ around house
+Do the other corners at 5” separation (except 6.5” exception and different corner near red arrow.
+Do all jack studs on windows (3.75” from edge of panel). This will help keep windows straight. Do 16” OCs along with windows. Note there are 14” headers above all apertures, they can be nailed safely.
+Correct blocking on inside of house, and finish off all 16” on centers at 1’, and all edges at 6”
+
+1
+3
+4
+2
+5
+6
+7
+6.5”
+8
+9
+Main house
+garage
+
+Garage OSB + T1-11
+
+Note that T1-11 goes in before side  railing
+
+4x8 OSB, with cutout.
+Spans header + Front Railing, but not left wall
+
+
+57”
+
+23.5”
+
+Nail off corner from front wall to side wall nailing plate
+
+
+Side railing
+
+
+Run OSB Vertically Above Garage Door
+
+2x4 nailing board
+
+2x6 nailing 
+board
+
+2x8 top plate
+
+2x6  top plate
+
+
+Nailing Off - Vertical Structure - Garage
+
+2x4 nailing board
+
+2x6 nailing 
+board
+
+
+Nailing Off - Vertical Structure
+
+
+Nailing Off
+Front and Back
+Walls - regular 16 OC + end within a 2x6 width
+5.5”
+Side has 7” of solid nailing surface. 
+Then standard 16” OC.
+7”
+
+Nailing Off - Garage
+8.5” total nailing face
+8.5”
+4.5”
+Triple Stud
+Top is all header
+Note that front corner is a 48” module. Here, the side corner is a 48” module (full module), which is an exception
+
+Garage Header
+
+This looks like shorter than 19’1”. 
+This dimension is 20’ minus 2x our framing
+19’1”
+3.5”
+6.5”
+Header should
+end here
+
+Garage Build 3
+Railing
+Railing Assembly with Sides is 228” (19’)
+OSB extends 1.5” above the railing - to the top plate of railing (38” total)
+Build 3 posts first, then fit in blocking for OSB
+2x8 top plate on right side
+2x6 top plate on front and back
+EPDM goes under the post bases
+Blocking under deck
+
+Garage Build 2
+Sheathe Front Top Wall on the Inside  
+Notch out sheathing
+
+2x8 top plate
+
+
+Garage Build 1
+Build Front Top Wall  
+
+Garage Sheathing
+This would require blocking.
+Why not do 4’ widths?
+Yes, 4’ verticals.
+
+Electrical Penetrations - 
+
+
+Garage Sheathing
+This would require blocking.
+Why not do 4’ widths?
+Yes, 4’ verticals.
+
+Garage Build 1
+Front Top Wall (looking from the front)
+Left Top
+
+Right Top
+
+3 straps attached to 3 studs
+
+Note corner reinforcement
+
+
+Garage Build 2
+Make 3 of these
+Middle x3
+
+
+Garage
+
+Insulation Pattern
+Layer 1
+Layer2
+
+Module Map - Floor 1
+3
+2
+1
+4
+5
+6
+7
+8
+48
+49
+50
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+22
+23
+21
+23 electrical moves to 21
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+I20
+I21
+I22
+I23
+
+Module Map - Floor 2
+26
+25
+24
+27
+28
+30
+31
+68
+69
+70
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+47
+45
+71
+72
+73
+74
+29
+46
+75
+76
+77
+78
+79
+
+Interior Modules 1st Floor  Savannah
+3
+2
+1
+4
+5
+6
+7
+8
+9
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+I1
+I2
+I3
+I4
+I17
+I18
+I19
+I11
+I12
+I13
+I5
+I20
+I21
+I22
+I23
+I24
+13
+12
+11
+10
+I6
+I7
+
+26
+25
+24
+27
+28
+29
+37
+38
+39
+40
+41
+42
+43
+44
+45
+47
+I8
+I9
+I10
+46
+I14
+I15
+I16
+I25
+I26
+I27
+I32
+I29
+I30
+I28
+I31
+I34
+I33
+30
+31
+32
+33
+34
+35
+36
+Interior Modules 2nd Floor - Savannah
+Design for tolerancing: Install all modules from all ends (I8, I25, I31, I34) and allow for shimming with slivers of ¼”, ½”, ¾”, and 1” material. Or just multiples of ¼” material. Shim all wall-wall intersections for later insertion of beadboard. Everything is square due to tapers.
+
+1st Floor Renumbered - But - Will not be consistent with electrical so probably don’t use
+3
+2
+1
+4
+5
+6
+7
+8
+9
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+I1
+I2
+I3
+I4
+I19
+I20
+I21
+I13
+I14
+I15
+I5
+I22
+I23
+I24
+I25
+I26
+13
+12
+11
+10
+I6
+I7
+
+26
+25
+24
+27
+28
+29
+37
+38
+39
+40
+41
+42
+43
+44
+45
+47
+I8
+I9
+I10
+46
+I16
+I17
+I18
+I27
+I28
+I29
+I34
+I31
+I32
+I30
+I33
+I11
+I12
+30
+31
+32
+33
+34
+35
+36
+2nd Floor Renumbered

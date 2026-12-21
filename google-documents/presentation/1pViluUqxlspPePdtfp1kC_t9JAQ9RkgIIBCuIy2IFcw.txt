@@ -1,0 +1,137 @@
+Title: Dev Team - Nov 14, 2017
+Source: https://docs.google.com/presentation/d/1pViluUqxlspPePdtfp1kC_t9JAQ9RkgIIBCuIy2IFcw
+Linked from: https://wiki.opensourceecology.org/wiki/November_2017
+
+OSE Dev Team Meeting Agenda
+Tue Nov 14, 2017
+1 PM CST USA time
+
+
+Intro
+Join OSE Developer Slack channel 
+Join - OS Robotic Tractor
+Product Demos
+3D Printer - Saudi Arabia
+Lakhobar, Saudi Arabia
+Roberto - Tractor
+MicroTrac - CAD update
+Task Allocation
+Note taker -
+
+Ahmed is preparing a D3D workshop in Saudi Arabia for february 2018.
+One USB OSE Lixux per person.
+Ahmed will send screenshots of OSE Linux failures, for troubleshooting.
+Frame is riveted ½ mm aluminum tubing
+Would have to be cut beforehand so people finish in reasonable time
+Workshop for LT, for march 2018. CAD tasks:
+Use holes in the tensioner for the little fitting of the motor. And change the elbow to a straight connector.
+Try adding  verticals for the loader arms behind the power cubes.
+Use sketcher to design loader arms movement, in order to reach 99in for max bucket lift and dump.
+Consider 2 inches between raised dump bucket and the cab.
+Test different attachment points for the MQA-Arm-Curl cylinder.
+Design the Mother PC and arrange with the smaller PCs.
+Consider a bigger fan and 4 extra fittings in the oil tank.
+Successfully built the open source hydronic stove.
+Started collaboration with Tech for trade in the Thunderhead (PET filament extruder).
+
+Notes
+
+Role Division
+Lex
+Stephen
+Oliver
+PVC frame D3D
+Josh
+D3D WB
+MicroTrac Documentation
+Saudi Arabia D3d
+Chile D3D 8” - Prusa Extruder
+Ahmed
+Roberto
+Marcin
+12” Bed D3
+CNC Torch Table
+MicroTrac GPS
+Matt
+Abe
+MicroTrac CAD Cleanup
+LifeTrac
+Trencher
+Shopaid
+osedev.org
+OSEDev WB
+German
+Australia D3D
+CNC Circuit Mill
+Shane
+Lyman Extruder
+Tech for Trace PET Extruder
+Michel
+WebGL
+Jitsi Video Bridge
+Michael
+OSELinux
+Christian
+Robert
+Welder
+
+D3D - Saudi Arabia - YES
+
+Hydronic Stove - 
+200k BTU Success
+
+http://opensourceecology.org/wiki/
+Open_Source_Hydronic_Stove#Final 
+
+LifeTrac - Move Arm Mount Point Backwards
+Daughter
+Mother
+Daughter
+
+LifeTrac
+Daughter
+Mother
+Daughter
+
+Wiki
+Start with something that can’t fail:
+Non-robotic (dumb) video record stations. 
+Raspberry pi
+platform
+Iterate:
++robot arm
++wheels
++robotic welding
++etc
+Parallel work:
+More people can relate to and find it interesting to work on a Homeaid. Therefore, it makes sense to work in parallel on the Shopaid for manufacturing and on the Homeaid. Many things will be the same:
+Raspberry pi / more powerful cpu
+Moving around
+Using robot arm
+Recognizing people / safety
+ShopAid
+Stage 1:
+Video/Instructionals Recording Station
+
+MicroTrac: real build vs. CAD
+Bucket
+Quick attach sticking out
+Manually torched and ground sprocket, but center distance on shaft is diff
+Motor mount plate
+Tensioner
+Bucket hook for hoisting
+Big change moving loader arm supports into the center of the trac
+3.5 in mounting point for both hydraulic cylinder mounting to loader arms
+Loader arm cyl mounting point has 2x2in tub and small pin
+Teeth spacing on tooth bar
+9.5 in width of bobcat quick attach
+Collar in between two loader arm shafts
+Bolt underneath tensioner
+42in wide
+Cylinder lengths?
+Make new doc for CAD update, use this page
+
+What is Kitty Log? It seems like entries with recent dates are referring to past as if it’s the future (eg. entries dated Nov. talk about things that will happen in Sept.) ?
+Watched some of the videos with the MicroTrac rolling out of the workshop a couple of weeks ago. Noticed that the RPMs of the engine drop a lot when hydraulics are activated to change direction. My car power steering pressure switch broke today and I learnt that “The power steering pressure switch feeds information about the demand on power steering to the engine control module.” How complex would be to have a feedback mechanism like this installed in the tractor? (Germán)
+
+Questions/Comments

@@ -1,0 +1,247 @@
+Title: Copy of Understanding evolutionary selection of cooperation and altruism using agent based modeling
+Source: https://docs.google.com/document/d/1NOndgMwTgqUBYd_ap9pA6zcIWwaDuGh75buHwvRAP3c
+Linked from: https://wiki.opensourceecology.org/wiki/Andreas_Log
+
+﻿Introduction
+The purpose of this chapter is to look at how agent based modeling (ABM) can be used to help further our understanding of cooperation and altruism.
+
+
+Cooperation and altruism
+Cooperation is a type of behavior can be defined in many ways, one is Argyle’s (1991) definition of cooperation who defines it as: ‘acting together, in a coordinated way at work, leisure, or in social relationships, in the pursuit of shared goals, the enjoyment of the joint activity, or simply furthering the relationship’. If the behavior incurs a greater cost than benefit on the individual that helps then it is an altruistic act, which can be defined as when ”a person (or animal) increases the fitness of another at the expense of his own fitness” (Wilson, 1975, p. 117).  This type of behavior is something which for long has posed an enigma for social biologists as it has in conservative theoretical evolutionary theory not been clear how decreasing one’s own fitness can be favored in natural selection (ibid.). A benefit of ABM is its ability to test models with heterogeneous agents, giving us the ability to test the result of a mixture of cooperators and non-cooperators.  In this chapter I will look at existing research using mainly agent based modeling that can help us understand altruism and altruistic cooperative behaviors.  Understanding this may also help us understand evolutionary solutions to the tragedy of the commons, and help identifying better policies for selecting altruistic behavior.
+
+
+
+
+Agent based modeling for bridging the micro-macro problem
+Agent based modeling is a way to investigate how the micro-level attributes and behaviors from artificial agents acting in an environment aggregates into macro-level phenomenon. The researcher specifies the rules of the agents runs and specifies the environment in which the agents act (Miller and Page, 2009). This allows researchers to use what they know of micro-level behaviour, to gain knowledge of macro-level outcome. It can also be used by policy-based researchers to investigate what micro-level rules are needed to avoid or create a wanted societal impact, such as avoiding residential segregation. These qualities makes agent based modeling extra good for using empirical multi-level data when modeling human behavior in its social and environmental milieu (Bruch & Atwell, 2013). This suggests it is a good candidate for the simulation of cooperation which is a multi-level phenomena in that it impacts the micro, meso and macro level, and because there is no clear suggestion from a micro-evolutionary perspective why altruism would survive as a trait in any animal, suggesting the selection, which we know happens somewhere since altruism does exist, occurs at another level.
+
+
+Altruism versus selfishness in ABM
+Centola and Wilensky created a collection of ABM simulations using StarLogo to illustrate various aspects of selfish versus altruistic behavior as a way to teach students about altruism (Centola & Wilensky, 2013).  Their models covers simpler older evolutionary theory (see Hamilton 1964), and more modern evolutionary theory, which includes concepts such as population viscosity, natural challenges and more (Mitteldorf and Wilson, 2000; Williams, 1992).
+        One of their models, the NetLogo Altruism model (Centola and Wilensky, 1998), is a genetic trait model. It populates a grid with patch-agents that possesses either altruistic or selfish traits, visualized as green or pink squares. These agents competes with fitness for getting selected to the next iteration. It calculates each square’s fitness by adding +1 in fitness for each neighboring altruist and themselves, and deducting a selectable cost for the altruistic act. Selfish agents also adds +1 for each neighboring altruist plus themselves, but does not pay for any altruistic act. By filling a grid with these types of agents we get a simple and conservative model of evolutionary selection of selfish vs. altruistic traits. In this model the selfish agents win under most circumstances and settings, specifically they win when there is no-to-moderate environmental threats.
+        By adding more context into the evolutionary competition, such as harshness and disease, the agents starts competing not only against each other, but also against nature. When nature is tough enough, that is, when the disease and harshness variables have high enough values, making it harder to survive, then the altruistic agents starts winning (see fig 2, 3 and 4). Disease is modeled by giving each agent in each time step a possibility to die. Harshness on the other hand increases the fitness required to repopulate a dead patch,  which means that patches surrounded by altruists are more likely to reach the needed fitness than patches surrounded by selfish selfish-patch. (Centola and Wilensky, 2013).
+
+
+
+
+  
+
+	  
+
+	fig 2. Disease=1.00, Harshness=0. The other parameters remain the same. Result: Selfish traits win. Model by Wilensky (1998).
+	fig 3. Disease=0, Harshness=1.00. The other parameters remain the same. Result: Selfish traits win. Model by Wilensky (1998).
+	
+
+  
+
+fig 4. Disease=0.34, Harshness=0.88. The other parameters remain the same. Result: Altruist traits win. Model by Wilensky (1998).
+
+
+
+
+
+
+Fig 2-4 
+
+
+In the altruist model there is no distinction in whom the altruist helps, they help friend and foe alike. By having agents being more selective in who to collaborate with, it can potentially protect the group against selfishness in less harsh environments as well(). We will look at direct and indirect reciprocity as well as tag-based cooperation, specialisation, and multi-level selection as alternative mechanisms through which cooperative and altruistic behavior is selected over selfish behavior. We will also look at different types of selfish behaviors. One type is cheaters who are agents that manages to get the benefits of the altruists without paying the cost of being an altruist. Example of cheating behavior is if you would be or pretend to be part of a cooperative or altruistic group, and get the benefits, without helping others yourself.
+
+
+Direct reciprocity and group size
+Direct reciprocity is when you get information about the other person from the primary source and reciprocate directly towards them. An example can be when you remember who cheated against you so that you can avoid collaborating with them in the future. This reciprocity system works well in small groups (Nowak, 2011). The group size in which this behaviour is possible is related to the size of neocortex and thus have a natural limit (Dunbar, 1998). From a functional point of view it is dependent on the memory retention period, as well as the energy cost of retaining a memory bank of who cheated when. The cognitive limitations, together with the diminishing probability of you interacting with the same individual again, generates a limit on group size for when direct reciprocity is fruitful. (source-link). 
+
+
+Further information flows such as gossip helps societies increase this limit. Gossip can help Using gossip this groups size can increase to some degree (link). 
+
+
+Indirect reciprocity and gossip
+Indirect reciprocity, such as the gossip of other agents and other types of information flows, allows agents to identify cooperators and cheaters without having to directly interact with them (Dávid-Barrett, & Dunbar, 2013; Giardini, & Vilone, 2016).
+
+
+Show equation of quality/truthfulness of information (David & Dunbar)
+Distance between held information and truth: 
+  
+
+Largest group that can be in synchronisity: 
+  
+
+
+
+Show example code in Netlogo (theirs? my-own?)
+
+
+Image score is a concept by Nowak and Sigmund (1998) which is a system for reputation amongst agents. Whenever an agent helps another agent the image score becomes better. One downside is that an agent gets a lowered score when they defect on a defector and thus don’t differ between justified versus unjustified deffection(link). Another downside to this approach is that it neglects direct reciprocity, which can have an unbalancing effect on indirect reciprocity(link).
+
+
+Tag-based collaboration
+As cooperation cost resources for the altruistic individuals it can be expected to perform better when cooperation is limited to other cooperators in one way or another. If a bird mother would feed not only her own chicks, but every other infant of all species on the entire planet, it would likely fail unless all other species did the same thing. In order to create complexes of cooperation it is therefore important for a cooperator to know who to cooperate with. One way is through recognition of kin, something which has been shown to support altruism and cooperative behavior not only in animals but also in plants who can use their roots to recognise and cooperate with roots of the same kin (Dudley & File, 2007; Murphy & Dudley, 2009). 
+A more general approach to form a group is suggested by Holland (1993), which is through the recognition of tags. Tags can be from biological traits, as it is in kin selection, but it can also be arbitrary tags such as culture, a way to speak or other ad-hoc recognisable marks. Rioli[a], Cohen and Axelrod (2001) further showed that tag-based donation can support the emergence of cooperative behaviour without the need for memory nor gossip, and thus overcoming the limitations of indirect and direct reciprocity.
+
+
+
+
+Cheaters in tag-based collaboration (later, surviving cheaters)
+Shutter and Shales (2013) defines four types of cheaters; ultraweak, weak, medium and strong cheaters. Very few models manages to survive against strong, or even medium cheaters. Weak cheaters are cheaters that have the potential to help others, but are so low in tolerance that in effect they don’t help anybody else, but can still receive benefits. Their offsprings can however mutate so that the tolerance increases back enough as to make them contributing altruistic parts of society.
+        Medium and strong cheaters however don’t have any tolerance level as they can’t donate at all, and thus can only receive benefit by e.g. displaying a certain tag, but they don’t pay any cost to others displaying that same tag. Medium strong cheaters can mutate back to regain the ability to get a tolerance level and donate when meeting those within that tolerance level. Strong cheaters cannot mutate back the ability to become donors. Strong cheaters are important as similar agents can be found in nature, such as social parasitism or aggressive mimicry (Shutter and Shales (2013). Examples are birds and insects that lay eggs in others’ nests (Zink, 2000).
+Improving tag-based collaboration
+Specialisation and tag-based collaboration
+Skill differentiation can further enhance tag based cooperation (Edmonds, 2006). In skill differentiation, each agent type is given a certain skill of a limited set. This skill means that this agent can create the corresponding resource. In order to survive, each agent requires a threshold amount of resources from each resource type. This means that if no agent donates resources to another agent, then no agent gets the required resources to live, and they die out.
+
+
+Specialisation in Edmonds and similar models have each agent stay within their domain during their lifetime, thus one can decide their specialization at point of creation. Once you choose how many types of resources it should be, or a slider, you can randomly assign an integer to the agent within the limit. E.g. if you have 100 agents with 5 types of resources/skills you in netlogo
+
+
+turtles-own [skill]
+create-agents 100 [ set skill random 5 ]
+
+
+Multi-level multi-group simulations of specialisation and tag-based collaboration
+In Edmonds (2006) only one cooperating skill group aroused at a time, and they all eventually collapsed after being cannibalised by cheaters. This is similar to Wilensky’s (Wilensky, 1997) model where the cooperative grazing cows succeeded better than the selfish cows at first, but where the selfish cows took over once they competed about the same space, by effect eliminating the benefits of cooperation from the cooperating cows, whereby the cooperating cows died out as their benefit where nullified in the presence of cheaters. So as a geographically separated between group-competition, the cooperative cows managed better than the groups of selfish cows; but as a within group competition, or geographically connected and mixed group competition, the selfish cows outperformed the cooperative cows.
+
+
+
+
+  
+  
+
+Cooperative cows perform better at first when they are geographically separated from the greedy cows.
+
+
+
+
+  
+  
+
+Greedy cows takes over the entire area when there is no geographic separation between groups and the two groups are adjoint. This happens as the benefits of cooperation gets nullified by the greedy cows. The grass that the cooperative cows save will be eaten by the greedy cows.
+
+
+
+
+This is consistent with anthropological theories(or whatnot) of the selection of human cooperative traits. 
+
+
+        Altruism seems to be benefitted by a macro-perspective of evolution and in Shutter and Shales (2013) critique of existing cooperative models they suggest between-group benefits of altruism be included in models of tag-based cooperation. Edmonds (2013) built a multi-group version of a simulation including both specialisation and tag-based cooperation. With this model he managed to show that cooperative behavior could be selected and survive seemingly indefinitely in a multi-group simulation, by allowing migration between nearby groups, and thus allowing cooperative agents migrate to new spaces before their existing group gets taken over by medium or strong cheaters. Once a group gets taken over by medium or strong cheaters the local economy and group gets run into the ground, but gets eventually re-seeded by new cooperative altruists who manage to rebuild a functioning group economy.
+  
+  
+
+Phase 1. Tag based collaboration emerges. Some agents move to other groups.
+
+
+  
+  
+
+Phase 2. Cheaters makes the group collapse
+
+
+  
+  
+
+Phase 3. Collaborative agents from other groups refills the now almost empty space with new collaborators and new sustained collaboration emerges:
+
+
+
+
+Comparisons to biological systems
+
+
+Validity problems in social simulations
+        Parametrisation
+Replicability and simulation success
+
+
+
+
+
+
+Suggested research
+* Composite models which includes both direct, indirect reciprocity as well tag-based cooperation, in a multi-level setting with specialisation for resources.
+* Research to find mechanisms for how altruists can survive in-group, without intermittent collapse of the entire group and migration to/from nearby patches, even in the presence of cheaters
+   * E.g. dynamic in-group network perspective as a selection mechanism?
+* An in-group dynamic network perspective in and between-group network.
+* Research is needed to identify how the resource distribution is in-group.
+
+
+Suggested research for social scientists
+* Existing ABM models shows how cooperative behavior in limited settings and short timeframes outperforms selfish behavior. It also identifies strategies for how cooperation can survive in the long term by means of migration in a multi-group setting. 
+   * How does this relate to our globalised society where intermittent societal collapse might not be the preferred method to preserve cooperative behavior? 
+   * Does cooperative behavior outperform selfish behavior also in today’s society?
+   * These models select cooperation/selfishness through intergenerational selection. An agent is either a cooperator (on a scale) or selfish. Humans behavior can change with the social context - how does this, the adaptable human in a social context impact the ability and mechanisms for cooperative behavior to be selected?
+   * How does different types of selfish behavior / cooperative behavior aggregate on a global level in terms of productivity, distribution of resources, and ecological sustainability.
+   * What selection mechanisms at various levels do we have?
+      * Individual level? - money? - Social? - what gets selected, and what decides that what (e.g. culture)?
+      * Macro level? -(money? what role does money play in micro vs macro?)
+   * Can a change of this support the emergence of cooperative, socially-just, and/or high performing organizations? *this:
+* How do you organize society so to increase group selection as compared to node selection?  (increases maximum performance of group? Increases altruism).
+* Possible to also have eco-system selection? Or even system-selection?
+
+
+Discussion and conclusion
+
+
+Illustrations and examples to incorporate into the text:
+
+
+Multi-level competition, tag based cooperation, specialised agents
+
+
+
+
+Illustration research question
+  
+
+Bibliography
+
+
+Argyle, M. (1991). Cooperation: The basis of sociability.
+
+
+Bruch, E., & Atwell, J. (2015). Agent-based models in empirical social research. Sociological methods & research, 44(2), 186-221.
+
+
+Dávid-Barrett, T., & Dunbar, R. I. (2013). Processing power limits social group size: computational evidence for the cognitive costs of sociality. Proceedings of the Royal Society B: Biological Sciences, 280(1765), 20131151.
+
+
+Dudley, S. A., & File, A. L. (2007). Kin recognition in an annual plant. Biology Letters, 3(4), 435-438.
+
+
+Dunbar, R. I. (1998). The social brain hypothesis. Evolutionary Anthropology: Issues, News, and Reviews: Issues, News, and Reviews, 6(5), 178-190.
+
+
+Edmonds, B. (2006). The emergence of symbiotic groups resulting from skill-differentiation and tags. Journal of Artificial Societies and Social Simulation, 9(1).
+
+
+Edmonds, B. (2013, May). Multi-Patch Cooperative Specialists With Tags Can Resist Strong Cheaters. In ECMS (pp. 900-906).
+
+
+Giardini, F., & Vilone, D. (2016). Evolution of gossip-based indirect reciprocity on a bipartite network. Scientific reports, 6, 37931.
+
+
+Hamilton, W.D. (1964). The Genetic Theory of Social Behavior (I&II). Journal of Theoretical Biology. 7, 1-16, 17-32.
+
+
+Holland, J. (1993). The Effect of Labels (Tags) on Social Interactions. Working Paper 93-10-064. Santa Fe Institute. Sante Fe, New Mexico.
+
+
+Miller, J. H., & Page, S. E. (2009). Complex adaptive systems: An introduction to computational models of social life (Vol. 17). Princeton university press.
+
+
+Mitteldorf, J., & Wilson, D. S. (2000). Population viscosity and the evolution of altruism. Journal of theoretical biology, 204(4), 481-496.
+
+
+Murphy, G. P., & Dudley, S. A. (2009). Kin recognition: competition and cooperation in Impatiens (Balsaminaceae). American Journal of Botany, 96(11), 1990-1996.
+
+
+Shutters, S. T., & Hales, D. (2013). Tag-mediated altruism is contingent on how cheaters are defined. Journal of Artificial Societies and Social Simulation, 16(1), 4.
+
+
+Wilensky, U. (1997). NetLogo Cooperation model. http://ccl.northwestern.edu/netlogo/models/Cooperation. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL.
+
+
+Wilensky, U. (1998). NetLogo Altruism model. http://ccl.northwestern.edu/netlogo/models/Altruism. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL.
+
+
+WILSON, EDWARD 0. Sociobiology. Cambridge, Mass.: Harvard University Press, 1975. 
+
+
+Williams, George C. (1992). Natural selection : domains, levels, and challenges. New York : Oxford University Press.
+[a]maybe: Tag-based collaboration helps answer the question of how agents of bounded rationality can coordinate with other heterogenuous agents in an everchanging environment.

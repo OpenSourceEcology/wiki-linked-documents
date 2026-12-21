@@ -1,0 +1,144 @@
+Title: Solving Healthcare White paper
+Source: https://docs.google.com/spreadsheets/d/12p8DlwSXCIxzxT6Xpv7l2RwXvlkWff2C
+Linked from: https://wiki.opensourceecology.org/wiki/Solving_Healthcare
+
+## sheet: Forecast
+Healthcare campus cash forecast
+Case selected		Moderate
+Annual USD in constant 2026 dollars
+		Year 1	Year 2	Year 3	Year 4	Year 5
+Active patients		4000	7000	11000	13500	15000
+Net clinical collection per patient		750	900	900	900	900
+Clinical collections		3000000	6300000	9900000	12150000	13500000
+Enterprise distributions		0	300000	800000	1500000	2000000
+Endowment support		800000	800000	800000	800000	800000
+Recurring grants		1000000	1500000	2000000	2000000	2000000
+Shared savings receipts		0	0	100000	300000	500000
+Total annual receipts		4800000	8900000	13600000	16750000	18800000
+Campus cash requirement		6000000	10000000	14000000	18000000	20000000
+Annual surplus or deficit		-1200000	-1100000	-400000	-1250000	-1200000
+Surplus or deficit excluding grants		-2200000	-2600000	-2400000	-3250000	-3200000
+Cumulative operating cash result		-1200000	-2300000	-2700000	-3950000	-5150000
+Required primary care encounters		11200	19600	30799.999999999996	37800	42000
+Primary care encounter capacity		47520	47520	47520	47520	47520
+Primary care capacity utilization		0.2356902356902357	0.41245791245791247	0.648148148148148	0.7954545454545454	0.8838383838383839
+INITIAL FUNDING REQUIREMENT
+Campus capital		25000000
+Enterprise capital		40000000
+Liquid endowment		20000000
+Minimum unrestricted liquidity		10000000
+Preopening costs		1500000
+Subtotal before operating ramp		96500000
+Peak cumulative operating deficit		5150000
+Total initial resources required		101650000
+UNRESTRICTED CASH ROLL FORWARD
+Opening unrestricted cash		15150000	13950000	12850000	12450000	11200000
+Operating cash surplus or deficit		-1200000	-1100000	-400000	-1250000	-1200000
+Ending unrestricted cash		13950000	12850000	12450000	11200000	10000000
+Remaining cash above minimum reserve		3950000	2850000	2450000	1200000	0
+MATURE CASE FUNDING GAP
+Annual receipts excluding grants						16800000
+Grant independent annual funding gap						3200000
+Additional net clinical dollars per patient						213.33333333333334
+Additional liquid endowment at selected draw						80000000
+Additional enterprises at mature cash yield						64000000
+Annual cash requirements include replacement allocations; enterprise distributions are already net.
+No GAAP income statement, monthly construction schedule or investment return forecast.
+Case changes recalculate this build. Report compares mature cases. All campus inputs are assumptions.
+Funding is contributed equity. Enterprise capital is separate from liquid endowment.
+## sheet: Assumptions
+Healthcare campus assumptions
+Case selected		Moderate
+		2		1 Conservative 2 Moderate 3 Ambitious
+Inputs are planning assumptions in constant 2026 dollars
+		Year 1	Year 2	Year 3	Year 4	Year 5
+Active patients active	patients	4000	7000	11000	13500	15000
+Conservative		2000	4000	6500	8500	10000
+Moderate		4000	7000	11000	13500	15000
+Ambitious		4500	8500	13000	16000	18000
+Net collected clinical dollars per patient active	USD per year	750	900	900	900	900
+Conservative		700	750	800	800	800
+Moderate		750	900	900	900	900
+Ambitious		800	900	950	1000	1000
+Enterprise invested capital active	USD	40000000	40000000	40000000	40000000	40000000
+Conservative		15000000	15000000	15000000	15000000	15000000
+Moderate		40000000	40000000	40000000	40000000	40000000
+Ambitious		60000000	60000000	60000000	60000000	60000000
+Enterprise cash distribution yield active	percent	0	0.0075	0.02	0.0375	0.05
+Conservative		0	0	0.01	0.03	0.05
+Moderate		0	0.0075	0.02	0.0375	0.05
+Ambitious		0	0.01	0.025	0.04	0.05
+Liquid endowment principal active	USD	20000000	20000000	20000000	20000000	20000000
+Conservative		20000000	20000000	20000000	20000000	20000000
+Moderate		20000000	20000000	20000000	20000000	20000000
+Ambitious		20000000	20000000	20000000	20000000	20000000
+Endowment spending rate active	percent	0.04	0.04	0.04	0.04	0.04
+Conservative		0.03	0.03	0.03	0.03	0.03
+Moderate		0.04	0.04	0.04	0.04	0.04
+Ambitious		0.04	0.04	0.04	0.04	0.04
+Recurring grant receipts active	USD	1000000	1500000	2000000	2000000	2000000
+Conservative		1000000	1000000	1500000	1500000	1500000
+Moderate		1000000	1500000	2000000	2000000	2000000
+Ambitious		1000000	1500000	1500000	1500000	1500000
+Shared savings receipts active	USD	0	0	100000	300000	500000
+Conservative		0	0	0	0	0
+Moderate		0	0	100000	300000	500000
+Ambitious		0	100000	400000	800000	1200000
+Campus cost ramp versus mature budget active	percent	0.3	0.5	0.7	0.9	1
+Conservative		0.3	0.5	0.7	0.9	1
+Moderate		0.3	0.5	0.7	0.9	1
+Ambitious		0.3	0.5	0.7	0.9	1
+Campus capital excluding enterprises and endowment		25000000
+Minimum unrestricted liquidity to retain		10000000
+Preopening cash requirement		1500000
+Basis		No contracts or vendor quotes. All campus inputs are analyst planning assumptions.
+Revenue definition		Net clinical collections after discounts denials and bad debt for a defined package.
+Enterprise definition		External free cash after operating costs renewal taxes debt service and reinvestment.
+Endowment definition		Spending policy assumption. Investment returns inflation fees and valuation are not forecast.
+Case comparison		Compare mature cases in report. This workbook recalculates one selected case at a time.
+Service scope		Outpatient campus. Excludes hospital insurance full medical school and major device approval.
+Sources		Financial inputs: feasibility report Sections 9 and 10. Not sourced reimbursement benchmarks.
+## sheet: Budget
+Mature campus cash requirement
+Case selected		Moderate
+Personnel role	FTE	Loaded USD per FTE	Annual USD
+Physicians	12	300000	3600000
+Advanced practice clinicians	6	180000	1080000
+Nurses	14	110000	1540000
+Assistants and community health workers	20	65000	1300000
+Behavioral therapy nutrition and pharmacy	10	120000	1200000
+Faculty administration and leadership	10	135000	1350000
+Technology and facilities	8	100000	800000
+Total personnel	80		10870000
+Supplies testing and purchased services			2030000
+Occupancy utilities maintenance			1500000
+Information systems and security			850000
+Insurance malpractice compliance legal			750000
+Scholarships and training			1250000
+External referral assistance			500000
+Evaluation and open knowledge			400000
+Capital replacement reserve			1000000
+Operating contingency			850000
+Total mature campus cash requirement			20000000
+Replacement reserve is a cash allocation rather than GAAP depreciation.
+Personnel include benefits and payroll burden. All costs require local validation.
+Source: report Section 10. Constant dollars. No campus debt assumed.
+Planning clinician panel capacity	1100		19800
+Encounters per patient annually	2.8
+Clinical days per year	220
+Encounters per clinician day	12
+Total primary care encounter slots			47520
+## sheet: Enterprises
+Moderate enterprise underwriting
+Case selected		Moderate
+Enterprise	Capital USD	External sales	Operating costs	Renewal reserve	Tax debt cash	Distribution
+Housing and leased real estate	20000000	2400000	1200000	300000	100000	800000
+Energy external sales	5000000	650000	150000	100000	50000	350000
+Training implementation	5000000	2500000	1600000	200000	150000	550000
+Farm food operations	4000000	1200000	1050000	100000	0	50000
+Commercial workspace	6000000	1200000	650000	200000	100000	250000
+Total moderate portfolio	40000000	7950000	4650000	900000	400000	2000000
+Moderate net cash yield						0.05
+Source: report Section 9. Separate underwriting illustration for the moderate case.
+Forecast uses selected case capital and yield. Edits here do not alter selected forecast inputs.
+Exclude internal sales. Tax and debt cash are placeholders. Actual debt may remove distributions.

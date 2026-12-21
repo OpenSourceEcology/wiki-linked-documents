@@ -1,0 +1,204 @@
+Title: D3D Frame Development Doc
+Source: https://docs.google.com/presentation/d/1kY7kP4ktcQKncVK8DTZ8BorsePT0FEozmA62Vswyv2w
+Linked from: https://wiki.opensourceecology.org/wiki/Frame_Construction_Set; https://wiki.opensourceecology.org/wiki/Polemidis_Log; https://wiki.opensourceecology.org/wiki/Prusa_i3_MK2_OSE_Mod; https://wiki.opensourceecology.org/wiki/Shile_Log
+
+D3D Mini Frame Extension
+
+
+Frame 8” on each side. 1” wide 
+Frame Cutout 6”x6” 
+Endstop
+Y axis
+Print bed at max Z
+2 lbFilament Spool
+50 lbFilament Spool
+
+Weight Calculations for the Lightest Possible Steel Frame, 14 Gauge
+
+
+[4] 1”x7” strips x 6 sides
+= 168 square inches/144
+=1.2 sf * 3.1 lb/sf 
+=3.7 lb per frame
+
+
+Steel weight per square foot:
+¼” - 10 lb
+⅛” - 5 lb
+16 ga = 1/16” - 2.5 lb
+14 ga = 0.075” steel = 3.1 lb
+8” LONG on each side,
+1” wide 
+
+3D Printed Frame
+
+
+[8] Corner Pieces
+6 mm x 2” x 2” Angle Stock
+
+
+[12] Connecting Pieces
+They slide and snap into the corner pieces
+
+6” LONG on each side
+4” LONG  WITH 1” TAB ON EACH SIDE
+Download 3D Printed Frame Testing Files. Delamination issues exist for 6 mm thick angle. It appears we would have to go to 9-12 mm angle to make it structurally solid. Heated enclosure would help.
+
+3D Printed Frame Snap in Detail
+But these are angles
+
+
+Corner Piece
+Connecting Piece
+Idea: will it be useful to draw these to 2D in freecad may
+
+Yes, start a sketch for these. But these are angles, not flats
+
+
+3D Printed Frame Snap in Detail
+Female hole in Connecting Piece
+Male Piece
+TOP 
+2 mm tab
+1” long
+2 mm indent
+1.5 mm indent
+3 mm hole
+Corner Piece
+Idea: will it be useful to draw these to 2D in freecad may
+
+Yes, start a sketch for these. But these are angles, not flats
+
+
+D3D Geometry - XYYZ Configuration
+Make this in FreeCAD
+
+Make this in FreeCAD
+
+
+Frame
+
+Could reduce frame size to 2” width of edge if move magnet hole to the right and still have 6 magnet holes
+
+2” width of edge
+
+Standard endstop
+or simple 
+microswitch
+
+D3D Frame: 2” width
+4’x8’ sheet of metal
+
+3 Nested frames using 2 or 3 mm mild steel (A36)
+2” edge width
+Outer: 16” square
+Mid: 12” square
+Inner: 8” square - too small, but 2 of these can be placed side by side and edges connected together
+6 pieces make one complete cubic frame
+With 3 nested frames, it is possible to make 3 complete cubic frames
+Cost: $50 materials cost per 6-piece frame
+Assuning $150/sheet ($1/lb)
+For 2 frames, $25 cost per frame
+For 3 frames - $17 cost per frame
+
+
+Fitting Printed Pieces
+
+3 Nested frames using 2 or 3 mm mild steel (A36)
+2” edge width
+Outer: 16” square
+Mid: 12” square
+Inner: 8” square - too small, but 2 of these can be placed side by side and edges connected together
+6 pieces make one complete cubic frame
+With 3 nested frames, it is possible to make 3 complete cubic frames
+Cost: $50 materials cost
+For 2 frames, $25 cost per frame
+For 3 frames - $17 cost per frame
+
+14” frame allows only 7” of travel the long way, and 5” of travel the short way. Same size as Lulzbot Mini, 
+Can optimize carriages so they are even smaller if mag mount is used
+Up to 7x9 inch is possible in that case
+Thus- -7 and -5 less of the dimensions used
+With optimized carriages, we can get to 10”  frame with 3x5 print bed that is still usable for a lot of items
+For example, can trim 1” off this idler piece and 1” off the motor piece, if motor is attached by 3 of 4 bolts.
+
+D3D Frame: 2” width Conclusions
+4’x8’ sheet of metal
+
+3 Nested frames using 2 or 3 mm mild steel (A36)
+2” edge width
+Outer: 16” square - can do 9x11” prints
+Mid: 12” square - 5x7 prints
+Inner: 8” square - 3x11 prints
+Would need to test angle brackets where they expand the size of the usable frame
+Cost: $53 materials cost ($1/lb, 32” of 96” sheet or ⅓ sheet used)
+For 2 frames, $25 cost per frame
+For 3 frames - $18 cost per frame
+ (not including angle iron)
+Cost structure solution: 
+large frame is $53
+Mid frame is $25
+Small frame is $18
+
+
+Angle Iron Angle Iron Extension
+
+Use 2.5”x2.5”x1/8” angle iron to make a 12x12” frame - meaning back up to 5”x7” print bed = Lulzbot Mini size
+Inside-of-frame components are hung on the angle brackets (XX) and on the cutouts (Z)
+Need to test, as this may be too PITA to work with. Or, do no top + bottom, but:
+Top View of Frame
+8”x16” size printer - can do 3x11 prints
+
+Carriage + Magnets
+Magnets or no magnets
+
+Idler Side
+
+Motor  Side
+
+Carriage Side
+
+
+Hole Testing
+Print the attached file and tell me which one fits best. Its 12.5mmΦ, 13mmΦ, and 13mmΦ 2.5mm deep
+
+
+Modularity Strategy
+Use this extruder
+Put an interface plate on motor
+Extruder motor
+Extruder nozzle points down
+Fan
+Carriage
+If magnets affect motor, make the bottom plastic wider
+Carriage
+Quick Connect Tool Mount
+
+
+Nut Catcher
+Nut Catcher is a hexagonal hole that catches a nut.
+Bolt holds the motor. Bolt is allen indentation with a round head
+Extruder Link
+Make thinner
+Tab - need to accommodate it
+Make a CAD file of it 
+Make magent positions match
+Close to edge so hits metal
+
+Magnetic Holding Prototype
+4’x8’ sheet of metal
+
+3 mm steel is used (side holes are not cut in this rapid prototype)
+⅛”x1” angle holds sides using 12x3 mm magnets, n52, 8 lb pull each
+Frame is held securely in place
+Finishing may be:
+Epoxy glue
+Bolt together
+Plastic connector brackets.
+
+8” Square Frame
+4’x8’ sheet of metal
+
+Sides are 8” long
+⅛” x 2” angle is used, so that the frame expa nds to about 12”
+2x2” corner brackets could be 3D printed to fill corner gaps

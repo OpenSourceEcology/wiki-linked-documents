@@ -1,0 +1,182 @@
+Title: Static analysis of backhoe arm
+Source: https://spreadsheets.google.com/ccc?key=0AjK1bz3_JbWNdEg0WWFpUHVLcTd0TGE5X0J2SXJKZ2c
+Linked from: https://wiki.opensourceecology.org/wiki/Jeffrey_Stump_Log
+
+## sheet: Sheet1
+Geometry	Bolt shear load	Maximum cylinder force
+Parameter Aa	58.0	inches	Shear area	0.7853981634	in^2	Cylinder diameter	2.5	inches
+Parameter Ab	42.0	inches	Shear planes	2.0	Maximum pressure	2500.0	psi
+Parameter Ac	42.0	inches	Shear stress	48.0	ksi	Head area	4.908738521	in^2
+Bucket load Fx	300.0	pounds	Phi	0.75	Maximum force	12271.8463	pounds
+Bucket load Fy	-200.0	pounds	Phi*Rn	56548.66776	pounds	Force calculations
+X1	14.25	inches	Bearing load	Bucket tip
+Y1	-14.0	inches	Phi	0.75	M P8 from cylinder	273815.5706	lb*in
+L1	19.97654875	inches	Thickness	0.25	inches	X force on bucket	9462.309137	pounds
+x11	40.25	inches	Edge distance	1.0	inches	Y force on bucket	3500.0	pounds	(estimate from weight of backhoe and tractor)
+y11	6.0	inches	Nom. bolt diameter	1.0	inches	Stress	1261.108727	psi	(estimate using full section of bottom edge)
+L2	40.69474782	inches	Tensile stress	60.0	ksi	Actuator a
+x12	44.25	inches	Phi*Rn	13500	pounds	Min. moment arm	6.0	inches
+y12	10.0	inches	Bucket load estimate	Lift moment	73631.07782	lb*in
+x13	92.5	inches	Bucket load volume	2.2513	ft^3	Boom weight arm	46.25	inches
+y13	0.0	inches	Soil SG	3.0	Stick weight arm	130.5525952	inches
+x21	-26.0	inches	Water weight	62.4	lb/ft^3	Bucket weight arm	157.3578609	inches
+y21	10.25	inches	Add. bucket load	421.44336	pounds	Boom weight	381.0	pounds
+x22	-14.0	inches		Stick weight	259.0	pounds
+y22	18.25	inches		Bucket weight	1273	pounds
+x23	38.0	inches		Weight moment	251750.9291	lb*in
+y23	6.25	inches		Extra strength	-178119.8513	lb*in
+x24	50	inches		Alternate actuator calculation
+y24	6.25	inches		Min. moment arm	14.0	inches
+L7	22.3125	inches		Lift moment	171805.8482	lb*in
+L8	26.5	inches		Boom weight arm	46.25	inches
+L9	28.9375	inches		Stick weight arm	130.5525952	inches
+La	27.125	inches		Bucket weight arm	157.3578609	inches
+Lb	22.0	inches		Boom weight	381.0	pounds
+Theta0	-0.7765488369	radians	0.7765488369	-0.7765488369	Stick weight	259.0	pounds
+Phi1	2.506513899	radians	58	Bucket weight	695	pounds
+Phi2	0.1479786477	radians	0.1479786477	0.1479786477	Weight moment	160798.0855	lb*in
+Theta1	-0.2894487298	radians		Extra strength	11007.76275	lb*in
+X2	54.5381986	inches		5.656854249
+Y2	-19.737905	inches	58
+X3	59.51349979	inches	4.975301189	45.26349979
+Y3	-17.04599525	inches	2.691909746	5.656854249	-3.045995254	45.36587374
+X4	102.9021264	inches
+Y4	-40.40171357	inches	49.27537417
+L3	49.27537417	inches
+L4	27.94749542	inches	27.94749542
+Phi3	1.01844568	radians	42
+Phi4	2.641714629	radians	76.10519036	0.4998780242	2.641714629	2.641714629	76.10519036	2.641714629
+L11	45.36587374	inches
+L10	92.5	inches
+Phi5	0.2043606213	radians	0.2043606213	0.2043606213
+Theta2	-1.012377007	radians
+X5	97.81908305	inches
+Y5	-12.92035315	inches	38.52711554
+X6	110.9619881	inches
+Y6	-18.85870705	inches
+X7	128.3368712	inches
+Y7	-69.31773436	inches
+X8	134.6950267	inches
+Y8	-79.49485861	inches
+L5	53.36665626	inches
+Phi6	0.8395946721	radians
+L6	12	inches
+Phi7	2.914793806	radians
+Phi8	2.075199133	radians
+L12	29.71824902	inches
+Phi9	0.7050777922	radians
+Phi10	1.062655555	radians
+L13	50.38911093	inches
+Phi11	0.1243549945	radians
+Phi12	1.058509392	radians
+Theta3	-0.8213820869	radians
+X9	142.6508412	inches
+Y9	-50.86132337	inches
+X10	156.3831519	inches
+Y10	-74.25340042	inches
+X11	154.4075425	inches
+Y11	-100.6796557	inches
+X	Y
+0.0	0.0
+14.25	-14
+54.5381986	-19.737905
+59.51349979	-17.04599525
+102.9021264	-40.40171357
+97.81908305	-12.92035315
+110.9619881	-18.85870705
+128.3368712	-69.31773436
+134.6950267	-79.49485861
+142.6508412	-50.86132337
+156.3831519	-74.25340042
+154.4075425	-100.6796557
+## sheet: Geometry
+Name [Spreadsheet name]	Item	Units	Comments
+Boom Actuator Length [BAL]	58.0	inches	Current extension of the boom actuator.
+X1	14.25	inches	Global X coordinate of boom hinge.
+Y1	-14.0	inches	Global Y coordinate of boom hinge.
+x11	40.25	inches	Local x coordinate of boom actuator hinge.
+y11	6.0	inches	Local y coordinate of boom actuator hinge.
+L2	40.69474782	inches	Distance from boom hinge to boom actuator hinge [sqrt(x^2+y^2)].
+Theta1	-0.13	radians	Angle of L2 from global X axis, assumed, adjust to set error metric to zero.
+Error metric	0.1020010878		Error metric for Theta1, set to zero.
+Stick Actuator Length [SAL]	42.0	inches	Current extension of the stick actuator.
+Bucket Actuator Length [BuAL]	42.0	inches	Current extension of the bucket actuator.
+x12	44.25	inches
+y12	10.0	inches
+x13	92.5	inches
+y13	0.0	inches
+x21	-26.0	inches
+y21	10.25	inches
+x22	-14.0	inches
+y22	18.25	inches
+x23	38.0	inches
+y23	6.25	inches
+x24	50	inches
+y24	6.25	inches
+L7	22.3125	inches
+L8	26.5	inches
+L9	28.9375	inches
+La	27.125	inches
+Lb	22.0	inches
+## sheet: Cylinder Strength
+Name [spreadsheet name]	Item	Units	Comments
+Head diameter [D]	2.5	inches	This is the diameter of the driveshaft piston head in the hydraulic cylinder.
+Shaft diameter [Ds]	1.25	inches	This is the diameter of the driveshaft.
+Maximum pressure [P]	2500.0	psi	This is the maximum hydraulic pressure of the system.
+Maximum compressive force
+Head area	4.908738521	in^2	Area of the driveshaft piston head (pi*D^2)/4.
+Maximum compressive force	12271.8463	pounds	Maximum compressive force of this cylinder (Pressure times head area).
+Maximum tensile force
+Shaft area	1.22718463	in^2	Area of the driveshaft (pi*Ds^2)/4.
+Tension head area	3.681553891	in^2	Area of the driveshaft tension head (Area of the overall piston head minus the area of the driveshaft).
+Maximum tensile force	9203.884727	pounds	Maximum tensile force of this cylinder (Pressure times tension head area).
+## sheet: Item Weight List
+Name [spreadsheet name]	Item	Units	Comments
+Bucket
+Volume	625.944	in^3	Volumes given by sketchup.
+Material density	0.284	lb/in^3	0.284 lb/in^3 is the density of most mild steel.
+Weight	177.768096	pounds	Weight is given by volume times material density.
+Bucket Brackets
+Volume	101.3029	in^3
+Material density	0.284	lb/in^3
+Weight	28.7700236	pounds
+Stick connector plates
+Volume	411.7188	in^3
+Material density	0.284	lb/in^3
+Weight	116.9281392	pounds
+First links back from bucket
+Volume	119.3704	in^3
+Material density	0.284	lb/in^3
+Weight	33.9011936	pounds
+Link spacers
+Volume	15.2236	in^3
+Material density	0.284	lb/in^3
+Weight	4.3235024	pounds
+Second bucket links
+Volume	99.0144	in^3
+Material density	0.284	lb/in^3
+Weight	28.1200896	pounds
+Stick tubing
+Volume	497.824	in^3
+Material density	0.284	lb/in^3
+Weight	141.382016	pounds
+Boom plates
+Volume	742.1706	in^3
+Material density	0.284	lb/in^3
+Weight	210.7764504	pounds
+Boom tubing
+Volume	597.3888	in^3
+Material density	0.284	lb/in^3
+Weight	169.6584192	pounds
+Joint block
+Volume	1488.2976	in^3
+Material density	0.284	lb/in^3
+Weight	422.6765184	pounds
+Actuator
+Volume	861.6915	in^3
+Material density	0.284	lb/in^3
+Weight	244.720386	pounds
+Total
+Total Weight [TW]	1579.024834	pounds
+## sheet: Form Responses 1
+Timestamp	Untitled Question

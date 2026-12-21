@@ -1,0 +1,168 @@
+Title: Prusa i3 Modular Build Video
+Source: https://docs.google.com/presentation/d/1tYLD884G2CyYxh2Avr_SVcB24JPKtNGo19CQLayf964
+Linked from: https://wiki.opensourceecology.org/wiki/Prusa_i3_Modular_Build_Video; https://wiki.opensourceecology.org/wiki/Tobbens_Folgertech_Kit_Assembly_Log
+
+Module 7 - Extruder head (Marcin rev in light blue)
+
+
+Extend the red and black fan wires with 1 meter of 20-gauge wire, taking care to stagger the connectors so they do not touch. Cover the connection with heat shrink. 
+
+Strip off 15mm of insulation from the other end of the fan wires and form a hook, then tin the wires.
+
+Plug in one of the long motor harnesses, then arrange all of the wires neatly with the wire wrap.
+
+---------------------------------------------
+
+First, strip the wires: (1) strip 1 cm off the end of the long red heater element wire; (2)  cut off the connector and strip 1 cm off the end of the short fan wires - but cut them off so one wire is 2 cm longer than the other so their connection will be staggered; (3) for the two 1 m fan extension wires, strip 1 cm off one end and 2 cm off the other.
+
+Tin all the wires that you stripped. Using pliers, wind a hook on the 2-cm exposed end of the 1 meter wires.
+
+Cut 3 cm of heat shrink, put it over the 2 short fan wires. Extend the fan wires with the 1 meter wires. Use the non-hooked end for this connection. Note that the connections are staggered so they do not touch. Cover the connection with heat shrink and heat gun the connections. 
+
+Plug the motor wire into the motor, then arrange all of the wires neatly with the wire wrap, arranging the wires so they are all directed to the back of the fan (as in picture I just sent). Tape up the wire bundle 2 more times outside of the wire bundle, at 5” intervals - so it holds together neatly. This completes the fan module, ready to be plugged and attached to the controller and frame.
+
+
+
+Module 6 - End Stops
+
+
+With the connector facing to the left, attach the end stop to the plastic clamp with the clamp facing towards the right, using two bolts and lock nuts.
+
+End stop 2 is attached the same way, but with the clamp facing towards the left, the same as the connector.
+
+End stop 3 is attached by inserting the long bolt through the middle hole and through the clamp itself. This may be left loose for now.
+
+
+
+
+
+Stand the end stop holders with the flat side facing you and the clamps on the bottom. 
+
+Take the first end stop with the connector facing up. Put a bolt through the bottom right hole of the board into the middle hole of the end stop holder and another bolt through the hole above. Tighten both nuts.
+
+Take the second end stop with the connector facing down. Attach it through the middle hole of the end stop and the middle hole of the end stop holder, as well as the hole above.
+
+Take the third end stop board with the plug facing down. Attach the end stop through the middle hole of the board and the bottom hole of the holder, using the longer bolt.
+
+
+Module 5- Bed Motor 
+
+Attach the pulley to the bed motor with the teeth toward the motor, taking care that the end of the shaft is flush with the pulley. Tighten the two set screws.
+
+With the connector facing away from you, attach and tighten the motor mount bracket with the slotted holes on the right, using four bolts and lock washers. 
+
+Loosely mount two bolts and 4mm T-nuts into the slot closest to you, with the T-nuts on the outside.
+
+
+
+
+
+Take the bed motor and slip the pulley onto the shaft with the pulley teeth toward the motor - until the end of the shaft is flush with the end of the pulley. Tighten down the 2 set screws on the pulley.
+
+Mount the angle bracket on the motor so that the electrical connector is facing up and the bracket face is facing to the right. Tighten the 4 face screws to secure the bracket, making sure that you use the lock washers. 
+
+Mount 2 screws and T-nuts in the bottom slot of the bracket, with the T-nuts towards the outside..
+
+Module 4 - Print Bed (Rev 2 - Joshua)
+
+Snap the linear bearings into the bearing holders. Use 2 zip ties to secure each bearing, and snip off the excess.
+
+Attach but do not tighten the bearing holders and the belt holder to the aluminum plate, with the belt holder teeth facing towards the pair of bearings on the right. Carefully insert the smooth rod through the pair of bearings to align them, and then tighten down all of the hardware. Ensure the smooth rod moves freely, and remove it.
+
+
+Strip 2cm off the black 16g wire, and 1cm off the red wire. Tin the ends of the wires as well as the three terminal pads. Solder the black wire to both pads 2 and 3, and solder the red wire to pad 1, looping the wires so they meet in the middle. Insert the glass tip of the thermocouple into the hole in the middle, and secure all wires in place with kapton tape. Tape the wires together every 10-15cm for neatness.
+
+Attach the aluminum plate to the heated bed at the corners, with the wiring coming towards you and the two bearings on the left. Use a spring between the plate and the bed, and tighten the thumbscrew just until the end of the bolt is flush with the face of the nut.
+
+Attach the belt to one side of the belt holder with a zip tie, and snip off the excess.
+
+
+Question: are your screw sizes correct for the bearings? If they are within 1-2 mm of the heated bed, that is too long. Our screws were too long, such that they came too close to the heated bed and made bed leveling impossible in some cases. We may need to get bearing screws 2 mm shorter.
+
+Marcin - You have the bolt head on the inside and the nuts are on the bearing holder side, correct? I have no issues running my bolts this way, but if you did it the other way it would cause a problem.
+
+
+Module 4 - Print Bed 
+
+Snap in the linear bearings into the bearing holders. Use 2 zip ties to secure the bearings, and snip off the zip tie excess.
+
+Take the aluminum plate to attach the bearing assemblies, with the bearing pair on the right hand side. Screw the single bearing assembly down all the way, and screw down the bearing pair loosely. Insert the smooth rod gently through the bearing pair to align them, and with the rod in place, screw down the bearing pair all the way. Take out the smooth rod. Screw down the belt holder into the left pair of the middle screw holes, with the opening of the belt holder facing right. 
+
+Strip the red and black power wires ½ cm on one end. On the other end, strip the red wire ¾ cm, and the black wire 1.5 cm. Tin the 4 exposed wire ends. Solder the power wires to the heated bed on the smooth surface of the bed, with the red wire to the #1 pad on the right hand side, with the red wire pointing to the right so that it can be arranged in a loop. For the black wire, solder to both the #2 and 3 pads - the wire pointing left. Insert the thermocouple into the small hole in the middle, stretching its wire down the middle between the pads, and attach the thermocouple with kapton tape near the head of the thermocouple. Loop the power wires up and then use kapton tape to fix the power wires and thermocouple to the bed. Tape the wire bundles together with electrical tape every 5 inches for neatness.
+
+Screw the heated bed to the aluminum plate on the corners, with the the wiring toward the aluminum plate and pointing down if the bearing pair is oriented to the left. Use a spring at each corner to maintain a space between the heated plate and the aluminum plate. The nut should be on the bottom, and tightened down until the end of the screw is flush with the face of the nut.
+
+Attach the belt to one side of the belt holder and secure with a zip tie, and snip off the excess.
+
+
+
+Question: are your screw sizes correct for the bearings? If they are within 1-2 mm of the heated bed, that is too long. Our screws were too long, such that they came too close to the heated bed and made bed leveling impossible in some cases. We may need to get bearing screws 2 mm shorter.
+
+Module 3 of Assembly Order - Z Motors (Final)
+
+Take one motor, insert the coupler on the motor shaft so that the shaft just reaches the first perforation in the coupler. Tighten the set screw. Place the motor on top of one of the angle brackets, and also put the acrylic square over the bracket, with the smaller second hole of the acrylic facing left when looking at the face of the motor. Tighten down both the acrylic and angle bracket using 4 screws.
+
+Take 2 t-nuts, and fasten them loosely in the elongated holes, with the t-nut on the outside. Use one bolt and t-nut per hole.
+
+Take the plastic filament holder, and attach it through the left front screw of the stepper motor on the back face of the motor.
+
+Repeat for the second stepper motor assembly. The differences are that on the second motor, the smaller hole in the acrylic is now on the right side, and there is no plastic filament holder. 
+z
+z
+z
+Rod Hole on left side
+Rod Hole on right side
+Filament Holder
+
+Module 2 - Extruder Slide - (Final)
+
+Beginning with the 3D printed carriage, snap in the three linear bearings. Use one of the smooth rods to ensure that the two side by side bearings are properly aligned, and make certain that the rod moves easily. Use two zipties for each bearing, and cut off the excess.
+
+Mount 2 linears bearings each into the right and left 3D printed pieces, taking care that they don’t stick out of either side.
+
+Take the 2 small idler bearings and mount them into the left hand printed piece, with the bearing flanges away from each other. The small bolt should have its head fall in to the recessed bolt hole. Tighten the lock nut, gently, so that the plastic is squeezed together. 
+
+Mount the pulley on the stepper motor with the teeth towards the motor, pushing the pulley onto the shaft until it sticks out of the pulley between 3 and 4 mm. Tighten down the 2 set screws.
+
+With the nut holder facing up, attach the stepper motor with 3 screws to the flat side of the 3D printed right piece, so that the stepper motor plug also faces up.
+
+Slowly and carefully insert both of the smooth rods into the extruder carriage, then with the flat sides of all of the 3D printed parts facing up, insert the rods into the left and right parts. Squeeze the assembly together, this will be adjusted later.
+
+Take the belt, and fix it to one side of the carriage. Wind the belt around the idler, and the pully, with the belt teeth facing toward the pulley and idlers. Do not secure the belt to the other side of the carriage yet.
+
+Module 2 - Extruder Slide (Rev 2, Obsolete)
+
+Take the carriage and snap in the 3 linear bearings. Use 2 zip ties for each bearing to secure the bearings to the carriage, and cut off the excess zip tie ends.
+
+Beginning with the 3D printed carriage, snap in the three linear bearings. Use one of the smooth rods to ensure that the two bearings side by side are properly aligned, and make certain that the rod moves easily. Use two zipties for each bearing, and cut off the excess.
+
+Mount 2 linears bearings each into the right and left 3D printed pieces, taking care that they don’t stick out of either side.
+
+Take the 2 small idler bearings and mount them into the left hand printed piece, with the bearing flanges away from each other. The small bolt should have its head fall in to the recessed bolt hole. Tighten the lock nut, gently, so that the plastic is squeezed together. 
+
+Mount the pulley on the stepper motor with the teeth towards the motor, pushing the pulley onto the shaft until it sticks out of the pulley between 3 and 4 mm. Tighten down the 2 set screws.
+
+With the nut holder facing up, attach the stepper motor with 3 screws to the flat side of the 3D printed right piece, so that the stepper motor plug also faces up.
+
+Insert the smooth rods into the left 3D printed piece by spinning them as they are being inserted until they bottom out. With the smooth part of the left hand 3d printed piece facing you and the nut holder facing up - mount the carriage on the smooth rods, with the smooth part of the carriage facing you and the wider part of the carriage on top.
+
+Next, with the flat sides of the 3d printed pieces facing you, and with the nut holders facing up - stick the smooth rods with the carriage in place into the right hand 3d printed piece until the smooth rods bottom out.
+
+Take the belt, and fix it to one side of the carriage, zip tie it, and cut off the excess zip tie. Wind the belt around the pulley and idler, with the belt teeth wrapped toward the pulley and idlers. Do not secure the belt to the other side of the carriage yet.
+
+
+Module 1 Script Revision B
+
+Module 1 - The Frame 
+
+First, loosely install two l-brackets into each of the side beams. Now secure the beams together with four more L-brackets. (Show the bottom rectangle frame in the video - you cut out and moved to the vertical frame already. Vertical frame happens later.)Use the short beam stub (I am referring to the spool holder 2020 stub) to align edges while holding the pieces together, and tighten the setscrews into place.  (This is still the bottom frame. What I mean is this)
+
+Install the two left bed bushings exactly 90mm from the left side of the frame and secure them tightly. (show that measurement is to base of bushing, not the upper part. Use a combination square - get yourself one for the video - as we will be using them in the build. Ignore the right bed bushings - they should not be installed because if loose, they will fall out in subsequent handling, and if they are ‘loosely tight’, that is just extra work that you have to undo later on. This build is tight: no unnecessary work is allowed)  and then loosely mount two corner brackets in the middle of the front beam. (Note that I moved the bed bushings up in build order - because if 2 people are available to work together - it is faster if the second person works on the top frame, including power supply mount, since the top frame takes significantly longer to build than the bottom frame.
+
+To build the vertical frame, insert 2 L-brackets for the spool holder in the left beam, and mount the top beam using two more L-brackets. (Do this with beams flat on the table to get better flatness, and once again use spool holder stub for alignment. Don’t worry about the 90 deg angle - that will self-align once the top frame is attached to the bottom frame) Attach the vertical frame exactly 90mm from the rear of the base (show clearly how the top frame inserts into the L-brackets). Take out the front set screw for each of the vertical beams, and mount the vertical rod bushings using those holes. Tighten the vertical frame and bushings, and insert the smooth rods  - and tighten them. (rods need to be tightened now to the bushings- it’s too easy to forget this step later)
+
+Mount the power supply, starting with bracket mounting to the power supply, followed by attachment to the frame.  Then unbolt it and leave the brackets on the frame.
+
+The short stub is aligned with the long side of 1 and the end of 2, so they are automatically aligned. This is quick and leads to quality alignment while tightening the frame.
+2
+1

@@ -1,0 +1,70 @@
+Title: Electrical Engineering Design
+Source: https://docs.google.com/presentation/d/1uTcg3AopzwKvo7Yju4fve4igLf-8v39Q5LvTjdXCUqI
+Linked from: https://wiki.opensourceecology.org/wiki/Electrical_Engineering_Approval_for_Seed_Eco-Home; https://wiki.opensourceecology.org/wiki/Hybrid_Photovoltaic_System
+
+vBOM: Routing of PV to Inside of House
+Metallic conduit is required indoors
+PV wire or THWN-2 is wet or dry 90C, whereas THHN is 90C dry. Roof wire can be UF.
+If using LFNC, wires are derated to their 60C rating
+LFNC should not be used on roof.
+Southwire LFMC - 80C. LFMC - rated 150C in dry, 70C in wet location
+Southwire LFNC - 80C, UV ok
+½” – bend radius of 6.5”
+UF is $2.5/ft for 10 ga
+THHN 10 ga  is 56 cents per strand or 60 red
+THHN is 30 cents locally
+68
+48
+67
+Conduit body or bend
+LFMC
+LFMC
+3 wire total with 10 ga ground (30A)
+1
+4 wire, surface mount
+4 wire, surface mount
+Penetrates Inside wall
+DC In  disco enters box from Inside wall
+240 feed to inverter. Note side knockouts are 1.5”, which allows 2 4/0 wires. Do we go in the bottom knockouts then?
+Square D QO 30AQO2L30SCP30A interior disconnect for usability. Tech draw.
+40A?
+Homeline
+Tech draw
+30A standard
+AC In disco
+DC Disco
+6 ga exposed on roof for grounding frames
+Roof pic
+x2
+x2
+x2
+
+PV System Finalization
+Fused PV combiner  500V max + DC breakers + lightning protection
+Wanxiang 230W panels 6.2 kW
+750 gge saved if gen efficiency were ⅓. Does not count distribution/transmission losses. If those are 50%, then we have 1500 GGE.
+Sungold 6kW Inverter + Manual. Has islanding protection.
+30A AC Breaker
+360 VDC
+Standard Home Runs from House
+100A Transfer Switch
+unfused.
+Leviton PoN Quick Wire CSED. 
+Unbonded. Bonded only at Exterior Junction Box
+Ground Rod
+System Design Requirement:
+Hybrid Mode - for daytime use - Allows for up to 5kW of off-grid solar power, even when utility grid is down. And at any time - allows for  power - up to 6 kW of the inverter rating - being supplied by a combination of solar power and grid power, with solar priority. 
+Grid Only  Mode - allows for 100A of grid power, any time the grid is available - to run higher power loads
+
+Junction Box
+Meter Base
+8A SC, 37V OC, Vmpp 31 VDC
+Inverter max 450V + 27A
+9 pieces series, 3 strings parallel
+3 strings - 27 panels -are 24A SC and 335V - within spec
+1640x992x38 mm size each
+64.6”x39”x1.5”
+Hybrid or 
+Grid Mode
+Selector
+100A AC Breaker

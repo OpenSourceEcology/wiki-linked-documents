@@ -1,0 +1,37 @@
+Title: OSE SEO Checklist
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdERlLTRSc3NBRU9TdVAwVHR2QS1obFE
+Linked from: https://wiki.opensourceecology.org/wiki/SEO_Checklist
+
+## sheet: Sheet1
+META TAGS
+Unique page title for each page
+Title no more than 5-10 words, or 60 - 120 characters
+Meta description tags are compelling and include keywords and phrases for that page
+Meta description tags are 20 to 30 words, start with several strategic keywords and apply to the specific page
+To prevent Google from displaying descriptions pulled from other directories where you have limited control over what is said (Yahoo directory of DMOZ.org), use tag: <meta name="robots"content="noodp,noydir"/>
+CONTENT AND STRUCTURE
+Text that is near the top of each page, beginning paragraphs, or headings contains the keywords used for that page.
+Site balanced heavier to text than graphics and text as graphics (rather than HTML) are limited or not used. Note: BING likes content-rich pages, at least 300 words of text per page.
+Add ALT = tag for each graphical image on site. Also helps visitors who turn off graphics when viewing websites. See example in row discussions.
+No frames or intros and/or limited use of Flash. If this is a must, have a “skip intro” or “view this site in HTML” option
+No redirect pages or cloaking (pages, text or links that can be viewed by search engines but not visitors). Redirects, if needed, should be 301 redirects. This tells the SE’s that this page has changed URLs. It is meant to be temporary.
+If built as ASP, PERL, or COLD FUSION, “?” in URL has been addressed.
+Create an XML sitemap file for Google, BING, and Yahoo (Use AutoMapit’s free sitemap generator.)
+No “Under Construction” pages. If needed, use 301 redirect (after 15 or 30 seconds)
+No multiple pages, subdomains, or domains with substantially duplicate content. Or duplicated from other sites.
+Use Robots Meta Tag file to guide the engines. Use <meta name="robots" content="index,follow"> tag within the header code to tell the robot to index that page and follow the links on that page.
+Use Robots.txt file to exclude pages from search as appropriate. Robots.txt file is more widely used by SE's than Robots meta tag, and indicates areas of your site you do not want included in search -- directs SE’s on what pages you don't want indexed or spidered.
+Text links contain relevant keywords for that page whenever possible.
+Page content addresses one to two keywords per page. If you have many keywords, you may need to build more pages to cover each one effectively to avoid “keyword stuffing” your pages.
+LINK STRATEGY
+A minimum of 3 links to your site from other RELEVANT websites (links from web pages that are read by your target audience and have title and description tags that reflect their relevance). There is no limit to the number of outbound links you provide, if they are relevant, meaningful and not broken.
+Text links are included, in addition to logo links.
+Only one URL is used for links.
+Includes cross-links within site. Further notes in row discussions.
+MAINTENANCE: SUBMISSIONS, UPDATED CONTENT, ACCURACY
+No Broken Links. Example: 401 not found etc.
+Clean, Validated HTML. Use: http://validator.w3.org/ or http://htmlhelp.com/tools/validator/ to test your code
+All content updated regularly with fresh, original content. New and relevant content is critical in SEO success from Google to BING.
+Post new press releases immediately upon issue, provide an excerpt on home page.
+Refresh schedule for adding new content (minimum weekly). Includes blogs, home pages, and e-newsletters.
+Submission to search engines or until indexed. Check if indexed by typing your URL into search box. See row discussion for further notes.

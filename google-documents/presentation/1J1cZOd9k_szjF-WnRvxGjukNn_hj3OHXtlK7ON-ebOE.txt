@@ -1,0 +1,120 @@
+Title: design/performance issues
+Source: https://docs.google.com/presentation/d/1J1cZOd9k_szjF-WnRvxGjukNn_hj3OHXtlK7ON-ebOE
+Linked from: https://wiki.opensourceecology.org/wiki/Thunderhead_Filament_Extruder
+
+Thunderhead Filament Extruder
+
+https://github.com/techfortrade
+$1000 BOM cost
+
+Overall Issue
+1.75 mm filament setting
+Inconsistent Diameter and Roundness
+Largest stepper motor - expensive - motor + power supply = $330 USD
+Can control speed easily
+Throughput - 1 kg/hr. About 2x in more recent version.
+4000 oz in torque with 3x reduction - 50-70 RPM 
+
+Notes - Dec 28, 2017 Meeting
+https://github.com/TechforTrade/Thunderhead-Filament-Extruder
+Cooling tube is heated. Zone 3&4. Nozzle has a heater - zone 5
+Heating zone 1&2 is on the auger
+Matt began on PET since end of 2014
+Began on HDPE in 2012
+Torquey hydraulic motor - $70. 
+Large Stepper - good for experimenting, but $330. Later can use dedicated motor, 
+Heat tape on cooling tube - 
+
+Primary  Diameter Sensor
+Function:
+Controls out feed
+Secondary sensor will influence
+Brass cooling tube cools down plastic before it exits the extruder. Increases viscosity and melt strength of filament
+Issues
+$20 parts cost for diameter sensor as oppose to $1500
+Cheap Optics and Laser
+Collimated beam isn’t Perfect so the shadow of the filament isn’t exactly the same width as the filament. There is variation
+Solution
+A map is is made to account for the variation. This calibration process takes time. 
+
+Few cm between nozzle and water surface
+Width Sensor is partially under water
+Brass cooling tube - Extruder necks down
+Nichrome heating tape around cooling tube
+
+Breaker Plate
+Function:
+Straightens the path of melt after screw
+Corrects screw beat
+Issues
+Inconsistent flow
+Flakes may not flow well
+Solution
+Finer grinding of flakes?
+More heat?
+Different screw
+Breaker plate
+Threaded hole so you can take this plate off by screwing in a 3 mm screw
+
+Feed Throat
+Function:
+Flakes of plastic grip on barrel
+Grooves make the plastic grip on wall
+Flakes slide against screw
+Hopper is above mid of feed throat
+Issues
+This actually works pretty well
+Grooves
+
+Viscosity
+
+Chain extenders extend chains so viscosity goes up
+It’s a chemical additive
+Can also be tumbled in vaccuum to extend the chain 
+
+Scaling Flake Production
+
+Paper shredder may do it
+Get an industrial granulator - 
+Rotating blades + screen
+Typical is 12mm flakes for larger extruders
+
+Electronics Contain 4 Microcontrollers
+2: Arduino Nano can handle data processing of Width Sensor
+Measures diameter
+Puts in a set point - runs a PID controller to maintain a set point
+Out feed is controlled directly by Arduino Nano
+There are
+Main Arduino Coordinates everything - all that happens on main extruder body. Heat body, run screw. Displays menu.
+3: Diameter sensor 2. End of water bath.
+3: 
+
+Movement of Filament in Waterbath
+Wavyness in water bath is an issue
+Rollers at exit of bath can aggravate this
+Screw Beat - irregularity in feed screw
+Inconsistent flow
+Outfeed rollers don’t always grip perfectly. 
+Air bubble may jam on the rollers
+Sometimes can slip on rollers
+
+Grinder
+$150 without motor
+Makes Amazing flake
+
+Cons
+Verrrrrry Sloooooow
+Prepping the bottles to go onto the grinder is time consuming.
+
+
+Next Steps on Extruder
+
+Cleaning up frame shape, better electronics enclosures
+Diameter sensor fix + feedback control. 1.6-1.8 is go
+Currently - in 1 hour - make a spool of filament - will turn into 5 pieces of filament
+Diameter can vary, as there is a diameter sensor on the printer
+On the printer, there is runout detection - so you don’t lose your print
+Above 2 mm or below 1.2 mm - buckles so much that you don’t get good printing.
+Even with Direct Drive
+This is a case for 3mm filament
+Next steps: consider going to 3 mm filament

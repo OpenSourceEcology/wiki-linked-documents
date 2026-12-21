@@ -1,0 +1,19 @@
+Title: CAM files from Sketchup
+Source: https://docs.google.com/presentation/d/1rhS7A4Lup1ZuA5z47X8Afj84tOIyXlqiUDbkC2qqhp0
+Linked from: https://wiki.opensourceecology.org/wiki/How_To_Generate_CAM_Files_from_Sketchup
+
+How to Generate CAM Files from Sketchup
+Using LibreCAD, Sketchup, and RecordMyDesktop
+
+Example file- 3” Hub
+D=4.25
+D=3.25
+Bolt Holes 6.5” on center, 8 holes - means 6.5” from center to center of holes
+
+See Wiki Page with Videos
+
+Written:
+perspective mode is unchecked in camera menu
+camera->standard views->top
+File->export->2D->.dxf
+if it’s a 3d object for cutting, just copy a face or delete other dimensions

@@ -1,0 +1,73 @@
+Title: GVCS Conceptual Design
+Source: https://spreadsheets.google.com/ccc?key=0ArpE5Y9PpJCXdFBjZDVHaUxFNF9kSmhtUVFqbXMxeEE
+Linked from: https://wiki.opensourceecology.org/wiki/Concepts; https://wiki.opensourceecology.org/wiki/Conceptual_Design_Spreadsheet; https://wiki.opensourceecology.org/wiki/OSHW-OSE-Dev-6_In_60
+
+## sheet: Modules
+0.0	Priority (1=highest)	Global Village Construction Set Modules	Used in	Conceptual Diagram	Description	Development Brief	Concept Video Script	Concept Video	Conceptual Specifications and Description	Concept Discussion	Parts Sourcing + Verification	Design for Prototyping and Design for Fabrication	Study of Prior Art	Design Rationale	Systems Engineering Breakdown Diagram	Interface Design	http://opensourceecology.org/wiki/Control_Cab_Module	Selection of Specific Technology Choices	Functional Diagram and Logic	Development Pathway Definition	Cinceptual Calculations and Cost		3D Concept Modeling	Concept Animations	Technical Specifications
+1.0	1.0	microtrac			http://opensourceecology.org/wiki/Microtrac_Description	http://opensourceecology.org/wiki/Microtrac_Development_Brief	http://opensourceecology.org/wiki/Microtrac_Concept_Video_Script	http://www.youtube.com/watch?v=YaUSy8Y0MWM
+2.0	1.0	ironworker			http://opensourceecology.org/wiki/Ironworker_Description	http://opensourceecology.org/wiki/Ironworker_Development_Brief	http://opensourceecology.org/wiki/Ironworker_Concept_Video_Script	http://www.youtube.com/watch?v=jKIs3y_nyyw
+3.0	1.0	truck			http://opensourceecology.org/wiki/Truck_Description	http://opensourceecology.org/wiki/Truck_Development_Brief
+4.0	1.0	backhoe			http://opensourceecology.org/wiki/Backhoe_Description	http://opensourceecology.org/wiki/Backhoe_Development_Brief	http://www.youtube.com/watch?v=cstGvVrB1Xc&feature=youtu.be	http://www.youtube.com/watch?v=cstGvVrB1Xc		http://opensourceecology.org/wiki/Backhoe_Concept_Discussion	http://opensourceecology.org/wiki/Backhoe_Suggested_Parts
+5.0	1.0	Car			http://opensourceecology.org/wiki/Open_Source_Automobile_Description	http://opensourceecology.org/wiki/OSE-Wikispeed_Hybrid_Overview					https://docs.google.com/a/opensourceecology.org/spreadsheet/ccc?key=0ArpE5Y9PpJCXdFBjZDVHaUxFNF9kSmhtUVFqbXMxeEE#gid=0
+6.0	1.0	Bulldozer			http://opensourceecology.org/wiki/Bulldozer_Description	http://opensourceecology.org/wiki/Bulldozer_Development_Brief
+7.0	1.0	HydraFabber				http://opensourceecology.org/wiki/HydraFabber_Development_Brief
+8.0	1.0	3D Printer			http://opensourceecology.org/wiki/3D_Printer_Description	http://opensourceecology.org/wiki/3D_Printer_Development_Brief						CNC Torch/Router Table		http://opensourceecology.org/wiki/CNC_Torch/Router_Table_Description	http://opensourceecology.org/wiki/CNC_Torch/Router_Table_Development_Brief
+9.0	1.0	CNC Circuit Mill		http://mtm.cba.mit.edu/toolheads/spindle/makeit.html	http://opensourceecology.org/wiki/CNC_Circuit_Mill_Description	http://opensourceecology.org/wiki/CNC_Circuit_Mill_Development_Brief							http://mtm.cba.mit.edu/fabinabox/dev/spindle/overview.html
+10.0	1.0	Diode Laser Cutter			http://opensourceecology.org/wiki/Laser_Cutter_Description	http://opensourceecology.org/wiki/Diode_Laser_Cutter_Development_Brief
+11.0	1.0	CNC Torch/Router Table			http://opensourceecology.org/wiki/CNC_Torch/Router_Table_Description	http://opensourceecology.org/wiki/CNC_Torch/Router_Table_Development_Brief				https://docs.google.com/a/opensourceecology.org/document/d/1Ds_jZl5PbGyri6nsNE-LoAV6se8sXWp7lEwsUm0uH7Q/edit
+12.0	1.0	LifeTrac Redesign for Tractor Construction Set			http://opensourceecology.org/wiki/LifeTrac_Redesign_Description	http://opensourceecology.org/wiki/LifeTrac_Development_Brief
+13.0		stepper motor controller module	CNC Circuit Mill, CNC Multimachine, CNC Torch Table, 3D Printer, HydraFabber		http://opensourceecology.org/wiki/Stepper_Motor_Controller_Description	http://opensourceecology.org/wiki/Open_Source_Stepper_Motor_Controller_Development_Brief					http://www.reprapdiscount.com/electronics/36-drv-8825-designed-by-kliment-pololu-compatible-driver.html								http://opensourceecology.org/wiki/Stepper_Motor_Controller_Block_Diagram
+14.0		quick attach wheel module - 1-7/8"	mictotractor, tractor		http://opensourceecology.org/wiki/1-7/8"_Quick_Attach_Wheel_Module	http://opensourceecology.org/wiki/Universal_Rotor_Development_Brief					http://opensourceecology.org/wiki/Universal_Rotor_Suggested_Parts
+15.0		bulldozer geardown	bulldozer		http://opensourceecology.org/wiki/Bulldozer_Geardown_Description	http://opensourceecology.org/wiki/Bulldozer_Geardown_Development_Brief			http://opensourceecology.org/wiki/Bulldozer_Geardown	http://opensourceecology.org/wiki/Bulldozer_Geardown_Concept_Discussion	http://opensourceecology.org/wiki/Bulldozer_Geardown_Suggested_Parts										http://opensourceecology.org/wiki/Bulldozer_Geardown_Conceptual_Calculations
+16.0		control cab module	bulldozer, truck, tractor	http://opensourceecology.org/wiki/Control_Cab_Module	http://opensourceecology.org/wiki/Control_Cab_Descrption	http://opensourceecology.org/wiki/Control_Cab_Module_Development_Brief
+17.0		CNC Router Module	CNC Torch/Router Table			http://opensourceecology.org/wiki/CNC_Router_Module_Development_Brief
+19.0		3D print head module	3D pinter, HydraFabber			http://opensourceecology.org/wiki/3D_Print_Head_Development_Brief							1.0
+20.0		heated bed module	3D printer, HydraFabber			http://opensourceecology.org/wiki/Heated_Bed_Module_Development_Brief							1.0
+21.0		cartesian robot module	3D printer, CNC Circuit Mill, laser cutter, HydraFabber			http://opensourceecology.org/wiki/Cartesian_Robot_Development_Brief
+22.0		laser diode module	laser cutter, HydraFabber			http://opensourceecology.org/wiki/Laser_Diode_Module_Development_Brief
+23.0		Hydrafabber controller module	HydraFabber			http://opensourceecology.org/wiki/Hydrafabber_Controller_Module_Development_Brief
+24.0		CEB press controller	brick press			http://opensourceecology.org/wiki/CEB_Press_Controller_Development_Brief
+25.0		hydraulic pressure switch module	brick press			http://opensourceecology.org/wiki/Hydraulic_Pressure_Switch_Development_Brief
+26.0		bulldozer blade	bulldozer			http://opensourceecology.org/wiki/Bulldozer_Blade_Development_Brief
+27.0		bulldozer geardown	bulldozer			http://opensourceecology.org/wiki/Bulldozer_Geardown_Development_Brief
+28.0		3" steel wheel attachment to shaft	bulldozer, tractor, microtractor			http://opensourceecology.org/wiki/3"_Steel_Wheel_Attachment_to_Shaft_Development_Brief							4.0
+29.0		1-7/8" steel wheel attachment to shaft	bulldozer, tractor, microtractor			http://opensourceecology.org/wiki/1-7/8"_Steel_Wheel_Attachment_to_Shaft_Development_Brief
+30.0		articulated pivot module	bulldozer, tractor, truck			http://opensourceecology.org/wiki/Articulated_Pivot_Module_Development_Brief
+31.0		box beam module - all	many			http://opensourceecology.org/wiki/Box_Beam_Module_Development_Brief			STL				1.0
+32.0		3" pivot plate module	tractor, bulldozer, truck, universal rotor			http://opensourceecology.org/wiki/3"_Pivot_Plate_Module_Development_Brief			sketchup by Sam Carlisle				1.0
+33.0		1-7/8" pivot module	tractor, microtractor, universal rotor			http://opensourceecology.org/wiki/1-7/8"_Pivot_Plate_Development_Brief
+34.0		tractor track module	tractor, bulldozer			http://opensourceecology.org/wiki/Tractor_Track_Module_Development_Brief
+35.0		MictroTrac track module	mictotractor			http://opensourceecology.org/wiki/Microtrac_Track_Module_Development_Brief							1.0
+36.0		Ironworker frame module	ironworker			http://opensourceecology.org/wiki/Scalable_Iron_Worker_Development_Brief			BOM work
+37.0		car suspension module	car, truck			http://opensourceecology.org/wiki/Car_Suspension_Module_Development_Brief
+38.0		articultated steering module	truck, tractor, bulldozer, backhoe			http://opensourceecology.org/wiki/Articulated_Steering_Module_Development_Brief
+39.0		backhoe side-to-side pivot module	backhoe			http://opensourceecology.org/wiki/Backhoe_Side-to-Side_Pivot_Module_Development_Brief
+40.0		backhoe bucket module	backhoe			http://opensourceecology.org/wiki/Backhoe_Bucket_Development_Brief
+41.0		backhoe stick and boom	backhoe			http://opensourceecology.org/wiki/Backhoe_Stick_and_Boom_Concept_Specification			Sketchup in progress
+42.0		backhoe feet	backhoe			http://opensourceecology.org/wiki/Backhoe_Feet_Development_Brief
+43.0		backhoe quick attach mount	backhoe			http://opensourceecology.org/wiki/Backhoe_Quick_Attach_Development_Brief
+44.0		microtrac control module	mictotractor			http://opensourceecology.org/wiki/MicroTrac_Control_Module_Development_Brief
+45.0		microtrac quick attach module	mictotractor			http://opensourceecology.org/wiki/Microtrac_Quick_Attach_Module_Development_Brief
+46.0		microtrac base module	mictotractor			http://opensourceecology.org/wiki/Microtrac_Base_Development_Brief
+47.0		microtrac doughnut attachment hub	mictotractor			http://opensourceecology.org/wiki/Midrotrac_Wheel_Hub_Development_Brief
+48.0		steel wheel module - 1-7/8"	mictotractor, tractor			http://opensourceecology.org/wiki/1-7/8"_Steel_Wheel_Development_Brief
+49.0		steel wheel module - 3"	truck, tractor, bulldozer, backhoe			http://opensourceecology.org/wiki/3"_Steel_Wheel_Development_Brief					http://opensourceecology.org/wiki/3_Inch_Universal_Rotor_Suggested_Parts
+50.0		lifetrac loader module	tractor, truck, bulldozer			http://opensourceecology.org/wiki/LifeTrac_Loader_Module_Development_Brief
+51.0		50 hp Power Cube module	tractor, bulldozer, truck, power unit			http://opensourceecology.org/wiki/50_hp_Power_Cube_Development_Brief
+52.0		car drive wheel module	car	http://opensourceecology.org/wiki/Modular_Car_Wheel_Unit		http://opensourceecology.org/wiki/Car_Wheel_Drive_Module_Development_Brief
+53.0		car steering module	car			http://opensourceecology.org/wiki/Car_Steering_Module_Development_Brief
+54.0		car front brake module	car			http://opensourceecology.org/wiki/Car_Front_Brake_Module_Development_Brief
+55.0		car body module	car			http://opensourceecology.org/wiki/Car_Body_Module_Development_Brief		http://opensourceecology.org/wiki/Wikispeed_Sketchup
+56.0		car interior module	car			http://opensourceecology.org/wiki/Car_Interior_Module_Development_Brief
+58.0		car frame module	car			http://opensourceecology.org/wiki/Car_Frame_Module_Development_Brief							1.0
+59.0		Lifetrac track module	tractor			http://opensourceecology.org/wiki/LifeTrac_Track_Module_Development_Brief
+62.0		truck suspension module	truck			http://opensourceecology.org/wiki/Truck_Suspension_Module_Development_Brief		http://opensourceecology.org/wiki/Truck_Suspension_Module
+63.0		Bobcat standard quick attachfor LifeTrac	lifetrac, bulldozer			http://opensourceecology.org/wiki/Bobcat_Quick_Attach_Standard_Module_Development_Brief		http://opensourceecology.org/wiki/Bobcat_Standard_Quick_Attach_for_LifeTrac	Reseach standard
+64.0		backhoe boom and stick	backhoe			http://opensourceecology.org/wiki/Backhoe_Boom_and_Stick_Module_Development_Brief		http://opensourceecology.org/wiki/Backhoe_Stick_and_Boom_Concept_Specification	Sketchup in progress
+65.0		heavy duty precision motion module	CNC multimachine			http://opensourceecology.org/wiki/Heavy_Duty_Precision_Motion_Module_Development_Brief							1.0
+66.0
+67.0
+68.0
+69.0
+70.0
+70.0

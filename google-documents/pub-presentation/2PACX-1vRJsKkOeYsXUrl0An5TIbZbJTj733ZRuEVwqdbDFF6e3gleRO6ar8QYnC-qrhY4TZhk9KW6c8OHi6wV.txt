@@ -1,0 +1,101 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRJsKkOeYsXUrl0An5TIbZbJTj733ZRuEVwqdbDFF6e3gleRO6ar8QYnC-qrhY4TZhk9KW6c8OHi6wV/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Sara_Bajor_Log; https://wiki.opensourceecology.org/wiki/Sara_Kit_Certification
+
+## slide 1
+Motor
+
+Electronics Testing
+Measure time from beginning to end of entire procedure.
+
+Thermistor
+
+Thermistor
+
+MOSFET
+
+Heated Bed
+
+Fan
+
+Extruder
+Motor
+
+Time for testing all electronics:________________________________75 minutes___________________
+3m: Upload code to Arduino -
+Connect cord and zip tie cord to the Power supply
+Picture 1 - Solder - 7, 8, 9, mosfet, heat bed + attach, power cable. 1 - 27 minutes for wires. 3 min to connect to power supply, 48 seconds for cable tie.  - Show power light on and cable tie for cord to power supply.
+3m: Solder the power connection on the Arduino.Picture 2 - 3 min - show the solder joint on the back of Arduino. A Little bit of cold solder.
+Tin all wires to Power Supply and MOSFET, connect MOSFET to power. Connect Wire to Heated Bed.
+Picture 3 - 3:45 minutes  - MOSFET red light is on representing proper power connection
+Insert the jumpers on the RAMPS board
+Picture 4 - 2 min. Extra ones on z stepper connections.
+Mount the Stepper Drivers on RAMPS
+Picture 5 - 4.25 min
+Connect RAMPS shield to Arduino. 1.25
+Connect arduino power wire to Power Supply - 1 min. Connect second set of terminals on RAMPS to the Power Supply. These supply the heat bed signal.
+Connect LCD Screen and 2 thermistors to controller. Tape thermistor temporarily to Heated bed. Connect MOSFET signal wire to controller. Tape MOSFET down to plexiglas. Set temperature of heated bed to 50 using LCD screen.
+Connect extruder heater block including thermistor. Heat to 210.
+Heat tighten extruder nozzle with socket wrench
+Run the extruder motor to test it - with M302 S0(allows cold extrusion) via Cura
+Picture 6 - LCD with extruder temp showing 210 and bed temp 60.
+Wire everything to controller.  Start with wiring all motors - 6 total - and connect to ramps.
+Draw a vertical line on shaft flat end of motors to mark position of shaft (from the top)
+Picture 7 - 6 motors connected in a line with vertical line visible
+Run x, y, z motors by 100 mm, and verify that they move properly by observing the shaft ends.
+Once all motors run successfully - reset and move shafts back so the lines are vertical. Move each motor a controlled amount - by 10 mm of distance.
+Picture 8 - 5 motor shafts moved by 10 mm of distance + 6th motor shaft also moved by ? amount
+Connect the 2 endstops + probe. Put a metal object by the z probe to trigger it, and press down on the 2 endstop levers to trigger them.
+Connect fan to the Power Supply.
+Picture 9 - fan running, closeup, so blur of picture shows direction when taken in daylight. This verifies that the spin direction is correct.
+Picture 10 - RAMPS controller with all the 16 components connected, everything turned on via LCD,  and all indicator lights showing on components
+Heat bed + extruder heater are turned on to 60 and 210. Caution when hot.
+3 probes are triggered
+Extruder fan is running
+Disassemble and pack. Make sure to tighten all terminals on power supply.
+
+LCD Screen
+
+Endstop
+
+Endstop
+
+Z Probe
+
+RAMPS
+
+Heater Block
+
+Motor
+
+Motor
+
+Motor
+
+Motor
+
+50m
+
+Power Supply
+
+## slide 2
+Electronics Testing
+
+Picture 1 - 3 - Power supply - zip tie was loose, and wire could move in and out. Also, need to place wire on TOP of the power supply flange - as shown, the wire will be resting on the table with power supply sitting on top of it.
+Picture 2 - 3 - Power to Arduino - Cold solder.
+Picture 3 - 5 - Power to Heated Bed. Good.
+Picture 4 - 3 - Jumpers. Extra ones on z stepper connections.
+Picture 5 - 5 - stepper drivers.
+Picture 6 - 5 - power and feedback to 2 heaters.
+Picture 7 - 4 - Motor shafts with marker line on flat end. 6 motors connected in a line with vertical line visible. Draw line on flat end, and replug wires so all move in same direction.
+Picture 8 - 3 - Motor motion.  Inconclusive. Are all moving correctly? Is the broken wire what the issue was?
+Picture 9 - 5 - fan running. Fine. All we need to know is that the fan works.
+Picture 10 - 5- Nice. This shows all heaters and sensors are working.
+
+
+
+41/50
+
+50m
+
+75 minutes

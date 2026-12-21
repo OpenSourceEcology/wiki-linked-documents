@@ -1,0 +1,93 @@
+Title: Incubator Pins
+Source: https://docs.google.com/spreadsheets/d/1CNm0ShCosIjGQaqwsAf5Js13qIrQvaWCFf_WXlK4pLI
+Linked from: https://wiki.opensourceecology.org/wiki/Alec_Log
+
+## sheet: Sheet1
+Arduino	Relay Shield	Adafruit Motor Shield	H&T Shield		Arduino	Relay Shield	Arduino Motor Shield	H&T Shield		Arduino	Relay Shield	DFRobot Mot Shield	H&T Shield
+13.0	Stepper 2	13.0		Dir B	13.0
+12.0	Stepper 2	12.0	Dir A	12.0
+11.0	Stepper 2	11.0		PWMB	11.0
+10.0	Relay 4	Stepper 2	Switch 1	10.0	Relay 4	SCL	Switch 1	10.0	Relay 4		Switch 1
+9.0	Stepper 2	Switch 2	9.0		Brake B	Switch 2	9.0		Switch 2
+8.0	Relay 3	Stepper 2	Switch3	8.0	Relay 3	Brake A	Switch3	8.0	Relay 3		Switch3
+7.0	Relay 2	Stepper 1	S_SCL	7.0	Relay 2		S_SCL	7.0	Relay 2	Digital I/O	S_SCL
+6.0	Stepper 1	6.0	-	6.0	Digital I/O
+5.0	Stepper 1	Jack 1	5.0	-	Jack 1	5.0	Digital I/O	Jack 1
+4.0	Stepper 1	Jack 2	4.0			Jack 2	4.0	Digital I/O	Jack 2
+3.0	Stepper 1	Jack 3	3.0		PWMA	Jack 3	3.0		Jack 3
+2.0	Relay 1	Stepper 1	Jack 4	2.0	Relay 1	Jack 4	2.0	Relay 1	Jack 4
+1.0	1.0	1.0
+0.0	0.0	0.0
+Arduino	Relay Shield	Adafruit Motor Shield	H&T Shield
+13.0	Stepper 2
+12.0	Stepper 2
+11.0	Stepper 2
+Humidifier	10.0	Relay 4	Stepper 2	Switch 1
+9.0	Stepper 2	Switch 2
+Heater	8.0	Relay 3	Stepper 2	Switch3
+7.0	Relay 2	Stepper 1	S_SCL
+6.0	Stepper 1
+5.0	Stepper 1	Jack 1
+4.0	Stepper 1	Jack 2
+3.0	Stepper 1	Jack 3
+2.0	Relay 1	Stepper 1	Jack 4
+1.0
+0.0
+## sheet: Route 2
+	Arduino Mega	Expansion Shield
+		1 - MOTOR SHIELD	2.0	3.0	4.0
+	D0
+	D1
+	D2 - PWM	SM 1
+	D3 - PWM	SM 1
+	D4 - PWM	SM 1
+	D5 - PWM	SM 1
+	D6 - PWM	SM 1
+	D7 - PWM	SM 1
+	D8 - PWM	SM 2
+	D9 - PWM	SM 2
+	D10 - PWM	SM 2
+	D11 - PWM	SM 2
+	D12 - PWM	SM 2
+	D13 - PWM	SM 2
+	D14
+	D15
+	D16
+	D17
+	D18
+	D19
+	D20
+	D21
+	D22
+	D23
+	D24
+	D25
+	D26
+	D27
+	D28
+	D29
+	D30
+	D31
+	D32
+	D33
+	D34
+	D35
+	D36
+	D37
+	D38
+	D39
+	D40
+	D41
+	D42
+	D43
+	D44
+	D45
+	D46
+	D47
+	D48
+	D49
+	D50
+	D51
+	D52
+	D53
+	D54

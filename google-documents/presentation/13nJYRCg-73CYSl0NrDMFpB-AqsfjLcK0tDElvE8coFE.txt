@@ -1,0 +1,548 @@
+Title: Dev Team - Oct 31, 2017
+Source: https://docs.google.com/presentation/d/13nJYRCg-73CYSl0NrDMFpB-AqsfjLcK0tDElvE8coFE
+Linked from: https://wiki.opensourceecology.org/wiki/Josh_Krokowski_Log; https://wiki.opensourceecology.org/wiki/October_2017
+
+OSE Dev Team Meeting Agenda
+Tue Oct 31, 2017
+1 PM CST USA time
+
+
+Intro
+Review of Tractor Build
+Regroup and Reorganize
+Poduct Demos
+Microtractor
+Remote Controller
+Work Allocation
+T
+Task Allocation
+Note taker
+Meeting Working Doc
+Burndown Master
+
+Demo of Microtrac, Bucket, turns in circles.
+Built remote controller
+Regrouping, Lifetrac,
+Good hours logged spike during workshop
+Changes to built MC from CAD due to issues or incomplete design fab instructions
+Wiring had to be extended, tight spaces and geometry interfered. Cylinder distances not exact.
+Vertical moved inside frame and motor moved in. Motor mounting most significant difficulty
+Teaching at workshop of basic torching, welding, grinding skills good enough to build tractor that can drive good.
+Reworked tooth bar so outside teeth cut path wide enough for tracks.
+Bigger cooler and fan (1268 hayden cooler) 8” fan for smaller PC. Fan on top of grate not protected so PC frame needs to be extended taller.
+Engine was up higher due to bottom rubber mounts not included in CAD
+Used 2 bolts instead of one on sleeve for support on motor plate mount, but one may work.
+Clamps were sufficient to retain arm set
+Fitting? Had to go down to tracks changed
+Middle piece unneeded. Clamps on wheel mounts changed
+Went to 10” tracks instead of 9” slightly smaller space not a problem
+Loader arms 0.5 x 5 steel torched one then used as pattern drilled through multiple sheets.
+Loosely mounted arms on shaft then first welded bottom cylinder mount
+QA lined up plates with tractor to find pin attachment mount plates position
+Loader reach is good, dump height, etc.
+Valves and speed fast added flow control valve to slow it down for safety.
+Tooth bar teeth are sharp and it is is removable for straight edge bucket use
+Remote control boxes arduino and Xbee RC allows remote control via wireless to solenoids
+Need to regroup and update CAD to actual build, take measurements, outline changes, notes, divide tasks
+D3D printer prusa control doesn’t need end stops knows it’s head position if moved
+Roberto has not received printer yet
+Matt on robotics team still installing GPS system on tractor at FeF
+Will work on taking measurements on MC after hydronics in next few days to prioritize correcting CAD and documentation on MC changes
+Priority at FeF is torch table
+Dev team members at workshop can help note changes on MC in task list (see slide below)
+Mobile video recording stations for time lapse documentation in workshop
+No more builds without torch table, but designs should be simple so minimal workshop tools can be used
+Tech for trade filament maker decided to go fully open source PET plastic extruder good for recycling
+LT Cab, arms, shaft, cylinders, tracks fit.
+
+Notes
+
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+Matt on robotics team still installing GPS system on tractor at FeF
+Cylinder Mounting
+Do Calculations for lift force
+Do calculations for mounting strength
+Shaft vs not
+Pin mounting
+Straddle the cab
+Power Cube Mounting
+Master Power cube is higher or equal level with other power cubes
+40” width requirement for 2 Power Cube
+
+Tensioner -
+Two plates across work well
+Cannot move side to side
+Can move up and down
+Clean access to the nut for tensioning
+Cab
+Width - 24” between vertical arms
+Use 2” tubing
+Disadvantage is having to drill holes
+Machine Width
+Determined by 45” or less female plate of bobcat QA
+Facts
+45” wide 
+We need arms to connect to MQA (Male Quick Attach)  as simply as possible
+
+LifeTrac Requirements
+
+Cab
+arms
+Power cubes
+Quick attach
+Mounting Tang on the Loader - Loader Tang
+Bottom part of the loader arm
+frame
+Hydraulic Controls
+tensioner/
+Drive sprocket
+Tracks
+Idler + shafts
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+This gets complicated!
+LifeTrac Requirements
+
+Mounting Tang on the Loader - Loader Tang
+Bottom part of the loader arm
+Loader arm
+Loader arm
+
+      MQA (2 sides connected together)
+       (45” wide)
+Curl cylinder
+Curl cylinder
+Cross bar for attaching Loader Arm Cylinder
+Pin Plates
+Tang is a piece of 1” thick steel
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+Update MicroTrac CAD
+Listen to this video if you haven’t  been at the build event
+Marcin takes pictures of as-built detail
+Examine other as-build pictures from others during the workshop
+Documentation Request Form for workshop participants
+Lex and Josh - can do some things already
+Remote collaborators - take a look at as-built pictures
+Secondary priority - take build time data from the video timelapses
+Work on LifeTrac CAD
+CNC Torch - testing/finishing
+3D Printer - upgrade on the extruder
+Replicating the Prusa Extruder
+Filament Maker - 
+Lyman
+Tech For Trade
+Task List
+
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+Product
+
+Notes:
+ 
+ 
+OSE Linux testing: issues
+ 
+Discussion about specifications of the minitractor design, while showing the CAD File.
+ 
+Focus job on the tractor, current state of the tractor.
+Not technically acurate:
+Motor is up,
+Mounting plate is not correct
+Path array draw a line, etc. (FreeCad knowledge)
+42 inches
+Make 9 inches the tracks
+Tracks are not lind out with the idlers
+Shaft is looking good….
+ 
+20 inches height of the power cube…
+ 
+Shaft goes the whole way to hold loaders
+ 
+To Do: make a Geometry to put the loader
+Because the tracks are so height on the back there is not so much space,
+Requirement: put the center of gravity as low as possible
+ 
+Missing the idlers: need to be tensioned
+Put a shaft through the middle of the frame or under the frame, or through the frame;
+ 
+Mount two motors so that : assembly mount the motor on some ckind of a plate against the vertical so that …lower the sprocket all the way down, take a pin and then connect the track,
+ 
+34 tracks; put 40 , sprocket is sticking too much..       	
+ 
+Bobcat standard                                                                    
+ 
+ 
+Next Steps:
+ 
+ 
+Promo video October 30; still doing the filament maker
+Experimental torch build; October 14 -15 Saturday Sunday;
+ 
+Change in the setup of workshop, 1sst half day, focus on manipulating freecad and generate drawings
+ 
+Heavy duty: 200 pounds milling/ force, belt drive for heavy duty machines.
+Calculations indicate that is possible that you it can be slower,
+But speed of machining throughput, produce 1 per day…. Low Volume production
+This is the value proposition
+ 
+Previous build: heavy duty drills…Main take away: We know how it works, use hydraulics for the heavy duty motors, and stepper motors for the drives on the axis,
+200 pounds per inch of belts, duplication or quadruplication of belts, using the same universal axis…. Core technology universal Axis…
+ 
+ 
+New workflow to generate full exploded views…
+ 
+ 
+Roberto: This procedure is easier
+ 
+Problem quality of the image,
+It should be possible to improve the image quality
+ 
+Workflow for importing assemblies
+ 
+Is the power cube and assembly or separated in parts;…
+Keep it as a one part;
+ 
+ 
+ 
+Gasifier: Talked to someone: We are still planning for gasifier, smaller version with  better carburetor, click to see the notes, print in ceramics. Printing clay, Print the core of the gasifier, is a very high temperature carbon monoxide, charcoal is the fuel, it burns… is very high temperature….
+ 
+Discussion about the OSE linux:
+ 
+ 
+ 
+Problem to download, bandwidth limiter, in chromium,
+Not well provided links for Christian
+ 
+ 
+Michel: wokflow of 3d parts webgl is being still develop
+Problem Freecad doesn't export MTL file
+Find developer Python;
+
+
+Questions/Comments
+MT Motor hose routing looks better underneath for front power cube. Above debris caught in tracks may more likely to cause damage in the tight space.
+Can we reduce the length of the QA female plate in order to fit the commercial QA male plates? The length of the commercial QA female plate is 45”, and instead of fit it to the bucket, we can fit it to the QA male plates.-roberto
+Just from looking at the MT CAD that toothbar looks time-consuming to build. I think cutting a sheet in half with a tooth pattern such that you make two bars might be faster and almost as effective. Not sure how fast a human could cut that obviously for CNC that would be easy. Maybe cutting it out of thinner material and then bolting both pieces to the bucket would work ok too.
+On Lyman Filament Extruder, total print volume looks to be ~1250 cm3, which appears to work out to be just over 1kg of filament using some calculators on the internet.  We will track our prints a bit more concretely.  This gives us a cost of just over $500, but this includes bags of 100 nuts etc.  We have also been investigating motors for the precious plastic shredder, and some sort of open design reducer to broaden the range of repurposed motors that could be used (or motors from other parts of the GVCS) will probably be a follow up project for the USU open source club, as well as trying to use stepper motors etc. to run the spooler.

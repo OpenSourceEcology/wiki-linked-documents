@@ -1,0 +1,115 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vTuPuNNMKgsH5_AQiJcggmvbyMLxX27ZOrb10RrKc0_9EuD7AqvIlKs5uWgagDufUv0XuRoCEnMh1Sp/pub
+Linked from: https://wiki.opensourceecology.org/wiki/Generalized_Controller_Construction_Set
+
+## slide 1
+3DPrinter - Torch Table - Heavy Duty CNC Machine
+
+1. Problem Statement
+a. 3D Printer + Torch Table + HD CNC Machine
+2. Generalized Arduino + CNC Motion
+3. Control Architectures
+a. TCP/IP
+b. Serial
+c. Memory Card
+4. Toolpath Generation
+5. Modular Software Architectures for Controlling Anything from 3D Printers to Sprinklers
+6. Motion Code Interpretation, such as G-Code
+
+## slide 2
+Problem Statement
+
+Just like the 3DP Construction Set uses common parts throughout, the CNC/Automation controller should be universal to minimize System Parts Count, and to allow for highly modular replacement of parts
+Microcontroller is separate
+Cat5 is used for signal and power for rapid connectability (300V rated)
+Bundle carries 4 signal pairs
+Signal pairs are split using Cat5 splitters as  needed
+Universal Cat5 cable is used throughout, reducing 5-10 wire types to 1
+Stepper drivers are separate
+Relays are separate (drive extruder heater, heated bed, etc)
+Interoperability with RAMPS, Melzi, RAMBO, etc by pin mapping abstraction
+
+## slide 3
+Arduino 3D Printer + Universal Controller
+
+Arduino
+Power adapter
+
+36V
+Power Supply
+
+TB6600
+
+step
+
+dir
+
+ground
+
+TB6600
+
+TB6600
+
+TB6600 5A driver
+
+Relay
+
+X
+
+X
+
+y
+
+z
+
+Breakout
+
+X,x,y,z
+drive
+
+Extruder + 2 Thermistors + Ground
+
+3 endstops
+
+Extrdr
+
+## slide 4
+CAM Toolchain
+
+Auto Bed Leveling
+
+Conversion of G-Code to Motion (g-code interpreter)
+
+## slide 5
+CNC Controls - Functional Diagram
+
+CAD
+
+2D
+
+3D
+
+Toolpath
+
+g-Code (motion)
+
+3D Scan
+
+Drafting
+
+Ancillary functions (heating, fluid, gas turn-on)
+
+Control software or scripts using computer or microcontroller
+
+Microcontroller + Control Electronics
+
+Stepper Driver
+
+Power Handling
+
+Sensing
+
+Stepper Motors and other Active Elements
+
+## slide 6
+Key Milestones from 2016 Roadmap

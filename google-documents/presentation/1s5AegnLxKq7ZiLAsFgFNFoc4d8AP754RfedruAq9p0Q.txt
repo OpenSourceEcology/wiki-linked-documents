@@ -1,0 +1,288 @@
+Title: Heated Bed - D3D v18.10
+Source: https://docs.google.com/presentation/d/1s5AegnLxKq7ZiLAsFgFNFoc4d8AP754RfedruAq9p0Q
+Linked from: https://wiki.opensourceecology.org/wiki/3D_Printer_Manual; https://wiki.opensourceecology.org/wiki/Laser_Cutter_Manual
+
+Heated bed has the following parts:
+[1] “14 gauge speaker wire” - 30 inch
+[1] Thermistor with 2-pin female dupont connector
+[1] sheet of “3M 2 sided adhesive tape” - 8 inch by 8 inch
+[1] PCB Heatbed
+[1] sheet of PEI print surface
+
+
+II. Instructional
+Parts List
+
+Solder work - 6 minutes
+Surface gluing  - 11 minutes
+Taping down wires  - 5 minutes
+Include bed holder?
+
+
+II. Heated Bed
+Tools List
+
+Assembling the heated bed requires the following tools:
+Kapton tape
+Solder
+Wire strippers with cutter
+Soldering iron
+Scissors, razor, or sidecutters for cutting Kapton tape
+JB kwik Weld
+
+
+Include bed holder?
+
+
+I.Introduction
+Heated Bed
+The heated bed is the surface on which the extruder prints 3D parts. It rests on the bed holder between the two z-axes, providing the vertical movement so things can be printed on a flat surface. 
+The bed is heated so that objects being printed will stick to it and then can be pulled off easily after it cools. This is because the surface of the heat bed - PEI - has a property of sticking to plastic when hot, and releasing when cold.
+
+
+I.Cut List
+Heated Bed
+These are parts that are cut from stock material, and not purchased in the ready-to-use size
+[1] 14” gauge speaker wire” - 30 inch
+Separate the wires 1” on one end and 6” on the other
+ Strip ½” from each wire using wire srippers -  except for the black wire on the 6” side - which should be sripped 1” 
+[1] “3M 2 sided adhesive tape” - 8 inch by 8 inch
+[1] 8”x8” sheet of PEI print surface, cut with heavy scissors or shears
+
+
+In order to heat up, the PCB Heatbed is connected to a power source which flows current through the circuit on the bed. The PCB Heatbed itself is a giant resistor. As electricity passes through it, it gets hot. 
+The temperature of this PCB Heatbed is regulated through the thermistor, which measures the heat bed temperature. This thermistor is connected to the control panel, which sends electricity through the heated bed so that the heat bed reaches the desired printing temperature. The printing temperature can be between 40-120 degrees Celsius. 
+Although the PCB Heatbed itself is a giant copper circuit, there is a layer of PEI (polyethylimine) plastic that is pasted to the top of the heated bed with double-sided adhesive tape. The PEI plastic is the layer on which the 3d printer prints objects.
+This PEI Plastic is sticky to the plastic 3D prints when it’s hot and unsticky when it’s cool. Printing on the PEI Plastic when it’s hot makes it so that the 3d printed objects can stick well to a 3D printed surface. Then they can be removed easily once the print is finished and the bed cools off.
+II. Functional Knowledge
+Heated Bed
+The heated bed has a copper printed circuit with many lines. Current going through the copper circuit heats up the bed..
+The printing surface is made of PEI plastic - Polyetherimide - 
+The thermister detects the temperature.
+The temperature is controlled by the MOSFET, a solid state switch which regulates the heating of the bed based on the information from the thermister.
+It’s a simple resistor. That’s flat and square. When they resist they get hot. 
+The thermister sends information back to the control board so it knows when to stop sending it power that makes it hotter. This lets you regulate the temperature.
+MOSFET is a switch that turns on the heated bed by a signal from 
+The arduino gets a signal from a thermistor. The arduino tells he MOSFET when to allow power from the power supply to control the temperature. (If it’s less than x, turn it on, if it’s more than y, turn it off)
+It’s a solid state switch that doesn’t spark. It lasts forever. It’s part of the switching mechanism that controls the temperature.
+(put the definition of MOSFET into glossary. For now, just define how it acts as a interface between being on or off).
+Call.
+Introduce self.
+Do you offfer diff public events?
+We run 3d printer workshops.
+We’re interested in running a free public workshop that people canpariticpate in the library.
+==
+[put on hold: connect you to 3d printer person]
+Value Proposoition: how to build it.
+Schools: curriculum
+Acropedia?: joshua pierce: use his curriculum.
+==
+Get information: ask how widespread 3d printers are
+Get name: Robby
+Scenario 1: library w/a  3d printer
+
+We'd like to see if we can host a workshop at the library for free.
+We go through a build.
+We have a design build from scratch from off the shelf parts.
+We do training.
+We can also talk about how to design parts.
+==
+offer that as ane ducational opportunity.
+we are a nonprofit
+we also run workshops
+thihs is just an intro
+ppl who sign up can participate
+real hands on immersion xp
+what it means to build something that's technical.
+==
+we have a 1 month immersion program, 4 of us here, developing training assets, instructionals.
+like to offer workshop, training our people, to be leaders of such workshops, take it to diff communities in california and chicago.
+==
+in the local area, free
+if ppl want to take them home.
+just where we can build a demo.
+==
+[i'll go find my schedule]
+==
+ideal for us, bc we want to do several of these in the near future.
+==
+what do you need?
+* need 5 hours of time (9am-5pm) (lunch: 11:30-2:30pm) start: 10 or 11am. have room for rest of day.
+* space with tables
+* each build, 4x8 table...
+* a specific progrmaming room
+* schedule for the 15th. right now.
+* ask for keys, they will set you up however.
+
+publicizing
+* upto 24 people -- 12 ppl
+* 8 people ideal
+* 
+
+[clarification]
+
+[how to publicize]
+* facebook account?
+* social media...
+* send forward a flyer
+* 
+
+3 printers missouri 
+m2maker gear
+simpliefied 3d...
+print off hundreds of things
+generic business 3d printing programs
+free from the library
+have a queue
+running it during hours
+
+can i get your email?
+rjohnson@sjpl.lib.mo.us
+
+ok that's great. plan to start at 10am.
+
+flyer...
+call us and register?
+we could have a sign up sheet.
+folks prefer this.
+==
+do other ones have a library?
+==
+rolling hills
+
+SM: instagram, FB
+
+III. Instructional
+Heated Bed
+
+Step 1: Prep your soldering iron
+We will be soldering wires in this module. Set up your soldering iron or locate it in the workshop. 
+Use a high temperature (at least 650 degrees F)  on your soldering iron.
+
+
+Step 2.1: Apply the adhesive onto the PCB Heatbed
+Peel the backing off of the double-sided adhesive.
+Place the adhesive’s bottom edge carefully onto the blank side of the PCB Heatbed - 3/16” from the edge. Note that there will be about 3/16” space between the adhesive and the aluminum bed all around. Rub slowly back and forth as you flatten out the entire adhesive onto the PCB Heatbed. 
+Applying the adhesive flat is the first step towards polished 3D prints. A flat surface allows for a great quality first layer on all your prints. However, if you have bumps caused by trapped air pockets, the plastic sheet should smooth it out in the next step.
+III. Instructional
+Heated Bed
+
+
+Step 2.2: Check for air bubbles 
+Look for any air bubbles on the adhesive.
+Cut them with a razor blade or pop them with a pin. Then smooth it out so that the air bubble is no longer there.
+This ensures that the adhesive is as flat as possible.
+
+Step 2.3: Remove the other side of the adhesive covering
+Peel away and discard the remaining adhesive covering.
+
+III. Instructional
+Heated Bed
+
+
+
+III. Instructional
+Heated Bed
+
+
+Step 2.4: Place the PEI Plastic onto the PCB Heatbed
+Remove the greenish protective plastic covering from both sides of the PEI plastic.
+Like the adhesive, place the bottom edge of the PEI Plastic first onto the PCB Heatbed - 3/16” away from the edge. Note that -  if you want it centered for aesthetic purposes - the plastic is smaller than the bed, so move it forward the same amount as the gap on one of the sides.
+Then rub the PEI Plastic flat onto the PCB Heatbed starting from the bottom.
+The PEI surface is about 3/16” or 5 mm from the edge of the aluminum.
+
+III. Instructional
+Heated Bed
+
+
+Step 3.1: Prepare the 3 solder pads on the bed for attaching the power wires and thermistor.
+Touch the solder wire to the pad.
+Then touch the soldering iron onto the solder and bed.
+It’s best to use a low angle to get more of the iron onto the solder and pad. This makes it so that more of the hot iron can melt the solder.
+Do this for all 3 of the solder pads.
+
+
+
+
+III. Instructional
+Heated Bed
+
+
+Step 3.2: ‘Tin’ the power wires
+The frayed ends of the wire could later cause an electric short circuit that stops the 3D printer from working. We will twist the solder the wires to ensure this doesn’t happen. 
+Twist together the ends of the wire so they are tightly wound. Then bring your wire to the solder iron and solder all the wire ends. 
+When you're done there should be no loose, frayed ends.
+Tin this
+power wire
+Tinning the ends of heat bed wires
+Twist and tin the power wires so they don’t fray 
+
+Step 3.3: Solder the power wires onto the PCB Heatbed
+Pull the red and black wires apart approximately 4 inches from the end to allow them to reach their respective pads as shown.  Loop them as shown on the next page.
+Place tinned copper braids onto the solder on the pads and heat both to create a solid connection.
+The negative lead (black) will go across pads 2 and 3 from the left, and the positive (red) will go only on pad 1 from the right.
+
+
+
+III. Instructional
+Heated Bed
+
+Step 4: Tape down the wire
+It is important to reduce stress on these solder joints so we want to avoid harsh bends in the wire. 
+
+
+III. Instructional
+Heated Bed
+Avoid bending the wire at a sharp angle. Don’t do this.
+Bend the wires in a heart shape such that the top edge of the bend is below where it says “CAUTION” on the PCB Heatbed. 
+Tape the wire as flat to the board as possible so that it can be positioned correctly later on. See pictures on next page.
+
+
+
+Step 5: Insert the thermister 
+The thermister is a sensor that detects the temperature of the heat bed.
+Fit it snug into the middle hole on the heat bed until it touches the plastic on the other side. Press the lead coming out of the hole down to form a neat bend. Then, secure the thermister in place with kapton tape using an X taping-pattern.
+
+
+
+
+III. Instructional
+Heated Bed
+
+Step 6: Secure with a final piece of tape
+Apply one more piece of kapton tape across all the wires to secure them flat against the bed surface. 
+
+
+
+
+III. Instructional
+Heated Bed
+
+IV. Troubleshooting
+Heated Bed
+
+Wires Soldered Together on Heated BedThe red and black wires are soldered together such that the solder is one large blob connected them together.
+This will cause a short circuit if you turn it on. 
+To fix it, try putting the soldering iron on the spacing between the red and black wire. This could melt the the soldering off the PCB Heatbed
+
+Power wires are tinned on all ends
+Power wires are fixed to bed such that power wires are not bending sharply 
+Thermistor head touches PEI surface and is attached firmly
+Top of power wires are taped at or below the “CAUTION” text on the PCB Heatbed 
+Air bubbles have been popped on the adhesive
+Kapton tape attaches wires and thermistor securely
+V. Completion Checklist
+Heated Bed
+
+
+When building the heated bed, you want to consider how well 3D printed objects will print to the bed and how much work it takes to prepare the bed for printing.
+Printing Surface
+PEI Plastic -  Don’t have to prepare the print surface. When it heats up, things stick to it. When it cools down, it’s easy to remove 3d printed objects from it. (See text when in functional / prcocedural knowledge).
+In the future, it’d be possible to automate printing. 
+Tape or Adhesive - The PEI plastic requires no additional adhesive. This makes it faster because you don’t have to prep the print surface for every print. For example, you don’t have to use adhesive or blue painters’ tape - both of which are consumables and must be reapplied every few prints.
+PEI enables automatic part processing possibly in the future. Because it auto handles the printing and print removal process.
+Use double-sided adhesive (which can withstand high temperatures).
+You have to cover the heat bed with a glue stick in other cases. PEI eliminates this need.
+Glass - Glass print beds are sometimes used as a printing surface. In this case, you need to prepare the printing surface with glue so that the prints do not detach.
+VI. Design Considerations
+Heated Bed

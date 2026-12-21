@@ -1,0 +1,1136 @@
+Title: BCC 2 - Seed Eco-Home Utilities
+Source: https://docs.google.com/presentation/d/10kUJK2AaIHbiOJSIZySHMA_QOeHi6op3kxTPdXwLvhY
+Linked from: https://wiki.opensourceecology.org/wiki/December_2025_Future_Builders_Crash_Course_-_Webinar_Recordings; https://wiki.opensourceecology.org/wiki/Marcin_Log
+
+Crowdsource These!
+Roof File 16
+1000sf
+Water
+Plumbing
+Rosebud3 - 1.3k
+1300sf
+Electrical
+Notes:
+Electrical includes heat pump templates, and electrical mount blocks under House-Other-Electrical Mount Blocks
+All ladder blocking is  in Roof File 16
+Water blocking in Water file or Plumbing file
+Move into final house or Rosebud3 -1.3k
+
+SH1
+
+
+SH4
+
+
+SH6
+
+
+g
+PV Grounds
+Connections in row
+ Connection between rows
+
+
+Small Appliance 1&2 Center 45” from floor. 12/3 multiwire
+Boxes
+See sh4 ref
+Induction, stove in same box - right of center. 20” from floor - same as all other. Avoids ute chan. [1] 10/3, [1] 12/2. Surface Box.
+Fridge location depends on door opening direction
+Vent hood plug - center 10” above if ventless. 14/2
+On-Demand Heater
+[2] 10/2
+Surface box
+
+
+Minitank Heater
+12/2 
+Smoke Alarm
+Round Box.
+Induction Cooktop - 27” wide
+48.6”
+86.4”
+44”
+38”
+38”
+60.5”
+Stove + Induction surface mount
+10/2 + 12/2 both
+66.6”
+3” from wall
+behind
+Cable:
+10/2
+12/3 - SA, pumps
+12/2
+14/2
+1
+2
+3
+4
+5
+6
+7
+8
+On bedroom circuit
+Fridge
+
+Surface box
+
+100A
+Power Center Wire Routing  Diagram
+Diagram->Routing-> Build Cheatsheet
+manual
+AC in
+AC out
+DC in. DC ground connected to AC ground
+6 ga ground 
+DC Input Disconnect
+(2 pole)
+AC Input Disconnect
+(2 pole, neutral is is pass-through)
+Convenient hard reset of inverter if inverter overloads and power switch on inverter does not reset inverter. May not need at all as we can flip the breaker outside (not safe in the rain) or reset inverter.
+30A AC in
+70A
+70A
+30A
+Combine AC in and out into one LFNC conduit
+Note that the 30A + 70A is routed through - not connected to -  the transfer switch
+30A AC
+out
+30A DC
+Magenta line is pass-through Transfer Switch
+3-wire
+
+4-wire
+
+
+g
+Final PV Hookup
+
+
+Inverter
+
+
+DC Feed
+270V/27A
+
+
+AC Feed
+240V/30A
+
+
+Notes:
+Ground runs from DC disconnect through inverter. There is no DC ground bus on inverter. AC is terminal has ground.
+PV panel connectors are not MC4
+DC Disconnect Ground Fault protection: in case of ground fault, ground reference of - DC is broken and inverter turns off. We can test tnis by removing the 1A ground fault protection fuse (simulates a ground fault)
+
+
+Transfer Switch
+MC4
+PV
+-DC
+Ground reference of -DC is broken when fuse pops in case of ground fault.
+
+g
+Picture link
+
+19
+Connect from Main Drop
+
+Main Drop 6: Heater 6/2, Induction 10/3 Heater/lights 12/2/2, SA 12/2/2,  Washers 12/2/2, Bathroom 12/2
+
+21
+22
+23
+20
+24
+19
+19
+23
+21
+24
+25
+26
+26
+
+1.5”
+1.5”
+1.5”
+Vanity 2 Rough
+
+2”
+2” log elbow
+2”
+2”
+2”
+2”
+2”
+2-2-1.5”
+1.5-1”
+1”
+1”
+1”
+Washer
+
+Main Stack
+3-1.5”
+3”
+1.5”
+1.5”
+Shower 2
+See as-built.
+
+2-1.5”
+2”
+2”
+Vanity 2
+Cap
+2”
+Bath Sink 1 Finish
+2-2-1.5”
+2”
+1.5”
+1.5”
+Cap
+4-3” closet
+3” long el
+Toilet
+
+1-½” out, 1-½” or 1-¼” in
+2-2-1.5”
+ 1.5”
+2”
+Kitchen Finish
+
+Cap
+2”
+3” pipe
+3-3-2”
+3-3-2”
+3-2”
+Kitchen
+Rough 
+3”
+3”
+3”
+3”
+3”
+Main vent
+
+Water Source - System in 1 hr - Module i1
+Minitank heater needs one.
+Based on Water Supply vBOM:
+2
+1” Pressure
+Reducer
+$74
+$14 
+1”x3/4” 
+3/4”
+$12
+1” Check Valve
+$18
+Sharkbite hose bib
+2nd floor
+Cold supply
+$3.5 
+1”x3/4” 
+3/4”x1/2”
+$19 
+1/2”-3/4”
+$8 
+3/4”
+$40 
+1” Check Valve
+$11
+Build:
+Cut and ream PEX stubs, 
+[4] 1” - __________3.5”
+[2] 3/4” - __________3”
+[1] 1/2” - ___________2.5”
+Connect 7 fittings 
+Connect tank adapter to tank in vise with thread tape
+1
+2
+3
+4
+5
+6
+1” gap
+To heater
+8” diameter
+7
+
+There are only 11 PEX Assemblies WIth 34 Pipes in the Entire Water System 
+
+
+
+Expansion Assy (1 cap + 1 pipe)
+Water service entrance. vBOM.
+2nd floor tub (2 tees + 3 pipe) + water extension
+Toilet 2 Assy (3 tees) 
+Shower trim 2 (2 dropears+ 2 pipe)
+Shower trim 1 (2 dropears)
+Toilet 1 + Vanity  Supply assembly (2X, 3T, 1 reducer). 6B goes with module 1.
+Bathroom 2 Vanity Supply (2 cap + 2 pipe)
+Washer box assembly (2 cap + 2 pipe)
+Water heater assy (1 cap 3 pipe?)
+Water heater 2 assy (1 pipe, 4 fittings)
+3
+4
+1
+2
+5
+6
+7
+8
+Both in same wall module?
+9
+10
+6B
+11
+5 days to a few weeks industry standard
+CAD
+Expansion
+
+Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints 
+Actual time: 48 glue joints in ___ minutes
+
+Floor 1 shower
+Module 1 main bottom
+Module 1 main top
+Toilet 
+Main Drain (foundation rough)
+Floor 1 Sinks (both)
+Vent Assembly
+Vent Termination
+Washer drain assembly
+Heater Drain
+Floor 2 shower
+Floor 2 sink final tee
+Floor 2 sink drain
+Heater P Relief + Drain Pan 
+4
+1
+2
+3
+5
+6
+7
+10
+11
+9
+12
+13
+14
+8
+
+Water Distribution Sharkbite Fittings
+
+Freeze-proof shutoff to hose bib
+Hot to shower
+Hose Bib
+Tub+First Floor Cold
+First hot sink + toilet
+First cold sink + toilet
+[12] ½” caps
+To Washer
+Cold to sink + washer
+½” tee
+Heater
+2nd Cold
+2nd cold
+3 more, 2nd fl
+[3] ¾” caps 
+¾” Elbow for heater
+Hot ource from 1st floor
+
+Fast Wiring
+
+
+
+
+
+
+
+5 gal bucket to sit on
+Prehook wires, but better yet, use quick-connect outlets.
+Stick wire in hole then clamp down (click on picture for source)
+
+
+
+
+
+
+
+Leviton Decora Edge 15A push-click-done outlets. NEC compliant. Code compliant in all areas?
+
+
+
+
+
+
+
+Conclusions:
+Use commercial grade receptacles with backwire clamp for 20A
+Decorator - Faith Backwire- $2
+Regular - Legrand commercial grade backwire with pressure plates. $2.5 TR5362WCP6 - Menards is 2x more expensive?
+Use Leviton Decora Edge for 15A $2.5
+
+Leviton Decora Edge has a gauge for write stripping length
+
+
+
+
+
+
+
+To install, ground must be doubled with Wago 3
+
+
+
+
+
+
+Heat Pump Scope of Work
+Prepare blocking and apertures  for 2 devices and prep the downspout including its top closure. 3.5” hole, ½” hole for heat pump disconnect. Note that heat pump plumbing aperture cannot be done at the Marking + Apertures step - save until beadboard is installed unless we install the beadboard in the heat pump area.
+Prep Heat Pump Disconnect with 2 pigtails + fittings - one to subpanel, one to heat pump
+Prep indoor unit - pigtail inside LFNC and connected, piping assy bundled and bent
+Attach 2 mounts - indoor, outdoor
+Attach 3 devices
+Connect, Run Heat Pump + cleanup
+Mount, use screws with washers
+Flush PVC into wall, angled down
+Fix PVC with screw so it doesn’t pop out
+Connect inner electrical
+Put Nylog on flare of eccentric flare. Also Nylog when connecting tubes, just on flare, not threads. Tube ⅛” past block.
+Pumpdown to 300 micron shown
+Indoor unit 8” from ceiling
+Downspout ends at  bottom of disconnect
+2.5x2.5 downspout 
+½” PVC drain to ground
+Probe for disconnect from inside 
+Close off top of downspout
+3.5” hole with 3” PVC angled down to outside
+(2-⅜” hole for 2” pvc?)
+Blocking 2- 2x8
+Blocking 2x6
+Outdoor unit ~2’ from ground - easy to mount
+3 wires 10 ga to pump;
+Included wire to indoor unit
+Switch needs no blocking
+
+6” perforated drainage pipe
+3” PVC
+Urine Collection
+1” PVC
+Super Efficient Refrigerator
+
+
+
+Chest Freezer
+Controller
+Power Plug
+Freezer to refrigerator conversion
+Refrigerator = 8 Watts average power
+12x less energy usage
+~$30 in parts 
+ 
+Wiki Documentation
+Power Plug
+Sensor to Fridge
+To 
+Fridge
+Microcontroller
+Relay
+
+Hot Water System
+
+
+
+
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Hot Water Heater
+Heat Exchanger
+TEG
+Water Pressure Tank
+TEG runs on Stovetop Heat
+Hydronic Control Panel
+Water to house
+On-
+Demand Water Heater
+House Heating System
+Bio-digester heating
+pond cooling
+
+Hydronic Stove Runs on Pellets or Wood
+$500 in parts compared to $5k commercial version
+
+
+
+
+Pellet Burner Module
+
+
+
+Can use pellet burner attachment in front of fan
+
+Link to hydronic
+Control panel
+
+Hydronic Control Panel 2014
+
+
+
+Documentation on the Wiki
+
+Solar Hydrogen Appliance
+
+Thermal Battery
+
+Aquaponic Greenhouse
+
+Solar Concrete Appliance
+
+Plastic Pyrolysis Appliance for Fuel
+
+Metal Appliance 
+
+PV Supersized
+
+Geothermal Loop
+
+Garage Microfactory
+
+Wire Appliance
+
+Open Source Desalination Appliance
+
+Greywater Garden Hempcrete
+Block
+
+
+GVCS 50 and The Seed Eco-Home
+g
+g
+
+Garage Microfactory with Lifetime Design
+
+10x
+
+
+
+
+
+https://wiki.opensourceecology.org/wiki/Biodigester_Part_Library 
+
+
+Biodigester Performance
+Optimal gas production rate per cubic meter (1 tote):  1000 liters/24hrs/1 cu m from 10 l of mixed organic waste
+Human excreta: 20 l/personday - 6 minutes of cooking
+Can run stove for 2-5 hours per day
+Household burner - 200-450 l/hr of biogas
+Can run  1kW generator for 1 hour per day 
+700 l/hr , ½L diesel per cubic m biogas equiv
+How to Build Guide From Solar Cities
+
+Biodigester with Automated Operation
+Hydronic 
+heating coil 50’
+Agitation Pump
+Check Valve
+Lid for Servicing 
+Water level
+
+Outlet to drain
+With cleanout
+Gas outlet
+Moisture 
+Drain
+Question: will effluent plug up the leach field after some time? Should not be worse than septic tank effluent. 
+Outlet for forced pumpout or gravity drain
+To gasbag
+Inlet
+
+3 Cubic Meter Biogas Bag 
+Biodigester reactor filled with water for safety
+From puxintech.com, $94 + $70 shipping
+
+Outdoor Gas Bag
+With Rodent Proof Enclosure
+Line to Utility Room
+⅜” Clear Vinyl Manometer tube
+½” clear vinyl tubing
+Treated 
+2x4s 
+Weight to create pressure 
+¼” Hardware 
+Cloth
+Pressure
+Relief
+Steel Wool H2S Scrubber 
+Stove
+Biodigester
+
+Seed Eco-Home Off-Grid Utilities
+
+Aquaponics - end of waste system in cyclic loop
+
+Solar Hydrogen Appliance
+
+
+Plastic Pyrolysis Machine Under the Sink for Fuel
+
+
+Wire Appliance
+
+
+Metal Appliance
+
+
+GVCS 50 - 50kW Wind Turbine
+Supersize it and you have $50 every hour 24/7
+
+GVCS 50 - 50kW Wind Turbine - Zero Marginal Cost
+
++
+
+
+
+
+Wanna BHAG? The thermal battery is a $5T Proposition
+
+
+
+Calculations: 25 Tesla Power Wall equivalent in 31 totes for 12 day storage = 1 MW hour. $400k for Teslas, $15k for IBC totes.
+
+
+Water System Overview 
+16’
+48’
+16’
+32’
+bath
+Utility
+4’x6’x20’ tilapia pond
+3600 gallon
+30,000 Gallon pond
+Grey water
+Drain
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12’
+N
+Digester Bag
+Bio-Digester
+Stove
+Water Catchment
+12’
+12’
+Urine
+Line
+Greywater Line
+Blackwater Line (from kitchen sink and toilet)
+Water Supply Line from Pond
+Water Supply from Roof Catchment
+Overflow to Natural Pool
+Hydronic Heating of Pond
+TEG Cooling from Pond
+Water Supply Line to Aquaponics
+Hillbilly Heater
+
+Water Sources for House Include Rainfall + Pond
+Roof catches 800 gal/in - each 16’x16’ Roof Section = 160 Gal
+Aquaponic pond may serve as emergency supply
+Water from pond
+First Flush Filter
+
+Water System
+1 day of mini excavator (35 hp) for pond
+1 day for water and drainage trenches
+
+Surface Water Catchment
+2 Power Lines
++ 2  Water Lines
+Freeze Proof
+Hydrant
+Water Line to Cisterns
+15’x30’ pond 9’ deep.½” of rain  ~ 15,000  gal.
+
+Freeze-Proof Hydrant 
+Weep Hole
+
+First Flush Diverter
+
+7’
+8” PVC Pipe
+Divert 10-50 gallons per 1000 sf roof 
+Using 8” PVC, get 18 gallons per 7’ 
+Cost: $53 for parts not inluding PVC
+(water flow from 3 roofs - concept only)
+
+Utility Room 
+Cisterns
+(6 total)
+Water Storage
+(2 cubic meters)
+Biodigester
+(4 cubic meters)
+
+
+Biodigester Performance
+Optimal gas production rate per cubic meter (1 tote):  1000 liters/24hrs/1 cu m from 10 l of mixed organic waste
+Human excreta: 20 l/personday - 6 minutes of cooking
+Can run stove for 2-5 hours per day
+Household burner - 200-450 l/hr of biogas
+Can run  1kW generator for 1 hour per day 
+700 l/hr , ½L diesel per cubic m biogas equiv
+How to Build Guide From Solar Cities
+
+Drainage
+
+6” perforated drainage pipe
+greywater + biodigester effluent
+
+3” PVC
+Urine Collection
+55 gal
+1” PVC
+Cleanout
+Suction  Pipe
+goldwater
+
+
+6” perforated drainage pipe
+3” PVC
+Urine Collection
+1” PVC
+Drainage Pit
+3’x75’ long
+Gravel fill, 14 tons
+Tar paper on top
+Buried 1’ deep
+
+
+Mesh sizesSand filter - 20-100 micron filter
+Zeolite sand- down to 5 micron
+20 grade silica - down to 20 microns
+Glass sand filters chloramine due to glass charge, can go down to 9-3 microns
+1” $54
+1000 Mesh = 13 microns
+3x5x15 inch
+Sand Filter
+1” $54
+500 mesh 27microns
+3x5x15 inch
+
+
+Open Source Ozonator
+Ozonator
+0.5 mg/hr
+5W
+$17
+Air Pump $14
+
+Clear PVC
+
+Check valve
+
+3 Cubic Meter Biogas Bag 
+Biodigester reactor filled with water for safety
+From puxintech.com, $94 + $70 shipping
+
+Outdoor Gas Bag
+With Rodent Proof Enclosure
+Line to Utility Room
+⅜” Clear Vinyl Manometer tube
+½” clear vinyl tubing
+Treated 
+2x4s 
+Weight to create pressure 
+¼” Hardware 
+Cloth
+Pressure
+Relief
+Steel Wool H2S Scrubber 
+Stove
+Biodigester
+
+Liquid Column Manometer
+Stove Runs Either on Propane or Biogas
+Stove Pressure Gauge
+3-port 
+Diverting 
+Valve
+Flexible Gas Hose
+to Stove
+Digester 
+Gas Bag 
+100 LB Propane Tank
+Just use a vinyl tube
+
+Hot Water System
+
+
+
+
+Stove 
+Body
+
+
+Ash Chamber
+Fire Brick
+Fire Brick
+Hot Water Heater
+Heat Exchanger
+TEG
+Water Pressure Tank
+TEG runs on Stovetop Heat
+Hydronic Control Panel
+Water to house
+On-
+Demand Water Heater
+House Heating System
+Bio-digester heating
+pond cooling
+
+Hydronic Stove Runs on Pellets or Wood
+$500 in parts compared to $5k commercial version
+
+
+
+
+Pellet Burner Module
+
+
+
+Can use pellet burner attachment in front of fan
+
+Hydronic Control Panel 2014
+
+
+
+Documentation on the Wiki
+
+Simplified Hydronic Control Panel 2015
+
+
+
+¾”
+¾”
+Return
+Forward
+Stove
+½”
+¾”
+¾-¾”
+¾”
+¾”
+¾”
+½”
+¾-½”
+¾-½”
+¾-½”
+From House
+To House
+
+Hydronic In-Floor Heating
+
+
+
+
+Simplified Hydronic Control Panel 2015
+
+
+
+¾”
+¾”
+Return
+Forward
+Stove
+½”
+¾”
+¾-¾”
+¾”
+¾”
+¾”
+½”
+¾-½”
+¾-½”
+¾-½”
+From House
+To House
+
+Thermoelectric Generator
+
+
+
+Hillbilly Heater
+
+Thermoelectric Generator
+
+
+
+
+Separating Toilet
+
+
+
+
+Macerating Lift Pump
+
+Macerator Pump From Toilet
+
+
+
+1” Outlet
+Toilet sits on top of here
+Toilet Pedestal Frame
+3” PVC Pipe
+
+6” perforated drainage pipe
+3” PVC
+Urine Collection
+1” PVC
+Super Efficient Refrigerator
+
+
+
+Chest Freezer
+Controller
+Power Plug
+Freezer to refrigerator conversion
+Refrigerator = 8 Watts average power
+12x less energy usage
+~$30 in parts 
+ 
+Wiki Documentation
+Power Plug
+Sensor to Fridge
+To 
+Fridge
+Microcontroller
+Relay
+
+
+Seed Eco-Home Off-Grid Utilities
+
+Aquaponics - end of waste system in cyclic loop
+
+
+Wanna BHAG? The thermal battery is a $5T Proposition
+
+
+
+Calculations: 25 Tesla Power Wall equivalent in 31 totes for 12 day storage = 1 MW hour. $400k for Teslas, $15k for IBC totes.
+
+Thermal Battery
+
+Heat pump
+Heat exchanger
+
+
+
+
+
+Indoor Unit
+90F Air
+
+
+
+
+
+IBC Totes
+100-120F
+Hydronics
+Space Heating
+Space Cooling
+Hot Water
+
+Thermoelectric Generator
+
+
+
+
+Link to hydronic
+Control panel
+
+
+
+
+Water System Overview 
+16’
+48’
+16’
+32’
+bath
+Utility
+4’x6’x20’ tilapia pond
+3600 gallon
+30,000 Gallon pond
+Grey water
+Drain
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12’
+N
+Digester Bag
+Bio-Digester
+Stove
+Water Catchment
+12’
+12’
+Urine
+Line
+Greywater Line
+Blackwater Line (from kitchen sink and toilet)
+Water Supply Line from Pond
+Water Supply from Roof Catchment
+Overflow to Natural Pool
+Hydronic Heating of Pond
+TEG Cooling from Pond
+Water Supply Line to Aquaponics
+Hillbilly Heater
+
+Water Sources for House Include Rainfall + Pond
+Roof catches 800 gal/in - each 16’x16’ Roof Section = 160 Gal
+Aquaponic pond may serve as emergency supply
+Water from pond
+First Flush Filter
+
+Water System
+1 day of mini excavator (35 hp) for pond
+1 day for water and drainage trenches
+
+Surface Water Catchment
+2 Power Lines
++ 2  Water Lines
+Freeze Proof
+Hydrant
+Water Line to Cisterns
+15’x30’ pond 9’ deep.½” of rain  ~ 15,000  gal.
+
+Freeze-Proof Hydrant 
+Weep Hole
+
+First Flush Diverter
+
+7’
+8” PVC Pipe
+Divert 10-50 gallons per 1000 sf roof 
+Using 8” PVC, get 18 gallons per 7’ 
+Cost: $53 for parts not inluding PVC
+(water flow from 3 roofs - concept only)
+
+Utility Room 
+Cisterns
+(6 total)
+Water Storage
+(2 cubic meters)
+Biodigester
+(4 cubic meters)
+
+Drainage
+
+6” perforated drainage pipe
+greywater + biodigester effluent
+
+3” PVC
+Urine Collection
+55 gal
+1” PVC
+Cleanout
+Suction  Pipe
+goldwater
+
+
+6” perforated drainage pipe
+3” PVC
+Urine Collection
+1” PVC
+Drainage Pit
+3’x75’ long
+Gravel fill, 14 tons
+Tar paper on top
+Buried 1’ deep
+
+
+Mesh sizesSand filter - 20-100 micron filter
+Zeolite sand- down to 5 micron
+20 grade silica - down to 20 microns
+Glass sand filters chloramine due to glass charge, can go down to 9-3 microns
+1” $54
+1000 Mesh = 13 microns
+3x5x15 inch
+Sand Filter
+1” $54
+500 mesh 27microns
+3x5x15 inch
+
+
+Open Source Ozonator
+Ozonator
+0.5 mg/hr
+5W
+$17
+Air Pump $14
+
+Clear PVC
+
+Check valve
+
+Macerating Lift Pump
+
+Macerator Pump From Toilet
+
+
+
+1” Outlet
+Toilet sits on top of here
+Toilet Pedestal Frame
+3” PVC Pipe
+
+Liquid Column Manometer
+Stove Runs Either on Propane or Biogas
+Stove Pressure Gauge
+3-port 
+Diverting 
+Valve
+Flexible Gas Hose
+to Stove
+Digester 
+Gas Bag 
+100 LB Propane Tank
+Just use a vinyl tube

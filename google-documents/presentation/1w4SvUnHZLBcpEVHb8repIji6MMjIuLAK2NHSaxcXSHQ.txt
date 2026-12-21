@@ -1,0 +1,325 @@
+Title: MicroTrac 2015
+Source: https://docs.google.com/presentation/d/1w4SvUnHZLBcpEVHb8repIji6MMjIuLAK2NHSaxcXSHQ
+Linked from: https://wiki.opensourceecology.org/wiki/Jean-Baptiste_Log_-_2015; https://wiki.opensourceecology.org/wiki/MicroTrac_2015; https://wiki.opensourceecology.org/wiki/MicroTrac_2015_Concept
+
+History
+MicroTrac 1
+MicroTrac 2 - not built.
+Power Cube-Structural - Documentation for 8x8x8 
+
+
+
+Graham Microtrac
+not built
+some design ideas
+discussion
+See MicroTrac 1 on the wiki.
+18 hp Power Cube on back
+Limited traction,  - not too functional
+Weight distribution - heavy implement on front allows decent weight distribution, but traction is an issue
+
+Coupling of Power Cube to MicroTrac + Stacking Issues + Air Flow 
+Power Cube Outlet - quick connect hose to 
+.80 cubic inch pump gets you 12.5 gpm at 3600
+Q: air in or out the hydraulic cooler
+Plug-in on control panel for extension ignition switch
+air cooler
+exhaust out
+3 hose connection
+reservoir connection
+start switch panel
+
+MicroTrac v05.11.15
+Do one idler instead of many idlers
+2 bolt flange bearings, ream out
+         1-⅞” shaft hole
+3” shaft for drive wheels
+Shoot for scalable track
+Design track pieces Track piece = 4”x6”, enlarge the idler size to match track
+Consider roller chain for binding track pieces - 80 chain
+Replace slanted idler supports with another style of mounting idlers
+Lower height by 4” 
+
+idler
+MicroTrac Basic Concept
+41” industry standard
+structural power Cube
+4x4
+4x4
+univ.
+rotor
+
+
+
+idler
+drive with Universal
+Rotor
+36” wide
+structural power Cube
+45 to end of shaft
+30” body
+4x4
+4x4
+11” shaft
+4x4
+4x4
+46” height
+3 Options
+Add another drive chain - motors out of way
+2 motors on one side of power cube, so front tracks are even
+Most satisfactory: drive motors are a little inside the track
+
+Infographic Content
+structural power Cube
+$5k materials cost
+27hp Open Source Power Cube
+unlimited attachments
+48” wide base
+modular design with interchangeable PC
+Tracks for high traction
+2 Universal Rotor Drive
+14 GPM hydraulic fluid flowGuarantee: Open Source Design
+Track Width: 8”
+World’s First Open Source Tracks
+2 or more  of these can be stacked to make a bigger tractor 
+Hydraulic system max pressure - 3000 PSI
+Loader Carrying Capacity: 500 lbs
+
+
+
+
+Critical Path for Workshop
+July 11-13 Workshop
+
+~10 Weeks 
+May 3rd
+July 10 - 12th 
+ July 10th
+Orientation & Training
+
+Technical Design 3D Free CAD/Sketchup
+
+Requirements
+
+BOM
+
+
+Parts Organized
+
+
+Workshop Organized
+
+Documentation
+
+July 14-16
+Workshop
+
+
+Advertisement & Publicity May 8th
+
+Fabrication
+
+Metrics For Success:
+4 Completed Power Cubes
+For every 5 people we produce a power cube
+
+
+CNC Torch Table - Koruza
+
+
+Publicity
+~10 Weeks 
+May 3rd
+July 10 - 12th 
+AjarTech - branding and advertising experts
+Write the How to:
+Message
+Newsletter - website signup
+Automate how newsletters come out
+Mediums
+Social Media Campaign
+Publicity Schedule
+Press Release - contact
+Media Strategy 
+Newsletter
+YouTube Vlogging
+Podcasts
+Radio
+How Tos
+Marketing Plan
+
+Successful Media Plan
+Ten Ways to generate publicity
+Creating Publicity Plan
+
+May 8 - Workshop Announcements - Power Cube
+Message:
+Power Cube Microtrac
+Audiences
+Students
+Universities
+Fabricators
+True Fans
+Meetup Groups
+Open Hardware Hackers
+Farmers
+Permaculture Groups
+
+
+
+Publicity 2
+~10 Weeks 
+May 3rd
+July 10 - 12th 
+Executables:
+Marc Zorn - Visionlaunch
+Google Ad Words - Immediately - Tom look into that
+Top Priority List of Bloggers, Podcasters, and FB
+Survival Podcast
+Alex Jones
+Permies
+Nonprofit sector publicity assistance
+Guest Blogs
+Video Promo Template - inc. collaborative edit
+Ben - strategy session
+Emily Aiken - media advisor
+FB personal contacts
+Students
+Universities
+Community Colleges
+Blog Aggregation Site
+DIY Blogger Community
+Top 15 OS Blogs
+Top 15 Podcasts
+Forums
+Social Network
+
+
+Blog-> Guest Blog -> Newsletter Signup 
+Top 15 Blogs
+Forum Login -> Profile -> Tech Dev Team -> Design Sprints -> 
+The right ingredients for successful publicity include:
+effective planning
+a truly newsworthy story or message
+provided in the right format
+pitched to the right media contact
+
+
+MicroTrac
+Prior work
+Industry Standards
+OSE Specs
+Concept
+BOM
+Patents on tracks
+Control Strategy
+Warehouse Development
+FreeCAD instructionals
+
+Sunday May 3 Design Sprint - 5 PM CST USA Time - Sign in below
+Marcin
+James
+Tom
+Jeff
+Jonathan
+Jordan
+
+$25k2075lb
+$12.50/lb
+Industry Standards
+
+Goals - Full Traction Machine for Challenging Terrain at ⅕ the Cost of Industry Standards 
+27 hp Briggs & Stratton
+Flow: 12.5 gpm w/.8 cu in pump
+Ground Clearance: 5”
+Height:
+Loader hydraulics: Joystick for UDLR
+Operating Capacity: 600 lbs
+Reservoir: 5 gallons
+Tip capacity:  1600 lb with modular weights
+Loader capacity: 2000lb
+Hydraulic system pressure: 2200 PSI
+Width: Structural Power Cube + Track
+Guarantee: Open Source Design
+Track: 10” diameter, 10” wide steel
+Traction: 6000 lb
+
+Controls
+Problem Statement: Because the tractor is a walk-behind, comfortable hand controls are needed.
+Tracked Dingo has 3 levers total.
+Flow control valve for wheels vs implement
+2 pumps - flow control controls 2 pumps, all or nothing to wheels
+Dingo has 2 pumps - one big and one small.
+Select for wheels/loader vs. implement drive
+
+OSE Version
+One circuit is on wheels + loader
+Second circuit is implement
+Toggled between both via flow control valve
+
+Concept Requirements
+Modular weights attachable on back 
+Down-pressure deck attachable on back
+Unlimited implements
+Hydraulics plugs for cleanliness
+Single auxiliary hydraulic output on loader arms
+Staggered drive wheels
+Uses modular wheel units
+7” wide steel track = 36” + 16” = 52” wide track unless tracks underneath
+Shoot for 41”
+45” for width at arms
+Flow control valve switches all power from wheels to auxiliary
+Direct Drive
+10” high wheels
+Platform on back so operator can work forward or backwards
+Tracks on side - 7”: 52” wide
+Tracks on bottom - 10”:  41” wide
+
+BOM
+Structure + Drive:
+[2] Hydraulic motor + universal rotor - $1.2k
+[1] Power Cube - $2k
+[3] Hydraulic Cylinders - $150
+[2] Tracks and idlers - $300
+Steel -  $500
+Hydraulic Controls:
+[17] Hoses - $250
+[34] Fittings - $100
+[1] Flow control valve -  $90
+[1] Auxiliary Motor valve - $80
+[4] Cylinder valves - $320
+[2] ball valves? $40
+
+TOTAL BOM: $5030 with Power Cube
+
+Without Power Cube: $3030
+
+
+Track Patents 
+Tracks
+ 
+ 
+ 
+ 
+
+Similar Machines
+loader/excavator in one
+Small loader with seat 
+Articulated Tracked Tractor
+Track Suspension
+
+Priorities
+9x9x8 Structural Power Cube - Tom Upload -Download
+Working Page - http://opensourceecology.org/wiki/MicroTrac_2015
+Upload Sketchup - 9x9x8
+Transfer into FreeCAD
+Get exact files for parts for the OSE Library
+Briggs&Stratton
+Engine:  49M777-5460
+Muffler: MUF0626R
+Tailpipe extension: TE0209
+Return Filter: 9-059
+Hydraulic Pump: 9-4848-E
+Pressure Relief Valves
+Cylinder
+Bolts

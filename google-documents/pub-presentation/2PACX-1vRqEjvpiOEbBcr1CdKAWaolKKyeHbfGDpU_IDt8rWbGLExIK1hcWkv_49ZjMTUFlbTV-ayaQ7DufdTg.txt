@@ -1,0 +1,87 @@
+Title: (untitled)
+Source: https://docs.google.com/presentation/d/e/2PACX-1vRqEjvpiOEbBcr1CdKAWaolKKyeHbfGDpU_IDt8rWbGLExIK1hcWkv_49ZjMTUFlbTV-ayaQ7DufdTg/pub
+Linked from: https://wiki.opensourceecology.org/wiki/D3D_v18.09
+
+## slide 1
+The cable chain holds the wires which are moving on the X and Y axes so that the wires do not break. The wires go from the extruder and stepper motor to the control panel.
+
+I.Introduction
+Cable Chain
+
+## slide 2
+II. Functional Knowledge
+Cable Chain
+
+The cable chain is a flexible device which organizes the cables/wires going from the extruder and axis modules to the control panel, keeping them out of the way of the printing process and moving them in a way to promote their longevity.
+The cable chain is made of 3 types of 3d printed plastic parts.
+There is the main plastic body of the cable chain and 2 types of end connector parts -- a cable chain start and end connector. Zip ties are used to fasten the wires inside the cable chain.
+
+## slide 3
+Parts List
+~[51]* Cable chain body pieces
+[1] Beginning cable chain piece
+[2] Ending cable chain pieces
+[1] m6x18 screw
+[1] nut
+*Cable chain body pieces count only correct for a 14 inch frame. If you have a bigger frame, adjust your part count in the following way:
+For frame sizes over 14 inches, do the following for every inch over 14 inches: add 6 cable chain body pieces to the total count.
+Half of these cable chain body pieces will lengthen the X-axis cable chain. The other half will lengthen the Y-axis cable chain.
+Here’s the conversion for common frame sizes:
+12 inch frame: 39 cable chain body pieces
+14 inch frame: 51 cable chain body pieces
+16 inch frame: 63 cable chain body pieces
+18 inch frame: 75 cable chain body pieces
+20 inch frame: 87 cable chain body pieces
+
+III. Instructional
+Cable Chain
+
+## slide 4
+Step 1: Gather the parts
+Step 2.1: Connect 2 cable chain body pieces together With cable chain body pieces facing the same way,
+push them together so that they hook in with
+each other.
+
+III. Instructional
+Cable Chain
+
+Step 2.2: Create the X-axis cable chain body
+This will be a 24-piece cable chain body for a 14-inch frame. If you have a frame that is larger than 14 inches Add 3 cable chain pieces as per previous table.
+Step 2.3: Create the Y-axis cable chain body
+This will be a 27-piece cable chain body for a 14-inch frame. If you have a frame that is larger than 14 inches Add 3 cable chain pieces as per previous table.
+
+## slide 5
+Step 3.1: Add an end piece to the shorter X-Axis (24) chain
+This piece has an open hole on the end which will clip onto the axis rod.  The other end remains a body piece, which will be glued onto the carriage on which the extruder is mounted.
+
+Step 4: Add a beginning and end piece to the longer Y-Axis (27) chain
+Ensure that flat side is same as flat side
+Ensure that inside is same as body piece inside.
+Put a begginer piece on this one
+Put an end piece on this one.
+Step 5: Place a bolt and nut in the Cable
+
+III. Instructional
+Cable Chain
+
+## slide 6
+How do you check that this component is successfully built?
+ There should be 2 cable chains
+1 should be longer with 27 pieces - and an end + start piece
+1 should be shorter with 24 pieces - and an end piee
+The longer cable chain should have 2 end pieces, 1 of which has a bolt
+The shorter cable chain should only have 1 end piece
+Flat side is on the same side for all the pieces
+
+V. Completed Checklist
+Cable Chain
+
+How could this be made differently?
+For example, in terms of:
+Design
+Materials
+Function
+Reveal the design principles of this design. Illustrate trade-offs and choices. This preps folks to start thinking like an OSE developer.
+
+VI. Design Considerations
+Cable Chain
