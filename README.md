@@ -13,7 +13,7 @@ read offline and kept alongside the wiki.
 | Folder | Contents |
 |---|---|
 | `google-documents/` | The text of 3,304 Google Docs, Sheets, Slides and Drive folder listings, one file each, grouped by type |
-| `ai-chats/` | 810 shared ChatGPT conversations as Markdown, one file each |
+| `ai-chats/` | 863 shared ChatGPT conversations as Markdown, one file each |
 
 Each folder has an `index.tsv` that lists every file with its title, its original address and the wiki
 pages that link to it. Each file starts with the same three lines: title, source and the wiki pages.
